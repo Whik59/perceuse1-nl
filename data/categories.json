@@ -1,154 +1,86 @@
 [
   {
-    "slug": "accuboormachines",
-    "name": "Accuboormachines",
-    "categoryNameCanonical": "Accuboormachines",
-    "description": "Draadloze boormachines voor maximale flexibiliteit en mobiliteit, ideaal voor klussen in en rond het huis zonder de beperking van een snoer.",
+    "slug": "canapes-convertibles-et-modulables",
+    "name": "Canapés Convertibles et Modulables",
+    "categoryNameCanonical": "Canapés Convertibles et Modulables",
+    "description": "Trouvez le canapé multifonction idéal, transformable en lit pour un couchage quotidien ou d'appoint. Parfait pour optimiser les petits espaces, les chambres d'ado ou les studios, avec des options de rangement et des mécanismes pratiques.",
     "subcategories": [
       {
-        "slug": "accuboormachine-sets",
-        "name": "Accuboormachine Sets (met Accu & Lader)",
-        "categoryNameCanonical": "Accuboormachine Sets (met Accu & Lader)",
-        "description": "Complete sets inclusief een of meerdere accu's en een oplader, zodat u direct aan de slag kunt.",
-        "publish": false,
-        "publishAt": "2025-11-01T09:00:00.000Z"
-      },
-      {
-        "slug": "accu-klopboormachines",
-        "name": "Accu Klopboormachines",
-        "categoryNameCanonical": "Accu Klopboormachines",
-        "description": "Krachtige draadloze modellen met een klopfunctie voor het boren in steen en licht metselwerk.",
-        "publish": false,
-        "publishAt": "2025-11-01T10:00:00.000Z"
-      },
-      {
-        "slug": "compacte-accuboormachines",
-        "name": "Compacte Accuboormachines",
-        "categoryNameCanonical": "Compacte Accuboormachines",
-        "description": "Lichtgewicht en compacte modellen, ideaal voor werken in krappe ruimtes of boven het hoofd.",
-        "publish": false,
-        "publishAt": "2025-11-01T11:00:00.000Z"
-      },
-      {
-        "slug": "losse-accus-en-laders",
-        "name": "Losse Accu's en Laders",
-        "categoryNameCanonical": "Losse Accu's en Laders",
-        "description": "Extra of vervangende accu's en opladers om uw werktijd te verlengen en compatibiliteit te garanderen.",
-        "publish": false,
-        "publishAt": "2025-11-01T12:00:00.000Z"
-      }
-    ],
-    "publish": false,
-    "publishAt": "2025-11-01T08:00:00.000Z"
-  },
-  {
-    "slug": "gesnoerde-boormachines",
-    "name": "Gesnoerde Boormachines",
-    "categoryNameCanonical": "Gesnoerde Boormachines",
-    "description": "Boormachines met snoer voor constante, ononderbroken kracht. Perfect voor zwaardere, langdurige projecten in hout, metaal en kunststof.",
-    "subcategories": [
-      {
-        "slug": "boormachines-hoog-vermogen",
-        "name": "Boormachines met Hoog Vermogen (800W+)",
-        "categoryNameCanonical": "Boormachines met Hoog Vermogen (800W+)",
-        "description": "Krachtige modellen met een hoog wattage voor de meest veeleisende boorklussen in harde materialen.",
-        "publish": false,
-        "publishAt": "2025-11-02T09:00:00.000Z"
-      },
-      {
-        "slug": "klopboormachines-met-snoer",
-        "name": "Klopboormachines met Snoer",
-        "categoryNameCanonical": "Klopboormachines met Snoer",
-        "description": "Modellen met een inschakelbare klopfunctie voor effectief boren in metselwerk en steen.",
-        "publish": false,
-        "publishAt": "2025-11-02T10:00:00.000Z"
-      },
-      {
-        "slug": "boormachines-voor-hout-en-metaal",
-        "name": "Boormachines voor Hout en Metaal",
-        "categoryNameCanonical": "Boormachines voor Hout en Metaal",
-        "description": "Standaard boormachines geoptimaliseerd voor precieze en schone boorgaten in hout en diverse metalen.",
-        "publish": false,
-        "publishAt": "2025-11-02T11:00:00.000Z"
-      }
-    ],
-    "publish": false,
-    "publishAt": "2025-11-02T08:00:00.000Z"
-  },
-  {
-    "slug": "boorhamers-voor-zwaar-werk",
-    "name": "Boorhamers voor Zwaar Werk",
-    "categoryNameCanonical": "Boorhamers voor Zwaar Werk",
-    "description": "Gespecialiseerde machines ontworpen voor het moeiteloos boren in harde materialen zoals beton en gewapend beton, vaak met beitelmogelijkheid.",
-    "subcategories": [
-      {
-        "slug": "boorhamers-voor-beton",
-        "name": "Boorhamers voor Beton",
-        "categoryNameCanonical": "Boorhamers voor Beton",
-        "description": "Krachtige boorhamers met pneumatisch mechanisme, specifiek voor het boren van grote gaten in beton.",
+        "slug": "canapes-convertibles-clic-clac-et-bz",
+        "name": "Canapés Convertibles Clic-Clac et BZ",
+        "categoryNameCanonical": "Canapés Convertibles Clic-Clac et BZ",
+        "description": "Des canapés-lits au mécanisme simple et rapide, idéaux pour un usage fréquent dans les studios et chambres d'amis.",
         "publish": false,
         "publishAt": "2025-11-03T08:00:00.000Z"
       },
       {
-        "slug": "combihamers-boren-en-beitelen",
-        "name": "Combihamers (Boren en Beitelen)",
-        "categoryNameCanonical": "Combihamers (Boren en Beitelen)",
-        "description": "Veelzijdige machines die kunnen boren, hamerboren en beitelen voor sloop- en renovatiewerk.",
+        "slug": "canapes-convertibles-avec-rangement",
+        "name": "Canapés Convertibles avec Rangement",
+        "categoryNameCanonical": "Canapés Convertibles avec Rangement",
+        "description": "Optimisez votre espace avec nos canapés-lits intégrant un coffre de rangement pratique pour couettes, oreillers et linge de lit.",
         "publish": false,
-        "publishAt": "2025-11-03T09:00:00.000Z"
+        "publishAt": "2025-11-03T08:00:00.000Z"
       },
       {
-        "slug": "accu-boorhamers",
-        "name": "Accu Boorhamers",
-        "categoryNameCanonical": "Accu Boorhamers",
-        "description": "Draadloze boorhamers die de kracht van een gesnoerd model combineren met de vrijheid van een accu.",
+        "slug": "canapes-pour-chambre-ado-et-studio",
+        "name": "Canapés pour Chambre d'Ado et Studio",
+        "categoryNameCanonical": "Canapés pour Chambre d'Ado et Studio",
+        "description": "Sélection de canapés compacts, souvent convertibles, conçus pour s'adapter aux petites surfaces comme les chambres d'adolescent ou les studios.",
         "publish": false,
-        "publishAt": "2025-11-03T10:00:00.000Z"
+        "publishAt": "2025-11-03T08:00:00.000Z"
+      },
+      {
+        "slug": "canapes-avec-accoudoirs-rabattables",
+        "name": "Canapés avec Accoudoirs Rabattables",
+        "categoryNameCanonical": "Canapés avec Accoudoirs Rabattables",
+        "description": "Canapés modulables dont les accoudoirs peuvent être ajustés ou rabattus pour plus de confort ou pour un gain de place.",
+        "publish": false,
+        "publishAt": "2025-11-03T08:00:00.000Z"
       }
     ],
     "publish": false,
-    "publishAt": "2025-11-02T12:00:00.000Z"
+    "publishAt": "2025-11-03T08:00:00.000Z"
   },
   {
-    "slug": "boormachine-accessoires",
-    "name": "Boormachine Accessoires",
-    "categoryNameCanonical": "Boormachine Accessoires",
-    "description": "Essentiële toebehoren om de functionaliteit van uw boormachine uit te breiden, van boren en bitjes tot speciale opzetstukken.",
+    "slug": "canapes-par-matiere-et-style",
+    "name": "Canapés par Matière et Style",
+    "categoryNameCanonical": "Canapés par Matière et Style",
+    "description": "Choisissez votre canapé fixe en fonction de sa matière principale, un critère de recherche essentiel pour le confort et l'esthétique de votre salon. Du velours doux au tissu résistant, trouvez le revêtement qui vous convient.",
     "subcategories": [
       {
-        "slug": "boren-en-bitsets",
-        "name": "Boren- en Bitsets",
-        "categoryNameCanonical": "Boren- en Bitsets",
-        "description": "Uitgebreide sets met diverse maten boren en schroefbitjes voor hout, metaal, steen en universeel gebruik.",
-        "publish": false,
-        "publishAt": "2025-11-03T12:00:00.000Z"
-      },
-      {
-        "slug": "boorborstels-en-polijstpads",
-        "name": "Boorborstels en Polijstpads",
-        "categoryNameCanonical": "Boorborstels en Polijstpads",
-        "description": "Opzetstukken voor het reinigen van hardnekkig vuil, ontroesten van metaal of het polijsten van oppervlakken.",
+        "slug": "canapes-en-velours",
+        "name": "Canapés en Velours",
+        "categoryNameCanonical": "Canapés en Velours",
+        "description": "Découvrez notre gamme de canapés en velours, une matière douce et tendance très recherchée pour son aspect chaleureux et élégant.",
         "publish": false,
         "publishAt": "2025-11-04T08:00:00.000Z"
       },
       {
-        "slug": "speciale-adapters-en-hulpstukken",
-        "name": "Speciale Adapters en Hulpstukken",
-        "categoryNameCanonical": "Speciale Adapters en Hulpstukken",
-        "description": "Adapters, bithouders, haakse opzetstukken en stofafzuiging om de veelzijdigheid van uw machine te vergroten.",
+        "slug": "canapes-en-tissu",
+        "name": "Canapés en Tissu",
+        "categoryNameCanonical": "Canapés en Tissu",
+        "description": "Une large sélection de canapés en tissu (coton, lin, polyester), offrant durabilité, facilité d'entretien et un grand choix de couleurs.",
         "publish": false,
-        "publishAt": "2025-11-04T09:00:00.000Z"
+        "publishAt": "2025-11-04T08:00:00.000Z"
       },
       {
-        "slug": "boorstatieven-en-geleiders",
-        "name": "Boorstatieven en Geleiders",
-        "categoryNameCanonical": "Boorstatieven en Geleiders",
-        "description": "Hulpmiddelen voor het garanderen van perfect rechte en precieze boorgaten, ideaal voor werkplaatsgebruik.",
+        "slug": "canapes-en-cuir-et-similicuir",
+        "name": "Canapés en Cuir et Similicuir",
+        "categoryNameCanonical": "Canapés en Cuir et Similicuir",
+        "description": "Trouvez des canapés en cuir véritable ou en similicuir (PU), des matières faciles à nettoyer et prisées pour un style moderne ou classique.",
         "publish": false,
-        "publishAt": "2025-11-04T10:00:00.000Z"
+        "publishAt": "2025-11-04T08:00:00.000Z"
+      },
+      {
+        "slug": "canapes-avec-accoudoirs-larges",
+        "name": "Canapés avec Accoudoirs Larges",
+        "categoryNameCanonical": "Canapés avec Accoudoirs Larges",
+        "description": "Canapés conçus pour le confort avec des accoudoirs larges et plats, parfaits pour poser un livre, une télécommande ou se détendre.",
+        "publish": false,
+        "publishAt": "2025-11-04T08:00:00.000Z"
       }
     ],
     "publish": false,
-    "publishAt": "2025-11-03T11:00:00.000Z"
+    "publishAt": "2025-11-04T08:00:00.000Z"
   }
 ]

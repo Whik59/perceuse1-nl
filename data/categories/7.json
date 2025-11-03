@@ -1,164 +1,38 @@
 {
   "categoryId": 7,
-  "categoryNameCanonical": "Boormachines met Hoog Vermogen (800W+)",
-  "slug": "gesnoerde-boormachines/boormachines-hoog-vermogen",
+  "categoryNameCanonical": "Canapés en Velours",
+  "slug": "canapes-par-matiere-et-style/canapes-en-velours",
   "parentCategoryId": 6,
   "level": 1,
-  "description": "Krachtige boormachines (800W+) voor zware klussen. Professionele kwaliteit.",
-  "content": "<div><h2>Ontdek Onze Krachtige Boormachines (800W+)</h2><p>Voor de meest veeleisende boorklussen is een standaard boormachine vaak niet voldoende. Bij ons vindt u een uitgebreid assortiment boormachines met hoog vermogen (800W+), speciaal ontworpen om moeiteloos door de hardste materialen te boren en de zwaarste taken aan te kunnen. Of u nu een professional bent die dagelijks met beton werkt, of een serieuze doe-het-zelver die geen uitdaging uit de weg gaat, onze krachtige boormachines bieden de prestaties en betrouwbaarheid die u nodig heeft.</p><h2>De Voordelen van een 800W+ Boormachine</h2><p>Een boormachine met een vermogen van 800 watt of meer staat garant voor pure kracht en efficiëntie. Deze machines zijn uitermate geschikt voor langdurig en intensief gebruik. Ze leveren een hoog koppel, wat essentieel is voor het boren van grote gaten en het mengen van zware materialen. Bovendien zijn veel van deze modellen uitgerust met functies zoals een klopmechanisme, variabele snelheidsregeling en robuuste tandwielkasten, wat zorgt voor optimale controle en duurzaamheid. Denk aan het boren in gewapend beton, het plaatsen van ankers in massief metselwerk, of het doorvoeren van installaties.</p><h2>Waarop Letten bij de Aankoop van een Hoog Vermogen Boormachine?</h2><p>Bij het kiezen van de juiste 800W+ boormachine zijn er diverse factoren belangrijk. Let naast het wattage ook op de maximale boordiameter in verschillende materialen, het type boorhouder (bijvoorbeeld SDS-plus voor hamerboren), het gewicht en de ergonomie voor comfortabel werken. Overweeg ook extra functies zoals een slipkoppeling voor veiligheid of een diepteaanslag voor precisie. Wij helpen u graag de ideale krachtige boormachine te vinden die perfect aansluit bij uw specifieke klussen en eisen.</p></div>",
+  "description": "Sublimez votre intérieur avec nos canapés en velours. Douceur, style et élégance garantis.",
+  "content": "<div><h2>Découvrez nos Canapés en Velours : L'Élégance Suprême pour Votre Salon</h2><p>Le canapé en velours est bien plus qu'un simple meuble ; c'est une véritable déclaration de style et un havre de confort inégalé. Offrant une douceur incomparable au toucher et un éclat visuel unique, nos canapés en velours transforment chaque salon en un espace chic, chaleureux et accueillant. Que vous recherchiez un canapé droit pour une ambiance épurée, un modèle d'angle pour optimiser votre espace, ou un sofa design aux lignes audacieuses, notre collection propose des pièces d'exception, conçues pour durer et embellir votre intérieur.</p><p>Le velours, matière noble par excellence, s'adapte avec maestria à tous les intérieurs, du plus classique au plus contemporain, apportant toujours une touche de luxe discret et de sophistication. Faciles à entretenir grâce à des traitements spécifiques et remarquablement résistants, nos canapés en velours sont le choix idéal pour celles et ceux qui ne veulent pas choisir entre l'esthétisme raffiné et la fonctionnalité au quotidien. Explorez notre gamme exhaustive et trouvez le canapé en velours qui fera battre le cœur de votre intérieur, créant une atmosphère enveloppante et résolument élégante.</p></div>",
   "seo": {
-    "title": "Boormachines Hoog Vermogen (800W+) | Krachtig Boren",
-    "description": "Krachtige boormachines (800W+) voor zware klussen. Professionele kwaliteit.",
+    "title": "Canapés en Velours : Luxe & Confort pour Votre Salon",
+    "description": "Sublimez votre intérieur avec nos canapés en velours. Douceur, style et élégance garantis.",
     "keywords": [
-      "boormachines hoog vermogen",
-      "krachtige boormachine",
-      "boormachine 800w+",
-      "professionele boormachine",
-      "klopboormachine zwaar"
+      "canapé velours",
+      "sofa velours",
+      "salon velours",
+      "canapé design",
+      "confort velours",
+      "ameublement luxe"
     ],
-    "enhancedAt": "2025-10-26T19:53:52.515231"
+    "enhancedAt": "2025-11-03T23:36:43.891100"
   },
   "faq": [
     {
-      "question": "Waarom kiezen voor een boormachine met hoog vermogen?",
-      "answer": "Voor zware boorklussen in harde materialen zoals beton, steen of metaal, en voor langdurig en intensief gebruik is een hoog vermogen essentieel."
+      "question": "Comment entretenir un canapé en velours ?",
+      "answer": "Pour l'entretien quotidien, brossez délicatement avec une brosse douce. En cas de tache, agissez rapidement avec un chiffon humide et un nettoyant doux spécifique au velours, en évitant de frotter intensément."
     },
     {
-      "question": "Welke klussen zijn geschikt voor een 800W+ boormachine?",
-      "answer": "Deze machines zijn ideaal voor boren in gewapend beton, metselwerk, het mengen van mortel of het aandrijven van grote schroeven en gatenzagen."
+      "question": "Les canapés en velours sont-ils durables ?",
+      "answer": "Oui, le velours de qualité est très résistant à l'usure s'il est bien entretenu. Sa robustesse et son aspect luxueux perdurent avec les bons soins, faisant de votre canapé un investissement durable."
     },
     {
-      "question": "Zijn er speciale accessoires nodig voor krachtige boormachines?",
-      "answer": "Ja, gebruik altijd geschikte en duurzame boren die bestand zijn tegen het hoge vermogen en de materialen waarin u boort, zoals SDS-plus boren voor hamerboren."
+      "question": "Quels styles de canapés en velours proposez-vous ?",
+      "answer": "Nous offrons une large gamme de styles : modernes, Chesterfield, scandinaves, vintage ou contemporains. Découvrez le modèle parfait pour votre intérieur parmi nos collections variées de canapés en velours."
     }
   ],
-  "productCount": 21,
-  "enhancedAt": "2025-10-26T19:53:52.515241",
-  "comparisonTable": {
-    "title": "Vergelijking van de 5 beschikbare Boormachines met Hoog Vermogen",
-    "columns": [
-      "Rang",
-      "Prijs",
-      "Beoordeling",
-      "Merk",
-      "Vermogen (W)",
-      "Type Boormachine",
-      "Boorhouder",
-      "Aandrijving",
-      "Belangrijke Kenmerken"
-    ],
-    "products": [
-      {
-        "rank": 1,
-        "rang": "1",
-        "rangWithImage": "1 [IMAGE: https://m.media-amazon.com/images/I/71kjA3MwABL._AC_SL1500_.jpg]",
-        "name": "RYOBI Bedrade Boormachine 1200W 2 Snelheden",
-        "prijs": "127.0€",
-        "beoordeling": "4.5/5",
-        "merk": "RYOBI",
-        "vermogen_w": "1200W",
-        "type_boormachine": "Klopboormachine",
-        "boorhouder": "13 mm zelfspannend",
-        "aandrijving": "Bedraad",
-        "belangrijke_kenmerken": "2 snelheden, Diepteaanslag, LED-verlichting, Extra handgreep met booropslag",
-        "productUrl": "/product/1200w-ryobi-bedrade-boormachine-snelheden",
-        "image": "https://m.media-amazon.com/images/I/71kjA3MwABL._AC_SL1500_.jpg",
-        "amazonUrl": "https://amazon.nl/dp/B00I8H0A6G/?tag=clickclickh0a-21"
-      },
-      {
-        "rank": 2,
-        "rang": "2",
-        "rangWithImage": "2 [IMAGE: https://m.media-amazon.com/images/I/51xQElO5QjL._AC_SL1000_.jpg]",
-        "name": "Makita HR2600/2 boormachine 800W",
-        "prijs": "177.0€",
-        "beoordeling": "4.6/5",
-        "merk": "Makita",
-        "vermogen_w": "800W",
-        "type_boormachine": "Boorhamer",
-        "boorhouder": "SDS-Plus",
-        "aandrijving": "Bedraad",
-        "belangrijke_kenmerken": "3.0 Joule slagkracht, Instelbaar toerental, Softgrip, Stofafzuiging, Boren/Slagboren/Beitelen",
-        "productUrl": "/product/800w-makita-hr2600-2-boormachine",
-        "image": "https://m.media-amazon.com/images/I/51xQElO5QjL._AC_SL1000_.jpg",
-        "amazonUrl": "https://amazon.nl/dp/B00BHVTMG4/?tag=clickclickh0a-21"
-      },
-      {
-        "rank": 3,
-        "rang": "3",
-        "rangWithImage": "3 [IMAGE: https://m.media-amazon.com/images/I/61uI8oItZ0L._AC_SL1419_.jpg]",
-        "name": "Bosch GBM 13-2 RE Boormachine 750W Snelspanboorhouder",
-        "prijs": "210.0€",
-        "beoordeling": "5.0/5",
-        "merk": "Bosch Professional",
-        "vermogen_w": "750W",
-        "type_boormachine": "Boormachine",
-        "boorhouder": "13 mm snelspanboorhouder",
-        "aandrijving": "Bedraad",
-        "belangrijke_kenmerken": "Robuuste bouw, Variabel toerental, Geschikt voor professioneel gebruik",
-        "productUrl": "/product/bosch-750w-gbm-13-2-boormachine-snelspanboorhouder",
-        "image": "https://m.media-amazon.com/images/I/61uI8oItZ0L._AC_SL1419_.jpg",
-        "amazonUrl": "https://amazon.nl/dp/B013WALD1O/?tag=clickclickh0a-21"
-      },
-      {
-        "rank": 4,
-        "rang": "4",
-        "rangWithImage": "4 [IMAGE: https://m.media-amazon.com/images/I/61brXtN6w8L._AC_SL1500_.jpg]",
-        "name": "DEWALT Accu-haakse boormachine 18V Smalle Plaatsen",
-        "prijs": "168.0€",
-        "beoordeling": "4.4/5",
-        "merk": "DEWALT",
-        "vermogen_w": "360W (geschat op basis van 18V)",
-        "type_boormachine": "Accu-haakse boormachine",
-        "boorhouder": "10 mm snelspanboorhouder",
-        "aandrijving": "Accu",
-        "belangrijke_kenmerken": "Haaks ontwerp (smalle plaatsen), 2 snelheden, Inclusief accessoires en TSTAK Box II (excl. accu/lader)",
-        "productUrl": "/product/dewalt-accu-haakse-boormachine-18v-smalle-plaatsen",
-        "image": "https://m.media-amazon.com/images/I/61brXtN6w8L._AC_SL1500_.jpg",
-        "amazonUrl": "https://amazon.nl/dp/B00PQTGGHG/?tag=clickclickh0a-21"
-      },
-      {
-        "rank": 5,
-        "rang": "5",
-        "rangWithImage": "5 [IMAGE: https://m.media-amazon.com/images/I/61M3rIQQu-L._AC_SL1000_.jpg]",
-        "name": "Bosch Boorhamer PBH 2100 SRE SDS Groen",
-        "prijs": "102.0€",
-        "beoordeling": "4.6/5",
-        "merk": "Bosch",
-        "vermogen_w": "550W",
-        "type_boormachine": "Boorhamer",
-        "boorhouder": "SDS-adapterboorhouder",
-        "aandrijving": "Bedraad",
-        "belangrijke_kenmerken": "Slagstopfunctie, Inclusief koffer, Ergonomisch ontwerp, Geschikt voor steen/beton/hout/metaal",
-        "productUrl": "/product/bosch-boorhamer-pbh-2100-sre-sds",
-        "image": "https://m.media-amazon.com/images/I/61M3rIQQu-L._AC_SL1000_.jpg",
-        "amazonUrl": "https://amazon.nl/dp/B0064JKTTI/?tag=clickclickh0a-21"
-      }
-    ]
-  },
-  "buyingGuide": {
-    "title": "Koopgids: De Beste Boormachines met Hoog Vermogen (800W+) Kiezen",
-    "sections": [
-      {
-        "heading": "1. Vermogen en Type Boormachine",
-        "content": "Hoog vermogen (800W+) duidt vaak op een boorhamer, ideaal voor beton en steen. Let op de SDS-opname voor snelle bitwissels en optimale krachtoverbrenging, zoals bij de Bosch PBH 2100 SRE. Voor hout en metaal volstaat een krachtige klopboormachine. Denk aan de klus die u wilt uitvoeren."
-      },
-      {
-        "heading": "2. Essentiële Specificaties",
-        "content": "Beoordeel de slagkracht (Joule) voor effectief boren in harde materialen – hoger is beter. Een variabel toerental is essentieel voor precisie en aanpassing aan verschillende materialen. Controleer ook het maximale boordiameter per materiaaltype om zeker te zijn dat het voldoet aan uw eisen."
-      },
-      {
-        "heading": "3. Comfort en Ergonomie",
-        "content": "Bij krachtige machines zijn gewicht en balans belangrijk voor langdurig gebruik. Kies een model met een goede grip en vibratiedemping voor minder vermoeidheid. Een extra zijhandgreep biedt meer controle, wat cruciaal is bij zware boorwerkzaamheden en verhoogt de veiligheid."
-      },
-      {
-        "heading": "4. Extra Functionaliteiten en Veiligheid",
-        "content": "Overweeg een diepteaanslag voor consistent boren en een slipkoppeling ter voorkoming van letsel bij vastlopende boren. Let ook op functies zoals een beitelstand, die de veelzijdigheid van uw boormachine vergroot voor lichte sloopwerkzaamheden. Variabele snelheidsregeling is ook nuttig."
-      },
-      {
-        "heading": "5. Accessoires en Prijs-Kwaliteit",
-        "content": "Controleer welke boren en opbergkoffer zijn inbegrepen bij de aankoop. Vergelijk prijzen, maar focus ook op duurzaamheid en merkbetrouwbaarheid. Een investering in een kwaliteitsmerk zoals Bosch (bijv. 102.0€) loont vaak op de lange termijn door betere prestaties en levensduur."
-      }
-    ]
-  },
-  "lastUpdated": "2025-11-03T19:34:00.894246"
+  "productCount": 0,
+  "enhancedAt": "2025-11-03T23:36:43.891117"
 }

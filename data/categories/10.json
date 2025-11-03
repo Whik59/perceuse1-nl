@@ -1,169 +1,37 @@
 {
   "categoryId": 10,
-  "categoryNameCanonical": "Boorhamers voor Zwaar Werk",
-  "slug": "boorhamers-voor-zwaar-werk",
-  "parentCategoryId": null,
-  "level": 0,
-  "description": "Robuuste boorhamers voor sloopwerk, beton & metselwerk. Krachtige machines voor de professional.",
-  "content": "<div><h2>Boorhamers voor Zwaar Werk: Onmisbare Kracht voor Elke Professional</h2><p>Voor de meest veeleisende klussen op de bouwplaats of tijdens renovaties heeft u gereedschap nodig dat nooit opgeeft. Onze collectie boorhamers voor zwaar werk is speciaal samengesteld om te voldoen aan de hoge eisen van professionals. Of u nu door metersdik beton moet boren, sleuven moet hakken in metselwerk of sloopwerkzaamheden uitvoert, deze machines leveren de ongeëvenaarde kracht en duurzaamheid die u nodig heeft.</p><p>Elke boorhamer in ons assortiment is uitgerust met robuuste motoren, superieure slagmechanismen en geavanceerde trillingsdemping voor optimaam comfort en maximale productiviteit. Kies uit modellen met SDS-plus of SDS-max aansluitingen, afhankelijk van de benodigde boordiameter en slagenergie. Van compacte krachtpatsers tot zware sloophamers, wij bieden de juiste oplossing voor uw specifieke toepassing.</p><p>Investeer in topkwaliteit en ervaar het verschil dat professioneel gereedschap maakt. Onze boorhamers zijn gebouwd om lang mee te gaan onder de zwaarste omstandigheden, zodat u zich kunt concentreren op het leveren van topresultaten. Bekijk ons uitgebreide aanbod en vind de boorhamer voor zwaar werk die perfect aansluit bij uw projecten. Wij garanderen machines die presteren, keer op keer.</p></div>",
+  "categoryNameCanonical": "Canapés avec Accoudoirs Larges",
+  "slug": "canapes-par-matiere-et-style/canapes-avec-accoudoirs-larges",
+  "parentCategoryId": 6,
+  "level": 1,
+  "description": "Canapés accoudoirs larges: confort, design. Idéal pour détente et style. Achetez en ligne!",
+  "content": "<div><h2>Le Confort Ultime et le Style Indémodable : Nos Canapés avec Accoudoirs Larges</h2><p>Découvrez notre sélection exclusive de <strong>canapés avec accoudoirs larges</strong>, conçus pour allier esthétique raffinée et confort inégalé. Ces pièces maîtresses de votre salon offrent bien plus qu'une simple assise : les <strong>accoudoirs extra larges</strong> sont parfaits pour poser une tasse de café, un livre ou une télécommande, transformant votre canapé en un véritable espace de vie multifonctionnel.</p><p>Qu'il s'agisse d'un <strong>canapé moderne</strong> aux lignes épurées, d'un modèle plus classique en tissu doux, ou d'un <strong>grand canapé relaxation</strong> avec des accoudoirs généreux, chaque pièce est pensée pour maximiser votre bien-être. Le design de nos <strong>canapés confort design</strong> avec accoudoirs larges apporte une touche d'élégance et de sophistication, rendant votre intérieur plus accueillant et stylé. Parcourez notre gamme et trouvez le <strong>canapé salon moderne</strong> qui complétera parfaitement votre décoration, garantissant des moments de détente absolus pour toute la famille.</p></div>",
   "seo": {
-    "title": "Boorhamers Zwaar Werk: Kracht & Duurzaamheid voor Professionals",
-    "description": "Robuuste boorhamers voor sloopwerk, beton & metselwerk. Krachtige machines voor de professional.",
+    "title": "Canapés Accoudoirs Larges: Confort Optimal & Design Élégant",
+    "description": "Canapés accoudoirs larges: confort, design. Idéal pour détente et style. Achetez en ligne!",
     "keywords": [
-      "boorhamers zwaar werk",
-      "professionele boorhamer",
-      "betonboorhamer",
-      "slaghamer",
-      "drilboor",
-      "sloophamer",
-      "krachtige boormachine",
-      "boorhamer beton",
-      "zware boorklus"
+      "canapé accoudoirs larges",
+      "canapé confort design",
+      "canapé salon moderne",
+      "accoudoir extra large",
+      "canapé relaxation"
     ],
-    "enhancedAt": "2025-10-26T19:53:39.482154"
+    "enhancedAt": "2025-11-03T23:36:45.150089"
   },
   "faq": [
     {
-      "question": "Wat is het verschil tussen een boorhamer en een klopboormachine?",
-      "answer": "Een boorhamer gebruikt een elektropneumatisch hamerwerk om krachtige slagen te leveren, ideaal voor harde materialen zoals beton en steen. Een klopboormachine gebruikt een mechanische koppeling voor snellere, minder krachtige slagen, meer geschikt voor baksteen of lichter metselwerk."
+      "question": "Quels sont les avantages d'un canapé avec accoudoirs larges ?",
+      "answer": "Un confort optimal pour se détendre, un support pratique pour objets et une esthétique moderne et accueillante pour votre salon."
     },
     {
-      "question": "Waarom kiezen voor een boorhamer met SDS-max aansluiting?",
-      "answer": "Boorhamers met een SDS-max aansluiting zijn ontworpen voor de zwaarste boor- en breekwerkzaamheden. Ze kunnen grotere diameters boren en zwaardere beitels gebruiken, en leveren een hogere slagenergie dan SDS-plus modellen, wat ze ideaal maakt voor professioneel sloopwerk en het boren van grote gaten in beton."
+      "question": "Peut-on trouver des canapés avec accoudoirs larges dans différents styles ?",
+      "answer": "Absolument ! Notre collection propose des modèles contemporains, scandinaves, classiques et industriels, pour tous les goûts et intérieurs."
     },
     {
-      "question": "Welke factoren zijn belangrijk bij de keuze van een boorhamer voor zwaar werk?",
-      "answer": "Belangrijke factoren zijn de slagenergie (uitgedrukt in Joules), het vermogen (Watt), de boorcapaciteit in beton, de type boorkopaansluiting (SDS-plus of SDS-max), de aanwezigheid van een beitelstand en trillingsdemping voor comfort en veiligheid tijdens langdurig gebruik."
+      "question": "Comment les accoudoirs larges contribuent-ils à la fonctionnalité ?",
+      "answer": "Ils offrent une surface stable pour poser télécommandes, livres, tasses ou même servir de petit repose-tête improvisé, optimisant votre espace de vie."
     }
   ],
-  "productCount": 32,
-  "enhancedAt": "2025-10-26T19:53:39.482166",
-  "comparisonTable": {
-    "title": "Vergelijking van de 5 beste Boorhamers voor Zwaar Werk",
-    "columns": [
-      "Rang",
-      "Naam",
-      "Prijs",
-      "Beoordeling",
-      "Vermogen",
-      "Gereedschapopname",
-      "Slagkracht",
-      "Slagfrequentie",
-      "Max. boorcapaciteit beton",
-      "Functies"
-    ],
-    "products": [
-      {
-        "rank": 1,
-        "rang": "1",
-        "rangWithImage": "1 [IMAGE: https://m.media-amazon.com/images/I/81O-owG-REL._AC_SL1500_.jpg]",
-        "name": "Makita HR2631FT13 Combihamer SDS-Plus 26mm",
-        "prijs": "178.0€",
-        "bewertung": "4.7/5",
-        "vermoegen": "800 W",
-        "gereedschapopname": "SDS-Plus",
-        "slagkracht": "2.4 J",
-        "slagfrequentie": "4600 slagen/min",
-        "max_boorcapaciteit_beton": "26 mm",
-        "functies": "Hamerboren, Boren, Beitelen",
-        "productUrl": "/product/26mm-makita-hr2631ft13-combihamer-sds-plus",
-        "image": "https://m.media-amazon.com/images/I/81O-owG-REL._AC_SL1500_.jpg",
-        "amazonUrl": "https://amazon.nl/dp/B019MZA43G/?tag=clickclickh0a-21"
-      },
-      {
-        "rank": 2,
-        "rang": "2",
-        "rangWithImage": "2 [IMAGE: https://m.media-amazon.com/images/I/51G3t6PpEgL._AC_SL1080_.jpg]",
-        "name": "Makita HR2470 SDS-Plus boorhamer Turquoiseblauw",
-        "prijs": "132.0€",
-        "bewertung": "4.7/5",
-        "vermoegen": "780 W",
-        "gereedschapopname": "SDS-Plus",
-        "slagkracht": "2.4 J",
-        "slagfrequentie": "4500 slagen/min",
-        "max_boorcapaciteit_beton": "24 mm",
-        "functies": "Hamerboren, Boren, Beitelen",
-        "productUrl": "/product/makita-hr2470-sds-plus-boorhamer-turquoiseblauw",
-        "image": "https://m.media-amazon.com/images/I/51G3t6PpEgL._AC_SL1080_.jpg",
-        "amazonUrl": "https://amazon.nl/dp/B001349SOQ/?tag=clickclickh0a-21"
-      },
-      {
-        "rank": 3,
-        "rang": "3",
-        "rangWithImage": "3 [IMAGE: https://m.media-amazon.com/images/I/71MraLEwXjL._AC_SL1500_.jpg]",
-        "name": "Einhell Boorhamer TH-RH 1600 1600W SDS-Plus",
-        "prijs": "89.0€",
-        "bewertung": "4.4/5",
-        "vermoegen": "1600 W",
-        "gereedschapopname": "SDS-Plus",
-        "slagkracht": "4 J",
-        "slagfrequentie": "3900 slagen/min",
-        "max_boorcapaciteit_beton": "32 mm",
-        "functies": "Hamerboren, Boren, Beitelen",
-        "productUrl": "/product/1600w-einhell-boorhamer-th-rh-1600-sds-plus",
-        "image": "https://m.media-amazon.com/images/I/71MraLEwXjL._AC_SL1500_.jpg",
-        "amazonUrl": "https://amazon.nl/dp/B00IYEEXUC/?tag=clickclickh0a-21"
-      },
-      {
-        "rank": 4,
-        "rang": "4",
-        "rangWithImage": "4 [IMAGE: https://m.media-amazon.com/images/I/517JIkcrSEL._AC_SL1200_.jpg]",
-        "name": "Ferm HDM1037 Boorhamer Pneumatisch 1500W Zwart Blauw",
-        "prijs": "80.0€",
-        "bewertung": "4.5/5",
-        "vermoegen": "1500 W",
-        "gereedschapopname": "SDS Plus",
-        "slagkracht": "3.5 J",
-        "slagfrequentie": "3800 slagen/min",
-        "max_boorcapaciteit_beton": "30 mm",
-        "functies": "Hamerboren, Boren, Beitelen",
-        "productUrl": "/product/hdm1037-ferm-boorhamer-pneumatisch-1500w-zwart",
-        "image": "https://m.media-amazon.com/images/I/517JIkcrSEL._AC_SL1200_.jpg",
-        "amazonUrl": "https://amazon.nl/dp/B01H3G94WI/?tag=clickclickh0a-21"
-      },
-      {
-        "rank": 5,
-        "rang": "5",
-        "rangWithImage": "5 [IMAGE: https://m.media-amazon.com/images/I/81Kr5H2tvJL._AC_SL1500_.jpg]",
-        "name": "Einhell TC-RH 900 Boorhamer 900W Kit",
-        "prijs": "84.0€",
-        "bewertung": "4.6/5",
-        "vermoegen": "900 W",
-        "gereedschapopname": "SDS-Plus",
-        "slagkracht": "3 J",
-        "slagfrequentie": "4100 slagen/min",
-        "max_boorcapaciteit_beton": "28 mm",
-        "functies": "Hamerboren, Boren, Beitelen",
-        "productUrl": "/product/900w-einhell-tc-rh-900-boorhamer-kit",
-        "image": "https://m.media-amazon.com/images/I/81Kr5H2tvJL._AC_SL1500_.jpg",
-        "amazonUrl": "https://amazon.nl/dp/B01CYM2NHY/?tag=clickclickh0a-21"
-      }
-    ]
-  },
-  "buyingGuide": {
-    "title": "Koopgids: Hoe de Beste Boorhamers voor Zwaar Werk te Kiezen?",
-    "sections": [
-      {
-        "heading": "1. Essentiële Boorkracht en Slagenergie",
-        "content": "Let op de slagenergie in Joules (J). Voor zwaar werk, zoals sloopwerk of boren in hard beton, is minimaal 2.5J cruciaal. Hogere Joules betekent meer impact. Controleer of de boorhamer geschikt is voor continu gebruik bij intensieve taken om efficiëntie te garanderen."
-      },
-      {
-        "heading": "2. Juiste SDS-Systeem en Bithouder",
-        "content": "Kies tussen SDS-Plus voor lichter tot middelzwaar werk of SDS-Max voor het zwaardere sloop- en boorwerk met grotere diameters. De compatibiliteit van het systeem met uw boren en beitels is essentieel voor een soepele workflow. Overweeg een snelwisselkop voor veelzijdigheid."
-      },
-      {
-        "heading": "3. Robuust Vermogen en Duurzame Motor",
-        "content": "Het Wattage (W) van de motor geeft een indicatie van het vermogen. Voor zwaar werk is een hoog wattage wenselijk voor constante prestaties en om vastlopen te voorkomen. Functies zoals overbelastingsbeveiliging en een soft start verlengen de levensduur en verhogen het gebruiksgemak."
-      },
-      {
-        "heading": "4. Comfort en Veiligheid: Ergonomie",
-        "content": "Bij langdurig zwaar werk is ergonomie cruciaal. Let op een goede grip, uitgebalanceerd gewicht en vooral trillingsdemping (AVT) om vermoeidheid en blessures te voorkomen. Een ergonomisch ontwerp verhoogt de controle over het gereedschap en de algehele veiligheid."
-      },
-      {
-        "heading": "5. Belangrijke Extra's en Accessoires",
-        "content": "Overweeg extra's zoals een diepteaanslag, LED-verlichting voor donkere werkplekken en variabele snelheidsregeling voor diverse materialen. Stofafzuiging is van groot belang voor een schone werkplek en uw gezondheid. Controleer welke boren of beitels eventueel worden meegeleverd."
-      }
-    ]
-  },
-  "lastUpdated": "2025-11-03T19:34:00.908352"
+  "productCount": 0,
+  "enhancedAt": "2025-11-03T23:36:45.150103"
 }

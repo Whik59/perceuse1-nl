@@ -1,184 +1,43 @@
 {
   "categoryId": 6,
-  "categoryNameCanonical": "Gesnoerde Boormachines",
-  "slug": "gesnoerde-boormachines",
+  "categoryNameCanonical": "Canapés par Matière et Style",
+  "slug": "canapes-par-matiere-et-style",
   "parentCategoryId": null,
   "level": 0,
-  "description": "Ontdek ons ruime assortiment gesnoerde boormachines. Constante kracht, duurzaamheid voor elke klus.",
-  "content": "<div><h2>Ontdek de Ongeëvenaarde Kracht van Gesnoerde Boormachines</h2><p>Bent u op zoek naar een betrouwbare partner voor al uw boorklussen? Dan is een <strong>gesnoerde boormachine</strong> de perfecte keuze. In tegenstelling tot accumachines bieden deze krachtpatsers een constante stroomtoevoer, wat resulteert in ononderbroken kracht en prestaties. Ideaal voor projecten die langere tijd in beslag nemen of waarvoor een hoog vermogen essentieel is.</p><h2>Waarom Kiezen voor een Gesnoerde Boormachine?</h2><p>De voordelen van een <strong>boormachine met snoer</strong> zijn legio. Ten eerste hoeft u zich nooit zorgen te maken over een lege accu. Steek de stekker in het stopcontact en u bent klaar voor urenlang ononderbroken werken. Dit maakt gesnoerde modellen bijzonder geschikt voor zware klussen zoals boren in beton, metaal of het mengen van materialen. Bovendien zijn ze vaak lichter dan accuboormachines met vergelijkbaar vermogen, omdat er geen zware accu in het apparaat zit.</p><h2>Verschillende Types Gesnoerde Boormachines voor Elke Klus</h2><p>Ons assortiment omvat diverse soorten <strong>elektrische boormachines</strong> om aan al uw behoeften te voldoen:</p><ul><li><strong>Klopboormachines met snoer:</strong> Perfect voor boren in steen en metselwerk dankzij de inschakelbare klopfunctie.</li><li><strong>Boorhamers met kabel:</strong> Deze zijn ontworpen voor de zwaarste boor- en hakwerkzaamheden in beton en hard gesteente.</li><li><strong>Gewone gesnoerde boormachines:</strong> Uitstekend voor precisiewerk in hout en metaal zonder klopfunctie.</li></ul><p>Of u nu een professional bent of een enthousiaste doe-het-zelver, de juiste <strong>gesnoerde boormachine kopen</strong> garandeert efficiëntie en duurzaamheid.</p><h2>De Perfecte Gesnoerde Boormachine voor Uw Project</h2><p>Bij het selecteren van de ideale <strong>krachtige boormachine</strong> is het belangrijk om rekening te houden met het beoogde gebruik. Let op het wattage voor het vermogen, de toeren voor de snelheid en functies zoals een variabele snelheidsregeling en links/rechts draaien. Een ergonomisch ontwerp zorgt bovendien voor comfort tijdens langdurig gebruik. Investeer in kwaliteit en geniet van jarenlang probleemloos boren.</p><h2>Koop Uw Gesnoerde Boormachine Vandaag Nog</h2><p>Bekijk ons uitgebreide aanbod aan <strong>gesnoerde boormachines</strong> en vind het model dat perfect aansluit bij uw wensen en eisen. Wij garanderen hoogwaardige producten van gerenommeerde merken die u helpen elke klus met precisie en kracht aan te pakken. Bestel eenvoudig online en profiteer van onze snelle levering.</p></div>",
+  "description": "Découvrez notre collection de canapés : velours, cuir, tissu. Styles moderne, scandinave, classique. Confort et design.",
+  "content": "<div><h2>Le choix parfait : Canapés par Matière et Style</h2><p>Le canapé est la pièce maîtresse de votre salon, celle qui donne le ton à votre décoration intérieure et invite à la détente. Choisir le bon canapé ne se limite pas à sa couleur ou sa taille ; la matière et le style jouent un rôle crucial dans le confort, l'esthétique et la durabilité. Explorez notre vaste collection de canapés, soigneusement sélectionnés pour répondre à toutes vos envies et exigences. Que vous recherchiez l'élégance intemporelle d'un <a href=\"/canapes/cuir\">canapé en cuir</a>, la douceur enveloppante d'un <a href=\"/canapes/velours\">canapé en velours</a>, ou la polyvalence d'un <a href=\"/canapes/tissu\">canapé en tissu</a>, notre gamme offre des options pour tous les goûts.</p><p>Découvrez des styles variés : du <a href=\"/canapes/scandinave\">canapé scandinave</a> aux lignes épurées et au design fonctionnel, au <a href=\"/canapes/moderne\">canapé moderne</a> qui s'intègre parfaitement aux intérieurs contemporains. Si vous préférez une ambiance plus cosy, nos <a href=\"/canapes/classique\">canapés classiques</a> revisités apportent une touche de sophistication. Chaque matière est choisie pour sa qualité, offrant un confort optimal et une résistance à l'usure. Plongez dans notre univers et trouvez le canapé qui reflète votre personnalité et transforme votre salon en un véritable havre de paix.</p></div>",
   "seo": {
-    "title": "Gesnoerde Boormachines Kopen | Krachtig & Betrouwbaar Boorgereedschap",
-    "description": "Ontdek ons ruime assortiment gesnoerde boormachines. Constante kracht, duurzaamheid voor elke klus.",
+    "title": "Canapés par Matière & Style : Trouvez Votre Confort Idéal",
+    "description": "Découvrez notre collection de canapés : velours, cuir, tissu. Styles moderne, scandinave, classique. Confort et design.",
     "keywords": [
-      "gesnoerde boormachine",
-      "elektrische boor",
-      "klopboormachine met snoer",
-      "boorhamer elektrisch",
-      "krachtige boormachine",
-      "boormachine kopen",
-      "gereedschap met snoer"
+      "canapé",
+      "canapé velours",
+      "canapé cuir",
+      "canapé tissu",
+      "canapé scandinave",
+      "canapé moderne",
+      "canapé classique",
+      "style canapé",
+      "matière canapé",
+      "salon design",
+      "choix canapé"
     ],
-    "enhancedAt": "2025-10-26T19:54:10.230757"
+    "enhancedAt": "2025-11-03T23:36:43.853746"
   },
   "faq": [
     {
-      "question": "Wat zijn de voordelen van een gesnoerde boormachine?",
-      "answer": "Een gesnoerde boormachine biedt constante en ononderbroken kracht, zonder zorgen over een lege accu. Dit maakt ze ideaal voor zware en langdurige klussen waarbij veel vermogen vereist is."
+      "question": "Comment choisir la matière de son canapé ?",
+      "answer": "Le choix de la matière de votre canapé dépend de vos priorités. Le velours offre douceur et chaleur, idéal pour une ambiance cosy. Le cuir, intemporel, est robuste et facile d'entretien, parfait pour un look sophistiqué. Le tissu, très polyvalent, propose une multitude de couleurs et de textures pour s'adapter à tous les intérieurs."
     },
     {
-      "question": "Voor welke klussen is een gesnoerde boormachine het meest geschikt?",
-      "answer": "Gesnoerde boormachines zijn uitermate geschikt voor intensief boorwerk in diverse materialen zoals hout, metaal, steen en beton. Ze zijn ideaal voor professionals en serieuze doe-het-zelvers die betrouwbare prestaties eisen."
+      "question": "Quels sont les styles de canapés les plus populaires actuellement ?",
+      "answer": "Actuellement, les styles scandinave et moderne sont très prisés, caractérisés par des lignes épurées et des couleurs neutres. Le style industriel, avec ses structures métalliques et ses revêtements bruts, gagne aussi en popularité. Le style classique revisité reste une valeur sûre pour ceux qui recherchent élégance et intemporalité."
     },
     {
-      "question": "Hoe kies ik de juiste gesnoerde boormachine voor mijn project?",
-      "answer": "Let bij de keuze op het vermogen (wattage), de aanwezigheid van een klopfunctie voor hardere materialen, de variabele snelheid en de ergonomie. Bepaal welk materiaal u voornamelijk gaat bewerken om de juiste specificaties te selecteren."
+      "question": "Comment entretenir mon canapé selon sa matière ?",
+      "answer": "Pour un canapé en velours, un brossage régulier avec une brosse douce suffit, et un nettoyage à sec pour les taches. Le cuir nécessite l'application d'un lait hydratant spécifique et un nettoyage doux avec un chiffon humide. Les canapés en tissu sont souvent déhoussables ou peuvent être nettoyés avec des produits spécifiques pour le tissu, testés au préalable sur une zone discrète."
     }
   ],
-  "productCount": 19,
-  "enhancedAt": "2025-10-26T19:54:10.230769",
-  "comparisonTable": {
-    "title": "Vergelijking van Boor- en Klopboormachines",
-    "columns": [
-      "Rang",
-      "Prijs",
-      "Beoordeling",
-      "Merk",
-      "Type Boormachine",
-      "Voeding",
-      "Vermogen/Spanning",
-      "Motor Type",
-      "Max. Boordiameter Hout",
-      "Max. Boordiameter Metaal",
-      "Max. Boordiameter Steen/Beton",
-      "Inbegrepen"
-    ],
-    "products": [
-      {
-        "rank": 1,
-        "rang": "1",
-        "rangWithImage": "1 [IMAGE: https://m.media-amazon.com/images/I/51lKEwcgmqL._AC_SL1000_.jpg]",
-        "name": "Black+Decker BCD001C1-QW boormachine 18V",
-        "prijs": "57.0€",
-        "beoordeling": "4.5/5",
-        "merk": "Black+Decker",
-        "type_boormachine": "Accuboormachine",
-        "voeding": "Accu",
-        "vermogen_spanning": "18V",
-        "motor_type": "Geborsteld",
-        "max_boordiameter_hout": "25mm",
-        "max_boordiameter_metaal": "10mm",
-        "max_boordiameter_steen_beton": "10mm (Metselwerk)",
-        "inbegrepen": "Accu, Lader, Koffer",
-        "productUrl": "/product/bcd001c1-qw-black-decker-boormachine-18v",
-        "image": "https://m.media-amazon.com/images/I/51lKEwcgmqL._AC_SL1000_.jpg",
-        "amazonUrl": "https://amazon.nl/dp/B07N8YLLG7/?tag=clickclickh0a-21"
-      },
-      {
-        "rank": 2,
-        "rang": "2",
-        "rangWithImage": "2 [IMAGE: https://m.media-amazon.com/images/I/71GnOj3oVCL._AC_SL1500_.jpg]",
-        "name": "Bosch UniversalImpact 800 Klopboormachine 800W Zwart/Groen",
-        "prijs": "77.0€",
-        "beoordeling": "4.6/5",
-        "merk": "Bosch",
-        "type_boormachine": "Klopboormachine",
-        "voeding": "Snoer",
-        "vermogen_spanning": "800W",
-        "motor_type": "Geborsteld",
-        "max_boordiameter_hout": "30mm",
-        "max_boordiameter_metaal": "12mm",
-        "max_boordiameter_steen_beton": "18mm (Beton)",
-        "inbegrepen": "Koffer",
-        "productUrl": "/product/bosch-800w-universalimpact-800-klopboormachine-zwart-groen",
-        "image": "https://m.media-amazon.com/images/I/71GnOj3oVCL._AC_SL1500_.jpg",
-        "amazonUrl": "https://amazon.nl/dp/B06XR5FVW3/?tag=clickclickh0a-21"
-      },
-      {
-        "rank": 3,
-        "rang": "3",
-        "rangWithImage": "3 [IMAGE: https://m.media-amazon.com/images/I/51grI6c3ioL._AC_SL1000_.jpg]",
-        "name": "WORX WX390.9 Boorhamer SDS-plus 20V",
-        "prijs": "76.0€",
-        "beoordeling": "4.4/5",
-        "merk": "WORX",
-        "type_boormachine": "Boorhamer",
-        "voeding": "Accu",
-        "vermogen_spanning": "20V",
-        "motor_type": "Geborsteld",
-        "max_boordiameter_hout": "25mm",
-        "max_boordiameter_metaal": "10mm",
-        "max_boordiameter_steen_beton": "14mm (Beton)",
-        "inbegrepen": "Geen (Zonder accu en lader)",
-        "productUrl": "/product/worx-wx390-9-boorhamer-sds-plus-20v",
-        "image": "https://m.media-amazon.com/images/I/51grI6c3ioL._AC_SL1000_.jpg",
-        "amazonUrl": "https://amazon.nl/dp/B071XLZ7YS/?tag=clickclickh0a-21"
-      },
-      {
-        "rank": 4,
-        "rang": "4",
-        "rangWithImage": "4 [IMAGE: https://m.media-amazon.com/images/I/71bmqgnZQdL._AC_SL1500_.jpg]",
-        "name": "DDF482Z Accuboormachine 18V, Zonder Accu/Oplader",
-        "prijs": "65.0€",
-        "beoordeling": "4.5/5",
-        "merk": "Makita",
-        "type_boormachine": "Accuboormachine",
-        "voeding": "Accu",
-        "vermogen_spanning": "18V",
-        "motor_type": "Geborsteld",
-        "max_boordiameter_hout": "38mm",
-        "max_boordiameter_metaal": "13mm",
-        "max_boordiameter_steen_beton": "13mm (Metselwerk)",
-        "inbegrepen": "Geen (Zonder accu en oplader)",
-        "productUrl": "/product/ddf482z-accuboormachine-18v-zonder-accu-oplader",
-        "image": "https://m.media-amazon.com/images/I/71bmqgnZQdL._AC_SL1500_.jpg",
-        "amazonUrl": "https://amazon.nl/dp/B01BPYMNHW/?tag=clickclickh0a-21"
-      },
-      {
-        "rank": 5,
-        "rang": "5",
-        "rangWithImage": "5 [IMAGE: https://m.media-amazon.com/images/I/71oeC-At5IL._AC_UL320_.jpg]",
-        "name": "DEWALT DCH273NT 18V XR Accu Kombihammer Borstel",
-        "prijs": "228.0€",
-        "beoordeling": "4.6/5",
-        "merk": "DEWALT",
-        "type_boormachine": "Boorhamer (Kombihamer)",
-        "voeding": "Accu",
-        "vermogen_spanning": "18V",
-        "motor_type": "Borstelloos",
-        "max_boordiameter_hout": "24mm",
-        "max_boordiameter_metaal": "13mm",
-        "max_boordiameter_steen_beton": "24mm (Beton)",
-        "inbegrepen": "Koffer (Zonder accu & lader)",
-        "productUrl": "/product/dewalt-dch273nt-18v-accu-kombihammer-borstel",
-        "image": "https://m.media-amazon.com/images/I/71oeC-At5IL._AC_UL320_.jpg",
-        "amazonUrl": "https://amazon.nl/dp/B00WB1PLDM/?tag=clickclickh0a-21"
-      }
-    ]
-  },
-  "buyingGuide": {
-    "title": "Koopgids: Zo Kies Je De Beste Gesnoerde Boormachines",
-    "sections": [
-      {
-        "heading": "1. Vermogen en Slagkracht Cruciaal",
-        "content": "Let op het wattage voor constante kracht, essentieel bij gesnoerde machines. Voor boorhamers is slagkracht (Joule) cruciaal voor efficiënt beton boren. Een hoger wattage en meer Joules betekenen zwaarder werk, ideaal voor intensief gebruik. Overweeg je taak: licht klussen of professioneel sloopwerk? Dit bepaalt de benodigde kracht van je boormachine."
-      },
-      {
-        "heading": "2. Juiste Type voor Elke Klus",
-        "content": "Kies tussen een boormachine, klopboormachine of boorhamer. Boormachines zijn voor hout/metaal. Klopboormachines zijn geschikt voor lichte metselwerk. Boorhamers (met SDS-plus of SDS-max) bieden superieure kracht voor hard beton en steen, vaak met een draaistop voor beitelwerk. Denk goed na over het materiaal dat je voornamelijk bewerkt."
-      },
-      {
-        "heading": "3. Boorkop en Accessoire Keuze",
-        "content": "Conventionele boorkoppen (snelspan of met sleutel) zijn voor boren met ronde schachten. Voor krachtige boorhamers is SDS-plus of SDS-max de standaard, wat snelle wissel en optimale krachtoverdracht biedt. Controleer of de boorkop compatibel is met de boren die je al hebt of nodig zult hebben. Een goede boorkop verhoogt de veelzijdigheid."
-      },
-      {
-        "heading": "4. Comfort en Veiligheid Eerst",
-        "content": "Let op gewicht en balans voor minder vermoeidheid. Een rubberen grip en trillingsdemping verbeteren het comfort. Essentiële veiligheidskenmerken zijn een veiligheidskoppeling (terugslagpreventie bij vastlopen) en variabele snelheid voor precisiewerk. Een zijhandgreep biedt extra controle, vooral bij krachtige modellen. Ergonomie is belangrijk bij langdurig gebruik."
-      },
-      {
-        "heading": "5. Meerwaarde en Budgetafweging",
-        "content": "Overweeg extra functies zoals een diepteaanslag voor consistente boordiepte, LED-verlichting en een draaistop voor beitelwerk. Bepaal je budget versus de verwachte levensduur en gebruiksfrequentie. Een kwaliteitsmerk, hoewel vaak duurder, biedt meestal betere duurzaamheid en garantie, wat op lange termijn voordeliger kan zijn."
-      }
-    ]
-  },
-  "lastUpdated": "2025-11-03T19:34:00.891866"
+  "productCount": 0,
+  "enhancedAt": "2025-11-03T23:36:43.853762"
 }

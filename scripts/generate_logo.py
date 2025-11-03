@@ -28,7 +28,7 @@ def setup_gemini():
     """Initialize the Gemini API with the API key."""
     try:
         # Use the API key from your existing configuration
-        API_KEY = "AIzaSyAz-2QpjTB17-iJNVGZm1DRVO6HUmxV6rg"
+        API_KEY = "AIzaSyDvIvu_NDKRL_4JBNiNW45Z4PoufPNShc0"
         
         if not API_KEY or API_KEY == "YOUR_GEMINI_API_KEY_HERE":
             print("❌ Error: GEMINI_API_KEY not found. Please check your configuration.")

@@ -243,7 +243,7 @@ Respond ONLY with JSON array.
             import google.generativeai as genai
             
             # Configure Gemini with your API key
-            API_KEY = "AIzaSyAz-2QpjTB17-iJNVGZm1DRVO6HUmxV6rg"
+            API_KEY = "AIzaSyDvIvu_NDKRL_4JBNiNW45Z4PoufPNShc0"
             
             if not API_KEY or API_KEY == "YOUR_GEMINI_API_KEY_HERE":
                 thread_safe_print(f"[ERROR] No API key configured! Stopping script.", self.print_lock)
@@ -2038,7 +2038,7 @@ Respond ONLY with description:"""
             import google.generativeai as genai
             
             # Configure Gemini with your API key
-            API_KEY = "AIzaSyAz-2QpjTB17-iJNVGZm1DRVO6HUmxV6rg"
+            API_KEY = "AIzaSyDvIvu_NDKRL_4JBNiNW45Z4PoufPNShc0"
             
             if not API_KEY or API_KEY == "YOUR_GEMINI_API_KEY_HERE":
                 safe_print(f"[ERROR] No API key configured! Using fallback.")

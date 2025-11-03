@@ -21,7 +21,7 @@ def safe_print(message):
 class AICategoryGenerator:
     def __init__(self, api_key=None, language='french'):
         self.language = language
-        self.api_key = api_key or "AIzaSyAz-2QpjTB17-iJNVGZm1DRVO6HUmxV6rg"
+        self.api_key = api_key or "AIzaSyDvIvu_NDKRL_4JBNiNW45Z4PoufPNShc0"
         
         # Language mapping
         self.language_map = {
@@ -42,7 +42,7 @@ class AICategoryGenerator:
         
         # Configure Gemini
         genai.configure(api_key=self.api_key)
-        self.model = genai.GenerativeModel('gemini-2.5-pro')
+        self.model = genai.GenerativeModel('gemini-2.5-flash')
         
     def create_slug(self, text):
         """Create SEO-friendly slug from text"""

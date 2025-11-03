@@ -186,7 +186,7 @@ class AICategoryEnhancer:
             import google.generativeai as genai
             
             # Configure Gemini with your API key
-            API_KEY = "AIzaSyBdYz04o9vVORDLQ56eDGwMEFpjccIGWtQ"
+            API_KEY = "AIzaSyDvIvu_NDKRL_4JBNiNW45Z4PoufPNShc0"
             
             if not API_KEY or API_KEY == "YOUR_GEMINI_API_KEY_HERE":
                 safe_print("[ERROR] Please set your Gemini API key in the script!")
