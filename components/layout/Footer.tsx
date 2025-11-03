@@ -52,7 +52,7 @@ const Footer: React.FC = () => {
           
           {/* Copyright */}
           <div className="text-center mt-4 text-xs text-gray-400">
-            © {new Date().getFullYear()} {getString('common.domainName')}. {getString('footer.legal.allRightsReserved')}
+            © {new Date().getFullYear()} {getString('domainName')}. {getString('footer.legal.allRightsReserved')}
           </div>
         </div>
       </div>

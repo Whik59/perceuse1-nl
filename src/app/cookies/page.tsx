@@ -4,7 +4,7 @@ import Layout from '../../../components/layout/Layout';
 import { getString } from '../../../lib/utils';
 
 export const metadata: Metadata = {
-  title: `${getString('legal.cookies.title')} | ${getString('common.siteName')}`,
+  title: `${getString('legal.cookies.title')} | ${getString('siteName')}`,
   description: getString('legal.cookies.description'),
   robots: 'index, follow',
 };

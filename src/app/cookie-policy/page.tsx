@@ -4,8 +4,8 @@ import Layout from '../../../components/layout/Layout';
 import Author from '../../../components/Author';
 import { getString } from '../../../lib/utils';
 export const metadata: Metadata = {
-  title: `${getString('legal.cookies.title')} | ${getString('common.siteName')}`,
-  description: getString('legal.cookies.description', { domainName: getString('common.domainName') }),
+  title: `${getString('legal.cookies.title')} | ${getString('siteName')}`,
+  description: getString('legal.cookies.description', { domainName: getString('domainName') }),
   robots: 'index, follow',
 };
 
@@ -59,7 +59,7 @@ const CookiePolicyPage: React.FC = () => {
           {/* Author Section */}
           <div className="mt-16 bg-slate-50 py-16 border-t border-slate-100 -mx-8 px-8">
             <Author 
-              productCategory={getString('common.defaultProductCategory')}
+              productCategory={getString('defaultProductCategory')}
             />
           </div>
         </div>

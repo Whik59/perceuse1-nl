@@ -306,7 +306,7 @@ const SearchContent: React.FC = () => {
           {/* Author Section */}
           <div className="mt-16">
             <Author 
-              productCategory={getString('common.defaultProductCategory')}
+              productCategory={getString('defaultProductCategory')}
             />
           </div>
         </div>

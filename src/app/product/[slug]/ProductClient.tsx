@@ -692,7 +692,7 @@ const ProductClient: React.FC<ProductClientProps> = ({ product, categories }) =>
       <div className="bg-slate-50 py-16 border-t border-slate-100">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
           <Author 
-            productCategory={currentCategory?.name || getString('common.defaultProductCategory')}
+            productCategory={currentCategory?.name || getString('defaultProductCategory')}
             publishedDate={product.createdAt}
             updatedDate={product.updatedAt}
           />

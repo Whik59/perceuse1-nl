@@ -16,21 +16,83 @@ class SmartProductLinker {
   private products: ProductData[] = [];
   private productCache: Map<string, ProductData> = new Map();
   private initialized = false;
+  private readonly CACHE_KEY = 'smartLinker_products';
+  private readonly CACHE_TTL = 24 * 60 * 60 * 1000; // 24 hours
 
   constructor() {
     // Don't load products in constructor for client-side
   }
 
   /**
-   * Initialize the linker by fetching products from API
+   * Get cached products from localStorage
+   */
+  private getCachedProducts(): ProductData[] | null {
+    if (typeof window === 'undefined') return null;
+    
+    try {
+      const cached = localStorage.getItem(this.CACHE_KEY);
+      if (!cached) return null;
+
+      const cacheItem = JSON.parse(cached);
+      const now = Date.now();
+
+      // Check if cache is expired
+      if (now - cacheItem.timestamp > this.CACHE_TTL) {
+        localStorage.removeItem(this.CACHE_KEY);
+        return null;
+      }
+
+      return cacheItem.data;
+    } catch (error) {
+      console.error('Error reading smart linker cache:', error);
+      localStorage.removeItem(this.CACHE_KEY);
+      return null;
+    }
+  }
+
+  /**
+   * Save products to localStorage cache
+   */
+  private setCachedProducts(products: ProductData[]): void {
+    if (typeof window === 'undefined') return;
+    
+    try {
+      const cacheItem = {
+        data: products,
+        timestamp: Date.now(),
+        ttl: this.CACHE_TTL,
+      };
+      localStorage.setItem(this.CACHE_KEY, JSON.stringify(cacheItem));
+    } catch (error) {
+      console.error('Error setting smart linker cache:', error);
+    }
+  }
+
+  /**
+   * Initialize the linker by fetching products from API or cache
    */
   private async initialize(): Promise<void> {
     if (this.initialized) return;
+    
+    // Try to get from cache first
+    const cachedProducts = this.getCachedProducts();
+    if (cachedProducts && cachedProducts.length > 0) {
+      this.products = cachedProducts;
+      this.products.forEach(product => {
+        this.productCache.set(product.productId, product);
+      });
+      this.initialized = true;
+      console.log(`Loaded ${this.products.length} products from cache for smart linking`);
+      return;
+    }
     
     try {
       const response = await fetch('/api/products/list');
       const data = await response.json();
       this.products = data.products || [];
+      
+      // Save to cache
+      this.setCachedProducts(this.products);
       
       // Create cache for faster lookups
       this.products.forEach(product => {
@@ -38,7 +100,7 @@ class SmartProductLinker {
       });
       
       this.initialized = true;
-      console.log(`Loaded ${this.products.length} products for smart linking`);
+      console.log(`Loaded ${this.products.length} products from API for smart linking`);
     } catch (error) {
       console.error('Error loading products for smart linking:', error);
       this.products = [];

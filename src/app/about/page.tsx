@@ -77,7 +77,7 @@ const AboutPage: React.FC = () => {
   return (
     <>
       <Head>
-        <title>{aboutData.hero.title} | {getString('common.siteName')}</title>
+        <title>{aboutData.hero.title} | {getString('siteName')}</title>
         <meta name="description" content={aboutData.hero.subtitle} />
         <meta name="keywords" content="boormachines, about us, expertise, quality, customer service" />
         
@@ -94,7 +94,7 @@ const AboutPage: React.FC = () => {
             __html: JSON.stringify({
               '@context': 'https://schema.org',
               '@type': 'Organization',
-              name: getString('common.siteName'),
+              name: getString('siteName'),
               description: aboutData.hero.subtitle,
               url: `${typeof window !== 'undefined' ? window.location.origin : ''}`,
               logo: `${typeof window !== 'undefined' ? window.location.origin : ''}/logo.png`,
@@ -353,7 +353,7 @@ const AboutPage: React.FC = () => {
         <section className="py-16 bg-gray-50">
           <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
             <Author 
-              productCategory={getString('common.defaultProductCategory')}
+              productCategory={getString('defaultProductCategory')}
             />
           </div>
         </section>

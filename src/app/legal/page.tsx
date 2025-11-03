@@ -4,8 +4,8 @@ import Layout from '../../../components/layout/Layout';
 import { getString } from '../../../lib/utils';
 
 export const metadata: Metadata = {
-  title: `${getString('legal.mentionsLegales.title')} | ${getString('common.siteName')}`,
-  description: getString('legal.mentionsLegales.description', { domainName: getString('common.domainName') }),
+  title: `${getString('legal.mentionsLegales.title')} | ${getString('siteName')}`,
+  description: getString('legal.mentionsLegales.description', { domainName: getString('domainName') }),
   robots: 'index, follow',
 };
 

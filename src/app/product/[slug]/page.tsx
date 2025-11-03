@@ -255,18 +255,96 @@ const ProductDetailPage: React.FC = () => {
           }
         }
         
-        // Load categories to get category name for breadcrumb
+        // Load categories to get category name for breadcrumb (with cache)
         try {
-          const categoriesResponse = await fetch('/api/categories');
-          if (categoriesResponse.ok) {
-            const categoriesData = await categoriesResponse.json();
-            setCategories(categoriesData);
-            
-            // Find the current product's category
-            if (productData.categoryIds && productData.categoryIds.length > 0) {
-              const categoryId = productData.categoryIds[0];
-              const category = categoriesData.find((cat: Category) => cat.categoryId === categoryId);
-              setCurrentCategory(category || null);
+          // Try cache first
+          const cacheKey = 'categories';
+          const cached = localStorage.getItem(cacheKey);
+          if (cached) {
+            try {
+              const cacheItem = JSON.parse(cached);
+              const now = Date.now();
+              if (now - cacheItem.timestamp < cacheItem.ttl) {
+                const cachedCategories = cacheItem.data;
+                setCategories(cachedCategories);
+                // Find the current product's category from cached data
+                if (productData.categoryIds && productData.categoryIds.length > 0) {
+                  const categoryId = productData.categoryIds[0];
+                  const category = cachedCategories.find((cat: Category) => cat.categoryId === categoryId);
+                  setCurrentCategory(category || null);
+                }
+              } else {
+                localStorage.removeItem(cacheKey);
+                // Fetch if cache expired
+                const categoriesResponse = await fetch('/api/categories');
+                if (categoriesResponse.ok) {
+                  const categoriesData = await categoriesResponse.json();
+                  setCategories(categoriesData);
+                  // Update cache
+                  try {
+                    localStorage.setItem(cacheKey, JSON.stringify({
+                      data: categoriesData,
+                      timestamp: Date.now(),
+                      ttl: 24 * 60 * 60 * 1000
+                    }));
+                  } catch (e) {
+                    // Cache storage failed
+                  }
+                  // Find the current product's category
+                  if (productData.categoryIds && productData.categoryIds.length > 0) {
+                    const categoryId = productData.categoryIds[0];
+                    const category = categoriesData.find((cat: Category) => cat.categoryId === categoryId);
+                    setCurrentCategory(category || null);
+                  }
+                }
+              }
+            } catch (e) {
+              // Invalid cache, fetch
+              const categoriesResponse = await fetch('/api/categories');
+              if (categoriesResponse.ok) {
+                const categoriesData = await categoriesResponse.json();
+                setCategories(categoriesData);
+                // Save to cache
+                try {
+                  localStorage.setItem(cacheKey, JSON.stringify({
+                    data: categoriesData,
+                    timestamp: Date.now(),
+                    ttl: 24 * 60 * 60 * 1000
+                  }));
+                } catch (e) {
+                  // Cache storage failed
+                }
+                // Find the current product's category
+                if (productData.categoryIds && productData.categoryIds.length > 0) {
+                  const categoryId = productData.categoryIds[0];
+                  const category = categoriesData.find((cat: Category) => cat.categoryId === categoryId);
+                  setCurrentCategory(category || null);
+                }
+              }
+            }
+          } else {
+            // No cache, fetch
+            const categoriesResponse = await fetch('/api/categories');
+            if (categoriesResponse.ok) {
+              const categoriesData = await categoriesResponse.json();
+              setCategories(categoriesData);
+              // Save to cache
+              try {
+                localStorage.setItem(cacheKey, JSON.stringify({
+                  data: categoriesData,
+                  timestamp: Date.now(),
+                  ttl: 24 * 60 * 60 * 1000
+                }));
+              } catch (e) {
+                // Cache storage failed
+              }
+              
+              // Find the current product's category
+              if (productData.categoryIds && productData.categoryIds.length > 0) {
+                const categoryId = productData.categoryIds[0];
+                const category = categoriesData.find((cat: Category) => cat.categoryId === categoryId);
+                setCurrentCategory(category || null);
+              }
             }
           }
         } catch (error) {
@@ -407,7 +485,7 @@ const ProductDetailPage: React.FC = () => {
     return (
       <>
         <Head>
-          <title>{getString('product.loading')} | {getString('common.siteName')}</title>
+          <title>{getString('product.loading')} | {getString('siteName')}</title>
         </Head>
         <Layout
           categories={categories}
@@ -436,7 +514,7 @@ const ProductDetailPage: React.FC = () => {
     return (
       <>
         <Head>
-          <title>{getString('product.notFound')} | {getString('common.siteName')}</title>
+          <title>{getString('product.notFound')} | {getString('siteName')}</title>
           <meta name="robots" content="noindex" />
         </Head>
         <Layout
@@ -538,7 +616,7 @@ const ProductDetailPage: React.FC = () => {
               image: product.imagePaths,
               brand: {
                 '@type': 'Brand',
-                name: getString('common.siteName')
+                name: getString('siteName')
               },
               offers: {
                 '@type': 'Offer',
@@ -547,7 +625,7 @@ const ProductDetailPage: React.FC = () => {
                 availability: isOutOfStock ? 'https://schema.org/OutOfStock' : 'https://schema.org/InStock',
                 seller: {
                   '@type': 'Organization',
-                  name: getString('common.siteName')
+                  name: getString('siteName')
                 }
               },
               aggregateRating: {
@@ -1346,7 +1424,7 @@ const ProductDetailPage: React.FC = () => {
         <div className="bg-slate-50 py-16 border-t border-slate-100">
           <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
             <Author 
-              productCategory={currentCategory?.name || getString('common.defaultProductCategory')}
+              productCategory={currentCategory?.name || getString('defaultProductCategory')}
               publishedDate={product.createdAt}
               updatedDate={product.updatedAt}
             />

@@ -68,13 +68,46 @@ const CategoryPage: React.FC = () => {
   useEffect(() => {
     const loadCategoryData = async () => {
       try {
-        // Load all categories
-        const categoriesResponse = await fetch('/api/categories');
-        if (!categoriesResponse.ok) {
-          throw new Error('Failed to load categories');
+        // Try to get from cache first
+        const cacheKey = 'categories';
+        let allCategories: Category[] = [];
+        const cached = localStorage.getItem(cacheKey);
+        if (cached) {
+          try {
+            const cacheItem = JSON.parse(cached);
+            const now = Date.now();
+            // Cache for 24 hours
+            if (now - cacheItem.timestamp < cacheItem.ttl) {
+              allCategories = cacheItem.data;
+              setCategories(allCategories);
+            } else {
+              localStorage.removeItem(cacheKey);
+            }
+          } catch (e) {
+            // Invalid cache, continue to fetch
+          }
         }
-        const allCategories: Category[] = await categoriesResponse.json();
-        setCategories(allCategories);
+        
+        // Load all categories if not cached
+        if (allCategories.length === 0) {
+          const categoriesResponse = await fetch('/api/categories');
+          if (!categoriesResponse.ok) {
+            throw new Error('Failed to load categories');
+          }
+          allCategories = await categoriesResponse.json();
+          setCategories(allCategories);
+          
+          // Save to cache
+          try {
+            localStorage.setItem(cacheKey, JSON.stringify({
+              data: allCategories,
+              timestamp: Date.now(),
+              ttl: 24 * 60 * 60 * 1000 // 24 hours
+            }));
+          } catch (e) {
+            // Cache storage failed, continue
+          }
+        }
         
         // Load current category by slug
         const categoryResponse = await fetch(`/api/categories/${fullSlug}`);
@@ -657,7 +690,7 @@ const CategoryPage: React.FC = () => {
       <div className="bg-slate-50 py-16 border-t border-slate-100">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
           <Author 
-            productCategory={category?.name || getString('common.defaultProductCategory')}
+            productCategory={category?.name || getString('defaultProductCategory')}
           />
         </div>
       </div>

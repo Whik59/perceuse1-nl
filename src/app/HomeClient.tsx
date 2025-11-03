@@ -13,7 +13,7 @@ import { siteConfig } from '../../lib/config';
 
 // Get site name from environment with fallback
 const getSiteName = () => {
-  return getString('common.siteName');
+  return getString('siteName');
 };
 import { redirectToAmazonCart } from '../../lib/cart';
 import { Star, Truck, Shield, RefreshCw, Award, ArrowRight, ChevronLeft, ChevronRight } from 'lucide-react';
@@ -79,9 +79,14 @@ const HomeClient: React.FC<HomeClientProps> = ({ products, categories: propCateg
     loadCart();
   }, []);
 
-  // Load category images using batch API call
+  // Load category images using batch API call with caching
   useEffect(() => {
     const loadCategoryImages = async () => {
+      if (categories.length === 0) {
+        setIsLoadingCategories(false);
+        return;
+      }
+
       setIsLoadingCategories(true);
       const topCategories = categories.slice(0, 20); // Get first 20 categories
       
@@ -94,6 +99,24 @@ const HomeClient: React.FC<HomeClientProps> = ({ products, categories: propCateg
         if (categoryIds.length === 0) {
           setIsLoadingCategories(false);
           return;
+        }
+
+        // Check cache first
+        const cacheKey = `categoryImages_${categoryIds.sort().join('_')}`;
+        const cached = localStorage.getItem(cacheKey);
+        if (cached) {
+          try {
+            const cacheItem = JSON.parse(cached);
+            const now = Date.now();
+            // Cache for 24 hours
+            if (now - cacheItem.timestamp < 24 * 60 * 60 * 1000) {
+              setCategoriesWithImages(cacheItem.data);
+              setIsLoadingCategories(false);
+              return;
+            }
+          } catch (e) {
+            // Invalid cache, continue to fetch
+          }
         }
 
         const response = await fetch('/api/categories/images', {
@@ -117,6 +140,16 @@ const HomeClient: React.FC<HomeClientProps> = ({ products, categories: propCateg
           });
 
           setCategoriesWithImages(categoriesWithImages);
+          
+          // Save to cache
+          try {
+            localStorage.setItem(cacheKey, JSON.stringify({
+              data: categoriesWithImages,
+              timestamp: Date.now()
+            }));
+          } catch (e) {
+            // Cache storage failed, continue
+          }
         } else {
           // Fallback: set categories without images
           setCategoriesWithImages(topCategories.map(cat => ({
@@ -522,7 +555,7 @@ const HomeClient: React.FC<HomeClientProps> = ({ products, categories: propCateg
       <section className="py-16 bg-gray-50">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
             <Author 
-              productCategory={getString('common.defaultProductCategory')}
+              productCategory={getString('defaultProductCategory')}
             />
         </div>
       </section>

@@ -435,7 +435,7 @@ const Header: React.FC<HeaderProps> = ({
               <div className="w-16 h-16 sm:w-16 sm:h-16 lg:w-20 lg:h-20 relative rounded-xl overflow-hidden flex-shrink-0 shadow-lg group-hover:shadow-xl transition-all duration-300">
               <Image
                 src="/logo.png"
-                alt={getString('common.siteName')}
+                alt={getString('siteName')}
                   width={80}
                   height={80}
                   className="rounded-xl object-cover"
