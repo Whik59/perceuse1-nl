@@ -1,8 +1,15 @@
 import { getProducts } from '../../lib/getProducts';
 import { getCategories } from '../../lib/getCategories';
+import { getLocalizedSiteConfig } from '../../lib/utils';
 import { MetadataRoute } from 'next';
 
-const BASE_URL = process.env.NEXT_PUBLIC_SITE_URL || 'https://www.your-domain.com';
+// Get BASE_URL from common.json siteConfig
+const getBaseUrl = () => {
+  const siteConfig = getLocalizedSiteConfig();
+  return siteConfig.site.url;
+};
+
+const BASE_URL = getBaseUrl();
 
 export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   // 1. Get all published products and categories

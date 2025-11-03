@@ -32,7 +32,13 @@ git remote -v
 
 git remote remove origin; git remote add origin https://github.com/Whik59/perceuse2-nl; git add .; git commit -m "german template"; git push --force origin main
 
+# Create private repo and push (PowerShell - Windows):
+# 1. Get GitHub token from: https://github.com/settings/tokens
+# 2. Replace YOUR_GITHUB_TOKEN below:
+# $token = "YOUR_GITHUB_TOKEN"; $repo = "perceuse2-nl"; Invoke-WebRequest -Uri "https://api.github.com/user/repos" -Method POST -Headers @{"Authorization"="token $token"; "Accept"="application/vnd.github.v3+json"} -Body (ConvertTo-Json @{name=$repo; private=$true}) -ContentType "application/json"; git remote remove origin; git remote add origin git@github.com:Whik59/$repo.git; git add .; git commit -m "update"; git push -u origin main
+
+# Or simpler: Create repo manually on GitHub.com first (private), then:
 git remote remove origin; git remote add origin git@github.com:Whik59/perceuse2-nl.git; git add .; git commit -m "update"; git push -u origin main
 
-python scripts/pipeline.py "boormachine" "nl" --language dutch --min-categories 1 --max-categories 1
+python scripts/pipeline.py "canapé" "fr" --language fr --min-categories 2 --max-categories 2 --start-date "2025-11-03T08:00:00Z" --daily-categories 5 --daily-products 20
 

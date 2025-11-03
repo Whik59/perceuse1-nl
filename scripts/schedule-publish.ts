@@ -47,7 +47,7 @@ const queueOutPath = path.join(root, 'data', 'publish-queue.json');
 const START_DATE = new Date(getArg('startDate', new Date(Date.now() + 24 * 60 * 60 * 1000).toISOString()));
 const DAILY_CATEGORIES = parseInt(getArg('dailyCategories', '5'), 10);
 const DAILY_PRODUCTS = parseInt(getArg('dailyProducts', '50'), 10);
-const INTERVAL_MINUTES = parseInt(getArg('intervalMinutes', '60'), 10);
+const INTERVAL_MINUTES = parseInt(getArg('intervalMinutes', '0'), 10); // 0 = publish all daily items at once
 const DRY_RUN = getArg('dryRun', 'false').toLowerCase() === 'true';
 
 function isoAt(date: Date): string {
@@ -58,19 +58,24 @@ function nextSlots(total: number, perDay: number, start: Date, intervalMinutes: 
   const slots: Date[] = [];
   let dayCursor = new Date(start);
   let publishedToday = 0;
+  let dayIndex = 0;
 
   for (let i = 0; i < total; i++) {
     if (publishedToday >= perDay) {
       // move to next day at same time of day as START_DATE
-      const nextDay = new Date(dayCursor);
-      nextDay.setUTCDate(nextDay.getUTCDate() + 1);
+      dayIndex++;
+      const nextDay = new Date(start);
+      nextDay.setUTCDate(start.getUTCDate() + dayIndex);
       nextDay.setUTCHours(start.getUTCHours(), start.getUTCMinutes(), start.getUTCSeconds(), 0);
       dayCursor = nextDay;
       publishedToday = 0;
     }
 
-    // distribute within the day using interval
-    const slot = new Date(dayCursor.getTime() + (publishedToday * intervalMinutes * 60 * 1000));
+    // If interval is 0, all items for the day are published at the same time (start of day)
+    // Otherwise, distribute within the day using interval
+    const slot = intervalMinutes === 0 
+      ? new Date(dayCursor) // Same time for all items in the day
+      : new Date(dayCursor.getTime() + (publishedToday * intervalMinutes * 60 * 1000));
     slots.push(slot);
     publishedToday++;
   }

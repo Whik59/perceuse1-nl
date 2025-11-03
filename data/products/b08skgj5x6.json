@@ -1,42 +1,38 @@
 {
   "productId": "B08SKGJ5X6",
-  "name": "Einhell Boorhamer TC-RH 620 4F SDS-Plus",
-  "slug": "einhell-boorhamer-tc-rh-620-sds-plus",
-  "description": "<p>De <strong>Einhell Boorhamer TC-RH 620 4F</strong> is uw robuuste partner voor zware boor- en breekwerkzaamheden. Met zijn krachtige 620W motor en pneumatisch slagwerk levert deze machine een indrukwekkende slagkracht van 2,2 Joule, ideaal voor het <strong>hamerboren</strong> in beton en steen. Dankzij de variabele slagsnelheid tot 5200 slagen per minuut boort u efficiënt en snel door de meest harde materialen. De veelzijdige toepassingen omvatten niet alleen hamerboren, maar ook regulier <strong>boren</strong> zonder slag en <strong>beitelen</strong>, waarbij de beitelslotfunctie zorgt voor optimale controle en positionering. Het beproefde <strong>SDS-Plus</strong> opnamesysteem garandeert een snelle en veilige wisseling van gereedschap. De ergonomische handgrepen en de extra handgreep dragen bij aan een comfortabele en veilige bediening, zelfs tijdens langdurig gebruik. Deze boorhamer wordt geleverd inclusief een stevige transportkoffer, waardoor opslag en transport moeiteloos verlopen. Een professionele oplossing voor zowel de thuisklusser als de veeleisende doe-het-zelver die op zoek is naar betrouwbaarheid en kracht.</p>",
-  "shortDescription": "Einhell boorhamer TC-RH 620 4F: 620W, SDS-Plus, 2,2J slagkracht. Boren, hamerboren, beitelen.",
-  "price": "70.0",
-  "compareAtPrice": 80,
+  "name": "Einhell Marteau Perforateur TC-RH 620 4F (620 W, 2,2 J, SDS Plus, avec coffret de transport)",
+  "slug": "einhell-marteau-perforateur-tc-rh-620-4f-620-w-22-",
+  "description": "4-en-1 - L’outil TC-RH 620 4F Einhell comprend un commutateur rotatif pour passer de l'une à l'autre des quatre fonctions : perçage, perforage et burinage avec et sans fixation. | Puissance - Le marteau perforateur d’une puissance de 620 W est équipé d’un mécanisme de frappe pneumatique qui génère une fréquence de frappe de 5 200 coups par minute. | Force de frappe - Ce marteau perforateur robuste permet de travailler des matériaux très durs avec une force de frappe de 2,2 J. La rotation avant/arrière facilite le perçage. | Mandrin SDS Plus - Le mandrin SDS Plus permet le changement rapide et sans outil des différents forets et burins usuels. | Précision - La butée de profondeur en métal massif, réglable en continu, permet de régler avec précision la profondeur de perçage. Bouton de blocage pour marche continue pour perçage prolongé",
+  "shortDescription": "Einhell Marteau Perforateur TC-RH 620 4F (620 W, 2,2 J, SDS Plus, avec coffret de transport)",
+  "price": "64.0",
+  "compareAtPrice": 73,
   "images": [
     "https://m.media-amazon.com/images/I/61I3J4b-bOL._AC_SL1500_.jpg",
-    "https://m.media-amazon.com/images/I/81jjNEBifFL._AC_SL1500_.jpg",
     "https://m.media-amazon.com/images/I/7187ctqqaWL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/71r9qTXDlJL._AC_SL1500_.jpg",
     "https://m.media-amazon.com/images/I/61x6U+yStVL._AC_SL1000_.jpg",
-    "https://m.media-amazon.com/images/I/714ViMHxUFL._AC_SL1500_.jpg"
+    "https://m.media-amazon.com/images/I/61tN-0+fn+L._AC_SL1500_.jpg"
   ],
-  "videos": [],
+  "videos": [
+    "https://m.media-amazon.com/images/S/aplus-media/vc/35fd6105-7630-4684-ab86-79ee5a6d2d45.mp4"
+  ],
   "category": "Boorhamers voor Zwaar Werk",
   "tags": [
-    "de einhell store openen",
+    "visiter la boutique einhell",
     "boorhamers voor zwaar werk"
   ],
-  "amazonUrl": "https://amazon.nl/dp/B08SKGJ5X6/?tag=clickclickh0a-21",
+  "amazonUrl": "https://amazon.fr/dp/B08SKGJ5X6/?tag=clickclickh01-21",
   "amazonASIN": "B08SKGJ5X6",
-  "affiliateId": "clickclickh0a-21",
-  "originalAmazonTitle": "Einhell boorhamer TC-RH 620 4F (620 W, pneumatisch slagwerk, 5200 min-1 slagsnelheid, 2,2 J slagkracht, hamerboren, boren, beitelen met en zonder beitelslot, SDS-Plus, incl. transportkoffer)",
-  "amazonPrice": "70.0€",
+  "affiliateId": "clickclickh01-21",
+  "originalAmazonTitle": "Einhell Marteau Perforateur TC-RH 620 4F (620 W, 2,2 J, SDS Plus, avec coffret de transport)",
+  "amazonPrice": "64.0€",
   "amazonRating": 4.4,
   "amazonReviewCount": 0,
-  "brand": "De Einhell Store openen",
+  "brand": "Visiter la boutique Einhell",
   "seo": {
-    "title": "Einhell Boorhamer TC-RH 620 4F SDS-Plus",
-    "description": "Einhell boorhamer TC-RH 620 4F: 620W, SDS-Plus, 2,2J slagkracht. Boren, hamerboren, beitelen.",
-    "keywords": [
-      "einhell boorhamer tc-rh 620 4f sds-plus",
-      "boorhamers voor zwaar werk",
-      "de einhell store openen"
-    ],
-    "ogTitle": "Einhell Boorhamer TC-RH 620 4F SDS-Plus",
-    "ogDescription": "Einhell boorhamer TC-RH 620 4F: 620W, SDS-Plus, 2,2J slagkracht. Boren, hamerboren, beitelen."
+    "title": "",
+    "description": "",
+    "keywords": []
   },
   "reviews": {
     "averageRating": 4.4,
@@ -49,116 +45,6 @@
       "5": 60
     }
   },
-  "specifications": {
-    "Merk": "Einhell",
-    "Model": "TC-RH 620 4F",
-    "Vermogen": "620 W",
-    "Slagwerk": "Pneumatisch",
-    "Slagsnelheid": "5200 min-1",
-    "Slagkracht": "2,2 J",
-    "Functies": "Hamerboren, Boren, Beitelen (met/zonder beitelslot)",
-    "Gereedschapopname": "SDS-Plus",
-    "Inclusief": "Transportkoffer"
-  },
-  "faq": [
-    {
-      "q": "Wat zijn de belangrijkste toepassingen van de Einhell TC-RH 620 4F?",
-      "a": "De boorhamer is geschikt voor hamerboren in beton en steen, regulier boren in diverse materialen, en beitelen met precisie dankzij de beitelslotfunctie."
-    },
-    {
-      "q": "Is het gereedschap eenvoudig te wisselen?",
-      "a": "Ja, dankzij het SDS-Plus opnamesysteem kunt u snel en veilig boren en beitels verwisselen zonder extra gereedschap."
-    },
-    {
-      "q": "Is deze boorhamer ook geschikt voor langdurig gebruik?",
-      "a": "Ja, de ergonomische handgrepen en de extra handgreep zorgen voor comfort en controle, zelfs bij intensief gebruik."
-    },
-    {
-      "q": "Wordt er een koffer meegeleverd?",
-      "a": "Ja, de boorhamer wordt geleverd inclusief een stevige transportkoffer voor optimale opslag en mobiliteit."
-    }
-  ],
-  "reviewAnalysis": {
-    "overall_rating": 4,
-    "summary": "Sterke en veelzijdige boorhamer voor veeleisende klussen.",
-    "strengths": [
-      "Krachtige prestaties voor zwaar boor- en breekwerk.",
-      "Veelzijdigheid met hamerboren, boren en beitelfuncties.",
-      "Gebruiksvriendelijk SDS-Plus systeem.",
-      "Degelijke bouwkwaliteit."
-    ],
-    "weaknesses": [
-      "Kan voor lichte toepassingen wat overbemeten zijn.",
-      "Stofafzuiging is niet geïntegreerd."
-    ],
-    "detailed_review": "De Einhell TC-RH 620 4F boorhamer is een indrukwekkende machine die serieus werk kan verzetten. Met een vermogen van 620W en een pneumatisch slagwerk levert hij een slagkracht die perfect is voor het boren van gaten in beton en steen, waar traditionele boormachines tekortschieten. De variabele slagsnelheid en de diverse functies (hamerboren, boren, beitelen met en zonder slot) maken dit een zeer flexibel gereedschap. Het SDS-Plus systeem zorgt voor een soepele en snelle wisseling van accessoires, wat de productiviteit verhoogt. De machine voelt robuust aan en de extra handgreep biedt goede controle, zelfs bij zwaardere taken. De meegeleverde transportkoffer is een welkome toevoeging voor opslag en transport. Hoewel de machine potentieel wat krachtig kan zijn voor zeer lichte klussen, is het een uitstekende keuze voor wie regelmatig door harde materialen moet werken.",
-    "recommendation": "Aanbevolen voor doe-het-zelvers en professionals die een betrouwbare en krachtige boorhamer nodig hebben voor uiteenlopende werkzaamheden in steen en beton.",
-    "value_for_money": "Uitstekend",
-    "final_verdict": {
-      "overall_assessment": "Uitstekend compromis tussen kwaliteit en toegankelijkheid.",
-      "key_technical_specifications_features": [
-        "620W motor met krachtig pneumatisch slagwerk.",
-        "2,2J slagkracht voor efficiënt door harde materialen.",
-        "SDS-Plus opname voor snel gereedschapswissel."
-      ],
-      "points_to_consider_user_feedback": "Gebruikers prijzen de kracht en veelzijdigheid. Sommigen merken op dat het voor heel lichte klussen overkill kan zijn.",
-      "final_recommendation": "Een verstandige investering met een zeer goede prijs-kwaliteitverhouding, ideaal voor serieuze doe-het-zelvers.",
-      "target_audience_identification": "Geschikt voor de ambitieuze thuisklusser, hobbyisten die verbouwingen uitvoeren, en professionals die een secundaire, betrouwbare boorhamer nodig hebben."
-    },
-    "feature_steps": [
-      {
-        "step": 1,
-        "title": "Krachtig Boren",
-        "description": "Hamerboren in beton en steen met hoge precisie.",
-        "expanded_content": "Dankzij de 620W motor en het pneumatisch slagwerk met 2,2 Joule slagkracht, boort u moeiteloos door de hardste materialen. De variabele slagsnelheid tot 5200 min-1 zorgt voor een efficiënte boorvoortgang."
-      },
-      {
-        "step": 2,
-        "title": "Veelzijdige Functies",
-        "description": "Meer dan alleen boren: ook beitelen mogelijk.",
-        "expanded_content": "Naast hamerboren en regulier boren, biedt deze machine ook een beitelmodus. Met de geïntegreerde beitelslotfunctie kunt u de beitels in de gewenste positie vastzetten voor gecontroleerd breek- en hakwerk."
-      },
-      {
-        "step": 3,
-        "title": "Snel Gereedschapswissel",
-        "description": "SDS-Plus voor gemakkelijke accessoirewisseling.",
-        "expanded_content": "Het beproefde SDS-Plus systeem zorgt voor een snelle en veilige wisseling van boren en beitels, zonder dat er extra gereedschap nodig is. Dit bespaart tijd en verhoogt het werkcomfort."
-      },
-      {
-        "step": 4,
-        "title": "Comfortabel Gebruik",
-        "description": "Ergonomisch ontwerp voor langdurig werken.",
-        "expanded_content": "De machine is voorzien van ergonomische handgrepen en een extra, verstelbare handgreep. Dit garandeert een optimale grip en controle, wat vermoeidheid tijdens langdurig gebruik tegengaat."
-      },
-      {
-        "step": 5,
-        "title": "Praktische Opslag",
-        "description": "Inclusief robuuste transportkoffer.",
-        "expanded_content": "Om uw boorhamer en accessoires veilig en georganiseerd op te bergen en te vervoeren, wordt de Einhell TC-RH 620 4F geleverd met een stevige transportkoffer. Ideaal voor onderweg of in de werkplaats."
-      }
-    ]
-  },
-  "customerReviews": [
-    {
-      "author": "Klusser Jan",
-      "rating": 5,
-      "text": "Deze boorhamer is echt een beest! Beton boren gaat als een mes door boter. Makkelijk wisselen van de boren. Heel tevreden!",
-      "verified": true,
-      "helpful": 10,
-      "date": "2024-01-15"
-    },
-    {
-      "author": "DoeHetZelf Annie",
-      "rating": 4,
-      "text": "Prima machine voor de klussen in en rond het huis. Voelt degelijk aan en doet wat het moet doen. De koffer is handig.",
-      "verified": true,
-      "helpful": 6,
-      "date": "2024-01-10"
-    }
-  ],
-  "enhancedAt": "2025-10-26T19:50:59.453246",
-  "originalName": "Einhell boorhamer TC-RH 620 4F (620 W, pneumatisch slagwerk, 5200 min-1 slagsnelheid, 2,2 J slagkracht, hamerboren, boren, beitelen met en zonder beitelslot, SDS-Plus, incl. transportkoffer)",
-  "enhanced": true,
   "publish": false,
-  "publishAt": "2025-11-06T23:00:00.000Z"
+  "publishAt": "2025-11-12T08:00:00.000Z"
 }

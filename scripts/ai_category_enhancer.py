@@ -59,6 +59,8 @@ class AICategoryEnhancer:
         self.batch_size = 200  # Process 200 categories at once
         self.max_concurrent = 100  # Maximum concurrency - MEGA-FAST
         
+        # Cache for product lookup (slug -> amazonUrl)
+        self._product_lookup_cache = None
     
     def load_ai_config(self):
         """Load AI configuration from config file"""
@@ -162,7 +164,7 @@ class AICategoryEnhancer:
                     
                     if sections:
                         reconstructed = {
-                            "title": f"Guide d'Achat : {category_name}",
+                            "title": "Guide d'Achat",
                             "sections": [
                                 {"heading": heading, "content": content}
                                 for heading, content in sections
@@ -1592,6 +1594,8 @@ RESPOND WITH ONLY THE JSON OBJECT - NO OTHER TEXT:"""
                     # Use robust JSON parsing
                     parsed = self.parse_json_response(response, expected_keys=['products'])
                     if parsed:
+                        # Add Amazon URLs to comparison table products
+                        parsed = self._add_amazon_urls_to_comparison_table(parsed)
                         return parsed
                     
                     safe_print(f"[RETRY {attempt + 1}] Invalid JSON format for comparison table, retrying...")
@@ -1606,6 +1610,84 @@ RESPOND WITH ONLY THE JSON OBJECT - NO OTHER TEXT:"""
             safe_print(f"[ERROR] Failed to load products for comparison table: {e}")
         
         return None
+    
+    def _build_product_lookup(self):
+        """Build product lookup index by slug -> amazonUrl (cached)"""
+        # Return cached lookup if available
+        if self._product_lookup_cache is not None:
+            return self._product_lookup_cache
+        
+        product_lookup = {}
+        products_dir = os.path.join('data', 'products')
+        
+        if not os.path.exists(products_dir):
+            self._product_lookup_cache = product_lookup
+            return product_lookup
+        
+        try:
+            safe_print("[INFO] Building product lookup index for Amazon URLs...")
+            product_files = [f for f in os.listdir(products_dir) if f.endswith('.json')]
+            for product_file in product_files:
+                file_path = os.path.join(products_dir, product_file)
+                try:
+                    with open(file_path, 'r', encoding='utf-8') as f:
+                        product_data = json.load(f)
+                        slug = product_data.get('slug', '')
+                        amazon_url = product_data.get('amazonUrl', '')
+                        if slug and amazon_url:
+                            product_lookup[slug] = amazon_url
+                except Exception:
+                    continue
+            
+            safe_print(f"[INFO] Built lookup for {len(product_lookup)} products")
+            self._product_lookup_cache = product_lookup
+        except Exception:
+            self._product_lookup_cache = {}
+        
+        return product_lookup
+    
+    def _add_amazon_urls_to_comparison_table(self, comparison_table):
+        """Add Amazon URLs to products in comparison table if missing"""
+        if not comparison_table or 'products' not in comparison_table:
+            return comparison_table
+        
+        products = comparison_table['products']
+        if not isinstance(products, list):
+            return comparison_table
+        
+        # Build product lookup once (cache could be added later)
+        product_lookup = self._build_product_lookup()
+        
+        # Update products with Amazon URLs
+        updated_count = 0
+        for product in products:
+            if not isinstance(product, dict):
+                continue
+            
+            # Skip if already has amazonUrl
+            if 'amazonUrl' in product and product['amazonUrl']:
+                continue
+            
+            # Try to get slug from productUrl
+            product_url = product.get('productUrl', '')
+            slug = None
+            
+            if product_url and product_url.startswith('/product/'):
+                slug = product_url.replace('/product/', '')
+            elif 'slug' in product:
+                slug = product.get('slug', '')
+            
+            # Look up Amazon URL
+            if slug:
+                amazon_url = product_lookup.get(slug)
+                if amazon_url:
+                    product['amazonUrl'] = amazon_url
+                    updated_count += 1
+        
+        if updated_count > 0:
+            safe_print(f"[INFO] Added Amazon URLs to {updated_count} products in comparison table")
+        
+        return comparison_table
 
     def generate_buying_guide(self, category_name, category_id=None):
         """Generate buying guide with relevant sections for a category"""
@@ -1736,6 +1818,92 @@ RESPOND WITH ONLY THE JSON OBJECT - NO OTHER TEXT:"""
             safe_print(f"[ERROR] Failed to generate internal links: {e}")
         
         return []
+    
+    def update_existing_categories_with_amazon_urls(self):
+        """Update existing category files to add Amazon URLs to comparison tables"""
+        safe_print("🔗 Adding Amazon URLs to Existing Category Comparison Tables")
+        safe_print("=" * 60)
+        
+        if not os.path.exists(self.categories_dir):
+            safe_print(f"[ERROR] Categories directory not found: {self.categories_dir}")
+            return
+        
+        # Build product lookup
+        product_lookup = self._build_product_lookup()
+        
+        if not product_lookup:
+            safe_print("[WARNING] No product lookup data available")
+            return
+        
+        # Process category files
+        category_files = [f for f in os.listdir(self.categories_dir) if f.endswith('.json')]
+        safe_print(f"[INFO] Processing {len(category_files)} category files...")
+        
+        updated_count = 0
+        no_comparison_count = 0
+        products_updated_count = 0
+        
+        for category_file in category_files:
+            file_path = os.path.join(self.categories_dir, category_file)
+            try:
+                with open(file_path, 'r', encoding='utf-8') as f:
+                    category_data = json.load(f)
+                
+                # Check if category has comparison table
+                if 'comparisonTable' not in category_data:
+                    no_comparison_count += 1
+                    continue
+                
+                comparison_table = category_data['comparisonTable']
+                if not comparison_table or 'products' not in comparison_table:
+                    no_comparison_count += 1
+                    continue
+                
+                products = comparison_table['products']
+                if not isinstance(products, list):
+                    no_comparison_count += 1
+                    continue
+                
+                # Update products with Amazon URLs
+                made_changes = False
+                for product in products:
+                    if not isinstance(product, dict):
+                        continue
+                    
+                    # Skip if already has amazonUrl
+                    if 'amazonUrl' in product and product['amazonUrl']:
+                        continue
+                    
+                    # Get slug from productUrl
+                    product_url = product.get('productUrl', '')
+                    if product_url and product_url.startswith('/product/'):
+                        slug = product_url.replace('/product/', '')
+                        
+                        # Look up Amazon URL
+                        amazon_url = product_lookup.get(slug)
+                        if amazon_url:
+                            product['amazonUrl'] = amazon_url
+                            made_changes = True
+                            products_updated_count += 1
+                
+                # Save if changes were made
+                if made_changes:
+                    with open(file_path, 'w', encoding='utf-8') as f:
+                        json.dump(category_data, f, indent=2, ensure_ascii=False)
+                    updated_count += 1
+                    safe_print(f"[SUCCESS] Updated {category_file}")
+            
+            except Exception as e:
+                safe_print(f"[ERROR] Failed to process {category_file}: {e}")
+        
+        # Summary
+        safe_print("\n" + "=" * 60)
+        safe_print("📊 Summary")
+        safe_print("=" * 60)
+        safe_print(f"✅ Categories updated: {updated_count}")
+        safe_print(f"📝 Products with Amazon URLs added: {products_updated_count}")
+        safe_print(f"⏭️  Categories without comparison tables: {no_comparison_count}")
+        safe_print(f"📁 Total category files: {len(category_files)}")
 
     def enhance_categories_comprehensive(self, category_ids=None):
         """Enhance categories with comprehensive structure including comparison tables and buying guides"""
@@ -1812,6 +1980,8 @@ def main():
                        help='Test mode: enhance just one category')
     parser.add_argument('--all', '-a', action='store_true',
                        help='Enhance all categories')
+    parser.add_argument('--update-amazon-urls', action='store_true',
+                       help='Update existing category files to add Amazon URLs to comparison tables')
     
     args = parser.parse_args()
     
@@ -1819,7 +1989,10 @@ def main():
     
     safe_print(f"🌍 Language: {args.language.title()}")
     
-    if args.test:
+    if args.update_amazon_urls:
+        safe_print("\n🔗 Starting Amazon URL update for existing categories...")
+        enhancer.update_existing_categories_with_amazon_urls()
+    elif args.test:
         safe_print("\n🧪 Starting category test...")
         enhancer.test_single_category()
     elif args.all:

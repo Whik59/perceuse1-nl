@@ -1,278 +1,278 @@
 {
   "categories": {
-    "title": "Boormachine-categorieën",
+    "title": "Catégories de canapés",
     "hero": {
-      "title": "Vind de perfecte boormachine voor u",
-      "subtitle": "Ontdek onze grote selectie van hoogwaardige boormachines"
+      "title": "Trouvez le canapé parfait pour vous",
+      "subtitle": "Découvrez notre grande sélection de canapés de qualité"
     },
-    "subtitle": "Verken onze gespecialiseerde boormachine-categorieën",
-    "helpDescription": "Ons expertenteam helpt u de perfecte boormachine te vinden"
+    "subtitle": "Explorez nos catégories spécialisées de canapés",
+    "helpDescription": "Notre équipe d'experts vous aide à trouver le canapé parfait"
   },
-  "siteName": "Uw perfecte boormachine",
-  "companyName": "Boormachine BV",
-  "domainName": "boormachine",
-  "defaultProductCategory": "boormachines",
+  "siteName": "Votre canapé parfait",
+  "companyName": "Canapé SARL",
+  "domainName": "acheter-canapé.fr",
+  "defaultProductCategory": "canapés",
   "navigation": {
-    "about": "Over ons"
+    "about": "À propos"
   },
-  "products": "Boormachines",
-  "productNotFound": "Boormachine niet gevonden",
+  "products": "Canapés",
+  "productNotFound": "Canapé introuvable",
   "support": {
-    "title": "Klantenservice",
-    "subtitle": "Wij zijn er voor u om al uw vragen over onze boormachines te beantwoorden",
+    "title": "Service client",
+    "subtitle": "Nous sommes là pour répondre à toutes vos questions sur nos canapés",
     "faq": {
-      "title": "Veelgestelde vragen",
-      "categoryTitle": "Veelgestelde vragen",
-      "subtitle": "Vind snel antwoorden op uw vragen over onze boormachines, levering, retourzendingen en meer.",
-      "contactCta": "Vindt u geen antwoord op uw vraag?",
-      "contactTeam": "Neem contact op met ons team",
-      "sendEmail": "E-mail versturen",
+      "title": "Questions fréquentes",
+      "categoryTitle": "Questions fréquentes",
+      "subtitle": "Trouvez rapidement des réponses à vos questions sur nos canapés, la livraison, les retours et plus encore.",
+      "contactCta": "Vous ne trouvez pas de réponse à votre question ?",
+      "contactTeam": "Contactez notre équipe",
+      "sendEmail": "Envoyer un e-mail",
       "questions": [
         {
           "id": "1",
-          "question": "Hoe lang gaat de kwaliteit van boormachines mee?",
-          "answer": "Onze boormachines zijn duurzaam gebouwd en kunnen afhankelijk van het model 5 tot 15 jaar meegaan. Ze zijn geoptimaliseerd voor zwaar gebruik en garanderen bij elke klus uitstekende prestaties en betrouwbaarheid."
+          "question": "Combien de temps la qualité des canapés dure-t-elle ?",
+          "answer": "Nos canapés sont construits pour durer et peuvent selon le modèle durer de 5 à 15 ans. Ils sont optimisés pour un usage intensif et garantissent d'excellentes performances et fiabilité pour chaque usage."
         },
         {
           "id": "2",
-          "question": "Zijn de boormachines veilig?",
-          "answer": "Absoluut. Al onze boormachines voldoen aan de strengste Europese veiligheidsnormen (CE, TÜV). Ze beschikken over hoogwaardige materialen, robuuste constructie en geteste veiligheidskenmerken zoals automatische uitschakeling en slipkoppeling."
+          "question": "Les canapés sont-ils confortables ?",
+          "answer": "Absolument. Tous nos canapés répondent aux normes de confort les plus strictes. Ils disposent de matériaux de haute qualité, d'une construction robuste et de caractéristiques de confort testées comme un rembourrage dense et des structures résistantes."
         },
         {
           "id": "3",
-          "question": "Hoe werkt de gratis verzending?",
-          "answer": "De verzending is voor alle bestellingen vanaf €50 in Nederland gratis. Wij verzenden binnen 24 uur (werkdagen) met track & trace. Voor bestellingen onder €50 bedragen de verzendkosten €4,90. Levering binnen 2-3 werkdagen."
+          "question": "Comment fonctionne la livraison gratuite ?",
+          "answer": "La livraison est gratuite pour toutes les commandes à partir de 50€ en France. Nous livrons sous 24 heures (jours ouvrables) avec suivi. Pour les commandes inférieures à 50€, les frais de livraison sont de 4,90€. Livraison sous 2-3 jours ouvrables."
         },
         {
           "id": "4",
-          "question": "Kan ik boormachines retourneren als ik niet tevreden ben?",
-          "answer": "Ja, wij bieden een 30-dagen tevredenheidsgarantie of geld-terug-garantie. Als u niet volledig tevreden bent met uw aankoop, kunt u de boormachine in de originele verpakking retourneren voor volledige terugbetaling."
+          "question": "Puis-je retourner un canapé si je ne suis pas satisfait ?",
+          "answer": "Oui, nous offrons une garantie de satisfaction de 30 jours ou remboursement. Si vous n'êtes pas entièrement satisfait de votre achat, vous pouvez retourner le canapé dans son emballage d'origine pour un remboursement complet."
         },
         {
           "id": "5",
-          "question": "Hoe bedien ik de boormachines?",
-          "answer": "Onze boormachines zijn zeer eenvoudig te bedienen. U hoeft alleen de boormachine aan te zetten, de juiste boor te kiezen en te boren. Veel modellen bieden verschillende snelheden en eenvoudige bediening. Sommige hebben ook verstelbare koppelinstellingen voor verschillende materialen."
+          "question": "Comment choisir la bonne taille de canapé ?",
+          "answer": "Nos canapés sont disponibles en plusieurs tailles. Vous devez mesurer votre espace et choisir un canapé qui s'adapte confortablement. De nombreux modèles offrent différentes configurations et options d'assise. Certains ont également des fonctionnalités comme des canapés modulaires ou extensibles pour une flexibilité maximale."
         },
         {
           "id": "6",
-          "question": "Welke functies zijn er?",
-          "answer": "De meeste van onze boormachines bieden verschillende functies zoals verstelbare snelheid, verschillende boorstanden, grote batterijcapaciteit en eenvoudige bediening. Sommige premium-modellen bieden extra functies zoals LED-verlichting, verstelbare koppelinstellingen en verschillende boorstanden voor maximale flexibiliteit."
+          "question": "Quelles sont les options de tissu disponibles ?",
+          "answer": "La plupart de nos canapés offrent différents choix de tissu comme le cuir, le tissu, le velours et d'autres matériaux. Certains modèles premium offrent des fonctionnalités supplémentaires comme des housses amovibles, des tissus résistants aux taches et diverses finitions pour un confort et un style optimaux."
         },
         {
           "id": "7",
-          "question": "Is er een garantie op de boormachines?",
-          "answer": "Al onze boormachines hebben een 2-jarige fabrieksgarantie die productiefouten dekt. Deze garantie vult uw wettelijke consumentenrechten aan. Bewaar uw factuur en neem contact op met onze klantenservice om de garantie in te roepen."
+          "question": "Y a-t-il une garantie sur les canapés ?",
+          "answer": "Tous nos canapés ont une garantie fabricant de 2 ans qui couvre les défauts de fabrication. Cette garantie complète vos droits légaux de consommateur. Gardez votre facture et contactez notre service client pour faire valoir la garantie."
         },
         {
           "id": "8",
-          "question": "Hoe reinig en onderhoud ik mijn boormachines?",
-          "answer": "Het onderhoud is zeer eenvoudig: gebruik een zacht, droog doekje om de buitenkant schoon te maken. Vermijd agressieve chemicaliën. De boorhouder kan met mild reinigingsmiddel worden gereinigd. Controleer de boormachine regelmatig en reinig deze volgens de fabrieksinstructies."
+          "question": "Comment nettoyer et entretenir mon canapé ?",
+          "answer": "L'entretien est très simple : utilisez un chiffon doux et sec pour nettoyer l'extérieur. Évitez les produits chimiques agressifs. Les housses peuvent être nettoyées avec un détergent doux. Inspectez régulièrement le canapé et nettoyez-le selon les instructions du fabricant."
         }
       ],
       "deliveryTime": {
-        "question": "Hoe lang duurt de levering?",
-        "answer": "De levertijden zijn afhankelijk van uw locatie. Voor Nederland bedraagt de standaardlevering 2-3 werkdagen. Voor andere Europese landen bedraagt de levertijd 3-5 werkdagen. Bestellingen worden binnen 24 uur (werkdagen) verwerkt en u ontvangt een bevestigings-e-mail met het track & trace-nummer."
+        "question": "Combien de temps dure la livraison ?",
+        "answer": "Les délais de livraison dépendent de votre emplacement. Pour la France, la livraison standard prend 2-3 jours ouvrables. Pour les autres pays européens, le délai est de 3-5 jours ouvrables. Les commandes sont traitées sous 24 heures (jours ouvrables) et vous recevrez un e-mail de confirmation avec le numéro de suivi."
       },
       "returns": {
-        "question": "Wat is het retourbeleid?",
-        "answer": "Wij bieden een 30-dagen tevredenheidsgarantie. U kunt uw boormachines in de originele verpakking retourneren als u niet volledig tevreden bent. De retourkosten komen voor uw rekening, behalve bij productiefouten. De terugbetaling wordt binnen 5-7 werkdagen na ontvangst van het product verwerkt."
+        "question": "Quelle est la politique de retour ?",
+        "answer": "Nous offrons une garantie de satisfaction de 30 jours. Vous pouvez retourner vos canapés dans leur emballage d'origine si vous n'êtes pas entièrement satisfait. Les frais de retour sont à votre charge, sauf en cas de défaut de fabrication. Le remboursement est traité dans les 5-7 jours ouvrables après réception du produit."
       },
       "warranty": {
-        "question": "Welke garantie hebben de boormachines?",
-        "answer": "Al onze boormachines hebben een 2-jarige fabrieksgarantie die productiefouten en technische gebreken dekt die niet door de gebruiker zijn veroorzaakt. Deze garantie vult uw wettelijke consumentenrechten aan. Bewaar uw factuur en neem contact op met onze klantenservice om de garantie in te roepen."
+        "question": "Quelle garantie ont les canapés ?",
+        "answer": "Tous nos canapés ont une garantie fabricant de 2 ans qui couvre les défauts de fabrication et les problèmes techniques qui ne sont pas causés par l'utilisateur. Cette garantie complète vos droits légaux de consommateur. Gardez votre facture et contactez notre service client pour faire valoir la garantie."
       },
       "payment": {
-        "question": "Welke betaalmethoden accepteert u?",
-        "answer": "Wij accepteren alle gangbare credit- en debetkaarten (Visa, Mastercard, American Express), PayPal, bankoverschrijving en betaling bij levering. Alle betalingen worden veilig via Amazon afgehandeld en garanderen maximale veiligheid voor uw transacties."
+        "question": "Quels modes de paiement acceptez-vous ?",
+        "answer": "Nous acceptons toutes les cartes de crédit et de débit courantes (Visa, Mastercard, American Express), PayPal, virement bancaire et paiement à la livraison. Tous les paiements sont traités en toute sécurité via Amazon et garantissent une sécurité maximale pour vos transactions."
       },
       "tracking": {
-        "question": "Hoe kan ik mijn bestelling volgen?",
-        "answer": "Zodra uw bestelling is verwerkt, ontvangt u een bevestigings-e-mail met het track & trace-nummer. U kunt uw pakket direct op de Amazon-website of met het track & trace-nummer op de website van de transporteur volgen. U kunt ook onze klantenservice voor updates contacteren."
+        "question": "Comment puis-je suivre ma commande ?",
+        "answer": "Une fois votre commande traitée, vous recevrez un e-mail de confirmation avec le numéro de suivi. Vous pouvez suivre votre colis directement sur le site Web Amazon ou avec le numéro de suivi sur le site Web du transporteur. Vous pouvez également contacter notre service client pour des mises à jour."
       }
     },
     "contact": {
-      "title": "Neem contact met ons op",
-      "subjectLabel": "Onderwerp",
-      "subjectPlaceholder": "Selecteer onderwerp",
-      "emailLabel": "Uw e-mail",
-      "emailPlaceholder": "uw@email.nl",
-      "messageLabel": "Bericht",
-      "messagePlaceholder": "Beschrijf hier uw vraag...",
-      "sendWhatsApp": "Via WhatsApp versturen",
-      "whatsappResponse": "Wij reageren snel via WhatsApp",
+      "title": "Contactez-nous",
+      "subjectLabel": "Sujet",
+      "subjectPlaceholder": "Sélectionner un sujet",
+      "emailLabel": "Votre e-mail",
+      "emailPlaceholder": "votre@email.fr",
+      "messageLabel": "Message",
+      "messagePlaceholder": "Décrivez votre question ici...",
+      "sendWhatsApp": "Envoyer via WhatsApp",
+      "whatsappResponse": "Nous répondons rapidement via WhatsApp",
       "subjects": {
-        "order": "Vraag over bestelling",
-        "refund": "Terugbetalingsverzoek",
-        "exchange": "Productruil",
-        "quality": "Kwaliteitsprobleem",
-        "delivery": "Vraag over levering",
-        "other": "Overig"
+        "order": "Question sur une commande",
+        "refund": "Demande de remboursement",
+        "exchange": "Échange de produit",
+        "quality": "Problème de qualité",
+        "delivery": "Question sur la livraison",
+        "other": "Autre"
       }
     }
   },
   "product": {
-    "alsoLikeSubtitle": "Andere boormachines die u mogelijk interesseren",
-    "ourShop": "boormachine-kopen.nl",
+    "alsoLikeSubtitle": "Autres canapés qui pourraient vous intéresser",
+    "ourShop": "acheter-canapé.fr",
     "whyChoose": {
-      "subtitle": "Ontdek de belangrijkste functies en voordelen van dit product"
+      "subtitle": "Découvrez les principales fonctionnalités et avantages de ce produit"
     },
     "altTexts": {
-      "ourShop": "Onze winkel",
-      "professionalTools": "Professionele boormachines",
-      "professionalTools2": "Professionele boormachines 2"
+      "ourShop": "Notre boutique",
+      "professionalTools": "Canapés professionnels",
+      "professionalTools2": "Canapés professionnels 2"
     }
   },
   "hero": {
     "expertise": {
-      "title": "Perfecte boormachines!",
-      "subtitle": "Krachtige en betrouwbare prestaties. Kwaliteit en duurzaamheid gegarandeerd.",
-      "cta": "Nu kopen!"
+      "title": "Canapés parfaits !",
+      "subtitle": "Confort et style exceptionnels. Qualité et durabilité garanties.",
+      "cta": "Acheter maintenant !"
     },
     "trust": {
       "rating": "4,9/5",
-      "badge": "★★★★★ Tevreden klanten",
-      "reviews": "Meer dan 2000+ geverifieerde beoordelingen",
-      "delivery": "Gratis 24u verzending",
-      "guarantee": "Uitgebreide 2-jaren garantie"
+      "badge": "★★★★★ Clients satisfaits",
+      "reviews": "Plus de 2000+ avis vérifiés",
+      "delivery": "Livraison gratuite 24h",
+      "guarantee": "Garantie étendue de 2 ans"
     },
     "features": {
       "quality": {
-        "title": "Precisie kracht",
-        "description": "Tot 99,9% betrouwbaarheidsstandaard. Perfect voor zware klussen zonder compromissen."
+        "title": "Confort premium",
+        "description": "Jusqu'à 99,9% de confort standard. Parfait pour un usage intensif sans compromis."
       },
       "design": {
-        "title": "Precisie bediening",
-        "description": "Precisie bediening en controle voor eenvoudig gebruik. Past zich aan verschillende materialen aan."
+        "title": "Design élégant",
+        "description": "Design élégant et contrôle pour un usage facile. S'adapte à différents styles d'intérieur."
       },
       "innovation": {
-        "title": "Geavanceerde technologie",
-        "description": "360° koppeltechnologie. Consistente kwaliteit en perfecte resultaten bij elke klus."
+        "title": "Technologie avancée",
+        "description": "Technologie de rembourrage 360°. Qualité constante et résultats parfaits pour chaque utilisation."
       },
       "support": {
-        "title": "Premium klantenservice",
-        "description": "Gepersonaliseerde ondersteuning om al uw vragen te beantwoorden. Wij begeleiden u bij elke stap."
+        "title": "Service client premium",
+        "description": "Support personnalisé pour répondre à toutes vos questions. Nous vous accompagnons à chaque étape."
       }
     }
   },
   "homepage": {
     "hero": {
       "featured": {
-        "title": "Perfecte boormachines!",
-        "subtitle": "Krachtige en betrouwbare prestaties. Kwaliteit en duurzaamheid gegarandeerd.",
-        "loading": "Uw boormachine wordt geladen..."
+        "title": "Canapés parfaits !",
+        "subtitle": "Confort et style exceptionnels. Qualité et durabilité garanties.",
+        "loading": "Votre canapé est en cours de chargement..."
        
       }
     },
     "whyChoose": {
-      "subtitle": "Ontdek de exclusieve voordelen die ons de beste keuze voor boormachines maken",
+      "subtitle": "Découvrez les avantages exclusifs qui font de nous le meilleur choix pour les canapés",
       "advantage1": {
-        "title": "Premium kwaliteit",
-        "description": "Boormachines van de hoogste kwaliteit, ontwikkeld met duurzame materialen en geavanceerde technologie voor maximale prestaties."
+        "title": "Qualité premium",
+        "description": "Canapés de la plus haute qualité, développés avec des matériaux durables et une technologie avancée pour des performances maximales."
       },
       "advantage3": {
-        "title": "Gespecialiseerde ondersteuning",
-        "description": "Gespecialiseerd klantenserviceteam voor boormachines. Wij helpen u bij alle vragen of problemen die u mogelijk heeft."
+        "title": "Support spécialisé",
+        "description": "Équipe de service client spécialisée pour les canapés. Nous vous aidons avec toutes vos questions ou problèmes que vous pourriez avoir."
       },
-      "cta": "Sluit u aan bij onze meer dan 15.000 tevreden klanten"
+      "cta": "Rejoignez nos plus de 15 000 clients satisfaits"
     }
   },
   "metadata": {
-    "title": "Boormachine kopen - De beste boormachines in vergelijking",
-    "description": "Ontdek de beste boormachines met gedetailleerde beoordelingen en vergelijkingen. Gratis verzending en beste prijzen gegarandeerd."
+    "title": "Acheter un canapé - Les meilleurs canapés en comparaison",
+    "description": "Découvrez les meilleurs canapés avec des avis détaillés et des comparaisons. Livraison gratuite et meilleurs prix garantis."
   },
   "about": {
     "hero": {
-      "title": "Over Ons",
-      "subtitle": "Uw vertrouwde partner voor hoogwaardige boormachines en deskundig advies",
-      "expertise": "Deskundige selectie",
-      "trusted": "Vertrouwd door duizenden",
-      "customers": "Tevreden klanten"
+      "title": "À propos",
+      "subtitle": "Votre partenaire de confiance pour des canapés de qualité et des conseils d'experts",
+      "expertise": "Sélection experte",
+      "trusted": "Fiable par des milliers",
+      "customers": "Clients satisfaits"
     },
-    "introduction": "Wij zijn gespecialiseerd in het selecteren en beoordelen van de beste boormachines op de markt. Met jarenlange ervaring en diepgaande kennis van verschillende boormachine-categorieën, helpen wij u de juiste keuze te maken voor uw behoeften.\n\nOns team van experts test en evalueert boormachines grondig, zodat u alleen de hoogste kwaliteit krijgt. We werken samen met Amazon om u toegang te bieden tot een breed scala aan boormachines tegen concurrerende prijzen.",
-    "mission": "Onze missie is om u te helpen de perfecte boormachine te vinden die voldoet aan uw verwachtingen en budget. We geloven dat iedereen toegang moet hebben tot hoogwaardige boormachines, ondersteund door deskundig advies en uitstekende klantenservice.",
-    "missionTitle": "Onze Missie",
+    "introduction": "Nous sommes spécialisés dans la sélection et l'évaluation des meilleurs canapés sur le marché. Avec des années d'expérience et une connaissance approfondie de différentes catégories de canapés, nous vous aidons à faire le bon choix selon vos besoins.\n\nNotre équipe d'experts teste et évalue soigneusement les canapés, afin que vous obteniez uniquement la plus haute qualité. Nous travaillons avec Amazon pour vous offrir l'accès à une large gamme de canapés à des prix compétitifs.",
+    "mission": "Notre mission est de vous aider à trouver le canapé parfait qui répond à vos attentes et à votre budget. Nous croyons que tout le monde devrait avoir accès à des canapés de qualité, soutenus par des conseils d'experts et un excellent service client.",
+    "missionTitle": "Notre Mission",
     "whyChooseUs": {
-      "quality": "Alleen de beste boormachines geselecteerd door experts",
-      "expertise": "Jarenlange ervaring in boormachine-evaluatie en -selectie",
-      "customerService": "Uitstekende klantenservice en ondersteuning",
-      "amazonPartnership": "Officiële Amazon-partner voor veilige aankopen",
-      "localSupport": "Lokale ondersteuning in het Nederlands",
-      "trust": "Vertrouwd door duizenden tevreden klanten"
+      "quality": "Seuls les meilleurs canapés sélectionnés par des experts",
+      "expertise": "Années d'expérience dans l'évaluation et la sélection de canapés",
+      "customerService": "Excellent service client et support",
+      "amazonPartnership": "Partenaire Amazon officiel pour des achats sécurisés",
+      "localSupport": "Support local en français",
+      "trust": "Fiable par des milliers de clients satisfaits"
     },
-    "whyChooseUsTitle": "Waarom Kiezen Voor Ons?",
-    "whyChooseUsSubtitle": "Ontdek wat ons onderscheidt van de concurrentie",
-    "expertise": "Onze expertise ligt in het grondig testen en evalueren van boormachines voordat we ze aanbevelen. We begrijpen de nuances van verschillende boormachine-categorieën en kunnen u helpen de juiste keuze te maken op basis van uw specifieke behoeften en budget.\n\nWe werken nauw samen met fabrikanten en verkopers om de nieuwste boormachines en trends te volgen, zodat u altijd op de hoogte bent van de beste opties op de markt.",
-    "expertiseTitle": "Onze Expertise",
+    "whyChooseUsTitle": "Pourquoi Nous Choisir ?",
+    "whyChooseUsSubtitle": "Découvrez ce qui nous distingue de la concurrence",
+    "expertise": "Notre expertise réside dans le test et l'évaluation approfondis des canapés avant de les recommander. Nous comprenons les nuances des différentes catégories de canapés et pouvons vous aider à faire le bon choix en fonction de vos besoins spécifiques et de votre budget.\n\nNous travaillons en étroite collaboration avec les fabricants et les vendeurs pour suivre les derniers canapés et tendances, afin que vous soyez toujours au courant des meilleures options sur le marché.",
+    "expertiseTitle": "Notre Expertise",
     "values": {
       "quality": {
-        "title": "Kwaliteit",
-        "description": "We accepteren alleen de hoogste kwaliteit boormachines en testen ze grondig voordat we ze aanbevelen."
+        "title": "Qualité",
+        "description": "Nous n'acceptons que les canapés de la plus haute qualité et les testons soigneusement avant de les recommander."
       },
       "trust": {
-        "title": "Vertrouwen",
-        "description": "Transparantie en eerlijkheid staan centraal in alles wat we doen. U kunt vertrouwen op onze onafhankelijke beoordelingen."
+        "title": "Confiance",
+        "description": "La transparence et l'honnêteté sont au cœur de tout ce que nous faisons. Vous pouvez faire confiance à nos évaluations indépendantes."
       },
       "customerFirst": {
-        "title": "Klant Eerst",
-        "description": "Uw tevredenheid is onze prioriteit. We gaan altijd de extra mijl om ervoor te zorgen dat u de beste ervaring heeft."
+        "title": "Client d'abord",
+        "description": "Votre satisfaction est notre priorité. Nous faisons toujours un effort supplémentaire pour vous assurer la meilleure expérience."
       },
       "innovation": {
-        "title": "Innovatie",
-        "description": "We blijven op de hoogte van de nieuwste trends en technologieën om u de beste boormachines te kunnen aanbieden."
+        "title": "Innovation",
+        "description": "Nous restons à jour avec les dernières tendances et technologies pour vous offrir les meilleurs canapés."
       }
     },
-    "valuesTitle": "Onze Waarden",
-    "valuesSubtitle": "De principes die ons leiden in alles wat we doen",
+    "valuesTitle": "Nos Valeurs",
+    "valuesSubtitle": "Les principes qui nous guident dans tout ce que nous faisons",
     "trustSignals": {
-      "amazonPartner": "Officiële Amazon-partner",
-      "securePayment": "100% veilige betaling",
-      "fastDelivery": "Snelle levering",
-      "customerSupport": "24/7 klantenservice"
+      "amazonPartner": "Partenaire Amazon officiel",
+      "securePayment": "Paiement 100% sécurisé",
+      "fastDelivery": "Livraison rapide",
+      "customerSupport": "Service client 24/7"
     },
-    "trustSignalsTitle": "Waarom Vertrouwen Op Ons?",
-    "trustSignalsSubtitle": "Uw vertrouwen is ons belangrijkste bezit",
+    "trustSignalsTitle": "Pourquoi Nous Faire Confiance ?",
+    "trustSignalsSubtitle": "Votre confiance est notre bien le plus précieux",
     "contact": {
-      "title": "Neem Contact Op",
-      "subtitle": "We zijn hier om u te helpen bij al uw vragen",
+      "title": "Contactez-nous",
+      "subtitle": "Nous sommes là pour vous aider avec toutes vos questions",
       "email": "E-mail",
-      "phone": "Telefoon",
-      "responseTime": "Reactietijd",
-      "button": "Contact Opnemen"
+      "phone": "Téléphone",
+      "responseTime": "Temps de réponse",
+      "button": "Nous Contacter"
     },
-    "contactTitle": "Neem Contact Op",
-    "contactSubtitle": "We zijn hier om u te helpen bij al uw vragen"
+    "contactTitle": "Contactez-nous",
+    "contactSubtitle": "Nous sommes là pour vous aider avec toutes vos questions"
   },
   "siteConfig": {
-    "language": "nl",
-    "locale": "nl-NL",
+    "language": "fr",
+    "locale": "fr-FR",
     "site": {
-      "name": "Boormachines",
-      "description": "Vind de perfecte boormachine. Grote selectie van boormachines, schroefmachines en boormachine-accessoires. Ongelooflijke prijzen en snelle verzending!",
-      "url": "https://boormachine-kopen.nl",
+      "name": "Canapés",
+      "description": "Trouvez le canapé parfait. Grande sélection de canapés, canapés d'angle et accessoires pour canapés. Prix incroyables et livraison rapide !",
+      "url": "https://acheter-canapé.fr",
       "logo": "/logo.png",
       "favicon": "/favicon.ico"
     },
     "seo": {
-      "defaultTitle": "Boormachines - Boormachines en boormachine-accessoires",
-      "titleTemplate": "%s | Boormachines",
-      "defaultDescription": "Vind de perfecte boormachine. Grote selectie van boormachines, schroefmachines en boormachine-accessoires. Ongelooflijke prijzen en snelle verzending!",
+      "defaultTitle": "Canapés - Canapés et accessoires pour canapés",
+      "titleTemplate": "%s | Canapés",
+      "defaultDescription": "Trouvez le canapé parfait. Grande sélection de canapés, canapés d'angle et accessoires pour canapés. Prix incroyables et livraison rapide !",
       "keywords": [
-        "Boormachines",
-        "Schroefmachines",
-        "Boormachine-accessoires",
-        "Boormachine kopen",
-        "Boormachine-aanbiedingen",
-        "Goedkope boormachines",
-        "Beste boormachines",
-        "Professionele boormachines",
-        "Betrouwbare boormachines"
+        "Canapés",
+        "Canapés d'angle",
+        "Accessoires pour canapés",
+        "Acheter un canapé",
+        "Offres de canapés",
+        "Canapés pas chers",
+        "Meilleurs canapés",
+        "Canapés professionnels",
+        "Canapés fiables"
       ],
-      "ogImage": "/og-image-boormachines.jpg"
+      "ogImage": "/og-image-canapes.jpg"
     },
     "business": {
-      "email": "info@boormachine-kopen.nl",
-      "phone": "+31 20 12345678",
-      "address": "Boormachineweg 1, 1012 AB Amsterdam, Nederland",
+      "email": "info@acheter-canapé.fr",
+      "phone": "+33 1 23 45 67 89",
+      "address": "Rue du Canapé 1, 75001 Paris, France",
       "socialMedia": {
         "facebook": "",
         "instagram": "",
@@ -280,33 +280,33 @@
       }
     },
     "affiliate": {
-      "amazonTag": "boormachines-21",
-      "disclaimer": "Als Amazon-partner verdienen wij aan gekwalificeerde verkopen."
+      "amazonTag": "canapes-21",
+      "disclaimer": "En tant que partenaire Amazon, nous gagnons sur les ventes éligibles."
     },
     "features": {
       "expertReviews": {
         "enabled": true,
-        "message": "Expertbeoordelingen en gedetailleerde tests"
+        "message": "Avis d'experts et tests détaillés"
       },
       "priceComparison": {
         "enabled": true,
-        "message": "Prijsvergelijking in realtime"
+        "message": "Comparaison de prix en temps réel"
       },
       "buyingGuides": {
         "enabled": true,
-        "message": "Gedetailleerde koopadvies"
+        "message": "Conseils d'achat détaillés"
       }
     }
   },
   "footer": {
-    "affiliateDisclaimer": "Deze website bevat affiliate links. Wij kunnen een commissie ontvangen wanneer u via onze links een aankoop doet, zonder extra kosten voor u. Dit helpt ons om de website gratis te houden en u te voorzien van waardevolle reviews en vergelijkingen.",
+    "affiliateDisclaimer": "Ce site Web contient des liens d'affiliation. Nous pouvons recevoir une commission lorsque vous effectuez un achat via nos liens, sans frais supplémentaires pour vous. Cela nous aide à maintenir le site Web gratuit et à vous fournir des avis et comparaisons précieux.",
     "legal": {
-      "mentionsLegales": "Juridische informatie",
-      "politiqueConfidentialite": "Privacybeleid",
-      "cgu": "Algemene voorwaarden",
-      "cookies": "Cookiebeleid",
+      "mentionsLegales": "Mentions légales",
+      "politiqueConfidentialite": "Politique de confidentialité",
+      "cgu": "Conditions générales",
+      "cookies": "Politique des cookies",
       "contact": "Contact",
-      "allRightsReserved": "Alle rechten voorbehouden",
+      "allRightsReserved": "Tous droits réservés",
       "routes": {
         "mentionsLegales": "legal",
         "politiqueConfidentialite": "privacy",
@@ -318,137 +318,137 @@
   },
   "legal": {
     "mentionsLegales": {
-      "title": "Juridische informatie",
-      "description": "Juridische informatie van de website {domainName}",
+      "title": "Mentions légales",
+      "description": "Mentions légales du site Web {domainName}",
       "editeur": {
-        "title": "Uitgever van de website",
-        "content": "Deze website wordt uitgegeven door Boormachine BV, gevestigd in Nederland. KvK-nummer: 12345678, BTW-nummer: NL123456789B01. Hoofdredacteur: de algemeen directeur van Boormachine BV."
+        "title": "Éditeur du site Web",
+        "content": "Ce site Web est édité par Canapé SARL, située en France. Numéro SIRET : 12345678901234, Numéro TVA : FR12345678901. Directeur de publication : le directeur général de Canapé SARL."
       },
       "hebergeur": {
-        "title": "Hosting",
-        "content": "De website wordt gehost door Vercel Inc., 340 S Lemon Ave #4133, Walnut, CA 91789, Verenigde Staten. Voor vragen over de hosting kunt u Vercel direct benaderen."
+        "title": "Hébergement",
+        "content": "Le site Web est hébergé par Vercel Inc., 340 S Lemon Ave #4133, Walnut, CA 91789, États-Unis. Pour toute question concernant l'hébergement, vous pouvez contacter Vercel directement."
       },
       "responsable": {
-        "title": "Verantwoordelijke voor de publicatie",
-        "content": "De verantwoordelijke voor de publicatie is de algemeen directeur van Boormachine BV, bereikbaar via info@boormachine.nl of telefonisch op +31 20 123 4567."
+        "title": "Responsable de la publication",
+        "content": "Le responsable de la publication est le directeur général de Canapé SARL, joignable via info@acheter-canapé.fr ou par téléphone au +33 1 23 45 67 89."
       },
       "propriete": {
-        "title": "Intellectueel eigendom",
-        "content": "Deze website valt onder de Nederlandse en internationale wetgeving betreffende auteursrecht en intellectueel eigendom. Alle reproductierechten zijn voorbehouden, inclusief voor downloadbare documenten en iconografische en fotografische representaties. De reproductie van geheel of gedeeltelijk van deze website op elektronische media is ten strengste verboden, behoudens uitdrukkelijke toestemming van de hoofdredacteur."
+        "title": "Propriété intellectuelle",
+        "content": "Ce site Web est soumis à la législation française et internationale concernant le droit d'auteur et la propriété intellectuelle. Tous droits de reproduction réservés, y compris pour les documents téléchargeables et les représentations iconographiques et photographiques. La reproduction totale ou partielle de ce site Web sur support électronique est strictement interdite, sauf autorisation expresse du directeur de publication."
       },
       "liens": {
-        "title": "Hyperlinks",
-        "content": "Deze website kan links bevatten naar andere websites. Wij zijn niet verantwoordelijk voor de inhoud van deze externe sites en kunnen niet aansprakelijk worden gesteld voor schade voortvloeiend uit het gebruik ervan."
+        "title": "Hyperliens",
+        "content": "Ce site Web peut contenir des liens vers d'autres sites Web. Nous ne sommes pas responsables du contenu de ces sites externes et ne pouvons être tenus responsables des dommages résultant de leur utilisation."
       },
       "contact": {
         "title": "Contact",
-        "content": "Voor vragen over deze juridische informatie kunt u contact met ons opnemen via info@boormachine.nl of per post naar Boormachine BV, Postbus 123, 1000 AB Amsterdam."
+        "content": "Pour toute question concernant ces mentions légales, vous pouvez nous contacter via info@acheter-canapé.fr ou par courrier à Canapé SARL, Boîte postale 123, 75001 Paris."
       }
     },
     "politiqueConfidentialite": {
-      "title": "Privacybeleid",
-      "description": "Privacybeleid van de website {domainName}",
+      "title": "Politique de confidentialité",
+      "description": "Politique de confidentialité du site Web {domainName}",
       "introduction": {
-        "title": "Inleiding",
-        "content": "Dit privacybeleid beschrijft hoe Boormachine BV uw persoonlijke gegevens verzamelt, gebruikt en beschermt wanneer u onze website boormachine.nl bezoekt."
+        "title": "Introduction",
+        "content": "Cette politique de confidentialité décrit comment Canapé SARL collecte, utilise et protège vos données personnelles lorsque vous visitez notre site Web acheter-canapé.fr."
       },
       "collecte": {
-        "title": "Gegevensverzameling",
-        "content": "Wij verzamelen gegevens die u ons direct verstrekt (naam, e-mailadres) evenals gegevens die automatisch worden verzameld tijdens uw navigatie (IP-adres, cookies, bezochte pagina's). Deze informatie wordt verzameld in overeenstemming met de AVG."
+        "title": "Collecte de données",
+        "content": "Nous collectons les données que vous nous fournissez directement (nom, adresse e-mail) ainsi que les données collectées automatiquement lors de votre navigation (adresse IP, cookies, pages visitées). Ces informations sont collectées conformément au RGPD."
       },
       "utilisation": {
-        "title": "Gebruik van gegevens",
-        "content": "Uw persoonlijke gegevens worden gebruikt voor: het verbeteren van onze website, het leveren van onze diensten, het versturen van marketingcommunicatie (met uw toestemming), en het nakomen van onze wettelijke verplichtingen."
+        "title": "Utilisation des données",
+        "content": "Vos données personnelles sont utilisées pour : améliorer notre site Web, fournir nos services, envoyer des communications marketing (avec votre consentement) et respecter nos obligations légales."
       },
       "cookies": {
         "title": "Cookies",
-        "content": "Onze website gebruikt cookies om uw navigatie-ervaring te verbeteren. U kunt uw cookievoorkeuren beheren via onze toestemmingsbanner of de instellingen van uw browser."
+        "content": "Notre site Web utilise des cookies pour améliorer votre expérience de navigation. Vous pouvez gérer vos préférences de cookies via notre bannière de consentement ou les paramètres de votre navigateur."
       },
       "droits": {
-        "title": "Uw rechten",
-        "content": "In overeenstemming met de AVG heeft u de volgende rechten: toegang tot uw gegevens, rectificatie, verwijdering, beperking van de verwerking, gegevensportabiliteit, en bezwaar tegen de verwerking. Om deze rechten uit te oefenen, neem contact met ons op via info@boormachine.nl."
+        "title": "Vos droits",
+        "content": "Conformément au RGPD, vous disposez des droits suivants : accès à vos données, rectification, suppression, limitation du traitement, portabilité des données et opposition au traitement. Pour exercer ces droits, contactez-nous via info@acheter-canapé.fr."
       },
       "contact": {
         "title": "Contact",
-        "content": "Voor vragen over dit privacybeleid kunt u contact opnemen met onze functionaris voor gegevensbescherming via info@boormachine.nl of per post naar Boormachine BV, Postbus 123, 1000 AB Amsterdam."
+        "content": "Pour toute question concernant cette politique de confidentialité, vous pouvez contacter notre délégué à la protection des données via info@acheter-canapé.fr ou par courrier à Canapé SARL, Boîte postale 123, 75001 Paris."
       }
     },
     "cgu": {
-      "title": "Algemene voorwaarden",
-      "description": "Algemene voorwaarden van de website {domainName}",
+      "title": "Conditions générales",
+      "description": "Conditions générales du site Web {domainName}",
       "objet": {
-        "title": "Doel",
-        "content": "Deze algemene voorwaarden regelen het gebruik van de website boormachine.nl uitgegeven door Boormachine BV. Het gebruik van de website impliceert de volledige en onvoorwaardelijke aanvaarding van deze algemene voorwaarden."
+        "title": "Objet",
+        "content": "Ces conditions générales régissent l'utilisation du site Web acheter-canapé.fr édité par Canapé SARL. L'utilisation du site Web implique l'acceptation pleine et entière de ces conditions générales."
       },
       "acceptation": {
-        "title": "Aanvaarding van de voorwaarden",
-        "content": "De toegang tot en het gebruik van de website zijn onderworpen aan deze algemene voorwaarden. Door toegang te krijgen tot de website, erkent u kennis te hebben genomen van deze voorwaarden en verbindt u zich ertoe deze te respecteren."
+        "title": "Acceptation des conditions",
+        "content": "L'accès et l'utilisation du site Web sont soumis à ces conditions générales. En accédant au site Web, vous reconnaissez avoir pris connaissance de ces conditions et vous vous engagez à les respecter."
       },
       "services": {
-        "title": "Aangeboden diensten",
-        "content": "De website boormachine.nl biedt informatie, beoordelingen en vergelijkingen over boormachines. Deze informatie wordt verstrekt ter informatie en vormt geen persoonlijk advies."
+        "title": "Services proposés",
+        "content": "Le site Web acheter-canapé.fr fournit des informations, des avis et des comparaisons sur les canapés. Ces informations sont fournies à titre informatif et ne constituent pas un conseil personnel."
       },
       "responsabilite": {
-        "title": "Verantwoordelijkheid",
-        "content": "De gebruiker is alleen verantwoordelijk voor het gebruik dat hij maakt van de informatie op de website. Boormachine BV kan niet aansprakelijk worden gesteld voor directe of indirecte schade voortvloeiend uit het gebruik van de website."
+        "title": "Responsabilité",
+        "content": "L'utilisateur est seul responsable de l'utilisation qu'il fait des informations du site Web. Canapé SARL ne peut être tenue responsable des dommages directs ou indirects résultant de l'utilisation du site Web."
       },
       "modification": {
-        "title": "Wijziging van de algemene voorwaarden",
-        "content": "Wij behouden ons het recht voor om deze algemene voorwaarden op elk moment te wijzigen. De wijzigingen treden in werking zodra ze op de website worden gepubliceerd. Het is uw verantwoordelijkheid om deze voorwaarden regelmatig te raadplegen."
+        "title": "Modification des conditions générales",
+        "content": "Nous nous réservons le droit de modifier ces conditions générales à tout moment. Les modifications prennent effet dès leur publication sur le site Web. Il est de votre responsabilité de consulter régulièrement ces conditions."
       }
     },
     "cookies": {
-      "title": "Cookiebeleid",
-      "description": "Cookiebeleid van de website {domainName}",
+      "title": "Politique des cookies",
+      "description": "Politique des cookies du site Web {domainName}",
       "definition": {
-        "title": "Wat is een cookie?",
-        "content": "Een cookie is een klein tekstbestand dat op uw computer, tablet of smartphone wordt geplaatst wanneer u een website bezoekt. Het stelt de website in staat om uw acties en voorkeuren gedurende een bepaalde periode te onthouden."
+        "title": "Qu'est-ce qu'un cookie ?",
+        "content": "Un cookie est un petit fichier texte qui est placé sur votre ordinateur, tablette ou smartphone lorsque vous visitez un site Web. Il permet au site Web de mémoriser vos actions et préférences pendant une certaine période."
       },
       "types": {
-        "title": "Gebruikte cookie-types",
-        "content": "Onze website gebruikt verschillende soorten cookies: technische cookies (noodzakelijk voor de werking), analytische cookies (Google Analytics), voorkeurscookies (onthouden van uw keuzes), en social media cookies (deelknoppen)."
+        "title": "Types de cookies utilisés",
+        "content": "Notre site Web utilise différents types de cookies : cookies techniques (nécessaires au fonctionnement), cookies analytiques (Google Analytics), cookies de préférences (mémorisation de vos choix) et cookies de médias sociaux (boutons de partage)."
       },
       "utilisation": {
-        "title": "Gebruik van cookies",
-        "content": "Wij gebruiken cookies om uw navigatie-ervaring te verbeteren, het websiteverkeer te analyseren, de inhoud te personaliseren, en de effectiviteit van onze advertentiecampagnes te meten."
+        "title": "Utilisation des cookies",
+        "content": "Nous utilisons des cookies pour améliorer votre expérience de navigation, analyser le trafic du site Web, personnaliser le contenu et mesurer l'efficacité de nos campagnes publicitaires."
       },
       "gestion": {
-        "title": "Beheer van uw voorkeuren",
-        "content": "U kunt cookies accepteren of weigeren via onze toestemmingsbanner. U kunt ook uw browser configureren om cookies te blokkeren, maar dit kan de werking van de website beïnvloeden."
+        "title": "Gestion de vos préférences",
+        "content": "Vous pouvez accepter ou refuser les cookies via notre bannière de consentement. Vous pouvez également configurer votre navigateur pour bloquer les cookies, mais cela peut affecter le fonctionnement du site Web."
       },
       "contact": {
         "title": "Contact",
-        "content": "Voor vragen over ons gebruik van cookies kunt u contact met ons opnemen via info@boormachine.nl of raadpleeg ons privacybeleid."
+        "content": "Pour toute question concernant notre utilisation des cookies, vous pouvez nous contacter via info@acheter-canapé.fr ou consulter notre politique de confidentialité."
       }
     },
     "contact": {
       "title": "Contact",
-      "description": "Contactpagina van de website {domainName}",
+      "description": "Page de contact du site Web {domainName}",
       "information": {
-        "title": "Algemene informatie",
-        "content": "Heeft u een vraag over onze boormachines of heeft u hulp nodig? Ons team staat voor u klaar. Aarzel niet om contact met ons op te nemen voor informatie of ondersteuning."
+        "title": "Informations générales",
+        "content": "Avez-vous une question sur nos canapés ou avez-vous besoin d'aide ? Notre équipe est là pour vous. N'hésitez pas à nous contacter pour des informations ou un support."
       },
       "contact": {
-        "title": "Neem contact met ons op",
-        "content": "E-mail: info@boormachine.nl\nTelefoon: +31 20 123 4567\nAdres: Boormachine BV, Postbus 123, 1000 AB Amsterdam\n\nWij reageren zo snel mogelijk op uw bericht."
+        "title": "Contactez-nous",
+        "content": "E-mail : info@acheter-canapé.fr\nTéléphone : +33 1 23 45 67 89\nAdresse : Canapé SARL, Boîte postale 123, 75001 Paris\n\nNous répondons à votre message dans les plus brefs délais."
       },
       "horaires": {
-        "title": "Openingstijden",
-        "content": "Onze klantenservice is beschikbaar van maandag tot vrijdag van 09:00 tot 18:00. Buiten deze uren kunt u een bericht achterlaten en wij reageren zo snel mogelijk."
+        "title": "Heures d'ouverture",
+        "content": "Notre service client est disponible du lundi au vendredi de 09h00 à 18h00. En dehors de ces heures, vous pouvez laisser un message et nous répondrons dans les plus brefs délais."
       },
       "reponse": {
-        "title": "Reactietijd",
-        "content": "Wij streven ernaar om binnen 24 uur te reageren op e-mailverzoeken en binnen 48 uur op postverzoeken."
+        "title": "Temps de réponse",
+        "content": "Nous nous efforçons de répondre aux demandes par e-mail dans les 24 heures et aux demandes par courrier dans les 48 heures."
       }
     }
   },
   "author": {
     "id": "author",
-    "name": "Marco van der Berg",
-    "title": "Expert in Boormachines",
-    "bio": "Hallo, ik ben Marco! Al meer dan 12 jaar ben ik gepassioneerd bezig met boormachines en elektrisch gereedschap. Wat begon als een hobby in mijn werkplaats, groeide uit tot expertise in het testen en analyseren van honderden boormachines - van compacte accuboormachines tot krachtige professionele modellen. Ik heb elk type getest en begrijp de verschillen tussen merken zoals Bosch, Makita, DeWalt en Black+Decker. Door hands-on testen help ik u de perfecte boormachine te vinden die past bij uw projecten en budget. Na jaren van testen heb ik {domainName} opgericht om mijn kennis te delen en u te helpen de juiste keuze te maken.",
-    "expertise": "Boormachines, Accuboormachines, Draadloze boormachines, Elektrisch gereedschap, Professionele boormachines, DIY gereedschap, Bouwtechnieken, Klussen",
-    "experience": "12+ jaar ervaring",
+    "name": "Sophie Martin",
+    "title": "Experte en Canapés",
+    "bio": "Bonjour, je suis Sophie ! Passionnée par les canapés et le mobilier d'intérieur depuis plus de 12 ans. Ce qui a commencé comme un hobby dans mon salon a évolué vers une expertise dans le test et l'analyse de centaines de canapés - des canapés compacts aux modèles professionnels puissants. J'ai testé chaque type et je comprends les différences entre les marques comme Roche Bobois, Ligne Roset, Miliboo et Maisons du Monde. Grâce à des tests pratiques, je vous aide à trouver le canapé parfait qui correspond à vos projets et à votre budget. Après des années de tests, j'ai créé {domainName} pour partager mes connaissances et vous aider à faire le bon choix.",
+    "expertise": "Canapés, Canapés d'angle, Canapés convertibles, Mobilier d'intérieur, Canapés professionnels, Décoration d'intérieur, Aménagement, Rénovation",
+    "experience": "12+ ans d'expérience",
     "image": "author.png",
     "publishedDate": "2024-01-01",
     "updatedDate": "2025-10-29"

@@ -1,6 +1,13 @@
 import { MetadataRoute } from 'next';
+import { getLocalizedSiteConfig } from '../../lib/utils';
 
-const BASE_URL = process.env.NEXT_PUBLIC_SITE_URL || 'https://www.your-domain.com';
+// Get BASE_URL from common.json siteConfig
+const getBaseUrl = () => {
+  const siteConfig = getLocalizedSiteConfig();
+  return siteConfig.site.url;
+};
+
+const BASE_URL = getBaseUrl();
 
 export default function robots(): MetadataRoute.Robots {
   return {

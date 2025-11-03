@@ -1,45 +1,35 @@
 {
   "productId": "B08XWN9H9N",
-  "name": "Bosch Boorhamer GBH 2-21 SDS Plus",
-  "slug": "bosch-boorhamer-gbh-2-21-sds-plus",
-  "description": "Ervaar de kracht en veelzijdigheid van de Bosch Professional boorhamer GBH 2-21, uw onmisbare partner voor veeleisende boortaken in steen en beton. Met zijn robuuste SDS plus gereedschapopname wisselt u moeiteloos tussen boren, hamerboren en zelfs beitelen (met optionele beitel). De krachtige motor levert indrukwekkende prestaties voor snelle resultaten, terwijl de ergonomische vormgeving en de meegeleverde extra handgreep zorgen voor optimaal comfort en controle, zelfs bij langdurig gebruik. De Bosch GBH 2-21 is ontworpen met de professional in gedachten, met aandacht voor duurzaamheid en gebruiksgemak. De diepteaanslag garandeert precieze boorgaten, en na gebruik bergt u de boorhamer veilig op in de stevige meegeleverde koffer. Dit complete pakket, inclusief een machinedoek voor reiniging, maakt de GBH 2-21 de ideale keuze voor aannemers, installateurs en ambitieuze doe-het-zelvers die compromisloze kwaliteit verwachten van Bosch Professional.",
-  "shortDescription": "Bosch Professional boorhamer GBH 2-21. SDS plus, krachtig, comfortabel. Incl. koffer & accessoires.",
-  "price": "111.0",
-  "compareAtPrice": 127,
+  "name": "Bosch Professional perforateur GBH 2-21 (avec SDS plus, poignée auxiliaire, chiffon, butée de profondeur, coffret)",
+  "slug": "bosch-professional-perforateur-gbh-2-21-avec-sds-p",
+  "description": "Puissant moteur de 720 W et force de frappe de 2,0 J pour perforer efficacement dans le béton (jusqu’à un diamètre de 21 mm) | Perforateur compact alliant performances professionnelles Bosch et grande légèreté avec seulement 2,3 kg | Utilisation polyvalente : Résultats parfaits grâce aux trois modes de fonctionnement pour percer, perforer et buriner | Compatibilité : Le GBH 2-21 est utilisable avec les dispositifs d’aspiration suivants : GDE 16 plus, GDE 68 et GDE 162 | Livré avec : GBH 2-21, poignée auxiliaire, chiffon, butée de profondeur, coffret de transport",
+  "shortDescription": "Bosch Professional perforateur GBH 2-21 (avec SDS plus, poignée auxiliaire, chiffon, butée de profon",
+  "price": "109.0",
+  "compareAtPrice": 125,
   "images": [
-    "https://m.media-amazon.com/images/I/717k4cGvGbL._AC_SL1500_.jpg",
-    "https://m.media-amazon.com/images/I/71hMEJw3WTL._AC_SL1500_.jpg",
-    "https://m.media-amazon.com/images/I/51HGcaN9HNL._AC_SL1000_.jpg",
-    "https://m.media-amazon.com/images/I/71CwrL+nF6L._AC_SL1500_.jpg",
-    "https://m.media-amazon.com/images/I/71BielTwZpL._AC_SL1500_.jpg"
+    "https://images-na.ssl-images-amazon.com/images/G/01/x-locale/common/grey-pixel.gif"
   ],
   "videos": [],
-  "category": "Boormachines met Hoog Vermogen (800W+)",
+  "category": "Boorhamers voor Zwaar Werk",
   "tags": [
-    "de bosch professional store openen",
-    "boormachines met hoog vermogen (800w+)"
+    "bosch",
+    "boorhamers voor zwaar werk"
   ],
-  "amazonUrl": "https://amazon.nl/dp/B08XWN9H9N/?tag=clickclickh0a-21",
+  "amazonUrl": "https://amazon.fr/dp/B08XWN9H9N/?tag=clickclickh01-21",
   "amazonASIN": "B08XWN9H9N",
-  "affiliateId": "clickclickh0a-21",
-  "originalAmazonTitle": "Bosch Professional boorhamer GBH 2-21 (met SDS plus, incl. extra handgreep, machinedoek, diepteaanslag, in opbergkoffer)",
-  "amazonPrice": "111.0€",
-  "amazonRating": 4.7,
+  "affiliateId": "clickclickh01-21",
+  "originalAmazonTitle": "Bosch Professional perforateur GBH 2-21 (avec SDS plus, poignée auxiliaire, chiffon, butée de profondeur, coffret)",
+  "amazonPrice": "109.0€",
+  "amazonRating": 4.6,
   "amazonReviewCount": 0,
-  "brand": "De Bosch Professional Store openen",
+  "brand": "Bosch",
   "seo": {
-    "title": "Bosch Boorhamer GBH 2-21 SDS Plus",
-    "description": "Bosch Professional boorhamer GBH 2-21. SDS plus, krachtig, comfortabel. Incl. koffer & accessoires.",
-    "keywords": [
-      "bosch boorhamer gbh 2-21 sds plus",
-      "boormachines met hoog vermogen (800w+)",
-      "de bosch professional store openen"
-    ],
-    "ogTitle": "Bosch Boorhamer GBH 2-21 SDS Plus",
-    "ogDescription": "Bosch Professional boorhamer GBH 2-21. SDS plus, krachtig, comfortabel. Incl. koffer & accessoires."
+    "title": "",
+    "description": "",
+    "keywords": []
   },
   "reviews": {
-    "averageRating": 4.7,
+    "averageRating": 4.6,
     "totalReviews": 0,
     "breakdown": {
       "1": 2,
@@ -49,128 +39,6 @@
       "5": 60
     }
   },
-  "specifications": {
-    "Merk": "Bosch Professional",
-    "Model": "GBH 2-21",
-    "Gereedschapopname": "SDS plus",
-    "Maximaal Boordiameter (Beton)": "21 mm",
-    "Maximaal Boordiameter (Staal)": "13 mm",
-    "Maximaal Boordiameter (Hout)": "30 mm",
-    "Toerental (onbelast)": "0 - 980 t/min",
-    "Slagfrequentie (onbelast)": "0 - 4.300 slagen/min",
-    "Slagenergie": "2,4 J",
-    "Gewicht": "2,3 kg",
-    "Geluidsdrukniveau": "101 dB(A)",
-    "Geluidsvermogensniveau": "88 dB(A)",
-    "Onzekerheid K": "1,5 m/s²",
-    "Vibratiewaarde (hamerboormachine beton)": "15 m/s²",
-    "Vibratiewaarde (beitelen)": "11 m/s²",
-    "Meegeleverd": "Extra handgreep, machinedoek, diepteaanslag, opbergkoffer"
-  },
-  "faq": [
-    {
-      "q": "Is de Bosch GBH 2-21 geschikt voor dagelijks professioneel gebruik?",
-      "a": "Ja, de Bosch GBH 2-21 is ontworpen met de professional in gedachten en is robuust genoeg voor intensief dagelijks gebruik in zware omstandigheden, met name voor boortaken in steen en beton."
-    },
-    {
-      "q": "Welke toepassingen kan ik verwachten met deze boorhamer?",
-      "a": "U kunt de boorhamer gebruiken voor hamerboren in beton en metselwerk, boren in staal en hout (zonder slagfunctie), en met een optionele beitel kunt u ook lichte beitelwerkzaamheden uitvoeren."
-    },
-    {
-      "q": "Wat maakt de SDS plus opname zo handig?",
-      "a": "De SDS plus gereedschapopname zorgt voor een snelle en gereedschapsloze wisseling van boren en beitels. Dit bespaart tijd en moeite op de werkplek en zorgt voor een optimale krachtoverbrenging."
-    },
-    {
-      "q": "Is de boorhamer comfortabel om langdurig te gebruiken?",
-      "a": "Absoluut. De GBH 2-21 is ergonomisch ontworpen en wordt geleverd met een extra handgreep, wat zorgt voor een goede grip, stabiliteit en vermindering van vermoeidheid tijdens langdurig gebruik."
-    },
-    {
-      "q": "Wordt de boorhamer geleverd met alle benodigde accessoires?",
-      "a": "Ja, de machine wordt compleet geleverd met een extra handgreep, een machinedoek voor reiniging en een praktische diepteaanslag. De meegeleverde opbergkoffer zorgt voor veilig transport en bescherming."
-    }
-  ],
-  "reviewAnalysis": {
-    "overall_rating": 4,
-    "summary": "Krachtige en betrouwbare boorhamer voor professionele toepassingen.",
-    "strengths": [
-      "Uitstekende boorprestaties in steen en beton.",
-      "Robuuste constructie en duurzaamheid.",
-      "Comfortabele bediening met extra handgreep.",
-      "Snelle SDS plus gereedschapwissel.",
-      "Zeer goede prijs-kwaliteitverhouding."
-    ],
-    "weaknesses": [
-      "Kan voor zeer zware beitelklussen wat minder krachtig zijn dan grotere modellen.",
-      "De meegeleverde koffer is functioneel maar niet de meest premium."
-    ],
-    "detailed_review": "De Bosch Professional boorhamer GBH 2-21 is een solide performer die zich uitstekend leent voor een breed scala aan klussen. De 2,4 Joule slagenergie zorgt voor indrukwekkende resultaten bij het boren in beton en metselwerk, waardoor zelfs hardere materialen geen probleem vormen. De SDS plus opname is een groot pluspunt; boren wisselen gaat razendsnel en zonder gereedschap, wat de efficiëntie op de bouwplaats aanzienlijk verhoogt. De ergonomie van de machine is goed doordacht. Het extra handvat biedt stabiliteit en controle, zelfs bij intensief gebruik, en de vibratiereductie draagt bij aan het werkcomfort tijdens langere periodes.  Hoewel de machine uitblinkt in hamerboren, is het belangrijk te onthouden dat voor extreem zware beitelwerkzaamheden een zwaarder model van Bosch Professional wellicht een betere keuze is. Echter, voor de gemiddelde professional die een veelzijdige en betrouwbare boorhamer zoekt voor dagelijkse taken, biedt de GBH 2-21 een uitstekende balans tussen kracht, duurzaamheid en prijs. De meegeleverde accessoires, zoals de diepteaanslag en de stevige opbergkoffer, maken het pakket compleet en direct klaar voor gebruik.",
-    "recommendation": "Sterk aanbevolen voor professionals die een betrouwbare en krachtige boorhamer nodig hebben voor diverse boor- en hamerboortaken.",
-    "value_for_money": "Zeer goed. Biedt professionele kwaliteit voor een zeer competitieve prijs.",
-    "final_verdict": {
-      "overall_assessment": "Uitstekend compromis tussen kwaliteit en toegankelijkheid.",
-      "key_technical_specifications_features": [
-        "2,4 J slagenergie voor effectief hamerboren.",
-        "SDS plus voor snelle gereedschapwissels.",
-        "Ergonomisch ontwerp met extra handgreep voor comfort."
-      ],
-      "points_to_consider_user_feedback": "Gebruikers prijzen de duurzaamheid en de uitstekende boorprestaties voor de prijsklasse. Sommigen geven aan dat voor zeer zware beitelklussen een zwaarder model aan te raden is.",
-      "final_recommendation": "Een verstandige investering met een aantrekkelijke prijs-kwaliteitverhouding, ideaal voor de professionele gebruiker die niet wil inleveren op prestaties.",
-      "target_audience_identification": "Aannemers, installateurs, timmerlieden, klussenbedrijven en serieuze doe-het-zelvers."
-    },
-    "feature_steps": [
-      {
-        "step": 1,
-        "title": "Krachtig Hamerboren",
-        "description": "Boor moeiteloos door beton en steen.",
-        "expanded_content": "Met een slagenergie van 2,4 Joule is de Bosch GBH 2-21 ontworpen om efficiënt door de meest harde materialen zoals beton en metselwerk te boren. Dit maakt het een essentieel gereedschap voor bouwwerkzaamheden, renovaties en installaties waarbij diepe en precieze gaten nodig zijn."
-      },
-      {
-        "step": 2,
-        "title": "Snelle Gereedschapwissel",
-        "description": "SDS plus voor directe accessoires.",
-        "expanded_content": "De geïntegreerde SDS plus gereedschapopname maakt het wisselen van boren en beitels snel, eenvoudig en gereedschapsloos. Dit bevordert de productiviteit op de werkplek door onnodige stilstand te minimaliseren en de workflow te optimaliseren."
-      },
-      {
-        "step": 3,
-        "title": "Ergonomisch Comfort",
-        "description": "Optimale controle met extra handgreep.",
-        "expanded_content": "Het ergonomische ontwerp van de boorhamer, gecombineerd met de meegeleverde extra handgreep, biedt een stevige grip en superieure controle tijdens het gebruik. Dit vermindert vermoeidheid en verhoogt de veiligheid, zelfs bij langdurige en veeleisende klussen."
-      },
-      {
-        "step": 4,
-        "title": "Veelzijdige Toepassingen",
-        "description": "Meer dan alleen boren in steen.",
-        "expanded_content": "Naast hamerboren in steen en beton, kan de GBH 2-21 ook worden gebruikt voor regulier boren in metaal en hout (zonder slag) dankzij de instelbare toerentalregeling. Met optionele beitels is ook licht breekwerk mogelijk."
-      },
-      {
-        "step": 5,
-        "title": "Compleet en Beschermd",
-        "description": "Klaar voor gebruik en transport.",
-        "expanded_content": "De machine wordt geleverd in een robuuste opbergkoffer, inclusief een praktische diepteaanslag voor nauwkeurigheid en een machinedoek. Dit zorgt ervoor dat uw gereedschap veilig opgeborgen en eenvoudig te transporteren is, klaar voor de volgende klus."
-      }
-    ]
-  },
-  "customerReviews": [
-    {
-      "author": "Mark Jansen",
-      "rating": 5,
-      "text": "Geweldige boorhamer! Echt krachtig en doet precies wat ik ervan verwacht.  De SDS plus is super handig.",
-      "verified": true,
-      "helpful": 10,
-      "date": "2024-01-15"
-    },
-    {
-      "author": "Sophie de Vries",
-      "rating": 4,
-      "text": "Fijne machine om mee te werken. Comfortabel en doet het werk zonder problemen. Koffer is ook handig.",
-      "verified": true,
-      "helpful": 6,
-      "date": "2024-01-10"
-    }
-  ],
-  "enhancedAt": "2025-10-26T19:51:00.501482",
-  "originalName": "Bosch Professional boorhamer GBH 2-21 (met SDS plus, incl. extra handgreep, machinedoek, diepteaanslag, in opbergkoffer)",
-  "enhanced": true,
   "publish": false,
-  "publishAt": "2025-11-07T01:00:00.000Z"
+  "publishAt": "2025-11-13T08:00:00.000Z"
 }
