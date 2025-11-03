@@ -35,7 +35,7 @@ git remote remove origin; git remote add origin https://github.com/Whik59/perceu
 # Create private repo and push (PowerShell - Windows):
 # 1. Get GitHub token from: https://github.com/settings/tokens
 # 2. Replace YOUR_GITHUB_TOKEN below:
-# $token = "YOUR_GITHUB_TOKEN"; $repo = "perceuse2-nl"; Invoke-WebRequest -Uri "https://api.github.com/user/repos" -Method POST -Headers @{"Authorization"="token $token"; "Accept"="application/vnd.github.v3+json"} -Body (ConvertTo-Json @{name=$repo; private=$true}) -ContentType "application/json"; git remote remove origin; git remote add origin git@github.com:Whik59/$repo.git; git add .; git commit -m "update"; git push -u origin main
+# $token = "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"; $repo = "canapé-fr"; Invoke-WebRequest -Uri "https://api.github.com/user/repos" -Method POST -Headers @{"Authorization"="token $token"; "Accept"="application/vnd.github.v3+json"} -Body (ConvertTo-Json @{name=$repo; private=$true}) -ContentType "application/json"; git remote remove origin; git remote add origin git@github.com:Whik59/$repo.git; git add .; git commit -m "update"; git push -u origin main
 
 # Or simpler: Create repo manually on GitHub.com first (private), then:
 git remote remove origin; git remote add origin git@github.com:Whik59/perceuse2-nl.git; git add .; git commit -m "update"; git push -u origin main
