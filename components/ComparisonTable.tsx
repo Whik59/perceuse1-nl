@@ -21,9 +21,10 @@ interface ComparisonTableProps {
   title: string;
   columns: string[];
   products: ComparisonProduct[];
+  categoryName?: string;
 }
 
-const ComparisonTable: React.FC<ComparisonTableProps> = ({ title, columns, products }) => {
+const ComparisonTable: React.FC<ComparisonTableProps> = ({ title, columns, products, categoryName }) => {
   if (!products || products.length === 0) {
     return null;
   }
@@ -272,7 +273,10 @@ const ComparisonTable: React.FC<ComparisonTableProps> = ({ title, columns, produ
       {/* Footer */}
       <div className="bg-orange-50 px-6 py-4 border-t border-orange-200">
         <p className="text-sm text-orange-700 text-center">
-          {getString('comparison.description', { count: limitedProducts.length.toString() })}
+          {getString('comparison.description', { 
+            count: limitedProducts.length.toString(),
+            categoryName: categoryName || 'produits'
+          })}
         </p>
       </div>
     </div>

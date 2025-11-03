@@ -515,17 +515,15 @@ const CategoryClient: React.FC<CategoryClientProps> = ({ category, categories, p
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div className="text-center mb-6">
               <h2 className="text-2xl font-bold text-orange-800 mb-2">
-                {getString('categoryPage.comparisonTable.title')}
+                {getString('categoryPage.comparisonTable.title', { categoryName: category.name })}
               </h2>
-              <p className="text-orange-600">
-                {getString('categoryPage.comparisonTable.incentive')}
-              </p>
             </div>
             
             <ComparisonTable
               title={categoryContent.comparisonTable.title}
               columns={categoryContent.comparisonTable.columns}
               products={categoryContent.comparisonTable.products}
+              categoryName={category.name}
             />
           </div>
         </div>

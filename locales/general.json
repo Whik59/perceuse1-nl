@@ -149,8 +149,6 @@
     "confirm": "Confirmer",
     "loading": "Chargement...",
     "error": "Une erreur s'est produite",
-    "siteName": "Site Web",
-    "companyName": "Entreprise",
     "home": "Accueil",
     "linkCopied": "Lien copié",
     "qualityExceptional": "Qualité exceptionnelle",
@@ -182,7 +180,7 @@
         "limitedWarranty": "Garantie limitée",
         "support": "Support spécialisé",
         "basicSupport": "Support de base",
-        "tableFooter": "Comparaison des {count} meilleurs produits basée sur les caractéristiques et les avis clients. Cliquez sur une ligne pour voir le produit. Les prix peuvent varier."
+        "tableFooter": "Comparaison des {count} meilleurs {categoryName} basée sur les caractéristiques et les avis clients. Cliquez sur une ligne pour voir le produit. Les prix peuvent varier."
       }
     }
   },
@@ -218,13 +216,13 @@
     "loading": "Chargement..."
   },
   "comparison": {
-    "title": "Comparaison de produits",
+    "title": "Avis, tests : les meilleurs {categoryName}",
     "compareProducts": "Comparer les produits",
     "specifications": "Caractéristiques",
     "price": "Prix",
     "rating": "Note",
     "availability": "Disponibilité",
-    "description": "Comparaison des {count} meilleurs produits basée sur les caractéristiques et les avis clients. Cliquez sur une ligne pour voir le produit. Les prix peuvent varier.",
+    "description": "Comparaison des {count} meilleurs {categoryName} basée sur les caractéristiques et les avis clients. Cliquez sur une ligne pour voir le produit. Les prix peuvent varier.",
     "clickToView": "Cliquez sur une ligne pour voir le produit",
     "pricesMayVary": "Les prix peuvent varier"
   },
@@ -510,8 +508,7 @@
       "max": "Max"
     },
     "comparisonTable": {
-      "title": "Comparaison de produits",
-      "incentive": "Cliquez sur les 3 meilleurs produits pour des informations détaillées et des avis"
+      "title": "Avis, tests : les meilleurs {categoryName}"
     }
   },
   "footer": {
@@ -819,5 +816,9 @@
       "title": "Temps de réponse",
       "description": "Nous répondons à toutes les questions dans les 24 heures."
     }
+  },
+  "author": {
+    "publishedOn": "Publié le",
+    "updatedOn": "Mis à jour le"
   }
 }

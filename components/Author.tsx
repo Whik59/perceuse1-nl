@@ -18,12 +18,13 @@ const Author: React.FC<AuthorProps> = ({ productCategory, publishedDate, updated
   const finalPublishedDate = publishedDate || displayAuthor.publishedDate;
   const finalUpdatedDate = updatedDate || displayAuthor.updatedDate;
 
-  // Format dates
+  // Format dates - use locale from common.json
   const formatDate = (dateString?: string) => {
     if (!dateString) return '';
     try {
       const date = new Date(dateString);
-      return date.toLocaleDateString('nl-NL', {
+      const locale = getString('siteConfig.locale') || 'fr-FR';
+      return date.toLocaleDateString(locale, {
         day: 'numeric',
         month: 'long',
         year: 'numeric'
@@ -89,13 +90,13 @@ const Author: React.FC<AuthorProps> = ({ productCategory, publishedDate, updated
             {(formattedPublishedDate || formattedUpdatedDate) && (
               <div className="text-xs text-gray-400 pt-2 border-t border-gray-100">
                 {formattedPublishedDate && (
-                  <span>Gepubliceerd op {formattedPublishedDate}</span>
+                  <span>{getString('author.publishedOn')} {formattedPublishedDate}</span>
                 )}
                 {formattedPublishedDate && formattedUpdatedDate && (
                   <span> • </span>
                 )}
                 {formattedUpdatedDate && (
-                  <span>Bijgewerkt op {formattedUpdatedDate}</span>
+                  <span>{getString('author.updatedOn')} {formattedUpdatedDate}</span>
                 )}
               </div>
             )}
