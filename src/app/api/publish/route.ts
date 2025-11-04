@@ -109,23 +109,30 @@ async function processPublish() {
 
 // Helper function to authenticate requests
 function isAuthorized(request: NextRequest): boolean {
-  // Check for Vercel cron header (automatic for cron jobs)
+  // Check for Vercel cron header (automatic for scheduled cron jobs)
   const cronHeader = request.headers.get('x-vercel-cron');
   if (cronHeader) {
     console.log('✅ Authenticated via x-vercel-cron header');
     return true; // Vercel cron jobs are automatically authenticated
   }
 
+  // Check if PUBLISH_SECRET is set
+  if (!PUBLISH_SECRET) {
+    console.error('❌ PUBLISH_SECRET environment variable is NOT SET in Vercel!');
+    console.error('   Please set PUBLISH_SECRET in Vercel Dashboard → Settings → Environment Variables');
+    return false;
+  }
+
   // Check for Bearer token in Authorization header
   const authHeader = request.headers.get('authorization');
-  if (authHeader && PUBLISH_SECRET && authHeader === `Bearer ${PUBLISH_SECRET}`) {
+  if (authHeader && authHeader === `Bearer ${PUBLISH_SECRET}`) {
     console.log('✅ Authenticated via Bearer token');
     return true;
   }
 
   // Check for secret in query parameter (for manual testing)
   const secretParam = request.nextUrl.searchParams.get('secret');
-  if (secretParam && PUBLISH_SECRET && secretParam === PUBLISH_SECRET) {
+  if (secretParam && secretParam === PUBLISH_SECRET) {
     console.log('✅ Authenticated via query parameter');
     return true;
   }
@@ -136,7 +143,11 @@ function isAuthorized(request: NextRequest): boolean {
   console.log('  - Authorization header:', authHeader ? 'present' : 'missing');
   console.log('  - Secret param:', secretParam ? 'present' : 'missing');
   console.log('  - PUBLISH_SECRET env var:', PUBLISH_SECRET ? 'set' : 'NOT SET');
-  console.log('  - All headers:', Object.fromEntries(request.headers.entries()));
+  
+  // Note: When clicking "Run" in Vercel dashboard, x-vercel-cron header is NOT sent
+  // You need to use query parameter: ?secret=YOUR_SECRET
+  console.log('  - Note: Manual "Run" button does NOT send x-vercel-cron header');
+  console.log('  - For manual testing, use: /api/publish?secret=YOUR_SECRET');
 
   return false;
 }
