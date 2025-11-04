@@ -33,6 +33,9 @@ async function processPublish() {
   // 2. Find items that are due for publishing
   const itemsToPublish = items.filter(item => new Date(item.publishAt) <= now);
 
+  console.log(`📋 Found ${itemsToPublish.length} items due for publishing (out of ${items.length} total in queue)`);
+  console.log(`⏰ Current time: ${now.toISOString()}`);
+
   if (itemsToPublish.length === 0) {
     return NextResponse.json({ message: 'No items to publish at this time.' });
   }
@@ -51,27 +54,46 @@ async function processPublish() {
         let categoryFound = false;
         // Find the specific category/subcategory in the array
         for (const cat of data) {
-          if (cat.slug === item.slug && cat.publish === false) {
-            cat.publish = true;
-            itemUpdated = true;
-            categoryFound = true;
+          if (cat.slug === item.slug) {
+            if (cat.publish === false) {
+              cat.publish = true;
+              itemUpdated = true;
+              categoryFound = true;
+              console.log(`✅ Published category: ${item.slug}`);
+            } else {
+              console.log(`⏭️  Category ${item.slug} already published`);
+            }
             break;
           }
           if (cat.subcategories) {
             for (const sub of cat.subcategories) {
-              if (`${cat.slug}/${sub.slug}` === item.slug && sub.publish === false) {
-                sub.publish = true;
-                itemUpdated = true;
-                categoryFound = true;
+              const fullSlug = `${cat.slug}/${sub.slug}`;
+              if (fullSlug === item.slug) {
+                if (sub.publish === false) {
+                  sub.publish = true;
+                  itemUpdated = true;
+                  categoryFound = true;
+                  console.log(`✅ Published subcategory: ${item.slug}`);
+                } else {
+                  console.log(`⏭️  Subcategory ${item.slug} already published`);
+                }
                 break;
               }
             }
           }
           if (categoryFound) break;
         }
-      } else if (item.type === 'product' && data.publish === false) {
-        data.publish = true;
-        itemUpdated = true;
+        if (!categoryFound) {
+          console.log(`⚠️  Category not found: ${item.slug}`);
+        }
+      } else if (item.type === 'product') {
+        if (data.publish === false) {
+          data.publish = true;
+          itemUpdated = true;
+          console.log(`✅ Published product: ${item.slug}`);
+        } else {
+          console.log(`⏭️  Product ${item.slug} already published`);
+        }
       }
 
       // 4. If updated, write file and revalidate path
@@ -154,8 +176,17 @@ function isAuthorized(request: NextRequest): boolean {
 
 // Handle GET requests (Vercel cron jobs use GET by default)
 export async function GET(request: NextRequest) {
-  if (!isAuthorized(request)) {
-    return NextResponse.json({ error: 'Unauthorized' }, { status: 401 });
+  const authorized = isAuthorized(request);
+  if (!authorized) {
+    // Return detailed error message
+    const errorMessage = !PUBLISH_SECRET 
+      ? 'PUBLISH_SECRET environment variable is not set. Please set it in Vercel Dashboard → Settings → Environment Variables'
+      : 'Unauthorized. When testing manually, use: /api/publish?secret=YOUR_SECRET. Scheduled cron jobs will work automatically.';
+    
+    return NextResponse.json({ 
+      error: errorMessage,
+      hint: 'Check function logs for detailed debug information'
+    }, { status: 401 });
   }
   return processPublish();
 }
