@@ -18,14 +18,9 @@ type QueueItem = {
 // Use Edge Runtime for quick responses
 export const runtime = 'nodejs'; // Must be nodejs for fs access
 
-export async function POST(request: NextRequest) {
-  // 1. Authenticate the request
-  const authHeader = request.headers.get('authorization');
-  if (authHeader !== `Bearer ${PUBLISH_SECRET}`) {
-    return NextResponse.json({ error: 'Unauthorized' }, { status: 401 });
-  }
-
-  // 2. Load the publish queue
+// Shared publish logic
+async function processPublish() {
+  // 1. Load the publish queue
   const queuePath = path.join(process.cwd(), 'data', 'publish-queue.json');
   if (!fs.existsSync(queuePath)) {
     return NextResponse.json({ message: 'Publish queue not found.' }, { status: 404 });
@@ -35,7 +30,7 @@ export async function POST(request: NextRequest) {
   const items: QueueItem[] = queueData.items || [];
   const now = new Date();
 
-  // 3. Find items that are due for publishing
+  // 2. Find items that are due for publishing
   const itemsToPublish = items.filter(item => new Date(item.publishAt) <= now);
 
   if (itemsToPublish.length === 0) {
@@ -45,7 +40,7 @@ export async function POST(request: NextRequest) {
   const publishedSlugs: string[] = [];
   let updatedCount = 0;
 
-  // 4. Process each item
+  // 3. Process each item
   for (const item of itemsToPublish) {
     try {
       const data = JSON.parse(fs.readFileSync(item.filePath, 'utf-8'));
@@ -79,7 +74,7 @@ export async function POST(request: NextRequest) {
         itemUpdated = true;
       }
 
-      // 5. If updated, write file and revalidate path
+      // 4. If updated, write file and revalidate path
       if (itemUpdated) {
         fs.writeFileSync(item.filePath, JSON.stringify(data, null, 2), 'utf-8');
         const pathToRevalidate = item.type === 'product' ? `/product/${item.slug}` : `/category/${item.slug}`;
@@ -111,3 +106,43 @@ export async function POST(request: NextRequest) {
     published: publishedSlugs,
   });
 }
+
+// Helper function to authenticate requests
+function isAuthorized(request: NextRequest): boolean {
+  // Check for Vercel cron header (automatic for cron jobs)
+  const cronHeader = request.headers.get('x-vercel-cron');
+  if (cronHeader) {
+    return true; // Vercel cron jobs are automatically authenticated
+  }
+
+  // Check for Bearer token in Authorization header
+  const authHeader = request.headers.get('authorization');
+  if (authHeader === `Bearer ${PUBLISH_SECRET}`) {
+    return true;
+  }
+
+  // Check for secret in query parameter (for manual testing)
+  const secretParam = request.nextUrl.searchParams.get('secret');
+  if (secretParam === PUBLISH_SECRET) {
+    return true;
+  }
+
+  return false;
+}
+
+// Handle GET requests (Vercel cron jobs use GET by default)
+export async function GET(request: NextRequest) {
+  if (!isAuthorized(request)) {
+    return NextResponse.json({ error: 'Unauthorized' }, { status: 401 });
+  }
+  return processPublish();
+}
+
+// Handle POST requests (for manual triggers)
+export async function POST(request: NextRequest) {
+  if (!isAuthorized(request)) {
+    return NextResponse.json({ error: 'Unauthorized' }, { status: 401 });
+  }
+  return processPublish();
+}
+

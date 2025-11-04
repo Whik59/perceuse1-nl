@@ -1,0 +1,139 @@
+{
+  "categoryId": 25,
+  "categoryNameCanonical": "Perceuses Filaire avec Variateur de Vitesse",
+  "slug": "perceuses-filaire-standard/perceuses-filaire-avec-variateur-de-vitesse",
+  "parentCategoryId": 21,
+  "level": 1,
+  "description": "Perceuses filaires avec variateur de vitesse pour un travail précis. Idéales pour bois, métal.",
+  "content": "<div><h2>Maîtrisez Chaque Perçage avec nos Perceuses Filaire à Variateur de Vitesse</h2><p>Découvrez notre gamme de <strong>perceuses filaires avec variateur de vitesse</strong>, conçues pour offrir une précision et une puissance inégalées. Que vous soyez un professionnel exigeant ou un passionné de bricolage, ces outils électroportatifs sont essentiels pour réaliser des travaux de perçage et de vissage sur une multitude de matériaux.</p><p>Le <strong>variateur de vitesse</strong> intégré est la clé d'un contrôle optimal. Il vous permet d'adapter la vitesse de rotation du mandrin en fonction du matériau à percer (bois, métal, plastique, etc.) et du diamètre de la mèche. Cette fonctionnalité garantit des trous nets, précis et sans éclats, tout en prolongeant la durée de vie de vos forets. Profitez d'une performance constante et d'une prise en main ergonomique pour tous vos projets, des plus simples aux plus complexes.</p><p>Opter pour une perceuse filaire, c'est choisir la fiabilité d'une alimentation continue, éliminant les contraintes de batterie et assurant une puissance maximale tout au long de vos sessions de travail. Nos modèles combinent robustesse, ergonomie et technologies avancées pour vous offrir une expérience de perçage supérieure. Explorez notre sélection et trouvez l'outil parfait pour vos exigences de précision et de performance.</p></div>",
+  "seo": {
+    "title": "Perceuses Filaire Variateur de Vitesse | Puissance & Précision",
+    "description": "Perceuses filaires avec variateur de vitesse pour un travail précis. Idéales pour bois, métal.",
+    "keywords": [
+      "perceuse filaire variateur de vitesse",
+      "perceuse à vitesse variable",
+      "perceuse électrique filaire",
+      "perçage précis",
+      "outil filaire puissant",
+      "perceuse pro",
+      "outil électroportatif"
+    ],
+    "enhancedAt": "2025-11-04T13:56:01.440375"
+  },
+  "faq": [
+    {
+      "question": "Pourquoi choisir une perceuse filaire avec variateur de vitesse ?",
+      "answer": "Une perceuse filaire offre une puissance constante et illimitée, sans dépendre d'une batterie. Le variateur de vitesse permet d'adapter la rotation au matériau (bois, métal, plastique) et à la tâche, garantissant un perçage précis et une meilleure finition."
+    },
+    {
+      "question": "À quoi sert spécifiquement le variateur de vitesse sur une perceuse ?",
+      "answer": "Le variateur de vitesse est essentiel pour contrôler la rapidité de la mèche. Il permet de démarrer lentement pour un positionnement exact, d'éviter la surchauffe du matériau ou du foret, et d'adapter l'outil aux différentes densités de matériaux, optimisant ainsi la qualité du perçage et la durée de vie de l'outil."
+    },
+    {
+      "question": "Quels types de travaux sont adaptés à une perceuse filaire à vitesse variable ?",
+      "answer": "Ces perceuses sont polyvalentes et conviennent à une multitude de tâches : perçage dans le bois, le métal, le plastique, la maçonnerie légère (si fonction percussion présente), vissage/dévissage de précision, et même ponçage léger avec les accessoires adaptés. Elles sont idéales pour les travaux prolongés ne nécessitant pas de mobilité extrême."
+    }
+  ],
+  "productCount": 0,
+  "enhancedAt": "2025-11-04T13:56:01.440388",
+  "comparisonTable": {
+    "title": "Comparaison des 3 meilleures Perceuses Filaire avec Variateur de Vitesse",
+    "columns": [
+      "Rang",
+      "Puissance (W)",
+      "Vitesse max. (tr/min)",
+      "Variateur de vitesse",
+      "Fonction percussion",
+      "Mandrin (mm)",
+      "Nombre de vitesses mécaniques",
+      "Coffret inclus",
+      "Marque",
+      "Prix",
+      "Évaluation"
+    ],
+    "products": [
+      {
+        "rank": 1,
+        "rang": "1",
+        "rangWithImage": "1 [IMAGE: https://m.media-amazon.com/images/I/817flzXyzUL._AC_UL320_.jpg]",
+        "name": "Perceuse percussion AEG 850W 56Nm coffret",
+        "Puissance (W)": "850",
+        "Vitesse max. (tr/min)": "3000",
+        "Variateur de vitesse": "Oui",
+        "Fonction percussion": "Oui",
+        "Mandrin (mm)": "13",
+        "Nombre de vitesses mécaniques": "2",
+        "Coffret inclus": "Oui",
+        "Marque": "AEG",
+        "Prix": "159.0€",
+        "Évaluation": "4.0/5",
+        "productUrl": "/product/850w-perceuse-percussion-aeg-56nm-coffret-test-avis",
+        "amazonUrl": "https://amazon.fr/dp/B00VKNTFIE/?tag=clickclickh01-21",
+        "image": "https://m.media-amazon.com/images/I/817flzXyzUL._AC_UL320_.jpg"
+      },
+      {
+        "rank": 2,
+        "rang": "2",
+        "rangWithImage": "2 [IMAGE: https://m.media-amazon.com/images/I/71RIN0fL6rL._AC_SL1500_.jpg]",
+        "name": "AEG Perceuse Percussion 705W 2800 tr/min Mandrin 13mm",
+        "Puissance (W)": "705",
+        "Vitesse max. (tr/min)": "2800",
+        "Variateur de vitesse": "Oui",
+        "Fonction percussion": "Oui",
+        "Mandrin (mm)": "13",
+        "Nombre de vitesses mécaniques": "1",
+        "Coffret inclus": "Non",
+        "Marque": "AEG",
+        "Prix": "111.0€",
+        "Évaluation": "4.3/5",
+        "productUrl": "/product/705w-aeg-perceuse-percussion-2800-tr-min-test-avis",
+        "amazonUrl": "https://amazon.fr/dp/B00OGLLO40/?tag=clickclickh01-21",
+        "image": "https://m.media-amazon.com/images/I/71RIN0fL6rL._AC_SL1500_.jpg"
+      },
+      {
+        "rank": 3,
+        "rang": "3",
+        "rangWithImage": "3 [IMAGE: https://m.media-amazon.com/images/I/61I-xyHk+AL._AC_SL1500_.jpg]",
+        "name": "Perceuse percussion 850W 230V 3000 tr/min",
+        "Puissance (W)": "850",
+        "Vitesse max. (tr/min)": "3000",
+        "Variateur de vitesse": "Oui",
+        "Fonction percussion": "Oui",
+        "Mandrin (mm)": "13",
+        "Nombre de vitesses mécaniques": "1",
+        "Coffret inclus": "Non",
+        "Marque": "Rigogo",
+        "Prix": "21.0€",
+        "Évaluation": "2.4/5",
+        "productUrl": "/product/850w-perceuse-percussion-230v-3000-tr-min-test-avis",
+        "amazonUrl": "https://amazon.fr/dp/B0B1Q813ZT/?tag=clickclickh01-21",
+        "image": "https://m.media-amazon.com/images/I/61I-xyHk+AL._AC_SL1500_.jpg"
+      }
+    ]
+  },
+  "buyingGuide": {
+    "title": "Guide d'Achat : Comment Choisir la Meilleure Perceuse Filaire avec Variateur de Vitesse ?",
+    "sections": [
+      {
+        "heading": "1. Puissance et Vitesse Adaptées",
+        "content": "La puissance (Watts) et la vitesse (tr/min) sont cruciales. Un variateur de vitesse permet d'adapter l'outil au matériau (bois, métal, maçonnerie), évitant la surchauffe ou les éclats. Pour un usage polyvalent, visez 700W et 2800 tr/min, comme l'AEG 705W. Une puissance élevée facilite le perçage difficile, tandis que le variateur assure la précision pour les tâches délicates."
+      },
+      {
+        "heading": "2. Type et Taille du Mandrin",
+        "content": "Le mandrin détermine la taille maximale des forets. Un mandrin auto-serrant de 13mm, comme celui de l'AEG, est idéal pour un changement rapide et une bonne tenue. Assurez-vous qu'il soit robuste pour éviter le glissement des mèches. Pour des travaux exigeants, privilégiez un mandrin métallique pour sa durabilité et sa fiabilité."
+      },
+      {
+        "heading": "3. Fonction Percussion et Réversibilité",
+        "content": "La fonction percussion est indispensable pour percer la maçonnerie et le béton. Si vos projets incluent ces matériaux, assurez-vous que la perceuse l'intègre. La réversibilité est pratique pour dévisser ou libérer un foret bloqué, augmentant la polyvalence de l'outil. C'est un atout majeur pour les perceuses polyvalentes."
+      },
+      {
+        "heading": "4. Ergonomie et Confort d'Utilisation",
+        "content": "L'ergonomie et le poids influencent le confort et la maîtrise. Une poignée souple, un bon équilibre et un poids raisonnable réduisent la fatigue lors d'utilisations prolongées. Recherchez un modèle avec poignée auxiliaire réglable pour une meilleure stabilité et précision, surtout avec les modèles plus puissants. Le confort d'utilisation est essentiel."
+      },
+      {
+        "heading": "5. Marque, Fiabilité et Budget",
+        "content": "Investissez dans une marque reconnue pour sa fiabilité et sa durabilité, comme AEG. Comparez les garanties et le service après-vente. Définissez votre budget en fonction de l'usage prévu; une perceuse plus chère peut offrir une meilleure longévité et plus de fonctionnalités, représentant un meilleur investissement à terme."
+      }
+    ]
+  }
+}

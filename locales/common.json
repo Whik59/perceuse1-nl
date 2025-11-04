@@ -1,42 +1,42 @@
 {
   "categories": {
-    "title": "Catégories de canapés",
+    "title": "Catégories de perceuses",
     "hero": {
-      "title": "Trouvez le canapé parfait pour vous",
-      "subtitle": "Découvrez notre grande sélection de canapés de qualité"
+      "title": "Trouvez la perceuse parfaite pour vous",
+      "subtitle": "Découvrez notre grande sélection de perceuses de qualité"
     },
-    "subtitle": "Explorez nos catégories spécialisées de canapés",
-    "helpDescription": "Notre équipe d'experts vous aide à trouver le canapé parfait"
+    "subtitle": "Explorez nos catégories spécialisées de perceuses",
+    "helpDescription": "Notre équipe d'experts vous aide à trouver la perceuse parfaite"
   },
-  "siteName": "Votre canapé parfait",
-  "companyName": "Canapé SARL",
-  "domainName": "acheter-canapé.fr",
-  "defaultProductCategory": "canapés",
+  "siteName": "Votre perceuse parfaite",
+  "companyName": "Perceuse SARL",
+  "domainName": "acheter-perceuse.fr",
+  "defaultProductCategory": "perceuses",
   "navigation": {
     "about": "À propos"
   },
-  "products": "Canapés",
-  "productNotFound": "Canapé introuvable",
+  "products": "Perceuses",
+  "productNotFound": "Perceuse introuvable",
   "support": {
     "title": "Service client",
-    "subtitle": "Nous sommes là pour répondre à toutes vos questions sur nos canapés",
+    "subtitle": "Nous sommes là pour répondre à toutes vos questions sur nos perceuses",
     "faq": {
       "title": "Questions fréquentes",
       "categoryTitle": "Questions fréquentes",
-      "subtitle": "Trouvez rapidement des réponses à vos questions sur nos canapés, la livraison, les retours et plus encore.",
+      "subtitle": "Trouvez rapidement des réponses à vos questions sur nos perceuses, la livraison, les retours et plus encore.",
       "contactCta": "Vous ne trouvez pas de réponse à votre question ?",
       "contactTeam": "Contactez notre équipe",
       "sendEmail": "Envoyer un e-mail",
       "questions": [
         {
           "id": "1",
-          "question": "Combien de temps la qualité des canapés dure-t-elle ?",
-          "answer": "Nos canapés sont construits pour durer et peuvent selon le modèle durer de 5 à 15 ans. Ils sont optimisés pour un usage intensif et garantissent d'excellentes performances et fiabilité pour chaque usage."
+          "question": "Combien de temps la qualité des perceuses dure-t-elle ?",
+          "answer": "Nos perceuses sont construites pour durer et peuvent selon le modèle durer de 5 à 15 ans. Elles sont optimisées pour un usage intensif et garantissent d'excellentes performances et fiabilité pour chaque usage."
         },
         {
           "id": "2",
-          "question": "Les canapés sont-ils confortables ?",
-          "answer": "Absolument. Tous nos canapés répondent aux normes de confort les plus strictes. Ils disposent de matériaux de haute qualité, d'une construction robuste et de caractéristiques de confort testées comme un rembourrage dense et des structures résistantes."
+          "question": "Les perceuses sont-elles puissantes ?",
+          "answer": "Absolument. Toutes nos perceuses répondent aux normes de puissance les plus strictes. Elles disposent de moteurs de haute qualité, d'une construction robuste et de caractéristiques testées comme un couple élevé et des batteries longue durée."
         },
         {
           "id": "3",
@@ -45,87 +45,48 @@
         },
         {
           "id": "4",
-          "question": "Puis-je retourner un canapé si je ne suis pas satisfait ?",
-          "answer": "Oui, nous offrons une garantie de satisfaction de 30 jours ou remboursement. Si vous n'êtes pas entièrement satisfait de votre achat, vous pouvez retourner le canapé dans son emballage d'origine pour un remboursement complet."
+          "question": "Puis-je retourner une perceuse si je ne suis pas satisfait ?",
+          "answer": "Oui, nous offrons une garantie de satisfaction de 30 jours ou remboursement. Si vous n'êtes pas entièrement satisfait de votre achat, vous pouvez retourner la perceuse dans son emballage d'origine pour un remboursement complet."
         },
         {
           "id": "5",
-          "question": "Comment choisir la bonne taille de canapé ?",
-          "answer": "Nos canapés sont disponibles en plusieurs tailles. Vous devez mesurer votre espace et choisir un canapé qui s'adapte confortablement. De nombreux modèles offrent différentes configurations et options d'assise. Certains ont également des fonctionnalités comme des canapés modulaires ou extensibles pour une flexibilité maximale."
+          "question": "Comment choisir la bonne perceuse ?",
+          "answer": "Nos perceuses sont disponibles en plusieurs types (visseuse, visseuse-dévisseuse, perçeuse, visseuse à chocs, etc.). Vous devez identifier votre besoin principal et choisir une perceuse qui s'adapte confortablement à votre usage. De nombreux modèles offrent différentes configurations et options de couple. Certains ont également des fonctionnalités comme des batteries amovibles ou des variateurs de vitesse pour une flexibilité maximale."
         },
         {
           "id": "6",
-          "question": "Quelles sont les options de tissu disponibles ?",
-          "answer": "La plupart de nos canapés offrent différents choix de tissu comme le cuir, le tissu, le velours et d'autres matériaux. Certains modèles premium offrent des fonctionnalités supplémentaires comme des housses amovibles, des tissus résistants aux taches et diverses finitions pour un confort et un style optimaux."
+          "question": "Quelles sont les options de batterie disponibles ?",
+          "answer": "La plupart de nos perceuses offrent différents choix de batterie comme le lithium-ion, le nickel-cadmium et d'autres technologies. Certains modèles premium offrent des fonctionnalités supplémentaires comme des batteries amovibles, des chargeurs rapides et diverses capacités pour une autonomie et une performance optimales."
         },
         {
           "id": "7",
-          "question": "Y a-t-il une garantie sur les canapés ?",
-          "answer": "Tous nos canapés ont une garantie fabricant de 2 ans qui couvre les défauts de fabrication. Cette garantie complète vos droits légaux de consommateur. Gardez votre facture et contactez notre service client pour faire valoir la garantie."
+          "question": "Y a-t-il une garantie sur les perceuses ?",
+          "answer": "Toutes nos perceuses ont une garantie fabricant de 2 ans qui couvre les défauts de fabrication. Cette garantie complète vos droits légaux de consommateur. Gardez votre facture et contactez notre service client pour faire valoir la garantie."
         },
         {
           "id": "8",
-          "question": "Comment nettoyer et entretenir mon canapé ?",
-          "answer": "L'entretien est très simple : utilisez un chiffon doux et sec pour nettoyer l'extérieur. Évitez les produits chimiques agressifs. Les housses peuvent être nettoyées avec un détergent doux. Inspectez régulièrement le canapé et nettoyez-le selon les instructions du fabricant."
+          "question": "Comment nettoyer et entretenir ma perceuse ?",
+          "answer": "L'entretien est très simple : utilisez un chiffon doux et sec pour nettoyer l'extérieur. Évitez les produits chimiques agressifs. Les batteries peuvent être nettoyées avec un chiffon humide. Inspectez régulièrement la perceuse et nettoyez-la selon les instructions du fabricant."
         }
-      ],
-      "deliveryTime": {
-        "question": "Combien de temps dure la livraison ?",
-        "answer": "Les délais de livraison dépendent de votre emplacement. Pour la France, la livraison standard prend 2-3 jours ouvrables. Pour les autres pays européens, le délai est de 3-5 jours ouvrables. Les commandes sont traitées sous 24 heures (jours ouvrables) et vous recevrez un e-mail de confirmation avec le numéro de suivi."
-      },
-      "returns": {
-        "question": "Quelle est la politique de retour ?",
-        "answer": "Nous offrons une garantie de satisfaction de 30 jours. Vous pouvez retourner vos canapés dans leur emballage d'origine si vous n'êtes pas entièrement satisfait. Les frais de retour sont à votre charge, sauf en cas de défaut de fabrication. Le remboursement est traité dans les 5-7 jours ouvrables après réception du produit."
-      },
-      "warranty": {
-        "question": "Quelle garantie ont les canapés ?",
-        "answer": "Tous nos canapés ont une garantie fabricant de 2 ans qui couvre les défauts de fabrication et les problèmes techniques qui ne sont pas causés par l'utilisateur. Cette garantie complète vos droits légaux de consommateur. Gardez votre facture et contactez notre service client pour faire valoir la garantie."
-      },
-      "payment": {
-        "question": "Quels modes de paiement acceptez-vous ?",
-        "answer": "Nous acceptons toutes les cartes de crédit et de débit courantes (Visa, Mastercard, American Express), PayPal, virement bancaire et paiement à la livraison. Tous les paiements sont traités en toute sécurité via Amazon et garantissent une sécurité maximale pour vos transactions."
-      },
-      "tracking": {
-        "question": "Comment puis-je suivre ma commande ?",
-        "answer": "Une fois votre commande traitée, vous recevrez un e-mail de confirmation avec le numéro de suivi. Vous pouvez suivre votre colis directement sur le site Web Amazon ou avec le numéro de suivi sur le site Web du transporteur. Vous pouvez également contacter notre service client pour des mises à jour."
-      }
-    },
-    "contact": {
-      "title": "Contactez-nous",
-      "subjectLabel": "Sujet",
-      "subjectPlaceholder": "Sélectionner un sujet",
-      "emailLabel": "Votre e-mail",
-      "emailPlaceholder": "votre@email.fr",
-      "messageLabel": "Message",
-      "messagePlaceholder": "Décrivez votre question ici...",
-      "sendWhatsApp": "Envoyer via WhatsApp",
-      "whatsappResponse": "Nous répondons rapidement via WhatsApp",
-      "subjects": {
-        "order": "Question sur une commande",
-        "refund": "Demande de remboursement",
-        "exchange": "Échange de produit",
-        "quality": "Problème de qualité",
-        "delivery": "Question sur la livraison",
-        "other": "Autre"
-      }
+      ]
     }
   },
   "product": {
-    "alsoLikeSubtitle": "Autres canapés qui pourraient vous intéresser",
-    "ourShop": "acheter-canapé.fr",
+    "alsoLikeSubtitle": "Autres perceuses qui pourraient vous intéresser",
+    "ourShop": "acheter-perceuse.fr",
     "whyChoose": {
       "subtitle": "Découvrez les principales fonctionnalités et avantages de ce produit"
     },
     "altTexts": {
       "ourShop": "Notre boutique",
-      "professionalTools": "Canapés professionnels",
-      "professionalTools2": "Canapés professionnels 2"
+      "professionalTools": "Perceuses professionnelles",
+      "professionalTools2": "Perceuses professionnelles 2"
     }
   },
   "hero": {
     "expertise": {
-      "title": "Canapés parfaits !",
-      "subtitle": "Confort et style exceptionnels. Qualité et durabilité garanties.",
+      "title": "Perceuses parfaites !",
+      "subtitle": "Puissance et performance exceptionnelles. Qualité et durabilité garanties.",
       "cta": "Acheter maintenant !"
     },
     "trust": {
@@ -137,16 +98,16 @@
     },
     "features": {
       "quality": {
-        "title": "Confort premium",
-        "description": "Jusqu'à 99,9% de confort standard. Parfait pour un usage intensif sans compromis."
+        "title": "Puissance premium",
+        "description": "Jusqu'à 99,9% de performance standard. Parfait pour un usage intensif sans compromis."
       },
       "design": {
-        "title": "Design élégant",
-        "description": "Design élégant et contrôle pour un usage facile. S'adapte à différents styles d'intérieur."
+        "title": "Design ergonomique",
+        "description": "Design ergonomique et contrôle pour un usage facile. S'adapte à différents projets de bricolage."
       },
       "innovation": {
         "title": "Technologie avancée",
-        "description": "Technologie de rembourrage 360°. Qualité constante et résultats parfaits pour chaque utilisation."
+        "description": "Technologie de couple 360°. Qualité constante et résultats parfaits pour chaque utilisation."
       },
       "support": {
         "title": "Service client premium",
@@ -157,43 +118,43 @@
   "homepage": {
     "hero": {
       "featured": {
-        "title": "Canapés parfaits !",
-        "subtitle": "Confort et style exceptionnels. Qualité et durabilité garanties.",
-        "loading": "Votre canapé est en cours de chargement..."
+        "title": "Perceuses parfaites !",
+        "subtitle": "Puissance et performance exceptionnelles. Qualité et durabilité garanties.",
+        "loading": "Votre perceuse est en cours de chargement..."
        
       }
     },
     "whyChoose": {
-      "subtitle": "Découvrez les avantages exclusifs qui font de nous le meilleur choix pour les canapés",
+      "subtitle": "Découvrez les avantages exclusifs qui font de nous le meilleur choix pour les perceuses",
       "advantage1": {
         "title": "Qualité premium",
-        "description": "Canapés de la plus haute qualité, développés avec des matériaux durables et une technologie avancée pour des performances maximales."
+        "description": "Perceuses de la plus haute qualité, développées avec des matériaux durables et une technologie avancée pour des performances maximales."
       },
       "advantage3": {
         "title": "Support spécialisé",
-        "description": "Équipe de service client spécialisée pour les canapés. Nous vous aidons avec toutes vos questions ou problèmes que vous pourriez avoir."
+        "description": "Équipe de service client spécialisée pour les perceuses. Nous vous aidons avec toutes vos questions ou problèmes que vous pourriez avoir."
       },
       "cta": "Rejoignez nos plus de 15 000 clients satisfaits"
     }
   },
   "metadata": {
-    "title": "Acheter un canapé - Les meilleurs canapés en comparaison",
-    "description": "Découvrez les meilleurs canapés avec des avis détaillés et des comparaisons. Livraison gratuite et meilleurs prix garantis."
+    "title": "Acheter une perceuse - Les meilleures perceuses en comparaison",
+    "description": "Découvrez les meilleures perceuses avec des avis détaillés et des comparaisons. Livraison gratuite et meilleurs prix garantis."
   },
   "about": {
     "hero": {
       "title": "À propos",
-      "subtitle": "Votre partenaire de confiance pour des canapés de qualité et des conseils d'experts",
+      "subtitle": "Votre partenaire de confiance pour des perceuses de qualité et des conseils d'experts",
       "expertise": "Sélection experte",
       "trusted": "Fiable par des milliers",
       "customers": "Clients satisfaits"
     },
-    "introduction": "Nous sommes spécialisés dans la sélection et l'évaluation des meilleurs canapés sur le marché. Avec des années d'expérience et une connaissance approfondie de différentes catégories de canapés, nous vous aidons à faire le bon choix selon vos besoins.\n\nNotre équipe d'experts teste et évalue soigneusement les canapés, afin que vous obteniez uniquement la plus haute qualité. Nous travaillons avec Amazon pour vous offrir l'accès à une large gamme de canapés à des prix compétitifs.",
-    "mission": "Notre mission est de vous aider à trouver le canapé parfait qui répond à vos attentes et à votre budget. Nous croyons que tout le monde devrait avoir accès à des canapés de qualité, soutenus par des conseils d'experts et un excellent service client.",
+    "introduction": "Nous sommes spécialisés dans la sélection et l'évaluation des meilleures perceuses sur le marché. Avec des années d'expérience et une connaissance approfondie de différentes catégories de perceuses, nous vous aidons à faire le bon choix selon vos besoins.\n\nNotre équipe d'experts teste et évalue soigneusement les perceuses, afin que vous obteniez uniquement la plus haute qualité. Nous travaillons avec Amazon pour vous offrir l'accès à une large gamme de perceuses à des prix compétitifs.",
+    "mission": "Notre mission est de vous aider à trouver la perceuse parfaite qui répond à vos attentes et à votre budget. Nous croyons que tout le monde devrait avoir accès à des perceuses de qualité, soutenues par des conseils d'experts et un excellent service client.",
     "missionTitle": "Notre Mission",
     "whyChooseUs": {
-      "quality": "Seuls les meilleurs canapés sélectionnés par des experts",
-      "expertise": "Années d'expérience dans l'évaluation et la sélection de canapés",
+      "quality": "Seules les meilleures perceuses sélectionnées par des experts",
+      "expertise": "Années d'expérience dans l'évaluation et la sélection de perceuses",
       "customerService": "Excellent service client et support",
       "amazonPartnership": "Partenaire Amazon officiel pour des achats sécurisés",
       "localSupport": "Support local en français",
@@ -201,12 +162,12 @@
     },
     "whyChooseUsTitle": "Pourquoi Nous Choisir ?",
     "whyChooseUsSubtitle": "Découvrez ce qui nous distingue de la concurrence",
-    "expertise": "Notre expertise réside dans le test et l'évaluation approfondis des canapés avant de les recommander. Nous comprenons les nuances des différentes catégories de canapés et pouvons vous aider à faire le bon choix en fonction de vos besoins spécifiques et de votre budget.\n\nNous travaillons en étroite collaboration avec les fabricants et les vendeurs pour suivre les derniers canapés et tendances, afin que vous soyez toujours au courant des meilleures options sur le marché.",
+    "expertise": "Notre expertise réside dans le test et l'évaluation approfondis des perceuses avant de les recommander. Nous comprenons les nuances des différentes catégories de perceuses et pouvons vous aider à faire le bon choix en fonction de vos besoins spécifiques et de votre budget.\n\nNous travaillons en étroite collaboration avec les fabricants et les vendeurs pour suivre les dernières perceuses et tendances, afin que vous soyez toujours au courant des meilleures options sur le marché.",
     "expertiseTitle": "Notre Expertise",
     "values": {
       "quality": {
         "title": "Qualité",
-        "description": "Nous n'acceptons que les canapés de la plus haute qualité et les testons soigneusement avant de les recommander."
+        "description": "Nous n'acceptons que les perceuses de la plus haute qualité et les testons soigneusement avant de les recommander."
       },
       "trust": {
         "title": "Confiance",
@@ -218,61 +179,43 @@
       },
       "innovation": {
         "title": "Innovation",
-        "description": "Nous restons à jour avec les dernières tendances et technologies pour vous offrir les meilleurs canapés."
+        "description": "Nous restons à jour avec les dernières tendances et technologies pour vous offrir les meilleures perceuses."
       }
     },
     "valuesTitle": "Nos Valeurs",
-    "valuesSubtitle": "Les principes qui nous guident dans tout ce que nous faisons",
-    "trustSignals": {
-      "amazonPartner": "Partenaire Amazon officiel",
-      "securePayment": "Paiement 100% sécurisé",
-      "fastDelivery": "Livraison rapide",
-      "customerSupport": "Service client 24/7"
-    },
-    "trustSignalsTitle": "Pourquoi Nous Faire Confiance ?",
-    "trustSignalsSubtitle": "Votre confiance est notre bien le plus précieux",
-    "contact": {
-      "title": "Contactez-nous",
-      "subtitle": "Nous sommes là pour vous aider avec toutes vos questions",
-      "email": "E-mail",
-      "phone": "Téléphone",
-      "responseTime": "Temps de réponse",
-      "button": "Nous Contacter"
-    },
-    "contactTitle": "Contactez-nous",
-    "contactSubtitle": "Nous sommes là pour vous aider avec toutes vos questions"
+    "valuesSubtitle": "Les principes qui nous guident dans tout ce que nous faisons"
   },
   "siteConfig": {
     "language": "fr",
     "locale": "fr-FR",
     "site": {
-      "name": "Canapés",
-      "description": "Trouvez le canapé parfait. Grande sélection de canapés, canapés d'angle et accessoires pour canapés. Prix incroyables et livraison rapide !",
-      "url": "https://acheter-canapé.fr",
+      "name": "Perceuses",
+      "description": "Trouvez la perceuse parfaite. Grande sélection de perceuses, visseuses et accessoires pour perceuses. Prix incroyables et livraison rapide !",
+      "url": "https://acheter-perceuse.fr",
       "logo": "/logo.png",
       "favicon": "/favicon.ico"
     },
     "seo": {
-      "defaultTitle": "Canapés - Canapés et accessoires pour canapés",
-      "titleTemplate": "%s | Canapés",
-      "defaultDescription": "Trouvez le canapé parfait. Grande sélection de canapés, canapés d'angle et accessoires pour canapés. Prix incroyables et livraison rapide !",
+      "defaultTitle": "Perceuses - Perceuses et accessoires pour perceuses",
+      "titleTemplate": "%s | Perceuses",
+      "defaultDescription": "Trouvez la perceuse parfaite. Grande sélection de perceuses, visseuses et accessoires pour perceuses. Prix incroyables et livraison rapide !",
       "keywords": [
-        "Canapés",
-        "Canapés d'angle",
-        "Accessoires pour canapés",
-        "Acheter un canapé",
-        "Offres de canapés",
-        "Canapés pas chers",
-        "Meilleurs canapés",
-        "Canapés professionnels",
-        "Canapés fiables"
+        "Perceuses",
+        "Visseuses",
+        "Accessoires pour perceuses",
+        "Acheter une perceuse",
+        "Offres de perceuses",
+        "Perceuses pas chères",
+        "Meilleures perceuses",
+        "Perceuses professionnelles",
+        "Perceuses fiables"
       ],
-      "ogImage": "/og-image-canapes.jpg"
+      "ogImage": "/og-image-perceuses.jpg"
     },
     "business": {
-      "email": "info@acheter-canapé.fr",
+      "email": "info@acheter-perceuse.fr",
       "phone": "+33 1 23 45 67 89",
-      "address": "Rue du Canapé 1, 75001 Paris, France",
+      "address": "Rue de la Perceuse 1, 75001 Paris, France",
       "socialMedia": {
         "facebook": "",
         "instagram": "",
@@ -280,174 +223,16 @@
       }
     },
     "affiliate": {
-      "amazonTag": "canapes-21",
+      "amazonTag": "perceuses-21",
       "disclaimer": "En tant que partenaire Amazon, nous gagnons sur les ventes éligibles."
-    },
-    "features": {
-      "expertReviews": {
-        "enabled": true,
-        "message": "Avis d'experts et tests détaillés"
-      },
-      "priceComparison": {
-        "enabled": true,
-        "message": "Comparaison de prix en temps réel"
-      },
-      "buyingGuides": {
-        "enabled": true,
-        "message": "Conseils d'achat détaillés"
-      }
-    }
-  },
-  "footer": {
-    "affiliateDisclaimer": "Ce site Web contient des liens d'affiliation. Nous pouvons recevoir une commission lorsque vous effectuez un achat via nos liens, sans frais supplémentaires pour vous. Cela nous aide à maintenir le site Web gratuit et à vous fournir des avis et comparaisons précieux.",
-    "legal": {
-      "mentionsLegales": "Mentions légales",
-      "politiqueConfidentialite": "Politique de confidentialité",
-      "cgu": "Conditions générales",
-      "cookies": "Politique des cookies",
-      "contact": "Contact",
-      "allRightsReserved": "Tous droits réservés",
-      "routes": {
-        "mentionsLegales": "legal",
-        "politiqueConfidentialite": "privacy",
-        "cgu": "terms",
-        "cookies": "cookie-policy",
-        "contact": "contact"
-      }
-    }
-  },
-  "legal": {
-    "mentionsLegales": {
-      "title": "Mentions légales",
-      "description": "Mentions légales du site Web {domainName}",
-      "editeur": {
-        "title": "Éditeur du site Web",
-        "content": "Ce site Web est édité par Canapé SARL, située en France. Numéro SIRET : 12345678901234, Numéro TVA : FR12345678901. Directeur de publication : le directeur général de Canapé SARL."
-      },
-      "hebergeur": {
-        "title": "Hébergement",
-        "content": "Le site Web est hébergé par Vercel Inc., 340 S Lemon Ave #4133, Walnut, CA 91789, États-Unis. Pour toute question concernant l'hébergement, vous pouvez contacter Vercel directement."
-      },
-      "responsable": {
-        "title": "Responsable de la publication",
-        "content": "Le responsable de la publication est le directeur général de Canapé SARL, joignable via info@acheter-canapé.fr ou par téléphone au +33 1 23 45 67 89."
-      },
-      "propriete": {
-        "title": "Propriété intellectuelle",
-        "content": "Ce site Web est soumis à la législation française et internationale concernant le droit d'auteur et la propriété intellectuelle. Tous droits de reproduction réservés, y compris pour les documents téléchargeables et les représentations iconographiques et photographiques. La reproduction totale ou partielle de ce site Web sur support électronique est strictement interdite, sauf autorisation expresse du directeur de publication."
-      },
-      "liens": {
-        "title": "Hyperliens",
-        "content": "Ce site Web peut contenir des liens vers d'autres sites Web. Nous ne sommes pas responsables du contenu de ces sites externes et ne pouvons être tenus responsables des dommages résultant de leur utilisation."
-      },
-      "contact": {
-        "title": "Contact",
-        "content": "Pour toute question concernant ces mentions légales, vous pouvez nous contacter via info@acheter-canapé.fr ou par courrier à Canapé SARL, Boîte postale 123, 75001 Paris."
-      }
-    },
-    "politiqueConfidentialite": {
-      "title": "Politique de confidentialité",
-      "description": "Politique de confidentialité du site Web {domainName}",
-      "introduction": {
-        "title": "Introduction",
-        "content": "Cette politique de confidentialité décrit comment Canapé SARL collecte, utilise et protège vos données personnelles lorsque vous visitez notre site Web acheter-canapé.fr."
-      },
-      "collecte": {
-        "title": "Collecte de données",
-        "content": "Nous collectons les données que vous nous fournissez directement (nom, adresse e-mail) ainsi que les données collectées automatiquement lors de votre navigation (adresse IP, cookies, pages visitées). Ces informations sont collectées conformément au RGPD."
-      },
-      "utilisation": {
-        "title": "Utilisation des données",
-        "content": "Vos données personnelles sont utilisées pour : améliorer notre site Web, fournir nos services, envoyer des communications marketing (avec votre consentement) et respecter nos obligations légales."
-      },
-      "cookies": {
-        "title": "Cookies",
-        "content": "Notre site Web utilise des cookies pour améliorer votre expérience de navigation. Vous pouvez gérer vos préférences de cookies via notre bannière de consentement ou les paramètres de votre navigateur."
-      },
-      "droits": {
-        "title": "Vos droits",
-        "content": "Conformément au RGPD, vous disposez des droits suivants : accès à vos données, rectification, suppression, limitation du traitement, portabilité des données et opposition au traitement. Pour exercer ces droits, contactez-nous via info@acheter-canapé.fr."
-      },
-      "contact": {
-        "title": "Contact",
-        "content": "Pour toute question concernant cette politique de confidentialité, vous pouvez contacter notre délégué à la protection des données via info@acheter-canapé.fr ou par courrier à Canapé SARL, Boîte postale 123, 75001 Paris."
-      }
-    },
-    "cgu": {
-      "title": "Conditions générales",
-      "description": "Conditions générales du site Web {domainName}",
-      "objet": {
-        "title": "Objet",
-        "content": "Ces conditions générales régissent l'utilisation du site Web acheter-canapé.fr édité par Canapé SARL. L'utilisation du site Web implique l'acceptation pleine et entière de ces conditions générales."
-      },
-      "acceptation": {
-        "title": "Acceptation des conditions",
-        "content": "L'accès et l'utilisation du site Web sont soumis à ces conditions générales. En accédant au site Web, vous reconnaissez avoir pris connaissance de ces conditions et vous vous engagez à les respecter."
-      },
-      "services": {
-        "title": "Services proposés",
-        "content": "Le site Web acheter-canapé.fr fournit des informations, des avis et des comparaisons sur les canapés. Ces informations sont fournies à titre informatif et ne constituent pas un conseil personnel."
-      },
-      "responsabilite": {
-        "title": "Responsabilité",
-        "content": "L'utilisateur est seul responsable de l'utilisation qu'il fait des informations du site Web. Canapé SARL ne peut être tenue responsable des dommages directs ou indirects résultant de l'utilisation du site Web."
-      },
-      "modification": {
-        "title": "Modification des conditions générales",
-        "content": "Nous nous réservons le droit de modifier ces conditions générales à tout moment. Les modifications prennent effet dès leur publication sur le site Web. Il est de votre responsabilité de consulter régulièrement ces conditions."
-      }
-    },
-    "cookies": {
-      "title": "Politique des cookies",
-      "description": "Politique des cookies du site Web {domainName}",
-      "definition": {
-        "title": "Qu'est-ce qu'un cookie ?",
-        "content": "Un cookie est un petit fichier texte qui est placé sur votre ordinateur, tablette ou smartphone lorsque vous visitez un site Web. Il permet au site Web de mémoriser vos actions et préférences pendant une certaine période."
-      },
-      "types": {
-        "title": "Types de cookies utilisés",
-        "content": "Notre site Web utilise différents types de cookies : cookies techniques (nécessaires au fonctionnement), cookies analytiques (Google Analytics), cookies de préférences (mémorisation de vos choix) et cookies de médias sociaux (boutons de partage)."
-      },
-      "utilisation": {
-        "title": "Utilisation des cookies",
-        "content": "Nous utilisons des cookies pour améliorer votre expérience de navigation, analyser le trafic du site Web, personnaliser le contenu et mesurer l'efficacité de nos campagnes publicitaires."
-      },
-      "gestion": {
-        "title": "Gestion de vos préférences",
-        "content": "Vous pouvez accepter ou refuser les cookies via notre bannière de consentement. Vous pouvez également configurer votre navigateur pour bloquer les cookies, mais cela peut affecter le fonctionnement du site Web."
-      },
-      "contact": {
-        "title": "Contact",
-        "content": "Pour toute question concernant notre utilisation des cookies, vous pouvez nous contacter via info@acheter-canapé.fr ou consulter notre politique de confidentialité."
-      }
-    },
-    "contact": {
-      "title": "Contact",
-      "description": "Page de contact du site Web {domainName}",
-      "information": {
-        "title": "Informations générales",
-        "content": "Avez-vous une question sur nos canapés ou avez-vous besoin d'aide ? Notre équipe est là pour vous. N'hésitez pas à nous contacter pour des informations ou un support."
-      },
-      "contact": {
-        "title": "Contactez-nous",
-        "content": "E-mail : info@acheter-canapé.fr\nTéléphone : +33 1 23 45 67 89\nAdresse : Canapé SARL, Boîte postale 123, 75001 Paris\n\nNous répondons à votre message dans les plus brefs délais."
-      },
-      "horaires": {
-        "title": "Heures d'ouverture",
-        "content": "Notre service client est disponible du lundi au vendredi de 09h00 à 18h00. En dehors de ces heures, vous pouvez laisser un message et nous répondrons dans les plus brefs délais."
-      },
-      "reponse": {
-        "title": "Temps de réponse",
-        "content": "Nous nous efforçons de répondre aux demandes par e-mail dans les 24 heures et aux demandes par courrier dans les 48 heures."
-      }
     }
   },
   "author": {
     "id": "author",
     "name": "Nathan",
-    "title": "Expert en Canapés",
-    "bio": " Passionné par les canapés et le mobilier d'intérieur depuis plus de 12 ans. Ce qui a commencé comme un hobby dans mon salon a évolué vers une expertise dans le test et l'analyse de centaines de canapés - des canapés compacts aux modèles professionnels puissants. J'ai testé chaque type et je comprends les différences entre les marques comme Roche Bobois, Ligne Roset, Miliboo et Maisons du Monde. Grâce à des tests pratiques, je vous aide à trouver le canapé parfait qui correspond à vos projets et à votre budget. Après des années de tests, j'ai créé {domainName} pour partager mes connaissances et vous aider à faire le bon choix.",
-    "expertise": "Canapés, Canapés d'angle, Canapés convertibles, Mobilier d'intérieur, Canapés professionnels, Décoration d'intérieur, Aménagement, Rénovation",
+    "title": "Expert en Perceuses",
+    "bio": " Passionné par les perceuses et l'outillage électroportatif depuis plus de 12 ans. Ce qui a commencé comme un hobby dans mon atelier a évolué vers une expertise dans le test et l'analyse de centaines de perceuses - des perceuses compactes aux modèles professionnels puissants. J'ai testé chaque type et je comprends les différences entre les marques comme Bosch, Makita, DeWalt et Black+Decker. Grâce à des tests pratiques, je vous aide à trouver la perceuse parfaite qui correspond à vos projets et à votre budget. Après des années de tests, j'ai créé {domainName} pour partager mes connaissances et vous aider à faire le bon choix.",
+    "expertise": "Perceuses, Visseuses, Visseuses-dévisseuses, Outillage électroportatif, Perceuses professionnelles, Bricolage, Rénovation, Travaux",
     "experience": "12+ ans d'expérience",
     "image": "author.png",
     "publishedDate": "2024-01-01",

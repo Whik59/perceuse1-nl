@@ -1,0 +1,169 @@
+{
+  "categoryId": 15,
+  "categoryNameCanonical": "Perceuses à Choc Makita",
+  "slug": "perceuses-a-choc/perceuses-a-choc-makita",
+  "parentCategoryId": 11,
+  "level": 1,
+  "description": "Découvrez notre gamme de perceuses à choc Makita. Robustesse, puissance et fiabilité pour vos travaux.",
+  "content": "<div><h2>Découvrez la Puissance et la Fiabilité des Perceuses à Choc Makita</h2><p>Pour tous vos travaux exigeants nécessitant de percer des matériaux résistants, la <strong>perceuse à choc Makita</strong> est l'outil indispensable. Reconnues pour leur robustesse, leur performance et leur fiabilité, les perceuses à percussion Makita sont le choix des professionnels et des bricoleurs avertis. Que vous ayez besoin de percer du béton, de la maçonnerie ou d'autres surfaces dures, la technologie de frappe axiale combinée à une rotation puissante assure une efficacité incomparable.</p><p>Notre gamme comprend des modèles variés, des <strong>perceuses à choc sans fil Makita</strong> offrant une liberté de mouvement totale grâce aux batteries 18V LXT ou aux systèmes 40V XGT de nouvelle génération, aux versions filaires pour une puissance constante. Chaque <strong>perceuse visseuse à percussion Makita</strong> est conçue pour offrir un confort d'utilisation optimal, avec des designs ergonomiques et des fonctionnalités innovantes telles que l'anti-vibration et les moteurs sans charbon (Brushless) pour une durée de vie prolongée et une meilleure autonomie.</p><p>Investir dans une <strong>perceuse à choc Makita</strong>, c'est choisir un outil électroportatif de haute qualité, capable de relever tous les défis de vos chantiers ou de vos projets personnels. Explorez notre sélection et trouvez la perceuse à percussion qui correspond parfaitement à vos besoins en puissance, en maniabilité et en performance.</p></div>",
+  "seo": {
+    "title": "Perceuses à Choc Makita | Puissance & Performance Pro",
+    "description": "Découvrez notre gamme de perceuses à choc Makita. Robustesse, puissance et fiabilité pour vos travaux.",
+    "keywords": [
+      "perceuse à choc Makita",
+      "Makita sans fil",
+      "perceuse percussion",
+      "outil électroportatif",
+      "perceuse visseuse choc"
+    ],
+    "enhancedAt": "2025-11-04T13:56:10.785709"
+  },
+  "faq": [
+    {
+      "question": "Quelle est la différence entre une perceuse standard et une perceuse à choc Makita ?",
+      "answer": "Une perceuse à choc Makita combine un mouvement de rotation avec des impacts axiaux pour percer efficacement des matériaux durs comme le béton ou la maçonnerie. Une perceuse standard est principalement conçue pour le bois, le métal ou le plastique, sans fonction de frappe."
+    },
+    {
+      "question": "Comment choisir la perceuse à choc Makita adaptée à mes besoins ?",
+      "answer": "Considérez la puissance (tension de la batterie ou wattage), la force de frappe (en Joules), la fréquence de frappe et le régime. Les modèles sans fil (18V LXT, 40V XGT) offrent une grande mobilité, tandis que les modèles filaires garantissent une puissance constante pour les travaux lourds. Le type de mandrin (SDS+ ou auto-serrant) est aussi important selon vos forets."
+    },
+    {
+      "question": "Les batteries Makita sont-elles interchangeables entre les outils à choc ?",
+      "answer": "Oui, la plupart des perceuses à choc Makita s'inscrivent dans des écosystèmes de batteries spécifiques comme le 18V LXT ou le 40V XGT. Cela signifie que vous pouvez utiliser la même batterie sur de nombreux outils Makita compatibles de la même gamme, offrant flexibilité et économie."
+    }
+  ],
+  "productCount": 0,
+  "enhancedAt": "2025-11-04T13:56:10.785723",
+  "comparisonTable": {
+    "title": "Comparatif des 5 Perceuses à Choc Makita",
+    "columns": [
+      "Rang",
+      "Prix",
+      "Évaluation",
+      "Type d'Alimentation",
+      "Tension / Puissance",
+      "Couple Maximal (Nm)",
+      "Technologie Moteur",
+      "Vitesse à Vide Max. (tr/min)",
+      "Fréquence de Frappe Max. (cps/min)",
+      "Poids (environ kg)"
+    ],
+    "products": [
+      {
+        "rank": 1,
+        "rang": "1",
+        "rangWithImage": "1 [IMAGE: https://m.media-amazon.com/images/I/71KQwFJlxuL._AC_SL1500_.jpg]",
+        "name": "Makita DTD153RTJ Visseuse Choc 18V 170Nm MAKPAC",
+        "prix": "324.0€",
+        "évaluation": "4.6/5",
+        "type_dalimentation": "Sans fil",
+        "tension_puissance": "18V",
+        "couple_maximal_nm": "170 Nm",
+        "technologie_moteur": "Brushless",
+        "vitesse_a_vide_max_tr_min": "2800",
+        "frequence_de_frappe_max_cps_min": "3500",
+        "poids_environ_kg": "1.5",
+        "productUrl": "/product/170nm-makita-dtd153rtj-visseuse-choc-18v-test-avis",
+        "amazonUrl": "https://amazon.fr/dp/B01M0HTEDW/?tag=clickclickh01-21",
+        "image": "https://m.media-amazon.com/images/I/71KQwFJlxuL._AC_SL1500_.jpg"
+      },
+      {
+        "rank": 2,
+        "rang": "2",
+        "rangWithImage": "2 [IMAGE: https://m.media-amazon.com/images/I/61eVd980XnL._AC_SL1166_.jpg]",
+        "name": "Makita DTD152Z Visseuse à chocs 18V Li-ion",
+        "prix": "189.0€",
+        "évaluation": "4.4/5",
+        "type_dalimentation": "Sans fil",
+        "tension_puissance": "18V",
+        "couple_maximal_nm": "170 Nm",
+        "technologie_moteur": "Brushless",
+        "vitesse_a_vide_max_tr_min": "2800",
+        "frequence_de_frappe_max_cps_min": "3500",
+        "poids_environ_kg": "1.5",
+        "productUrl": "/product/makita-dtd152z-visseuse-chocs-18v-li-ion-test-avis",
+        "amazonUrl": "https://amazon.fr/dp/B077JR87HM/?tag=clickclickh01-21",
+        "image": "https://m.media-amazon.com/images/I/61eVd980XnL._AC_SL1166_.jpg"
+      },
+      {
+        "rank": 3,
+        "rang": "3",
+        "rangWithImage": "3 [IMAGE: https://m.media-amazon.com/images/I/51uf9k0NEWL._AC_SL1000_.jpg]",
+        "name": "Clé à chocs 190 Nm pour mécanique",
+        "prix": "85.0€",
+        "évaluation": "4.5/5",
+        "type_dalimentation": "Filaire",
+        "tension_puissance": "600W",
+        "couple_maximal_nm": "190 Nm",
+        "technologie_moteur": "À charbons",
+        "vitesse_a_vide_max_tr_min": "2200",
+        "frequence_de_frappe_max_cps_min": "2800",
+        "poids_environ_kg": "2.5",
+        "productUrl": "/product/cle-chocs-190-pour-mecanique-test-avis",
+        "amazonUrl": "https://amazon.fr/dp/B01EJBJY66/?tag=clickclickh01-21",
+        "image": "https://m.media-amazon.com/images/I/51uf9k0NEWL._AC_SL1000_.jpg"
+      },
+      {
+        "rank": 4,
+        "rang": "4",
+        "rangWithImage": "4 [IMAGE: https://m.media-amazon.com/images/I/61cToqhs+NL._AC_UL320_.jpg]",
+        "name": "Visseuse à chocs Makita 12V CXT 110Nm TD110DZ",
+        "prix": "68.0€",
+        "évaluation": "4.5/5",
+        "type_dalimentation": "Sans fil",
+        "tension_puissance": "12V",
+        "couple_maximal_nm": "110 Nm",
+        "technologie_moteur": "À charbons",
+        "vitesse_a_vide_max_tr_min": "2600",
+        "frequence_de_frappe_max_cps_min": "3300",
+        "poids_environ_kg": "1.0",
+        "productUrl": "/product/110nm-visseuse-chocs-makita-12v-cxt-test-avis",
+        "amazonUrl": "https://amazon.fr/dp/B017AQXGNE/?tag=clickclickh01-21",
+        "image": "https://m.media-amazon.com/images/I/61cToqhs+NL._AC_UL320_.jpg"
+      },
+      {
+        "rank": 5,
+        "rang": "5",
+        "rangWithImage": "5 [IMAGE: https://m.media-amazon.com/images/I/71KAlifTUYL._AC_SL1500_.jpg]",
+        "name": "Visseuse à chocs 1/4 230W 100Nm - MAKITA TD0101F",
+        "prix": "107.0€",
+        "évaluation": "4.4/5",
+        "type_dalimentation": "Filaire",
+        "tension_puissance": "230W",
+        "couple_maximal_nm": "100 Nm",
+        "technologie_moteur": "À charbons",
+        "vitesse_a_vide_max_tr_min": "3000",
+        "frequence_de_frappe_max_cps_min": "3200",
+        "poids_environ_kg": "1.2",
+        "productUrl": "/product/230w-visseuse-chocs-1-4-100nm-makita-test-avis",
+        "amazonUrl": "https://amazon.fr/dp/B001TWY2DY/?tag=clickclickh01-21",
+        "image": "https://m.media-amazon.com/images/I/71KAlifTUYL._AC_SL1500_.jpg"
+      }
+    ]
+  },
+  "buyingGuide": {
+    "title": "Guide d'Achat : Comment Choisir la Meilleure Perceuse à Choc Makita ?",
+    "sections": [
+      {
+        "heading": "1. La Puissance et le Couple Moteur",
+        "content": "Le couple (Nm) est primordial. Pour les perceuses à choc Makita, un couple élevé (ex: 100 Nm sur la TD0101F) garantit une efficacité maximale pour visser/dévisser des fixations robustes ou travailler dans des matériaux denses. Considérez vos tâches : un couple de 100-160 Nm est excellent pour la plupart des usages professionnels."
+      },
+      {
+        "heading": "2. Type d'Alimentation : Sans Fil ou Filaire ?",
+        "content": "Les modèles sans fil Makita (18V) offrent une liberté de mouvement inégalée, idéale pour les chantiers. Vérifiez l'autonomie et le temps de charge des batteries. Les versions filaires (comme la TD0101F 230W) offrent une puissance constante et illimitée, parfaites pour un usage intensif et stationnaire sans souci de batterie. Choisissez selon votre mobilité requise."
+      },
+      {
+        "heading": "3. Ergonomie et Confort d'Utilisation",
+        "content": "Une bonne prise en main et un poids équilibré réduisent la fatigue. Makita est réputé pour cela. Considérez le poids de l'outil (ex: <1,5 kg) et la présence d'un revêtement Soft Grip. Ces détails sont cruciaux pour les longues sessions de travail et la précision, améliorant grandement l'expérience utilisateur."
+      },
+      {
+        "heading": "4. Vitesse de Rotation et Fréquence de Frappe",
+        "content": "Une vitesse variable est indispensable pour l'adaptabilité. Les perceuses à choc Makita offrent souvent plusieurs réglages, permettant un contrôle précis selon le matériau et le type de vis. La fréquence de frappe (coups/minute) détermine l'efficacité dans les matériaux durs. Un bon équilibre assure polyvalence et performance optimale."
+      },
+      {
+        "heading": "5. Accessoires, Garantie et Budget",
+        "content": "Vérifiez les accessoires inclus (embouts, coffret de transport). La garantie Makita (souvent 3 ans) est un gage de qualité. Définissez votre budget en fonction de l'intensité d'utilisation. Des modèles comme la TD0101F offrent un excellent rapport qualité/prix pour une puissance de 230W à environ 107€. Investissez pour la durabilité."
+      }
+    ]
+  }
+}

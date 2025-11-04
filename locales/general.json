@@ -293,23 +293,23 @@
       "title": "Questions fréquentes",
       "deliveryTime": {
         "question": "Combien de temps dure la livraison ?",
-        "answer": "La livraison se fait via Amazon et prend généralement 1-2 jours ouvrables pour les membres Prime et 3-5 jours ouvrables pour la livraison standard. Vous recevrez un numéro de suivi dès que votre commande sera expédiée."
+        "answer": "Les délais de livraison dépendent de votre emplacement. Pour la France, la livraison standard prend 2-3 jours ouvrables. Pour les autres pays européens, le délai est de 3-5 jours ouvrables. Les commandes sont traitées sous 24 heures (jours ouvrables) et vous recevrez un e-mail de confirmation avec le numéro de suivi."
       },
       "returns": {
-        "question": "Puis-je retourner des produits ?",
-        "answer": "Oui, tous les produits peuvent être retournés dans les 30 jours via Amazon. Vous pouvez démarrer le processus de retour via votre compte Amazon ou en nous contactant."
+        "question": "Quelle est la politique de retour ?",
+        "answer": "Nous offrons une garantie de satisfaction de 30 jours. Vous pouvez retourner vos produits dans leur emballage d'origine si vous n'êtes pas entièrement satisfait. Les frais de retour sont à votre charge, sauf en cas de défaut de fabrication. Le remboursement est traité dans les 5-7 jours ouvrables après réception du produit."
       },
       "warranty": {
-        "question": "Quelle est la garantie sur les produits ?",
-        "answer": "Tous les produits sont livrés avec la garantie standard du fabricant. La période de garantie varie selon le produit et est clairement indiquée sur la page du produit."
+        "question": "Quelle garantie ont les produits ?",
+        "answer": "Tous nos produits ont une garantie fabricant de 2 ans qui couvre les défauts de fabrication et les problèmes techniques qui ne sont pas causés par l'utilisateur. Cette garantie complète vos droits légaux de consommateur. Gardez votre facture et contactez notre service client pour faire valoir la garantie."
       },
       "payment": {
-        "question": "Quels modes de paiement sont acceptés ?",
-        "answer": "Tous les paiements sont traités de manière sécurisée via Amazon. Vous pouvez payer par carte de crédit, virement bancaire, PayPal et autres modes de paiement supportés par Amazon."
+        "question": "Quels modes de paiement acceptez-vous ?",
+        "answer": "Nous acceptons toutes les cartes de crédit et de débit courantes (Visa, Mastercard, American Express), PayPal, virement bancaire et paiement à la livraison. Tous les paiements sont traités en toute sécurité via Amazon et garantissent une sécurité maximale pour vos transactions."
       },
       "tracking": {
         "question": "Comment puis-je suivre ma commande ?",
-        "answer": "Après avoir passé votre commande, vous recevrez un e-mail de confirmation d'Amazon avec un numéro de suivi. Vous pouvez suivre votre commande via le site Web ou l'application Amazon."
+        "answer": "Une fois votre commande traitée, vous recevrez un e-mail de confirmation avec le numéro de suivi. Vous pouvez suivre votre colis directement sur le site Web Amazon ou avec le numéro de suivi sur le site Web du transporteur. Vous pouvez également contacter notre service client pour des mises à jour."
       }
     },
     "contact": {
@@ -321,18 +321,14 @@
       "messageLabel": "Message",
       "messagePlaceholder": "Décrivez votre question ici...",
       "sendWhatsApp": "Envoyer via WhatsApp",
-      "whatsappResponse": "Nous répondons dans les 2 heures via WhatsApp",
-      "whatsappTemplate": "Bonjour, j'ai une question concernant ma commande :",
-      "subject": "Sujet",
-      "email": "E-mail",
-      "message": "Message",
+      "whatsappResponse": "Nous répondons rapidement via WhatsApp",
       "subjects": {
         "order": "Question sur une commande",
         "refund": "Demande de remboursement",
         "exchange": "Échange de produit",
         "quality": "Problème de qualité",
         "delivery": "Question sur la livraison",
-        "other": "Autre question"
+        "other": "Autre"
       }
     }
   },
@@ -512,41 +508,22 @@
     }
   },
   "footer": {
-    "copyright": "Tous droits réservés",
-    "companyDescription": "Spécialistes en produits haut de gamme. Qualité exceptionnelle et support expert.",
+    "affiliateDisclaimer": "Ce site Web contient des liens d'affiliation. Nous pouvons recevoir une commission lorsque vous effectuez un achat via nos liens, sans frais supplémentaires pour vous. Cela nous aide à maintenir le site Web gratuit et à vous fournir des avis et comparaisons précieux.",
     "legal": {
-      "title": "Informations légales",
-      "terms": "Conditions générales",
-      "privacy": "Politique de confidentialité",
+      "mentionsLegales": "Mentions légales",
+      "politiqueConfidentialite": "Politique de confidentialité",
+      "cgu": "Conditions générales",
       "cookies": "Politique des cookies",
-      "returns": "Politique de retour",
-      "shipping": "Informations de livraison",
-      "warranty": "Garantie",
-      "contact": "Contact"
-    },
-    "company": {
-      "title": "Entreprise",
-      "about": "À propos",
-      "careers": "Carrières",
-      "press": "Presse",
-      "partners": "Partenaires"
-    },
-    "support": {
-      "title": "Support",
-      "help": "Centre d'aide",
-      "faq": "Questions fréquentes",
-      "shipping": "Livraison",
-      "returns": "Retours",
-      "warranty": "Garantie"
-    },
-    "social": {
-      "title": "Suivez-nous",
-      "facebook": "Facebook",
-      "twitter": "Twitter",
-      "instagram": "Instagram",
-      "youtube": "YouTube"
-    },
-    "affiliateDisclaimer": "En tant que partenaire Amazon, nous gagnons sur les achats éligibles. Ce site Web participe au programme d'associés Amazon EU, un programme de publicité d'affiliation qui permet aux sites Web de gagner des commissions en faisant de la publicité et des liens vers Amazon.fr."
+      "contact": "Contact",
+      "allRightsReserved": "Tous droits réservés",
+      "routes": {
+        "mentionsLegales": "legal",
+        "politiqueConfidentialite": "privacy",
+        "cgu": "terms",
+        "cookies": "cookie-policy",
+        "contact": "contact"
+      }
+    }
   },
   "terms": {
     "title": "Conditions générales",
@@ -637,57 +614,129 @@
     }
   },
   "legal": {
-    "title": "Placeholder Title",
-    "subtitle": "Placeholder subtitle",
-    "lastUpdated": "Placeholder lastUpdated",
-    "lastUpdatedDate": "Placeholder lastUpdatedDate",
-    "company": {
-      "title": "Placeholder Title",
-      "name": "Placeholder name",
-      "status": "Placeholder status",
-      "statusValue": "Placeholder statusValue",
-      "siret": "Placeholder siret",
-      "siretValue": "Placeholder siretValue",
-      "vat": "Placeholder vat",
-      "vatValue": "Placeholder vatValue"
+    "mentionsLegales": {
+      "title": "Mentions légales",
+      "description": "Mentions légales du site Web {domainName}",
+      "editeur": {
+        "title": "Éditeur du site Web",
+        "content": "Ce site Web est édité par {companyName}, située en France. Numéro SIRET : 12345678901234, Numéro TVA : FR12345678901. Directeur de publication : le directeur général de {companyName}."
+      },
+      "hebergeur": {
+        "title": "Hébergement",
+        "content": "Le site Web est hébergé par Vercel Inc., 340 S Lemon Ave #4133, Walnut, CA 91789, États-Unis. Pour toute question concernant l'hébergement, vous pouvez contacter Vercel directement."
+      },
+      "responsable": {
+        "title": "Responsable de la publication",
+        "content": "Le responsable de la publication est le directeur général de {companyName}, joignable via info@{domainName} ou par téléphone au +33 1 23 45 67 89."
+      },
+      "propriete": {
+        "title": "Propriété intellectuelle",
+        "content": "Ce site Web est soumis à la législation française et internationale concernant le droit d'auteur et la propriété intellectuelle. Tous droits de reproduction réservés, y compris pour les documents téléchargeables et les représentations iconographiques et photographiques. La reproduction totale ou partielle de ce site Web sur support électronique est strictement interdite, sauf autorisation expresse du directeur de publication."
+      },
+      "liens": {
+        "title": "Hyperliens",
+        "content": "Ce site Web peut contenir des liens vers d'autres sites Web. Nous ne sommes pas responsables du contenu de ces sites externes et ne pouvons être tenus responsables des dommages résultant de leur utilisation."
+      },
+      "contact": {
+        "title": "Contact",
+        "content": "Pour toute question concernant ces mentions légales, vous pouvez nous contacter via info@{domainName} ou par courrier à {companyName}, Boîte postale 123, 75001 Paris."
+      }
+    },
+    "politiqueConfidentialite": {
+      "title": "Politique de confidentialité",
+      "description": "Politique de confidentialité du site Web {domainName}",
+      "introduction": {
+        "title": "Introduction",
+        "content": "Cette politique de confidentialité décrit comment {companyName} collecte, utilise et protège vos données personnelles lorsque vous visitez notre site Web {domainName}."
+      },
+      "collecte": {
+        "title": "Collecte de données",
+        "content": "Nous collectons les données que vous nous fournissez directement (nom, adresse e-mail) ainsi que les données collectées automatiquement lors de votre navigation (adresse IP, cookies, pages visitées). Ces informations sont collectées conformément au RGPD."
+      },
+      "utilisation": {
+        "title": "Utilisation des données",
+        "content": "Vos données personnelles sont utilisées pour : améliorer notre site Web, fournir nos services, envoyer des communications marketing (avec votre consentement) et respecter nos obligations légales."
+      },
+      "cookies": {
+        "title": "Cookies",
+        "content": "Notre site Web utilise des cookies pour améliorer votre expérience de navigation. Vous pouvez gérer vos préférences de cookies via notre bannière de consentement ou les paramètres de votre navigateur."
+      },
+      "droits": {
+        "title": "Vos droits",
+        "content": "Conformément au RGPD, vous disposez des droits suivants : accès à vos données, rectification, suppression, limitation du traitement, portabilité des données et opposition au traitement. Pour exercer ces droits, contactez-nous via info@{domainName}."
+      },
+      "contact": {
+        "title": "Contact",
+        "content": "Pour toute question concernant cette politique de confidentialité, vous pouvez contacter notre délégué à la protection des données via info@{domainName} ou par courrier à {companyName}, Boîte postale 123, 75001 Paris."
+      }
+    },
+    "cgu": {
+      "title": "Conditions générales",
+      "description": "Conditions générales du site Web {domainName}",
+      "objet": {
+        "title": "Objet",
+        "content": "Ces conditions générales régissent l'utilisation du site Web {domainName} édité par {companyName}. L'utilisation du site Web implique l'acceptation pleine et entière de ces conditions générales."
+      },
+      "acceptation": {
+        "title": "Acceptation des conditions",
+        "content": "L'accès et l'utilisation du site Web sont soumis à ces conditions générales. En accédant au site Web, vous reconnaissez avoir pris connaissance de ces conditions et vous vous engagez à les respecter."
+      },
+      "services": {
+        "title": "Services proposés",
+        "content": "Le site Web {domainName} fournit des informations, des avis et des comparaisons sur les produits. Ces informations sont fournies à titre informatif et ne constituent pas un conseil personnel."
+      },
+      "responsabilite": {
+        "title": "Responsabilité",
+        "content": "L'utilisateur est seul responsable de l'utilisation qu'il fait des informations du site Web. {companyName} ne peut être tenue responsable des dommages directs ou indirects résultant de l'utilisation du site Web."
+      },
+      "modification": {
+        "title": "Modification des conditions générales",
+        "content": "Nous nous réservons le droit de modifier ces conditions générales à tout moment. Les modifications prennent effet dès leur publication sur le site Web. Il est de votre responsabilité de consulter régulièrement ces conditions."
+      }
+    },
+    "cookies": {
+      "title": "Politique des cookies",
+      "description": "Politique des cookies du site Web {domainName}",
+      "definition": {
+        "title": "Qu'est-ce qu'un cookie ?",
+        "content": "Un cookie est un petit fichier texte qui est placé sur votre ordinateur, tablette ou smartphone lorsque vous visitez un site Web. Il permet au site Web de mémoriser vos actions et préférences pendant une certaine période."
+      },
+      "types": {
+        "title": "Types de cookies utilisés",
+        "content": "Notre site Web utilise différents types de cookies : cookies techniques (nécessaires au fonctionnement), cookies analytiques (Google Analytics), cookies de préférences (mémorisation de vos choix) et cookies de médias sociaux (boutons de partage)."
+      },
+      "utilisation": {
+        "title": "Utilisation des cookies",
+        "content": "Nous utilisons des cookies pour améliorer votre expérience de navigation, analyser le trafic du site Web, personnaliser le contenu et mesurer l'efficacité de nos campagnes publicitaires."
+      },
+      "gestion": {
+        "title": "Gestion de vos préférences",
+        "content": "Vous pouvez accepter ou refuser les cookies via notre bannière de consentement. Vous pouvez également configurer votre navigateur pour bloquer les cookies, mais cela peut affecter le fonctionnement du site Web."
+      },
+      "contact": {
+        "title": "Contact",
+        "content": "Pour toute question concernant notre utilisation des cookies, vous pouvez nous contacter via info@{domainName} ou consulter notre politique de confidentialité."
+      }
     },
     "contact": {
-      "address": "Placeholder address",
-      "addressValue": "Placeholder addressValue",
-      "phone": "Placeholder phone",
-      "phoneValue": "Placeholder phoneValue",
-      "email": "Placeholder email",
-      "emailValue": "Placeholder emailValue"
-    },
-    "director": {
-      "title": "Placeholder Title",
-      "content": "Placeholder content"
-    },
-    "hosting": {
-      "title": "Placeholder Title",
-      "provider": "Placeholder provider",
-      "providerValue": "Placeholder providerValue",
-      "address": "Placeholder address",
-      "addressValue": "Placeholder addressValue"
-    },
-    "intellectual": {
-      "title": "Placeholder Title",
-      "content1": "Placeholder content1",
-      "content2": "Placeholder content2"
-    },
-    "liability": {
-      "title": "Placeholder Title",
-      "content1": "Placeholder content1",
-      "content2": "Placeholder content2"
-    },
-    "data": {
-      "title": "Placeholder Title",
-      "content": "Placeholder content",
-      "privacyLink": "Placeholder privacyLink"
-    },
-    "law": {
-      "title": "Placeholder Title",
-      "content": "Placeholder content"
+      "title": "Contact",
+      "description": "Page de contact du site Web {domainName}",
+      "information": {
+        "title": "Informations générales",
+        "content": "Avez-vous une question sur nos produits ou avez-vous besoin d'aide ? Notre équipe est là pour vous. N'hésitez pas à nous contacter pour des informations ou un support."
+      },
+      "contact": {
+        "title": "Contactez-nous",
+        "content": "E-mail : info@{domainName}\nTéléphone : +33 1 23 45 67 89\nAdresse : {companyName}, Boîte postale 123, 75001 Paris\n\nNous répondons à votre message dans les plus brefs délais."
+      },
+      "horaires": {
+        "title": "Heures d'ouverture",
+        "content": "Notre service client est disponible du lundi au vendredi de 09h00 à 18h00. En dehors de ces heures, vous pouvez laisser un message et nous répondrons dans les plus brefs délais."
+      },
+      "reponse": {
+        "title": "Temps de réponse",
+        "content": "Nous nous efforçons de répondre aux demandes par e-mail dans les 24 heures et aux demandes par courrier dans les 48 heures."
+      }
     }
   },
   "cookies": {
@@ -797,7 +846,25 @@
     "team": {
       "title": "Notre équipe",
       "description": "Nous avons des experts en produits et service client, spécialisés pour les amateurs et les professionnels."
-    }
+    },
+    "trustSignals": {
+      "amazonPartner": "Partenaire Amazon officiel",
+      "securePayment": "Paiement 100% sécurisé",
+      "fastDelivery": "Livraison rapide",
+      "customerSupport": "Service client 24/7"
+    },
+    "trustSignalsTitle": "Pourquoi Nous Faire Confiance ?",
+    "trustSignalsSubtitle": "Votre confiance est notre bien le plus précieux",
+    "contact": {
+      "title": "Contactez-nous",
+      "subtitle": "Nous sommes là pour vous aider avec toutes vos questions",
+      "email": "E-mail",
+      "phone": "Téléphone",
+      "responseTime": "Temps de réponse",
+      "button": "Nous Contacter"
+    },
+    "contactTitle": "Contactez-nous",
+    "contactSubtitle": "Nous sommes là pour vous aider avec toutes vos questions"
   },
   "contact": {
     "title": "Contact",
@@ -815,6 +882,20 @@
     "responseTime": {
       "title": "Temps de réponse",
       "description": "Nous répondons à toutes les questions dans les 24 heures."
+    }
+  },
+  "features": {
+    "expertReviews": {
+      "enabled": true,
+      "message": "Avis d'experts et tests détaillés"
+    },
+    "priceComparison": {
+      "enabled": true,
+      "message": "Comparaison de prix en temps réel"
+    },
+    "buyingGuides": {
+      "enabled": true,
+      "message": "Conseils d'achat détaillés"
     }
   },
   "author": {

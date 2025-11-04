@@ -1,0 +1,162 @@
+{
+  "categoryId": 16,
+  "categoryNameCanonical": "Perceuses à Colonne",
+  "slug": "perceuses-a-colonne",
+  "parentCategoryId": null,
+  "level": 0,
+  "description": "Découvrez nos perceuses à colonne robustes pour un perçage précis et puissant.",
+  "content": "<div><h2>Perceuses à Colonne : L'Excellence du Perçage de Précision</h2><p>Indispensables dans tout atelier, qu'il soit professionnel ou dédié au bricolage, les <strong>perceuses à colonne</strong> incarnent la précision et la robustesse. Conçues pour un perçage vertical d'une exactitude inégalée, elles se distinguent par leur capacité à traverser une multitude de matériaux – bois, métaux, plastiques – avec une régularité et une sécurité optimales.</p><p>Notre sélection rigoureuse de <strong>perceuses d'établi</strong> et de <strong>foreuses d'atelier</strong> répond aux exigences les plus pointues. Chaque modèle est choisi pour sa puissance, sa fiabilité et sa facilité d'utilisation. Du petit modèle compact pour les espaces réduits à la machine professionnelle dotée d'une grande capacité de perçage et de multiples vitesses, nous avons la solution adaptée à vos projets.</p><p>Optez pour une <strong>machine à percer</strong> de qualité supérieure et bénéficiez d'une profondeur de perçage constante, d'un mandrin robuste et d'une stabilité à toute épreuve. Que vous réalisiez des assemblages complexes, des trous traversants ou des évidements précis, nos perceuses à colonne vous garantissent un travail impeccable. Explorez nos fiches produits détaillées pour découvrir les spécificités de chaque modèle, incluant la puissance du moteur, la plage de vitesses de rotation, la course du mandrin et les options disponibles, comme l'éclairage LED ou le laser de pointage pour un alignement parfait. Investissez dans l'outil qui transformera votre manière de travailler, en alliant performance et durabilité.</p></div>",
+  "seo": {
+    "title": "Perceuses à Colonne | Précision & Puissance pour l'Atelier",
+    "description": "Découvrez nos perceuses à colonne robustes pour un perçage précis et puissant.",
+    "keywords": [
+      "perceuse à colonne",
+      "foreuse d'établi",
+      "perceuse d'atelier",
+      "machine à percer",
+      "outillage professionnel",
+      "perçage de précision",
+      "mandrin",
+      "puissance de perçage",
+      "vitesse de rotation",
+      "établis"
+    ],
+    "enhancedAt": "2025-11-04T13:55:58.078270"
+  },
+  "faq": [
+    {
+      "question": "Qu'est-ce qu'une perceuse à colonne et à quoi sert-elle ?",
+      "answer": "Une perceuse à colonne est un outil fixe conçu pour percer des trous avec une grande précision et répétabilité. Elle est idéale pour les ateliers, permettant de percer différents matériaux (bois, métal, plastique) avec une profondeur et un angle constants, ce qui est difficilement réalisable avec une perceuse manuelle."
+    },
+    {
+      "question": "Comment choisir la bonne perceuse à colonne pour mes besoins ?",
+      "answer": "Le choix dépend de vos projets. Considérez la puissance du moteur (en Watts), la capacité du mandrin, la profondeur de perçage maximale, le nombre et la plage de vitesses de rotation (pour s'adapter aux matériaux), la taille de la table de travail et la présence de fonctionnalités comme l'inclinaison de la table ou un laser de guidage. Évaluez si c'est pour un usage occasionnel, régulier ou professionnel intensif."
+    },
+    {
+      "question": "Quels sont les avantages d'une perceuse à colonne par rapport à une perceuse à main ?",
+      "answer": "Les avantages majeurs sont la précision et la sécurité. Une perceuse à colonne assure un perçage parfaitement perpendiculaire à la surface et une profondeur constante grâce à sa colonne et son support stable. La puissance est souvent supérieure et les risques de déviation du foret sont minimisés, offrant un travail plus propre et plus sûr, surtout sur des pièces délicates ou de gros diamètre."
+    }
+  ],
+  "productCount": 0,
+  "enhancedAt": "2025-11-04T13:55:58.078287",
+  "comparisonTable": {
+    "title": "Comparatif des 5 Perceuses à Colonne",
+    "columns": [
+      "Rang",
+      "Prix",
+      "Évaluation",
+      "Puissance Moteur",
+      "Capacité Mandrin",
+      "Vitesses",
+      "Course de Perçage",
+      "Poids"
+    ],
+    "products": [
+      {
+        "rank": 1,
+        "rang": "1",
+        "rangWithImage": "1 [IMAGE: https://images-na.ssl-images-amazon.com/images/G/01/x-locale/common/grey-pixel.gif]",
+        "name": "Bosch Perceuse PBD 40 (710W)",
+        "prix": "249.0€",
+        "évaluation": "4.4/5",
+        "puissance_moteur": "710 W",
+        "capacité_mandrin": "13 mm",
+        "vitesses": "Variable (200-2500 tr/min)",
+        "course_de_perçage": "90 mm",
+        "poids": "11.3 kg",
+        "productUrl": "/product/bosch-710w-perceuse-pbd-test-avis",
+        "amazonUrl": "https://amazon.fr/dp/B005OQEK9W/?tag=clickclickh01-21",
+        "image": "https://images-na.ssl-images-amazon.com/images/G/01/x-locale/common/grey-pixel.gif"
+      },
+      {
+        "rank": 2,
+        "rang": "2",
+        "rangWithImage": "2 [IMAGE: https://m.media-amazon.com/images/I/61bcycOVYPL._AC_SL1500_.jpg]",
+        "name": "Fartools Mortaiseuse 370W, 1400tr/min, course 76mm",
+        "prix": "279.0€",
+        "évaluation": "4.4/5",
+        "puissance_moteur": "370 W",
+        "capacité_mandrin": "13 mm (Broche B16)",
+        "vitesses": "1400 tr/min (fixe)",
+        "course_de_perçage": "76 mm",
+        "poids": "35 kg",
+        "productUrl": "/product/370w-fartools-mortaiseuse-1400tr-min-course-76mm-test-avis",
+        "amazonUrl": "https://amazon.fr/dp/B008BSZBMA/?tag=clickclickh01-21",
+        "image": "https://m.media-amazon.com/images/I/61bcycOVYPL._AC_SL1500_.jpg"
+      },
+      {
+        "rank": 3,
+        "rang": "3",
+        "rangWithImage": "3 [IMAGE: https://m.media-amazon.com/images/I/51jOVigMDtL._AC_SL1100_.jpg]",
+        "name": "Perceuse Établi Fartools One 450W Mandrin 16mm",
+        "prix": "179.0€",
+        "évaluation": "3.2/5",
+        "puissance_moteur": "450 W",
+        "capacité_mandrin": "16 mm",
+        "vitesses": "12 (220-2400 tr/min)",
+        "course_de_perçage": "60 mm",
+        "poids": "25 kg",
+        "productUrl": "/product/450w-perceuse-etabli-fartools-one-mandrin-test-avis",
+        "amazonUrl": "https://amazon.fr/dp/B007K4Y47O/?tag=clickclickh01-21",
+        "image": "https://m.media-amazon.com/images/I/51jOVigMDtL._AC_SL1100_.jpg"
+      },
+      {
+        "rank": 4,
+        "rang": "4",
+        "rangWithImage": "4 [IMAGE: https://m.media-amazon.com/images/I/71tR3D4gZhL._AC_SL1500_.jpg]",
+        "name": "Perceuse à colonne Silverline 250mm 350W",
+        "prix": "103.0€",
+        "évaluation": "4.2/5",
+        "puissance_moteur": "350 W",
+        "capacité_mandrin": "13 mm",
+        "vitesses": "5 (280-3050 tr/min)",
+        "course_de_perçage": "50 mm",
+        "poids": "16.5 kg",
+        "productUrl": "/product/250mm-perceuse-colonne-silverline-350w-test-avis",
+        "amazonUrl": "https://amazon.fr/dp/B002QRYEBQ/?tag=clickclickh01-21",
+        "image": "https://m.media-amazon.com/images/I/71tR3D4gZhL._AC_SL1500_.jpg"
+      },
+      {
+        "rank": 5,
+        "rang": "5",
+        "rangWithImage": "5 [IMAGE: https://m.media-amazon.com/images/I/713h3u8iXbL._AC_SL1500_.jpg]",
+        "name": "Fartools One P 13E Perceuse Établi 350W 13mm",
+        "prix": "98.0€",
+        "évaluation": "4.0/5",
+        "puissance_moteur": "350 W",
+        "capacité_mandrin": "13 mm",
+        "vitesses": "Variable",
+        "course_de_perçage": "50 mm",
+        "poids": "15 kg",
+        "productUrl": "/product/350w-fartools-one-13e-perceuse-etabli-test-avis",
+        "amazonUrl": "https://amazon.fr/dp/B007K4Y3O8/?tag=clickclickh01-21",
+        "image": "https://m.media-amazon.com/images/I/713h3u8iXbL._AC_SL1500_.jpg"
+      }
+    ]
+  },
+  "buyingGuide": {
+    "title": "Guide d'Achat : Comment Choisir la Meilleure Perceuse à Colonne ?",
+    "sections": [
+      {
+        "heading": "1. Puissance et Capacité de Perçage",
+        "content": "La puissance est capitale. Pour un usage domestique polyvalent, une perceuse de 350W, comme la Silverline 250mm 350W, est souvent suffisante. Vérifiez le diamètre de perçage maximal et la taille du mandrin pour s'assurer qu'ils correspondent à vos besoins en matériaux (bois, métal) et à la taille de vos forets. Une puissance adéquate garantit un perçage efficace."
+      },
+      {
+        "heading": "2. Stabilité et Précision de la Table",
+        "content": "Une perceuse à colonne doit offrir une grande stabilité pour des perçages précis. Privilégiez un modèle avec une base robuste et une colonne solide. La table de travail doit être réglable en hauteur, inclinable et parfois rotative pour s'adapter à diverses pièces. Une table bien conçue minimise les vibrations et assure la perpendicularité des trous, essentielle pour la qualité du travail."
+      },
+      {
+        "heading": "3. Réglages de Vitesse et Profondeur",
+        "content": "La capacité à ajuster la vitesse de rotation est cruciale pour travailler différents matériaux sans surchauffer le foret. Un modèle offrant plusieurs vitesses, ou un variateur électronique, est idéal. Le système de butée de profondeur est indispensable pour des perçages répétitifs et précis, garantissant que chaque trou a la même profondeur. Ces réglages améliorent la polyvalence et la sécurité."
+      },
+      {
+        "heading": "4. Sécurité et Ergonomie",
+        "content": "Les dispositifs de sécurité sont primordiaux. Recherchez un carter de protection pour le mandrin, un interrupteur d'arrêt d'urgence facilement accessible et une protection contre les redémarrages intempestifs. L'ergonomie compte aussi : des poignées confortables et un éclairage intégré peuvent améliorer significativement l'expérience utilisateur et la précision. La sécurité ne doit jamais être compromise pour le confort."
+      },
+      {
+        "heading": "5. Budget et Usage Spécifique",
+        "content": "Définissez votre budget et l'intensité d'utilisation. Pour un usage occasionnel ou des petits projets, un modèle comme la Silverline à 103.0€ peut être un excellent rapport qualité-prix. Pour un usage professionnel intensif, il faudra investir dans des gammes supérieures. Comparez les garanties et les avis clients pour évaluer la fiabilité et la durabilité des marques avant de faire votre choix final."
+      }
+    ]
+  }
+}

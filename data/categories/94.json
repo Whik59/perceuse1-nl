@@ -1,0 +1,128 @@
+{
+  "categoryId": 94,
+  "categoryNameCanonical": "Perceuses pour Gros Diamètres",
+  "slug": "perceuses-pour-gros-diametres",
+  "parentCategoryId": null,
+  "level": 0,
+  "description": "Perceuses pro gros diamètres: performance et précision pour béton, pierre, carrelage.",
+  "content": "<div><h2>Perceuses Gros Diamètres : L'Outil Indispensable des Professionnels</h2><p>Pour vos chantiers exigeants, nos <strong>perceuses gros diamètres</strong> sont la solution idéale. Spécialement conçues pour le perçage de matériaux durs comme le béton, le carrelage, la pierre ou le granit, elles garantissent une efficacité et une précision inégalées. Que vous soyez plombier, électricien ou maçon, nos <strong>carotteuses diamant</strong> et <strong>perceuses professionnelles</strong> vous permettront de réaliser des ouvertures parfaites pour les tuyaux, gaines ou passages de câbles.</p><p>Notre sélection inclut des machines robustes avec des moteurs puissants, souvent équipées de systèmes de refroidissement à eau pour optimiser la durée de vie de vos <strong>trépans diamant</strong> et assurer un travail propre et sans surchauffe. Optez pour la performance et la fiabilité pour tous vos projets de <strong>forage professionnel</strong>. Explorez notre gamme et trouvez la perceuse gros diamètre qui répondra à toutes vos attentes.</p></div>",
+  "seo": {
+    "title": "Perceuses Gros Diamètres | Pro Béton & Carrelage",
+    "description": "Perceuses pro gros diamètres: performance et précision pour béton, pierre, carrelage.",
+    "keywords": [
+      "perceuse gros diamètre",
+      "carotteuse diamant",
+      "percer béton",
+      "forage professionnel",
+      "matériaux durs",
+      "outillage bâtiment",
+      "perceuse à eau",
+      "perçage grande taille"
+    ],
+    "enhancedAt": "2025-11-04T13:56:03.345934"
+  },
+  "faq": [
+    {
+      "question": "Pourquoi choisir une perceuse gros diamètre spécifique ?",
+      "answer": "Ces perceuses sont conçues pour la robustesse et la puissance nécessaire au perçage de matériaux très durs comme le béton armé, la pierre ou le carrelage, avec des trépans de grande taille."
+    },
+    {
+      "question": "Quels sont les avantages d'une carotteuse diamant ?",
+      "answer": "La carotteuse diamant offre un perçage précis, rapide et propre, même dans les matériaux les plus résistants. Elle permet de réaliser des trous parfaitement circulaires sans éclats."
+    },
+    {
+      "question": "Faut-il utiliser un système de refroidissement à eau ?",
+      "answer": "Oui, l'utilisation d'un système de refroidissement à eau est fortement recommandée pour le perçage à sec. Il prolonge la durée de vie des trépans diamant, améliore la coupe et réduit la poussière."
+    }
+  ],
+  "productCount": 0,
+  "enhancedAt": "2025-11-04T13:56:03.345951",
+  "comparisonTable": {
+    "title": "Comparaison des 3 Perceuses pour Gros Diamètres",
+    "columns": [
+      "Rang",
+      "Marque",
+      "Prix",
+      "Évaluation",
+      "Diamètre",
+      "Type de produit",
+      "Matériaux Cibles",
+      "Compatibilité Outil"
+    ],
+    "products": [
+      {
+        "rank": 1,
+        "rang": "1",
+        "rangWithImage": "1 [IMAGE: https://m.media-amazon.com/images/I/516c-PoUckL._AC_SL1000_.jpg]",
+        "name": "Wolfcraft Brosse Soucoupe Nylon Gros Grains 65mm",
+        "marque": "wolfcraft",
+        "prix": "10.0€",
+        "évaluation": "4.0/5",
+        "diamètre": "65 mm",
+        "type_de_produit": "Brosse Soucoupe",
+        "matériaux_cibles": "Métaux, Bois, Plastiques (décapage, nettoyage)",
+        "compatibilité_outil": "Perceuses, Meuleuses d'angle",
+        "productUrl": "/product/65mm-wolfcraft-brosse-soucoupe-nylon-gros-test-avis",
+        "amazonUrl": "https://amazon.fr/dp/B0001P18VO/?tag=clickclickh01-21",
+        "image": "https://m.media-amazon.com/images/I/516c-PoUckL._AC_SL1000_.jpg"
+      },
+      {
+        "rank": 2,
+        "rang": "2",
+        "rangWithImage": "2 [IMAGE: https://m.media-amazon.com/images/I/41V2yd38z8L._AC_SL1500_.jpg]",
+        "name": "Bosch Foret plat EXPERT Self Cut Speed Ø 22mm",
+        "marque": "Bosch",
+        "prix": "16.0€",
+        "évaluation": "4.5/5",
+        "diamètre": "22,00 mm",
+        "type_de_produit": "Foret plat",
+        "matériaux_cibles": "Bois résineux, Panneau aggloméré",
+        "compatibilité_outil": "Perceuses/visseuses rotatives",
+        "productUrl": "/product/bosch-22mm-foret-plat-expert-self-test-avis",
+        "amazonUrl": "https://amazon.fr/dp/B09417YPDB/?tag=clickclickh01-21",
+        "image": "https://m.media-amazon.com/images/I/41V2yd38z8L._AC_SL1500_.jpg"
+      },
+      {
+        "rank": 3,
+        "rang": "3",
+        "rangWithImage": "3 [IMAGE: https://m.media-amazon.com/images/I/61zblfckMmL._AC_SL1500_.jpg]",
+        "name": "Foret Métaux HSS Extra Long Ø 10mm",
+        "marque": "kwb",
+        "prix": "15.0€",
+        "évaluation": "4.4/5",
+        "diamètre": "10 mm",
+        "type_de_produit": "Foret à métaux",
+        "matériaux_cibles": "Métaux",
+        "compatibilité_outil": "Visseuses sans fil, Perceuses",
+        "productUrl": "/product/10mm-foret-metaux-hss-extra-long-test-avis",
+        "amazonUrl": "https://amazon.fr/dp/B001BAWFTM/?tag=clickclickh01-21",
+        "image": "https://m.media-amazon.com/images/I/61zblfckMmL._AC_SL1500_.jpg"
+      }
+    ]
+  },
+  "buyingGuide": {
+    "title": "Guide d'Achat: Comment Choisir la Meilleure Perceuse pour Gros Diamètres?",
+    "sections": [
+      {
+        "heading": "1. Puissance et Couple Moteur Essentiels",
+        "content": "Pour percer de gros diamètres, une perceuse dotée d'une puissance élevée (minimum 1000W) et d'un couple moteur conséquent est indispensable. Cela garantit une progression constante et efficace sans caler. Recherchez des modèles avec des engrenages robustes pour transmettre cette force. C'est crucial pour des matériaux résistants."
+      },
+      {
+        "heading": "2. Mandrin Adapté et Compatibilité Forets",
+        "content": "Le choix du mandrin est primordial. Optez pour un mandrin robuste de 13 mm minimum, idéalement à clé, pour une fixation sécurisée des forets de gros diamètres. Vérifiez la compatibilité avec les différents types de forets (SDS-Plus/Max pour les perforateurs, ou à queue lisse renforcée) pour une polyvalence maximale sur divers matériaux."
+      },
+      {
+        "heading": "3. Vitesse Variable et Multi-vitesses",
+        "content": "Une perceuse avec régulateur de vitesse électronique et plusieurs plages de vitesses mécaniques est préférable. Les faibles vitesses sont idéales pour les gros diamètres et les matériaux durs (béton, métal), réduisant l'échauffement et augmentant le couple. Les vitesses plus élevées conviennent aux matériaux tendres, optimisant la précision."
+      },
+      {
+        "heading": "4. Ergonomie, Poids et Sécurité",
+        "content": "Le poids et l'équilibre de l'outil sont importants pour les travaux prolongés. Privilégiez une poignée auxiliaire réglable pour un meilleur contrôle. Les fonctionnalités de sécurité comme l'embrayage de sécurité (anti-blocage) protègent l'utilisateur en cas de blocage du foret, essentiel avec les outils puissants et les gros diamètres."
+      },
+      {
+        "heading": "5. Robustesse et Matériaux de Conception",
+        "content": "La durabilité est clé. Les carters en métal et les engrenages renforcés garantissent une meilleure résistance à l'usure et à la chaleur lors de tâches intenses. Des composants de qualité prolongent la durée de vie de l'outil face aux contraintes du perçage de gros diamètres. Investir dans un modèle robuste est rentable à long terme."
+      }
+    ]
+  }
+}

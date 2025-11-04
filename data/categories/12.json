@@ -1,0 +1,152 @@
+{
+  "categoryId": 12,
+  "categoryNameCanonical": "Perceuses à Choc Sans Fil",
+  "slug": "perceuses-a-choc/perceuses-a-choc-sans-fil",
+  "parentCategoryId": 11,
+  "level": 1,
+  "description": "Performance et liberté : Découvrez nos perceuses à choc sans fil robustes et polyvalentes.",
+  "content": "<div><h2>Perceuses à Choc Sans Fil : La Puissance à Portée de Main</h2><p>Découvrez notre sélection de perceuses à choc sans fil, l'outil indispensable pour tous vos projets de bricolage et professionnels exigeants. Alliant performance, robustesse et une liberté de mouvement incomparable, nos perceuses à choc sont conçues pour offrir un couple élevé et une efficacité maximale pour le vissage et le perçage. Que vous travailliez le bois, le métal ou des matériaux plus complexes, la technologie sans fil vous assure une flexibilité totale. Équipées de batteries lithium-ion de dernière génération, elles garantissent une autonomie prolongée et une puissance constante. Ne laissez plus un câble limiter votre productivité ; optez pour la mobilité et la force de nos perceuses à choc sans fil pour réaliser vos tâches avec précision et aisance.</p></div>",
+  "seo": {
+    "title": "Perceuses à Choc Sans Fil | Puissance & Liberté Pro",
+    "description": "Performance et liberté : Découvrez nos perceuses à choc sans fil robustes et polyvalentes.",
+    "keywords": [
+      "perceuse à choc sans fil",
+      "visseuse à percussion",
+      "outil électroportatif",
+      "bricolage expert",
+      "batterie lithium-ion",
+      "perforation sans fil"
+    ],
+    "enhancedAt": "2025-11-04T13:56:03.122525"
+  },
+  "faq": [
+    {
+      "question": "Pourquoi opter pour une perceuse à choc sans fil ?",
+      "answer": "Pour une liberté de mouvement inégalée, une puissance constante et une grande polyvalence sur divers matériaux, sans contrainte de câble."
+    },
+    {
+      "question": "Quelle est l'autonomie d'une batterie de perceuse à choc ?",
+      "answer": "L'autonomie dépend du voltage (ex: 18V) et de l'ampérage-heure (Ah) de la batterie. Une batterie de 4Ah offrira une meilleure autonomie qu'une 2Ah pour les travaux prolongés."
+    },
+    {
+      "question": "Quels sont les avantages d'une perceuse à choc par rapport à une perceuse traditionnelle ?",
+      "answer": "La perceuse à choc délivre des impacts tangentiels, idéaux pour visser et dévisser de longues vis dans des matériaux résistants avec un couple élevé, réduisant l'effort de l'utilisateur."
+    }
+  ],
+  "productCount": 0,
+  "enhancedAt": "2025-11-04T13:56:03.122544",
+  "comparisonTable": {
+    "title": "Comparaison des 5 meilleures Perceuses à Choc Sans Fil",
+    "columns": [
+      "Rang",
+      "Marque",
+      "Prix",
+      "Évaluation",
+      "Tension Batterie",
+      "Couple Maximal",
+      "Mandrin / Emmanchement"
+    ],
+    "products": [
+      {
+        "rank": 1,
+        "rang": "1",
+        "rangWithImage": "1 [IMAGE: https://m.media-amazon.com/images/I/71xdcOcXxwL._AC_UL320_.jpg]",
+        "name": "Clé Chocs Sans Fil 21V MAX Moteur Brushless 420Nm",
+        "marque": "Royalswill",
+        "prix": "58.0€",
+        "évaluation": "4.7/5",
+        "tension_batterie": "21V MAX",
+        "couple_maximal": "420 Nm",
+        "mandrin_emmanchement": "Emmanchement carré 1/2\"",
+        "productUrl": "/product/420nm-cle-chocs-sans-fil-21v-test-avis",
+        "amazonUrl": "https://amazon.fr/dp/B09J2HG9HM/?tag=clickclickh01-21",
+        "image": "https://m.media-amazon.com/images/I/71xdcOcXxwL._AC_UL320_.jpg"
+      },
+      {
+        "rank": 2,
+        "rang": "2",
+        "rangWithImage": "2 [IMAGE: https://m.media-amazon.com/images/I/81I8OVUea5L._AC_SL1500_.jpg]",
+        "name": "TEENO Clé Chocs Sans Fil Brushless 320Nm Boulonneuse",
+        "marque": "TEENO",
+        "prix": "59.0€",
+        "évaluation": "4.3/5",
+        "tension_batterie": "18V",
+        "couple_maximal": "320 Nm",
+        "mandrin_emmanchement": "Emmanchement carré 1/2\"",
+        "productUrl": "/product/320nm-teeno-cle-chocs-sans-fil-test-avis",
+        "amazonUrl": "https://amazon.fr/dp/B08LPMH3GB/?tag=clickclickh01-21",
+        "image": "https://m.media-amazon.com/images/I/81I8OVUea5L._AC_SL1500_.jpg"
+      },
+      {
+        "rank": 3,
+        "rang": "3",
+        "rangWithImage": "3 [IMAGE: https://m.media-amazon.com/images/I/61s872nX+RL._AC_SL1500_.jpg]",
+        "name": "SanBouSi Visseuse Impact Sans Fil 18V 520Nm",
+        "marque": "SanBouSi",
+        "prix": "36.0€",
+        "évaluation": "4.1/5",
+        "tension_batterie": "18V",
+        "couple_maximal": "520 Nm",
+        "mandrin_emmanchement": "Emmanchement carré 1/2\"",
+        "productUrl": "/product/520nm-sanbousi-visseuse-impact-sans-fil-test-avis",
+        "amazonUrl": "https://amazon.fr/dp/B0BFWTHJ7V/?tag=clickclickh01-21",
+        "image": "https://m.media-amazon.com/images/I/61s872nX+RL._AC_SL1500_.jpg"
+      },
+      {
+        "rank": 4,
+        "rang": "4",
+        "rangWithImage": "4 [IMAGE: https://m.media-amazon.com/images/I/712Gz9QRUrL._AC_UL320_.jpg]",
+        "name": "Visseuse Percussion Sans Fil 18V 1/2",
+        "marque": "FUROMG",
+        "prix": "25.0€",
+        "évaluation": "3.8/5",
+        "tension_batterie": "18 V",
+        "couple_maximal": "520 Nm",
+        "mandrin_emmanchement": "1/2 pouce (carré)",
+        "productUrl": "/product/visseuse-percussion-sans-fil-18v-1-2-test-avis",
+        "amazonUrl": "https://amazon.fr/dp/B0B1ZYGZZ2/?tag=clickclickh01-21",
+        "image": "https://m.media-amazon.com/images/I/712Gz9QRUrL._AC_UL320_.jpg"
+      },
+      {
+        "rank": 5,
+        "rang": "5",
+        "rangWithImage": "5 [IMAGE: https://m.media-amazon.com/images/I/81dy1dPn58L._AC_SL1500_.jpg]",
+        "name": "WORKPRO Visseuse Choc Sans Fil 12V 100Nm",
+        "marque": "WORKPRO",
+        "prix": "79.0€",
+        "évaluation": "4.2/5",
+        "tension_batterie": "12V",
+        "couple_maximal": "100 Nm",
+        "mandrin_emmanchement": "Mandrin à changement rapide 6mm",
+        "productUrl": "/product/100nm-workpro-visseuse-choc-sans-fil-test-avis",
+        "amazonUrl": "https://amazon.fr/dp/B09MRZ3PGR/?tag=clickclickh01-21",
+        "image": "https://m.media-amazon.com/images/I/81dy1dPn58L._AC_SL1500_.jpg"
+      }
+    ]
+  },
+  "buyingGuide": {
+    "title": "Guide d'achat : Comment choisir la meilleure Perceuse à Choc Sans Fil ?",
+    "sections": [
+      {
+        "heading": "1. Puissance et Couple : La Force de Frappe",
+        "content": "Le couple, exprimé en Newton-mètres (Nm), détermine la capacité à visser/dévisser. Pour une utilisation polyvalente, visez un couple d'au moins 200 Nm, idéalement autour de 300 Nm pour des tâches plus exigeantes. Un couple élevé assure une fixation robuste. Considérez le type de travail régulier : montage, réparation automobile, construction légère. Plus le couple est élevé, plus l'outil est performant."
+      },
+      {
+        "heading": "2. Moteur et Batterie : Efficacité et Durée",
+        "content": "Privilégiez les moteurs 'Brushless' (sans balais) pour une meilleure efficacité, longévité accrue et moins d'entretien. La tension de la batterie (18V ou 20V) influence la puissance, tandis que l'ampérage-heure (Ah) détermine l'autonomie. Optez pour 4Ah ou plus pour un usage prolongé. Une batterie supplémentaire est toujours un atout. Vérifiez le temps de charge pour optimiser vos sessions de travail."
+      },
+      {
+        "heading": "3. Ergonomie et Confort d'Utilisation",
+        "content": "Le poids et l'équilibre de la perceuse sont cruciaux pour réduire la fatigue. Testez la prise en main du manche : il doit être confortable, idéalement avec un revêtement antidérapant. Une lampe LED intégrée éclaire la zone de travail. Un clip ceinture et un boîtier compact facilitent le transport et le travail dans des espaces restreints. Un bon équilibre réduit l'effort et améliore la précision."
+      },
+      {
+        "heading": "4. Vitesse et Fréquence de Frappe : Précision et Rapidité",
+        "content": "La vitesse (tours par minute, tr/min) et la fréquence de frappe (coups par minute, cps ou IPM) sont vitales. Une vitesse variable offre plus de contrôle pour différentes applications. Une fréquence de frappe élevée accélère le travail sur des matériaux résistants. Certaines perceuses proposent plusieurs modes de vitesse pour adapter la puissance à la tâche. Adaptez ces réglages à vos besoins pour une efficacité optimale."
+      },
+      {
+        "heading": "5. Accessoires et Compatibilité : Une Solution Complète",
+        "content": "Vérifiez ce qui est inclus : chargeur rapide, plusieurs batteries, coffret de transport robuste. Assurez-vous de la compatibilité avec vos douilles et embouts existants. Certains kits incluent des embouts spécifiques. Pensez à la disponibilité des pièces de rechange et à la garantie du fabricant. Un bon écosystème d'outils de la même marque peut être avantageux à long terme pour la gestion de vos batteries."
+      }
+    ]
+  }
+}

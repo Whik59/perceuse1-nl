@@ -1,0 +1,131 @@
+{
+  "categoryId": 21,
+  "categoryNameCanonical": "Perceuses Filaire Standard",
+  "slug": "perceuses-filaire-standard",
+  "parentCategoryId": null,
+  "level": 0,
+  "description": "Perceuses filaires standard : puissance et précision pour bricolage et pro.",
+  "content": "<div><h2>Perceuses Filaire Standard : Robustesse et Performance au Quotidien</h2><p>Découvrez notre sélection de **perceuses filaires standard**, l'outil indispensable pour tous vos projets de perçage, qu'ils soient dédiés au bricolage occasionnel ou aux travaux professionnels réguliers. Conçues pour offrir une puissance constante et une fiabilité inégalée, nos perceuses filaires garantissent une performance optimale sans risque de panne de batterie, vous permettant de travailler sans interruption.</p><p>Que vous ayez besoin de percer le bois, le métal ou même des matériaux plus durs comme la maçonnerie (avec les modèles à percussion intégrée), une perceuse filaire standard est synonyme de durabilité et de précision. Ces outils robustes sont conçus pour résister à l'épreuve du temps et aux utilisations intensives. Explorez notre gamme et trouvez le modèle qui correspond parfaitement à vos exigences de robustesse, de maniabilité et de puissance. Investissez dans un outil électrique qui vous accompagnera fidèlement année après année, assurant des résultats précis et efficaces à chaque utilisation.</p></div>",
+  "seo": {
+    "title": "Perceuse Filaire Standard | Robuste & Fiable pour Tout Travail",
+    "description": "Perceuses filaires standard : puissance et précision pour bricolage et pro.",
+    "keywords": [
+      "perceuse filaire standard",
+      "outil perçage électrique",
+      "perceuse robuste",
+      "perceuse pour bricolage",
+      "perceuse filaire puissance",
+      "fiabilité perceuse",
+      "perceuse filaire pro"
+    ],
+    "enhancedAt": "2025-11-04T13:55:38.144989"
+  },
+  "faq": [
+    {
+      "question": "Pourquoi choisir une perceuse filaire plutôt qu'une sans fil ?",
+      "answer": "Les perceuses filaires offrent une puissance constante et illimitée, idéales pour les travaux longs ou exigeants sans interruption due à la charge de la batterie."
+    },
+    {
+      "question": "Quels sont les avantages d'une perceuse filaire standard ?",
+      "answer": "Les avantages incluent une grande polyvalence pour divers matériaux, une robustesse accrue, une fiabilité à toute épreuve et un excellent rapport qualité-prix pour les usages réguliers et intensifs."
+    },
+    {
+      "question": "Une perceuse filaire standard est-elle adaptée aux professionnels ?",
+      "answer": "Absolument. Leur durabilité, leur performance constante et leur capacité à travailler sans limite de temps en font un choix privilégié pour les artisans et professionnels recherchant un outil fiable et endurant."
+    }
+  ],
+  "productCount": 0,
+  "enhancedAt": "2025-11-04T13:55:38.145006",
+  "comparisonTable": {
+    "title": "Comparaison des 3 meilleures Perceuses Filaire Standard",
+    "columns": [
+      "Rang",
+      "Prix",
+      "Évaluation",
+      "Puissance",
+      "Vitesse de rotation",
+      "Type d'outil",
+      "Diamètre Mandrin",
+      "Accessoires",
+      "Matériaux compatibles"
+    ],
+    "products": [
+      {
+        "rank": 1,
+        "rang": "1",
+        "rangWithImage": "1 [IMAGE: https://m.media-amazon.com/images/I/816GAUHfTyL._AC_SL1500_.jpg]",
+        "name": "Perceuse Percussion 910W TEENO Mandrin 13mm Kit 37 Pièces",
+        "prix": "50.0€",
+        "évaluation": "4.2/5",
+        "puissance": "910W",
+        "vitesse_de_rotation": "0-3000 tr/min (variable)",
+        "type_d_outil": "Perceuse à percussion",
+        "diametre_mandrin": "13mm",
+        "accessoires": "Kit 37 pièces (tournevis, pinces, etc.)",
+        "materiaux_compatibles": "Brique, Bois, Acier",
+        "productUrl": "/product/910w-perceuse-percussion-teeno-mandrin-13mm-test-avis",
+        "amazonUrl": "https://amazon.fr/dp/B0FKH8QFWC/?tag=clickclickh01-21",
+        "image": "https://m.media-amazon.com/images/I/816GAUHfTyL._AC_SL1500_.jpg"
+      },
+      {
+        "rank": 2,
+        "rang": "2",
+        "rangWithImage": "2 [IMAGE: https://m.media-amazon.com/images/I/81P4ZdyFjbL._AC_SL1500_.jpg]",
+        "name": "Perforateur Visseuse Electrique WORKPRO 850W Puissant",
+        "prix": "54.0€",
+        "évaluation": "4.1/5",
+        "puissance": "850W",
+        "vitesse_de_rotation": "3000 tr/min",
+        "type_d_outil": "Perforateur-visseuse à percussion",
+        "diametre_mandrin": "13mm",
+        "accessoires": "3 forets hélicoïdaux, 2 forets à béton",
+        "materiaux_compatibles": "Béton, maçonnerie, bois, métal",
+        "productUrl": "/product/850w-perforateur-visseuse-electrique-workpro-puissant-test-a",
+        "amazonUrl": "https://amazon.fr/dp/B0C6K16RPX/?tag=clickclickh01-21",
+        "image": "https://m.media-amazon.com/images/I/81P4ZdyFjbL._AC_SL1500_.jpg"
+      },
+      {
+        "rank": 3,
+        "rang": "3",
+        "rangWithImage": "3 [IMAGE: https://m.media-amazon.com/images/I/71-7G7P3nyL._AC_SL1500_.jpg]",
+        "name": "Marteau Perforateur Électrique 850W",
+        "prix": "26.0€",
+        "évaluation": "3.5/5",
+        "puissance": "850W",
+        "vitesse_de_rotation": "0-3000 tr/min (Vitesse Variable)",
+        "type_d_outil": "Marteau perforateur & burineur",
+        "diametre_mandrin": "13mm",
+        "accessoires": "3 forets (5/6/8mm)",
+        "materiaux_compatibles": "Béton (13mm), Métal (10mm), Bois (25mm)",
+        "productUrl": "/product/850w-marteau-perforateur-electrique-test-avis",
+        "amazonUrl": "https://amazon.fr/dp/B0C99Q5MKM/?tag=clickclickh01-21",
+        "image": "https://m.media-amazon.com/images/I/71-7G7P3nyL._AC_SL1500_.jpg"
+      }
+    ]
+  },
+  "buyingGuide": {
+    "title": "Guide d'achat : Comment choisir la meilleure Perceuse Filaire Standard ?",
+    "sections": [
+      {
+        "heading": "1. Puissance et Polyvalence",
+        "content": "La puissance (Watts) est essentielle. Une perceuse filaire standard de 850W, comme le modèle WORKPRO, offre la force nécessaire pour percer bois, métal et même maçonnerie légère grâce à la percussion. Vérifiez la présence des modes perçage, percussion et vissage pour une polyvalence optimale sur vos chantiers."
+      },
+      {
+        "heading": "2. Ergonomie et Confort d'utilisation",
+        "content": "Un poids équilibré et une poignée ergonomique, souvent avec revêtement soft-grip, réduisent significativement la fatigue lors de tâches prolongées. Une bonne prise en main est cruciale pour la précision et la sécurité. Considérez l'équilibre général de l'outil pour un confort accru."
+      },
+      {
+        "heading": "3. Type de Mandrin et Capacité",
+        "content": "Le mandrin auto-serrant permet un changement rapide des forets, tandis que le mandrin à clé assure une meilleure fixation pour les travaux intenses. Assurez-vous d'une capacité suffisante (ex: 13mm) pour utiliser une large gamme de forets et embouts, garantissant ainsi la compatibilité avec vos accessoires."
+      },
+      {
+        "heading": "4. Vitesse et Réglages",
+        "content": "Un variateur de vitesse est indispensable pour adapter le régime de perçage au matériau (bois, métal, béton) et au diamètre du foret, évitant l'échauffement ou l'endommagement. La fonction inverseur de sens est également primordiale pour le vissage/dévissage et pour dégager un foret bloqué."
+      },
+      {
+        "heading": "5. Rapport Qualité/Prix et Besoins",
+        "content": "Évaluez vos besoins (usage occasionnel ou fréquent) pour choisir judicieusement. Le Perforateur Visseuse Electrique WORKPRO 850W à 54.0€ est un exemple de bon compromis pour une utilisation polyvalente. Priorisez la robustesse, les fonctionnalités essentielles et un bon équilibre budgétaire pour un investissement durable."
+      }
+    ]
+  }
+}

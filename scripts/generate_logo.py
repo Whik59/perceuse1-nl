@@ -207,12 +207,18 @@ def main():
     parser = argparse.ArgumentParser(description="Generate a logo using Gemini AI with Amazon theme colors.")
     parser.add_argument('keyword', type=str, help="Main keyword/theme for the logo (e.g., drones, headphones)")
     parser.add_argument('country', type=str, help="Country for reference (e.g., france, germany, spain)")
+    parser.add_argument('--english-keyword', type=str, help="English keyword for AI generation (prevents misinterpretation, e.g., 'sofa' instead of 'canapé')")
     parser.add_argument('--output', type=str, default='public/logo.png', help="Output path for the logo (default: public/logo.png)")
     
     args = parser.parse_args()
     
+    # Use English keyword for AI if provided, otherwise use original keyword
+    ai_keyword = args.english_keyword if args.english_keyword else args.keyword
+    
     print(f"🎨 Gemini Nano Banana Logo Generator")
     print(f"📝 Keyword: {args.keyword}")
+    if args.english_keyword:
+        print(f"🌐 English Keyword (for AI): {ai_keyword}")
     print(f"🌍 Country: {args.country}")
     print(f"🎨 Theme: Amazon affiliate colors (Orange, Dark Blue, White)")
     print(f"📁 Output: {args.output}")
@@ -220,8 +226,8 @@ def main():
     # Ensure output directory exists
     os.makedirs(os.path.dirname(args.output), exist_ok=True)
     
-    # Generate logo
-    result = generate_logo_with_gemini(args.keyword, args.country, args.output)
+    # Generate logo (use English keyword for AI)
+    result = generate_logo_with_gemini(ai_keyword, args.country, args.output)
     
     if result:
         print(f"\n🎉 Logo generation completed!")

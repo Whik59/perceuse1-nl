@@ -1,0 +1,164 @@
+{
+  "categoryId": 136,
+  "categoryNameCanonical": "Perceuses à Vitesse Variable",
+  "slug": "perceuses-a-vitesse-variable",
+  "parentCategoryId": null,
+  "level": 0,
+  "description": "Perceuses à vitesse variable : précision, puissance. Idéales bois, métal, maçonnerie. Projets réussis.",
+  "content": "<div><h2>Maîtrisez Chaque Perçage avec nos Perceuses à Vitesse Variable</h2><p>Que vous soyez un artisan professionnel ou un passionné de bricolage, la précision est la clé de la réussite de vos projets. Nos perceuses à vitesse variable sont conçues pour vous offrir un contrôle inégalé, vous permettant d'adapter la vitesse de rotation au matériau et au type de tâche. Fini les éclats dans le bois, les dérapages sur le métal ou les forages imprécis dans la maçonnerie. Du vissage délicat au perçage intensif, nos modèles filaires et sans fil garantissent performance, durabilité et ergonomie. Explorez notre sélection des meilleures perceuses visseuses à vitesse réglable, idéales pour percer, visser et dévisser avec une efficacité optimale. Trouvez l'outil parfait qui allie puissance et finesse pour tous vos travaux, assurant des résultats professionnels à chaque utilisation.</p></div>",
+  "seo": {
+    "title": "Perceuses Vitesse Variable | Précision & Puissance | Projets TOP",
+    "description": "Perceuses à vitesse variable : précision, puissance. Idéales bois, métal, maçonnerie. Projets réussis.",
+    "keywords": [
+      "perceuse vitesse variable",
+      "perceuse visseuse",
+      "outil perçage précision",
+      "perceuse sans fil pro",
+      "outillage électroportatif"
+    ],
+    "enhancedAt": "2025-11-04T13:57:49.050256"
+  },
+  "faq": [
+    {
+      "question": "Pourquoi choisir une perceuse à vitesse variable ?",
+      "answer": "Une perceuse à vitesse variable offre un contrôle optimal sur la vitesse de rotation, permettant une adaptation parfaite au matériau (bois, métal, plastique, maçonnerie) et au type de tâche (perçage, vissage délicat)."
+    },
+    {
+      "question": "Quels sont les avantages d'une vitesse réglable pour le perçage ?",
+      "answer": "La vitesse réglable permet d'éviter les échauffements excessifs des forets, de prévenir les éclats dans le bois, d'assurer des démarrages précis et de percer différents matériaux avec une efficacité et une sécurité accrues."
+    },
+    {
+      "question": "Peut-on utiliser une perceuse à vitesse variable pour le vissage ?",
+      "answer": "Absolument ! La plupart des perceuses à vitesse variable modernes sont également des perceuses-visseuses. Leur vitesse réglable est essentielle pour visser et dévisser avec précision, sans endommager les têtes de vis ou le matériau."
+    }
+  ],
+  "productCount": 0,
+  "enhancedAt": "2025-11-04T13:57:49.050272",
+  "comparisonTable": {
+    "title": "Comparatif des 5 meilleures Perceuses à Vitesse Variable",
+    "columns": [
+      "Rang",
+      "Nom",
+      "Prix",
+      "Évaluation",
+      "Marque",
+      "Type Principal",
+      "Source d'Alimentation",
+      "Mandrin",
+      "Modes de Vitesse",
+      "Fonctionnalités Clés"
+    ],
+    "products": [
+      {
+        "rank": 1,
+        "rang": "1",
+        "rangWithImage": "1 [IMAGE: https://m.media-amazon.com/images/I/71zo3CKoZKL._AC_SL1500_.jpg]",
+        "name": "Perceuse percussion sans fil WORX Nitro 18V (20V max) 60Nm",
+        "prix": "111.0€",
+        "évaluation": "4.6/5",
+        "marque": "WORX",
+        "type_principal": "Perceuse à percussion sans fil",
+        "source_d_alimentation": "Sans fil (18V/20V max)",
+        "mandrin": "Auto-serrant 13 mm",
+        "modes_de_vitesse": "Variable",
+        "fonctionnalités_clés": "Moteur sans balais, Percussion, Lumière LED",
+        "productUrl": "/product/worx-60nm-perceuse-percussion-sans-fil-test-avis",
+        "amazonUrl": "https://amazon.fr/dp/B089M1ZC4Z/?tag=clickclickh01-21",
+        "image": "https://m.media-amazon.com/images/I/71zo3CKoZKL._AC_SL1500_.jpg"
+      },
+      {
+        "rank": 2,
+        "rang": "2",
+        "rangWithImage": "2 [IMAGE: https://m.media-amazon.com/images/I/51Oj7LB+U5L._AC_SL1000_.jpg]",
+        "name": "Perceuse DEWALT DWD112S-QS 701W Mandrin 10mm",
+        "prix": "116.0€",
+        "évaluation": "4.4/5",
+        "marque": "DEWALT",
+        "type_principal": "Perceuse filaire",
+        "source_d_alimentation": "Filaire",
+        "mandrin": "Auto-serrant 10 mm",
+        "modes_de_vitesse": "Variable",
+        "fonctionnalités_clés": "Ergonomie optimisée, pour usage professionnel",
+        "productUrl": "/product/dwd112s-qs-perceuse-dewalt-701w-mandrin-10mm-test-avis",
+        "amazonUrl": "https://amazon.fr/dp/B005WGOPBM/?tag=clickclickh01-21",
+        "image": "https://m.media-amazon.com/images/I/51Oj7LB+U5L._AC_SL1000_.jpg"
+      },
+      {
+        "rank": 3,
+        "rang": "3",
+        "rangWithImage": "3 [IMAGE: https://m.media-amazon.com/images/I/71X-e1D6yOL._AC_SL1500_.jpg]",
+        "name": "Stanley FATMAX Perceuse Percussion 750W 13mm",
+        "prix": "84.0€",
+        "évaluation": "4.1/5",
+        "marque": "STANLEY FATMAX",
+        "type_principal": "Perceuse à percussion filaire",
+        "source_d_alimentation": "Filaire",
+        "mandrin": "Auto-serrant 1 main 13 mm",
+        "modes_de_vitesse": "Variable",
+        "fonctionnalités_clés": "Percussion (54400 cps/min), compacte",
+        "productUrl": "/product/750w-stanley-fatmax-perceuse-percussion-13mm-test-avis",
+        "amazonUrl": "https://amazon.fr/dp/B07NX3N27T/?tag=clickclickh01-21",
+        "image": "https://m.media-amazon.com/images/I/71X-e1D6yOL._AC_SL1500_.jpg"
+      },
+      {
+        "rank": 4,
+        "rang": "4",
+        "rangWithImage": "4 [IMAGE: https://m.media-amazon.com/images/I/7138+VxyKpS._AC_UL320_.jpg]",
+        "name": "Perceuse-Visseuse Sans Fil 45 Nm 18+1 Couple Batterie",
+        "prix": "32.0€",
+        "évaluation": "4.2/5",
+        "marque": "DayPlus",
+        "type_principal": "Perceuse-visseuse à percussion sans fil",
+        "source_d_alimentation": "Sans fil (Li-Ion 2x1.5 Ah)",
+        "mandrin": "Auto-serrant standard",
+        "modes_de_vitesse": "2 vitesses, variable",
+        "fonctionnalités_clés": "18+1 réglages de couple, Percussion, Lumière LED, Boîte à outils incluse",
+        "productUrl": "/product/perceuse-visseuse-sans-fil-18-1-couple-batterie-test-avis",
+        "amazonUrl": "https://amazon.fr/dp/B097DH2YP8/?tag=clickclickh01-21",
+        "image": "https://m.media-amazon.com/images/I/7138+VxyKpS._AC_UL320_.jpg"
+      },
+      {
+        "rank": 5,
+        "rang": "5",
+        "rangWithImage": "5 [IMAGE: https://m.media-amazon.com/images/I/51ltiQi1oOL._AC_SL1000_.jpg]",
+        "name": "Mini Perceuse Électrique 400W 6 Vitesses 28000tr/min",
+        "prix": "82.0€",
+        "évaluation": "3.3/5",
+        "marque": "WUPYI2018",
+        "type_principal": "Mini perceuse électrique filaire",
+        "source_d_alimentation": "Filaire",
+        "mandrin": "Mandrin de précision",
+        "modes_de_vitesse": "6 vitesses variables (28000 tr/min max)",
+        "fonctionnalités_clés": "Pour travaux de précision (gravure, découpe, polissage)",
+        "productUrl": "/product/400w-mini-perceuse-electrique-vitesses-28000tr-min-test-avis",
+        "amazonUrl": "https://amazon.fr/dp/B082235HMR/?tag=clickclickh01-21",
+        "image": "https://m.media-amazon.com/images/I/51ltiQi1oOL._AC_SL1000_.jpg"
+      }
+    ]
+  },
+  "buyingGuide": {
+    "title": "Guide d'Achat : Comment Choisir la Meilleure Perceuse à Vitesse Variable ?",
+    "sections": [
+      {
+        "heading": "1. Puissance et Usage Prévu",
+        "content": "La puissance (watts) est cruciale. Une perceuse de 701W, comme la DEWALT DWD112S-QS, offre un excellent équilibre pour le bois, le métal et la maçonnerie légère. Pour des travaux intensifs ou des matériaux très durs, visez une puissance supérieure. Évaluez vos besoins réels avant l'achat."
+      },
+      {
+        "heading": "2. Type de Mandrin et Diamètre",
+        "content": "Le mandrin détermine la taille maximale des forets. Un mandrin de 10mm est courant pour les travaux domestiques et certains professionnels. Assurez-vous qu'il est auto-serrant pour un changement rapide des mèches. Vérifiez la compatibilité avec vos forets existants pour éviter des achats supplémentaires."
+      },
+      {
+        "heading": "3. La Vitesse Variable : Clé de la Précision",
+        "content": "La fonction de vitesse variable est essentielle pour adapter la rotation au matériau et au foret. Elle permet un perçage précis et contrôlé, évitant les éclats ou la surchauffe. Recherchez un interrupteur sensible à la pression pour un ajustement facile et intuitif en cours d'utilisation."
+      },
+      {
+        "heading": "4. Ergonomie, Poids et Confort",
+        "content": "Le confort d'utilisation réduit la fatigue. Privilégiez un modèle léger avec une poignée ergonomique et antidérapante. Le poids influence la maniabilité, surtout lors de travaux prolongés ou en hauteur. Une bonne prise en main garantit précision et sécurité."
+      },
+      {
+        "heading": "5. Fonctionnalités Utiles et Fiabilité",
+        "content": "Des options comme le sens de rotation réversible pour dévisser, une lumière LED intégrée, ou un clip de ceinture améliorent l'expérience. Optez pour des marques reconnues comme DEWALT pour la durabilité et le service après-vente. Un bon rapport qualité/prix est souvent gage de fiabilité."
+      }
+    ]
+  }
+}

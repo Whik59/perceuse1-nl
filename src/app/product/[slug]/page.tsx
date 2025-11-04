@@ -973,12 +973,19 @@ const ProductDetailPage: React.FC = () => {
                     <h3 className="text-base font-bold text-orange-600 mb-3">{getString('product.technicalSpecifications')}</h3>
                     {Object.entries(product?.specifications || {}).length > 0 ? (
                       <div className="grid grid-cols-1 md:grid-cols-2 gap-2">
-                        {Object.entries(product.specifications).map(([key, value]) => (
-                          <div key={key} className="bg-orange-50 rounded border border-orange-200 p-2">
-                            <dt className="font-semibold text-orange-800 text-xs mb-1">{key}</dt>
-                            <dd className="text-gray-700 text-xs" dangerouslySetInnerHTML={{ __html: value }}></dd>
-                          </div>
-                        ))}
+                        {Object.entries(product.specifications).map(([key, value]) => {
+                          // Remove any image tags from specification values
+                          const cleanValue = typeof value === 'string' 
+                            ? value.replace(/<img[^>]*>/gi, '').replace(/<image[^>]*>/gi, '').trim()
+                            : String(value);
+                          
+                          return (
+                            <div key={key} className="bg-orange-50 rounded border border-orange-200 p-2">
+                              <dt className="font-semibold text-orange-800 text-xs mb-1">{key}</dt>
+                              <dd className="text-gray-700 text-xs">{cleanValue}</dd>
+                            </div>
+                          );
+                        })}
                       </div>
                     ) : (
                       <p className="text-gray-600 text-sm">{getString('product.noSpecifications')}</p>

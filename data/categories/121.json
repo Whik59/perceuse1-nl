@@ -1,0 +1,138 @@
+{
+  "categoryId": 121,
+  "categoryNameCanonical": "Perceuses Légères Ergonomiques",
+  "slug": "perceuses-ergonomiques/perceuses-legeres-ergonomiques",
+  "parentCategoryId": 120,
+  "level": 1,
+  "description": "Découvrez nos perceuses légères et ergonomiques. Idéales pour le bricolage sans fatigue et la précision.",
+  "content": "<div><h2>Optez pour le Confort et l'Efficacité avec nos Perceuses Légères Ergonomiques</h2><p>Découvrez notre sélection de <strong>perceuses légères ergonomiques</strong>, conçues pour transformer vos projets de bricolage en une expérience agréable et sans effort. Fini la fatigue et les douleurs aux poignets ! Nos modèles allient un poids plume à un design pensé pour une prise en main parfaite, vous offrant une maniabilité et une précision inégalées.</p><p>Que vous soyez un bricoleur occasionnel ou un passionné, une <strong>perceuse ergonomique</strong> est l'alliée idéale pour toutes vos tâches. Grâce à leur conception intelligente, ces outils réduisent considérablement la tension sur vos bras et vos épaules, vous permettant de travailler plus longtemps et avec plus d'efficacité. Leurs moteurs performants, souvent accompagnés de batteries longue durée, garantissent la puissance nécessaire pour percer et visser avec aisance, tout en conservant une grande légèreté.</p><p>Explorez notre gamme et trouvez la <strong>perceuse légère et maniable</strong> qui répondra parfaitement à vos besoins. Chaque modèle a été choisi pour son équilibre parfait entre puissance, autonomie et confort d'utilisation. Profitez d'une précision chirurgicale pour vos assemblages de meubles, vos fixations murales ou vos projets créatifs. Investir dans une de nos <strong>perceuses sans fil ergonomiques</strong>, c'est choisir l'assurance d'un travail bien fait, dans le plus grand confort.</p></div>",
+  "seo": {
+    "title": "Perceuses Légères Ergonomiques - Confort & Précision",
+    "description": "Découvrez nos perceuses légères et ergonomiques. Idéales pour le bricolage sans fatigue et la précision.",
+    "keywords": [
+      "perceuse légère",
+      "perceuse ergonomique",
+      "perceuse sans fil",
+      "outil électrique portable",
+      "bricolage confortable",
+      "visseuse dévisseuse légère",
+      "perceuse compacte",
+      "maniabilité",
+      "réduction fatigue",
+      "perceuse domestique"
+    ],
+    "enhancedAt": "2025-11-04T13:57:28.004056"
+  },
+  "faq": [
+    {
+      "question": "Pourquoi choisir une perceuse légère et ergonomique ?",
+      "answer": "Une perceuse légère et ergonomique offre un confort d'utilisation supérieur, réduisant la fatigue lors des travaux prolongés. Sa maniabilité accrue permet une plus grande précision, idéale pour le bricolage domestique et les assemblages minutieux."
+    },
+    {
+      "question": "À quelles tâches ces perceuses sont-elles le plus adaptées ?",
+      "answer": "Elles sont parfaitement adaptées aux tâches de bricolage quotidien, l'assemblage de meubles, les fixations légères, le perçage dans le bois, le plâtre ou les métaux fins. Leur design compact facilite l'accès aux espaces restreints."
+    },
+    {
+      "question": "Quelles caractéristiques rendent une perceuse ergonomique ?",
+      "answer": "Une perceuse est considérée comme ergonomique grâce à une poignée antidérapante et équilibrée, un poids optimisé pour une bonne répartition de la charge, un design compact et des commandes facilement accessibles. La réduction des vibrations contribue également au confort."
+    }
+  ],
+  "productCount": 0,
+  "enhancedAt": "2025-11-04T13:57:28.004081",
+  "comparisonTable": {
+    "title": "Comparaison des 3 Perceuses Légères Ergonomiques",
+    "columns": [
+      "Rang",
+      "Prix",
+      "Évaluation",
+      "Marque",
+      "Type de Perceuse",
+      "Mandrin",
+      "Usage Principal",
+      "Poids",
+      "Source d'Énergie",
+      "Matériau Principal"
+    ],
+    "products": [
+      {
+        "rank": 1,
+        "rang": "1",
+        "rangWithImage": "1 [IMAGE: https://m.media-amazon.com/images/I/71asqI1azKL._AC_SL1500_.jpg]",
+        "name": "Bosch PSB 18 LI-2 Ergonomic Perceuse-visseuse percussion",
+        "prix": "136.0€",
+        "évaluation": "4.5/5",
+        "marque": "Bosch",
+        "type_de_perceuse": "Perceuse-visseuse à percussion sans fil",
+        "mandrin": "Autoserrant 13 mm",
+        "usage_principal": "Bricolage général, perçage/vissage multi-matériaux (bois, métal, maçonnerie)",
+        "poids": "1,2 kg (outil seul)",
+        "source_energie": "Batterie Lithium-ion 18V",
+        "materiau_principal": "Plastique renforcé et métal",
+        "productUrl": "/product/bosch-li-2-psb-ergonomic-perceuse-visseuse-percussion-test-a",
+        "amazonUrl": "https://amazon.fr/dp/B015EPVB1W/?tag=clickclickh01-21",
+        "image": "https://m.media-amazon.com/images/I/71asqI1azKL._AC_SL1500_.jpg"
+      },
+      {
+        "rank": 2,
+        "rang": "2",
+        "rangWithImage": "2 [IMAGE: https://m.media-amazon.com/images/I/61HWDNjMnNS._AC_SL1500_.jpg]",
+        "name": "Perceuse Manuelle Marhynchus 0-15mm - Précision et Ergonomie pour Modélisme",
+        "prix": "122.0€",
+        "évaluation": "0.0/5",
+        "marque": "Marhynchus",
+        "type_de_perceuse": "Perceuse manuelle de précision",
+        "mandrin": "0-15 mm",
+        "usage_principal": "Modélisme, prototypage, perçage précis (panneaux, plastiques)",
+        "poids": "Léger",
+        "source_energie": "Manuelle",
+        "materiau_principal": "Alliage d'aluminium",
+        "productUrl": "/product/0-15mm-perceuse-manuelle-marhynchus-precision-ergonomie-test",
+        "amazonUrl": "https://amazon.fr/dp/B0FJ7KF69R/?tag=clickclickh01-21",
+        "image": "https://m.media-amazon.com/images/I/61HWDNjMnNS._AC_SL1500_.jpg"
+      },
+      {
+        "rank": 3,
+        "rang": "3",
+        "rangWithImage": "3 [IMAGE: https://m.media-amazon.com/images/I/51ugnfimceL._AC_SL1500_.jpg]",
+        "name": "Perceuse Pneumatique Droite LUCKDANO Haute Vitesse 3/8\"",
+        "prix": "95.0€",
+        "évaluation": "0.0/5",
+        "marque": "LUCKDANO",
+        "type_de_perceuse": "Perceuse pneumatique droite",
+        "mandrin": "3/8\" (environ 9,5 mm)",
+        "usage_principal": "Menuiserie, quincaillerie, production de machines (travaux répétitifs)",
+        "poids": "Léger",
+        "source_energie": "Air comprimé",
+        "materiau_principal": "Métal",
+        "productUrl": "/product/perceuse-pneumatique-droite-luckdano-haute-vitesse-test-avis",
+        "amazonUrl": "https://amazon.fr/dp/B0DLJWY536/?tag=clickclickh01-21",
+        "image": "https://m.media-amazon.com/images/I/51ugnfimceL._AC_SL1500_.jpg"
+      }
+    ]
+  },
+  "buyingGuide": {
+    "title": "Guide d'Achat : Comment Choisir les Meilleures Perceuses Légères Ergonomiques ?",
+    "sections": [
+      {
+        "heading": "1. Puissance et Type d'Alimentation",
+        "content": "Considérez la tension (12V ou 18V) pour une perceuse sans fil, offrant un équilibre entre puissance et poids. Les modèles 18V sont plus polyvalents, comme la Bosch PSB 18 LI-2. Pour des tâches légères, une 12V suffit. Privilégiez les batteries Li-ion pour une meilleure autonomie et une charge rapide. Une option filaire garantit une puissance constante."
+      },
+      {
+        "heading": "2. Ergonomie et Poids Optimal",
+        "content": "L'ergonomie est cruciale pour une utilisation prolongée sans fatigue. Recherchez une poignée équilibrée, avec un revêtement antidérapant et une bonne répartition du poids. Une perceuse légère (généralement moins de 1,5 kg avec batterie) minimise la tension sur le poignet, essentielle pour le confort et la précision, surtout dans les espaces restreints."
+      },
+      {
+        "heading": "3. Fonctionnalités Polyvalentes",
+        "content": "Une bonne perceuse légère ergonomique doit offrir polyvalence. Vérifiez la présence d'un mode percussion pour la maçonnerie, d'un variateur de vitesse pour le contrôle et d'un réglage de couple précis pour le vissage. Ces caractéristiques, comme sur la Bosch PSB 18 LI-2, la rendent adaptée à diverses applications sans compromettre sa légèreté."
+      },
+      {
+        "heading": "4. Autonomie et Rechargement Rapide",
+        "content": "Pour les modèles sans fil, l'autonomie de la batterie est primordiale. Optez pour une capacité en Ah suffisante (minimum 2.0 Ah) et la fonction de rechargement rapide. Avoir une deuxième batterie est un atout pour travailler sans interruption. C'est un facteur clé pour des sessions de travail prolongées, garantissant efficacité."
+      },
+      {
+        "heading": "5. Marque, Prix et Avis Utilisateurs",
+        "content": "Recherchez des marques réputées comme Bosch, gage de qualité et de fiabilité. Comparez les prix (un modèle comme la Bosch PSB 18 LI-2 est souvent autour de 136.0€) et consultez les avis d'autres utilisateurs. Leurs retours fournissent des informations précieuses sur les performances réelles et la durabilité du produit dans différentes situations."
+      }
+    ]
+  }
+}

@@ -1,39 +1,39 @@
 [
   {
-    "slug": "canapes-convertibles-et-modulables",
-    "name": "Canapés Convertibles et Modulables",
-    "categoryNameCanonical": "Canapés Convertibles et Modulables",
-    "description": "Trouvez le canapé multifonction idéal, transformable en lit pour un couchage quotidien ou d'appoint. Parfait pour optimiser les petits espaces, les chambres d'ado ou les studios, avec des options de rangement et des mécanismes pratiques.",
+    "slug": "perceuses-visseuses-sans-fil",
+    "name": "Perceuses-Visseuses Sans Fil",
+    "categoryNameCanonical": "Perceuses-Visseuses Sans Fil",
+    "description": "Perceuses polyvalentes alimentées par batterie, idéales pour percer et visser sans contrainte de câble.",
     "subcategories": [
       {
-        "slug": "canapes-convertibles-clic-clac-et-bz",
-        "name": "Canapés Convertibles Clic-Clac et BZ",
-        "categoryNameCanonical": "Canapés Convertibles Clic-Clac et BZ",
-        "description": "Des canapés-lits au mécanisme simple et rapide, idéaux pour un usage fréquent dans les studios et chambres d'amis.",
+        "slug": "perceuses-visseuses-18v",
+        "name": "Perceuses-Visseuses 18V",
+        "categoryNameCanonical": "Perceuses-Visseuses 18V",
+        "description": "Modèles 18V pour des performances accrues et une plus grande autonomie.",
         "publish": false,
         "publishAt": "2025-11-03T08:00:00.000Z"
       },
       {
-        "slug": "canapes-convertibles-avec-rangement",
-        "name": "Canapés Convertibles avec Rangement",
-        "categoryNameCanonical": "Canapés Convertibles avec Rangement",
-        "description": "Optimisez votre espace avec nos canapés-lits intégrant un coffre de rangement pratique pour couettes, oreillers et linge de lit.",
+        "slug": "perceuses-visseuses-12v",
+        "name": "Perceuses-Visseuses 12V",
+        "categoryNameCanonical": "Perceuses-Visseuses 12V",
+        "description": "Versions 12V légères et compactes pour les petits travaux et l'accessibilité.",
         "publish": false,
         "publishAt": "2025-11-03T08:00:00.000Z"
       },
       {
-        "slug": "canapes-pour-chambre-ado-et-studio",
-        "name": "Canapés pour Chambre d'Ado et Studio",
-        "categoryNameCanonical": "Canapés pour Chambre d'Ado et Studio",
-        "description": "Sélection de canapés compacts, souvent convertibles, conçus pour s'adapter aux petites surfaces comme les chambres d'adolescent ou les studios.",
+        "slug": "perceuses-visseuses-compactes-sans-fil",
+        "name": "Perceuses-Visseuses Compactes Sans Fil",
+        "categoryNameCanonical": "Perceuses-Visseuses Compactes Sans Fil",
+        "description": "Perceuses légères et maniables pour les espaces restreints et l'utilisation prolongée.",
         "publish": false,
         "publishAt": "2025-11-03T08:00:00.000Z"
       },
       {
-        "slug": "canapes-avec-accoudoirs-rabattables",
-        "name": "Canapés avec Accoudoirs Rabattables",
-        "categoryNameCanonical": "Canapés avec Accoudoirs Rabattables",
-        "description": "Canapés modulables dont les accoudoirs peuvent être ajustés ou rabattus pour plus de confort ou pour un gain de place.",
+        "slug": "perceuses-visseuses-avec-percussion-sans-fil",
+        "name": "Perceuses-Visseuses avec Percussion Sans Fil",
+        "categoryNameCanonical": "Perceuses-Visseuses avec Percussion Sans Fil",
+        "description": "Outils sans fil offrant une fonction de percussion pour le perçage dans des matériaux durs.",
         "publish": false,
         "publishAt": "2025-11-03T08:00:00.000Z"
       }
@@ -42,45 +42,1139 @@
     "publishAt": "2025-11-03T08:00:00.000Z"
   },
   {
-    "slug": "canapes-par-matiere-et-style",
-    "name": "Canapés par Matière et Style",
-    "categoryNameCanonical": "Canapés par Matière et Style",
-    "description": "Choisissez votre canapé fixe en fonction de sa matière principale, un critère de recherche essentiel pour le confort et l'esthétique de votre salon. Du velours doux au tissu résistant, trouvez le revêtement qui vous convient.",
+    "slug": "perceuses-a-percussion-filaire",
+    "name": "Perceuses à Percussion Filaire",
+    "categoryNameCanonical": "Perceuses à Percussion Filaire",
+    "description": "Perceuses puissantes avec fonction percussion, alimentées par câble, pour le perçage dans la maçonnerie et le béton.",
     "subcategories": [
       {
-        "slug": "canapes-en-velours",
-        "name": "Canapés en Velours",
-        "categoryNameCanonical": "Canapés en Velours",
-        "description": "Découvrez notre gamme de canapés en velours, une matière douce et tendance très recherchée pour son aspect chaleureux et élégant.",
+        "slug": "perceuses-a-percussion-pour-maconnerie",
+        "name": "Perceuses à Percussion pour Maçonnerie",
+        "categoryNameCanonical": "Perceuses à Percussion pour Maçonnerie",
+        "description": "Spécialisées pour percer des trous dans les briques, parpaings et autres matériaux de maçonnerie.",
         "publish": false,
         "publishAt": "2025-11-04T08:00:00.000Z"
       },
       {
-        "slug": "canapes-en-tissu",
-        "name": "Canapés en Tissu",
-        "categoryNameCanonical": "Canapés en Tissu",
-        "description": "Une large sélection de canapés en tissu (coton, lin, polyester), offrant durabilité, facilité d'entretien et un grand choix de couleurs.",
+        "slug": "perceuses-a-percussion-pour-beton",
+        "name": "Perceuses à Percussion pour Béton",
+        "categoryNameCanonical": "Perceuses à Percussion pour Béton",
+        "description": "Conçues pour le perçage efficace dans le béton et les matériaux très durs.",
         "publish": false,
         "publishAt": "2025-11-04T08:00:00.000Z"
       },
       {
-        "slug": "canapes-en-cuir-et-similicuir",
-        "name": "Canapés en Cuir et Similicuir",
-        "categoryNameCanonical": "Canapés en Cuir et Similicuir",
-        "description": "Trouvez des canapés en cuir véritable ou en similicuir (PU), des matières faciles à nettoyer et prisées pour un style moderne ou classique.",
+        "slug": "perceuses-a-percussion-haute-puissance",
+        "name": "Perceuses à Percussion Haute Puissance",
+        "categoryNameCanonical": "Perceuses à Percussion Haute Puissance",
+        "description": "Modèles à forte puissance (ex: 800W et plus) pour les travaux exigeants.",
         "publish": false,
         "publishAt": "2025-11-04T08:00:00.000Z"
       },
       {
-        "slug": "canapes-avec-accoudoirs-larges",
-        "name": "Canapés avec Accoudoirs Larges",
-        "categoryNameCanonical": "Canapés avec Accoudoirs Larges",
-        "description": "Canapés conçus pour le confort avec des accoudoirs larges et plats, parfaits pour poser un livre, une télécommande ou se détendre.",
+        "slug": "perceuses-a-percussion-avec-mandrin-auto-serrant",
+        "name": "Perceuses à Percussion avec Mandrin Auto-serrant",
+        "categoryNameCanonical": "Perceuses à Percussion avec Mandrin Auto-serrant",
+        "description": "Facilitent le changement rapide et sans clé des forets.",
         "publish": false,
         "publishAt": "2025-11-04T08:00:00.000Z"
       }
     ],
     "publish": false,
     "publishAt": "2025-11-04T08:00:00.000Z"
+  },
+  {
+    "slug": "perceuses-a-choc",
+    "name": "Perceuses à Choc",
+    "categoryNameCanonical": "Perceuses à Choc",
+    "description": "Outils offrant une puissance de frappe rotative élevée, optimisés pour l'insertion de fixations et le perçage intensif.",
+    "subcategories": [
+      {
+        "slug": "perceuses-a-choc-sans-fil",
+        "name": "Perceuses à Choc Sans Fil",
+        "categoryNameCanonical": "Perceuses à Choc Sans Fil",
+        "description": "Liberté de mouvement avec la puissance d'une perceuse à choc pour visser/dévisser.",
+        "publish": false,
+        "publishAt": "2025-11-05T08:00:00.000Z"
+      },
+      {
+        "slug": "perceuses-a-choc-filaire",
+        "name": "Perceuses à Choc Filaire",
+        "categoryNameCanonical": "Perceuses à Choc Filaire",
+        "description": "Alimentation constante pour les travaux de vissage/perçage lourds.",
+        "publish": false,
+        "publishAt": "2025-11-05T08:00:00.000Z"
+      },
+      {
+        "slug": "perceuses-a-choc-professionnelles",
+        "name": "Perceuses à Choc Professionnelles",
+        "categoryNameCanonical": "Perceuses à Choc Professionnelles",
+        "description": "Conçues pour une utilisation intensive sur les chantiers et en atelier.",
+        "publish": false,
+        "publishAt": "2025-11-05T08:00:00.000Z"
+      },
+      {
+        "slug": "perceuses-a-choc-makita",
+        "name": "Perceuses à Choc Makita",
+        "categoryNameCanonical": "Perceuses à Choc Makita",
+        "description": "Modèles spécifiques de la marque Makita, reconnus pour leur fiabilité.",
+        "publish": false,
+        "publishAt": "2025-11-05T08:00:00.000Z"
+      }
+    ],
+    "publish": false,
+    "publishAt": "2025-11-05T08:00:00.000Z"
+  },
+  {
+    "slug": "perceuses-a-colonne",
+    "name": "Perceuses à Colonne",
+    "categoryNameCanonical": "Perceuses à Colonne",
+    "description": "Perceuses fixes offrant une grande précision pour le perçage vertical et répétitif.",
+    "subcategories": [
+      {
+        "slug": "perceuses-a-colonne-d-etabli",
+        "name": "Perceuses à Colonne d'Établi",
+        "categoryNameCanonical": "Perceuses à Colonne d'Établi",
+        "description": "Modèles compacts à fixer sur un établi pour les ateliers et le bricolage.",
+        "publish": false,
+        "publishAt": "2025-11-06T08:00:00.000Z"
+      },
+      {
+        "slug": "perceuses-a-colonne-professionnelles",
+        "name": "Perceuses à Colonne Professionnelles",
+        "categoryNameCanonical": "Perceuses à Colonne Professionnelles",
+        "description": "Machines robustes et puissantes pour les usages industriels et les ateliers spécialisés.",
+        "publish": false,
+        "publishAt": "2025-11-06T08:00:00.000Z"
+      },
+      {
+        "slug": "perceuses-a-colonne-pour-bois",
+        "name": "Perceuses à Colonne pour Bois",
+        "categoryNameCanonical": "Perceuses à Colonne pour Bois",
+        "description": "Optimisées pour la menuiserie et le travail du bois avec une grande précision.",
+        "publish": false,
+        "publishAt": "2025-11-06T08:00:00.000Z"
+      },
+      {
+        "slug": "perceuses-a-colonne-einhell",
+        "name": "Perceuses à Colonne Einhell",
+        "categoryNameCanonical": "Perceuses à Colonne Einhell",
+        "description": "Modèles de perceuses à colonne de la marque Einhell, appréciés pour leur rapport qualité-prix.",
+        "publish": false,
+        "publishAt": "2025-11-06T08:00:00.000Z"
+      }
+    ],
+    "publish": false,
+    "publishAt": "2025-11-06T08:00:00.000Z"
+  },
+  {
+    "slug": "perceuses-filaire-standard",
+    "name": "Perceuses Filaire Standard",
+    "categoryNameCanonical": "Perceuses Filaire Standard",
+    "description": "Perceuses classiques avec alimentation par câble, polyvalentes pour une utilisation continue.",
+    "subcategories": [
+      {
+        "slug": "perceuses-filaire-pour-bois",
+        "name": "Perceuses Filaire pour Bois",
+        "categoryNameCanonical": "Perceuses Filaire pour Bois",
+        "description": "Adaptées aux travaux de perçage dans différents types de bois.",
+        "publish": false,
+        "publishAt": "2025-11-07T08:00:00.000Z"
+      },
+      {
+        "slug": "perceuses-filaire-pour-metal",
+        "name": "Perceuses Filaire pour Métal",
+        "categoryNameCanonical": "Perceuses Filaire pour Métal",
+        "description": "Conçues pour un perçage efficace et précis dans les matériaux métalliques.",
+        "publish": false,
+        "publishAt": "2025-11-07T08:00:00.000Z"
+      },
+      {
+        "slug": "perceuses-filaire-multimateriaux",
+        "name": "Perceuses Filaire Multimatériaux",
+        "categoryNameCanonical": "Perceuses Filaire Multimatériaux",
+        "description": "Capables de percer différents types de matériaux avec les forets adaptés.",
+        "publish": false,
+        "publishAt": "2025-11-07T08:00:00.000Z"
+      },
+      {
+        "slug": "perceuses-filaire-avec-variateur-de-vitesse",
+        "name": "Perceuses Filaire avec Variateur de Vitesse",
+        "categoryNameCanonical": "Perceuses Filaire avec Variateur de Vitesse",
+        "description": "Permettent d'adapter la vitesse de rotation en fonction du matériau et de la tâche.",
+        "publish": false,
+        "publishAt": "2025-11-07T08:00:00.000Z"
+      }
+    ],
+    "publish": false,
+    "publishAt": "2025-11-07T08:00:00.000Z"
+  },
+  {
+    "slug": "perforateurs-burineurs",
+    "name": "Perforateurs Burineurs",
+    "categoryNameCanonical": "Perforateurs Burineurs",
+    "description": "Outils puissants combinant perçage, percussion et burinage, souvent avec mandrin SDS, pour les travaux lourds.",
+    "subcategories": [
+      {
+        "slug": "perforateurs-sds-plus",
+        "name": "Perforateurs SDS Plus",
+        "categoryNameCanonical": "Perforateurs SDS Plus",
+        "description": "Pour un changement rapide des forets et une meilleure transmission de la force.",
+        "publish": false,
+        "publishAt": "2025-11-08T08:00:00.000Z"
+      },
+      {
+        "slug": "perforateurs-sds-max",
+        "name": "Perforateurs SDS Max",
+        "categoryNameCanonical": "Perforateurs SDS Max",
+        "description": "Plus puissants, dédiés aux gros travaux de perçage et de burinage dans le béton.",
+        "publish": false,
+        "publishAt": "2025-11-08T08:00:00.000Z"
+      },
+      {
+        "slug": "perforateurs-sans-fil",
+        "name": "Perforateurs Sans Fil",
+        "categoryNameCanonical": "Perforateurs Sans Fil",
+        "description": "La puissance du perforateur avec la liberté du sans fil pour les chantiers.",
+        "publish": false,
+        "publishAt": "2025-11-08T08:00:00.000Z"
+      },
+      {
+        "slug": "perforateurs-avec-mode-burinage",
+        "name": "Perforateurs avec Mode Burinage",
+        "categoryNameCanonical": "Perforateurs avec Mode Burinage",
+        "description": "Capables de casser des matériaux comme le carrelage ou la brique en mode burineur.",
+        "publish": false,
+        "publishAt": "2025-11-08T08:00:00.000Z"
+      }
+    ],
+    "publish": false,
+    "publishAt": "2025-11-08T08:00:00.000Z"
+  },
+  {
+    "slug": "perceuses-angulaires",
+    "name": "Perceuses Angulaires",
+    "categoryNameCanonical": "Perceuses Angulaires",
+    "description": "Conçues pour percer dans des espaces confinés ou à des angles difficiles d'accès.",
+    "subcategories": [
+      {
+        "slug": "perceuses-angulaires-sans-fil",
+        "name": "Perceuses Angulaires Sans Fil",
+        "categoryNameCanonical": "Perceuses Angulaires Sans Fil",
+        "description": "Compactes et sans fil pour une maniabilité maximale dans les espaces exigus.",
+        "publish": false,
+        "publishAt": "2025-11-09T08:00:00.000Z"
+      },
+      {
+        "slug": "perceuses-angulaires-filaire",
+        "name": "Perceuses Angulaires Filaire",
+        "categoryNameCanonical": "Perceuses Angulaires Filaire",
+        "description": "Pour une puissance constante lors de travaux difficiles dans des angles.",
+        "publish": false,
+        "publishAt": "2025-11-09T08:00:00.000Z"
+      },
+      {
+        "slug": "perceuses-angulaires-compactes",
+        "name": "Perceuses Angulaires Compactes",
+        "categoryNameCanonical": "Perceuses Angulaires Compactes",
+        "description": "Petites et légères pour les applications précises et délicates.",
+        "publish": false,
+        "publishAt": "2025-11-09T08:00:00.000Z"
+      }
+    ],
+    "publish": false,
+    "publishAt": "2025-11-09T08:00:00.000Z"
+  },
+  {
+    "slug": "perceuses-magnetiques",
+    "name": "Perceuses Magnétiques",
+    "categoryNameCanonical": "Perceuses Magnétiques",
+    "description": "Outils de perçage à base magnétique, idéaux pour les travaux sur des surfaces métalliques verticales ou horizontales.",
+    "subcategories": [
+      {
+        "slug": "perceuses-magnetiques-professionnelles",
+        "name": "Perceuses Magnétiques Professionnelles",
+        "categoryNameCanonical": "Perceuses Magnétiques Professionnelles",
+        "description": "Modèles robustes pour l'industrie et la construction métallique.",
+        "publish": false,
+        "publishAt": "2025-11-10T08:00:00.000Z"
+      },
+      {
+        "slug": "perceuses-magnetiques-pour-metallurgie",
+        "name": "Perceuses Magnétiques pour Métallurgie",
+        "categoryNameCanonical": "Perceuses Magnétiques pour Métallurgie",
+        "description": "Spécialisées pour le perçage de précision dans les structures métalliques.",
+        "publish": false,
+        "publishAt": "2025-11-10T08:00:00.000Z"
+      },
+      {
+        "slug": "perceuses-magnetiques-a-embase-pivotante",
+        "name": "Perceuses Magnétiques à Embase Pivotante",
+        "categoryNameCanonical": "Perceuses Magnétiques à Embase Pivotante",
+        "description": "Permettent un ajustement facile de l'angle de perçage sur surfaces métalliques.",
+        "publish": false,
+        "publishAt": "2025-11-10T08:00:00.000Z"
+      }
+    ],
+    "publish": false,
+    "publishAt": "2025-11-09T08:00:00.000Z"
+  },
+  {
+    "slug": "perceuses-melangeurs",
+    "name": "Perceuses Mélangeurs",
+    "categoryNameCanonical": "Perceuses Mélangeurs",
+    "description": "Conçues pour mélanger des matériaux visqueux comme la peinture, le mortier ou le plâtre.",
+    "subcategories": [
+      {
+        "slug": "perceuses-melangeurs-pour-mortier",
+        "name": "Perceuses Mélangeurs pour Mortier",
+        "categoryNameCanonical": "Perceuses Mélangeurs pour Mortier",
+        "description": "Puissantes pour mélanger le mortier et le ciment de manière homogène.",
+        "publish": false,
+        "publishAt": "2025-11-10T08:00:00.000Z"
+      },
+      {
+        "slug": "perceuses-melangeurs-pour-peinture",
+        "name": "Perceuses Mélangeurs pour Peinture",
+        "categoryNameCanonical": "Perceuses Mélangeurs pour Peinture",
+        "description": "Adaptées au mélange de grandes quantités de peinture et autres revêtements liquides.",
+        "publish": false,
+        "publishAt": "2025-11-11T08:00:00.000Z"
+      },
+      {
+        "slug": "perceuses-melangeurs-professionnelles",
+        "name": "Perceuses Mélangeurs Professionnelles",
+        "categoryNameCanonical": "Perceuses Mélangeurs Professionnelles",
+        "description": "Outils robustes pour une utilisation intensive sur les chantiers de rénovation.",
+        "publish": false,
+        "publishAt": "2025-11-11T08:00:00.000Z"
+      }
+    ],
+    "publish": false,
+    "publishAt": "2025-11-10T08:00:00.000Z"
+  },
+  {
+    "slug": "perceuses-pour-platrier",
+    "name": "Perceuses pour Plâtrier",
+    "categoryNameCanonical": "Perceuses pour Plâtrier",
+    "description": "Spécifiques pour le perçage et la fixation dans le plâtre et les plaques de plâtre.",
+    "subcategories": [
+      {
+        "slug": "perceuses-a-platrer-filaire",
+        "name": "Perceuses à Plâtrier Filaire",
+        "categoryNameCanonical": "Perceuses à Plâtrier Filaire",
+        "description": "Pour une puissance constante et un couple adapté aux travaux de plâtrerie.",
+        "publish": false,
+        "publishAt": "2025-11-11T08:00:00.000Z"
+      },
+      {
+        "slug": "perceuses-a-platrer-sans-fil",
+        "name": "Perceuses à Plâtrier Sans Fil",
+        "categoryNameCanonical": "Perceuses à Plâtrier Sans Fil",
+        "description": "Légères et maniables pour les fixations répétitives dans les cloisons sèches.",
+        "publish": false,
+        "publishAt": "2025-11-11T08:00:00.000Z"
+      }
+    ],
+    "publish": false,
+    "publishAt": "2025-11-11T08:00:00.000Z"
+  },
+  {
+    "slug": "perceuses-pour-carrelage",
+    "name": "Perceuses pour Carrelage",
+    "categoryNameCanonical": "Perceuses pour Carrelage",
+    "description": "Outils dédiés au perçage propre et précis dans le carrelage, la faïence et la céramique.",
+    "subcategories": [
+      {
+        "slug": "perceuses-a-carrelage-a-eau",
+        "name": "Perceuses à Carrelage à Eau",
+        "categoryNameCanonical": "Perceuses à Carrelage à Eau",
+        "description": "Utilisent un système de refroidissement à eau pour des coupes nettes et sans éclats.",
+        "publish": false,
+        "publishAt": "2025-11-12T08:00:00.000Z"
+      },
+      {
+        "slug": "perceuses-a-carrelage-diamant",
+        "name": "Perceuses à Carrelage Diamant",
+        "categoryNameCanonical": "Perceuses à Carrelage Diamant",
+        "description": "Pour une efficacité maximale et une grande durabilité lors du perçage de matériaux durs.",
+        "publish": false,
+        "publishAt": "2025-11-12T08:00:00.000Z"
+      },
+      {
+        "slug": "perceuses-a-carrelage-sans-percussion",
+        "name": "Perceuses à Carrelage Sans Percussion",
+        "categoryNameCanonical": "Perceuses à Carrelage Sans Percussion",
+        "description": "Évitent de fissurer le carrelage en perçant sans fonction de martelage.",
+        "publish": false,
+        "publishAt": "2025-11-12T08:00:00.000Z"
+      }
+    ],
+    "publish": false,
+    "publishAt": "2025-11-12T08:00:00.000Z"
+  },
+  {
+    "slug": "perceuses-pour-bricolage",
+    "name": "Perceuses pour Bricolage",
+    "categoryNameCanonical": "Perceuses pour Bricolage",
+    "description": "Gamme d'outils polyvalents pour les tâches courantes de bricolage à la maison.",
+    "subcategories": [
+      {
+        "slug": "perceuses-visseuses-pour-bricolage",
+        "name": "Perceuses-Visseuses pour Bricolage",
+        "categoryNameCanonical": "Perceuses-Visseuses pour Bricolage",
+        "description": "Idéales pour l'assemblage de meubles, la fixation d'étagères et d'autres petits travaux.",
+        "publish": false,
+        "publishAt": "2025-11-13T08:00:00.000Z"
+      },
+      {
+        "slug": "perceuses-a-percussion-pour-bricolage",
+        "name": "Perceuses à Percussion pour Bricolage",
+        "categoryNameCanonical": "Perceuses à Percussion pour Bricolage",
+        "description": "Permettent de percer dans les murs en brique ou parpaing occasionnellement.",
+        "publish": false,
+        "publishAt": "2025-11-13T08:00:00.000Z"
+      },
+      {
+        "slug": "kits-perceuse-pour-bricolage",
+        "name": "Kits Perceuse pour Bricolage",
+        "categoryNameCanonical": "Kits Perceuse pour Bricolage",
+        "description": "Ensembles complets avec forets et accessoires pour démarrer ou compléter un équipement.",
+        "publish": false,
+        "publishAt": "2025-11-13T08:00:00.000Z"
+      }
+    ],
+    "publish": false,
+    "publishAt": "2025-11-12T08:00:00.000Z"
+  },
+  {
+    "slug": "perceuses-pour-ateliers",
+    "name": "Perceuses pour Ateliers",
+    "categoryNameCanonical": "Perceuses pour Ateliers",
+    "description": "Machines robustes et fiables pour un usage régulier dans les ateliers professionnels ou amateurs avertis.",
+    "subcategories": [
+      {
+        "slug": "perceuses-a-colonne-pour-ateliers",
+        "name": "Perceuses à Colonne pour Ateliers",
+        "categoryNameCanonical": "Perceuses à Colonne pour Ateliers",
+        "description": "Pour un perçage précis et répétitif dans un environnement d'atelier.",
+        "publish": false,
+        "publishAt": "2025-11-13T08:00:00.000Z"
+      },
+      {
+        "slug": "perceuses-filaire-robustes-pour-ateliers",
+        "name": "Perceuses Filaire Robustes pour Ateliers",
+        "categoryNameCanonical": "Perceuses Filaire Robustes pour Ateliers",
+        "description": "Conçues pour supporter une utilisation intensive et prolongée en atelier.",
+        "publish": false,
+        "publishAt": "2025-11-14T08:00:00.000Z"
+      },
+      {
+        "slug": "perceuses-multi-usages-pour-ateliers",
+        "name": "Perceuses Multi-usages pour Ateliers",
+        "categoryNameCanonical": "Perceuses Multi-usages pour Ateliers",
+        "description": "Polyvalentes pour s'adapter à diverses tâches de perçage et de vissage en atelier.",
+        "publish": false,
+        "publishAt": "2025-11-14T08:00:00.000Z"
+      }
+    ],
+    "publish": false,
+    "publishAt": "2025-11-13T08:00:00.000Z"
+  },
+  {
+    "slug": "perceuses-legeres-et-compactes",
+    "name": "Perceuses Légères et Compactes",
+    "categoryNameCanonical": "Perceuses Légères et Compactes",
+    "description": "Outils conçus pour la maniabilité, le travail en hauteur et les accès difficiles, réduisant la fatigue.",
+    "subcategories": [
+      {
+        "slug": "perceuses-compactes-sans-fil",
+        "name": "Perceuses Compactes Sans Fil",
+        "categoryNameCanonical": "Perceuses Compactes Sans Fil",
+        "description": "Faciles à transporter et à utiliser dans des espaces exigus sans contrainte de fil.",
+        "publish": false,
+        "publishAt": "2025-11-14T08:00:00.000Z"
+      },
+      {
+        "slug": "perceuses-legeres-pour-petits-travaux",
+        "name": "Perceuses Légères pour Petits Travaux",
+        "categoryNameCanonical": "Perceuses Légères pour Petits Travaux",
+        "description": "Idéales pour les tâches occasionnelles et les utilisateurs cherchant un outil non encombrant.",
+        "publish": false,
+        "publishAt": "2025-11-14T08:00:00.000Z"
+      },
+      {
+        "slug": "mini-perceuses-de-precision",
+        "name": "Mini Perceuses de Précision",
+        "categoryNameCanonical": "Mini Perceuses de Précision",
+        "description": "Très petites, pour les travaux de modélisme, gravure ou électronique.",
+        "publish": false,
+        "publishAt": "2025-11-15T08:00:00.000Z"
+      }
+    ],
+    "publish": false,
+    "publishAt": "2025-11-14T08:00:00.000Z"
+  },
+  {
+    "slug": "perceuses-specifiques-pour-bois",
+    "name": "Perceuses Spécifiques pour Bois",
+    "categoryNameCanonical": "Perceuses Spécifiques pour Bois",
+    "description": "Optimisées pour le perçage rapide et propre dans tous types de bois, de la menuiserie à la charpente.",
+    "subcategories": [
+      {
+        "slug": "perceuses-filaire-pour-menuiserie",
+        "name": "Perceuses Filaire pour Menuiserie",
+        "categoryNameCanonical": "Perceuses Filaire pour Menuiserie",
+        "description": "Précises et puissantes pour les travaux d'ébénisterie et d'agencement.",
+        "publish": false,
+        "publishAt": "2025-11-15T08:00:00.000Z"
+      },
+      {
+        "slug": "perceuses-sans-fil-pour-charpente",
+        "name": "Perceuses Sans Fil pour Charpente",
+        "categoryNameCanonical": "Perceuses Sans Fil pour Charpente",
+        "description": "Robustes et autonomes pour le perçage dans les grosses pièces de bois sur chantier.",
+        "publish": false,
+        "publishAt": "2025-11-15T08:00:00.000Z"
+      }
+    ],
+    "publish": false,
+    "publishAt": "2025-11-15T08:00:00.000Z"
+  },
+  {
+    "slug": "perceuses-specifiques-pour-metal",
+    "name": "Perceuses Spécifiques pour Métal",
+    "categoryNameCanonical": "Perceuses Spécifiques pour Métal",
+    "description": "Conçues pour la robustesse et la puissance nécessaire au perçage de l'acier, de l'aluminium et d'autres métaux.",
+    "subcategories": [
+      {
+        "slug": "perceuses-filaire-haute-puissance-pour-metal",
+        "name": "Perceuses Filaire Haute Puissance pour Métal",
+        "categoryNameCanonical": "Perceuses Filaire Haute Puissance pour Métal",
+        "description": "Offrent la force nécessaire pour percer des métaux épais et résistants.",
+        "publish": false,
+        "publishAt": "2025-11-16T08:00:00.000Z"
+      },
+      {
+        "slug": "perceuses-sans-fil-pour-tolerie",
+        "name": "Perceuses Sans Fil pour Tôlerie",
+        "categoryNameCanonical": "Perceuses Sans Fil pour Tôlerie",
+        "description": "Légères et maniables pour le travail de perçage dans la tôle et les profilés minces.",
+        "publish": false,
+        "publishAt": "2025-11-16T08:00:00.000Z"
+      }
+    ],
+    "publish": false,
+    "publishAt": "2025-11-15T08:00:00.000Z"
+  },
+  {
+    "slug": "perceuses-visseuses-a-couple-eleve",
+    "name": "Perceuses-Visseuses à Couple Élevé",
+    "categoryNameCanonical": "Perceuses-Visseuses à Couple Élevé",
+    "description": "Outils offrant un couple de serrage important pour les vissages difficiles et les matériaux denses.",
+    "subcategories": [
+      {
+        "slug": "perceuses-visseuses-pour-gros-oeuvres",
+        "name": "Perceuses-Visseuses pour Gros Œuvres",
+        "categoryNameCanonical": "Perceuses-Visseuses pour Gros Œuvres",
+        "description": "Idéales pour les constructions lourdes nécessitant des fixations solides.",
+        "publish": false,
+        "publishAt": "2025-11-16T08:00:00.000Z"
+      },
+      {
+        "slug": "perceuses-visseuses-pour-montage-de-charpente",
+        "name": "Perceuses-Visseuses pour Montage de Charpente",
+        "categoryNameCanonical": "Perceuses-Visseuses pour Montage de Charpente",
+        "description": "Puissantes pour visser des vis de grande taille dans le bois de charpente.",
+        "publish": false,
+        "publishAt": "2025-11-16T08:00:00.000Z"
+      }
+    ],
+    "publish": false,
+    "publishAt": "2025-11-16T08:00:00.000Z"
+  },
+  {
+    "slug": "perceuses-ancien-modele-renovation",
+    "name": "Perceuses Ancien Modèle / Rénovation",
+    "categoryNameCanonical": "Perceuses Ancien Modèle / Rénovation",
+    "description": "Catégorie pour les perceuses au style rétro, pour collectionneurs ou pour des tâches de rénovation spécifiques.",
+    "subcategories": [
+      {
+        "slug": "perceuses-ancien-modele-filaire",
+        "name": "Perceuses Ancien Modèle Filaire",
+        "categoryNameCanonical": "Perceuses Ancien Modèle Filaire",
+        "description": "Répliques ou modèles restaurés de perceuses filaires d'époque.",
+        "publish": false,
+        "publishAt": "2025-11-17T08:00:00.000Z"
+      },
+      {
+        "slug": "perceuses-pour-renovation-historique",
+        "name": "Perceuses pour Rénovation Historique",
+        "categoryNameCanonical": "Perceuses pour Rénovation Historique",
+        "description": "Outils adaptés aux techniques et matériaux des bâtiments anciens.",
+        "publish": false,
+        "publishAt": "2025-11-17T08:00:00.000Z"
+      }
+    ],
+    "publish": false,
+    "publishAt": "2025-11-17T08:00:00.000Z"
+  },
+  {
+    "slug": "perceuses-pour-activites-manuelles",
+    "name": "Perceuses pour Activités Manuelles",
+    "categoryNameCanonical": "Perceuses pour Activités Manuelles",
+    "description": "Petits outils de précision pour le modélisme, l'artisanat et les loisirs créatifs.",
+    "subcategories": [
+      {
+        "slug": "perceuses-miniatures-pour-maquettes",
+        "name": "Perceuses Miniatures pour Maquettes",
+        "categoryNameCanonical": "Perceuses Miniatures pour Maquettes",
+        "description": "Très petites, pour les détails fins et les matériaux délicats des maquettes.",
+        "publish": false,
+        "publishAt": "2025-11-17T08:00:00.000Z"
+      },
+      {
+        "slug": "perceuses-de-precision-pour-loisirs-creatifs",
+        "name": "Perceuses de Précision pour Loisirs Créatifs",
+        "categoryNameCanonical": "Perceuses de Précision pour Loisirs Créatifs",
+        "description": "Pour des travaux minutieux sur divers matériaux d'artisanat.",
+        "publish": false,
+        "publishAt": "2025-11-18T08:00:00.000Z"
+      }
+    ],
+    "publish": false,
+    "publishAt": "2025-11-17T08:00:00.000Z"
+  },
+  {
+    "slug": "accessoires-de-perceuse",
+    "name": "Accessoires de Perceuse",
+    "categoryNameCanonical": "Accessoires de Perceuse",
+    "description": "Indispensables pour étendre les capacités de votre perceuse, incluant forets, embouts, batteries et mandrins.",
+    "subcategories": [
+      {
+        "slug": "embouts-de-vissage",
+        "name": "Embouts de Vissage",
+        "categoryNameCanonical": "Embouts de Vissage",
+        "description": "Pointes adaptées pour visser et dévisser différents types de têtes de vis.",
+        "publish": false,
+        "publishAt": "2025-11-18T08:00:00.000Z"
+      },
+      {
+        "slug": "forets-pour-bois",
+        "name": "Forets pour Bois",
+        "categoryNameCanonical": "Forets pour Bois",
+        "description": "Conçus spécifiquement pour percer le bois sans éclats.",
+        "publish": false,
+        "publishAt": "2025-11-18T08:00:00.000Z"
+      },
+      {
+        "slug": "forets-pour-metal",
+        "name": "Forets pour Métal",
+        "categoryNameCanonical": "Forets pour Métal",
+        "description": "Durables et résistants à la chaleur pour percer les surfaces métalliques.",
+        "publish": false,
+        "publishAt": "2025-11-18T08:00:00.000Z"
+      },
+      {
+        "slug": "forets-pour-beton",
+        "name": "Forets pour Béton",
+        "categoryNameCanonical": "Forets pour Béton",
+        "description": "Robustes, souvent à pointe carbure, pour les matériaux de construction durs.",
+        "publish": false,
+        "publishAt": "2025-11-19T08:00:00.000Z"
+      },
+      {
+        "slug": "chargeurs-et-batteries-perceuse",
+        "name": "Chargeurs et Batteries pour Perceuse",
+        "categoryNameCanonical": "Chargeurs et Batteries pour Perceuse",
+        "description": "Alimentation de rechange ou supplémentaire pour perceuses sans fil.",
+        "publish": false,
+        "publishAt": "2025-11-19T08:00:00.000Z"
+      }
+    ],
+    "publish": false,
+    "publishAt": "2025-11-18T08:00:00.000Z"
+  },
+  {
+    "slug": "kits-perceuse-et-visseuse",
+    "name": "Kits Perceuse et Visseuse",
+    "categoryNameCanonical": "Kits Perceuse et Visseuse",
+    "description": "Ensembles complets incluant une perceuse et une visseuse, souvent avec batteries et accessoires, pour une polyvalence optimale.",
+    "subcategories": [
+      {
+        "slug": "kits-perceuse-sans-fil-avec-batteries",
+        "name": "Kits Perceuse Sans Fil avec Batteries",
+        "categoryNameCanonical": "Kits Perceuse Sans Fil avec Batteries",
+        "description": "Ensembles avec plusieurs batteries pour une autonomie prolongée sur les chantiers.",
+        "publish": false,
+        "publishAt": "2025-11-19T08:00:00.000Z"
+      },
+      {
+        "slug": "kits-perceuse-et-visseuse-professionnels",
+        "name": "Kits Perceuse et Visseuse Professionnels",
+        "categoryNameCanonical": "Kits Perceuse et Visseuse Professionnels",
+        "description": "Solutions complètes et robustes pour les artisans et professionnels du bâtiment.",
+        "publish": false,
+        "publishAt": "2025-11-19T08:00:00.000Z"
+      },
+      {
+        "slug": "kits-perceuse-avec-coffret-d-accessoires",
+        "name": "Kits Perceuse avec Coffret d'Accessoires",
+        "categoryNameCanonical": "Kits Perceuse avec Coffret d'Accessoires",
+        "description": "Ensembles prêts à l'emploi avec une variété de forets et embouts.",
+        "publish": false,
+        "publishAt": "2025-11-20T08:00:00.000Z"
+      }
+    ],
+    "publish": false,
+    "publishAt": "2025-11-19T08:00:00.000Z"
+  },
+  {
+    "slug": "visseuses-electriques-autonomes",
+    "name": "Visseuses Électriques Autonomes",
+    "categoryNameCanonical": "Visseuses Électriques Autonomes",
+    "description": "Outils dédiés principalement au vissage, souvent compacts et légers, pour l'assemblage et les fixations légères.",
+    "subcategories": [
+      {
+        "slug": "visseuses-electriques-sans-fil-compactes",
+        "name": "Visseuses Électriques Sans Fil Compactes",
+        "categoryNameCanonical": "Visseuses Électriques Sans Fil Compactes",
+        "description": "Idéales pour les petits travaux de montage et d'assemblage, très maniables.",
+        "publish": false,
+        "publishAt": "2025-11-20T08:00:00.000Z"
+      },
+      {
+        "slug": "visseuses-a-choc-sans-fil",
+        "name": "Visseuses à Choc Sans Fil",
+        "categoryNameCanonical": "Visseuses à Choc Sans Fil",
+        "description": "Puissantes pour les vissages difficiles et les vis longues sans pré-perçage.",
+        "publish": false,
+        "publishAt": "2025-11-20T08:00:00.000Z"
+      },
+      {
+        "slug": "visseuses-devisseuses-portables",
+        "name": "Visseuses-Dévisseuses Portables",
+        "categoryNameCanonical": "Visseuses-Dévisseuses Portables",
+        "description": "Petits outils pour les réparations rapides et l'assemblage de petits objets.",
+        "publish": false,
+        "publishAt": "2025-11-20T08:00:00.000Z"
+      }
+    ],
+    "publish": false,
+    "publishAt": "2025-11-20T08:00:00.000Z"
+  },
+  {
+    "slug": "perceuses-multifonction",
+    "name": "Perceuses Multifonction",
+    "categoryNameCanonical": "Perceuses Multifonction",
+    "description": "Outils combinant plusieurs modes de fonctionnement (perçage, vissage, percussion) pour une adaptabilité maximale.",
+    "subcategories": [
+      {
+        "slug": "perceuses-3-en-1-sans-fil",
+        "name": "Perceuses 3-en-1 Sans Fil",
+        "categoryNameCanonical": "Perceuses 3-en-1 Sans Fil",
+        "description": "Perçage, vissage et percussion en un seul outil sans fil pour une polyvalence complète.",
+        "publish": false,
+        "publishAt": "2025-11-21T08:00:00.000Z"
+      },
+      {
+        "slug": "perceuses-pour-tous-materiaux",
+        "name": "Perceuses pour Tous Matériaux",
+        "categoryNameCanonical": "Perceuses pour Tous Matériaux",
+        "description": "Conçues pour percer efficacement dans le bois, le métal, la maçonnerie et le plastique.",
+        "publish": false,
+        "publishAt": "2025-11-21T08:00:00.000Z"
+      }
+    ],
+    "publish": false,
+    "publishAt": "2025-11-21T08:00:00.000Z"
+  },
+  {
+    "slug": "perceuses-pour-gros-diametres",
+    "name": "Perceuses pour Gros Diamètres",
+    "categoryNameCanonical": "Perceuses pour Gros Diamètres",
+    "description": "Machines puissantes conçues pour percer des trous de grande taille dans divers matériaux.",
+    "subcategories": [
+      {
+        "slug": "perceuses-pour-couronnes-scies",
+        "name": "Perceuses pour Couronnes Scies",
+        "categoryNameCanonical": "Perceuses pour Couronnes Scies",
+        "description": "Adaptées à l'utilisation de scies cloches pour percer de grands diamètres dans le bois ou le plâtre.",
+        "publish": false,
+        "publishAt": "2025-11-21T08:00:00.000Z"
+      },
+      {
+        "slug": "perceuses-pour-forage-de-gros-trous",
+        "name": "Perceuses pour Forage de Gros Trous",
+        "categoryNameCanonical": "Perceuses pour Forage de Gros Trous",
+        "description": "Avec un couple élevé pour les mèches de grand diamètre dans les matériaux résistants.",
+        "publish": false,
+        "publishAt": "2025-11-22T08:00:00.000Z"
+      }
+    ],
+    "publish": false,
+    "publishAt": "2025-11-21T08:00:00.000Z"
+  },
+  {
+    "slug": "perceuses-pour-applications-speciales",
+    "name": "Perceuses pour Applications Spéciales",
+    "categoryNameCanonical": "Perceuses pour Applications Spéciales",
+    "description": "Outils conçus pour des tâches très spécifiques ne rentrant pas dans les catégories classiques.",
+    "subcategories": [
+      {
+        "slug": "perceuses-pour-demolition-legere",
+        "name": "Perceuses pour Démolition Légère",
+        "categoryNameCanonical": "Perceuses pour Démolition Légère",
+        "description": "Perforateurs ou burineurs légers pour des travaux de démolition ponctuels.",
+        "publish": false,
+        "publishAt": "2025-11-22T08:00:00.000Z"
+      },
+      {
+        "slug": "perceuses-pour-ancrage-chimique",
+        "name": "Perceuses pour Ancrage Chimique",
+        "categoryNameCanonical": "Perceuses pour Ancrage Chimique",
+        "description": "Pour préparer les trous destinés à l'installation d'ancrages chimiques.",
+        "publish": false,
+        "publishAt": "2025-11-22T08:00:00.000Z"
+      }
+    ],
+    "publish": false,
+    "publishAt": "2025-11-22T08:00:00.000Z"
+  },
+  {
+    "slug": "perceuses-filaire-robustes",
+    "name": "Perceuses Filaire Robustes",
+    "categoryNameCanonical": "Perceuses Filaire Robustes",
+    "description": "Perceuses électriques conçues pour la durabilité et les travaux intensifs nécessitant une puissance constante.",
+    "subcategories": [
+      {
+        "slug": "perceuses-filaire-industrielles",
+        "name": "Perceuses Filaire Industrielles",
+        "categoryNameCanonical": "Perceuses Filaire Industrielles",
+        "description": "Pour les environnements de production et les utilisations les plus exigeantes.",
+        "publish": false,
+        "publishAt": "2025-11-23T08:00:00.000Z"
+      },
+      {
+        "slug": "perceuses-pour-travaux-lourds",
+        "name": "Perceuses pour Travaux Lourds",
+        "categoryNameCanonical": "Perceuses pour Travaux Lourds",
+        "description": "Supportent les contraintes importantes et les matériaux difficiles à percer.",
+        "publish": false,
+        "publishAt": "2025-11-23T08:00:00.000Z"
+      }
+    ],
+    "publish": false,
+    "publishAt": "2025-11-22T08:00:00.000Z"
+  },
+  {
+    "slug": "perceuses-economiques",
+    "name": "Perceuses Économiques",
+    "categoryNameCanonical": "Perceuses Économiques",
+    "description": "Perceuses à prix abordable, idéales pour les budgets limités ou une utilisation occasionnelle.",
+    "subcategories": [
+      {
+        "slug": "perceuses-visseuses-economiques",
+        "name": "Perceuses-Visseuses Économiques",
+        "categoryNameCanonical": "Perceuses-Visseuses Économiques",
+        "description": "Bon rapport qualité-prix pour les travaux de vissage et perçage courants.",
+        "publish": false,
+        "publishAt": "2025-11-23T08:00:00.000Z"
+      },
+      {
+        "slug": "perceuses-filaire-pas-cher",
+        "name": "Perceuses Filaire Pas Cher",
+        "categoryNameCanonical": "Perceuses Filaire Pas Cher",
+        "description": "Options d'entrée de gamme pour les utilisateurs occasionnels ou débutants.",
+        "publish": false,
+        "publishAt": "2025-11-23T08:00:00.000Z"
+      }
+    ],
+    "publish": false,
+    "publishAt": "2025-11-23T08:00:00.000Z"
+  },
+  {
+    "slug": "perceuses-pour-professionnels-du-batiment",
+    "name": "Perceuses pour Professionnels du Bâtiment",
+    "categoryNameCanonical": "Perceuses pour Professionnels du Bâtiment",
+    "description": "Outils haut de gamme conçus pour répondre aux exigences spécifiques des différents corps de métier du bâtiment.",
+    "subcategories": [
+      {
+        "slug": "perceuses-pour-charpentiers",
+        "name": "Perceuses pour Charpentiers",
+        "categoryNameCanonical": "Perceuses pour Charpentiers",
+        "description": "Puissantes et robustes pour le travail du bois de charpente.",
+        "publish": false,
+        "publishAt": "2025-11-24T08:00:00.000Z"
+      },
+      {
+        "slug": "perceuses-pour-electriciens",
+        "name": "Perceuses pour Électriciens",
+        "categoryNameCanonical": "Perceuses pour Électriciens",
+        "description": "Précises et légères pour les installations électriques, souvent sans fil.",
+        "publish": false,
+        "publishAt": "2025-11-24T08:00:00.000Z"
+      },
+      {
+        "slug": "perceuses-pour-plombiers",
+        "name": "Perceuses pour Plombiers",
+        "categoryNameCanonical": "Perceuses pour Plombiers",
+        "description": "Adaptées au perçage dans divers matériaux pour les installations sanitaires.",
+        "publish": false,
+        "publishAt": "2025-11-24T08:00:00.000Z"
+      }
+    ],
+    "publish": false,
+    "publishAt": "2025-11-24T08:00:00.000Z"
+  },
+  {
+    "slug": "perceuses-avec-gestion-de-poussiere",
+    "name": "Perceuses avec Gestion de Poussière",
+    "categoryNameCanonical": "Perceuses avec Gestion de Poussière",
+    "description": "Perceuses intégrant des systèmes pour réduire ou collecter la poussière générée lors du perçage.",
+    "subcategories": [
+      {
+        "slug": "perceuses-avec-aspiration-integree",
+        "name": "Perceuses avec Aspiration Intégrée",
+        "categoryNameCanonical": "Perceuses avec Aspiration Intégrée",
+        "description": "Collectent la poussière directement au point de perçage pour un environnement de travail plus propre.",
+        "publish": false,
+        "publishAt": "2025-11-25T08:00:00.000Z"
+      },
+      {
+        "slug": "perceuses-avec-buse-d-extraction",
+        "name": "Perceuses avec Buse d'Extraction",
+        "categoryNameCanonical": "Perceuses avec Buse d'Extraction",
+        "description": "Permettent de connecter un aspirateur externe pour une gestion efficace de la poussière.",
+        "publish": false,
+        "publishAt": "2025-11-25T08:00:00.000Z"
+      }
+    ],
+    "publish": false,
+    "publishAt": "2025-11-24T08:00:00.000Z"
+  },
+  {
+    "slug": "perceuses-avec-mandrin-specifique",
+    "name": "Perceuses avec Mandrin Spécifique",
+    "categoryNameCanonical": "Perceuses avec Mandrin Spécifique",
+    "description": "Catégorie pour les perceuses dont le type de mandrin est une caractéristique clé recherchée par les utilisateurs.",
+    "subcategories": [
+      {
+        "slug": "perceuses-avec-mandrin-13mm",
+        "name": "Perceuses avec Mandrin 13mm",
+        "categoryNameCanonical": "Perceuses avec Mandrin 13mm",
+        "description": "Pour une compatibilité avec une large gamme de forets et une meilleure robustesse.",
+        "publish": false,
+        "publishAt": "2025-11-25T08:00:00.000Z"
+      },
+      {
+        "slug": "perceuses-avec-mandrin-metallique",
+        "name": "Perceuses avec Mandrin Métallique",
+        "categoryNameCanonical": "Perceuses avec Mandrin Métallique",
+        "description": "Offrent une plus grande durabilité et résistance que les mandrins en plastique.",
+        "publish": false,
+        "publishAt": "2025-11-25T08:00:00.000Z"
+      },
+      {
+        "slug": "perceuses-sans-cle",
+        "name": "Perceuses Sans Clé",
+        "categoryNameCanonical": "Perceuses Sans Clé",
+        "description": "Permettent de changer les forets rapidement et facilement à la main.",
+        "publish": false,
+        "publishAt": "2025-11-26T08:00:00.000Z"
+      }
+    ],
+    "publish": false,
+    "publishAt": "2025-11-25T08:00:00.000Z"
+  },
+  {
+    "slug": "perceuses-avec-controle-avance",
+    "name": "Perceuses avec Contrôle Avancé",
+    "categoryNameCanonical": "Perceuses avec Contrôle Avancé",
+    "description": "Perceuses intégrant des fonctionnalités pour un meilleur contrôle de l'outil et de la tâche.",
+    "subcategories": [
+      {
+        "slug": "perceuses-avec-double-gachette",
+        "name": "Perceuses avec Double Gâchette",
+        "categoryNameCanonical": "Perceuses avec Double Gâchette",
+        "description": "Pour une meilleure prise en main et un contrôle précis de la vitesse et de la puissance.",
+        "publish": false,
+        "publishAt": "2025-11-26T08:00:00.000Z"
+      },
+      {
+        "slug": "perceuses-avec-regulateur-de-vitesse-electronique",
+        "name": "Perceuses avec Régulateur de Vitesse Électronique",
+        "categoryNameCanonical": "Perceuses avec Régulateur de Vitesse Électronique",
+        "description": "Maintiennent une vitesse constante même sous charge pour une précision accrue.",
+        "publish": false,
+        "publishAt": "2025-11-26T08:00:00.000Z"
+      }
+    ],
+    "publish": false,
+    "publishAt": "2025-11-26T08:00:00.000Z"
+  },
+  {
+    "slug": "perceuses-ergonomiques",
+    "name": "Perceuses Ergonomiques",
+    "categoryNameCanonical": "Perceuses Ergonomiques",
+    "description": "Conçues pour minimiser la fatigue de l'utilisateur et offrir un confort optimal, même lors d'utilisations prolongées.",
+    "subcategories": [
+      {
+        "slug": "perceuses-legeres-ergonomiques",
+        "name": "Perceuses Légères Ergonomiques",
+        "categoryNameCanonical": "Perceuses Légères Ergonomiques",
+        "description": "Facilitent le travail en hauteur et réduisent la tension sur le bras et l'épaule.",
+        "publish": false,
+        "publishAt": "2025-11-27T08:00:00.000Z"
+      },
+      {
+        "slug": "perceuses-avec-poignee-anti-vibration",
+        "name": "Perceuses avec Poignée Anti-Vibration",
+        "categoryNameCanonical": "Perceuses avec Poignée Anti-Vibration",
+        "description": "Réduisent les vibrations transmises à l'utilisateur, augmentant le confort et la sécurité.",
+        "publish": false,
+        "publishAt": "2025-11-27T08:00:00.000Z"
+      },
+      {
+        "slug": "perceuses-avec-revêtement-soft-grip",
+        "name": "Perceuses avec Revêtement Soft Grip",
+        "categoryNameCanonical": "Perceuses avec Revêtement Soft Grip",
+        "description": "Offrent une prise en main douce et antidérapante pour un meilleur contrôle.",
+        "publish": false,
+        "publishAt": "2025-11-27T08:00:00.000Z"
+      }
+    ],
+    "publish": false,
+    "publishAt": "2025-11-26T08:00:00.000Z"
+  },
+  {
+    "slug": "perceuses-a-main",
+    "name": "Perceuses à Main",
+    "categoryNameCanonical": "Perceuses à Main",
+    "description": "Perceuses non électriques, pour des travaux fins, de précision ou dans des lieux sans électricité.",
+    "subcategories": [
+      {
+        "slug": "perceuses-a-main-manuelles",
+        "name": "Perceuses à Main Manuelles",
+        "categoryNameCanonical": "Perceuses à Main Manuelles",
+        "description": "Pour les travaux de précision, le modélisme ou les matériaux tendres.",
+        "publish": false,
+        "publishAt": "2025-11-27T08:00:00.000Z"
+      },
+      {
+        "slug": "perceuses-a-manivelle",
+        "name": "Perceuses à Manivelle",
+        "categoryNameCanonical": "Perceuses à Manivelle",
+        "description": "Outils traditionnels pour un perçage contrôlé sans électricité.",
+        "publish": false,
+        "publishAt": "2025-11-28T08:00:00.000Z"
+      }
+    ],
+    "publish": false,
+    "publishAt": "2025-11-27T08:00:00.000Z"
+  },
+  {
+    "slug": "perceuses-avec-eclairage-led",
+    "name": "Perceuses avec Éclairage LED",
+    "categoryNameCanonical": "Perceuses avec Éclairage LED",
+    "description": "Perceuses équipées d'une lumière LED intégrée pour éclairer la zone de travail.",
+    "subcategories": [
+      {
+        "slug": "perceuses-sans-fil-avec-led-integree",
+        "name": "Perceuses Sans Fil avec LED Intégrée",
+        "categoryNameCanonical": "Perceuses Sans Fil avec LED Intégrée",
+        "description": "Améliorent la visibilité dans les zones sombres ou confinées, augmentant la précision.",
+        "publish": false,
+        "publishAt": "2025-11-28T08:00:00.000Z"
+      },
+      {
+        "slug": "perceuses-filaire-avec-lumiere-de-travail",
+        "name": "Perceuses Filaire avec Lumière de Travail",
+        "categoryNameCanonical": "Perceuses Filaire avec Lumière de Travail",
+        "description": "Assurent un éclairage constant pour les tâches détaillées ou les environnements peu éclairés.",
+        "publish": false,
+        "publishAt": "2025-11-28T08:00:00.000Z"
+      }
+    ],
+    "publish": false,
+    "publishAt": "2025-11-28T08:00:00.000Z"
+  },
+  {
+    "slug": "perceuses-avec-controle-de-profondeur",
+    "name": "Perceuses avec Contrôle de Profondeur",
+    "categoryNameCanonical": "Perceuses avec Contrôle de Profondeur",
+    "description": "Outils équipés de fonctionnalités pour réguler la profondeur de perçage avec précision.",
+    "subcategories": [
+      {
+        "slug": "perceuses-avec-jauge-de-profondeur",
+        "name": "Perceuses avec Jauge de Profondeur",
+        "categoryNameCanonical": "Perceuses avec Jauge de Profondeur",
+        "description": "Permettent de régler précisément la profondeur de perçage pour des résultats uniformes.",
+        "publish": false,
+        "publishAt": "2025-11-29T08:00:00.000Z"
+      },
+      {
+        "slug": "perceuses-a-colonne-avec-reglage-de-profondeur",
+        "name": "Perceuses à Colonne avec Réglage de Profondeur",
+        "categoryNameCanonical": "Perceuses à Colonne avec Réglage de Profondeur",
+        "description": "Pour un perçage répétitif à la même profondeur avec une grande exactitude.",
+        "publish": false,
+        "publishAt": "2025-11-29T08:00:00.000Z"
+      }
+    ],
+    "publish": false,
+    "publishAt": "2025-11-28T08:00:00.000Z"
+  },
+  {
+    "slug": "perceuses-adaptables",
+    "name": "Perceuses Adaptables",
+    "categoryNameCanonical": "Perceuses Adaptables",
+    "description": "Perceuses conçues pour accepter des accessoires ou des modules spécifiques, augmentant leur polyvalence.",
+    "subcategories": [
+      {
+        "slug": "perceuses-adaptables-makita",
+        "name": "Perceuses Adaptables Makita",
+        "categoryNameCanonical": "Perceuses Adaptables Makita",
+        "description": "Compatibles avec une gamme d'accessoires ou de modules Makita pour diverses applications.",
+        "publish": false,
+        "publishAt": "2025-11-29T08:00:00.000Z"
+      },
+      {
+        "slug": "perceuses-avec-systeme-interchangeable",
+        "name": "Perceuses avec Système Interchangeable",
+        "categoryNameCanonical": "Perceuses avec Système Interchangeable",
+        "description": "Permettent de changer rapidement de tête d'outil (ex: mandrin, tête d'angle, tête de vissage).",
+        "publish": false,
+        "publishAt": "2025-11-29T08:00:00.000Z"
+      }
+    ],
+    "publish": false,
+    "publishAt": "2025-11-29T08:00:00.000Z"
+  },
+  {
+    "slug": "perceuses-a-vitesse-variable",
+    "name": "Perceuses à Vitesse Variable",
+    "categoryNameCanonical": "Perceuses à Vitesse Variable",
+    "description": "Perceuses dont la vitesse de rotation peut être ajustée pour s'adapter à différents matériaux et types de forets.",
+    "subcategories": [
+      {
+        "slug": "perceuses-filaire-a-vitesse-variable",
+        "name": "Perceuses Filaire à Vitesse Variable",
+        "categoryNameCanonical": "Perceuses Filaire à Vitesse Variable",
+        "description": "Pour une adaptation précise de la vitesse aux exigences du matériau à percer.",
+        "publish": false,
+        "publishAt": "2025-11-30T08:00:00.000Z"
+      },
+      {
+        "slug": "perceuses-sans-fil-avec-selecteur-de-vitesse",
+        "name": "Perceuses Sans Fil avec Sélecteur de Vitesse",
+        "categoryNameCanonical": "Perceuses Sans Fil avec Sélecteur de Vitesse",
+        "description": "Offrent un contrôle optimal de la vitesse pour le perçage et le vissage.",
+        "publish": false,
+        "publishAt": "2025-11-30T08:00:00.000Z"
+      }
+    ],
+    "publish": false,
+    "publishAt": "2025-11-30T08:00:00.000Z"
   }
 ]

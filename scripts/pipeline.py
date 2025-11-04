@@ -45,6 +45,7 @@ def main():
     parser.add_argument('--daily-categories', type=int, help='Number of categories to publish per day (default: 5)')
     parser.add_argument('--daily-products', type=int, help='Number of products to publish per day (default: 50)')
     parser.add_argument('--interval-minutes', type=int, default=0, help='Interval between publications in minutes. Use 0 to publish all daily items at once (default: 0 = once per day)')
+    parser.add_argument('--english-keyword', type=str, help='English keyword for hero/logo generation (prevents AI misinterpretation, e.g., "sofa" instead of "canapé")')
     
     args = parser.parse_args()
     
@@ -179,7 +180,10 @@ def main():
     
     # Step 7: Generate Hero Images with Gemini Nano Banana
     total_steps += 1
-    command = f'python scripts/generate_hero.py "{args.keyword}"'
+    command_parts = [f'python scripts/generate_hero.py "{args.keyword}"']
+    if args.english_keyword:
+        command_parts.append(f'--english-keyword "{args.english_keyword}"')
+    command = ' '.join(command_parts)
     if run_command(command, "Step 7: Generate Hero Images with Gemini Nano Banana"):
         success_count += 1
     else:
@@ -187,7 +191,10 @@ def main():
     
     # Step 8: Generate Logo with Gemini Nano Banana
     total_steps += 1
-    command = f'python scripts/generate_logo.py "{args.keyword}" "{args.country}"'
+    command_parts = [f'python scripts/generate_logo.py "{args.keyword}" "{args.country}"']
+    if args.english_keyword:
+        command_parts.append(f'--english-keyword "{args.english_keyword}"')
+    command = ' '.join(command_parts)
     if run_command(command, "Step 8: Generate Logo with Gemini Nano Banana"):
         success_count += 1
     else:
@@ -195,7 +202,10 @@ def main():
     
     # Step 9: Generate About Us Hero Image
     total_steps += 1
-    command = f'python scripts/generate_about_image.py "{args.keyword}" --language {args.language}'
+    command_parts = [f'python scripts/generate_about_image.py "{args.keyword}" --language {args.language}']
+    if args.english_keyword:
+        command_parts.append(f'--english-keyword "{args.english_keyword}"')
+    command = ' '.join(command_parts)
     if run_command(command, "Step 9: Generate About Us Hero Image"):
         success_count += 1
     else:

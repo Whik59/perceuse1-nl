@@ -343,22 +343,28 @@ def main():
     """
     parser = argparse.ArgumentParser(description="Generate hero images using Gemini AI.")
     parser.add_argument('keyword', type=str, help="Main keyword/theme for the hero images (e.g., massagegeräte, headphones)")
+    parser.add_argument('--english-keyword', type=str, help="English keyword for AI generation (prevents misinterpretation, e.g., 'sofa' instead of 'canapé')")
     parser.add_argument('--page-type', type=str, choices=['home', 'category', 'product', 'all'], 
                        default='all', help="Page type to generate images for (default: all)")
     parser.add_argument('--output', type=str, help="Output path for specific image (only used with single page-type)")
     
     args = parser.parse_args()
     
+    # Use English keyword for AI if provided, otherwise use original keyword
+    ai_keyword = args.english_keyword if args.english_keyword else args.keyword
+    
     print(f"🎨 Gemini Nano Banana Hero Image Generator")
     print(f"📝 Keyword: {args.keyword}")
+    if args.english_keyword:
+        print(f"🌐 English Keyword (for AI): {ai_keyword}")
     print(f"📄 Page Type: {args.page_type}")
     
     # Ensure public directory exists
     os.makedirs("public", exist_ok=True)
     
     if args.page_type == "all":
-        # Generate all 6 hero images
-        results = generate_all_hero_images(args.keyword)
+        # Generate all 6 hero images (use English keyword for AI)
+        results = generate_all_hero_images(ai_keyword)
         
         if results:
             print(f"\n🎉 Hero image generation completed!")
@@ -376,7 +382,7 @@ def main():
             print("❌ Error: --output is required when specifying a single page-type")
             sys.exit(1)
             
-        result = generate_hero_with_gemini(args.keyword, args.page_type, args.output)
+        result = generate_hero_with_gemini(ai_keyword, args.page_type, args.output)
         
         if result:
             print(f"\n🎉 Hero image generation completed!")

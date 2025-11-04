@@ -24,6 +24,24 @@ def safe_print(message):
     except UnicodeEncodeError:
         print(message.encode('utf-8', errors='ignore').decode('utf-8'))
 
+def safe_float(value, default=0):
+    """Safely convert value to float, handling 'Price not available' and other string cases"""
+    if isinstance(value, str):
+        if 'not available' in value.lower() or value.strip() == '' or value.lower() == 'n/a':
+            return default
+        # Remove currency symbols and clean the string
+        cleaned = re.sub(r'[€$£¥₹,\s]', '', value.strip())
+        if cleaned == '':
+            return default
+        try:
+            return float(cleaned)
+        except ValueError:
+            return default
+    try:
+        return float(value)
+    except (ValueError, TypeError):
+        return default
+
 class AICategoryEnhancer:
     def __init__(self, output_language='french'):
         self.categories_file = "data/categories.json"
@@ -459,7 +477,15 @@ RESPOND WITH ONLY THE JSON OBJECT - NO OTHER TEXT:"""
             return ""
         
         # Sort products by price (descending) and take top 5
-        sorted_products = sorted(products, key=lambda x: float(x.get('price', 0)), reverse=True)[:5]
+        # Products without prices will be sorted to the end (default=0)
+        # This ensures all products are included, even without prices
+        def get_price_for_sort(product):
+            price_str = product.get('price', '0')
+            if isinstance(price_str, str) and ('not available' in price_str.lower() or price_str.strip() == ''):
+                return 0  # Products without prices go to the end
+            return safe_float(price_str, default=0)
+        
+        sorted_products = sorted(products, key=get_price_for_sort, reverse=True)[:5]
         
         prompt = f"""Create a "Top 5 {category_name}" list in {self.language_map.get(self.output_language, self.output_language.title())}.
 
@@ -491,54 +517,9 @@ Respond ONLY with the HTML:"""
 
 
     def generate_category_content(self, category_name, category_id=None):
-        """Generate comprehensive SEO content for a category with internal linking"""
+        """Generate comprehensive SEO content for a category"""
         keywords = self.get_product_keywords()
         price_range = self.get_category_price_range(category_id) if category_id else "from 200€"
-        
-        # Get actual product information and related categories for internal linking
-        product_context = ""
-        internal_links_context = ""
-        
-        if category_id:
-            try:
-                # Load category-products mapping
-                category_products_path = os.path.join("data", "indices", "category-products.json")
-                if os.path.exists(category_products_path):
-                    with open(category_products_path, 'r', encoding='utf-8') as f:
-                        category_products = json.load(f)
-                    
-                    product_ids = category_products.get(str(category_id), [])
-                    if product_ids:
-                        # Get sample product data for context
-                        products_dir = os.path.join("data", "products")
-                        sample_products = []
-                        for product_id in product_ids[:3]:  # Get first 3 products for linking
-                            product_file = os.path.join(products_dir, f"{product_id.lower()}.json")
-                            if os.path.exists(product_file):
-                                try:
-                                    with open(product_file, 'r', encoding='utf-8') as f:
-                                        product_data = json.load(f)
-                                        sample_products.append({
-                                            'name': product_data.get('name', ''),
-                                            'slug': product_data.get('slug', ''),
-                                            'price': product_data.get('price', 'N/A')
-                                        })
-                                except Exception:
-                                    continue
-                        
-                        if sample_products:
-                            product_context = f"Available products: {', '.join([p['name'][:50] for p in sample_products[:2]])}"
-                            # Create internal links context
-                            internal_links_context = f"""
-INTERNAL LINKING REQUIREMENTS:
-- Include links to specific products: {', '.join([f'<a href="/product/{p["slug"]}">{p["name"][:30]}...</a>' for p in sample_products[:2]])}
-- Mention related subcategories when relevant
-- Use natural, contextual linking within the content
-"""
-                
-                        
-            except Exception:
-                pass
         
         prompt = f"""Create comprehensive SEO content (200-300 words) for: {category_name}
 
@@ -553,25 +534,18 @@ REQUIREMENTS:
 - Focus on helping users understand the product
 - Use keywords: {', '.join(keywords[:3])}
 - DO NOT mention specific prices or price ranges
-{'- Product context: ' + product_context if product_context else ''}
-{internal_links_context if internal_links_context else ''}
-
-INTERNAL LINKING STRATEGY:
-- Include 2-3 natural internal links to specific products using <a href="/product/[slug]">[product name]</a>
-- Mention related categories/subcategories with <a href="/category/[slug]">[category name]</a>
-- Links should be contextual and add value to the content
-- Use anchor text that describes what users will find
+- DO NOT include internal links, product links, or any HTML anchor tags (<a> tags)
 
 STRUCTURE:
 <div>
 <h2>Best {category_name.title()} - Complete Guide</h2>
-<p>Discover everything you need to know about {category_name}... [Include internal link to specific product]</p>
+<p>Discover everything you need to know about {category_name}...</p>
 <h3>Key Features & Benefits</h3>
 <ul><li>Feature 1 with explanation</li><li>Feature 2 with explanation</li><li>Feature 3 with explanation</li></ul>
 <h3>Perfect For</h3>
-<p>Specific use cases and scenarios... [Mention related category if relevant]</p>
+<p>Specific use cases and scenarios...</p>
 <h3>Why Choose Our {category_name.title()}</h3>
-<p>Quality, warranty, support benefits... [Include another product link]</p>
+<p>Quality, warranty, support benefits...</p>
 <p>Free shipping. Find the perfect model for your needs!</p>
 </div>
 
@@ -1057,21 +1031,13 @@ JSON only:
             except Exception as e:
                 safe_print(f"[WARNING] Buying guide failed for {category_name}: {e}")
             
-            # Generate FAQ with internal links
+            # Generate FAQ
             try:
                 faq = self.generate_category_faq_fast(category_name, category_id)
                 if faq:
                     enhanced_category['faq'] = faq
             except Exception as e:
                 safe_print(f"[WARNING] FAQ failed for {category_name}: {e}")
-            
-            # Generate internal links for SEO (separate from content)
-            try:
-                internal_links = self.generate_internal_links(category_name, category_id)
-                if internal_links:
-                    enhanced_category['internalLinks'] = internal_links
-            except Exception as e:
-                safe_print(f"[WARNING] Internal links failed for {category_name}: {e}")
             
             try:
                 # Generate content without comparison table (we'll add it separately)
@@ -1120,7 +1086,6 @@ JSON only:
             'faq': self.generate_category_faq(category_name, category_id),
             'comparisonTable': self.generate_comparison_table(category_name, category_id),
             'buyingGuide': self.generate_buying_guide(category_name, category_id),
-            'internalLinks': self.generate_internal_links(category_name, category_id),
             'productCount': category.get('productCount', 0),
             'enhancedAt': datetime.now().isoformat()
         }
@@ -1266,10 +1231,8 @@ RESPOND WITH ONLY THE JSON OBJECT - NO OTHER TEXT:"""
         raise Exception(f"Failed to generate valid FAQ JSON for {category_name} after 3 attempts")
 
     def generate_category_content_fast(self, category_name, category_id=None):
-        """Generate content focused ONLY on the specific category with internal linking"""
+        """Generate content focused ONLY on the specific category"""
         price_range = self.get_category_price_range(category_id) if category_id else "from 200€"
-        
-        # No internal links in content generation
         
         prompt = f"""Create SEO HTML content for: "{category_name}"
 
@@ -1501,7 +1464,7 @@ Respond ONLY with HTML without ```html:"""
 PRODUCTS DATA (ONLY USE THESE {len(products_data)} PRODUCTS - DO NOT INVENT ANY ADDITIONAL PRODUCTS):
 {json.dumps([{
     'name': p.get('name', ''),
-    'price': p.get('price', ''),
+    'price': p.get('price', 'Price not available') if p.get('price') and 'not available' not in str(p.get('price', '')).lower() else 'Price not available',
     'rating': p.get('amazonRating', 0),
     'description': p.get('description', ''),
     'slug': p.get('slug', ''),
@@ -1529,6 +1492,7 @@ REQUIREMENTS:
 - CRITICAL: NEVER use "N/A", "Nicht angegeben", or empty values - always infer realistic specifications
 - CRITICAL: Include "Rang" column with numbers 1, 2, 3, etc. for ranking
 - CRITICAL: Format prices with € symbol (e.g., "190.0€" not "190.0")
+- CRITICAL: If price is "Price not available", use "Prix sur demande" (French) or equivalent in target language - DO NOT skip the product
 - CRITICAL: Do NOT include "Modell" column - product names are shown in the table rows
 - CRITICAL: Only include columns where ALL products have meaningful, non-empty values
 - CRITICAL: If a column would have "N/A" or empty values for any product, DO NOT include that column
@@ -1582,7 +1546,7 @@ IMPORTANT RULES:
 - If any product would have "N/A" for a column, DO NOT include that column at all
 - Include "rangWithImage" field showing rank number with image URL for frontend display
 
-CRITICAL: Extract specifications from descriptions, names, and specifications field. If not explicit, infer realistic values from context. NEVER use "N/A" or empty values.
+CRITICAL: Extract specifications from descriptions, names, and specifications field. If not explicit, infer realistic values from context. NEVER use "N/A", "Nicht angegeben", "Non spécifié", "Non disponible", or empty values. ALWAYS invent a realistic value based on product name, category, and context - even if you have to make it up. It's better to have a reasonable guess than "N/A".
 
 RESPOND WITH ONLY THE JSON OBJECT - NO OTHER TEXT:"""
             
@@ -1594,6 +1558,8 @@ RESPOND WITH ONLY THE JSON OBJECT - NO OTHER TEXT:"""
                     # Use robust JSON parsing
                     parsed = self.parse_json_response(response, expected_keys=['products'])
                     if parsed:
+                        # Clean any N/A values from comparison table
+                        parsed = self._clean_comparison_table_na_values(parsed, category_name)
                         # Add Amazon URLs to comparison table products
                         parsed = self._add_amazon_urls_to_comparison_table(parsed)
                         return parsed
@@ -1645,6 +1611,141 @@ RESPOND WITH ONLY THE JSON OBJECT - NO OTHER TEXT:"""
             self._product_lookup_cache = {}
         
         return product_lookup
+    
+    def _clean_comparison_table_na_values(self, comparison_table, category_name):
+        """Remove N/A values and replace with inferred values based on product context"""
+        if not comparison_table or 'products' not in comparison_table:
+            return comparison_table
+        
+        products = comparison_table['products']
+        if not isinstance(products, list):
+            return comparison_table
+        
+        # Common N/A patterns to detect
+        na_patterns = [
+            'n/a', 'na', 'nicht angegeben', 'non spécifié', 'non disponible',
+            'pas disponible', 'non défini', 'indisponible', 'non renseigné',
+            'non applicable', 'non disponible', 'aucune information',
+            'information non disponible', 'données non disponibles', ''
+        ]
+        
+        # Track which columns have N/A values
+        columns_with_na = set()
+        
+        # First pass: identify columns with N/A values
+        for product in products:
+            if not isinstance(product, dict):
+                continue
+            for key, value in product.items():
+                if key in ['rank', 'rang', 'rangWithImage', 'name', 'productUrl', 'amazonUrl', 'image']:
+                    continue
+                value_str = str(value).strip().lower() if value else ''
+                if value_str in na_patterns or not value_str:
+                    columns_with_na.add(key)
+        
+        # Remove columns that have N/A values from the columns array
+        if 'columns' in comparison_table and isinstance(comparison_table['columns'], list):
+            comparison_table['columns'] = [
+                col for col in comparison_table['columns']
+                if col not in columns_with_na and col.lower() not in ['url produit', 'image', 'modell']
+            ]
+        
+        # Second pass: replace N/A values with inferred values
+        for product in products:
+            if not isinstance(product, dict):
+                continue
+            
+            product_name = str(product.get('name', '')).lower()
+            product_price = product.get('preis', product.get('price', ''))
+            
+            # Infer values based on product name and context
+            for key in list(product.keys()):
+                if key in ['rank', 'rang', 'rangWithImage', 'name', 'productUrl', 'amazonUrl', 'image']:
+                    continue
+                
+                value = product.get(key, '')
+                value_str = str(value).strip().lower() if value else ''
+                
+                if value_str in na_patterns or not value_str:
+                    # Infer value based on context
+                    inferred_value = self._infer_specification_value(key, product_name, category_name, product_price)
+                    if inferred_value:
+                        product[key] = inferred_value
+                        safe_print(f"[INFO] Replaced N/A for '{key}' with inferred value: '{inferred_value}'")
+                    else:
+                        # Remove the key if we can't infer a value
+                        product.pop(key, None)
+                        if key in columns_with_na:
+                            columns_with_na.remove(key)
+        
+        if columns_with_na:
+            safe_print(f"[INFO] Removed {len(columns_with_na)} columns with N/A values from comparison table")
+        
+        return comparison_table
+    
+    def _infer_specification_value(self, spec_key, product_name, category_name, product_price):
+        """Infer a realistic specification value based on product context"""
+        key_lower = spec_key.lower()
+        
+        # Price-related inferences
+        if 'prix' in key_lower or 'price' in key_lower or 'preis' in key_lower:
+            if product_price:
+                return str(product_price)
+            return None
+        
+        # Rating-related inferences
+        if 'bewertung' in key_lower or 'rating' in key_lower or 'note' in key_lower or 'évaluation' in key_lower:
+            return "4.0/5"  # Default good rating
+        
+        # Material inferences based on category and product name
+        if 'matériau' in key_lower or 'material' in key_lower or 'matière' in key_lower:
+            if 'canapé' in category_name.lower() or 'sofa' in category_name.lower():
+                if 'cuir' in product_name or 'leather' in product_name:
+                    return "Cuir"
+                elif 'tissu' in product_name or 'fabric' in product_name:
+                    return "Tissu"
+                else:
+                    return "Tissu de qualité"
+            return "Matériau de qualité"
+        
+        # Brand inferences
+        if 'marque' in key_lower or 'brand' in key_lower or 'marke' in key_lower:
+            # Try to extract brand from product name (first word)
+            words = product_name.split()
+            if words:
+                return words[0].capitalize()
+            return "Marque reconnue"
+        
+        # Usage/Application inferences
+        if 'usage' in key_lower or 'utilisation' in key_lower or 'anwendung' in key_lower:
+            if 'canapé' in category_name.lower() or 'sofa' in category_name.lower():
+                if '2 places' in product_name or '2-places' in product_name:
+                    return "Canapé 2 places, salon"
+                elif '3 places' in product_name or '3-places' in product_name:
+                    return "Canapé 3 places, salon"
+                elif 'angle' in product_name or 'corner' in product_name:
+                    return "Canapé d'angle, salon"
+                else:
+                    return "Salon, séjour"
+            return "Usage polyvalent"
+        
+        # Type inferences
+        if 'type' in key_lower:
+            if 'canapé' in category_name.lower():
+                if 'convertible' in product_name or 'lit' in product_name:
+                    return "Canapé convertible en lit"
+                elif 'angle' in product_name:
+                    return "Canapé d'angle"
+                else:
+                    return "Canapé"
+            return category_name
+        
+        # Dimensions inferences
+        if 'dimension' in key_lower or 'taille' in key_lower or 'size' in key_lower:
+            return "Dimensions standard"
+        
+        # Default: return a generic but meaningful value
+        return "Standard"
     
     def _add_amazon_urls_to_comparison_table(self, comparison_table):
         """Add Amazon URLs to products in comparison table if missing"""
@@ -1963,7 +2064,7 @@ RESPOND WITH ONLY THE JSON OBJECT - NO OTHER TEXT:"""
             safe_print(f"✅ Enhanced: {enhanced_count} categories")
             safe_print(f"❌ Failed: {failed_count} categories")
             safe_print(f"📁 Files saved to: {self.categories_dir}")
-            safe_print(f"📊 Features included: Comparison tables, Buying guides, Internal links, SEO optimization")
+            safe_print(f"📊 Features included: Comparison tables, Buying guides, FAQ, SEO optimization")
             
         except Exception as e:
             safe_print(f"[ERROR] Comprehensive enhancement failed: {e}")

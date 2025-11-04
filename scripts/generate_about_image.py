@@ -206,18 +206,24 @@ def main():
     parser.add_argument('keyword', type=str, help="Main keyword/theme for the About Us page (e.g., massagegeräte, headphones)")
     parser.add_argument('--language', type=str, choices=['dutch', 'german', 'french', 'spanish', 'english'], 
                        default='dutch', help="Language for the content (default: dutch)")
+    parser.add_argument('--english-keyword', type=str, help="English keyword for AI generation (prevents misinterpretation, e.g., 'sofa' instead of 'canapé')")
     
     args = parser.parse_args()
     
+    # Use English keyword for AI if provided, otherwise use original keyword
+    ai_keyword = args.english_keyword if args.english_keyword else args.keyword
+    
     print(f"🎨 About Us Hero Image Generator")
     print(f"🔑 Keyword: {args.keyword}")
+    if args.english_keyword:
+        print(f"🌐 English Keyword (for AI): {ai_keyword}")
     print(f"🌍 Language: {args.language}")
     
     # Generate image
     print("\n🎨 Generating About Us hero image...")
     os.makedirs("public", exist_ok=True)
     image_path = "public/about-us.png"
-    image_result = generate_about_image(args.keyword, args.language, image_path)
+    image_result = generate_about_image(ai_keyword, args.language, image_path)
     
     if image_result:
         print(f"✅ About Us hero image generated: {image_result}")
