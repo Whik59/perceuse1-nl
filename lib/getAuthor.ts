@@ -1,8 +1,18 @@
 import { getString } from './utils';
 import commonStrings from '../locales/common.json';
 
-// Cache for author data to avoid repeated processing
-let authorCache: Author | null = null;
+// Cache for author data (excluding dates which are always dynamic)
+interface CachedAuthor {
+  id: string;
+  name: string;
+  title: string;
+  bio: string;
+  expertise: string;
+  experience: string;
+  image: string;
+}
+
+let authorCache: CachedAuthor | null = null;
 
 // Define and export the Author type
 export type Author = {
@@ -19,36 +29,48 @@ export type Author = {
 
 /**
  * Fetches and prepares author data, replacing placeholders.
- * Uses a simple cache to avoid reprocessing.
+ * Uses a simple cache to avoid reprocessing (dates are always calculated fresh).
  * @returns {Author} The processed author object.
  */
 export function getAuthor(): Author {
+  // Get cached author data (without dates)
+  let cached: CachedAuthor | null = null;
   if (authorCache) {
-    return authorCache;
+    cached = authorCache;
   }
 
-  // Directly use the imported JSON data
-  const authorData = commonStrings.author;
-  const domainName = getString('siteConfig.site.url').replace(/https?:\/\//, '');
+  // If not cached, process and cache (excluding dates)
+  if (!cached) {
+    // Directly use the imported JSON data
+    const authorData = commonStrings.author;
+    const domainName = getString('siteConfig.site.url').replace(/https?:\/\//, '');
 
-  // Replace the {domainName} placeholder in the bio
-  const bio = authorData.bio.replace('{domainName}', domainName);
+    // Replace the {domainName} placeholder in the bio
+    const bio = authorData.bio.replace('{domainName}', domainName);
 
-  // Construct the final author object
+    // Cache static data (excluding dates)
+    cached = {
+      id: authorData.id,
+      name: authorData.name,
+      title: authorData.title,
+      bio: bio,
+      expertise: authorData.expertise,
+      experience: authorData.experience,
+      image: authorData.image,
+    };
+
+    authorCache = cached;
+  }
+
+  // Always calculate dates dynamically (never cached)
+  const today = new Date().toISOString().split('T')[0]; // Format: YYYY-MM-DD
+
+  // Construct the final author object with fresh dates
   const author: Author = {
-    id: authorData.id,
-    name: authorData.name,
-    title: authorData.title,
-    bio: bio,
-    expertise: authorData.expertise,
-    experience: authorData.experience,
-    image: authorData.image,
-    publishedDate: authorData.publishedDate || '2024-01-01',
-    updatedDate: authorData.updatedDate || '2025-10-29',
+    ...cached,
+    publishedDate: '2024-01-01', // Original publication date (static)
+    updatedDate: today, // Always today's date (dynamic)
   };
-
-  // Cache the result
-  authorCache = author;
 
   return author;
 }

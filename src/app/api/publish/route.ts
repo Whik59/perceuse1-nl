@@ -43,7 +43,7 @@ async function processPublish() {
   const publishedSlugs: string[] = [];
   let updatedCount = 0;
 
-  // 3. Process each item
+  // 4. Process each item
   for (const item of itemsToPublish) {
     try {
       const data = JSON.parse(fs.readFileSync(item.filePath, 'utf-8'));

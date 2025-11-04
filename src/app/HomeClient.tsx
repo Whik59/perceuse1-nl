@@ -216,14 +216,16 @@ const HomeClient: React.FC<HomeClientProps> = ({ products, categories: propCateg
    const cartItemCount = cart.items.reduce((total, item) => total + item.quantity, 0);
 
    // Responsive items per slide
-   const [itemsPerSlide, setItemsPerSlide] = useState(2); // Default to 2 for mobile
+   // Desktop: 2 rows × 3 columns = 6 items per slide
+   // Mobile: 3 rows × 1 column = 3 items per slide
+   const [itemsPerSlide, setItemsPerSlide] = useState(3); // Default to 3 for mobile (3 rows × 1 column)
    
    useEffect(() => {
      const updateItemsPerSlide = () => {
-       if (window.innerWidth < 640) {
-         setItemsPerSlide(2); // 2 columns on mobile
+       if (window.innerWidth < 768) {
+         setItemsPerSlide(3); // 3 rows on mobile (1 column × 3 rows)
        } else {
-         setItemsPerSlide(3); // 3 columns on desktop
+         setItemsPerSlide(6); // 2 rows on desktop (3 columns × 2 rows)
        }
      };
      
@@ -449,7 +451,7 @@ const HomeClient: React.FC<HomeClientProps> = ({ products, categories: propCateg
                 >
                   {Array.from({ length: totalSlides }).map((_, slideIndex) => (
                     <div key={slideIndex} className="w-full flex-shrink-0">
-                      <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-4 sm:gap-6 px-2">
+                      <div className="grid grid-cols-1 md:grid-cols-3 gap-4 sm:gap-6 px-2">
                         {categoriesWithImages
                           .slice(slideIndex * itemsPerSlide, (slideIndex + 1) * itemsPerSlide)
                           .map((category, index) => (
@@ -524,12 +526,12 @@ const HomeClient: React.FC<HomeClientProps> = ({ products, categories: propCateg
         </div>
       </section>
 
-      {/* Featured Products Section */}
-      <section className="py-16 bg-gray-50">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="grid grid-cols-2 lg:grid-cols-6 gap-4">
-            {products && products.length > 0 ? (
-              products
+      {/* Featured Products Section - Only show if products exist */}
+      {products && products.length > 0 && (
+        <section className="py-16 bg-gray-50">
+          <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div className="grid grid-cols-2 lg:grid-cols-6 gap-4">
+              {products
                 .sort((a, b) => (b.basePrice || 0) - (a.basePrice || 0)) // Sort by price descending
                 .slice(0, 18) // Get top 18 most expensive
                 .map((product, index) => (
@@ -538,16 +540,11 @@ const HomeClient: React.FC<HomeClientProps> = ({ products, categories: propCateg
                     product={product}
                     onAddToCart={() => redirectToAmazonCart({ items: [{ productId: product.productId || 0, slug: product.slug, title: product.title, price: product.basePrice, imagePath: product.imagePaths[0], amazonUrl: product.amazonUrl, quantity: 1 }], subtotal: product.basePrice })}
                   />
-                ))
-            ) : (
-              <div className="col-span-full text-center py-12">
-                <p className="text-gray-500">{getString('homepage.hero.featured.loading')}</p>
-              </div>
-            )}
+                ))}
+            </div>
           </div>
-          
-        </div>
-      </section>
+        </section>
+      )}
 
       {/* Reviews Section - Removed to avoid duplicate content issues */}
       
