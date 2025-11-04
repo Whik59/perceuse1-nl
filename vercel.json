@@ -2,7 +2,7 @@
   "crons": [
     {
       "path": "/api/publish",
-      "schedule": "35 14 * * *"
+      "schedule": "40 14 * * *"
     }
   ]
 }
