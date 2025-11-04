@@ -112,20 +112,31 @@ function isAuthorized(request: NextRequest): boolean {
   // Check for Vercel cron header (automatic for cron jobs)
   const cronHeader = request.headers.get('x-vercel-cron');
   if (cronHeader) {
+    console.log('✅ Authenticated via x-vercel-cron header');
     return true; // Vercel cron jobs are automatically authenticated
   }
 
   // Check for Bearer token in Authorization header
   const authHeader = request.headers.get('authorization');
-  if (authHeader === `Bearer ${PUBLISH_SECRET}`) {
+  if (authHeader && PUBLISH_SECRET && authHeader === `Bearer ${PUBLISH_SECRET}`) {
+    console.log('✅ Authenticated via Bearer token');
     return true;
   }
 
   // Check for secret in query parameter (for manual testing)
   const secretParam = request.nextUrl.searchParams.get('secret');
-  if (secretParam === PUBLISH_SECRET) {
+  if (secretParam && PUBLISH_SECRET && secretParam === PUBLISH_SECRET) {
+    console.log('✅ Authenticated via query parameter');
     return true;
   }
+
+  // Log debugging info
+  console.log('❌ Unauthorized - Debug info:');
+  console.log('  - x-vercel-cron header:', cronHeader ? 'present' : 'missing');
+  console.log('  - Authorization header:', authHeader ? 'present' : 'missing');
+  console.log('  - Secret param:', secretParam ? 'present' : 'missing');
+  console.log('  - PUBLISH_SECRET env var:', PUBLISH_SECRET ? 'set' : 'NOT SET');
+  console.log('  - All headers:', Object.fromEntries(request.headers.entries()));
 
   return false;
 }
