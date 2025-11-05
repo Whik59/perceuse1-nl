@@ -18,6 +18,39 @@ type QueueItem = {
 // Use Edge Runtime for quick responses
 export const runtime = 'nodejs'; // Must be nodejs for fs access
 
+// Helper function to normalize file paths
+// Converts absolute Windows paths to relative paths that work in Vercel
+function normalizeFilePath(filePath: string): string {
+  // If it's already a relative path starting with 'data/', use it as-is
+  if (filePath.startsWith('data/') || filePath.startsWith('./data/')) {
+    return path.join(process.cwd(), filePath.replace(/^\.\//, ''));
+  }
+
+  // If it's an absolute path (Windows or Unix), extract the relative part
+  // Look for 'data/' in the path and take everything from there
+  const dataIndex = filePath.indexOf('data' + path.sep);
+  if (dataIndex !== -1) {
+    // Extract the relative path starting from 'data/'
+    const relativePath = filePath.substring(dataIndex);
+    return path.join(process.cwd(), relativePath);
+  }
+
+  // If we can't find 'data/', try to extract the filename and guess the path
+  // For categories, if we can't resolve, default to data/categories.json
+  const fileName = path.basename(filePath);
+  if (fileName === 'categories.json' || filePath.includes('categories.json')) {
+    return path.join(process.cwd(), 'data', 'categories.json');
+  }
+
+  // For products, try to reconstruct from filename
+  if (fileName.endsWith('.json') && filePath.includes('products')) {
+    return path.join(process.cwd(), 'data', 'products', fileName);
+  }
+
+  // Fallback: assume it's already relative to process.cwd()
+  return path.isAbsolute(filePath) ? filePath : path.join(process.cwd(), filePath);
+}
+
 // Shared publish logic
 async function processPublish() {
   // 1. Load the publish queue
@@ -46,7 +79,19 @@ async function processPublish() {
   // 4. Process each item
   for (const item of itemsToPublish) {
     try {
-      const data = JSON.parse(fs.readFileSync(item.filePath, 'utf-8'));
+      // Normalize the file path to handle absolute Windows paths in Vercel
+      const normalizedPath = normalizeFilePath(item.filePath);
+      console.log(`📁 Processing ${item.type}: ${item.slug}`);
+      console.log(`   Original path: ${item.filePath}`);
+      console.log(`   Normalized path: ${normalizedPath}`);
+      
+      if (!fs.existsSync(normalizedPath)) {
+        console.error(`❌ File not found: ${normalizedPath}`);
+        console.error(`   Skipping item: ${item.slug}`);
+        continue;
+      }
+
+      const data = JSON.parse(fs.readFileSync(normalizedPath, 'utf-8'));
       let itemUpdated = false;
 
       // Handle categories.json (which is an array) vs. product files (which are objects)
@@ -98,7 +143,9 @@ async function processPublish() {
 
       // 4. If updated, write file and revalidate path
       if (itemUpdated) {
-        fs.writeFileSync(item.filePath, JSON.stringify(data, null, 2), 'utf-8');
+        // Use normalized path for writing
+        const normalizedPath = normalizeFilePath(item.filePath);
+        fs.writeFileSync(normalizedPath, JSON.stringify(data, null, 2), 'utf-8');
         const pathToRevalidate = item.type === 'product' ? `/product/${item.slug}` : `/category/${item.slug}`;
         revalidatePath(pathToRevalidate);
         

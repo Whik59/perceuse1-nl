@@ -101,6 +101,30 @@ function writeJson(filePath: string, data: unknown) {
   fs.writeFileSync(filePath, JSON.stringify(data, null, 2), 'utf-8');
 }
 
+// Convert absolute paths to relative paths for cross-platform compatibility
+function toRelativePath(filePath: string): string {
+  // If already relative, return as-is
+  if (!path.isAbsolute(filePath)) {
+    return filePath;
+  }
+  
+  // Extract the relative path from the absolute path
+  // Look for 'data/' in the path and take everything from there
+  const dataIndex = filePath.indexOf(path.join('data', path.sep));
+  if (dataIndex !== -1) {
+    // Extract relative path starting from 'data/'
+    return filePath.substring(dataIndex);
+  }
+  
+  // Fallback: try to make it relative to root
+  try {
+    return path.relative(root, filePath);
+  } catch {
+    // If relative() fails, return the original
+    return filePath;
+  }
+}
+
 async function main() {
   const queue: QueueItem[] = [];
 
@@ -174,8 +198,9 @@ async function main() {
       if (!slot) break;
       // Attempt resolve per-category file; otherwise reference categories.json
       const guessed = path.join(categoriesDir, `${fc.slug.replace(/\//g, '-')}.json`);
-      const filePath = fs.existsSync(guessed) ? guessed : categoriesJsonPath;
-      queue.push({ type: 'category', slug: fc.slug, filePath, publishAt: isoAt(slot) });
+      const absolutePath = fs.existsSync(guessed) ? guessed : categoriesJsonPath;
+      const relativePath = toRelativePath(absolutePath);
+      queue.push({ type: 'category', slug: fc.slug, filePath: relativePath, publishAt: isoAt(slot) });
     }
   }
 
@@ -189,7 +214,8 @@ async function main() {
       if (data.publish === undefined) data.publish = false; // default until date is reached
       if (!data.publishAt) data.publishAt = isoAt(slot);
       if (!DRY_RUN) writeJson(p.filePath, data);
-      queue.push({ type: 'product', slug: p.slug, filePath: p.filePath, publishAt: isoAt(slot) });
+      const relativePath = toRelativePath(p.filePath);
+      queue.push({ type: 'product', slug: p.slug, filePath: relativePath, publishAt: isoAt(slot) });
     }
   }
 
