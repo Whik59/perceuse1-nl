@@ -1,7 +1,7 @@
 {
   "crons": [
     {
-      "path": "/api/publish",
+      "path": "/api/publish?secret=AMAZON2025",
       "schedule": "20 9 * * *"
     }
   ]

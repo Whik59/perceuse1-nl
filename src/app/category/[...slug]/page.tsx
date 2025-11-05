@@ -90,12 +90,12 @@ const CategoryPage: React.FC = () => {
         
         // Load all categories if not cached
         if (allCategories.length === 0) {
-          const categoriesResponse = await fetch('/api/categories');
-          if (!categoriesResponse.ok) {
-            throw new Error('Failed to load categories');
-          }
+        const categoriesResponse = await fetch('/api/categories');
+        if (!categoriesResponse.ok) {
+          throw new Error('Failed to load categories');
+        }
           allCategories = await categoriesResponse.json();
-          setCategories(allCategories);
+        setCategories(allCategories);
           
           // Save to cache
           try {
@@ -309,16 +309,16 @@ const CategoryPage: React.FC = () => {
 
               {/* CTA Button - Only show when there are products */}
               {filteredProducts.length > 0 && (
-                <div className="pt-0">
-                  <Link href="#products">
-                      <Button 
-                        size="sm" 
-                        className="bg-white hover:bg-orange-50 text-orange-600 hover:text-orange-700 px-8 py-2.5 text-sm font-bold rounded-full shadow-md hover:shadow-lg transition-all duration-300 hover:scale-102 transform border border-orange-200/50 hover:border-orange-300/50"
-                      >
-                        {getString('categories.discoverNow')}
-                      </Button>
-                  </Link>
-                </div>
+              <div className="pt-0">
+                <Link href="#products">
+                    <Button 
+                      size="sm" 
+                      className="bg-white hover:bg-orange-50 text-orange-600 hover:text-orange-700 px-8 py-2.5 text-sm font-bold rounded-full shadow-md hover:shadow-lg transition-all duration-300 hover:scale-102 transform border border-orange-200/50 hover:border-orange-300/50"
+                    >
+                      {getString('categories.discoverNow')}
+                    </Button>
+                </Link>
+              </div>
               )}
             </div>
 
@@ -402,16 +402,16 @@ const CategoryPage: React.FC = () => {
 
                 {/* CTA Button - Only show when there are products */}
                 {filteredProducts.length > 0 && (
-                  <div className="pt-1">
-                    <Link href="#products">
-                      <Button 
-                        size="lg" 
-                        className="bg-white hover:bg-orange-50 text-orange-600 hover:text-orange-700 px-10 py-3 text-base font-bold rounded-full shadow-lg hover:shadow-xl transition-all duration-300 hover:scale-102 transform border border-orange-200/50 hover:border-orange-300/50"
-                      >
-                        {getString('categories.discoverNow')}
-                      </Button>
-                    </Link>
-                  </div>
+                <div className="pt-1">
+                  <Link href="#products">
+                    <Button 
+                      size="lg" 
+                      className="bg-white hover:bg-orange-50 text-orange-600 hover:text-orange-700 px-10 py-3 text-base font-bold rounded-full shadow-lg hover:shadow-xl transition-all duration-300 hover:scale-102 transform border border-orange-200/50 hover:border-orange-300/50"
+                    >
+                      {getString('categories.discoverNow')}
+                    </Button>
+                  </Link>
+                </div>
                 )}
               </div>
 
@@ -446,127 +446,127 @@ const CategoryPage: React.FC = () => {
 
       {/* Products Section - Only show when there are products */}
       {filteredProducts.length > 0 && (
-        <div id="products" className="py-8 bg-white">
-          <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            {/* Filters and View Controls */}
-            <div className="flex flex-col sm:flex-row justify-between items-start sm:items-center mb-8 space-y-4 sm:space-y-0">
-              <div className="flex items-center space-x-4">
+      <div id="products" className="py-8 bg-white">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          {/* Filters and View Controls */}
+          <div className="flex flex-col sm:flex-row justify-between items-start sm:items-center mb-8 space-y-4 sm:space-y-0">
+            <div className="flex items-center space-x-4">
+              <button
+                onClick={() => setShowFilters(!showFilters)}
+                className="flex items-center space-x-2 text-gray-700 hover:text-gray-900 transition-colors"
+              >
+                <SlidersHorizontal className="w-5 h-5" />
+                <span className="text-sm font-medium">{getString('product.filters')}</span>
+              </button>
+              
+              <div className="flex items-center space-x-2">
                 <button
-                  onClick={() => setShowFilters(!showFilters)}
-                  className="flex items-center space-x-2 text-gray-700 hover:text-gray-900 transition-colors"
+                  onClick={() => setViewMode('grid')}
+                  className={`p-2 rounded-lg transition-colors ${
+                    viewMode === 'grid' ? 'bg-gray-900 text-white' : 'text-gray-600 hover:text-gray-900'
+                  }`}
                 >
-                  <SlidersHorizontal className="w-5 h-5" />
-                  <span className="text-sm font-medium">{getString('product.filters')}</span>
+                  <Grid3X3 className="w-5 h-5" />
                 </button>
-                
-                <div className="flex items-center space-x-2">
-                  <button
-                    onClick={() => setViewMode('grid')}
-                    className={`p-2 rounded-lg transition-colors ${
-                      viewMode === 'grid' ? 'bg-gray-900 text-white' : 'text-gray-600 hover:text-gray-900'
-                    }`}
-                  >
-                    <Grid3X3 className="w-5 h-5" />
-                  </button>
-                  <button
-                    onClick={() => setViewMode('list')}
-                    className={`p-2 rounded-lg transition-colors ${
-                      viewMode === 'list' ? 'bg-gray-900 text-white' : 'text-gray-600 hover:text-gray-900'
-                    }`}
-                  >
-                    <List className="w-5 h-5" />
-                  </button>
-                </div>
-              </div>
-
-              <div className="flex items-center space-x-4">
-                <span className="text-sm text-gray-600">
-                  {filteredProducts.length} {getString('product.products')}
-                </span>
-                
-                <select
-                  value={filters.sortBy}
-                  onChange={(e) => handleFilterChange({ sortBy: e.target.value as any })}
-                  className="border border-gray-300 rounded-lg px-3 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-gray-900 focus:border-transparent"
+                <button
+                  onClick={() => setViewMode('list')}
+                  className={`p-2 rounded-lg transition-colors ${
+                    viewMode === 'list' ? 'bg-gray-900 text-white' : 'text-gray-600 hover:text-gray-900'
+                  }`}
                 >
-                  <option value="newest">{getString('product.sort.newest')}</option>
-                  <option value="price_asc">{getString('product.sort.priceLow')}</option>
-                  <option value="price_desc">{getString('product.sort.priceHigh')}</option>
-                  <option value="rating">{getString('product.sort.rating')}</option>
-                </select>
+                  <List className="w-5 h-5" />
+                </button>
               </div>
             </div>
 
-            {/* Filters Panel */}
-            {showFilters && (
-              <div className="bg-gray-50 rounded-xl p-6 mb-8">
-                <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
-                  {/* Price Range */}
-                  <div>
-                    <label className="block text-sm font-medium text-gray-700 mb-2">
-                      {getString('product.priceRange')}
-                    </label>
-                    <div className="flex items-center space-x-2">
-                      <input
-                        type="number"
-                        value={filters.priceRange[0]}
-                        onChange={(e) => handleFilterChange({ 
-                          priceRange: [parseInt(e.target.value), filters.priceRange[1]] 
-                        })}
-                        className="w-full border border-gray-300 rounded-lg px-3 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-gray-900 focus:border-transparent"
-                        placeholder={getString('categoryPage.priceRange.min')}
-                      />
-                      <span className="text-gray-500">-</span>
-                      <input
-                        type="number"
-                        value={filters.priceRange[1]}
-                        onChange={(e) => handleFilterChange({ 
-                          priceRange: [filters.priceRange[0], parseInt(e.target.value)] 
-                        })}
-                        className="w-full border border-gray-300 rounded-lg px-3 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-gray-900 focus:border-transparent"
-                        placeholder={getString('categoryPage.priceRange.max')}
-                      />
-                    </div>
-                  </div>
+            <div className="flex items-center space-x-4">
+              <span className="text-sm text-gray-600">
+                {filteredProducts.length} {getString('product.products')}
+              </span>
+              
+              <select
+                value={filters.sortBy}
+                onChange={(e) => handleFilterChange({ sortBy: e.target.value as any })}
+                className="border border-gray-300 rounded-lg px-3 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-gray-900 focus:border-transparent"
+              >
+                <option value="newest">{getString('product.sort.newest')}</option>
+                <option value="price_asc">{getString('product.sort.priceLow')}</option>
+                <option value="price_desc">{getString('product.sort.priceHigh')}</option>
+                <option value="rating">{getString('product.sort.rating')}</option>
+              </select>
+            </div>
+          </div>
 
-                  {/* Rating Filter */}
-                  <div>
-                    <label className="block text-sm font-medium text-gray-700 mb-2">
-                      {getString('product.minRating')}
-                    </label>
-                    <select
-                      value={filters.rating}
-                      onChange={(e) => handleFilterChange({ rating: parseInt(e.target.value) })}
+          {/* Filters Panel */}
+          {showFilters && (
+            <div className="bg-gray-50 rounded-xl p-6 mb-8">
+              <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
+                {/* Price Range */}
+                <div>
+                  <label className="block text-sm font-medium text-gray-700 mb-2">
+                    {getString('product.priceRange')}
+                  </label>
+                  <div className="flex items-center space-x-2">
+                    <input
+                      type="number"
+                      value={filters.priceRange[0]}
+                      onChange={(e) => handleFilterChange({ 
+                        priceRange: [parseInt(e.target.value), filters.priceRange[1]] 
+                      })}
                       className="w-full border border-gray-300 rounded-lg px-3 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-gray-900 focus:border-transparent"
-                    >
-                      <option value={0}>{getString('product.allRatings')}</option>
-                      <option value={4}>{getString('product.4stars')}</option>
-                      <option value={3}>{getString('product.3stars')}</option>
-                      <option value={2}>{getString('product.2stars')}</option>
-                      <option value={1}>{getString('product.1star')}</option>
-                    </select>
-                  </div>
-
-                  {/* In Stock Filter */}
-                  <div>
-                    <label className="block text-sm font-medium text-gray-700 mb-2">
-                      {getString('product.availability')}
-                    </label>
-                    <label className="flex items-center">
-                      <input
-                        type="checkbox"
-                        checked={filters.inStock}
-                        onChange={(e) => handleFilterChange({ inStock: e.target.checked })}
-                        className="rounded border-gray-300 text-gray-900 focus:ring-gray-900"
-                      />
-                      <span className="ml-2 text-sm text-gray-700">{getString('product.inStock')}</span>
-                    </label>
+                      placeholder={getString('categoryPage.priceRange.min')}
+                    />
+                    <span className="text-gray-500">-</span>
+                    <input
+                      type="number"
+                      value={filters.priceRange[1]}
+                      onChange={(e) => handleFilterChange({ 
+                        priceRange: [filters.priceRange[0], parseInt(e.target.value)] 
+                      })}
+                      className="w-full border border-gray-300 rounded-lg px-3 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-gray-900 focus:border-transparent"
+                      placeholder={getString('categoryPage.priceRange.max')}
+                    />
                   </div>
                 </div>
-              </div>
-            )}
 
-            {/* Products Grid */}
+                {/* Rating Filter */}
+                <div>
+                  <label className="block text-sm font-medium text-gray-700 mb-2">
+                    {getString('product.minRating')}
+                  </label>
+                  <select
+                    value={filters.rating}
+                    onChange={(e) => handleFilterChange({ rating: parseInt(e.target.value) })}
+                    className="w-full border border-gray-300 rounded-lg px-3 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-gray-900 focus:border-transparent"
+                  >
+                    <option value={0}>{getString('product.allRatings')}</option>
+                    <option value={4}>{getString('product.4stars')}</option>
+                    <option value={3}>{getString('product.3stars')}</option>
+                    <option value={2}>{getString('product.2stars')}</option>
+                    <option value={1}>{getString('product.1star')}</option>
+                  </select>
+                </div>
+
+                {/* In Stock Filter */}
+                <div>
+                  <label className="block text-sm font-medium text-gray-700 mb-2">
+                    {getString('product.availability')}
+                  </label>
+                  <label className="flex items-center">
+                    <input
+                      type="checkbox"
+                      checked={filters.inStock}
+                      onChange={(e) => handleFilterChange({ inStock: e.target.checked })}
+                      className="rounded border-gray-300 text-gray-900 focus:ring-gray-900"
+                    />
+                    <span className="ml-2 text-sm text-gray-700">{getString('product.inStock')}</span>
+                  </label>
+                </div>
+              </div>
+            </div>
+          )}
+
+          {/* Products Grid */}
             <div className={`grid gap-6 ${
               viewMode === 'grid' 
                 ? 'grid-cols-2 lg:grid-cols-6' 
@@ -580,7 +580,7 @@ const CategoryPage: React.FC = () => {
                 />
               ))}
             </div>
-          </div>
+            </div>
         </div>
       )}
 

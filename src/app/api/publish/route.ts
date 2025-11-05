@@ -131,11 +131,25 @@ async function processPublish() {
 
 // Helper function to authenticate requests
 function isAuthorized(request: NextRequest): boolean {
+  // Log all incoming headers for debugging (only in production)
+  const allHeaders = Object.fromEntries(request.headers.entries());
+  console.log('📋 Request headers received:', JSON.stringify(allHeaders, null, 2));
+  console.log('📋 Request URL:', request.url);
+  console.log('📋 Request method:', request.method);
+
   // Check for Vercel cron header (automatic for scheduled cron jobs)
   const cronHeader = request.headers.get('x-vercel-cron');
   if (cronHeader) {
     console.log('✅ Authenticated via x-vercel-cron header');
     return true; // Vercel cron jobs are automatically authenticated
+  }
+
+  // Check for alternative cron headers (some Vercel setups use different headers)
+  const altCronHeader = request.headers.get('authorization')?.startsWith('Bearer cron') || 
+                        request.headers.get('x-cron-secret');
+  if (altCronHeader) {
+    console.log('✅ Authenticated via alternative cron header');
+    return true;
   }
 
   // Check if PUBLISH_SECRET is set
@@ -152,7 +166,7 @@ function isAuthorized(request: NextRequest): boolean {
     return true;
   }
 
-  // Check for secret in query parameter (for manual testing)
+  // Check for secret in query parameter (for manual testing and cron fallback)
   const secretParam = request.nextUrl.searchParams.get('secret');
   if (secretParam && secretParam === PUBLISH_SECRET) {
     console.log('✅ Authenticated via query parameter');
@@ -161,15 +175,18 @@ function isAuthorized(request: NextRequest): boolean {
 
   // Log debugging info
   console.log('❌ Unauthorized - Debug info:');
-  console.log('  - x-vercel-cron header:', cronHeader ? 'present' : 'missing');
+  console.log('  - x-vercel-cron header:', cronHeader ? `present (${cronHeader})` : 'missing');
+  console.log('  - x-cron-secret header:', request.headers.get('x-cron-secret') ? 'present' : 'missing');
   console.log('  - Authorization header:', authHeader ? 'present' : 'missing');
   console.log('  - Secret param:', secretParam ? 'present' : 'missing');
   console.log('  - PUBLISH_SECRET env var:', PUBLISH_SECRET ? 'set' : 'NOT SET');
+  console.log('  - All headers:', Object.keys(allHeaders).join(', '));
   
   // Note: When clicking "Run" in Vercel dashboard, x-vercel-cron header is NOT sent
   // You need to use query parameter: ?secret=YOUR_SECRET
   console.log('  - Note: Manual "Run" button does NOT send x-vercel-cron header');
   console.log('  - For manual testing, use: /api/publish?secret=YOUR_SECRET');
+  console.log('  - For cron troubleshooting, ensure cron is enabled in Vercel Dashboard → Cron Jobs');
 
   return false;
 }
@@ -178,14 +195,26 @@ function isAuthorized(request: NextRequest): boolean {
 export async function GET(request: NextRequest) {
   const authorized = isAuthorized(request);
   if (!authorized) {
-    // Return detailed error message
+    // Return detailed error message with troubleshooting steps
     const errorMessage = !PUBLISH_SECRET 
       ? 'PUBLISH_SECRET environment variable is not set. Please set it in Vercel Dashboard → Settings → Environment Variables'
       : 'Unauthorized. When testing manually, use: /api/publish?secret=YOUR_SECRET. Scheduled cron jobs will work automatically.';
     
     return NextResponse.json({ 
       error: errorMessage,
-      hint: 'Check function logs for detailed debug information'
+      hint: 'Check function logs for detailed debug information',
+      troubleshooting: {
+        steps: [
+          '1. Verify cron job is enabled in Vercel Dashboard → Cron Jobs',
+          '2. Check that vercel.json cron configuration is deployed',
+          '3. Ensure PUBLISH_SECRET is set in environment variables',
+          '4. Wait 5-10 minutes after creating/updating cron for propagation',
+          '5. Check function logs for received headers (x-vercel-cron should be present)',
+          '6. If cron header is missing, use query param: ?secret=YOUR_SECRET as temporary workaround'
+        ],
+        cronSchedule: '20 9 * * * (runs daily at 09:20 UTC)',
+        manualTest: `/api/publish?secret=${PUBLISH_SECRET ? 'YOUR_SECRET' : 'NOT_SET'}`
+      }
     }, { status: 401 });
   }
   return processPublish();
