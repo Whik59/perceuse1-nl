@@ -18,39 +18,6 @@ type QueueItem = {
 // Use Edge Runtime for quick responses
 export const runtime = 'nodejs'; // Must be nodejs for fs access
 
-// Helper function to normalize file paths
-// Converts absolute Windows paths to relative paths that work in Vercel
-function normalizeFilePath(filePath: string): string {
-  // If it's already a relative path starting with 'data/', use it as-is
-  if (filePath.startsWith('data/') || filePath.startsWith('./data/')) {
-    return path.join(process.cwd(), filePath.replace(/^\.\//, ''));
-  }
-
-  // If it's an absolute path (Windows or Unix), extract the relative part
-  // Look for 'data/' in the path and take everything from there
-  const dataIndex = filePath.indexOf('data' + path.sep);
-  if (dataIndex !== -1) {
-    // Extract the relative path starting from 'data/'
-    const relativePath = filePath.substring(dataIndex);
-    return path.join(process.cwd(), relativePath);
-  }
-
-  // If we can't find 'data/', try to extract the filename and guess the path
-  // For categories, if we can't resolve, default to data/categories.json
-  const fileName = path.basename(filePath);
-  if (fileName === 'categories.json' || filePath.includes('categories.json')) {
-    return path.join(process.cwd(), 'data', 'categories.json');
-  }
-
-  // For products, try to reconstruct from filename
-  if (fileName.endsWith('.json') && filePath.includes('products')) {
-    return path.join(process.cwd(), 'data', 'products', fileName);
-  }
-
-  // Fallback: assume it's already relative to process.cwd()
-  return path.isAbsolute(filePath) ? filePath : path.join(process.cwd(), filePath);
-}
-
 // Shared publish logic
 async function processPublish() {
   // 1. Load the publish queue
@@ -77,94 +44,45 @@ async function processPublish() {
   let updatedCount = 0;
 
   // 4. Process each item
+  // Note: Vercel serverless functions have a read-only filesystem, so we cannot write files.
+  // Instead, we rely on the time-based publish logic in isPublished() which checks publishAt dates.
+  // The publish route just needs to clear caches and revalidate paths so the time-based logic takes effect.
   for (const item of itemsToPublish) {
     try {
-      // Normalize the file path to handle absolute Windows paths in Vercel
-      const normalizedPath = normalizeFilePath(item.filePath);
-      console.log(`📁 Processing ${item.type}: ${item.slug}`);
-      console.log(`   Original path: ${item.filePath}`);
-      console.log(`   Normalized path: ${normalizedPath}`);
-      
-      if (!fs.existsSync(normalizedPath)) {
-        console.error(`❌ File not found: ${normalizedPath}`);
-        console.error(`   Skipping item: ${item.slug}`);
+      // Check if the item should be published based on publishAt date
+      const now = new Date();
+      const publishAt = new Date(item.publishAt);
+      const isDue = publishAt <= now;
+
+      if (!isDue) {
+        console.log(`⏭️  Item ${item.slug} is not due yet (publishAt: ${item.publishAt})`);
         continue;
       }
 
-      const data = JSON.parse(fs.readFileSync(normalizedPath, 'utf-8'));
-      let itemUpdated = false;
-
-      // Handle categories.json (which is an array) vs. product files (which are objects)
-      if (item.type === 'category' && Array.isArray(data)) {
-        let categoryFound = false;
-        // Find the specific category/subcategory in the array
-        for (const cat of data) {
-          if (cat.slug === item.slug) {
-            if (cat.publish === false) {
-              cat.publish = true;
-              itemUpdated = true;
-              categoryFound = true;
-              console.log(`✅ Published category: ${item.slug}`);
-            } else {
-              console.log(`⏭️  Category ${item.slug} already published`);
-            }
-            break;
-          }
-          if (cat.subcategories) {
-            for (const sub of cat.subcategories) {
-              const fullSlug = `${cat.slug}/${sub.slug}`;
-              if (fullSlug === item.slug) {
-                if (sub.publish === false) {
-                  sub.publish = true;
-                  itemUpdated = true;
-                  categoryFound = true;
-                  console.log(`✅ Published subcategory: ${item.slug}`);
-                } else {
-                  console.log(`⏭️  Subcategory ${item.slug} already published`);
-                }
-                break;
-              }
-            }
-          }
-          if (categoryFound) break;
-        }
-        if (!categoryFound) {
-          console.log(`⚠️  Category not found: ${item.slug}`);
-        }
-      } else if (item.type === 'product') {
-        if (data.publish === false) {
-          data.publish = true;
-          itemUpdated = true;
-          console.log(`✅ Published product: ${item.slug}`);
-        } else {
-          console.log(`⏭️  Product ${item.slug} already published`);
-        }
+      console.log(`✅ Publishing ${item.type}: ${item.slug} (was scheduled for ${item.publishAt})`);
+      
+      // Revalidate the path so Next.js regenerates the page with updated publish status
+      const pathToRevalidate = item.type === 'product' ? `/product/${item.slug}` : `/category/${item.slug}`;
+      revalidatePath(pathToRevalidate);
+      
+      // Also revalidate homepage and the main sitemap
+      revalidatePath('/');
+      revalidatePath('/sitemap.xml');
+      
+      // Clear relevant cache entries to ensure fresh data
+      // This is critical - without clearing cache, the old publish state may be cached
+      if (item.type === 'product') {
+        memoryCache.delete(CACHE_KEYS.PRODUCTS_BY_SLUG(item.slug));
+        memoryCache.delete(CACHE_KEYS.PRODUCTS_LIST);
+        console.log(`   Cleared product cache for: ${item.slug}`);
+      } else {
+        memoryCache.delete(CACHE_KEYS.CATEGORY_BY_SLUG(item.slug));
+        memoryCache.delete(CACHE_KEYS.CATEGORIES_LIST);
+        console.log(`   Cleared category cache for: ${item.slug}`);
       }
 
-      // 4. If updated, write file and revalidate path
-      if (itemUpdated) {
-        // Use normalized path for writing
-        const normalizedPath = normalizeFilePath(item.filePath);
-        fs.writeFileSync(normalizedPath, JSON.stringify(data, null, 2), 'utf-8');
-        const pathToRevalidate = item.type === 'product' ? `/product/${item.slug}` : `/category/${item.slug}`;
-        revalidatePath(pathToRevalidate);
-        
-        // Also revalidate homepage and the main sitemap
-        revalidatePath('/');
-        revalidatePath('/sitemap.xml');
-        
-        // Clear relevant cache entries to ensure fresh data
-        if (item.type === 'product') {
-          memoryCache.delete(CACHE_KEYS.PRODUCTS_BY_SLUG(item.slug));
-          memoryCache.delete(CACHE_KEYS.PRODUCTS_LIST);
-        } else {
-          memoryCache.delete(CACHE_KEYS.CATEGORY_BY_SLUG(item.slug));
-          memoryCache.delete(CACHE_KEYS.CATEGORIES_LIST);
-        }
-
-        publishedSlugs.push(item.slug);
-        updatedCount++;
-      }
+      publishedSlugs.push(item.slug);
+      updatedCount++;
     } catch (error) {
       console.error(`Failed to process item ${item.slug}:`, error);
     }
