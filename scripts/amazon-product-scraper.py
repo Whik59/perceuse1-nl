@@ -88,7 +88,7 @@ class AmazonScraper:
         self.cache_misses = 0
         
         # Rate limiting delays - ULTRA OPTIMIZED FOR MAXIMUM SPEED
-        self.current_delay = (0.3, 1.0)  # Further reduced delays for maximum performance
+        self.current_delay = (0.2, 0.6)  # Minimal delays for faster scraping
         
         
         # Simple rate limiting tracking
@@ -96,7 +96,7 @@ class AmazonScraper:
         
         # Session rotation system - ULTRA OPTIMIZED FOR MAXIMUM PERFORMANCE
         self.request_count = 0
-        self.max_requests_per_session = 20  # Increased from 15 for maximum efficiency
+        self.max_requests_per_session = 30  # Increased to reduce rotation frequency
         self.session_rotation_lock = threading.Lock()
         self.last_rotation_time = time.time()
         
@@ -180,8 +180,8 @@ class AmazonScraper:
             if hasattr(self.session, 'close'):
                 self.session.close()
             
-            # Wait a bit before creating new session
-            time.sleep(random.uniform(2, 5))
+            # Wait a bit before creating new session - reduced wait time
+            time.sleep(random.uniform(1, 2.5))  # Reduced from 2-5s
             
             # Create new session with different fingerprint
             self.session = self.setup_advanced_session()
@@ -202,14 +202,14 @@ class AmazonScraper:
     def simulate_human_behavior(self):
         """Simulate human-like browsing behavior - ULTRA OPTIMIZED FOR MAXIMUM SPEED"""
         # Random pause like a human reading - MINIMAL FOR MAXIMUM SPEED
-        if random.random() < 0.25:  # 25% chance (reduced from 40%)
-            pause = random.uniform(1, 3)  # Minimal pauses (reduced from 2-5)
+        if random.random() < 0.15:  # 15% chance (reduced from 25%)
+            pause = random.uniform(0.5, 1.5)  # Very minimal pauses (reduced from 1-3)
             safe_print(f"  [HUMAN] Reading pause: {pause:.1f}s")
             time.sleep(pause)
         
         # Occasionally longer pause (like checking phone) - MINIMAL FREQUENCY
-        if random.random() < 0.08:  # 8% chance (reduced from 15%)
-            pause = random.uniform(3, 8)  # Minimal extended pauses (reduced from 5-12)
+        if random.random() < 0.03:  # 3% chance (reduced from 8%)
+            pause = random.uniform(2, 4)  # Minimal extended pauses (reduced from 3-8)
             safe_print(f"  [HUMAN] Extended pause: {pause:.1f}s")
             time.sleep(pause)
     
@@ -359,7 +359,7 @@ class AmazonScraper:
     def make_request(self, url, retries=2):
         """Make HTTP request with adaptive retry logic and CAPTCHA detection"""
         # Global delay before any request - ULTRA OPTIMIZED FOR MAXIMUM SPEED
-        global_delay = random.uniform(0.5, 2)  # Further reduced from 1-3s
+        global_delay = random.uniform(0.3, 1.0)  # Reduced from 0.5-2s
         safe_print(f"  [GLOBAL] Pre-request delay: {global_delay:.1f}s")
         time.sleep(global_delay)
         
@@ -371,16 +371,17 @@ class AmazonScraper:
                 
                 # Adaptive delays based on attempt number - ULTRA OPTIMIZED FOR MAXIMUM SPEED
                 if attempt == 0:
-                    delay = random.uniform(2, 5)  # Further reduced delay for first attempt
+                    delay = random.uniform(1, 2.5)  # Reduced from 2-5s
                 else:
                     # Minimal delays for retries while staying safe
-                    delay = random.uniform(5, 10) + (attempt * 3)
+                    delay = random.uniform(3, 6) + (attempt * 2)  # Reduced from 5-10s
                 
                 safe_print(f"  [DELAY] Attempt {attempt + 1}/{retries}: Waiting {delay:.1f}s before request...")
                 time.sleep(delay)
                 
-                # Simulate human behavior
-                self.simulate_human_behavior()
+                # Simulate human behavior (less frequently)
+                if random.random() < 0.5:  # Only 50% of requests get human behavior
+                    self.simulate_human_behavior()
                 
                 # Use random headers for this request
                 headers = self.get_random_headers()
@@ -388,8 +389,8 @@ class AmazonScraper:
                 # Increment request counter
                 self.request_count += 1
                 
-                # Adaptive timeout based on attempt
-                timeout = 15 + (attempt * 5)  # Increase timeout for retries
+                # Adaptive timeout based on attempt - slightly reduced
+                timeout = 12 + (attempt * 4)  # Reduced from 15+5s
                 safe_print(f"  [TIMEOUT] Using {timeout}s timeout for attempt {attempt + 1}")
                 
                 response = self.session.get(url, headers=headers, timeout=timeout)
@@ -479,7 +480,7 @@ class AmazonScraper:
             category_id_counter = 1
             
             for main_category in categories_data:
-                # Create main category
+                # Create main category (organizational only - NO products)
                 main_cat = {
                     'categoryId': category_id_counter,
                     'name': main_category['name'],
@@ -487,8 +488,8 @@ class AmazonScraper:
                     'level': 0,
                     'parentId': None,
                     'targetKeywords': [main_category['name'], f"{main_category['name']} amazon"],
-                    'needs_products': True,
-                    'recommended_products': random.randint(15, 20),  # 15-20 products for main categories
+                    'needs_products': False,  # Main categories are organizational only - no products
+                    'recommended_products': 0,  # No products for main categories
                     'description': main_category['description']
                 }
                 categories.append(main_cat)
@@ -505,15 +506,17 @@ class AmazonScraper:
                             'parentId': main_cat['categoryId'],
                             'targetKeywords': [subcat['name'], f"{subcat['name']} amazon", f"{main_category['name']} {subcat['name']}"],
                             'needs_products': True,
-                            'recommended_products': random.randint(8, 13),  # 8-13 products for subcategories
+                            'recommended_products': 20,  # 20 products per subcategory
                             'description': subcat['description']
                         }
                         categories.append(subcategory)
                         category_id_counter += 1
             
+            subcategories_only = [c for c in categories if c['level'] == 1]
             safe_print(f"[OK] Loaded {len(categories)} categories:")
-            safe_print(f"  - {len([c for c in categories if c['level'] == 0])} main categories (15-20 products each)")
-            safe_print(f"  - {len([c for c in categories if c['level'] == 1])} subcategories (8-13 products each)")
+            safe_print(f"  - {len([c for c in categories if c['level'] == 0])} main categories (organizational only - NO products)")
+            safe_print(f"  - {len(subcategories_only)} subcategories (20 products each)")
+            safe_print(f"[INFO] Only subcategories will be scraped for products")
             return categories
             
         except Exception as e:
@@ -529,10 +532,11 @@ class AmazonScraper:
             safe_print(f"[CACHE] Using cached search results for '{keyword}' page {page}")
             return cached_result
         
-        # Build search URL without price filter using the domain from config
+        # Build search URL with best seller sort using the domain from config
         domain = self.config.get('amazon_domain', f"amazon{self.config['amazon_tld']}")
             
-        search_url = f"https://{domain}/s?k={keyword.replace(' ', '+')}&page={page}&ref=sr_pg_{page}"
+        # Sort by best sellers (salesrank) - "Meilleures ventes" in French
+        search_url = f"https://{domain}/s?k={keyword.replace(' ', '+')}&s=salesrank&page={page}&ref=sr_pg_{page}"
         
         safe_print(f"[SEARCH] Page {page}: {search_url}")
         
@@ -550,20 +554,31 @@ class AmazonScraper:
         if not containers:
             containers = soup.find_all('div', attrs={'data-asin': re.compile(r'^[A-Z0-9]{10}$')})
         
-        safe_print(f"[OK] Found {len(containers)} product containers")
+        safe_print(f"[OK] Found {len(containers)} product containers on search page")
         
-        products = []
+        # First pass: Filter out sponsored products and extract all non-sponsored products in order
+        non_sponsored_products = []
         for container in containers:
+            # Quick check for sponsored products before full extraction
+            if container.find('span', string=re.compile(r'Sponsorisé|Sponsored|Gesponsert', re.I)):
+                continue  # Skip sponsored products immediately
+            
             product = self.extract_product_info(container)
             if product:
-                products.append(product)
-                title_short = product['title'][:40] + "..." if len(product['title']) > 40 else product['title']
-                safe_print(f"[OK] Product {len(products)}: {title_short}")
+                non_sponsored_products.append(product)
+                # Only print first 3 search results to reduce verbosity
+                if len(non_sponsored_products) <= 3:
+                    title_short = product['title'][:40] + "..." if len(product['title']) > 40 else product['title']
+                    safe_print(f"  [SEARCH] Found (non-sponsored): {title_short}")
+        
+        if len(non_sponsored_products) > 3:
+            safe_print(f"  [SEARCH] ... and {len(non_sponsored_products) - 3} more non-sponsored products on this page (will process first 5)")
         
         # Cache the results
-        self.cache_data(cache_key, products, 'search')
+        self.cache_data(cache_key, non_sponsored_products, 'search')
         
-        return products
+        # Return products in order (first non-sponsored products from the page)
+        return non_sponsored_products
     
     def extract_product_info(self, container):
         """Extract comprehensive product information with improved parsing and quality filtering"""
@@ -1239,21 +1254,26 @@ class AmazonScraper:
         return product
     
     def scrape_category_products(self, category):
-        """Scrape products for all categories (flat structure) with progress tracking"""
+        """Scrape products for subcategories only (skip main categories)"""
         category_id = category['categoryId']
         category_name = category.get('name', category.get('categoryNameCanonical', 'Unknown'))
         level = category['level']
+        
+        # Skip main categories (level 0) - they are organizational only
+        if level == 0 or not category.get('needs_products', False):
+            safe_print(f"\n[SKIP] Main category (organizational only): {category_name}")
+            return []
         
         # Skip if already completed
         if category_id in self.completed_categories:
             safe_print(f"\n[SKIP] Category already completed: {category_name}")
             return []
         
-        safe_print(f"\n[CATEGORY] Scraping category: {category_name} (Level {level})")
+        safe_print(f"\n[CATEGORY] Scraping subcategory: {category_name} (Level {level})")
         
         # Use targetKeywords from the category structure
         target_keywords = category.get('targetKeywords', [])
-        recommended_products = category.get('recommended_products', random.randint(8, 13))
+        recommended_products = category.get('recommended_products', 20)  # Default: 20 products per subcategory
         
         if not target_keywords:
             safe_print(f"[WARNING] No target keywords for {category_name}")
@@ -1268,47 +1288,102 @@ class AmazonScraper:
             # Search with target keywords from category structure
             for keyword_idx, search_term in enumerate(target_keywords):
                 if len(all_products) >= recommended_products:
+                    safe_print(f"[STOP] Already have {len(all_products)} products, skipping remaining keywords")
                     break
                     
-                safe_print(f"[SEARCH] Keyword {keyword_idx + 1}: '{search_term}'")
+                safe_print(f"[SEARCH] Keyword {keyword_idx + 1}/{len(target_keywords)}: '{search_term}' (have {len(all_products)}/{recommended_products} products)")
                 
-                # Search multiple pages for this keyword - MAXIMUM PRODUCTS PER SEARCH
-                for page in range(1, 5):  # Increased to 4 pages per keyword for maximum products
+                # Search pages until we have enough products (smart stopping)
+                for page in range(1, 5):  # Max 4 pages per keyword
                     if len(all_products) >= recommended_products:
+                        safe_print(f"  [STOP] Reached target, stopping page search")
                         break
                         
-                    safe_print(f"  [PAGE] Page {page}...")
+                    safe_print(f"  [PAGE] Page {page} (need {recommended_products - len(all_products)} more products)...")
                     
-                    # Try normal search
+                    # Try normal search - returns first non-sponsored products in page order
                     products_on_page = self.search_products(search_term, page, fallback_mode=False)
                     
                     if not products_on_page:
                         safe_print(f"  [WARNING] No products found on page {page}")
                         break
                     
-                    # Process products in parallel
-                    safe_print(f"  [START] Processing {len(products_on_page)} products in parallel...")
+                    # IMPORTANT: Take only the FIRST products from the page (already filtered for non-sponsored)
+                    # Process products in order to maintain page position priority
+                    products_needed = recommended_products - len(all_products)
+                    products_to_process = min(len(products_on_page), products_needed + 3)  # Process a few extra in case some fail
                     
-                    with concurrent.futures.ThreadPoolExecutor(max_workers=self.max_workers) as executor:
-                        future_to_product = {
-                            executor.submit(self.get_detailed_product_info, product): product 
-                            for product in products_on_page
-                        }
+                    # Take the FIRST products from the page (they're already in order, non-sponsored)
+                    products_to_process_list = products_on_page[:products_to_process]
+                    
+                    safe_print(f"  [START] Processing first {len(products_to_process_list)} products from page (in order, need {products_needed} more)...")
+                    
+                    # Process in small batches (3-4 at a time) for speed while allowing early stopping
+                    batch_size = min(4, products_needed + 2)  # Small batches for quick stopping
+                    
+                    for batch_start in range(0, len(products_to_process_list), batch_size):
+                        # Check if we already have enough products
+                        if len(all_products) >= recommended_products:
+                            safe_print(f"  [STOP] Reached target of {recommended_products} products, stopping early")
+                            break
                         
-                        for future in concurrent.futures.as_completed(future_to_product):
-                            if len(all_products) >= recommended_products:
-                                # Cancel remaining futures
-                                for f in future_to_product:
-                                    f.cancel()
-                                break
+                        # Take products in order from the list (first products from page)
+                        batch_products = products_to_process_list[batch_start:batch_start + batch_size]
+                        
+                        # Process this small batch in parallel
+                        with concurrent.futures.ThreadPoolExecutor(max_workers=min(batch_size, self.max_workers)) as executor:
+                            future_to_product = {
+                                executor.submit(self.get_detailed_product_info, product): product 
+                                for product in batch_products
+                            }
+                            
+                            for future in concurrent.futures.as_completed(future_to_product):
+                                # Check if we have enough BEFORE processing result
+                                current_count = len(all_products)
+                                if current_count >= recommended_products:
+                                    # Cancel remaining futures in this batch
+                                    for f in future_to_product:
+                                        if not f.done():
+                                            f.cancel()
+                                    safe_print(f"  [STOP] Already have {current_count} products, cancelling remaining batch")
+                                    break
                                 
-                            try:
-                                detailed_product = future.result()
-                                if detailed_product:
-                                    all_products.append(detailed_product)
-                                    safe_print(f"  [OK] Product {len(all_products)}: {detailed_product['title'][:30]}...")
-                            except Exception as exc:
-                                safe_print(f"  [ERROR] Product failed: {exc}")
+                                try:
+                                    detailed_product = future.result(timeout=20)  # Reduced from 30s to 20s
+                                    if detailed_product:
+                                        all_products.append(detailed_product)
+                                        current_count = len(all_products)
+                                        safe_print(f"  [OK] Product {current_count}/{recommended_products}: {detailed_product['title'][:30]}...")
+                                        
+                                        # Stop immediately if we reached the target
+                                        if current_count >= recommended_products:
+                                            safe_print(f"  [SUCCESS] Reached target of {recommended_products} products! Stopping immediately.")
+                                            # Cancel remaining futures
+                                            for f in future_to_product:
+                                                if not f.done():
+                                                    f.cancel()
+                                            break
+                                except concurrent.futures.TimeoutError:
+                                    safe_print(f"  [TIMEOUT] Product processing timed out, skipping")
+                                    continue
+                                except Exception as exc:
+                                    safe_print(f"  [ERROR] Product failed: {exc}")
+                                    continue
+                                
+                                # Double-check after each product (in case of race condition)
+                                if len(all_products) >= recommended_products:
+                                    for f in future_to_product:
+                                        if not f.done():
+                                            f.cancel()
+                                    break
+                        
+                        # Break out of batch loop if we have enough
+                        if len(all_products) >= recommended_products:
+                            break
+                    
+                    # If we have enough products, break out of page loop
+                    if len(all_products) >= recommended_products:
+                        break
                     
                     # Rate limiting between pages (adaptive)
                     time.sleep(random.uniform(*self.current_delay))
@@ -1342,16 +1417,12 @@ class AmazonScraper:
             return []
     
     def scrape_sample_categories(self, max_categories=5):
-        """Scrape a sample of categories for testing with parallel processing"""
+        """Scrape a sample of subcategories for testing with parallel processing"""
         safe_print("[START] Starting Sample Product Scraping with Parallel Processing...")
         
-        # Get sample categories (1-2 from each level)
-        sample_categories = []
-        for level in [0, 1, 2]:
-            level_cats = [cat for cat in self.categories if cat['level'] == level]
-            sample_categories.extend(level_cats[:2])
-        
-        sample_categories = sample_categories[:max_categories]
+        # Get sample subcategories only (skip main categories)
+        subcategories = [cat for cat in self.categories if cat['level'] == 1 and cat.get('needs_products', True)]
+        sample_categories = subcategories[:max_categories]
         
         safe_print(f"[STATS] Sample categories to process: {len(sample_categories)}")
         for cat in sample_categories:
@@ -1398,15 +1469,20 @@ class AmazonScraper:
         safe_print(f"[CACHE] Cache efficiency: {(self.cache_hits / (self.cache_hits + self.cache_misses) * 100):.1f}%" if (self.cache_hits + self.cache_misses) > 0 else "[CACHE] No cache activity")
     
     def scrape_all_categories(self):
-        """Scrape all categories with parallel processing (3 categories at once) and progress resumption"""
+        """Scrape only subcategories (skip main categories) with parallel processing"""
         safe_print("[START] Starting Full Product Scraping with Parallel Processing...")
         safe_print(f"[STATS] Total categories: {len(self.categories)}")
         safe_print(f"[PROGRESS] Already completed: {len(self.completed_categories)}")
         
+        # Filter: Only subcategories (level 1) that need products
+        subcategories = [cat for cat in self.categories if cat['level'] == 1 and cat.get('needs_products', True)]
+        safe_print(f"[INFO] Main categories (level 0) are organizational only - skipping product scraping")
+        safe_print(f"[STATS] Subcategories to scrape: {len(subcategories)}")
+        
         # Filter out completed categories
-        remaining_categories = [cat for cat in self.categories if cat['categoryId'] not in self.completed_categories]
-        safe_print(f"[STATS] Remaining categories to process: {len(remaining_categories)}")
-        safe_print(f"[SPEED] Processing 4 categories in parallel for optimized efficiency")
+        remaining_categories = [cat for cat in subcategories if cat['categoryId'] not in self.completed_categories]
+        safe_print(f"[STATS] Remaining subcategories to process: {len(remaining_categories)}")
+        safe_print(f"[SPEED] Processing 4 subcategories in parallel for optimized efficiency")
         
         if not remaining_categories:
             safe_print("[SUCCESS] All categories already completed!")
@@ -1458,8 +1534,20 @@ class AmazonScraper:
         safe_print(f"[CACHE] Cache efficiency: {(self.cache_hits / (self.cache_hits + self.cache_misses) * 100):.1f}%" if (self.cache_hits + self.cache_misses) > 0 else "[CACHE] No cache activity")
         safe_print(f"[PROGRESS] All progress saved to {self.progress_file}")
     
+    def get_category_folder_path(self, category):
+        """Get the folder path for a category based on its slug"""
+        category_slug = category.get('slug', '')
+        if not category_slug:
+            # Fallback: create slug from category name
+            category_name = category.get('name', 'unknown')
+            category_slug = self.create_slug(category_name)
+        
+        # Use the full category slug (includes main/subcategory hierarchy)
+        # e.g., "par-type-et-usage/chaise-basse"
+        return category_slug
+    
     def save_individual_product(self, product, category):
-        """Save individual product immediately to avoid data loss"""
+        """Save individual product immediately to avoid data loss, organized by category"""
         try:
             asin = product.get('asin')
             if not asin:
@@ -1472,13 +1560,16 @@ class AmazonScraper:
             # Create filename
             filename = f"{asin.lower()}.json"
             
-            # Determine path
-            if os.path.basename(os.getcwd()) == 'scripts':
-                filepath = os.path.join('..', 'data', 'products', filename)
-            else:
-                filepath = os.path.join('data', 'products', filename)
+            # Get category folder path
+            category_folder = self.get_category_folder_path(category)
             
-            # Create products directory if it doesn't exist
+            # Determine path with category subfolder
+            if os.path.basename(os.getcwd()) == 'scripts':
+                filepath = os.path.join('..', 'data', 'products', category_folder, filename)
+            else:
+                filepath = os.path.join('data', 'products', category_folder, filename)
+            
+            # Create products directory and category subfolder if they don't exist
             os.makedirs(os.path.dirname(filepath), exist_ok=True)
             
             # Save the product
@@ -1490,7 +1581,7 @@ class AmazonScraper:
                 self.products_saved_count += 1
                 total_saved = self.products_saved_count
             
-            safe_print(f"[SAVE] Product saved: {filename} (Total: {total_saved})")
+            safe_print(f"[SAVE] Product saved: {category_folder}/{filename} (Total: {total_saved})")
             return filepath
             
         except Exception as e:
@@ -1596,13 +1687,18 @@ class AmazonScraper:
             
             if level_categories > 0:
                 level_name = "main_categories" if level == 0 else "subcategories"
-                expected_per_category = "15-20" if level == 0 else "8-13"
+                if level == 0:
+                    expected_per_category = "0"  # Main categories have no products
+                    target_total = 0
+                else:
+                    expected_per_category = "20"  # Subcategories have 20 products each
+                    target_total = level_categories * 20
                 stats['products_by_level'][level_name] = {
                     'total_products': level_products,
                     'categories': level_categories,
                     'avg_per_category': round(level_products / level_categories, 1),
                     'expected_per_category': expected_per_category,
-                    'target_total': level_categories * expected_per_category
+                    'target_total': target_total
                 }
         
         # Brand and price distribution
@@ -1971,21 +2067,25 @@ class AmazonScraper:
                 "lastUpdated": datetime.now().isoformat()
             }
             
-            # Save to individual product file
+            # Save to individual product file, organized by category
             filename = f"{asin.lower()}.json"
+            
+            # Get category folder path
+            category_folder = self.get_category_folder_path(category)
+            
             # Fix path - check if we're in scripts directory or root
             if os.path.basename(os.getcwd()) == 'scripts':
-                filepath = os.path.join('..', 'data', 'products', filename)
+                filepath = os.path.join('..', 'data', 'products', category_folder, filename)
             else:
-                filepath = os.path.join('data', 'products', filename)
+                filepath = os.path.join('data', 'products', category_folder, filename)
             
-            # Create products directory if it doesn't exist
+            # Create products directory and category subfolder if they don't exist
             os.makedirs(os.path.dirname(filepath), exist_ok=True)
             
             with open(filepath, 'w', encoding='utf-8') as f:
                 json.dump(site_product, f, indent=2, ensure_ascii=False)
             
-            safe_print(f"[SAVE] Product saved: {filename}")
+            safe_print(f"[SAVE] Product saved: {category_folder}/{filename}")
             return filepath
             
         except Exception as e:
@@ -2244,12 +2344,13 @@ if __name__ == "__main__":
     safe_print(f"[OK] Loaded {len(scraper.categories)} categories")
     main_cats = len([c for c in scraper.categories if c['level'] == 0])
     sub_cats = len([c for c in scraper.categories if c['level'] == 1])
-    safe_print(f"[HIERARCHICAL] Structure: {main_cats} main categories (20 products each) + {sub_cats} subcategories (5 products each)")
+    safe_print(f"[HIERARCHICAL] Structure: {main_cats} main categories (organizational only - NO products) + {sub_cats} subcategories (20 products each)")
     safe_print(f"[TARGET] Quality filters: DISABLED - scraping all products regardless of rating/price")
+    safe_print(f"[INFO] Only subcategories will be scraped - main categories are organizational only")
     
-    # Calculate expected totals
-    expected_total = (main_cats * 20) + (sub_cats * 5)
-    safe_print(f"[TARGET] Expected total products: {expected_total} ({main_cats * 20} main + {sub_cats * 5} sub)")
+    # Calculate expected totals (only subcategories)
+    expected_total = sub_cats * 20  # 20 products per subcategory
+    safe_print(f"[TARGET] Expected total products: {expected_total} (from {sub_cats} subcategories only)")
     
     # Handle test single mode
     if args.test_single:

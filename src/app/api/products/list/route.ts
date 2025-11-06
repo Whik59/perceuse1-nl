@@ -30,30 +30,42 @@ export async function GET(request: NextRequest) {
       return true;
     };
     
-    const productFiles = fs.readdirSync(productsDir).filter(file => file.endsWith('.json'));
+    // Recursively read all JSON files from products directory and subdirectories
+    const products: Array<{ productId: string; name: string; slug: string; price: string }> = [];
     
-    const products = productFiles.map(fileName => {
-      try {
-        const filePath = path.join(productsDir, fileName);
-        const fileContent = fs.readFileSync(filePath, 'utf-8');
-        const data = JSON.parse(fileContent);
+    function readProductsRecursively(dir: string): void {
+      const entries = fs.readdirSync(dir, { withFileTypes: true });
+      
+      for (const entry of entries) {
+        const fullPath = path.join(dir, entry.name);
         
-        // Check if product is published
-        if (!isPublished(data)) {
-          return null; // Skip unpublished products
+        if (entry.isDirectory()) {
+          // Recursively read subdirectories
+          readProductsRecursively(fullPath);
+        } else if (entry.isFile() && entry.name.endsWith('.json')) {
+          try {
+            const fileContent = fs.readFileSync(fullPath, 'utf-8');
+            const data = JSON.parse(fileContent);
+            
+            // Check if product is published
+            if (!isPublished(data)) {
+              continue; // Skip unpublished products
+            }
+            
+            products.push({
+              productId: data.productId,
+              name: data.name || data.originalAmazonTitle || '',
+              slug: data.slug || '',
+              price: data.price
+            });
+          } catch (error) {
+            console.error(`Error loading product ${fullPath}:`, error);
+          }
         }
-        
-        return {
-          productId: data.productId,
-          name: data.name || data.originalAmazonTitle || '',
-          slug: data.slug || '',
-          price: data.price
-        };
-      } catch (error) {
-        console.error(`Error loading product ${fileName}:`, error);
-        return null;
       }
-    }).filter(Boolean);
+    }
+    
+    readProductsRecursively(productsDir);
 
     return NextResponse.json({ products }, {
       headers: {

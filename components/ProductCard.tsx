@@ -45,8 +45,13 @@ const ProductCard: React.FC<ProductCardProps> = ({
       className
     )}>
 
-      {/* Product Image */}
-      <Link href={`/product/${product.slug}`} className="block relative aspect-square rounded-t-2xl bg-white flex items-center justify-center p-3">
+      {/* Product Image - Direct link to Amazon */}
+      <a 
+        href={product.amazonUrl || '#'} 
+        target="_blank" 
+        rel="noopener noreferrer nofollow"
+        className="block relative aspect-square rounded-t-2xl bg-white flex items-center justify-center p-3 cursor-pointer"
+      >
         <Image
           src={product.imagePaths[0]}
           alt={productName}
@@ -68,16 +73,21 @@ const ProductCard: React.FC<ProductCardProps> = ({
             <span className="text-gray-800 font-semibold text-sm tracking-wide">{getString('product.quickPreview')}</span>
           </div>
         </div>
-      </Link>
+      </a>
 
       {/* Product Info */}
       <div className="p-4 space-y-3">
-        {/* Product Title - Amazon Theme */}
-        <Link href={`/product/${product.slug}`} className="block group">
-          <h3 className="font-bold text-orange-600 text-sm leading-tight line-clamp-2 min-h-[2rem] hover:text-orange-700 transition-colors duration-200 group-hover:underline">
+        {/* Product Title - Direct link to Amazon */}
+        <a 
+          href={product.amazonUrl || '#'} 
+          target="_blank" 
+          rel="noopener noreferrer nofollow"
+          className="block group"
+        >
+          <h3 className="font-bold text-orange-600 text-sm leading-tight line-clamp-2 min-h-[2rem] hover:text-orange-700 transition-colors duration-200 group-hover:underline cursor-pointer">
             {productName}
           </h3>
-        </Link>
+        </a>
 
         {/* Rating */}
         <div className="flex items-center justify-between">

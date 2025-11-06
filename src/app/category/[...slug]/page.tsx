@@ -119,16 +119,17 @@ const CategoryPage: React.FC = () => {
         setCategory(currentCategory);
 
         // Load products based on category level
-        const categoryIdsToLoad = [currentCategory.categoryId!];
+        const categoryIdsToLoad: number[] = [];
         
-        // If current category is a main category (level 0), load products from all its subcategories
-        // If current category is a subcategory (level 1), load only its own products
+        // Main categories (level 0) are organizational only - NO products should be shown
+        // Only subcategories (level 1) have products
         if (currentCategory.level === 0) {
-          // Find all subcategories of the current category
-          const subcategories = allCategories.filter(cat => cat.parentCategoryId === currentCategory.categoryId);
-          subcategories.forEach(subcat => categoryIdsToLoad.push(subcat.categoryId!));
+          // Main category - do not load any products, just show subcategories
+          console.log(`[INFO] Main category (level 0) - skipping product loading for ${currentCategory.name}`);
+        } else {
+          // Subcategory (level 1) - load products from this category only
+          categoryIdsToLoad.push(currentCategory.categoryId!);
         }
-        // For subcategories (level 1), we only load products from the current category itself
         
         let allProducts: Product[] = [];
         

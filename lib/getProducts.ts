@@ -44,25 +44,38 @@ export const getProducts = (includeUnpublished = false): Product[] => {
       return [];
     }
 
-    const filenames = fs.readdirSync(productsDirectory);
-
-    const products = filenames.map((filename) => {
-      if (filename.endsWith('.json')) {
-        const filePath = path.join(productsDirectory, filename);
-        const fileContents = fs.readFileSync(filePath, 'utf8');
-        const productData = JSON.parse(fileContents);
-
-        // Add publish status from the data file
-        const transformedProduct = transformProductData(productData, productData.slug || filename.replace('.json', ''));
-        if (transformedProduct) {
-          transformedProduct.publish = productData.publish;
-          transformedProduct.publishAt = productData.publishAt;
-        }
+    // Recursively read all JSON files from products directory and subdirectories
+    const products: Product[] = [];
+    
+    function readProductsRecursively(dir: string): void {
+      const entries = fs.readdirSync(dir, { withFileTypes: true });
+      
+      for (const entry of entries) {
+        const fullPath = path.join(dir, entry.name);
         
-        return transformedProduct;
+        if (entry.isDirectory()) {
+          // Recursively read subdirectories
+          readProductsRecursively(fullPath);
+        } else if (entry.isFile() && entry.name.endsWith('.json')) {
+          try {
+            const fileContents = fs.readFileSync(fullPath, 'utf8');
+            const productData = JSON.parse(fileContents);
+
+            // Add publish status from the data file
+            const transformedProduct = transformProductData(productData, productData.slug || entry.name.replace('.json', ''));
+            if (transformedProduct) {
+              transformedProduct.publish = productData.publish;
+              transformedProduct.publishAt = productData.publishAt;
+              products.push(transformedProduct);
+            }
+          } catch (error) {
+            console.error(`Error reading product file ${fullPath}:`, error);
+          }
+        }
       }
-      return null;
-    }).filter((product): product is Product => product !== null);
+    }
+    
+    readProductsRecursively(productsDirectory);
 
     // Cache the result for 10 minutes
     memoryCache.set(CACHE_KEYS.PRODUCTS_LIST, products, 10 * 60 * 1000);
@@ -127,42 +140,55 @@ export const getProductBySlug = (slug: string, includeUnpublished = false): Prod
       }
     }
 
-    // Fallback: Full directory scan (slower, but works if no index)
+    // Fallback: Full directory scan (slower, but works if no index) - recursively search subdirectories
     if (!fs.existsSync(productsDirectory)) {
       console.log(`Products directory not found at ${productsDirectory}`);
       return null;
     }
 
-    const filenames = fs.readdirSync(productsDirectory);
+    function searchProductRecursively(dir: string): Product | null {
+      const entries = fs.readdirSync(dir, { withFileTypes: true });
+      
+      for (const entry of entries) {
+        const fullPath = path.join(dir, entry.name);
+        
+        if (entry.isDirectory()) {
+          // Recursively search subdirectories
+          const found = searchProductRecursively(fullPath);
+          if (found) return found;
+        } else if (entry.isFile() && entry.name.endsWith('.json')) {
+          try {
+            const fileContents = fs.readFileSync(fullPath, 'utf8');
+            const productData = JSON.parse(fileContents);
 
-    for (const filename of filenames) {
-      if (filename.endsWith('.json')) {
-        const filePath = path.join(productsDirectory, filename);
-        const fileContents = fs.readFileSync(filePath, 'utf8');
-        const productData = JSON.parse(fileContents);
-
-        // Check if this is the product we're looking for
-        const productSlug = productData.slug || filename.replace('.json', '');
-        if (productSlug === slug) {
-          // Transform and cache
-          const product = transformProductData(productData, productSlug);
-          if (product) {
-            product.publish = productData.publish;
-            product.publishAt = productData.publishAt;
-            
-            // Check publish status
-            if (!includeUnpublished && !isPublished(product)) {
-              return null;
+            // Check if this is the product we're looking for
+            const productSlug = productData.slug || entry.name.replace('.json', '');
+            if (productSlug === slug) {
+              // Transform and cache
+              const product = transformProductData(productData, productSlug);
+              if (product) {
+                product.publish = productData.publish;
+                product.publishAt = productData.publishAt;
+                
+                // Check publish status
+                if (!includeUnpublished && !isPublished(product)) {
+                  return null;
+                }
+                
+                memoryCache.set(cacheKey, product, 10 * 60 * 1000);
+                return product;
+              }
             }
-            
-            memoryCache.set(cacheKey, product, 10 * 60 * 1000);
-            return product;
+          } catch (error) {
+            console.error(`Error reading product file ${fullPath}:`, error);
           }
         }
       }
+      
+      return null;
     }
-
-    return null;
+    
+    return searchProductRecursively(productsDirectory);
   } catch (error) {
     console.error('Error loading product by slug:', error);
     return null;

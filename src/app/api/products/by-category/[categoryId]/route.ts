@@ -77,13 +77,32 @@ export async function GET(
     
     const products = [];
     
+    // Helper function to recursively search for a product file
+    function findProductFile(productId: string, dir: string): string | null {
+      const entries = fs.readdirSync(dir, { withFileTypes: true });
+      const fileName = `${productId.toLowerCase()}.json`;
+      
+      for (const entry of entries) {
+        const fullPath = path.join(dir, entry.name);
+        
+        if (entry.isDirectory()) {
+          // Recursively search subdirectories
+          const found = findProductFile(productId, fullPath);
+          if (found) return found;
+        } else if (entry.isFile() && entry.name === fileName) {
+          return fullPath;
+        }
+      }
+      
+      return null;
+    }
+    
     for (const productId of productIds) {
       try {
-        // Convert productId to filename format (lowercase)
-        const fileName = `${productId.toLowerCase()}.json`;
-        const filePath = path.join(productsDir, fileName);
+        // Search for product file recursively in subdirectories
+        const filePath = findProductFile(productId, productsDir);
         
-        if (fs.existsSync(filePath)) {
+        if (filePath && fs.existsSync(filePath)) {
           const productData = JSON.parse(fs.readFileSync(filePath, 'utf-8'));
           
           // Check if product is published

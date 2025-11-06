@@ -258,12 +258,12 @@ class AICategoryEnhancer:
                     
                     product_ids = category_products.get(str(category_id), [])
                     if product_ids:
-                        # Get sample product data for context
+                        # Get sample product data for context (search recursively)
                         products_dir = os.path.join("data", "products")
                         sample_product = None
                         for product_id in product_ids[:1]:  # Check first product
-                            product_file = os.path.join(products_dir, f"{product_id.lower()}.json")
-                            if os.path.exists(product_file):
+                            product_file = self.find_product_file(product_id, products_dir)
+                            if product_file and os.path.exists(product_file):
                                 try:
                                     with open(product_file, 'r', encoding='utf-8') as f:
                                         sample_product = json.load(f)
@@ -350,12 +350,12 @@ Respond ONLY with the keywords:"""
                     
                     product_ids = category_products.get(str(category_id), [])
                     if product_ids:
-                        # Get sample product data for context
+                        # Get sample product data for context (search recursively)
                         products_dir = os.path.join("data", "products")
                         sample_product = None
                         for product_id in product_ids[:2]:  # Check first 2 products
-                            product_file = os.path.join(products_dir, f"{product_id.lower()}.json")
-                            if os.path.exists(product_file):
+                            product_file = self.find_product_file(product_id, products_dir)
+                            if product_file and os.path.exists(product_file):
                                 try:
                                     with open(product_file, 'r', encoding='utf-8') as f:
                                         sample_product = json.load(f)
@@ -423,8 +423,24 @@ RESPOND WITH ONLY THE JSON OBJECT - NO OTHER TEXT:"""
         # If all retries failed, raise an exception
         raise Exception(f"Failed to generate valid FAQ JSON for {category_name} after 3 attempts")
     
+    def find_product_file(self, product_id, products_dir):
+        """Recursively search for product file in subfolders"""
+        product_filename = f"{product_id.lower()}.json"
+        
+        # First try direct path (for backward compatibility)
+        direct_path = os.path.join(products_dir, product_filename)
+        if os.path.exists(direct_path):
+            return direct_path
+        
+        # Recursively search in subdirectories
+        for root, dirs, files in os.walk(products_dir):
+            if product_filename in files:
+                return os.path.join(root, product_filename)
+        
+        return None
+    
     def load_category_products(self, category_id):
-        """Load products for a specific category"""
+        """Load products for a specific category (searches recursively in subfolders)"""
         try:
             # Load category-products mapping
             category_products_path = os.path.join("data", "indices", "category-products.json")
@@ -443,22 +459,28 @@ RESPOND WITH ONLY THE JSON OBJECT - NO OTHER TEXT:"""
             products_dir = os.path.join("data", "products")
             
             for product_id in product_ids[:10]:  # Limit to first 10 for performance
-                product_file = os.path.join(products_dir, f"{product_id.lower()}.json")
-                if os.path.exists(product_file):
+                product_file = self.find_product_file(product_id, products_dir)
+                if product_file and os.path.exists(product_file):
                     try:
                         with open(product_file, 'r', encoding='utf-8') as f:
                             product_data = json.load(f)
                         
-                        # Extract relevant product information
+                        # Extract comprehensive product information
                         product_info = {
                             'name': product_data.get('name', ''),
                             'price': product_data.get('price', '0'),
-                            'rating': product_data.get('rating', ''),
+                            'rating': product_data.get('amazonRating', product_data.get('rating', 0)),
                             'features': product_data.get('features', []),
                             'description': product_data.get('description', ''),
                             'shortDescription': product_data.get('shortDescription', ''),
                             'slug': product_data.get('slug', ''),
-                            'productId': product_data.get('productId', '')
+                            'productId': product_data.get('productId', ''),
+                            'brand': product_data.get('brand', ''),
+                            'images': product_data.get('images', []),
+                            'specifications': product_data.get('specifications', {}),
+                            'amazonUrl': product_data.get('amazonUrl', ''),
+                            'amazonRating': product_data.get('amazonRating', 0),
+                            'amazonReviewCount': product_data.get('amazonReviewCount', 0)
                         }
                         products.append(product_info)
                     except Exception:
@@ -653,17 +675,24 @@ IMPORTANT: Respond ONLY with valid JSON, no additional text."""
                 safe_print(f"[ERROR] AI generation failed for {category_name}: {e}")
                 raise Exception(f"Failed to generate AI content for {category_name}: {e}")
             
-            # Generate Top 5 list and comparison table separately
+            # Check if this is a main category (level 0) - skip product-related content
+            category_level = category.get('level', 0)
+            is_main_category = category_level == 0
+            
+            # Generate Top 5 list and comparison table separately (only for subcategories)
             top5_content = ""
             comparison_table = None
             buying_guide = None
             
-            try:
-                top5_content = self.generate_top5_products(category_name, category_id)
-                comparison_table = self.generate_comparison_table(category_name, category_id)
-                buying_guide = self.generate_buying_guide(category_name, category_id)
-            except Exception as e:
-                safe_print(f"[WARNING] Could not generate Top 5/Comparison/Buying Guide for {category_name}: {e}")
+            if not is_main_category:
+                try:
+                    top5_content = self.generate_top5_products(category_name, category_id)
+                    comparison_table = self.generate_comparison_table(category_name, category_id)
+                    buying_guide = self.generate_buying_guide(category_name, category_id)
+                except Exception as e:
+                    safe_print(f"[WARNING] Could not generate Top 5/Comparison/Buying Guide for {category_name}: {e}")
+            else:
+                safe_print(f"[SKIP] Main category (level 0) - skipping comparison table and buying guide for {category_name}")
             
             # Create enhanced category data with separate fields
             enhanced_category = {
@@ -685,11 +714,12 @@ IMPORTANT: Respond ONLY with valid JSON, no additional text."""
                 "enhancedAt": datetime.now().isoformat()
             }
             
-            # Add separate fields for comparison table and buying guide
-            if comparison_table:
-                enhanced_category["comparisonTable"] = comparison_table
-            if buying_guide:
-                enhanced_category["buyingGuide"] = buying_guide
+            # Add separate fields for comparison table and buying guide (only for subcategories)
+            if not is_main_category:
+                if comparison_table:
+                    enhanced_category["comparisonTable"] = comparison_table
+                if buying_guide:
+                    enhanced_category["buyingGuide"] = buying_guide
             
             # Save individual category file
             category_filename = f"{category_id}.json"
@@ -844,25 +874,28 @@ IMPORTANT: Respond ONLY with valid JSON, no additional text."""
             safe_print("[ERROR] No categories found")
             return
         
+        # Filter: Only enhance subcategories (level 1), skip main categories (level 0)
+        subcategories_only = [c for c in categories if c.get('level') == 1]
         main_categories = len([c for c in categories if c.get('level') == 0])
-        subcategories = len([c for c in categories if c.get('level') == 1])
-        safe_print(f"[INFO] Found {len(categories)} categories to enhance")
-        safe_print(f"[INFO] Main categories: {main_categories}")
-        safe_print(f"[INFO] Subcategories: {subcategories}")
-        safe_print(f"[WARNING] This will create {len(categories)} individual JSON files")
-        safe_print(f"[WARNING] Estimated time: {len(categories) * 0.2 / 60:.1f} minutes")
+        subcategories = len(subcategories_only)
+        
+        safe_print(f"[INFO] Found {len(categories)} total categories")
+        safe_print(f"[INFO] Main categories: {main_categories} (skipping - no category pages)")
+        safe_print(f"[INFO] Subcategories: {subcategories} (will enhance)")
+        safe_print(f"[WARNING] This will create {len(subcategories_only)} individual JSON files")
+        safe_print(f"[WARNING] Estimated time: {len(subcategories_only) * 0.2 / 60:.1f} minutes")
         
         # Start enhancement automatically
         
         enhanced_count = 0
         failed_count = 0
         
-        # Process categories concurrently for maximum speed
+        # Process only subcategories concurrently for maximum speed
         with concurrent.futures.ThreadPoolExecutor(max_workers=self.max_concurrent) as executor:
-            # Submit all enhancement tasks
+            # Submit all enhancement tasks (only subcategories)
             future_to_category = {
                 executor.submit(self.enhance_single_category_fast, category, i): (category, i) 
-                for i, category in enumerate(categories, 1)
+                for i, category in enumerate(subcategories_only, 1)
             }
             
             # Process completed tasks as they finish
@@ -874,14 +907,14 @@ IMPORTANT: Respond ONLY with valid JSON, no additional text."""
                     success = future.result()
                     if success:
                         enhanced_count += 1
-                        safe_print(f"[PROGRESS] {i}/{len(categories)} - ✅ {category_name}")
+                        safe_print(f"[PROGRESS] {i}/{len(subcategories_only)} - ✅ {category_name}")
                     else:
                         failed_count += 1
-                        safe_print(f"[PROGRESS] {i}/{len(categories)} - ❌ {category_name}")
+                        safe_print(f"[PROGRESS] {i}/{len(subcategories_only)} - ❌ {category_name}")
                         
                 except Exception as e:
                     failed_count += 1
-                    safe_print(f"[PROGRESS] {i}/{len(categories)} - ❌ {category_name} - {e}")
+                    safe_print(f"[PROGRESS] {i}/{len(subcategories_only)} - ❌ {category_name} - {e}")
         
         safe_print(f"\n[SUMMARY] Individual Category Files Enhancement Complete")
         safe_print("=" * 50)
@@ -901,25 +934,28 @@ IMPORTANT: Respond ONLY with valid JSON, no additional text."""
             safe_print("[ERROR] No categories found")
             return
         
+        # Filter: Only enhance subcategories (level 1), skip main categories (level 0)
+        subcategories_only = [c for c in categories if c.get('level') == 1]
         main_categories = len([c for c in categories if c.get('level') == 0])
-        subcategories = len([c for c in categories if c.get('level') == 1])
-        safe_print(f"[INFO] Found {len(categories)} categories to enhance")
-        safe_print(f"[INFO] Main categories: {main_categories}")
-        safe_print(f"[INFO] Subcategories: {subcategories}")
+        subcategories = len(subcategories_only)
+        
+        safe_print(f"[INFO] Found {len(categories)} total categories")
+        safe_print(f"[INFO] Main categories: {main_categories} (skipping - no category pages)")
+        safe_print(f"[INFO] Subcategories: {subcategories} (will enhance)")
         safe_print(f"[INFO] MEGA-FAST mode: Batch size: {self.batch_size}")
-        safe_print(f"[INFO] Estimated time: {len(categories) * 0.2 / 60:.1f} minutes")
+        safe_print(f"[INFO] Estimated time: {len(subcategories_only) * 0.2 / 60:.1f} minutes")
         
         # Start MEGA-FAST enhancement automatically
         
         enhanced_count = 0
         failed_count = 0
         
-        # Process categories concurrently for maximum speed
+        # Process only subcategories concurrently for maximum speed
         with concurrent.futures.ThreadPoolExecutor(max_workers=self.max_concurrent) as executor:
-            # Submit all enhancement tasks
+            # Submit all enhancement tasks (only subcategories)
             future_to_category = {
                 executor.submit(self.enhance_category_comprehensive, category): category 
-                for category in categories
+                for category in subcategories_only
             }
             
             # Process completed tasks as they finish
@@ -1069,6 +1105,10 @@ JSON only:
         """Comprehensive category enhancement matching the example structure"""
         category_id = category.get('categoryId')
         category_name = category.get('categoryNameCanonical', 'Unknown')
+        category_level = category.get('level', 0)
+        
+        # Main categories (level 0) are organizational only - no comparison tables or buying guides
+        is_main_category = category_level == 0
         
         # Generate comprehensive content matching the example structure
         enhanced_category = {
@@ -1084,11 +1124,16 @@ JSON only:
                 'enhancedAt': datetime.now().isoformat()
             },
             'faq': self.generate_category_faq(category_name, category_id),
-            'comparisonTable': self.generate_comparison_table(category_name, category_id),
-            'buyingGuide': self.generate_buying_guide(category_name, category_id),
             'productCount': category.get('productCount', 0),
             'enhancedAt': datetime.now().isoformat()
         }
+        
+        # Only generate comparison table and buying guide for subcategories (level 1)
+        if not is_main_category:
+            enhanced_category['comparisonTable'] = self.generate_comparison_table(category_name, category_id)
+            enhanced_category['buyingGuide'] = self.generate_buying_guide(category_name, category_id)
+        else:
+            safe_print(f"[SKIP] Main category (level 0) - skipping comparison table and buying guide for {category_name}")
         
         return enhanced_category
 
@@ -1159,12 +1204,12 @@ JSON only:
                     
                     product_ids = category_products.get(str(category_id), [])
                     if product_ids:
-                        # Get sample product data for context
+                        # Get sample product data for context (search recursively)
                         products_dir = os.path.join("data", "products")
                         sample_product = None
                         for product_id in product_ids[:1]:  # Check first product
-                            product_file = os.path.join(products_dir, f"{product_id.lower()}.json")
-                            if os.path.exists(product_file):
+                            product_file = self.find_product_file(product_id, products_dir)
+                            if product_file and os.path.exists(product_file):
                                 try:
                                     with open(product_file, 'r', encoding='utf-8') as f:
                                         sample_product = json.load(f)
@@ -1419,11 +1464,14 @@ Respond ONLY with HTML without ```html:"""
         safe_print(f"📁 Category files directory: {self.categories_dir}")
 
     def generate_comparison_table(self, category_name, category_id=None):
-        """Generate comparison table with top 5 products for a category"""
+        """Generate comparison table with top 5 products for a category (subcategories only)"""
         safe_print(f"[DEBUG] generate_comparison_table called with category_id: {category_id}")
         if not category_id:
             safe_print(f"[DEBUG] No category_id provided, returning None")
             return None
+        
+        # Skip comparison tables for main categories (level 0) - they are organizational only
+        # Note: We can't check level here without loading the category, but the caller should skip this for level 0
             
         try:
             # Load category-products mapping
@@ -1441,13 +1489,13 @@ Respond ONLY with HTML without ```html:"""
                 safe_print(f"[DEBUG] No products found for category_id {category_id}")
                 return None
             
-            # Get product data for top 5 products
+            # Get product data for top 5 products (search recursively in subfolders)
             products_dir = os.path.join("data", "products")
             products_data = []
             
             for product_id in product_ids[:5]:  # Top 5 products
-                product_file = os.path.join(products_dir, f"{product_id.lower()}.json")
-                if os.path.exists(product_file):
+                product_file = self.find_product_file(product_id, products_dir)
+                if product_file and os.path.exists(product_file):
                     try:
                         with open(product_file, 'r', encoding='utf-8') as f:
                             product_data = json.load(f)
@@ -1458,34 +1506,42 @@ Respond ONLY with HTML without ```html:"""
             if not products_data:
                 return None
             
-            # Generate comparison table using AI
+            # Extract real specifications from product data
+            extracted_specs = self._extract_product_specifications(products_data, category_name)
+            
+            # Generate comparison table using AI with real product data
             prompt = f"""Create a comparison table for the {len(products_data)} available {category_name} products.
 
 PRODUCTS DATA (ONLY USE THESE {len(products_data)} PRODUCTS - DO NOT INVENT ANY ADDITIONAL PRODUCTS):
 {json.dumps([{
     'name': p.get('name', ''),
     'price': p.get('price', 'Price not available') if p.get('price') and 'not available' not in str(p.get('price', '')).lower() else 'Price not available',
-    'rating': p.get('amazonRating', 0),
+    'rating': p.get('amazonRating', p.get('rating', 0)),
     'description': p.get('description', ''),
+    'shortDescription': p.get('shortDescription', ''),
     'slug': p.get('slug', ''),
     'images': p.get('images', []),
     'brand': p.get('brand', ''),
-    'originalName': p.get('originalName', ''),
+    'originalName': p.get('originalName', p.get('name', '')),
     'specifications': p.get('specifications', {}),
-    'amazonUrl': p.get('amazonUrl', '')
-} for p in products_data], ensure_ascii=False, indent=2)}
+    'features': p.get('features', []),
+    'amazonUrl': p.get('amazonUrl', ''),
+    'amazonReviewCount': p.get('amazonReviewCount', 0),
+    'extractedSpecs': extracted_specs[i] if i < len(extracted_specs) else {}
+} for i, p in enumerate(products_data)], ensure_ascii=False, indent=2)}
 
 REQUIREMENTS:
 - Write in {self.language_map.get(self.output_language, self.output_language.title())}
 - Create a comparison table with ONLY columns that have meaningful data for ALL products
 - Include ALL {len(products_data)} products provided above - DO NOT INVENT OR ADD ANY OTHER PRODUCTS
 - Each product must be UNIQUE - do not repeat the same product multiple times
-- Rank the provided products by value/quality (rank 1 to {len(products_data)})
+- Rank the provided products by value/quality (rank 1 = BEST CHOICE, rank 2 = second best, etc.)
+- The product ranked #1 should be marked as "bestChoice": true in the JSON
 - Extract ALL specifications from product descriptions, names, and specifications field - NEVER use "N/A" or "Nicht angegeben"
 - If a specification is not explicitly mentioned, infer it from the product name, description, and context
 - Use realistic specifications based on product names, descriptions, and category context
 - Use the actual product images from the images array (first image)
-- Include both productUrl (/product/[slug]) AND amazonUrl from product data
+- CRITICAL: Include ONLY amazonUrl from product data (NO productUrl - we don't have product pages anymore)
 - CRITICAL: Return ONLY valid JSON format - no markdown, no explanations
 - CRITICAL: Include ALL {len(products_data)} products provided - do not skip any products
 - CRITICAL: Each product must be different - no duplicates allowed
@@ -1501,6 +1557,11 @@ REQUIREMENTS:
 EXAMPLE STRUCTURE:
 {{
   "title": "Vergleich der {len(products_data)} besten {category_name}",
+  "bestChoice": {{
+    "rank": 1,
+    "name": "Actual Product Name from data (rank 1)",
+    "reason": "Best overall value, excellent quality, and great customer reviews"
+  }},
   "columns": ["Rang", "Preis", "Bewertung", "Material", "Anwendungsbereich", "Besondere Eigenschaft"],
   "products": [
     {{
@@ -1513,9 +1574,9 @@ EXAMPLE STRUCTURE:
       "material": "Rosenquarz (inferred from product name/description)",
       "anwendungsbereich": "Gesichtspflege (inferred from category context)",
       "besondere_eigenschaft": "Hohe Qualität (inferred from brand/description)",
-      "productUrl": "/product/actual-product-slug",
       "amazonUrl": "https://amazon.nl/dp/XXXXXXXXXX/?tag=clickclickh0a-21",
-      "image": "https://actual-product-image-url.jpg"
+      "image": "https://actual-product-image-url.jpg",
+      "bestChoice": true
     }},
     {{
       "rank": 2,
@@ -1527,9 +1588,9 @@ EXAMPLE STRUCTURE:
       "material": "Jade (inferred from product name/description)",
       "anwendungsbereich": "Körperpflege (inferred from category context)",
       "besondere_eigenschaft": "Langlebig (inferred from brand/description)",
-      "productUrl": "/product/second-product-slug",
       "amazonUrl": "https://amazon.nl/dp/YYYYYYYYYY/?tag=clickclickh0a-21",
-      "image": "https://second-product-image-url.jpg"
+      "image": "https://second-product-image-url.jpg",
+      "bestChoice": false
     }}
   ]
 }}
@@ -1539,12 +1600,14 @@ IMPORTANT RULES:
 - ALWAYS include rank as a number (1, 2, 3, etc.) - never "N/A"
 - Price should include € symbol (e.g., "6.0€" not "6.0")
 - Rating should be in X.X/5 format
-- Include productUrl and amazonUrl and image in each product object but NOT in columns
+- Include ONLY amazonUrl (NO productUrl - we don't have product pages) and image in each product object but NOT in columns
 - ALWAYS infer realistic specifications from product names, descriptions, and category context
 - NEVER use "N/A", "Nicht angegeben", "Non spécifié", or empty values
 - ONLY include columns where ALL products have meaningful, non-empty values
 - If any product would have "N/A" for a column, DO NOT include that column at all
 - Include "rangWithImage" field showing rank number with image URL for frontend display
+- Include "bestChoice" field: true for rank 1 product, false for others
+- Include "bestChoice" object at root level with rank 1 product info and a reason why it's the best choice
 
 CRITICAL: Extract specifications from descriptions, names, and specifications field. If not explicit, infer realistic values from context. NEVER use "N/A", "Nicht angegeben", "Non spécifié", "Non disponible", or empty values. ALWAYS invent a realistic value based on product name, category, and context - even if you have to make it up. It's better to have a reasonable guess than "N/A".
 
@@ -1578,7 +1641,7 @@ RESPOND WITH ONLY THE JSON OBJECT - NO OTHER TEXT:"""
         return None
     
     def _build_product_lookup(self):
-        """Build product lookup index by slug -> amazonUrl (cached)"""
+        """Build product lookup index by slug -> amazonUrl (cached, searches recursively)"""
         # Return cached lookup if available
         if self._product_lookup_cache is not None:
             return self._product_lookup_cache
@@ -1591,19 +1654,21 @@ RESPOND WITH ONLY THE JSON OBJECT - NO OTHER TEXT:"""
             return product_lookup
         
         try:
-            safe_print("[INFO] Building product lookup index for Amazon URLs...")
-            product_files = [f for f in os.listdir(products_dir) if f.endswith('.json')]
-            for product_file in product_files:
-                file_path = os.path.join(products_dir, product_file)
-                try:
-                    with open(file_path, 'r', encoding='utf-8') as f:
-                        product_data = json.load(f)
-                        slug = product_data.get('slug', '')
-                        amazon_url = product_data.get('amazonUrl', '')
-                        if slug and amazon_url:
-                            product_lookup[slug] = amazon_url
-                except Exception:
-                    continue
+            safe_print("[INFO] Building product lookup index for Amazon URLs (recursive search)...")
+            # Recursively search for all JSON files in subdirectories
+            for root, dirs, files in os.walk(products_dir):
+                for product_file in files:
+                    if product_file.endswith('.json'):
+                        file_path = os.path.join(root, product_file)
+                        try:
+                            with open(file_path, 'r', encoding='utf-8') as f:
+                                product_data = json.load(f)
+                                slug = product_data.get('slug', '')
+                                amazon_url = product_data.get('amazonUrl', '')
+                                if slug and amazon_url:
+                                    product_lookup[slug] = amazon_url
+                        except Exception:
+                            continue
             
             safe_print(f"[INFO] Built lookup for {len(product_lookup)} products")
             self._product_lookup_cache = product_lookup
@@ -1683,66 +1748,131 @@ RESPOND WITH ONLY THE JSON OBJECT - NO OTHER TEXT:"""
         
         return comparison_table
     
-    def _infer_specification_value(self, spec_key, product_name, category_name, product_price):
-        """Infer a realistic specification value based on product context"""
-        key_lower = spec_key.lower()
+    def _extract_product_specifications(self, products_data, category_name):
+        """Extract real specifications from product data (generic - works for any product type)"""
+        extracted = []
         
-        # Price-related inferences
+        for product in products_data:
+            specs = {}
+            name = product.get('name', '')
+            description = product.get('description', '') + ' ' + product.get('shortDescription', '')
+            features = product.get('features', [])
+            specifications = product.get('specifications', {})
+            brand = product.get('brand', '')
+            
+            # Extract brand (generic - works for any product)
+            if brand:
+                # Clean brand string (remove common prefixes)
+                brand_clean = re.sub(r'^(marque|brand|marke)\s*:?\s*', '', brand, flags=re.IGNORECASE).strip()
+                if brand_clean:
+                    specs['brand'] = brand_clean
+            
+            # Extract dimensions/size (generic pattern matching - works for any product)
+            desc_lower = description.lower()
+            dimension_patterns = [
+                r'(\d+)\s*x\s*(\d+)\s*x\s*(\d+)\s*(?:cm|mm|m|inch|in)',
+                r'(\d+)\s*x\s*(\d+)\s*(?:cm|mm|m|inch|in)',
+                r'(\d+)\s*(?:cm|mm|m|inch|in)\s*x\s*(\d+)\s*(?:cm|mm|m|inch|in)',
+                r'(\d+)\s*l\s*x\s*(\d+)\s*l\s*x\s*(\d+)\s*h',
+                r'(\d+)\s*l\s*x\s*(\d+)\s*l',
+                r'(\d+)\s*w\s*x\s*(\d+)\s*d\s*x\s*(\d+)\s*h'
+            ]
+            for pattern in dimension_patterns:
+                match = re.search(pattern, desc_lower)
+                if match:
+                    specs['dimensions'] = match.group(0)
+                    break
+            
+            # Extract capacity/volume/weight (generic patterns - works for any product)
+            capacity_patterns = [
+                r'(\d+[,.]?\d*)\s*(?:l|litres?|litre|L|ml|mL)',
+                r'(\d+[,.]?\d*)\s*(?:kg|g|KG|G|lb|pounds?)',
+                r'(\d+)\s*(?:places?|personnes?|person|people)',
+                r'(\d+)\s*(?:w|watts?|W)',
+                r'(\d+)\s*(?:v|volts?|V)',
+                r'(\d+)\s*(?:ah|mah|Ah|mAh)'
+            ]
+            for pattern in capacity_patterns:
+                match = re.search(pattern, desc_lower)
+                if match:
+                    specs['capacity'] = match.group(0)
+                    break
+            
+            # Extract features from features array (generic - any product can have features)
+            if features and isinstance(features, list):
+                specs['features_list'] = features[:5]  # Limit to 5 features
+            
+            # Extract from specifications field (generic - any product can have specifications)
+            if specifications and isinstance(specifications, dict):
+                for key, value in specifications.items():
+                    if value and str(value).strip().lower() not in ['n/a', 'na', 'non spécifié', 'non disponible', '']:
+                        specs[key] = value
+            
+            # Store raw text data for AI to extract relevant specs (generic approach)
+            # The AI will determine what's relevant based on the product type
+            specs['_raw_name'] = name
+            specs['_raw_description'] = description[:500]  # Limit description length
+            
+            extracted.append(specs)
+        
+        return extracted
+    
+    def _infer_specification_value(self, spec_key, product_name, category_name, product_price):
+        """Infer a realistic specification value based on product context (generic - works for any product type)"""
+        key_lower = spec_key.lower()
+        product_name_lower = product_name.lower() if product_name else ''
+        category_name_lower = category_name.lower() if category_name else ''
+        
+        # Price-related inferences (generic)
         if 'prix' in key_lower or 'price' in key_lower or 'preis' in key_lower:
             if product_price:
                 return str(product_price)
             return None
         
-        # Rating-related inferences
+        # Rating-related inferences (generic)
         if 'bewertung' in key_lower or 'rating' in key_lower or 'note' in key_lower or 'évaluation' in key_lower:
             return "4.0/5"  # Default good rating
         
-        # Material inferences based on category and product name
-        if 'matériau' in key_lower or 'material' in key_lower or 'matière' in key_lower:
-            if 'canapé' in category_name.lower() or 'sofa' in category_name.lower():
-                if 'cuir' in product_name or 'leather' in product_name:
-                    return "Cuir"
-                elif 'tissu' in product_name or 'fabric' in product_name:
-                    return "Tissu"
-                else:
-                    return "Tissu de qualité"
-            return "Matériau de qualité"
-        
-        # Brand inferences
+        # Brand inferences (generic - extract from product name)
         if 'marque' in key_lower or 'brand' in key_lower or 'marke' in key_lower:
-            # Try to extract brand from product name (first word)
-            words = product_name.split()
-            if words:
-                return words[0].capitalize()
+            # Try to extract brand from product name (first capitalized word)
+            words = product_name.split() if product_name else []
+            for word in words:
+                if word and word[0].isupper() and len(word) > 2:
+                    return word
             return "Marque reconnue"
         
-        # Usage/Application inferences
+        # Dimensions/size inferences (generic)
+        if 'dimension' in key_lower or 'taille' in key_lower or 'size' in key_lower:
+            # Try to extract from product name/description if available
+            if product_name:
+                # Look for common dimension patterns in name
+                dim_match = re.search(r'(\d+)\s*x\s*(\d+)', product_name_lower)
+                if dim_match:
+                    return dim_match.group(0)
+            return "Dimensions standard"
+        
+        # Capacity/volume inferences (generic)
+        if 'capacité' in key_lower or 'capacity' in key_lower or 'volume' in key_lower:
+            if product_name:
+                # Look for capacity patterns
+                cap_match = re.search(r'(\d+[,.]?\d*)\s*(?:l|litres?|L)', product_name_lower)
+                if cap_match:
+                    return cap_match.group(0)
+            return "Capacité standard"
+        
+        # Type inferences (generic - use category name as base)
+        if 'type' in key_lower:
+            return category_name if category_name else "Standard"
+        
+        # Usage/Application inferences (generic)
         if 'usage' in key_lower or 'utilisation' in key_lower or 'anwendung' in key_lower:
-            if 'canapé' in category_name.lower() or 'sofa' in category_name.lower():
-                if '2 places' in product_name or '2-places' in product_name:
-                    return "Canapé 2 places, salon"
-                elif '3 places' in product_name or '3-places' in product_name:
-                    return "Canapé 3 places, salon"
-                elif 'angle' in product_name or 'corner' in product_name:
-                    return "Canapé d'angle, salon"
-                else:
-                    return "Salon, séjour"
             return "Usage polyvalent"
         
-        # Type inferences
-        if 'type' in key_lower:
-            if 'canapé' in category_name.lower():
-                if 'convertible' in product_name or 'lit' in product_name:
-                    return "Canapé convertible en lit"
-                elif 'angle' in product_name:
-                    return "Canapé d'angle"
-                else:
-                    return "Canapé"
-            return category_name
-        
-        # Dimensions inferences
-        if 'dimension' in key_lower or 'taille' in key_lower or 'size' in key_lower:
-            return "Dimensions standard"
+        # Material inferences (generic - let AI determine from product data)
+        if 'matériau' in key_lower or 'material' in key_lower or 'matière' in key_lower:
+            # Don't hardcode materials - let AI extract from product description
+            return "Matériau de qualité"
         
         # Default: return a generic but meaningful value
         return "Standard"
@@ -1791,7 +1921,9 @@ RESPOND WITH ONLY THE JSON OBJECT - NO OTHER TEXT:"""
         return comparison_table
 
     def generate_buying_guide(self, category_name, category_id=None):
-        """Generate buying guide with relevant sections for a category"""
+        """Generate buying guide with relevant sections for a category (subcategories only)"""
+        # Skip buying guides for main categories (level 0) - they are organizational only
+        # Note: We can't check level here without loading the category, but the caller should skip this for level 0
         keywords = self.get_product_keywords()
         
         # Get actual product information for better buying guide generation
@@ -1806,12 +1938,12 @@ RESPOND WITH ONLY THE JSON OBJECT - NO OTHER TEXT:"""
                     
                     product_ids = category_products.get(str(category_id), [])
                     if product_ids:
-                        # Get sample product data for context
+                        # Get sample product data for context (search recursively)
                         products_dir = os.path.join("data", "products")
                         sample_product = None
                         for product_id in product_ids[:2]:  # Check first 2 products
-                            product_file = os.path.join(products_dir, f"{product_id.lower()}.json")
-                            if os.path.exists(product_file):
+                            product_file = self.find_product_file(product_id, products_dir)
+                            if product_file and os.path.exists(product_file):
                                 try:
                                     with open(product_file, 'r', encoding='utf-8') as f:
                                         sample_product = json.load(f)

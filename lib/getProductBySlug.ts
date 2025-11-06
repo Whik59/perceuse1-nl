@@ -26,9 +26,38 @@ const isPublished = (item: { publish?: boolean; publishAt?: string }): boolean =
 
 export const getProductBySlug = async (slug: string): Promise<Product | null> => {
   try {
-    const filePath = path.join(productsDirectory, `${slug}.json`);
+    // Search recursively for product file matching the slug
+    function findProductBySlug(dir: string): string | null {
+      const entries = fs.readdirSync(dir, { withFileTypes: true });
+      
+      for (const entry of entries) {
+        const fullPath = path.join(dir, entry.name);
+        
+        if (entry.isDirectory()) {
+          // Recursively search subdirectories
+          const found = findProductBySlug(fullPath);
+          if (found) return found;
+        } else if (entry.isFile() && entry.name.endsWith('.json')) {
+          try {
+            const fileContents = fs.readFileSync(fullPath, 'utf8');
+            const productData = JSON.parse(fileContents);
+            const productSlug = productData.slug || entry.name.replace('.json', '');
+            if (productSlug === slug) {
+              return fullPath;
+            }
+          } catch (error) {
+            // Continue searching if this file can't be parsed
+            continue;
+          }
+        }
+      }
+      
+      return null;
+    }
     
-    if (!fs.existsSync(filePath)) {
+    const filePath = findProductBySlug(productsDirectory);
+    
+    if (!filePath || !fs.existsSync(filePath)) {
       return null;
     }
     
@@ -102,10 +131,36 @@ export const getAllProductSlugs = (): string[] => {
       return [];
     }
     
-    const files = fs.readdirSync(productsDirectory);
-    return files
-      .filter(file => file.endsWith('.json'))
-      .map(file => file.replace('.json', ''));
+    const slugs: string[] = [];
+    
+    function readSlugsRecursively(dir: string): void {
+      const entries = fs.readdirSync(dir, { withFileTypes: true });
+      
+      for (const entry of entries) {
+        const fullPath = path.join(dir, entry.name);
+        
+        if (entry.isDirectory()) {
+          // Recursively read subdirectories
+          readSlugsRecursively(fullPath);
+        } else if (entry.isFile() && entry.name.endsWith('.json')) {
+          // Extract slug from product data or filename
+          try {
+            const fileContents = fs.readFileSync(fullPath, 'utf8');
+            const productData = JSON.parse(fileContents);
+            const slug = productData.slug || entry.name.replace('.json', '');
+            if (slug) {
+              slugs.push(slug);
+            }
+          } catch (error) {
+            // Fallback to filename if JSON parsing fails
+            slugs.push(entry.name.replace('.json', ''));
+          }
+        }
+      }
+    }
+    
+    readSlugsRecursively(productsDirectory);
+    return slugs;
   } catch (error) {
     console.error('Error getting product slugs:', error);
     return [];

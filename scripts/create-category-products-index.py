@@ -98,38 +98,44 @@ class CategoryProductsIndexer:
             return []
     
     def load_products(self):
-        """Load all products from the products directory"""
+        """Load all products from the products directory (recursively from subdirectories)"""
         products = []
         
         if not os.path.exists(self.products_dir):
             safe_print(f"[ERROR] Products directory not found: {self.products_dir}")
             return products
         
-        product_files = [f for f in os.listdir(self.products_dir) if f.endswith('.json')]
-        safe_print(f"[OK] Found {len(product_files)} product files")
+        def load_products_recursively(directory):
+            """Recursively load all JSON product files from directory and subdirectories"""
+            for root, dirs, files in os.walk(directory):
+                for filename in files:
+                    if filename.endswith('.json'):
+                        try:
+                            filepath = os.path.join(root, filename)
+                            with open(filepath, 'r', encoding='utf-8') as f:
+                                product_data = json.load(f)
+                            
+                            # Extract product ID (ASIN)
+                            product_id = product_data.get('productId') or product_data.get('amazonASIN')
+                            if not product_id:
+                                # Try to extract from filename
+                                product_id = filename.replace('.json', '').upper()
+                            
+                            if product_id:
+                                # Store relative path from products_dir for reference
+                                relative_path = os.path.relpath(filepath, self.products_dir)
+                                products.append({
+                                    'productId': product_id,
+                                    'filename': filename,
+                                    'filepath': relative_path,
+                                    'data': product_data
+                                })
+                                
+                        except Exception as e:
+                            safe_print(f"[WARNING] Could not load product {filename}: {e}")
         
-        for filename in product_files:
-            try:
-                filepath = os.path.join(self.products_dir, filename)
-                with open(filepath, 'r', encoding='utf-8') as f:
-                    product_data = json.load(f)
-                
-                # Extract product ID (ASIN)
-                product_id = product_data.get('productId') or product_data.get('amazonASIN')
-                if not product_id:
-                    # Try to extract from filename
-                    product_id = filename.replace('.json', '').upper()
-                
-                if product_id:
-                    products.append({
-                        'productId': product_id,
-                        'filename': filename,
-                        'data': product_data
-                    })
-                    
-            except Exception as e:
-                safe_print(f"[WARNING] Could not load product {filename}: {e}")
-        
+        load_products_recursively(self.products_dir)
+        safe_print(f"[OK] Found {len(products)} product files (recursively scanned)")
         safe_print(f"[OK] Successfully loaded {len(products)} products")
         return products
     

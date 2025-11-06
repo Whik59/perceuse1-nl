@@ -32,12 +32,10 @@ def main():
     parser.add_argument('keyword', help='Main keyword (e.g., "sofa", "chair", "table")')
     parser.add_argument('country', help='Country code (e.g., "de", "fr", "es")')
     parser.add_argument('--language', default='german', help='Language for AI processing (default: german)')
-    parser.add_argument('--min-categories', type=int, default=25, help='Minimum categories to generate (default: 25)')
-    parser.add_argument('--max-categories', type=int, default=40, help='Maximum categories to generate (default: 40)')
-    parser.add_argument('--workers', type=int, default=40, help='Number of workers for AI enhancement (default: 40)')
+    parser.add_argument('--min-subcategories', type=int, default=50, help='Minimum number of total subcategories to generate (default: 50)')
+    parser.add_argument('--max-subcategories', type=int, default=200, help='Maximum number of total subcategories to generate (default: 200)')
     parser.add_argument('--skip-keywords', action='store_true', help='Skip keyword scraping step')
     parser.add_argument('--skip-products', action='store_true', help='Skip product scraping step')
-    parser.add_argument('--skip-enhancement', action='store_true', help='Skip AI enhancement step')
     parser.add_argument('--skip-categories', action='store_true', help='Skip category enhancement step')
     
     # Publishing schedule parameters
@@ -136,7 +134,7 @@ def main():
     # Step 2: Category Generation
     if not args.skip_keywords:
         total_steps += 1
-        command = f'python scripts/ai-category-generator.py "{args.keyword}" --language {args.language} --min-categories {args.min_categories} --max-categories {args.max_categories}'
+        command = f'python scripts/ai-category-generator.py "{args.keyword}" --language {args.language} --min-subcategories {args.min_subcategories} --max-subcategories {args.max_subcategories}'
         if run_command(command, "Step 2: Category Generation"):
             success_count += 1
         else:
@@ -160,66 +158,57 @@ def main():
         else:
             print("⚠️  Continuing with next step...")
     
-    # Step 5: AI Product Enhancement
-    if not args.skip_enhancement:
-        total_steps += 1
-        command = f'python scripts/ai-product-enhancer.py --language {args.language} --mode ultra-fast --workers {args.workers}'
-        if run_command(command, "Step 5: AI Product Enhancement"):
-            success_count += 1
-        else:
-            print("⚠️  Continuing with next step...")
-    
-    # Step 6: AI Category Enhancement
+    # Step 5: AI Category Enhancement
     if not args.skip_categories:
         total_steps += 1
         command = f'python scripts/ai_category_enhancer.py --language {args.language} --all'
-        if run_command(command, "Step 6: AI Category Enhancement"):
+        if run_command(command, "Step 5: AI Category Enhancement"):
             success_count += 1
         else:
             print("⚠️  Continuing with next step...")
     
-    # Step 7: Generate Hero Images with Gemini Nano Banana
+    # Step 6: Generate Hero Images with Gemini Nano Banana
     total_steps += 1
     command_parts = [f'python scripts/generate_hero.py "{args.keyword}"']
     if args.english_keyword:
         command_parts.append(f'--english-keyword "{args.english_keyword}"')
     command = ' '.join(command_parts)
-    if run_command(command, "Step 7: Generate Hero Images with Gemini Nano Banana"):
+    if run_command(command, "Step 6: Generate Hero Images with Gemini Nano Banana"):
         success_count += 1
     else:
         print("⚠️  Continuing with next step...")
     
-    # Step 8: Generate Logo with Gemini Nano Banana
+    # Step 7: Generate Logo with Gemini Nano Banana
     total_steps += 1
     command_parts = [f'python scripts/generate_logo.py "{args.keyword}" "{args.country}"']
     if args.english_keyword:
         command_parts.append(f'--english-keyword "{args.english_keyword}"')
     command = ' '.join(command_parts)
-    if run_command(command, "Step 8: Generate Logo with Gemini Nano Banana"):
+    if run_command(command, "Step 7: Generate Logo with Gemini Nano Banana"):
         success_count += 1
     else:
         print("⚠️  Continuing with next step...")
     
-    # Step 9: Generate About Us Hero Image
+    # Step 8: Generate About Us Hero Image
     total_steps += 1
     command_parts = [f'python scripts/generate_about_image.py "{args.keyword}" --language {args.language}']
     if args.english_keyword:
         command_parts.append(f'--english-keyword "{args.english_keyword}"')
     command = ' '.join(command_parts)
-    if run_command(command, "Step 9: Generate About Us Hero Image"):
+    if run_command(command, "Step 8: Generate About Us Hero Image"):
         success_count += 1
     else:
         print("⚠️  Continuing with next step...")
     
-    # Step 10: Generate Author Profile Picture
+    # Step 9: Generate Author Profile Picture
     total_steps += 1
     command = 'python scripts/generate_author_images.py'
-    if run_command(command, "Step 10: Generate Author Profile Picture"):
+    if run_command(command, "Step 9: Generate Author Profile Picture"):
         success_count += 1
     else:
         print("⚠️  Continuing with next step...")
     
-    # Step 11: Schedule Publishing
+    # Step 10: Schedule Publishing
     total_steps += 1
     command_parts = ['npx tsx scripts/schedule-publish.ts']
     
@@ -234,7 +223,7 @@ def main():
         command_parts.append(f'--intervalMinutes {args.interval_minutes}')
     
     command = ' '.join(command_parts)
-    if run_command(command, "Step 11: Schedule Publishing"):
+    if run_command(command, "Step 10: Schedule Publishing"):
         success_count += 1
     else:
         print("⚠️  Continuing with next step...")
