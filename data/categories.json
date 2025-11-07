@@ -1,0 +1,44 @@
+[
+  {
+    "slug": "airfryer-par-capacite",
+    "name": "Par Capacité",
+    "categoryNameCanonical": "Par Capacité",
+    "description": "Friteuses à air chaud classées par leur volume interne, adaptées à différentes tailles de ménages.",
+    "subcategories": [
+      {
+        "slug": "airfryer-2-3-litres",
+        "name": "Airfryer 2-3 Litres",
+        "categoryNameCanonical": "Airfryer 2-3 Litres",
+        "description": "Idéale pour les personnes seules ou les couples, offrant un encombrement minimal."
+      }
+    ]
+  },
+  {
+    "slug": "airfryer-par-materiau",
+    "name": "Par Matériau",
+    "categoryNameCanonical": "Par Matériau",
+    "description": "Découvrez les friteuses à air chaud selon le matériau dominant de leur structure ou de leur panier.",
+    "subcategories": [
+      {
+        "slug": "airfryer-acier-inoxydable",
+        "name": "Airfryer Acier Inoxydable",
+        "categoryNameCanonical": "Airfryer Acier Inoxydable",
+        "description": "Modèles avec des finitions en acier inoxydable pour la durabilité et l'esthétique moderne."
+      }
+    ]
+  },
+  {
+    "slug": "airfryer-par-type",
+    "name": "Par Type",
+    "categoryNameCanonical": "Par Type",
+    "description": "Découvrez les friteuses à air chaud classées selon leur configuration et leur conception générale.",
+    "subcategories": [
+      {
+        "slug": "airfryer-avec-vitre",
+        "name": "Airfryer avec Vitre de Contrôle",
+        "categoryNameCanonical": "Airfryer avec Vitre de Contrôle",
+        "description": "Modèles équipés d'une fenêtre transparente pour surveiller la cuisson sans ouvrir le panier."
+      }
+    ]
+  }
+]

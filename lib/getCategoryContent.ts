@@ -11,24 +11,24 @@ export interface CategoryContent {
     question: string;
     answer: string;
   }>;
-  comparisonTable?: {
+  top3Products?: {
     title: string;
-    columns: string[];
     products: Array<{
       rank: number;
       name: string;
-      power?: string;
-      autonomy?: string;
-      tank?: string;
-      connectivity?: string;
-      navigation?: string;
-      keyFeatures?: string;
       price: string;
       rating: string;
-      productUrl?: string;
-      amazonUrl?: string;
       image: string;
+      amazonUrl?: string;
+      review: string;
+      pros?: string[];
+      cons?: string[];
     }>;
+  } | null;
+  subcategoryComparison?: {
+    title: string;
+    commonFeatures?: string;
+    comparison: string;
   } | null;
   buyingGuide?: {
     title: string;

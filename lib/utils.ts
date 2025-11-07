@@ -358,3 +358,42 @@ export const generateProductReviewSnippet = (productSlug: string, productTitle: 
     stars: Math.round(roundedRating) // For display purposes
   };
 };
+
+/**
+ * Get Amazon search URL with affiliate tag for a category keyword
+ * @param keyword - The search keyword (e.g., "chaise pour enfant")
+ * @param market - The market code (e.g., "fr", "de", "es")
+ * @returns Amazon search URL with affiliate tag
+ */
+export const getAmazonSearchUrl = (keyword: string, market: string = 'fr'): string => {
+  // Load country config
+  let countryConfig: any;
+  try {
+    countryConfig = require('../config/country-config.json');
+  } catch (e) {
+    // Fallback to default
+    countryConfig = {
+      countries: {
+        fr: { domain: 'amazon.fr', affiliate_tag: 'clickclickh01-21' },
+        de: { domain: 'amazon.de', affiliate_tag: 'clickclickh0b-21' },
+        es: { domain: 'amazon.es', affiliate_tag: 'clickclickh02-21' },
+        it: { domain: 'amazon.it', affiliate_tag: 'clickclickh09-21' },
+        nl: { domain: 'amazon.nl', affiliate_tag: 'clickclickh0a-21' },
+        pl: { domain: 'amazon.pl', affiliate_tag: 'clickclickh06-21' },
+        se: { domain: 'amazon.se', affiliate_tag: 'clickclickh0e-21' },
+        com: { domain: 'amazon.com', affiliate_tag: 'natdurdenusa-20' }
+      },
+      default_country: 'fr'
+    };
+  }
+
+  const config = countryConfig.countries[market] || countryConfig.countries[countryConfig.default_country || 'fr'];
+  const domain = config.domain;
+  const affiliateTag = config.affiliate_tag;
+  
+  // Encode keyword for URL
+  const encodedKeyword = encodeURIComponent(keyword);
+  
+  // Build Amazon search URL with affiliate tag
+  return `https://www.${domain}/s?k=${encodedKeyword}&tag=${affiliateTag}`;
+};

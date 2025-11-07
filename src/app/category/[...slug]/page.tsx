@@ -5,35 +5,23 @@ import { useParams } from 'next/navigation';
 import Image from 'next/image';
 import Link from 'next/link';
 import Layout from '../../../../components/layout/Layout';
-import ProductCard from '../../../../components/ProductCard';
 import { Button } from '../../../../components/ui/Button';
 import Reviews from '../../../../components/Reviews';
 import SubcategoryCards from '../../../../components/SubcategoryCards';
-import ComparisonTable from '../../../../components/ComparisonTable';
+import Top3Products from '../../../../components/Top3Products';
+import SubcategoryComparison from '../../../../components/SubcategoryComparison';
 import BuyingGuide from '../../../../components/BuyingGuide';
 import InternalLinks from '../../../../components/InternalLinks';
 import SmartLinkedText from '../../../../components/SmartLinkedText';
 import Author from '../../../../components/Author';
-import { Product, Category, CartState } from '../../../../lib/types';
-import { getString, formatCurrency } from '../../../../lib/utils';
-import { createCartItem, addToCart } from '../../../../lib/cart';
+import { Category } from '../../../../lib/types';
+import { getString, getAmazonSearchUrl } from '../../../../lib/utils';
 import { getCategoryContent, CategoryContent } from '../../../../lib/getCategoryContent';
 import { getAuthor } from '../../../../lib/getAuthor';
 import { 
-  Grid3X3, 
-  List, 
   Star,
-  SlidersHorizontal,
-  ChevronRight,
-  Package
+  ChevronRight
 } from 'lucide-react';
-
-interface FilterState {
-  priceRange: [number, number];
-  rating: number;
-  sortBy: 'price_asc' | 'price_desc' | 'rating' | 'newest';
-  inStock: boolean;
-}
 
 const CategoryPage: React.FC = () => {
   const params = useParams();
@@ -41,22 +29,7 @@ const CategoryPage: React.FC = () => {
   const fullSlug = slugArray ? slugArray.join('/') : '';
   
   const [category, setCategory] = useState<Category | null>(null);
-  const [products, setProducts] = useState<Product[]>([]);
-  const [filteredProducts, setFilteredProducts] = useState<Product[]>([]);
   const [isLoading, setIsLoading] = useState(true);
-  const [viewMode, setViewMode] = useState<'grid' | 'list'>('grid');
-  const [showFilters, setShowFilters] = useState(false);
-  const [cart, setCart] = useState<CartState>({
-    items: [],
-    subtotal: 0
-  });
-
-  const [filters, setFilters] = useState<FilterState>({
-    priceRange: [0, 500],
-    rating: 0,
-    sortBy: 'newest',
-    inStock: false
-  });
 
   const [categories, setCategories] = useState<Category[]>([]);
   const [categoryContent, setCategoryContent] = useState<CategoryContent | null>(null);
@@ -149,10 +122,8 @@ const CategoryPage: React.FC = () => {
           index === self.findIndex(p => p.productId === product.productId)
         );
         
-        setProducts(uniqueProducts);
-        setFilteredProducts(uniqueProducts);
-        
         // Load category content if available
+        // Products are loaded but not displayed as cards - only Top 7 products are shown
         try {
           const contentResponse = await fetch(`/api/category-content/${fullSlug}`);
           if (contentResponse.ok) {
@@ -177,60 +148,9 @@ const CategoryPage: React.FC = () => {
     }
   }, [fullSlug]);
 
-  // Filter products based on current filters
-  useEffect(() => {
-    let filtered = [...products];
+  // Products are now only used for data purposes, not displayed as cards
+  // Top 7 products are displayed instead via categoryContent
 
-    // Price range filter
-    filtered = filtered.filter(product => {
-      const price = product.basePrice;
-      return price >= filters.priceRange[0] && price <= filters.priceRange[1];
-    });
-
-    // Rating filter
-    if (filters.rating > 0) {
-      filtered = filtered.filter(product => 
-        product.reviews.averageRating >= filters.rating
-      );
-    }
-
-    // In stock filter
-    if (filters.inStock) {
-      filtered = filtered.filter(product => product.variations.length > 0);
-    }
-
-    // Sort products
-    switch (filters.sortBy) {
-      case 'price_asc':
-        filtered.sort((a, b) => a.basePrice - b.basePrice);
-        break;
-      case 'price_desc':
-        filtered.sort((a, b) => b.basePrice - a.basePrice);
-        break;
-      case 'rating':
-        filtered.sort((a, b) => b.reviews.averageRating - a.reviews.averageRating);
-        break;
-      case 'newest':
-        filtered.sort((a, b) => new Date(b.createdAt).getTime() - new Date(a.createdAt).getTime());
-        break;
-    }
-
-    setFilteredProducts(filtered);
-  }, [products, filters]);
-
-  const handleAddToCart = async (product: Product) => {
-    try {
-      const cartItem = createCartItem(product);
-      const updatedCart = addToCart(cart, cartItem);
-      setCart(updatedCart);
-    } catch (error) {
-      console.error('Error adding to cart:', error);
-    }
-  };
-
-  const handleFilterChange = (newFilters: Partial<FilterState>) => {
-    setFilters(prev => ({ ...prev, ...newFilters }));
-  };
 
   if (isLoading) {
     return (
@@ -308,10 +228,10 @@ const CategoryPage: React.FC = () => {
                 </p>
               </div>
 
-              {/* CTA Button - Only show when there are products */}
-              {filteredProducts.length > 0 && (
+              {/* CTA Button - Scroll to Top 7 Products */}
+              {categoryContent?.top3Products && (
               <div className="pt-0">
-                <Link href="#products">
+                <Link href="#top-products">
                     <Button 
                       size="sm" 
                       className="bg-white hover:bg-orange-50 text-orange-600 hover:text-orange-700 px-8 py-2.5 text-sm font-bold rounded-full shadow-md hover:shadow-lg transition-all duration-300 hover:scale-102 transform border border-orange-200/50 hover:border-orange-300/50"
@@ -401,10 +321,10 @@ const CategoryPage: React.FC = () => {
                   </p>
                 </div>
 
-                {/* CTA Button - Only show when there are products */}
-                {filteredProducts.length > 0 && (
+                {/* CTA Button - Scroll to Top 7 Products */}
+                {categoryContent?.top3Products && (
                 <div className="pt-1">
-                  <Link href="#products">
+                  <Link href="#top-products">
                     <Button 
                       size="lg" 
                       className="bg-white hover:bg-orange-50 text-orange-600 hover:text-orange-700 px-10 py-3 text-base font-bold rounded-full shadow-lg hover:shadow-xl transition-all duration-300 hover:scale-102 transform border border-orange-200/50 hover:border-orange-300/50"
@@ -445,161 +365,29 @@ const CategoryPage: React.FC = () => {
         />
       )}
 
-      {/* Products Section - Only show when there are products */}
-      {filteredProducts.length > 0 && (
-      <div id="products" className="py-8 bg-white">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          {/* Filters and View Controls */}
-          <div className="flex flex-col sm:flex-row justify-between items-start sm:items-center mb-8 space-y-4 sm:space-y-0">
-            <div className="flex items-center space-x-4">
-              <button
-                onClick={() => setShowFilters(!showFilters)}
-                className="flex items-center space-x-2 text-gray-700 hover:text-gray-900 transition-colors"
-              >
-                <SlidersHorizontal className="w-5 h-5" />
-                <span className="text-sm font-medium">{getString('product.filters')}</span>
-              </button>
-              
-              <div className="flex items-center space-x-2">
-                <button
-                  onClick={() => setViewMode('grid')}
-                  className={`p-2 rounded-lg transition-colors ${
-                    viewMode === 'grid' ? 'bg-gray-900 text-white' : 'text-gray-600 hover:text-gray-900'
-                  }`}
-                >
-                  <Grid3X3 className="w-5 h-5" />
-                </button>
-                <button
-                  onClick={() => setViewMode('list')}
-                  className={`p-2 rounded-lg transition-colors ${
-                    viewMode === 'list' ? 'bg-gray-900 text-white' : 'text-gray-600 hover:text-gray-900'
-                  }`}
-                >
-                  <List className="w-5 h-5" />
-                </button>
-              </div>
-            </div>
+      {/* Products Section - Removed: We only show Top 7 curated products instead of all product cards
+          This prevents decision paralysis and focuses users on the best options with detailed reviews */}
 
-            <div className="flex items-center space-x-4">
-              <span className="text-sm text-gray-600">
-                {filteredProducts.length} {getString('product.products')}
-              </span>
-              
-              <select
-                value={filters.sortBy}
-                onChange={(e) => handleFilterChange({ sortBy: e.target.value as any })}
-                className="border border-gray-300 rounded-lg px-3 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-gray-900 focus:border-transparent"
-              >
-                <option value="newest">{getString('product.sort.newest')}</option>
-                <option value="price_asc">{getString('product.sort.priceLow')}</option>
-                <option value="price_desc">{getString('product.sort.priceHigh')}</option>
-                <option value="rating">{getString('product.sort.rating')}</option>
-              </select>
-            </div>
+      {/* Top 7 Products Review Section - Main product showcase */}
+      {categoryContent?.top3Products && (
+        <div id="top-products" className="py-8 bg-orange-50 border-t border-orange-200 scroll-mt-20">
+          <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <Top3Products
+              title={categoryContent.top3Products.title}
+              products={categoryContent.top3Products.products}
+            />
           </div>
-
-          {/* Filters Panel */}
-          {showFilters && (
-            <div className="bg-gray-50 rounded-xl p-6 mb-8">
-              <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
-                {/* Price Range */}
-                <div>
-                  <label className="block text-sm font-medium text-gray-700 mb-2">
-                    {getString('product.priceRange')}
-                  </label>
-                  <div className="flex items-center space-x-2">
-                    <input
-                      type="number"
-                      value={filters.priceRange[0]}
-                      onChange={(e) => handleFilterChange({ 
-                        priceRange: [parseInt(e.target.value), filters.priceRange[1]] 
-                      })}
-                      className="w-full border border-gray-300 rounded-lg px-3 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-gray-900 focus:border-transparent"
-                      placeholder={getString('categoryPage.priceRange.min')}
-                    />
-                    <span className="text-gray-500">-</span>
-                    <input
-                      type="number"
-                      value={filters.priceRange[1]}
-                      onChange={(e) => handleFilterChange({ 
-                        priceRange: [filters.priceRange[0], parseInt(e.target.value)] 
-                      })}
-                      className="w-full border border-gray-300 rounded-lg px-3 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-gray-900 focus:border-transparent"
-                      placeholder={getString('categoryPage.priceRange.max')}
-                    />
-                  </div>
-                </div>
-
-                {/* Rating Filter */}
-                <div>
-                  <label className="block text-sm font-medium text-gray-700 mb-2">
-                    {getString('product.minRating')}
-                  </label>
-                  <select
-                    value={filters.rating}
-                    onChange={(e) => handleFilterChange({ rating: parseInt(e.target.value) })}
-                    className="w-full border border-gray-300 rounded-lg px-3 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-gray-900 focus:border-transparent"
-                  >
-                    <option value={0}>{getString('product.allRatings')}</option>
-                    <option value={4}>{getString('product.4stars')}</option>
-                    <option value={3}>{getString('product.3stars')}</option>
-                    <option value={2}>{getString('product.2stars')}</option>
-                    <option value={1}>{getString('product.1star')}</option>
-                  </select>
-                </div>
-
-                {/* In Stock Filter */}
-                <div>
-                  <label className="block text-sm font-medium text-gray-700 mb-2">
-                    {getString('product.availability')}
-                  </label>
-                  <label className="flex items-center">
-                    <input
-                      type="checkbox"
-                      checked={filters.inStock}
-                      onChange={(e) => handleFilterChange({ inStock: e.target.checked })}
-                      className="rounded border-gray-300 text-gray-900 focus:ring-gray-900"
-                    />
-                    <span className="ml-2 text-sm text-gray-700">{getString('product.inStock')}</span>
-                  </label>
-                </div>
-              </div>
-            </div>
-          )}
-
-          {/* Products Grid */}
-            <div className={`grid gap-6 ${
-              viewMode === 'grid' 
-                ? 'grid-cols-2 lg:grid-cols-6' 
-                : 'grid-cols-1'
-            }`}>
-              {filteredProducts.map((product) => (
-                <ProductCard
-                  key={product.productId}
-                  product={product}
-                  onAddToCart={() => handleAddToCart(product)}
-                />
-              ))}
-            </div>
-            </div>
         </div>
       )}
 
-      {/* Comparison Table Section - Below Products */}
-      {categoryContent?.comparisonTable && (
-        <div className="py-8 bg-orange-50 border-t border-orange-200">
+      {/* Subcategory Comparison Section */}
+      {categoryContent?.subcategoryComparison && (
+        <div className="py-8 bg-white border-t border-gray-200">
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div className="text-center mb-6">
-              <h2 className="text-2xl font-bold text-orange-800 mb-2">
-                {getString('categoryPage.comparisonTable.title', { categoryName: category?.name || '' })}
-              </h2>
-            </div>
-            
-            <ComparisonTable
-              title={categoryContent.comparisonTable.title}
-              columns={categoryContent.comparisonTable.columns}
-              products={categoryContent.comparisonTable.products}
-              categoryName={category?.name || ''}
+            <SubcategoryComparison
+              title={categoryContent.subcategoryComparison.title}
+              commonFeatures={categoryContent.subcategoryComparison.commonFeatures}
+              comparison={categoryContent.subcategoryComparison.comparison}
             />
           </div>
         </div>
@@ -697,6 +485,89 @@ const CategoryPage: React.FC = () => {
       </div>
 
       {/* Customer Reviews - Removed to avoid duplicate content issues */}
+      
+      {/* Sticky Amazon Button - Only show for subcategories (level 1) */}
+      {category && category.level === 1 && (
+        <div className="fixed bottom-0 left-0 w-full z-50 bg-white border-t border-gray-200 shadow-2xl p-0 sm:p-2 animate-slide-up">
+          <div className="max-w-6xl mx-auto">
+            {/* Desktop: Horizontal layout */}
+            <div className="hidden sm:flex items-center justify-center">
+              <a
+                href={getAmazonSearchUrl(category.categoryNameCanonical || category.name, 'fr')}
+                target="_blank"
+                rel="noopener noreferrer nofollow"
+                className="group block w-full"
+              >
+                <div className="bg-gradient-to-r from-orange-50 to-orange-100 hover:from-orange-100 hover:to-orange-200 transition-all duration-300 p-3 rounded-lg shadow-lg border border-orange-200">
+                  <div className="flex items-center justify-between">
+                    {/* Column 1: Amazon Logo */}
+                    <div className="flex-shrink-0">
+                      <div className="w-10 h-10 bg-white rounded-lg shadow-sm flex items-center justify-center">
+                        <svg className="w-6 h-6" viewBox="2.167 .438 251.038 259.969" xmlns="http://www.w3.org/2000/svg">
+                          <g fill="none" fillRule="evenodd">
+                            <path d="m221.503 210.324c-105.235 50.083-170.545 8.18-212.352-17.271-2.587-1.604-6.984.375-3.169 4.757 13.928 16.888 59.573 57.593 119.153 57.593 59.621 0 95.09-32.532 99.527-38.207 4.407-5.627 1.294-8.731-3.16-6.872zm29.555-16.322c-2.826-3.68-17.184-4.366-26.22-3.256-9.05 1.078-22.634 6.609-21.453 9.93.606 1.244 1.843.686 8.06.127 6.234-.622 23.698-2.826 27.337 1.931 3.656 4.79-5.57 27.608-7.255 31.288-1.628 3.68.622 4.629 3.68 2.178 3.016-2.45 8.476-8.795 12.14-17.774 3.639-9.028 5.858-21.622 3.71-24.424z" fill="#FF9900" fillRule="nonzero"/>
+                            <path d="m150.744 108.13c0 13.141.332 24.1-6.31 35.77-5.361 9.489-13.853 15.324-23.341 15.324-12.952 0-20.495-9.868-20.495-24.432 0-28.75 25.76-33.968 50.146-33.968zm34.015 82.216c-2.23 1.992-5.456 2.135-7.97.806-11.196-9.298-13.189-13.615-19.356-22.487-18.502 18.882-31.596 24.527-55.601 24.527-28.37 0-50.478-17.506-50.478-52.565 0-27.373 14.85-46.018 35.96-55.126 18.313-8.066 43.884-9.489 63.43-11.718v-4.365c0-8.018.616-17.506-4.08-24.432-4.128-6.215-12.003-8.777-18.93-8.777-12.856 0-24.337 6.594-27.136 20.257-.57 3.037-2.799 6.026-5.835 6.168l-32.735-3.51c-2.751-.618-5.787-2.847-5.028-7.07 7.543-39.66 43.36-51.616 75.43-51.616 16.415 0 37.858 4.365 50.81 16.795 16.415 15.323 14.849 35.77 14.849 58.02v52.565c0 15.798 6.547 22.724 12.714 31.264 2.182 3.036 2.657 6.69-.095 8.966-6.879 5.74-19.119 16.415-25.855 22.393l-.095-.095" fill="#000000"/>
+                          </g>
+                        </svg>
+                      </div>
+                    </div>
+                    
+                    {/* Column 2: Button Text */}
+                    <div className="flex-1 px-3">
+                      <div className="font-bold text-gray-900 text-base">
+                        {getString('categoryPage.stickyButton.text')}
+                      </div>
+                    </div>
+                    
+                    {/* Column 3: Buy Button */}
+                    <div className="flex-shrink-0 ml-3">
+                      <div className="bg-orange-500 hover:bg-orange-600 text-white font-bold px-6 py-2.5 rounded-lg transition-colors duration-200 group-hover:scale-105 text-base whitespace-nowrap">
+                        {getString('amazon.buyOnAmazon')}
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </a>
+            </div>
+            
+            {/* Mobile: Vertical layout */}
+            <div className="sm:hidden w-full px-1">
+              <a
+                href={getAmazonSearchUrl(category.categoryNameCanonical || category.name, 'fr')}
+                target="_blank"
+                rel="noopener noreferrer nofollow"
+                className="group block"
+              >
+                <div className="bg-gradient-to-r from-orange-50 to-orange-100 hover:from-orange-100 hover:to-orange-200 transition-all duration-300 p-2 border border-orange-200 rounded-lg">
+                  <div className="flex items-center justify-between">
+                    <div className="flex items-center space-x-2">
+                      {/* Amazon Logo */}
+                      <div className="w-8 h-8 bg-white rounded-lg shadow-sm flex items-center justify-center">
+                        <svg className="w-5 h-5" viewBox="2.167 .438 251.038 259.969" xmlns="http://www.w3.org/2000/svg">
+                          <g fill="none" fillRule="evenodd">
+                            <path d="m221.503 210.324c-105.235 50.083-170.545 8.18-212.352-17.271-2.587-1.604-6.984.375-3.169 4.757 13.928 16.888 59.573 57.593 119.153 57.593 59.621 0 95.09-32.532 99.527-38.207 4.407-5.627 1.294-8.731-3.16-6.872zm29.555-16.322c-2.826-3.68-17.184-4.366-26.22-3.256-9.05 1.078-22.634 6.609-21.453 9.93.606 1.244 1.843.686 8.06.127 6.234-.622 23.698-2.826 27.337 1.931 3.656 4.79-5.57 27.608-7.255 31.288-1.628 3.68.622 4.629 3.68 2.178 3.016-2.45 8.476-8.795 12.14-17.774 3.639-9.028 5.858-21.622 3.71-24.424z" fill="#FF9900" fillRule="nonzero"/>
+                            <path d="m150.744 108.13c0 13.141.332 24.1-6.31 35.77-5.361 9.489-13.853 15.324-23.341 15.324-12.952 0-20.495-9.868-20.495-24.432 0-28.75 25.76-33.968 50.146-33.968zm34.015 82.216c-2.23 1.992-5.456 2.135-7.97.806-11.196-9.298-13.189-13.615-19.356-22.487-18.502 18.882-31.596 24.527-55.601 24.527-28.37 0-50.478-17.506-50.478-52.565 0-27.373 14.85-46.018 35.96-55.126 18.313-8.066 43.884-9.489 63.43-11.718v-4.365c0-8.018.616-17.506-4.08-24.432-4.128-6.215-12.003-8.777-18.93-8.777-12.856 0-24.337 6.594-27.136 20.257-.57 3.037-2.799 6.026-5.835 6.168l-32.735-3.51c-2.751-.618-5.787-2.847-5.028-7.07 7.543-39.66 43.36-51.616 75.43-51.616 16.415 0 37.858 4.365 50.81 16.795 16.415 15.323 14.849 35.77 14.849 58.02v52.565c0 15.798 6.547 22.724 12.714 31.264 2.182 3.036 2.657 6.69-.095 8.966-6.879 5.74-19.119 16.415-25.855 22.393l-.095-.095" fill="#000000"/>
+                          </g>
+                        </svg>
+                      </div>
+                      
+                      <div>
+                        <div className="font-bold text-gray-900 text-xs">
+                          {getString('categoryPage.stickyButton.text')}
+                        </div>
+                      </div>
+                    </div>
+                    
+                    <div className="bg-orange-500 hover:bg-orange-600 text-white font-bold px-4 py-2 rounded-lg transition-colors duration-200 group-hover:scale-105 text-sm">
+                      {getString('amazon.buyOnAmazon')}
+                    </div>
+                  </div>
+                </div>
+              </a>
+            </div>
+          </div>
+        </div>
+      )}
     </Layout>
   );
 };

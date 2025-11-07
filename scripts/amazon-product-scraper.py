@@ -506,7 +506,7 @@ class AmazonScraper:
                             'parentId': main_cat['categoryId'],
                             'targetKeywords': [subcat['name'], f"{subcat['name']} amazon", f"{main_category['name']} {subcat['name']}"],
                             'needs_products': True,
-                            'recommended_products': 20,  # 20 products per subcategory
+                            'recommended_products': 30,  # 25-30 products per subcategory
                             'description': subcat['description']
                         }
                         categories.append(subcategory)
@@ -515,7 +515,7 @@ class AmazonScraper:
             subcategories_only = [c for c in categories if c['level'] == 1]
             safe_print(f"[OK] Loaded {len(categories)} categories:")
             safe_print(f"  - {len([c for c in categories if c['level'] == 0])} main categories (organizational only - NO products)")
-            safe_print(f"  - {len(subcategories_only)} subcategories (20 products each)")
+            safe_print(f"  - {len(subcategories_only)} subcategories (25-30 products each)")
             safe_print(f"[INFO] Only subcategories will be scraped for products")
             return categories
             
@@ -790,17 +790,55 @@ class AmazonScraper:
             
             product['rating'] = rating
             
-            # Review count extraction
+            # Review count extraction (improved with multiple methods)
             review_count = 0
+            
+            # Method 1: Look for review count in span with a-size-base class
             review_elems = container.find_all('span', class_='a-size-base')
             for elem in review_elems:
                 text = elem.get_text()
                 if '(' in text and ')' in text:
-                    review_match = re.search(r'\((\d+(?:\s?\d+)*)\)', text)
+                    # Match patterns like "(1,234)" or "(1 234)" or "(1234)"
+                    review_match = re.search(r'\(([\d\s,]+)\)', text)
                     if review_match:
                         try:
-                            review_count = int(review_match.group(1).replace(' ', ''))
-                            break
+                            count_str = review_match.group(1).replace(' ', '').replace(',', '')
+                            review_count = int(count_str)
+                            if review_count > 0:
+                                break
+                        except:
+                            continue
+            
+            # Method 2: Look for review count in aria-label attributes
+            if review_count == 0:
+                aria_labels = container.find_all(attrs={'aria-label': re.compile(r'ratings?|reviews?|avis', re.I)})
+                for elem in aria_labels:
+                    aria_label = elem.get('aria-label', '')
+                    review_match = re.search(r'([\d,]+)', aria_label.replace(',', ''))
+                    if review_match:
+                        try:
+                            review_count = int(review_match.group(1))
+                            if review_count > 0:
+                                break
+                        except:
+                            continue
+            
+            # Method 3: Look for review count in text content with patterns
+            if review_count == 0:
+                all_text = container.get_text()
+                # Match patterns like "1,234 avis" or "1,234 reviews" or "1,234 ratings"
+                review_patterns = [
+                    r'([\d,]+)\s*(?:avis|reviews?|ratings?)',
+                    r'\(([\d,]+)\)',
+                ]
+                for pattern in review_patterns:
+                    review_match = re.search(pattern, all_text, re.I)
+                    if review_match:
+                        try:
+                            count_str = review_match.group(1).replace(',', '')
+                            review_count = int(count_str)
+                            if review_count > 0:
+                                break
                         except:
                             continue
             
@@ -1082,6 +1120,75 @@ class AmazonScraper:
         safe_print(f"  [OK] Extracted {len(final_images)} carousel images and {len(final_videos)} videos")
         return final_images, final_videos
     
+    def extract_review_count_from_detail_page(self, soup, response_text):
+        """Extract review count from Amazon product detail page with multiple methods"""
+        review_count = 0
+        
+        # Method 1: Look for review count in span with id="acrCustomerReviewText"
+        review_elem = soup.find('span', {'id': 'acrCustomerReviewText'})
+        if review_elem:
+            review_text = review_elem.get_text().strip()
+            # Extract number from text like "1,234 ratings" or "1.234 avis"
+            review_match = re.search(r'([\d.,]+)', review_text.replace(',', '').replace('.', ''))
+            if review_match:
+                try:
+                    review_count = int(review_match.group(1))
+                    return review_count
+                except:
+                    pass
+        
+        # Method 2: Look for review count in various span classes
+        review_spans = soup.find_all('span', class_=re.compile(r'review|rating|avis', re.I))
+        for span in review_spans:
+            text = span.get_text()
+            # Look for patterns like "(1,234)" or "1,234 avis" or "1,234 reviews"
+            review_match = re.search(r'\(?([\d.,]+)\)?\s*(?:avis|reviews?|ratings?)', text, re.I)
+            if review_match:
+                try:
+                    count_str = review_match.group(1).replace(',', '').replace('.', '')
+                    review_count = int(count_str)
+                    if review_count > 0:
+                        return review_count
+                except:
+                    continue
+        
+        # Method 3: Extract from response text using regex patterns
+        try:
+            # Look for review count in JSON data
+            review_patterns = [
+                r'"totalReviews":\s*(\d+)',
+                r'"reviewCount":\s*(\d+)',
+                r'"numberOfReviews":\s*(\d+)',
+                r'totalReviews["\']?\s*:\s*(\d+)',
+            ]
+            for pattern in review_patterns:
+                match = re.search(pattern, response_text)
+                if match:
+                    try:
+                        review_count = int(match.group(1))
+                        if review_count > 0:
+                            return review_count
+                    except:
+                        continue
+        except:
+            pass
+        
+        # Method 4: Look for review count in aria-label or data attributes
+        review_links = soup.find_all('a', href=re.compile(r'#customerReviews|reviews'))
+        for link in review_links:
+            aria_label = link.get('aria-label', '')
+            if aria_label:
+                review_match = re.search(r'([\d.,]+)', aria_label.replace(',', '').replace('.', ''))
+                if review_match:
+                    try:
+                        review_count = int(review_match.group(1))
+                        if review_count > 0:
+                            return review_count
+                    except:
+                        continue
+        
+        return review_count
+    
     def extract_price_from_detail_page(self, soup):
         """Extract price from Amazon product detail page with multiple methods"""
         price_text = ""
@@ -1235,6 +1342,14 @@ class AmazonScraper:
         else:
             safe_print(f"  [WARNING] No price found on product detail page")
         
+        # Extract review count from product detail page (more accurate than search results)
+        detail_review_count = self.extract_review_count_from_detail_page(soup, response.text)
+        if detail_review_count and detail_review_count > 0:
+            product['review_count'] = detail_review_count
+            safe_print(f"  [REVIEWS] Updated review count from product page: {detail_review_count}")
+        elif not product.get('review_count') or product.get('review_count') == 0:
+            safe_print(f"  [WARNING] No review count found on product detail page")
+        
         # Ensure ASIN is properly set
         if not product.get('asin'):
             # Try to extract ASIN from URL
@@ -1273,7 +1388,7 @@ class AmazonScraper:
         
         # Use targetKeywords from the category structure
         target_keywords = category.get('targetKeywords', [])
-        recommended_products = category.get('recommended_products', 20)  # Default: 20 products per subcategory
+        recommended_products = category.get('recommended_products', 30)  # Default: 25-30 products per subcategory
         
         if not target_keywords:
             safe_print(f"[WARNING] No target keywords for {category_name}")
@@ -1691,8 +1806,8 @@ class AmazonScraper:
                     expected_per_category = "0"  # Main categories have no products
                     target_total = 0
                 else:
-                    expected_per_category = "20"  # Subcategories have 20 products each
-                    target_total = level_categories * 20
+                    expected_per_category = "30"  # Subcategories have 25-30 products each
+                    target_total = level_categories * 30
                 stats['products_by_level'][level_name] = {
                     'total_products': level_products,
                     'categories': level_categories,
@@ -2344,12 +2459,12 @@ if __name__ == "__main__":
     safe_print(f"[OK] Loaded {len(scraper.categories)} categories")
     main_cats = len([c for c in scraper.categories if c['level'] == 0])
     sub_cats = len([c for c in scraper.categories if c['level'] == 1])
-    safe_print(f"[HIERARCHICAL] Structure: {main_cats} main categories (organizational only - NO products) + {sub_cats} subcategories (20 products each)")
+    safe_print(f"[HIERARCHICAL] Structure: {main_cats} main categories (organizational only - NO products) + {sub_cats} subcategories (25-30 products each)")
     safe_print(f"[TARGET] Quality filters: DISABLED - scraping all products regardless of rating/price")
     safe_print(f"[INFO] Only subcategories will be scraped - main categories are organizational only")
     
     # Calculate expected totals (only subcategories)
-    expected_total = sub_cats * 20  # 20 products per subcategory
+    expected_total = sub_cats * 30  # 25-30 products per subcategory
     safe_print(f"[TARGET] Expected total products: {expected_total} (from {sub_cats} subcategories only)")
     
     # Handle test single mode

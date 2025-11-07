@@ -41,7 +41,8 @@ class AICategoryGenerator:
         
         # Configure Gemini
         genai.configure(api_key=self.api_key)
-        self.model = genai.GenerativeModel('gemini-2.5-pro')
+        # Use Flash for category generation (cheaper, still high quality for structured data)
+        self.model = genai.GenerativeModel('gemini-2.5-flash')
         
     def _parse_json_response(self, response):
         """Parse JSON response from AI with multiple fallback strategies"""
@@ -484,15 +485,17 @@ Type 2: ADAPTIVE SIZE/CAPACITY CATEGORY - CRITICAL: Choose the most appropriate 
   - For clothing: Use "By Size" (e.g., "Par Taille" in French, "By Size" in English)
   - Adapt the category name to what makes sense for "{keyword}" products. The AI should intelligently choose: "Par Taille", "Par Capacité", "Par Volume", "Par Puissance", etc. based on the product type.
 Type 3: {category_names['usage_material']} (e.g., wood, metal, plastic, fabric - adapt materials to product type)
-Type 4: {category_names['price']} - CRITICAL: This category MUST be created with price-based subcategories. Examples for {language_name}:
-  - French: "Pas cher", "Économique", "Entrée de gamme", "Milieu de gamme", "Haut de gamme", "Premium", "Luxe"
-  - English: "Budget", "Affordable", "Entry-level", "Mid-range", "High-end", "Premium", "Luxury"
-  - German: "Günstig", "Budget", "Einstiegsmodell", "Mittelklasse", "Hochwertig", "Premium", "Luxus"
-  - Spanish: "Barato", "Económico", "Gama de entrada", "Gama media", "Gama alta", "Premium", "Lujo"
-  - Italian: "Economico", "Budget", "Fascia bassa", "Fascia media", "Fascia alta", "Premium", "Lusso"
-  - Dutch: "Goedkoop", "Budget", "Instapmodel", "Middenklasse", "Hoogwaardig", "Premium", "Luxe"
-  - Polish: "Tani", "Budżetowy", "Wejściowy", "Średnia klasa", "Wysokiej jakości", "Premium", "Luksusowy"
-  Translate appropriately to {language_name} and create 5-8 price-based subcategories.
+Type 4: {category_names['price']} - CRITICAL: This category MUST be created with price-based subcategories. 
+IMPORTANT: ALL price subcategories MUST include the product keyword "{keyword}" in their names. Examples for {language_name}:
+  - French: "{keyword} pas cher", "{keyword} économique", "{keyword} entrée de gamme", "{keyword} milieu de gamme", "{keyword} haut de gamme", "{keyword} premium", "{keyword} luxe"
+  - English: "{keyword} budget", "{keyword} affordable", "{keyword} entry-level", "{keyword} mid-range", "{keyword} high-end", "{keyword} premium", "{keyword} luxury"
+  - German: "{keyword} günstig", "{keyword} budget", "{keyword} einstiegsmodell", "{keyword} mittelklasse", "{keyword} hochwertig", "{keyword} premium", "{keyword} luxus"
+  - Spanish: "{keyword} barato", "{keyword} económico", "{keyword} gama de entrada", "{keyword} gama media", "{keyword} gama alta", "{keyword} premium", "{keyword} lujo"
+  - Italian: "{keyword} economico", "{keyword} budget", "{keyword} fascia bassa", "{keyword} fascia media", "{keyword} fascia alta", "{keyword} premium", "{keyword} lusso"
+  - Dutch: "{keyword} goedkoop", "{keyword} budget", "{keyword} instapmodel", "{keyword} middenklasse", "{keyword} hoogwaardig", "{keyword} premium", "{keyword} luxe"
+  - Polish: "{keyword} tani", "{keyword} budżetowy", "{keyword} wejściowy", "{keyword} średnia klasa", "{keyword} wysokiej jakości", "{keyword} premium", "{keyword} luksusowy"
+  CRITICAL: Replace "{keyword}" with the actual product keyword (e.g., "chaise", "airfryer", "aspirateur") in ALL price subcategory names.
+  Translate appropriately to {language_name} and create 5-8 price-based subcategories, ALL including the product keyword.
 Type 5: {category_names['features']} (e.g., with accessories, smart connected, digital, automatic - adapt to product type)
 Type 6: {category_names['brands']} (use ALL brands extracted from keywords - see BRANDS FOUND section above)
 Type 7: {category_names['color']} (e.g., white, black, colors, styles - adapt to product type)
@@ -544,15 +547,17 @@ EXAMPLES OF GOOD MAIN CATEGORIES (adapt to your product type "{keyword}"):
   * For "{keyword}" (if it's a power tool): Use "Par Puissance" (French) / "By Power" (English) → subcategories: 1000W, 2000W, etc.
   * The AI must analyze "{keyword}" and choose the most appropriate category name that customers would use when searching
 - "{category_names['usage_material']}" → subcategories: material types (wood, metal, plastic, etc.)
-- "{category_names['price']}" → MANDATORY: Create this main category with 5-8 price-based subcategories. Examples:
-  * French: "Pas cher", "Économique", "Entrée de gamme", "Milieu de gamme", "Haut de gamme", "Premium", "Luxe", "Milieu-haut de gamme"
-  * English: "Budget", "Affordable", "Entry-level", "Mid-range", "High-end", "Premium", "Luxury", "Mid-high range"
-  * German: "Günstig", "Budget", "Einstiegsmodell", "Mittelklasse", "Hochwertig", "Premium", "Luxus", "Mittel-Oberklasse"
-  * Spanish: "Barato", "Económico", "Gama de entrada", "Gama media", "Gama alta", "Premium", "Lujo", "Gama media-alta"
-  * Italian: "Economico", "Budget", "Fascia bassa", "Fascia media", "Fascia alta", "Premium", "Lusso", "Fascia media-alta"
-  * Dutch: "Goedkoop", "Budget", "Instapmodel", "Middenklasse", "Hoogwaardig", "Premium", "Luxe", "Midden-hoogwaardig"
-  * Polish: "Tani", "Budżetowy", "Wejściowy", "Średnia klasa", "Wysokiej jakości", "Premium", "Luksusowy", "Średnio-wysoka klasa"
-  Translate to {language_name} and ensure this category is ALWAYS created.
+- "{category_names['price']}" → MANDATORY: Create this main category with 5-8 price-based subcategories. 
+  CRITICAL: ALL price subcategories MUST include the product keyword "{keyword}" in their names. Examples:
+  * French: "{keyword} pas cher", "{keyword} économique", "{keyword} entrée de gamme", "{keyword} milieu de gamme", "{keyword} haut de gamme", "{keyword} premium", "{keyword} luxe", "{keyword} milieu-haut de gamme"
+  * English: "{keyword} budget", "{keyword} affordable", "{keyword} entry-level", "{keyword} mid-range", "{keyword} high-end", "{keyword} premium", "{keyword} luxury", "{keyword} mid-high range"
+  * German: "{keyword} günstig", "{keyword} budget", "{keyword} einstiegsmodell", "{keyword} mittelklasse", "{keyword} hochwertig", "{keyword} premium", "{keyword} luxus", "{keyword} mittel-oberklasse"
+  * Spanish: "{keyword} barato", "{keyword} económico", "{keyword} gama de entrada", "{keyword} gama media", "{keyword} gama alta", "{keyword} premium", "{keyword} lujo", "{keyword} gama media-alta"
+  * Italian: "{keyword} economico", "{keyword} budget", "{keyword} fascia bassa", "{keyword} fascia media", "{keyword} fascia alta", "{keyword} premium", "{keyword} lusso", "{keyword} fascia media-alta"
+  * Dutch: "{keyword} goedkoop", "{keyword} budget", "{keyword} instapmodel", "{keyword} middenklasse", "{keyword} hoogwaardig", "{keyword} premium", "{keyword} luxe", "{keyword} midden-hoogwaardig"
+  * Polish: "{keyword} tani", "{keyword} budżetowy", "{keyword} wejściowy", "{keyword} średnia klasa", "{keyword} wysokiej jakości", "{keyword} premium", "{keyword} luksusowy", "{keyword} średnio-wysoka klasa"
+  CRITICAL: Replace "{keyword}" with the actual product keyword (e.g., "chaise", "airfryer", "aspirateur") in ALL price subcategory names.
+  Translate to {language_name} and ensure this category is ALWAYS created with product keyword included in all subcategory names.
 - "{category_names['features']}" → subcategories: features from extracted features and category keywords
 - "{category_names['brands']}" → subcategories: ALL brands from the BRANDS FOUND list above (do not miss any)
 - "{category_names['color']}" → subcategories: colors and styles from extracted colors (use category keywords if available)
@@ -584,6 +589,14 @@ OUTPUT FORMAT (JSON):
     }}
   ]
 }}
+
+CRITICAL NAMING RULE FOR PRICE SUBCATEGORIES:
+- For the "{category_names['price']}" category, ALL subcategory names MUST include the product keyword "{keyword}"
+- Example: If keyword is "chaise" and language is French, subcategories should be:
+  * "Chaise pas cher" (NOT just "Pas cher")
+  * "Chaise haut de gamme" (NOT just "Haut de gamme")
+  * "Chaise premium" (NOT just "Premium")
+- This applies to ALL languages - always include "{keyword}" in price subcategory names
 
 IMPORTANT REQUIREMENTS:
 - You MUST generate main categories organized by the 8 types above
@@ -747,7 +760,7 @@ def main():
     """Main function"""
     import argparse
     
-    parser = argparse.ArgumentParser(description='AI Category Generator using Gemini 2.5 Pro')
+    parser = argparse.ArgumentParser(description='AI Category Generator using Gemini 2.5 Flash')
     parser.add_argument('keyword', help='Main keyword to generate categories for')
     parser.add_argument('--language', '-l', default='french', 
                        choices=['french', 'german', 'spanish', 'italian', 'dutch', 'polish', 'swedish', 'english', 'portuguese', 'russian', 'chinese', 'japanese', 'korean'],

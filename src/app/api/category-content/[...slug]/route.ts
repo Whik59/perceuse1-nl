@@ -127,7 +127,8 @@ export async function GET(
       seoTitle: category.seo?.title || category.categoryNameCanonical || '',
       source: category.content,
       faq: category.faq || [],
-      comparisonTable: category.comparisonTable || null,
+      top3Products: category.top3Products || null,
+      subcategoryComparison: category.subcategoryComparison || null,
       buyingGuide: category.buyingGuide || null,
       internalLinks: category.internalLinks || []
     };
