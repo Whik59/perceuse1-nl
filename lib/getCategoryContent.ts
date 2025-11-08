@@ -25,6 +25,20 @@ export interface CategoryContent {
       cons?: string[];
     }>;
   } | null;
+  comparisonTable?: {
+    title: string;
+    columns: string[];
+    products: Array<{
+      rank: number;
+      name: string;
+      price: string;
+      rating?: string;
+      productUrl?: string;
+      amazonUrl?: string;
+      image: string;
+      [key: string]: unknown;
+    }>;
+  } | null;
   subcategoryComparison?: {
     title: string;
     commonFeatures?: string;

@@ -9,7 +9,7 @@ interface ComparisonProduct {
   rank: number;
   name: string;
   price: string;
-  rating: string;
+  rating?: string;
   productUrl?: string;
   amazonUrl?: string; // Keep for backward compatibility
   image: string;

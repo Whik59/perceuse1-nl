@@ -851,6 +851,7 @@ Respond ONLY with the HTML:"""
                 'productCount': category.get('productCount', 0),
                 'enhancedAt': datetime.now().isoformat()
             }
+            enhanced_category['content'] = self._post_process_content(enhanced_category.get('content', ''))
         else:
             # Fallback to individual calls if batch failed
             safe_print(f"[FALLBACK] Using individual calls for {category_name}")
@@ -872,6 +873,7 @@ Respond ONLY with the HTML:"""
                 'productCount': category.get('productCount', 0),
                 'enhancedAt': datetime.now().isoformat()
             }
+            enhanced_category['content'] = self._post_process_content(enhanced_category.get('content', ''))
         
         # OPTIMIZED: Generate top 10 products review + comparison table + buying guide in ONE batch call (reduces from 3 to 1 API call)
         if not is_main_category:
@@ -935,6 +937,19 @@ Respond ONLY with the HTML:"""
             safe_print(f"[SKIP] Main category (level 0) - skipping top 10 products, buying guide, comparison table, and subcategory comparison for {category_name}")
         
         return enhanced_category
+
+    def _post_process_content(self, html_content):
+        """Sanitize generated HTML content (e.g., simplify Sources externes list items)."""
+        if not html_content:
+            return html_content
+
+        try:
+            # Ensure Sources externes list items only contain the link (remove extra descriptions)
+            pattern = re.compile(r'(<li>\s*<a[^>]*>.*?</a))(?:\s*[:\-–]?[^<]*)</li>', re.IGNORECASE | re.DOTALL)
+            cleaned_content = pattern.sub(lambda m: f"{m.group(1)}</li>", html_content)
+            return cleaned_content
+        except Exception:
+            return html_content
 
     def _extract_category_specific_keywords(self, category_name):
         """Extract category-specific keywords (materials, features, etc.) for focused content generation"""
