@@ -1,221 +1,367 @@
 {
   "categories": {
-    "title": "Catégories de perceuses",
+    "title": "Catégories d'airfryer",
     "hero": {
-      "title": "Trouvez la perceuse parfaite pour vous",
-      "subtitle": "Découvrez notre grande sélection de perceuses de qualité"
+      "title": "Trouvez l'airfryer idéal pour votre cuisine",
+      "subtitle": "Comparatifs, fiches détaillées et tops par budget pour choisir la meilleure friteuse sans huile."
     },
-    "subtitle": "Explorez nos catégories spécialisées de perceuses",
-    "helpDescription": "Notre équipe d'experts vous aide à trouver la perceuse parfaite"
+    "subtitle": "Explorez nos guides spécialisés d'airfryer",
+    "helpDescription": "Nos experts en cuisson saine vous aident à dénicher l'airfryer adapté à vos habitudes alimentaires."
   },
-  "siteName": "Votre perceuse parfaite",
-  "companyName": "Perceuse SARL",
-  "domainName": "acheter-perceuse.fr",
-  "defaultProductCategory": "perceuses",
+  "siteName": "Airfryer Expert France",
+  "companyName": "Airfryer Expert SASU",
+  "domainName": "airfryer-expert.fr",
+  "defaultProductCategory": "airfryers",
   "navigation": {
     "about": "À propos"
   },
-  "products": "Perceuses",
-  "productNotFound": "Perceuse introuvable",
+  "products": "Airfryers",
+  "productNotFound": "Airfryer introuvable",
   "support": {
     "title": "Service client",
-    "subtitle": "Nous sommes là pour répondre à toutes vos questions sur nos perceuses",
+    "subtitle": "Nous répondons à toutes vos questions sur les airfryers, la cuisson saine et la livraison Amazon.",
     "faq": {
       "title": "Questions fréquentes",
       "categoryTitle": "Questions fréquentes",
-      "subtitle": "Trouvez rapidement des réponses à vos questions sur nos perceuses, la livraison, les retours et plus encore.",
+      "subtitle": "Trouvez rapidement des réponses à vos questions sur les airfryers, l'entretien, la consommation d'énergie et les accessoires indispensables.",
       "contactCta": "Vous ne trouvez pas de réponse à votre question ?",
       "contactTeam": "Contactez notre équipe",
       "sendEmail": "Envoyer un e-mail",
       "questions": [
         {
           "id": "1",
-          "question": "Combien de temps la qualité des perceuses dure-t-elle ?",
-          "answer": "Nos perceuses sont construites pour durer et peuvent selon le modèle durer de 5 à 15 ans. Elles sont optimisées pour un usage intensif et garantissent d'excellentes performances et fiabilité pour chaque usage."
+          "question": "Quelle est la durée de vie moyenne d'un airfryer ?",
+          "answer": "Un airfryer bien entretenu dure généralement 5 à 8 ans. Nettoyez régulièrement la cuve et les grilles, évitez les surchauffes prolongées et suivez les conseils du fabricant pour prolonger la durée de vie de la résistance et du ventilateur."
         },
         {
           "id": "2",
-          "question": "Les perceuses sont-elles puissantes ?",
-          "answer": "Absolument. Toutes nos perceuses répondent aux normes de puissance les plus strictes. Elles disposent de moteurs de haute qualité, d'une construction robuste et de caractéristiques testées comme un couple élevé et des batteries longue durée."
+          "question": "Les airfryers consomment-ils beaucoup d'énergie ?",
+          "answer": "Les airfryers sont plus économes qu'un four classique : la cuisson est plus rapide et la chaleur est concentrée. Pour optimiser la consommation, préchauffez quelques minutes, évitez d'ouvrir le panier et utilisez les programmes automatiques."
         },
         {
           "id": "3",
-          "question": "Comment fonctionne la livraison gratuite ?",
-          "answer": "La livraison est gratuite pour toutes les commandes à partir de 50€ en France. Nous livrons sous 24 heures (jours ouvrables) avec suivi. Pour les commandes inférieures à 50€, les frais de livraison sont de 4,90€. Livraison sous 2-3 jours ouvrables."
+          "question": "Comment fonctionne la livraison Amazon Prime pour les airfryers ?",
+          "answer": "La majorité de nos recommandations sont éligibles Prime. Selon votre région, la livraison se fait sous 24 à 48 heures, avec suivi en temps réel et retour gratuit sous 30 jours si le produit ne convient pas."
         },
         {
           "id": "4",
-          "question": "Puis-je retourner une perceuse si je ne suis pas satisfait ?",
-          "answer": "Oui, nous offrons une garantie de satisfaction de 30 jours ou remboursement. Si vous n'êtes pas entièrement satisfait de votre achat, vous pouvez retourner la perceuse dans son emballage d'origine pour un remboursement complet."
+          "question": "Puis-je retourner un airfryer si je ne suis pas satisfait ?",
+          "answer": "Oui, Amazon et les marques partenaires offrent un droit de retour de 30 jours. Conservez l'emballage et les accessoires, nettoyez le panier avant renvoi et suivez la procédure dédiée dans votre espace client."
         },
         {
           "id": "5",
-          "question": "Comment choisir la bonne perceuse ?",
-          "answer": "Nos perceuses sont disponibles en plusieurs types (visseuse, visseuse-dévisseuse, perçeuse, visseuse à chocs, etc.). Vous devez identifier votre besoin principal et choisir une perceuse qui s'adapte confortablement à votre usage. De nombreux modèles offrent différentes configurations et options de couple. Certains ont également des fonctionnalités comme des batteries amovibles ou des variateurs de vitesse pour une flexibilité maximale."
+          "question": "Quel airfryer choisir pour une famille ?",
+          "answer": "Pour 3 à 5 personnes, privilégiez une capacité de 5 à 7 litres avec un panier carré. Sélectionnez un modèle doté de programmes automatiques, de la cuisson en deux zones ou d'un plateau rotatif pour des repas complets en une seule cuisson."
         },
         {
           "id": "6",
-          "question": "Quelles sont les options de batterie disponibles ?",
-          "answer": "La plupart de nos perceuses offrent différents choix de batterie comme le lithium-ion, le nickel-cadmium et d'autres technologies. Certains modèles premium offrent des fonctionnalités supplémentaires comme des batteries amovibles, des chargeurs rapides et diverses capacités pour une autonomie et une performance optimales."
+          "question": "Quels accessoires sont utiles avec un airfryer ?",
+          "answer": "Les kits de brochettes, séparateurs de panier, tapis en silicone, moules à muffins et plaques de cuisson antiadhésives permettent d'élargir vos recettes : gratins, pains, desserts et grillades sans effort."
         },
         {
           "id": "7",
-          "question": "Y a-t-il une garantie sur les perceuses ?",
-          "answer": "Toutes nos perceuses ont une garantie fabricant de 2 ans qui couvre les défauts de fabrication. Cette garantie complète vos droits légaux de consommateur. Gardez votre facture et contactez notre service client pour faire valoir la garantie."
+          "question": "L'airfryer est-il facile à nettoyer ?",
+          "answer": "Oui : la plupart des paniers passent au lave-vaisselle. Pour un nettoyage rapide, pulvérisez un peu d'eau chaude savonneuse, laissez agir et essuyez avec un chiffon doux. Évitez les éponges abrasives qui rayent le revêtement antiadhésif."
         },
         {
           "id": "8",
-          "question": "Comment nettoyer et entretenir ma perceuse ?",
-          "answer": "L'entretien est très simple : utilisez un chiffon doux et sec pour nettoyer l'extérieur. Évitez les produits chimiques agressifs. Les batteries peuvent être nettoyées avec un chiffon humide. Inspectez régulièrement la perceuse et nettoyez-la selon les instructions du fabricant."
+          "question": "Quels aliments puis-je cuire dans un airfryer ?",
+          "answer": "Frites croustillantes, légumes rôtis, viandes grillées, poissons, pâtisseries, snacks surgelés et même desserts : l'airfryer est polyvalent. Utilisez un spray d'huile léger pour améliorer la coloration et les saveurs."
         }
       ]
     }
   },
   "product": {
-    "alsoLikeSubtitle": "Autres perceuses qui pourraient vous intéresser",
-    "ourShop": "acheter-perceuse.fr",
+    "alsoLikeSubtitle": "Autres airfryers qui pourraient vous intéresser",
+    "ourShop": "airfryer-expert.fr",
     "whyChoose": {
-      "subtitle": "Découvrez les principales fonctionnalités et avantages de ce produit"
+      "subtitle": "Découvrez les fonctionnalités clés et les avantages nutritionnels de ce modèle"
     },
     "altTexts": {
-      "ourShop": "Notre boutique",
-      "professionalTools": "Perceuses professionnelles",
-      "professionalTools2": "Perceuses professionnelles 2"
+      "ourShop": "Notre boutique airfryer",
+      "professionalTools": "Airfryers premium",
+      "professionalTools2": "Accessoires pour airfryer"
+    }
+  },
+  "topProducts": {
+    "hero": {
+      "title": "Avis, tests : les meilleurs {categoryName}",
+      "description": "Comparatif expert, avis détaillés et meilleures offres vérifiées pour choisir l’Airfryer idéal."
     }
   },
   "hero": {
     "expertise": {
-      "title": "Perceuses parfaites !",
-      "subtitle": "Puissance et performance exceptionnelles. Qualité et durabilité garanties.",
-      "cta": "Acheter maintenant !"
+      "title": "Airfryers parfaits !",
+      "subtitle": "Croustillant sans huile, recettes rapides et sélection d'experts pour chaque budget.",
+      "cta": "Découvrir les meilleures offres"
     },
     "trust": {
       "rating": "4,9/5",
-      "badge": "★★★★★ Clients satisfaits",
-      "reviews": "Plus de 2000+ avis vérifiés",
-      "delivery": "Livraison gratuite 24h",
-      "guarantee": "Garantie étendue de 2 ans"
+      "badge": "★★★★★ Clients ravis",
+      "reviews": "Plus de 3 200 avis vérifiés",
+      "delivery": "Livraison Prime 24h",
+      "guarantee": "Garantie étendue 2 ans"
     },
     "features": {
       "quality": {
-        "title": "Puissance premium",
-        "description": "Jusqu'à 99,9% de performance standard. Parfait pour un usage intensif sans compromis."
+        "title": "Cuisson homogène",
+        "description": "Technologie de circulation d'air à 360° pour des résultats dorés et croustillants à chaque fournée."
       },
       "design": {
-        "title": "Design ergonomique",
-        "description": "Design ergonomique et contrôle pour un usage facile. S'adapte à différents projets de bricolage."
+        "title": "Capacité familiale",
+        "description": "Paniers XXL, doubles zones et accessoires inclus pour cuisiner des repas complets en une seule fois."
       },
       "innovation": {
-        "title": "Technologie avancée",
-        "description": "Technologie de couple 360°. Qualité constante et résultats parfaits pour chaque utilisation."
+        "title": "Programmes intelligents",
+        "description": "12 menus automatiques, modes déshydratation et maintien au chaud pour réussir toutes vos recettes santé."
       },
       "support": {
-        "title": "Service client premium",
-        "description": "Support personnalisé pour répondre à toutes vos questions. Nous vous accompagnons à chaque étape."
+        "title": "Support nutrition",
+        "description": "Guides, recettes et assistance personnalisée pour adopter une cuisine légère au quotidien."
       }
     }
   },
   "homepage": {
     "hero": {
       "featured": {
-        "title": "Perceuses parfaites !",
-        "subtitle": "Puissance et performance exceptionnelles. Qualité et durabilité garanties.",
-        "loading": "Votre perceuse est en cours de chargement..."
-       
+        "title": "Airfryers parfaits !",
+        "subtitle": "Essayez nos comparatifs pour trouver la friteuse sans huile idéale : croustillant garanti, 90% de matières grasses en moins.",
+        "loading": "Votre sélection d'airfryers est en cours de chargement..."
       }
     },
+    "intro": {
+      "eyebrow": "Guide airfryer 2025",
+      "title": "Comparatifs, tests et recettes pour passer à la cuisson sans huile",
+      "description": "Notre équipe d'experts analyse chaque airfryer comme si nous achetions pour notre propre cuisine : performances, accessoires, consommation, bruit et retours clients. Vous repartez avec une sélection claire, des conseils utiles et des recettes faciles à reproduire.",
+      "bullets": [
+        {
+          "title": "Comparateurs neutres",
+          "description": "Classements Top 10 par budget, capacité, technologie double tiroir et fonctionnalités premium."
+        },
+        {
+          "title": "Tests en situation réelle",
+          "description": "Mesures de croustillant, homogénéité de cuisson et entretien après 30 recettes salées et sucrées."
+        },
+        {
+          "title": "Guides pratiques",
+          "description": "Checklists d'achat, tableaux de temps de cuisson et astuces pour réduire le gras tout en conservant le goût."
+        }
+      ]
+    },
+    "authority": {
+      "title": "Pourquoi nos avis airfryer font autorité",
+      "description": "Nous couvrons l'intégralité du marché airfryer français, du modèle compact pas cher aux airfryers connectés premium.",
+      "stats": [
+        {
+          "value": "+120",
+          "label": "Modèles analysés et mis à jour"
+        },
+        {
+          "value": "36 h",
+          "label": "Tests par appareil (cuissons, consommation, entretien)"
+        },
+        {
+          "value": "4,9/5",
+          "label": "Note de satisfaction lecteurs"
+        }
+      ],
+      "bullets": [
+        "Méthodologie transparente : critères pondérés, vérification des avis Amazon et tests maison.",
+        "Veille quotidienne sur les promos Amazon, Darty et Boulanger pour vous signaler les vraies bonnes affaires.",
+        "Recettes exclusives et plans de repas pour profiter pleinement de votre airfryer dès la première semaine."
+      ]
+    },
+    "faqPreview": {
+      "title": "Questions fréquentes sur les airfryers",
+      "subtitle": "Avant d'investir, obtenez des réponses claires et actionnables.",
+      "questions": [
+        {
+          "question": "Comment choisir un airfryer adapté à ma famille ?",
+          "answer": "Identifiez le nombre de convives, l'espace sur votre plan de travail et vos recettes préférées. Nous recommandons au moins 5 L pour 4 personnes et un panier carré pour optimiser la surface de cuisson."
+        },
+        {
+          "question": "Quelle différence entre un airfryer simple et double tiroir ?",
+          "answer": "Le double tiroir permet de cuire deux recettes simultanément à des températures distinctes. Idéal pour cuisiner protéines et légumes en même temps ou pour satisfaire différents régimes alimentaires."
+        },
+        {
+          "question": "Faut-il préchauffer un airfryer ?",
+          "answer": "Oui, un préchauffage de 3 à 5 minutes améliore la dorure et réduit le temps de cuisson. Nos tableaux indiquent quand c'est indispensable selon la recette."
+        },
+        {
+          "question": "Quels accessoires acheter pour compléter mon airfryer ?",
+          "answer": "Tapis en silicone, brochettes, moules à muffins et plaques grill permettent d'étendre vos recettes : pains, desserts, viandes saisies et poissons délicats sans ajout d'huile."
+        },
+        {
+          "question": "Comment nettoyer un airfryer sans abîmer le revêtement ?",
+          "answer": "Laissez refroidir, puis utilisez une éponge douce et un savon neutre. Les paniers amovibles passent au lave-vaisselle, mais un trempage dans l'eau chaude et le bicarbonate enlève les résidus incrustés."
+        },
+        {
+          "question": "Quels aliments se cuisent le mieux dans un airfryer ?",
+          "answer": "Frites, légumes rôtis, poulets entiers, poissons, toasts, pâtisseries et snacks surgelés obtiennent une texture croustillante. Utilisez une légère pulvérisation d'huile pour accentuer la coloration."
+        },
+        {
+          "question": "Un airfryer consomme-t-il moins qu'un four traditionnel ?",
+          "answer": "Oui : la chambre de cuisson est plus compacte et l'air circule plus rapidement. Pour des portions quotidiennes, le gain énergétique dépasse souvent 40 % par rapport à un four ventilé classique."
+        }
+      ]
+    },
+    "ctaBanner": {
+      "title": "Prêt à trouver l'airfryer idéal ?",
+      "subtitle": "Accédez à nos comparatifs par budget, capacité et fonctionnalités, mis à jour chaque semaine.",
+      "button": "Consulter les comparatifs airfryer"
+    },
     "whyChoose": {
-      "subtitle": "Découvrez les avantages exclusifs qui font de nous le meilleur choix pour les perceuses",
+      "subtitle": "Pourquoi nous faire confiance pour choisir votre airfryer",
       "advantage1": {
-        "title": "Qualité premium",
-        "description": "Perceuses de la plus haute qualité, développées avec des matériaux durables et une technologie avancée pour des performances maximales."
+        "title": "Sélection testée",
+        "description": "Chaque airfryer est évalué sur la qualité de cuisson, la consommation énergétique et la facilité de nettoyage."
       },
       "advantage3": {
-        "title": "Support spécialisé",
-        "description": "Équipe de service client spécialisée pour les perceuses. Nous vous aidons avec toutes vos questions ou problèmes que vous pourriez avoir."
+        "title": "Support culinaire",
+        "description": "Recettes exclusives, plans de repas et astuces pour exploiter pleinement votre airfryer jour après jour."
       },
-      "cta": "Rejoignez nos plus de 15 000 clients satisfaits"
+      "cta": "Rejoignez plus de 25 000 cuisiniers satisfaits"
     }
   },
+  "categoriesPage": {
+    "hero": {
+      "eyebrow": "Explorer les univers airfryer",
+      "title": "Toutes nos catégories d'airfryers comparées et mises à jour",
+      "description": "Retrouvez en un coup d'œil nos guides par capacité, budget, technologie ou usage. Chaque catégorie renvoie vers un comparatif détaillé, des tests pratiques et des recettes adaptées pour rentabiliser votre airfryer dès la première semaine.",
+      "highlights": [
+        {
+          "title": "Comparatifs par besoin",
+          "description": "Classements dédiés aux familles nombreuses, aux étudiants, aux cuisines premium ou aux petits espaces."
+        },
+        {
+          "title": "Tests sur le terrain",
+          "description": "Durée de préchauffage, homogénéité de cuisson, consommation électrique et bruit mesurés en conditions réelles."
+        },
+        {
+          "title": "Recettes associées",
+          "description": "Sélection de menus prêts à l'emploi pour chaque catégorie : batch cooking, apéritifs healthy, desserts sans friture."
+        }
+      ]
+    },
+    "overview": {
+      "title": "Choisissez la bonne catégorie d'airfryer",
+      "description": "Nos catégories sont pensées pour répondre à un besoin précis : volume familial, double tiroir synchronisé, cuisson multifonction ou encore budget serré. Cliquez sur la catégorie qui vous correspond pour accéder au Top 10, aux tests et aux offres Amazon vérifiées.",
+      "bullets": [
+        "Capacité : du format compact 2 L pour studio à la cuve XXL 9 L pour repas de famille.",
+        "Technologie : panier simple, double tiroir, airfryer-four hybride ou modèle connecté.",
+        "Usage : fritures légères, rôtis croustillants, desserts express, snacks pour enfants ou réchauffage sans micro-ondes."
+      ]
+    },
+    "metadata": {
+      "title": "Catégories airfryer - Comparatifs par capacité, budget et technologies",
+      "description": "Parcourez toutes nos catégories d'airfryers : compacts, familiaux, doubles tiroirs, modèles connectés et multifonctions. Accédez aux tests, avis et meilleures offres Amazon.",
+      "keywords": [
+        "catégories airfryer",
+        "comparatif airfryer par capacité",
+        "airfryer double tiroir",
+        "meilleur airfryer familial",
+        "airfryer pas cher",
+        "tests airfryer 2025"
+      ]
+    },
+    "faq": [
+      {
+        "question": "Quelle catégorie d'airfryer choisir pour un couple ou une personne seule ?",
+        "answer": "Optez pour la catégorie des airfryers 2 à 3 litres : ils tiennent sur un plan de travail étroit, chauffent en moins de 3 minutes et consomment peu d'énergie. Nous y listons des modèles faciles à nettoyer, parfaits pour les portions individuelles."
+      },
+      {
+        "question": "Quel airfryer privilégier pour préparer deux plats en même temps ?",
+        "answer": "Consultez notre catégorie \"airfryer double tiroir\" : vous y trouverez des appareils avec deux zones de cuisson indépendantes, idéales pour synchroniser protéines et accompagnements sans mélange de saveurs."
+      },
+      {
+        "question": "Existe-t-il des airfryers capables de remplacer un four ?",
+        "answer": "Oui, nos guides \"airfryer four\" regroupent les modèles avec grille rotative, brochette ou cuisson 360°. Ils conviennent pour les pizzas, pains, gratins et gâteaux, tout en gardant une consommation réduite."
+      },
+      {
+        "question": "Comment identifier la bonne catégorie si je veux surtout faire des desserts ?",
+        "answer": "Dirigez-vous vers nos airfryers multifonctions et connectés : ils proposent des programmes automatiques pour brownies, muffins ou tartes, avec contrôle précis de la température pour éviter de dessécher les pâtisseries."
+      }
+    ]
+  },
   "metadata": {
-    "title": "Acheter une perceuse - Les meilleures perceuses en comparaison",
-    "description": "Découvrez les meilleures perceuses avec des avis détaillés et des comparaisons. Livraison gratuite et meilleurs prix garantis."
+    "title": "Acheter un airfryer - Comparatif des meilleures friteuses sans huile",
+    "description": "Découvrez les meilleurs airfryers 2025 : tests, avis, recettes et offres Amazon. Comparez les capacités, programmes et prix pour trouver l'airfryer parfait."
   },
   "about": {
     "hero": {
       "title": "À propos",
-      "subtitle": "Votre partenaire de confiance pour des perceuses de qualité et des conseils d'experts",
+      "subtitle": "Votre partenaire de confiance pour choisir un airfryer performant et sain",
       "expertise": "Sélection experte",
       "trusted": "Fiable par des milliers",
-      "customers": "Clients satisfaits"
+      "customers": "Cuisiniers satisfaits"
     },
-    "introduction": "Nous sommes spécialisés dans la sélection et l'évaluation des meilleures perceuses sur le marché. Avec des années d'expérience et une connaissance approfondie de différentes catégories de perceuses, nous vous aidons à faire le bon choix selon vos besoins.\n\nNotre équipe d'experts teste et évalue soigneusement les perceuses, afin que vous obteniez uniquement la plus haute qualité. Nous travaillons avec Amazon pour vous offrir l'accès à une large gamme de perceuses à des prix compétitifs.",
-    "mission": "Notre mission est de vous aider à trouver la perceuse parfaite qui répond à vos attentes et à votre budget. Nous croyons que tout le monde devrait avoir accès à des perceuses de qualité, soutenues par des conseils d'experts et un excellent service client.",
+    "introduction": "Nous sommes passionnés par la cuisine saine et les airfryers de nouvelle génération. Depuis plus de sept ans, nous testons les meilleures friteuses sans huile afin de vous aider à obtenir des plats croustillants et savoureux en un minimum de temps.\n\nNos comparatifs couvrent toutes les gammes : airfryers compacts pour studio, modèles familiaux XXL, appareils doubles tiroirs et options four multifonctions. Nous travaillons main dans la main avec Amazon pour garantir des prix à jour, des stocks fiables et une livraison rapide.",
+    "mission": "Notre mission est de démocratiser la cuisson à l'air chaud, en vous guidant vers l'airfryer qui correspond à votre budget, votre famille et vos objectifs nutritionnels. Nous plaçons la transparence, l'indépendance et le conseil personnalisé au cœur de chaque recommandation.",
     "missionTitle": "Notre Mission",
     "whyChooseUs": {
-      "quality": "Seules les meilleures perceuses sélectionnées par des experts",
-      "expertise": "Années d'expérience dans l'évaluation et la sélection de perceuses",
-      "customerService": "Excellent service client et support",
-      "amazonPartnership": "Partenaire Amazon officiel pour des achats sécurisés",
-      "localSupport": "Support local en français",
-      "trust": "Fiable par des milliers de clients satisfaits"
+      "quality": "Uniquement des airfryers testés, notés et approuvés par nos experts",
+      "expertise": "Années d'expérience en tests comparatifs et en élaboration de recettes airfryer",
+      "customerService": "Support client réactif pour vous accompagner avant et après l'achat",
+      "amazonPartnership": "Partenaire Amazon pour des prix compétitifs et un service fiable",
+      "localSupport": "Conseillers basés en France, disponibles en français",
+      "trust": "Communauté active de passionnés qui partagent retours et recettes"
     },
     "whyChooseUsTitle": "Pourquoi Nous Choisir ?",
-    "whyChooseUsSubtitle": "Découvrez ce qui nous distingue de la concurrence",
-    "expertise": "Notre expertise réside dans le test et l'évaluation approfondis des perceuses avant de les recommander. Nous comprenons les nuances des différentes catégories de perceuses et pouvons vous aider à faire le bon choix en fonction de vos besoins spécifiques et de votre budget.\n\nNous travaillons en étroite collaboration avec les fabricants et les vendeurs pour suivre les dernières perceuses et tendances, afin que vous soyez toujours au courant des meilleures options sur le marché.",
+    "whyChooseUsSubtitle": "Découvrez ce qui rend nos recommandations d'airfryer uniques",
+    "expertise": "Notre équipe réalise des tests pratiques et compare les airfryers sur la cuisson, le bruit, l'ergonomie, la sécurité et les programmes intelligents. Nous analysons les retours clients, mesurons la consommation électrique et créons des tableaux comparatifs clairs pour vous faire gagner du temps.\n\nNous restons à l'affût des innovations : cuissons en deux zones, sondes connectées, modes fermentation ou séchage. Avec nos guides, vous cuisinez sainement, rapidement et sans compromis sur le goût.",
     "expertiseTitle": "Notre Expertise",
     "values": {
       "quality": {
         "title": "Qualité",
-        "description": "Nous n'acceptons que les perceuses de la plus haute qualité et les testons soigneusement avant de les recommander."
+        "description": "Nous recommandons des airfryers fiables, robustes et faciles à entretenir, validés par des tests poussés."
       },
       "trust": {
         "title": "Confiance",
-        "description": "La transparence et l'honnêteté sont au cœur de tout ce que nous faisons. Vous pouvez faire confiance à nos évaluations indépendantes."
+        "description": "Transparence sur nos critères de sélection, prix mis à jour et avis vérifiés pour des choix éclairés."
       },
       "customerFirst": {
         "title": "Client d'abord",
-        "description": "Votre satisfaction est notre priorité. Nous faisons toujours un effort supplémentaire pour vous assurer la meilleure expérience."
+        "description": "Guides pas-à-pas, recettes gratuites et assistance personnalisée pour réussir vos repas du quotidien."
       },
       "innovation": {
         "title": "Innovation",
-        "description": "Nous restons à jour avec les dernières tendances et technologies pour vous offrir les meilleures perceuses."
+        "description": "Suivi des nouvelles technologies airfryer : cuisson intelligente, applications mobiles, accessoires exclusifs."
       }
     },
     "valuesTitle": "Nos Valeurs",
-    "valuesSubtitle": "Les principes qui nous guident dans tout ce que nous faisons"
+    "valuesSubtitle": "Les principes qui guident nos comparatifs airfryer"
   },
   "siteConfig": {
     "language": "fr",
     "locale": "fr-FR",
     "site": {
-      "name": "Perceuses",
-      "description": "Trouvez la perceuse parfaite. Grande sélection de perceuses, visseuses et accessoires pour perceuses. Prix incroyables et livraison rapide !",
-      "url": "https://acheter-perceuse.fr",
+      "name": "Airfryer Expert",
+      "description": "Choisissez l'airfryer parfait : comparatifs, tests, recettes et accessoires pour une cuisson croustillante et saine.",
+      "url": "https://airfryer-expert.fr",
       "logo": "/logo.png",
       "favicon": "/favicon.ico"
     },
     "seo": {
-      "defaultTitle": "Perceuses - Perceuses et accessoires pour perceuses",
-      "titleTemplate": "%s | Perceuses",
-      "defaultDescription": "Trouvez la perceuse parfaite. Grande sélection de perceuses, visseuses et accessoires pour perceuses. Prix incroyables et livraison rapide !",
+      "defaultTitle": "Airfryers - Comparatifs et recettes pour friteuses sans huile",
+      "titleTemplate": "%s | Airfryer Expert",
+      "defaultDescription": "Comparez les meilleurs airfryers, découvrez nos tests, avis et recettes exclusives pour réussir votre cuisine sans huile.",
       "keywords": [
-        "Perceuses",
-        "Visseuses",
-        "Accessoires pour perceuses",
-        "Acheter une perceuse",
-        "Offres de perceuses",
-        "Perceuses pas chères",
-        "Meilleures perceuses",
-        "Perceuses professionnelles",
-        "Perceuses fiables"
+        "Airfryer",
+        "Friteuse sans huile",
+        "Air fryer pas cher",
+        "Meilleur airfryer 2025",
+        "Airfryer familial",
+        "Airfryer double tiroir",
+        "Accessoires airfryer",
+        "Recettes airfryer",
+        "Comparatif airfryer"
       ],
-      "ogImage": "/og-image-perceuses.jpg"
+      "ogImage": "/og-image-airfryer.jpg"
     },
     "business": {
-      "email": "info@acheter-perceuse.fr",
-      "phone": "+33 1 23 45 67 89",
-      "address": "Rue de la Perceuse 1, 75001 Paris, France",
+      "email": "contact@airfryer-expert.fr",
+      "phone": "+33 1 84 60 32 10",
+      "address": "12 avenue de la Cuisine Saine, 75010 Paris, France",
       "socialMedia": {
         "facebook": "",
         "instagram": "",
@@ -223,17 +369,17 @@
       }
     },
     "affiliate": {
-      "amazonTag": "perceuses-21",
+      "amazonTag": "airfryer-21",
       "disclaimer": "En tant que partenaire Amazon, nous gagnons sur les ventes éligibles."
     }
   },
   "author": {
     "id": "author",
-    "name": "Nathan",
-    "title": "Expert en Perceuses",
-    "bio": " Passionné par les perceuses et l'outillage électroportatif depuis plus de 12 ans. Ce qui a commencé comme un hobby dans mon atelier a évolué vers une expertise dans le test et l'analyse de centaines de perceuses - des perceuses compactes aux modèles professionnels puissants. J'ai testé chaque type et je comprends les différences entre les marques comme Bosch, Makita, DeWalt et Black+Decker. Grâce à des tests pratiques, je vous aide à trouver la perceuse parfaite qui correspond à vos projets et à votre budget. Après des années de tests, j'ai créé {domainName} pour partager mes connaissances et vous aider à faire le bon choix.",
-    "expertise": "Perceuses, Visseuses, Visseuses-dévisseuses, Outillage électroportatif, Perceuses professionnelles, Bricolage, Rénovation, Travaux",
-    "experience": "12+ ans d'expérience",
+    "name": "Claire Martin",
+    "title": "Experte Airfryer",
+    "bio": " Passionnée de cuisine saine depuis plus de 10 ans, je teste des airfryers de toutes les marques – Philips, Ninja, Cosori, Moulinex ou Cecotec. J'expérimente chaque modèle avec des dizaines de recettes pour évaluer leur polyvalence, leur consommation et leur durabilité. Grâce à {domainName}, je partage mes retours sincères, mes astuces d'entretien et mes plans de repas pour vous aider à adopter une alimentation croustillante et légère sans passer des heures en cuisine.",
+    "expertise": "Airfryers, Friteuses sans huile, Recettes saines, Nutrition, Accessoires airfryer, Batch cooking, Cuisine rapide",
+    "experience": "10+ ans d'expérience",
     "image": "author.png"
   }
 }

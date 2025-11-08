@@ -150,7 +150,7 @@ const CategoryPage: React.FC = () => {
         );
         
         // Load category content if available
-        // Products are loaded but not displayed as cards - only Top 7 products are shown
+        // Products are loaded but not displayed as cards - only Top 10 products are shown
         try {
           const contentResponse = await fetch(`/api/category-content/${fullSlug}`);
           if (contentResponse.ok) {
@@ -204,7 +204,7 @@ const CategoryPage: React.FC = () => {
   }, [categoryContent?.top3Products]);
 
   // Products are now only used for data purposes, not displayed as cards
-  // Top 7 products are displayed instead via categoryContent
+  // Top 10 products are displayed instead via categoryContent
 
 
   if (isLoading) {
@@ -242,19 +242,6 @@ const CategoryPage: React.FC = () => {
     <Layout categories={categories}>
       {/* Hero Section removed as requested */}
 
-      {/* Breadcrumb */}
-      <div className="bg-orange-50/90 backdrop-blur-sm border-b border-orange-200/60">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-4">
-          <nav className="flex items-center space-x-2 text-sm">
-            <Link href="/" className="text-orange-600 hover:text-orange-700 transition-colors font-medium">
-              {getString('navigation.home')}
-            </Link>
-            <ChevronRight className="w-4 h-4 text-orange-400" />
-            <span className="font-semibold text-orange-800">{category.name}</span>
-          </nav>
-        </div>
-      </div>
-
       {/* Top Products Showcase */}
       {categoryContent?.top3Products && (
         <div
@@ -275,20 +262,6 @@ const CategoryPage: React.FC = () => {
       {categoryContent && (
         <div className="bg-slate-50 py-16 border-t border-slate-100">
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div className="relative w-full h-56 sm:h-72 md:h-80 mb-12 overflow-hidden rounded-[32px]">
-              <div className="relative h-full">
-                <Image
-                  src="/hero2.png"
-                  alt={`${category?.name || 'Guide d\'achat airfryer'} visuel 1`}
-                  fill
-                  className="object-cover"
-                  style={{ objectPosition: 'center 65%' }}
-                  sizes="100vw"
-                  priority={false}
-                />
-              </div>
-            </div>
-
             <div className="grid gap-12 lg:grid-cols-2">
               <div className="space-y-10">
                 <div className="relative w-full h-56 sm:h-72 md:h-80 overflow-hidden rounded-[32px]">
@@ -298,7 +271,7 @@ const CategoryPage: React.FC = () => {
                       alt={`${category?.name || 'Guide d\'achat airfryer'} visuel 2`}
                       fill
                       className="object-cover"
-                      style={{ objectPosition: 'center 65%' }}
+                      style={{ objectPosition: 'center 50%' }}
                       sizes="(max-width: 768px) 100vw, 768px"
                       priority={false}
                     />
@@ -309,7 +282,7 @@ const CategoryPage: React.FC = () => {
                       alt={`${category?.name || 'Guide d\'achat airfryer'} visuel 2`}
                       fill
                       className="object-cover"
-                      style={{ objectPosition: 'center 65%' }}
+                      style={{ objectPosition: 'center 50%' }}
                       sizes="50vw"
                       priority={false}
                     />
@@ -547,6 +520,18 @@ const CategoryPage: React.FC = () => {
           </div>
         </div>
       )}
+      {/* Breadcrumb */}
+      <div className="bg-orange-50/90 backdrop-blur-sm border-t border-orange-200/60">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-4">
+          <nav className="flex items-center space-x-2 text-sm">
+            <Link href="/" className="text-orange-600 hover:text-orange-700 transition-colors font-medium">
+              {getString('navigation.home')}
+            </Link>
+            <ChevronRight className="w-4 h-4 text-orange-400" />
+            <span className="font-semibold text-orange-800">{category.name}</span>
+          </nav>
+        </div>
+      </div>
     </Layout>
   );
 };

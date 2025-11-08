@@ -1,9 +1,10 @@
 'use client';
 
-import React, { useState, useEffect } from 'react';
+import React, { useState, useEffect, useMemo } from 'react';
 import Image from 'next/image';
 import { Star, Award, Clock, ChevronDown, ChevronUp } from 'lucide-react';
 import generalStrings from '../locales/general.json';
+import { getString } from '../lib/utils';
 
 interface Top3Product {
   rank: number;
@@ -113,8 +114,9 @@ const Top3Products: React.FC<Top3ProductsProps> = ({ title, products }) => {
     return null;
   }
 
-  // Display up to 7 products (changed to Top 7 for better SEO)
-  const limitedProducts = products.slice(0, 7);
+  // Display up to 10 products for richer rankings while keeping the layout manageable
+  const MAX_PRODUCTS = 10;
+  const limitedProducts = products.slice(0, MAX_PRODUCTS);
   
   // Generate consistent discount for each product (25-35%)
   const productDiscounts = limitedProducts.map((_, index) => {
@@ -128,59 +130,91 @@ const Top3Products: React.FC<Top3ProductsProps> = ({ title, products }) => {
     setOpenIndex(prev => (prev === index ? null : index));
   };
 
+  const categoryName = useMemo(() => {
+    if (!title) return '';
+    const match = title.match(/Avis, tests ?: ?les meilleurs\s+(.*)/i);
+    if (match && match[1]) {
+      return match[1].trim();
+    }
+    return title.trim();
+  }, [title]);
+
+  const heroTitle = getString('topProducts.hero.title', { categoryName });
+  const heroDescription = getString('topProducts.hero.description', { categoryName });
+
   return (
     <div className="bg-white rounded-3xl shadow-xl border border-orange-200/80 overflow-hidden">
-      <div className="bg-gradient-to-r from-[#FF9900] to-[#FFB84D] px-5 py-4">
-        <div className="flex flex-col md:flex-row md:items-center md:justify-between gap-3">
-          <h2 className="text-xl md:text-2xl font-bold text-white drop-shadow-sm">
-            {title}
-          </h2>
-          <p className="text-sm text-white/90 md:text-base">
-            Classement mis à jour avec les meilleures offres Amazon disponibles.
-          </p>
+      <div className="px-4 pt-5 sm:px-6 lg:px-8 lg:pt-8">
+        <div className="relative overflow-hidden rounded-[36px] border border-orange-100 bg-white">
+          {/* Mobile Layout */}
+          <div className="lg:hidden space-y-2">
+            <div className="relative h-[220px] w-full overflow-hidden rounded-3xl bg-white">
+              <Image
+                src="/hero2.png"
+                alt={`${title} visuel`}
+                fill
+                className="object-contain translate-y-[-18%]"
+                style={{ objectPosition: 'center' }}
+                loading="lazy"
+                sizes="100vw"
+              />
+            </div>
+
+            <div className="bg-white px-6 py-6 flex flex-col justify-center items-center space-y-2 rounded-[32px] relative z-10 w-fit mx-auto min-w-[240px] max-w-xs shadow-lg border border-orange-100">
+              <h2 className="text-xl font-bold text-[#FF8A00] leading-snug tracking-tight text-center">
+                {heroTitle}
+              </h2>
+              <p className="text-sm text-[#232F3E] leading-relaxed font-medium text-center">
+                {heroDescription}
+              </p>
+            </div>
+          </div>
+
+          {/* Desktop Layout */}
+          <div className="hidden lg:block">
+            <div className="absolute inset-0 grid grid-cols-3 items-stretch z-0">
+              <div className="bg-white p-4 flex items-center justify-center translate-x-4 -translate-y-10">
+                <Image
+                  src="/hero2.png"
+                  alt={`${title} visuel 1`}
+                  width={800}
+                  height={600}
+                  className="w-auto h-auto max-w-md"
+                  loading="lazy"
+                  sizes="33vw"
+                />
+              </div>
+              <div />
+              <div className="bg-white p-4 flex items-center justify-center -translate-x-4 -translate-y-10">
+                <Image
+                  src="/hero1.png"
+                  alt={`${title} visuel 2`}
+                  width={800}
+                  height={600}
+                  className="w-auto h-auto max-w-md"
+                  loading="lazy"
+                  sizes="33vw"
+                />
+              </div>
+            </div>
+
+            <div className="relative z-10 grid grid-cols-3 gap-0 items-center py-12">
+              <div className="h-full" />
+              <div className="bg-white px-10 py-10 flex flex-col justify-center items-center space-y-3 rounded-[40px] mx-auto w-fit min-w-[300px] max-w-md shadow-xl border border-orange-100">
+                <h2 className="text-3xl font-bold text-[#FF8A00] leading-tight tracking-tight text-center">
+                  {heroTitle}
+                </h2>
+                <p className="text-sm text-[#232F3E] leading-relaxed font-medium text-center px-2">
+                  {heroDescription}
+                </p>
+              </div>
+              <div className="h-full" />
+            </div>
+          </div>
         </div>
       </div>
 
-      <div className="bg-white h-2" aria-hidden />
-
-      <div className="md:hidden relative w-full h-56 sm:h-72">
-        <Image
-          src="/hero3.png"
-          alt={title}
-          fill
-          className="object-cover"
-          style={{ objectPosition: 'center 65%' }}
-          sizes="(max-width: 768px) 100vw, 768px"
-          priority={false}
-        />
-      </div>
-
-      <div className="hidden md:grid grid-cols-2 gap-0 h-56 lg:h-72 overflow-hidden">
-        <div className="relative h-full">
-          <Image
-            src="/hero2.png"
-            alt={`${title} visuel 1`}
-            fill
-            className="object-cover"
-            style={{ objectPosition: 'center 65%' }}
-            sizes="50vw"
-            priority={false}
-          />
-        </div>
-        <div className="relative h-full">
-          <Image
-            src="/hero3.png"
-            alt={`${title} visuel 2`}
-            fill
-            className="object-cover"
-            style={{ objectPosition: 'center 65%' }}
-            sizes="50vw"
-            priority={false}
-          />
-        </div>
-      </div>
-
-      <div className="px-4 py-5 sm:px-5 sm:py-6 lg:px-8">
+      <div id="top-products-grid" className="px-4 py-5 sm:px-5 sm:py-6 lg:px-8">
         <div className="grid gap-5 md:grid-cols-2">
           {limitedProducts.map((product, index) => {
             const discount = productDiscounts[index];

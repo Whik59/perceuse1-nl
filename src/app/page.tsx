@@ -1,6 +1,5 @@
-import { getProducts } from '../../lib/getProducts';
 import { getCategories } from '../../lib/getCategories';
-import { Product, Category } from '../../lib/types';
+import { Category } from '../../lib/types';
 import HomeClient from './HomeClient';
 import { generateHomepageSEO } from '../../lib/seo';
 import { getLocalizedSiteConfig } from '../../lib/utils';
@@ -51,10 +50,9 @@ export const revalidate = 86400;
 
 const HomePage = async () => {
   // Fetch data on the server
-  const products: Product[] = getProducts();
   const categories: Category[] = await getCategories();
 
-  return <HomeClient products={products} categories={categories} />;
+  return <HomeClient categories={categories} />;
 };
 
 export default HomePage;
