@@ -36,6 +36,7 @@ airfryer crispy
 airfryer cuisinart
 airfryer deime
 airfryer digital
+airfryer dish
 airfryer double
 airfryer dual
 airfryer duo
@@ -78,7 +79,6 @@ airfryer large
 airfryer lekue
 airfryer lidl
 airfryer light
-airfryer liner
 airfryer livoo
 airfryer long
 airfryer masterpro
@@ -99,6 +99,7 @@ airfryer panana
 airfryer panasonic
 airfryer paper
 airfryer papier
+airfryer petite
 airfryer petra
 airfryer philips
 airfryer phillips
@@ -111,9 +112,9 @@ airfryer protection
 airfryer rack
 airfryer recette
 airfryer retro
-airfryer rosa
 airfryer rose
 airfryer russel
+airfryer saba
 airfryer salter
 airfryer samsung
 airfryer seb

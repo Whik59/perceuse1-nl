@@ -664,21 +664,21 @@ const Header: React.FC<HeaderProps> = ({
                       <div 
                         className={`absolute top-full ${positioningClass} pt-4 z-50`}
                         style={{ width: dropdownWidth }}
-                        onMouseEnter={() => handleDropdownEnter(category.categoryId || 0)}
-                        onMouseLeave={handleDropdownLeave}
-                      >
-                        {/* Invisible bridge */}
-                        <div className="absolute top-0 left-0 right-0 h-4 bg-transparent"></div>
+                      onMouseEnter={() => handleDropdownEnter(category.categoryId || 0)}
+                      onMouseLeave={handleDropdownLeave}
+                    >
+                      {/* Invisible bridge */}
+                      <div className="absolute top-0 left-0 right-0 h-4 bg-transparent"></div>
+                      
+                      {/* Luxury dropdown content */}
+                      <div className="bg-white shadow-xl border border-gray-100/50 backdrop-blur-xl rounded-none overflow-hidden">
+                        {/* Dropdown header */}
+                        <div className="bg-gray-50/30 px-5 py-3 border-b border-gray-100/50">
+                          <h3 className="text-xs font-medium text-gray-500 uppercase tracking-[1px] letter-spacing-wide">
+                            {category.name || category.categoryNameCanonical}
+                          </h3>
+                        </div>
                         
-                        {/* Luxury dropdown content */}
-                        <div className="bg-white shadow-xl border border-gray-100/50 backdrop-blur-xl rounded-none overflow-hidden">
-                          {/* Dropdown header */}
-                          <div className="bg-gray-50/30 px-5 py-3 border-b border-gray-100/50">
-                            <h3 className="text-xs font-medium text-gray-500 uppercase tracking-[1px] letter-spacing-wide">
-                              {category.name || category.categoryNameCanonical}
-                            </h3>
-                          </div>
-                          
                           {/* Dropdown items in columns */}
                           <div className="py-1 flex">
                             {columns.map((column, columnIndex) => (
@@ -687,48 +687,48 @@ const Header: React.FC<HeaderProps> = ({
                                 className={`flex-1 ${columnIndex < columns.length - 1 ? 'border-r border-gray-100/50' : ''}`}
                               >
                                 {column.map((subcategory, index) => {
-                                  const sampleProduct = subcategoryProducts[subcategory.categoryId || 0];
-                                  return (
-                                    <Link
-                                      key={subcategory.categoryId}
-                                      href={`/category/${subcategory.slug}`}
-                                      className="group/item flex items-center space-x-3 px-5 py-3 text-xs font-light text-gray-700 hover:text-gray-900 hover:bg-gray-50/50 transition-all duration-300 border-b border-gray-50/50 last:border-b-0"
-                                    >
-                                      {/* Product Image */}
-                                      <div className="flex-shrink-0 w-8 h-8 rounded-md overflow-hidden bg-gray-100">
-                                        {sampleProduct?.imagePaths && sampleProduct.imagePaths.length > 0 ? (
-                                          <Image
-                                            src={sampleProduct.imagePaths[0]}
-                                            alt={sampleProduct.title || subcategory.name || ''}
-                                            width={32}
-                                            height={32}
-                                            className="w-full h-full object-cover"
-                                            loading="lazy"
-                                            sizes="32px"
-                                          />
-                                        ) : (
-                                          <div className="w-full h-full flex items-center justify-center bg-gray-200">
-                                            <Package className="w-4 h-4 text-gray-400" />
-                                          </div>
-                                        )}
-                                      </div>
-                                      
-                                      {/* Category Name */}
-                                      <span className="relative tracking-[0.3px] uppercase flex-1">
-                                        {subcategory.name || subcategory.categoryNameCanonical}
-                                      </span>
-                                      
-                                      {/* Arrow */}
-                                      <svg className="w-3 h-3 opacity-0 group-hover/item:opacity-60 transition-all duration-300 transform translate-x-2 group-hover/item:translate-x-0" fill="none" stroke="currentColor" viewBox="0 0 24 24" strokeWidth={1.5}>
-                                        <path strokeLinecap="round" strokeLinejoin="round" d="M9 5l7 7-7 7" />
-                                      </svg>
-                                    </Link>
-                                  );
-                                })}
-                              </div>
-                            ))}
-                          </div>
+                            const sampleProduct = subcategoryProducts[subcategory.categoryId || 0];
+                            return (
+                              <Link
+                                key={subcategory.categoryId}
+                                href={`/category/${subcategory.slug}`}
+                                className="group/item flex items-center space-x-3 px-5 py-3 text-xs font-light text-gray-700 hover:text-gray-900 hover:bg-gray-50/50 transition-all duration-300 border-b border-gray-50/50 last:border-b-0"
+                              >
+                                {/* Product Image */}
+                                <div className="flex-shrink-0 w-8 h-8 rounded-md overflow-hidden bg-gray-100">
+                                  {sampleProduct?.imagePaths && sampleProduct.imagePaths.length > 0 ? (
+                                    <Image
+                                      src={sampleProduct.imagePaths[0]}
+                                      alt={sampleProduct.title || subcategory.name || ''}
+                                      width={32}
+                                      height={32}
+                                      className="w-full h-full object-cover"
+                                      loading="lazy"
+                                      sizes="32px"
+                                    />
+                                  ) : (
+                                    <div className="w-full h-full flex items-center justify-center bg-gray-200">
+                                      <Package className="w-4 h-4 text-gray-400" />
+                                    </div>
+                                  )}
+                                </div>
+                                
+                                {/* Category Name */}
+                                <span className="relative tracking-[0.3px] uppercase flex-1">
+                                  {subcategory.name || subcategory.categoryNameCanonical}
+                                </span>
+                                
+                                {/* Arrow */}
+                                <svg className="w-3 h-3 opacity-0 group-hover/item:opacity-60 transition-all duration-300 transform translate-x-2 group-hover/item:translate-x-0" fill="none" stroke="currentColor" viewBox="0 0 24 24" strokeWidth={1.5}>
+                                  <path strokeLinecap="round" strokeLinejoin="round" d="M9 5l7 7-7 7" />
+                                </svg>
+                              </Link>
+                            );
+                          })}
                         </div>
+                            ))}
+                      </div>
+                    </div>
                       </div>
                     );
                   })()}

@@ -28,7 +28,17 @@ export interface CategoryContent {
   subcategoryComparison?: {
     title: string;
     commonFeatures?: string;
-    comparison: string;
+    comparison?: string;
+    comparisonSummary?: string;
+    sections?: Array<{
+      name: string;
+      summary: string;
+      pros?: string[];
+      cons?: string[];
+      bestFor?: string[];
+      verdict?: string;
+    }>;
+    decisionTips?: string[];
   } | null;
   buyingGuide?: {
     title: string;

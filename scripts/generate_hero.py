@@ -318,8 +318,7 @@ def generate_all_hero_images(keyword):
     
     hero_images = {
         "home": ["hero.png", "hero1.png"],
-        "category": ["hero2.png", "hero3.png"],
-        "product": ["hero4.png", "hero5.png"]
+        "category": ["hero2.png", "hero3.png"]
     }
     
     results = []
@@ -344,7 +343,7 @@ def main():
     parser = argparse.ArgumentParser(description="Generate hero images using Gemini AI.")
     parser.add_argument('keyword', type=str, help="Main keyword/theme for the hero images (e.g., massagegeräte, headphones)")
     parser.add_argument('--english-keyword', type=str, help="English keyword for AI generation (prevents misinterpretation, e.g., 'sofa' instead of 'canapé')")
-    parser.add_argument('--page-type', type=str, choices=['home', 'category', 'product', 'all'], 
+    parser.add_argument('--page-type', type=str, choices=['home', 'category', 'all'], 
                        default='all', help="Page type to generate images for (default: all)")
     parser.add_argument('--output', type=str, help="Output path for specific image (only used with single page-type)")
     

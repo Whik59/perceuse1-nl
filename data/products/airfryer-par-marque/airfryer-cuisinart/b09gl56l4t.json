@@ -1,0 +1,46 @@
+{
+  "productId": "B09GL56L4T",
+  "name": "Comp Airfryer/Oven -TOA-26",
+  "slug": "comp-airfryeroven-toa-26",
+  "description": "",
+  "shortDescription": "Comp Airfryer/Oven -TOA-26",
+  "price": "344.0",
+  "compareAtPrice": 395,
+  "images": [
+    "https://m.media-amazon.com/images/I/81vBm6LjSCL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/81z9lmXjEbL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/810iXHk-GUL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/71UK3iyWTWL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/81zJpF58UzL._AC_SL1500_.jpg"
+  ],
+  "videos": [],
+  "category": "Airfryer Cuisinart",
+  "tags": [
+    "visiter la boutique cuisinart",
+    "airfryer cuisinart"
+  ],
+  "amazonUrl": "https://amazon.fr/dp/B09GL56L4T/?tag=clickclickh01-21",
+  "amazonASIN": "B09GL56L4T",
+  "affiliateId": "clickclickh01-21",
+  "originalAmazonTitle": "Comp Airfryer/Oven -TOA-26",
+  "amazonPrice": "344.0€",
+  "amazonRating": 4.2,
+  "amazonReviewCount": 1,
+  "brand": "Visiter la boutique CUISINART",
+  "seo": {
+    "title": "",
+    "description": "",
+    "keywords": []
+  },
+  "reviews": {
+    "averageRating": 4.2,
+    "totalReviews": 1,
+    "breakdown": {
+      "5": 60,
+      "4": 25,
+      "3": 10,
+      "2": 3,
+      "1": 2
+    }
+  }
+}

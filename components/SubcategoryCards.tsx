@@ -16,12 +16,14 @@ interface SubcategoryCardsProps {
   categories: Category[];
   parentCategoryId: number;
   title?: string;
+  onImagesLoaded?: (images: Record<number, SubcategoryWithImage>) => void;
 }
 
 const SubcategoryCards: React.FC<SubcategoryCardsProps> = ({ 
   categories, 
   parentCategoryId, 
-  title = getString('subcategoryCards.title') 
+  title = getString('subcategoryCards.title'),
+  onImagesLoaded
 }) => {
   const [subcategoriesWithImages, setSubcategoriesWithImages] = useState<SubcategoryWithImage[]>([]);
   const [isLoading, setIsLoading] = useState(true);
@@ -88,11 +90,21 @@ const SubcategoryCards: React.FC<SubcategoryCardsProps> = ({
       }
 
       setSubcategoriesWithImages(subcategoriesWithImages);
+
+      if (onImagesLoaded) {
+        const imageMap: Record<number, SubcategoryWithImage> = {};
+        for (const subcategory of subcategoriesWithImages) {
+          if (subcategory.categoryId) {
+            imageMap[subcategory.categoryId] = subcategory;
+          }
+        }
+        onImagesLoaded(imageMap);
+      }
       setIsLoading(false);
     };
 
     loadSubcategoryImages();
-  }, [subcategoriesKey]); // Only depend on the stable key
+  }, [subcategoriesKey, onImagesLoaded]); // Only depend on the stable key
 
   // Don't render if no subcategories
   if (subcategories.length === 0) {

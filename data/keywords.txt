@@ -18,8 +18,10 @@ airfryer avec fenetre
 airfryer avec séparateur amovible
 airfryer avec vitre
 airfryer bac
+airfryer bac amovible
 airfryer bac céramique
 airfryer bac en verre
+airfryer bac modulable
 airfryer baking
 airfryer baking paper
 airfryer barbecue
@@ -98,6 +100,8 @@ airfryer deux compartiments ninja
 airfryer deux etages
 airfryer deux tiroirs
 airfryer digital
+airfryer dish
+airfryer disposable paper
 airfryer double
 airfryer double bac
 airfryer double bac vertical
@@ -196,7 +200,6 @@ airfryer le robot qui cuit tout
 airfryer lekue
 airfryer lidl
 airfryer light
-airfryer liner
 airfryer livoo
 airfryer livoo 10l
 airfryer livre recette
@@ -249,6 +252,7 @@ airfryer papier cuisson réutilisable
 airfryer papier cuisson silicone
 airfryer petit format
 airfryer petit format 2l
+airfryer petite
 airfryer petite taille
 airfryer petra
 airfryer philips
@@ -268,11 +272,10 @@ airfryer pizza avec fenetre
 airfryer pizza moulinex
 airfryer plastique
 airfryer plat silicone
-airfryer pour 6 personnes
-airfryer pour camping car
 airfryer pour cookeo
 airfryer pour deux
 airfryer pour les nuls
+airfryer pour pizza
 airfryer princess
 airfryer proline
 airfryer protection
@@ -281,7 +284,6 @@ airfryer recette
 airfryer recette moulinex
 airfryer recipe book
 airfryer retro
-airfryer rosa
 airfryer rose
 airfryer russel
 airfryer russel hobbs
@@ -290,10 +292,10 @@ airfryer russell hobbs 6l
 airfryer russell hobbs 8l
 airfryer russell hobbs satisfyer
 airfryer russell hobbs xxl
+airfryer saba
 airfryer salter
 airfryer salter 1760
 airfryer samsung
-airfryer sans bpa
 airfryer sans huile
 airfryer sans pfas
 airfryer sans pfas sans bpa
@@ -334,6 +336,7 @@ airfryer tefal
 airfryer tefal 4,2l
 airfryer tefal accessoires
 airfryer tefal easy fry
+airfryer tefal easy fry xl surface
 airfryer tefal moulinex easy fry dual xxl 11l ez942hf0
 airfryer tefal xxl
 airfryer temps de cuisson

@@ -12,7 +12,7 @@ import SubcategoryCards from '../../../../components/SubcategoryCards';
 import ComparisonTable from '../../../../components/ComparisonTable';
 import BuyingGuide from '../../../../components/BuyingGuide';
 import InternalLinks from '../../../../components/InternalLinks';
-import SmartLinkedText from '../../../../components/SmartLinkedText';
+import CategoryContentAccordion from '../../../../components/CategoryContentAccordion';
 import Author from '../../../../components/Author';
 import { Product, Category, CartState } from '../../../../lib/types';
 import { getString, formatCurrency } from '../../../../lib/utils';
@@ -25,7 +25,9 @@ import {
   Star,
   SlidersHorizontal,
   ChevronRight,
-  Package
+  Package,
+  ChevronDown,
+  ChevronUp
 } from 'lucide-react';
 
 interface FilterState {
@@ -62,6 +64,8 @@ const CategoryClient: React.FC<CategoryClientProps> = ({ category, categories, p
     const authorData = getAuthor();
     return authorData;
   });
+  const [openCategoryFaqIndex, setOpenCategoryFaqIndex] = useState<number | null>(0);
+  const [openContentFaqIndex, setOpenContentFaqIndex] = useState<number | null>(0);
 
   useEffect(() => {
     const loadCategoryData = async () => {
@@ -560,18 +564,55 @@ const CategoryClient: React.FC<CategoryClientProps> = ({ category, categories, p
               </h2>
               <div className="w-24 h-1 bg-gradient-to-r from-green-500 to-orange-600 mx-auto rounded-full"></div>
             </div>
-            
-            <div className="space-y-8">
-              {category.faq.map((item, index) => (
-                <div key={index} className="bg-slate-50 rounded-xl p-6 hover:shadow-md transition-shadow">
-                  <h3 className="text-lg font-semibold text-slate-900 mb-3">
-                    {item.question}
-                  </h3>
-                  <p className="text-slate-700 leading-relaxed">
-                    {item.answer}
-                  </p>
-                </div>
-              ))}
+
+            <div className="space-y-4">
+              {category.faq.map((item, index) => {
+                const isOpen = openCategoryFaqIndex === index;
+
+                return (
+                  <div
+                    key={index}
+                    className={`rounded-2xl border transition-all duration-200 ${
+                      isOpen
+                        ? 'border-orange-300 bg-orange-50 shadow-md'
+                        : 'border-slate-200 bg-white hover:border-orange-200 hover:bg-orange-50/40'
+                    }`}
+                  >
+                    <button
+                      type="button"
+                      onClick={() =>
+                        setOpenCategoryFaqIndex(prev => (prev === index ? null : index))
+                      }
+                      aria-expanded={isOpen}
+                      className="w-full px-4 sm:px-6 py-4 text-left flex items-center justify-between gap-4"
+                    >
+                      <div>
+                        <p className="text-xs uppercase tracking-wide text-orange-500 font-semibold">
+                          {`Question ${index + 1}`}
+                        </p>
+                        <h3 className="text-base sm:text-lg font-semibold text-slate-900 leading-snug">
+                          {item.question}
+                        </h3>
+                      </div>
+                      <div className="flex-shrink-0 text-orange-500">
+                        {isOpen ? (
+                          <ChevronUp className="w-5 h-5" />
+                        ) : (
+                          <ChevronDown className="w-5 h-5" />
+                        )}
+                      </div>
+                    </button>
+
+                    <div
+                      className={`px-4 sm:px-6 pb-5 text-slate-700 transition-all duration-200 ${
+                        isOpen ? 'block' : 'hidden'
+                      }`}
+                    >
+                      <p className="leading-relaxed">{item.answer}</p>
+                    </div>
+                  </div>
+                );
+              })}
             </div>
           </div>
         </div>
@@ -582,9 +623,18 @@ const CategoryClient: React.FC<CategoryClientProps> = ({ category, categories, p
         <div className="bg-slate-50 py-16 border-t border-slate-100">
           <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
             {/* Main Content */}
-            <article className="prose max-w-none prose-slate prose-lg">
-              <SmartLinkedText text={categoryContent.source} as="div" />
-            </article>
+            <div className="space-y-10">
+              <div className="relative w-full h-56 sm:h-72 md:h-80 rounded-3xl overflow-hidden shadow-lg ring-4 ring-orange-100">
+                <Image
+                  src="/hero3.png"
+                  alt={category?.name || 'Catégorie airfryer'}
+                  fill
+                  className="object-cover"
+                  sizes="(max-width: 768px) 100vw, 768px"
+                  priority={false}
+                />
+              </div>
+            </div>
             
             {/* FAQ Section */}
             {categoryContent.faq && categoryContent.faq.length > 0 && (
@@ -592,17 +642,54 @@ const CategoryClient: React.FC<CategoryClientProps> = ({ category, categories, p
                 <h2 className="text-3xl font-bold text-gray-900 mb-8 text-center">
                   {getString('support.faq.categoryTitle')}
                 </h2>
-                <div className="space-y-6">
-                  {categoryContent.faq.map((faq, index) => (
-                    <div key={index} className="bg-white rounded-lg shadow-sm border border-gray-200 p-6">
-                      <h3 className="text-lg font-semibold text-gray-900 mb-3">
-                        {faq.question}
-                      </h3>
-                      <p className="text-gray-700 leading-relaxed">
-                        {faq.answer}
-                      </p>
-                    </div>
-                  ))}
+                <div className="space-y-4">
+                  {categoryContent.faq.map((faq, index) => {
+                    const isOpen = openContentFaqIndex === index;
+
+                    return (
+                      <div
+                        key={index}
+                        className={`rounded-2xl border transition-all duration-200 ${
+                          isOpen
+                            ? 'border-emerald-300 bg-emerald-50 shadow-md'
+                            : 'border-slate-200 bg-white hover:border-emerald-200 hover:bg-emerald-50/40'
+                        }`}
+                      >
+                        <button
+                          type="button"
+                          onClick={() =>
+                            setOpenContentFaqIndex(prev => (prev === index ? null : index))
+                          }
+                          aria-expanded={isOpen}
+                          className="w-full px-4 sm:px-6 py-4 text-left flex items-center justify-between gap-4"
+                        >
+                          <div>
+                            <p className="text-xs uppercase tracking-wide text-emerald-500 font-semibold">
+                              {`Réponse experte ${index + 1}`}
+                            </p>
+                            <h3 className="text-base sm:text-lg font-semibold text-slate-900 leading-snug">
+                              {faq.question}
+                            </h3>
+                          </div>
+                          <div className="flex-shrink-0 text-emerald-500">
+                            {isOpen ? (
+                              <ChevronUp className="w-5 h-5" />
+                            ) : (
+                              <ChevronDown className="w-5 h-5" />
+                            )}
+                          </div>
+                        </button>
+
+                        <div
+                          className={`px-4 sm:px-6 pb-5 text-slate-700 transition-all duration-200 ${
+                            isOpen ? 'block' : 'hidden'
+                          }`}
+                        >
+                          <p className="leading-relaxed">{faq.answer}</p>
+                        </div>
+                      </div>
+                    );
+                  })}
                 </div>
               </div>
             )}

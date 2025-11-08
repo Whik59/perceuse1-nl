@@ -1,0 +1,46 @@
+{
+  "productId": "B0D5YFRZ65",
+  "name": "Airfryer KENWOOD HFM20.000MB",
+  "slug": "airfryer-kenwood-hfm20000mb",
+  "description": "",
+  "shortDescription": "Airfryer KENWOOD HFM20.000MB",
+  "price": "100.0",
+  "compareAtPrice": 114,
+  "images": [
+    "https://m.media-amazon.com/images/I/71fymxcMuCL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/71ni-TLjS4L._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/71ICtN31ThL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/41wtAdHvnmL._AC_.jpg",
+    "https://m.media-amazon.com/images/I/511VUpLcniL._AC_.jpg"
+  ],
+  "videos": [],
+  "category": "Airfryer Premium",
+  "tags": [
+    "visiter la boutique kenwood",
+    "airfryer premium"
+  ],
+  "amazonUrl": "https://amazon.fr/dp/B0D5YFRZ65/?tag=clickclickh01-21",
+  "amazonASIN": "B0D5YFRZ65",
+  "affiliateId": "clickclickh01-21",
+  "originalAmazonTitle": "Airfryer KENWOOD HFM20.000MB",
+  "amazonPrice": "100.0€",
+  "amazonRating": 4.7,
+  "amazonReviewCount": 284,
+  "brand": "Visiter la boutique Kenwood",
+  "seo": {
+    "title": "",
+    "description": "",
+    "keywords": []
+  },
+  "reviews": {
+    "averageRating": 4.7,
+    "totalReviews": 284,
+    "breakdown": {
+      "5": 60,
+      "4": 25,
+      "3": 10,
+      "2": 3,
+      "1": 2
+    }
+  }
+}

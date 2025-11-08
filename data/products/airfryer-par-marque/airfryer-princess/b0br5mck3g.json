@@ -1,0 +1,42 @@
+{
+  "productId": "B0BR5MCK3G",
+  "name": "Princess Aerofryer Freidora de Aire 5.5L 1400W",
+  "slug": "princess-aerofryer-freidora-de-aire-55l-1400w",
+  "description": "Friteuse à air sans huile 5,5 litres. | Arrêt automatique. | Panneau de commande numérique. | Panier amovible. | Revêtement antiadhésif de haute qualité.",
+  "shortDescription": "Princess Aerofryer Freidora de Aire 5.5L 1400W",
+  "price": "73.0",
+  "compareAtPrice": 83,
+  "images": [
+    "https://m.media-amazon.com/images/I/41S6Kl4+aoL._AC_UL320_.jpg"
+  ],
+  "videos": [],
+  "category": "Airfryer Princess",
+  "tags": [
+    "princess",
+    "airfryer princess"
+  ],
+  "amazonUrl": "https://amazon.fr/dp/B0BR5MCK3G/?tag=clickclickh01-21",
+  "amazonASIN": "B0BR5MCK3G",
+  "affiliateId": "clickclickh01-21",
+  "originalAmazonTitle": "Princess Aerofryer Freidora de Aire 5.5L 1400W",
+  "amazonPrice": "73.0€",
+  "amazonRating": 5.0,
+  "amazonReviewCount": 1,
+  "brand": "Princess",
+  "seo": {
+    "title": "",
+    "description": "",
+    "keywords": []
+  },
+  "reviews": {
+    "averageRating": 5.0,
+    "totalReviews": 1,
+    "breakdown": {
+      "5": 60,
+      "4": 25,
+      "3": 10,
+      "2": 3,
+      "1": 2
+    }
+  }
+}

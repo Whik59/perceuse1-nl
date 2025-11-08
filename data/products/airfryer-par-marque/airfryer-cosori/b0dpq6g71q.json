@@ -1,0 +1,46 @@
+{
+  "productId": "B0DPQ6G71Q",
+  "name": "COSORI Avatar Pro",
+  "slug": "cosori-avatar-pro",
+  "description": "COSORI Avatar Pro | COSORI Avatar Pro",
+  "shortDescription": "COSORI Avatar Pro",
+  "price": "203.0",
+  "compareAtPrice": 233,
+  "images": [
+    "https://m.media-amazon.com/images/I/71ttrZLTfOL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/719YhlJE+kL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/71qcC3u6MSL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/71P7rvnjFtL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/71L8af+vL-L._AC_SL1500_.jpg"
+  ],
+  "videos": [],
+  "category": "Airfryer Cosori",
+  "tags": [
+    "visiter la boutique cosori",
+    "airfryer cosori"
+  ],
+  "amazonUrl": "https://amazon.fr/dp/B0DPQ6G71Q/?tag=clickclickh01-21",
+  "amazonASIN": "B0DPQ6G71Q",
+  "affiliateId": "clickclickh01-21",
+  "originalAmazonTitle": "COSORI Avatar Pro",
+  "amazonPrice": "203.0€",
+  "amazonRating": 4.7,
+  "amazonReviewCount": 300,
+  "brand": "Visiter la boutique COSORI",
+  "seo": {
+    "title": "",
+    "description": "",
+    "keywords": []
+  },
+  "reviews": {
+    "averageRating": 4.7,
+    "totalReviews": 300,
+    "breakdown": {
+      "5": 60,
+      "4": 25,
+      "3": 10,
+      "2": 3,
+      "1": 2
+    }
+  }
+}

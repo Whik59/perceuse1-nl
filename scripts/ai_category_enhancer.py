@@ -99,6 +99,9 @@ class AICategoryEnhancer:
         
         # Cache for product lookup (slug -> amazonUrl)
         self._product_lookup_cache = None
+
+        # SEO configuration
+        self.max_product_name_words = 10
     
     def load_country_config(self):
         """Load country configuration from country-config.json"""
@@ -921,6 +924,13 @@ Respond ONLY with the HTML:"""
                 safe_print(f"[INFO] Generated {len(internal_links)} internal links for {category_name}")
             else:
                 safe_print(f"[INFO] No internal links generated for {category_name}")
+            
+            competitor_links = self.generate_competitor_links(category_name, category_id, parent_category_id)
+            if competitor_links:
+                enhanced_category['competitorLinks'] = competitor_links
+                safe_print(f"[INFO] Generated {len(competitor_links)} competitor links for {category_name}")
+            else:
+                safe_print(f"[INFO] No competitor links generated for {category_name}")
         else:
             safe_print(f"[SKIP] Main category (level 0) - skipping top 10 products, buying guide, comparison table, and subcategory comparison for {category_name}")
         
@@ -1009,9 +1019,11 @@ REQUIREMENTS:
 - Keywords: 8-12 relevant SEO keywords including long-tail variations (e.g., "{category_name.lower()} pas cher", "{category_name.lower()} haut de gamme", "meilleur {category_name.lower()}", "comparatif {category_name.lower()}")
 - FAQ: Exactly 11 questions people actually search on Google about "{category_name}" with helpful answers (max 50 words each)
 - Content: SEO-optimized HTML (500-600 words) with proper H2, H3 structure, lists, benefits, and natural keyword integration
+- Add a concluding "<h3>Sources externes</h3>" section in the HTML with bullet links to the external sources you provide
 - CRITICAL: Include long-tail keywords naturally throughout the content
 - CRITICAL: Use proper heading hierarchy: H2 for main sections, H3 for subsections
 - CRITICAL: NO comparison tables, NO product links in content
+- Provide at least 2 credible external sources (Pinterest inspiration board, official guide, expert blog, etc.) with name, url, and short description in an "externalSources" array
 - CRITICAL: Return ONLY valid JSON format - no markdown, no explanations
 {'- Product context: ' + product_context if product_context else ''}
 
@@ -1648,6 +1660,52 @@ RESPOND WITH ONLY THE JSON OBJECT - NO OTHER TEXT:"""
         
         return keywords if keywords else [category_lower.split()[0]] if category_lower.split() else []
     
+    def _extract_brand_tokens(self, name):
+        """Extract likely brand tokens from a category or product name for competitor linking"""
+        if not name:
+            return set()
+        
+        # Words to ignore (generic product/attribute terms)
+        generic_terms = {
+            'airfryer', 'friteuse', 'friteuses', 'chaise', 'chaises', 'table',
+            'tables', 'canapé', 'canapés', 'sofa', 'sofas', 'par', 'pour',
+            'avec', 'sans', 'type', 'taille', 'format', 'modèle', 'modele',
+            'modèles', 'modeles', 'collection', 'collections', 'usage',
+            'usages', 'prix', 'pas', 'cher', 'haut', 'milieu', 'gamme',
+            'couleur', 'couleurs', 'design', 'style', 'noir', 'blanc', 'acier',
+            'inox', 'inoxydable', 'stainless', 'steel', 'familial', 'compact',
+            'xl', 'xxl', 'mini', 'smart', 'connectée', 'connecte', 'connectée',
+            'connecte', 'premium', 'pro', 'plus', 'ultra', 'digital', 'numérique',
+            'numerique', 'verre', 'glass', 'bois', 'wood', 'plastique', 'plastic',
+            'accessoire', 'accessoires', 'kit', 'set', 'bundle',
+            'visiter', 'boutique', 'store', 'magasin', 'shop', 'official'
+        }
+        
+        tokens = set()
+        # Split on spaces, hyphens, slashes
+        words = re.split(r'[\s\-/]+', name)
+        for word in words:
+            clean = word.strip()
+            if not clean:
+                continue
+            clean_lower = clean.lower()
+            
+            # Skip numeric values or generic terms
+            if clean_lower in generic_terms:
+                continue
+            if any(char.isdigit() for char in clean_lower):
+                continue
+            
+            # Consider words with capital letters or fully uppercase as potential brands
+            is_capitalized = clean[0].isupper()
+            is_all_caps = clean.isupper()
+            has_internal_caps = any(ch.isupper() for ch in clean[1:])
+            
+            if is_capitalized or is_all_caps or has_internal_caps:
+                tokens.add(clean_lower)
+        
+        return tokens
+    
     def _filter_main_products(self, products_data, category_keywords, category_name):
         """Filter out accessories and keep only main products"""
         # Keywords that indicate accessories (in multiple languages)
@@ -1665,6 +1723,10 @@ RESPOND WITH ONLY THE JSON OBJECT - NO OTHER TEXT:"""
         
         filtered_products = []
         category_lower = category_name.lower()
+        
+        # Detect if the category name includes a specific brand (e.g., "Panasonic")
+        brand_tokens = self._extract_brand_tokens(category_name)
+        has_brand_constraint = len(brand_tokens) > 0
         
         for product in products_data:
             product_name = product.get('name', '').lower()
@@ -1692,6 +1754,21 @@ RESPOND WITH ONLY THE JSON OBJECT - NO OTHER TEXT:"""
                     has_main_keyword = any(cat_kw in product_description for cat_kw in category_keywords)
                 
                 if has_main_keyword:
+                    # Additional brand filtering for brand-focused categories
+                    if has_brand_constraint:
+                        product_brand_tokens = set()
+                        
+                        product_brand_field = product.get('brand', '')
+                        if product_brand_field:
+                            product_brand_tokens.update(self._extract_brand_tokens(product_brand_field))
+                        
+                        # Also check product name for brand tokens (some products include brand in name)
+                        product_brand_tokens.update(self._extract_brand_tokens(product.get('name', '')))
+                        
+                        if not product_brand_tokens or brand_tokens.isdisjoint(product_brand_tokens):
+                            safe_print(f"[FILTER] Excluding product (brand mismatch): {product.get('name', '')[:80]}... Expected brand(s): {', '.join(brand_tokens)} | Found: {', '.join(product_brand_tokens) if product_brand_tokens else 'none'}")
+                            continue
+                    
                     filtered_products.append(product)
                     safe_print(f"[FILTER] Keeping main product: {product.get('name', '')[:60]}...")
                 else:
@@ -1699,6 +1776,141 @@ RESPOND WITH ONLY THE JSON OBJECT - NO OTHER TEXT:"""
         
         return filtered_products
     
+    def _normalize_whitespace(self, text):
+        """Normalize whitespace for consistent formatting"""
+        if not text:
+            return ""
+        return re.sub(r'\s+', ' ', text).strip()
+
+    def _limit_words(self, text, max_words):
+        """Limit text to a maximum number of words"""
+        if not text:
+            return ""
+        words = text.split()
+        if len(words) <= max_words:
+            return text
+        return ' '.join(words[:max_words])
+
+    def _get_brand_token(self, product):
+        """Extract primary brand token from product data"""
+        brand_fields = [
+            product.get('brand', ''),
+            product.get('originalBrand', ''),
+            product.get('manufacturer', '')
+        ]
+        
+        for field in brand_fields:
+            if not field:
+                continue
+            cleaned = re.sub(r'visiter la boutique', '', field, flags=re.IGNORECASE)
+            cleaned = re.sub(r'boutique officelle', '', cleaned, flags=re.IGNORECASE)
+            cleaned = re.sub(r'boutique', '', cleaned, flags=re.IGNORECASE)
+            cleaned = self._normalize_whitespace(cleaned)
+            if cleaned:
+                return cleaned.split()[0]
+        
+        name = product.get('name') or ''
+        if name:
+            name_tokens = re.split(r'[,\-\|]', name, maxsplit=1)
+            first_segment = self._normalize_whitespace(name_tokens[0])
+            if first_segment:
+                return first_segment.split()[0]
+        return ""
+
+    def _ensure_brand_prefix(self, short_name, product):
+        """Ensure the brand token appears at the beginning of the short name"""
+        if not short_name:
+            return short_name
+        
+        brand_token = self._get_brand_token(product)
+        if not brand_token:
+            return short_name
+        
+        name_tokens = short_name.split()
+        token_lower = {token.lower() for token in name_tokens}
+        if brand_token.lower() not in token_lower:
+            short_name = f"{brand_token} {short_name}"
+        
+        # Remove duplicate brand tokens
+        unique_tokens = []
+        seen = set()
+        for token in short_name.split():
+            key = token.lower()
+            if key in seen:
+                continue
+            seen.add(key)
+            unique_tokens.append(token)
+        
+        return self._normalize_whitespace(' '.join(unique_tokens))
+
+    def _generate_seo_short_name(self, original_name, product=None):
+        """Generate a concise, SEO-friendly product name"""
+        if not original_name:
+            return ""
+        
+        name = self._normalize_whitespace(original_name)
+        
+        # Remove marketing phrases and redundant descriptors
+        replacements = {
+            r'\bAutocuiseur rapide\b': 'Multicuiseur',
+            r'\bFriteuse à air\b': 'Air Fryer',
+            r'\bFriteuse sans huile\b': 'Air Fryer',
+            r'\bFour Multifonction\b': 'Four',
+            r'\bmini[-\s]?four\b': 'Four',
+            r'\bportable\b': '',
+            r'\bavec\b': '',
+            r'\bRepas pour\b': '',
+            r'\bNoir et Cuivre\b': '',
+            r'\bpièces?\b': '',
+        }
+        for pattern, replacement in replacements.items():
+            name = re.sub(pattern, replacement, name, flags=re.IGNORECASE)
+        
+        # Keep primary segment before colon or vertical bar
+        for delimiter in ['|', ':']:
+            if delimiter in name:
+                name = name.split(delimiter)[0]
+        
+        # Keep first clause and include capacity if available
+        segments = [segment.strip() for segment in name.split(',') if segment.strip()]
+        if segments:
+            primary = segments[0]
+            capacity_segment = next(
+                (seg for seg in segments[1:] if re.search(r'\b\d+[.,]?\d*\s*[lL]\b', seg)),
+                ""
+            )
+            if capacity_segment:
+                primary = f"{primary} {capacity_segment}"
+            name = primary
+        
+        # Remove trailing product codes (e.g., ON400EUCP)
+        name = re.sub(r'\b[A-Z0-9]{4,}\b$', '', name).strip(' -_,')
+        
+        # Limit to configured maximum number of words
+        name = self._limit_words(name, self.max_product_name_words)
+        
+        if product:
+            name = self._ensure_brand_prefix(name, product)
+        
+        return self._normalize_whitespace(name)
+
+    def _compose_short_product_name(self, ai_name, product):
+        """Combine AI-generated name with heuristics to ensure concise, branded product titles"""
+        candidate = self._normalize_whitespace(ai_name)
+        
+        if candidate:
+            candidate = self._ensure_brand_prefix(candidate, product)
+            candidate = self._limit_words(candidate, self.max_product_name_words)
+        
+        if not candidate or len(candidate.split()) > self.max_product_name_words:
+            candidate = self._generate_seo_short_name(product.get('name', ''), product)
+        
+        if not candidate:
+            candidate = self._normalize_whitespace(product.get('name', ''))
+            candidate = self._limit_words(candidate, self.max_product_name_words)
+        
+        return candidate
+
     def _match_top3_with_product_data(self, top3_data, products_data):
         """Match AI-generated top 3 products with actual product data to ensure correct amazonUrl, images, and other fields"""
         if not top3_data or 'products' not in top3_data:
@@ -1743,9 +1955,7 @@ RESPOND WITH ONLY THE JSON OBJECT - NO OTHER TEXT:"""
                 ai_product['price'] = f"{best_match.get('price', '0')}€" if best_match.get('price') else ai_product.get('price', '')
                 ai_product['rating'] = f"{best_match.get('amazonRating', best_match.get('rating', 0))}/5" if best_match.get('amazonRating') or best_match.get('rating') else ai_product.get('rating', '')
                 
-                # Ensure name matches actual product name if available
-                if best_match.get('name'):
-                    ai_product['name'] = best_match.get('name')
+                ai_product['name'] = self._compose_short_product_name(ai_product.get('name', ''), best_match)
                 
                 matched_count += 1
         
@@ -1796,22 +2006,48 @@ RESPOND WITH ONLY THE JSON OBJECT - NO OTHER TEXT:"""
             # Generate comparison content
             language_name = self.language_map.get(self.output_language, self.output_language.title())
             
-            prompt = f"""Create a comparison between two subcategories: "{category_name}" VS "{comparison_name}"
+            prompt = f"""Create a structured comparison between two subcategories: "{category_name}" VS "{comparison_name}"
 
 REQUIREMENTS:
 - Write in {language_name}
-- Create a comprehensive comparison explaining the differences, similarities, and which one to choose
-- Include common features that both offer
-- Explain the key differences between the two
-- Provide guidance on when to choose each one
+- Output must be concise, scannable, and UX-friendly (no large paragraphs)
+- Use bullet lists for pros/cons and decision tips
+- Organize content into clear sections for each subcategory with accordion-friendly summaries
+- Provide 2-3 sentence overview for each subcategory, followed by bullet lists for "Points forts", "Limites", "Idéal pour"
+- Add short "Verdict" sentence for each subcategory
+- Include a final "DecisionTips" bullet list (3-4 actionable points)
+- Include one concise "comparisonSummary" (2-3 sentences) for users who skim
+- Keep total word count under 280-320 words
 - CRITICAL: Return ONLY valid JSON format - no markdown, no explanations
-- Write 300-400 words of detailed comparison
 
-EXAMPLE STRUCTURE:
+STRICT JSON FORMAT:
 {{
   "title": "{category_name} VS {comparison_name}",
-  "commonFeatures": "💡 Tous ces modèles proposent des fonctionnalités communes comme le mode Max Crisp à 240°C, sont compatibles lave-vaisselle et bénéficient d'une garantie de 2 ans. Les prix indiqués sont les prix conseillés, des promotions intéressantes sont régulièrement disponibles sur ces différents modèles.",
-  "comparison": "Vous n'arrivez pas à vous décider entre ces deux marques ? Effectivement il n'est pas facile de faire la part des choses entre ce que propose {category_name} et ce que propose {comparison_name}... [300-400 words of detailed comparison]"
+  "commonFeatures": "Résumé court (1-2 phrases) des points communs",
+  "comparisonSummary": "Synthèse rapide (2-3 phrases) des différences clés et du public cible",
+  "sections": [
+    {{
+      "name": "{category_name}",
+      "summary": "Résumé court (2 phrases max) du positionnement de {category_name}",
+      "pros": ["Point fort 1", "Point fort 2", "Point fort 3"],
+      "cons": ["Limite 1", "Limite 2"],
+      "bestFor": ["Profil utilisateur 1", "Profil utilisateur 2"],
+      "verdict": "Phrase unique qui recommande {category_name} pour un usage précis"
+    }},
+    {{
+      "name": "{comparison_name}",
+      "summary": "Résumé court (2 phrases max) du positionnement de {comparison_name}",
+      "pros": ["Point fort 1", "Point fort 2", "Point fort 3"],
+      "cons": ["Limite 1", "Limite 2"],
+      "bestFor": ["Profil utilisateur 1", "Profil utilisateur 2"],
+      "verdict": "Phrase unique qui recommande {comparison_name} pour un usage précis"
+    }}
+  ],
+  "decisionTips": [
+    "Conseil actionnable 1",
+    "Conseil actionnable 2",
+    "Conseil actionnable 3"
+  ]
 }}
 
 RESPOND WITH ONLY THE JSON OBJECT - NO OTHER TEXT:"""
@@ -1820,8 +2056,11 @@ RESPOND WITH ONLY THE JSON OBJECT - NO OTHER TEXT:"""
             for attempt in range(2):
                 try:
                     response = self.get_ai_response(prompt)
-                    parsed = self.parse_json_response(response, expected_keys=['comparison'])
+                    parsed = self.parse_json_response(response)
                     if parsed:
+                        # Ensure backward compatibility by synthesizing comparison text if needed
+                        if 'comparison' not in parsed and 'comparisonSummary' in parsed:
+                            parsed['comparison'] = parsed.get('comparisonSummary', '')
                         return parsed
                     
                     safe_print(f"[RETRY {attempt + 1}/2] Invalid JSON format for subcategory comparison, retrying...")
@@ -2096,6 +2335,78 @@ RESPOND WITH ONLY THE JSON OBJECT - NO OTHER TEXT:"""
             safe_print(f"[ERROR] Failed to generate internal links: {e}")
         
         return []
+    
+    def generate_competitor_links(self, category_name, category_id=None, parent_category_id=None):
+        """Generate internal links that specifically point to competitor brand subcategories"""
+        try:
+            if not parent_category_id and not category_id:
+                return []
+            
+            if not os.path.exists(self.categories_file):
+                return []
+            
+            with open(self.categories_file, 'r', encoding='utf-8') as f:
+                categories = json.load(f)
+            
+            current_brand_tokens = self._extract_brand_tokens(category_name)
+            competitor_links = []
+            fallback_links = []
+            
+            for main_category in categories:
+                if parent_category_id and main_category.get('categoryId') != parent_category_id:
+                    continue
+                
+                subcategories = main_category.get('subcategories', [])
+                for subcat in subcategories:
+                    subcat_id = subcat.get('categoryId')
+                    if subcat_id == category_id:
+                        continue
+                    
+                    subcat_name = subcat.get('categoryNameCanonical', subcat.get('name', ''))
+                    subcat_slug = subcat.get('slug', '')
+                    main_slug = main_category.get('slug', '')
+                    if not subcat_slug or not main_slug:
+                        continue
+                    
+                    url = f"/category/{main_slug}/{subcat_slug}"
+                    link_entry = {
+                        "text": subcat_name,
+                        "url": url
+                    }
+                    
+                    sibling_brand_tokens = self._extract_brand_tokens(subcat_name)
+                    
+                    if current_brand_tokens and sibling_brand_tokens:
+                        # Competitor if brand tokens exist and are different
+                        if current_brand_tokens.isdisjoint(sibling_brand_tokens):
+                            competitor_links.append(link_entry)
+                    else:
+                        fallback_links.append(link_entry)
+                
+                # Only look at the parent category if provided
+                if parent_category_id:
+                    break
+            
+            # If no competitors detected, fall back to general internal links
+            if not competitor_links:
+                competitor_links = fallback_links
+            
+            # Limit to 5 competitor links
+            unique_links = []
+            seen_urls = set()
+            for link in competitor_links:
+                if link["url"] in seen_urls:
+                    continue
+                unique_links.append(link)
+                seen_urls.add(link["url"])
+                if len(unique_links) >= 5:
+                    break
+            
+            return unique_links
+        
+        except Exception as e:
+            safe_print(f"[ERROR] Failed to generate competitor links: {e}")
+            return []
     
     def update_existing_categories_with_amazon_urls(self):
         """Update existing category files to add Amazon URLs to comparison tables"""

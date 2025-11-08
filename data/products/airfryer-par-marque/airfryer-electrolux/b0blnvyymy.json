@@ -1,0 +1,42 @@
+{
+  "productId": "B0BLNVYYMY",
+  "name": "Friteuse Electrolux EAF966SS",
+  "slug": "friteuse-electrolux-eaf966ss",
+  "description": "Disponibilité des pièces détachées : Pièces non disponibles | Puissance (W) : 3000 | Disponibilité des pièces détachées : Pièces non disponibles | Puissance (W) : 3000",
+  "shortDescription": "Friteuse Electrolux EAF966SS",
+  "price": "24.0",
+  "compareAtPrice": 27,
+  "images": [
+    "https://m.media-amazon.com/images/I/4153LbdQ5YL._AC_UL320_.jpg"
+  ],
+  "videos": [],
+  "category": "Airfryer Electrolux",
+  "tags": [
+    "friteuse",
+    "airfryer electrolux"
+  ],
+  "amazonUrl": "https://amazon.fr/dp/B0BLNVYYMY/?tag=clickclickh01-21",
+  "amazonASIN": "B0BLNVYYMY",
+  "affiliateId": "clickclickh01-21",
+  "originalAmazonTitle": "Friteuse Electrolux EAF966SS",
+  "amazonPrice": "24.0€",
+  "amazonRating": 0,
+  "amazonReviewCount": 38,
+  "brand": "Friteuse",
+  "seo": {
+    "title": "",
+    "description": "",
+    "keywords": []
+  },
+  "reviews": {
+    "averageRating": 0,
+    "totalReviews": 38,
+    "breakdown": {
+      "5": 60,
+      "4": 25,
+      "3": 10,
+      "2": 3,
+      "1": 2
+    }
+  }
+}

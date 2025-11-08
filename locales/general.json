@@ -485,6 +485,8 @@
     "footer": "Découvrez nos autres catégories pour trouver exactement ce dont vous avez besoin"
   },
   "buyingGuide": {
+    "label": "Guide d'achat",
+    "lead": "Nos conseils d'experts pour sélectionner le modèle qui correspond à vos besoins.",
     "footer": "Conseils d'experts pour faire le bon choix"
   },
   "subcategoryCards": {

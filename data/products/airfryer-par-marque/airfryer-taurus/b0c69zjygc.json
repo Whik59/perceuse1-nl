@@ -1,0 +1,46 @@
+{
+  "productId": "B0C69ZJYGC",
+  "name": "TAURUS TAURUS",
+  "slug": "taurus-taurus",
+  "description": "",
+  "shortDescription": "TAURUS TAURUS",
+  "price": "162.0",
+  "compareAtPrice": 186,
+  "images": [
+    "https://m.media-amazon.com/images/I/613pAcAm4pL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/6192qy7o8zL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/61BuVb95AtL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/61pD8xwyo7L._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/61qtfO67i2L._AC_SL1500_.jpg"
+  ],
+  "videos": [],
+  "category": "Airfryer Taurus",
+  "tags": [
+    "marque : taurus",
+    "airfryer taurus"
+  ],
+  "amazonUrl": "https://amazon.fr/dp/B0C69ZJYGC/?tag=clickclickh01-21",
+  "amazonASIN": "B0C69ZJYGC",
+  "affiliateId": "clickclickh01-21",
+  "originalAmazonTitle": "TAURUS TAURUS",
+  "amazonPrice": "162.0€",
+  "amazonRating": 0,
+  "amazonReviewCount": 45,
+  "brand": "Marque : TAURUS",
+  "seo": {
+    "title": "",
+    "description": "",
+    "keywords": []
+  },
+  "reviews": {
+    "averageRating": 0,
+    "totalReviews": 45,
+    "breakdown": {
+      "5": 60,
+      "4": 25,
+      "3": 10,
+      "2": 3,
+      "1": 2
+    }
+  }
+}

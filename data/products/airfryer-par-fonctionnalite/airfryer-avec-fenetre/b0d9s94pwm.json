@@ -1,0 +1,46 @@
+{
+  "productId": "B0D9S94PWM",
+  "name": "Exclusivité Amazon",
+  "slug": "exclusivite-amazon",
+  "description": "TECHNOLOGIE RAPIDAIR PLUS : Savourez des plats délicieux avec jusqu’à 90 % de matières grasses² en moins. Son design étoilé breveté fait circuler l’air chaud plus rapidement³ pour une cuisson homogène, croustillante à l’extérieur et fondante à l’intérieur | FENÊTRE DE CUISSON : Plus besoin de deviner. Vous voyez quand vos plats ont atteint la perfection. | CAPACITÉ DE 7,2 L : Capacité suffisante pour tous les repas de la famille. Peut contenir jusqu'à 1400 grammes de légumes, 10 pilons de poulet, 6 morceaux de saumon ou 9 muffins. | 16 FAÇONS DE CUIRE : Possibilités de cuisson au four et au gril, de décongélation et de réchauffage. Les réglages vont jusqu'à 40℃ et 24 heures pour la déshydratation et la fermentation. | ÉLIMINATION DES GRAISSES : Jusqu'à 40 % des graisses excédentaires s'éliminent pour des repas plus sains et plein de saveurs⁴. Le panier permet de séparer les aliments de la graisse accumulée dans la cuve pendant la cuisson.",
+  "shortDescription": "Exclusivité Amazon",
+  "price": "165.0",
+  "compareAtPrice": 189,
+  "images": [
+    "https://m.media-amazon.com/images/I/519ZfQ+W89L._AC_SL1080_.jpg",
+    "https://m.media-amazon.com/images/I/612KNhAGa0L._AC_SL1080_.jpg",
+    "https://m.media-amazon.com/images/I/61zg5pw7KvL._AC_SL1080_.jpg",
+    "https://m.media-amazon.com/images/I/61abYO91utL._AC_SL1080_.jpg",
+    "https://m.media-amazon.com/images/I/61a7E-EATJL._AC_SL1080_.jpg"
+  ],
+  "videos": [],
+  "category": "Airfryer avec Fenêtre",
+  "tags": [
+    "visiter la boutique philips",
+    "airfryer avec fenêtre"
+  ],
+  "amazonUrl": "https://amazon.fr/dp/B0D9S94PWM/?tag=clickclickh01-21",
+  "amazonASIN": "B0D9S94PWM",
+  "affiliateId": "clickclickh01-21",
+  "originalAmazonTitle": "Exclusivité Amazon",
+  "amazonPrice": "165.0€",
+  "amazonRating": 4.6,
+  "amazonReviewCount": 24,
+  "brand": "Visiter la boutique Philips",
+  "seo": {
+    "title": "",
+    "description": "",
+    "keywords": []
+  },
+  "reviews": {
+    "averageRating": 4.6,
+    "totalReviews": 24,
+    "breakdown": {
+      "5": 60,
+      "4": 25,
+      "3": 10,
+      "2": 3,
+      "1": 2
+    }
+  }
+}
