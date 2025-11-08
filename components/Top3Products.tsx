@@ -130,23 +130,54 @@ const Top3Products: React.FC<Top3ProductsProps> = ({ title, products }) => {
 
   return (
     <div className="bg-white rounded-3xl shadow-xl border border-orange-200/80 overflow-hidden">
-      {/* Header - Amazon Orange Theme */}
-      <div className="bg-gradient-to-r from-[#FF9900] to-[#FFB84D] px-5 py-4 border-b border-orange-300">
-        <h2 className="text-xl md:text-2xl font-bold text-white text-center drop-shadow-sm">
-          {title}
-        </h2>
+      <div className="bg-gradient-to-r from-[#FF9900] to-[#FFB84D] px-5 py-4">
+        <div className="flex flex-col md:flex-row md:items-center md:justify-between gap-3">
+          <h2 className="text-xl md:text-2xl font-bold text-white drop-shadow-sm">
+            {title}
+          </h2>
+          <p className="text-sm text-white/90 md:text-base">
+            Classement mis à jour avec les meilleures offres Amazon disponibles.
+          </p>
+        </div>
       </div>
 
-      <div className="relative w-full h-40 sm:h-48 lg:h-56">
+      <div className="bg-white h-2" aria-hidden />
+
+      <div className="md:hidden relative w-full h-56 sm:h-72">
         <Image
           src="/hero3.png"
           alt={title}
           fill
           className="object-cover"
-          style={{ objectPosition: 'center 35%' }}
+          style={{ objectPosition: 'center 65%' }}
           sizes="(max-width: 768px) 100vw, 768px"
           priority={false}
         />
+      </div>
+
+      <div className="hidden md:grid grid-cols-2 gap-0 h-56 lg:h-72 overflow-hidden">
+        <div className="relative h-full">
+          <Image
+            src="/hero2.png"
+            alt={`${title} visuel 1`}
+            fill
+            className="object-cover"
+            style={{ objectPosition: 'center 65%' }}
+            sizes="50vw"
+            priority={false}
+          />
+        </div>
+        <div className="relative h-full">
+          <Image
+            src="/hero3.png"
+            alt={`${title} visuel 2`}
+            fill
+            className="object-cover"
+            style={{ objectPosition: 'center 65%' }}
+            sizes="50vw"
+            priority={false}
+          />
+        </div>
       </div>
 
       <div className="px-4 py-5 sm:px-5 sm:py-6 lg:px-8">
@@ -158,10 +189,10 @@ const Top3Products: React.FC<Top3ProductsProps> = ({ title, products }) => {
             return (
               <div
                 key={index}
-                className="flex flex-col h-full rounded-2xl border border-orange-100 bg-gradient-to-br from-orange-50/50 via-white to-orange-100/30 p-4 sm:p-5 shadow-sm hover:shadow-lg transition-shadow duration-200"
+                className="flex flex-col rounded-2xl border border-orange-100 bg-gradient-to-br from-orange-50/40 via-white to-orange-100/20 p-4 sm:p-6 shadow-sm hover:shadow-lg transition-shadow duration-200"
               >
-                <div className="flex items-center justify-between mb-3">
-                  <div className="flex items-center gap-3">
+                <div className="flex flex-col gap-4 sm:flex-row sm:items-start sm:justify-between mb-3">
+                  <div className="flex items-center gap-3 sm:flex-1">
                     <div className="relative w-10 h-10 sm:w-12 sm:h-12 rounded-full border-4 border-white shadow-md overflow-hidden">
                       <div className="absolute inset-0 bg-gradient-to-br from-orange-500 to-orange-400"></div>
                       <span className="relative z-10 flex items-center justify-center w-full h-full text-lg font-extrabold text-white">
@@ -176,7 +207,7 @@ const Top3Products: React.FC<Top3ProductsProps> = ({ title, products }) => {
                   <button
                     type="button"
                     onClick={() => toggleCard(index)}
-                    className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg border border-orange-200 bg-white text-orange-600 text-xs font-semibold hover:bg-orange-50 transition-colors"
+                    className="self-start inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg border border-orange-200 bg-white text-orange-600 text-xs font-semibold hover:bg-orange-50 transition-colors"
                     aria-expanded={openIndex === index}
                   >
                     {openIndex === index ? 'Masquer les détails' : 'Voir les détails'}
@@ -188,53 +219,57 @@ const Top3Products: React.FC<Top3ProductsProps> = ({ title, products }) => {
                   </button>
                 </div>
 
-                <div className="flex flex-col sm:flex-row gap-3">
+                <div className="flex flex-col sm:flex-row-reverse gap-4">
                   <div className="flex-shrink-0">
-                    <div className="relative w-24 h-24 sm:w-28 sm:h-28 bg-white rounded-2xl border border-orange-100 shadow-inner overflow-hidden">
+                    <div className="relative w-28 h-28 sm:w-32 sm:h-32 bg-white rounded-2xl border border-orange-100 shadow-inner overflow-hidden">
                       {product.image ? (
                         <Image
                           src={product.image}
                           alt={product.name}
                           fill
-                          className="object-contain p-3"
-                          sizes="128px"
+                          className="object-contain p-4"
+                          sizes="144px"
                         />
                       ) : (
                         <div className="w-full h-full flex items-center justify-center">
-                          <Award className="w-10 h-10 text-orange-500" />
+                          <Award className="w-12 h-12 text-orange-500" />
                         </div>
                       )}
                     </div>
                   </div>
 
-                  <div className="flex-1 space-y-2.5">
-                    <div className="flex items-center gap-2">
+                  <div className="flex-1 space-y-3">
+                    <div className="flex items-center gap-3 flex-wrap">
                       <div className="flex items-center gap-1 bg-orange-100 border border-orange-300 rounded-full px-2.5 py-0.5">
                         <Star className="w-3.5 h-3.5 text-[#FF9900] fill-[#FF9900]" />
                         <span className="text-xs font-semibold text-gray-900">
                           {product.rating}
                         </span>
                       </div>
-
-                      <CountdownTimer productIndex={index} />
+                      <span className="text-xs text-gray-500">
+                        {product.pros?.length || 0} avis positifs vérifiés
+                      </span>
                     </div>
 
                     <p className="text-xs sm:text-sm text-gray-700 leading-relaxed line-clamp-3">
                       {product.review}
                     </p>
-                  </div>
-                </div>
 
-                <div className="mt-3 flex flex-wrap items-center gap-1.5">
-                  <span className="text-[11px] sm:text-xs text-gray-500 line-through">
-                    {priceInfo.original}
-                  </span>
-                  <span className="text-base sm:text-lg font-bold text-[#E47911]">
-                    {priceInfo.discounted}
-                  </span>
-                  <span className="inline-flex items-center px-1.5 py-0.5 rounded-md bg-orange-100 border border-orange-300 text-[#C45500] text-[11px] font-bold">
-                    -{priceInfo.discount}%
-                  </span>
+                    <div className="flex flex-wrap items-center gap-2">
+                      <CountdownTimer productIndex={index} />
+                      <div className="flex flex-wrap items-center gap-1">
+                        <span className="text-[11px] sm:text-xs text-gray-500 line-through">
+                          {priceInfo.original}
+                        </span>
+                        <span className="text-base sm:text-lg font-bold text-[#E47911]">
+                          {priceInfo.discounted}
+                        </span>
+                        <span className="inline-flex items-center px-1.5 py-0.5 rounded-md bg-orange-100 border border-orange-300 text-[#C45500] text-[11px] font-bold">
+                          -{priceInfo.discount}%
+                        </span>
+                      </div>
+                    </div>
+                  </div>
                 </div>
 
                 {openIndex === index && (

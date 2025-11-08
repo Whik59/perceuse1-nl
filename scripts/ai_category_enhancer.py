@@ -1254,7 +1254,7 @@ REQUIREMENTS - GENERATE ALL THREE SECTIONS:
 - Create Top 10 products review with detailed reviews for each product (ranked from best to 10th)
 - Include ALL {len(products_data)} products provided - DO NOT INVENT PRODUCTS
 - REWRITE PRODUCT TITLES: Make shorter (max 8-10 words), more appealing, highlight key benefits. Keep brand and main product type.
-- Write CONCISE reviews (100-120 words) - focus on unique selling points, avoid repetitive text
+- Write EXACTLY ONE SENTENCE for each review, highlighting unique selling points and why the product has its rank. Keep the sentence specific and avoid repetitive text.
 - CATEGORY-SPECIFIC: Focus on EXACT category "{category_name}". If category mentions materials, features, sizes, focus on those specific aspects.
 - For each product: include "pros" array (3-5 points) and "cons" array (2-4 points)
 - Use actual product images from images array (first image)
@@ -1286,7 +1286,7 @@ STRICT JSON FORMAT REQUIRED:
         "rating": "4.6/5",
         "image": "https://product-image-url.jpg",
         "amazonUrl": "https://{self.amazon_domain}/dp/XXXXXXXXXX/?tag={self.affiliate_tag}",
-        "review": "Concise review (100-120 words) focused on {category_name} specific benefits...",
+        "review": "Single-sentence review highlighting {category_name} specific benefits and ranking rationale.",
         "pros": ["Point fort 1", "Point fort 2", "Point fort 3"],
         "cons": ["Point faible 1", "Point faible 2"]
       }}
@@ -1465,7 +1465,7 @@ REQUIREMENTS:
 - Rank the provided products by value/quality (rank 1 = BEST CHOICE, rank 2 = second best, rank 3 = third best, ..., rank 10 = tenth best)
 - CRITICAL: Include exactly 10 products if {len(products_data)} >= 10, otherwise include all available products
 - CRITICAL: REWRITE PRODUCT TITLES - Make each product name shorter (maximum 8-10 words), more appealing, and highlight key benefits or features. Keep the brand name and main product type, but remove redundant information, model numbers (unless essential), and make it more sales-focused and compelling. Example: "NK Friteuse Digital sans huile 2L - Friteuse à air chaud, Facile à utiliser, 6 Programmes..." becomes "NK Friteuse Digital 2L - Sans Huile, 6 Programmes"
-- CRITICAL: Write CONCISE reviews (100-120 words maximum) for each product - avoid repetitive text, focus on unique selling points and why it's ranked at that position. Be specific and avoid generic statements.
+- CRITICAL: Write EXACTLY ONE SENTENCE for each review, highlighting unique selling points and why it's ranked at that position. Keep the sentence specific to the product and avoid generic wording.
 - CRITICAL: CATEGORY-SPECIFIC CONTENT - Focus the reviews on the EXACT category "{category_name}". If the category mentions specific materials (e.g., "Acier inoxydable", "Inox", "Stainless steel"), emphasize those material benefits (hygiene, durability, rust resistance, easy cleaning). If it mentions features, sizes, or types, focus on those specific aspects. DO NOT write generic product information - be specific to "{category_name}".
 - For each product, include a "pros" array (3-5 positive points with bullet format) and a "cons" array (2-4 negative points with bullet format)
 - Pros should highlight key strengths, features, and advantages specific to the category
@@ -1487,7 +1487,7 @@ EXAMPLE STRUCTURE:
       "rating": "4.6/5",
       "image": "https://actual-product-image-url.jpg",
       "amazonUrl": "https://{self.amazon_domain}/dp/XXXXXXXXXX/?tag={self.affiliate_tag}",
-      "review": "Concise review (100-120 words) focused on "{category_name}" specific benefits. Highlight unique selling points and why it's ranked #1. Avoid generic statements.",
+      "review": "Single-sentence review highlighting \"{category_name}\" specific benefits and explaining why it's ranked #1.",
       "pros": [
         "Point fort 1 du produit (ex: Performance exceptionnelle)",
         "Point fort 2 (ex: Design moderne et élégant)",
@@ -1506,7 +1506,7 @@ EXAMPLE STRUCTURE:
       "rating": "4.2/5",
       "image": "https://second-product-image-url.jpg",
       "amazonUrl": "https://{self.amazon_domain}/dp/YYYYYYYYYY/?tag={self.affiliate_tag}",
-      "review": "Concise review (100-120 words) focused on "{category_name}" specific benefits. Highlight unique selling points and why it's ranked #2.",
+      "review": "Single-sentence review highlighting \"{category_name}\" specific benefits and explaining why it's ranked #2.",
       "pros": ["Point fort 1", "Point fort 2", "Point fort 3"],
       "cons": ["Point faible 1", "Point faible 2"]
     }},
@@ -1517,7 +1517,7 @@ EXAMPLE STRUCTURE:
       "rating": "4.3/5",
       "image": "https://third-product-image-url.jpg",
       "amazonUrl": "https://{self.amazon_domain}/dp/ZZZZZZZZZZ/?tag={self.affiliate_tag}",
-      "review": "Concise review (100-120 words) focused on "{category_name}" specific benefits. Highlight unique selling points and why it's ranked #3.",
+      "review": "Single-sentence review highlighting \"{category_name}\" specific benefits and explaining why it's ranked #3.",
       "pros": ["Point fort 1", "Point fort 2", "Point fort 3"],
       "cons": ["Point faible 1", "Point faible 2"]
     }},
@@ -1528,7 +1528,7 @@ EXAMPLE STRUCTURE:
       "rating": "4.1/5",
       "image": "https://fourth-product-image-url.jpg",
       "amazonUrl": "https://{self.amazon_domain}/dp/AAAAAAAAAA/?tag={self.affiliate_tag}",
-      "review": "Concise review (100-120 words) focused on "{category_name}" specific benefits. Highlight unique selling points and why it's ranked #4.",
+      "review": "Single-sentence review highlighting \"{category_name}\" specific benefits and explaining why it's ranked #4.",
       "pros": ["Point fort 1", "Point fort 2", "Point fort 3"],
       "cons": ["Point faible 1", "Point faible 2"]
     }},
@@ -1539,7 +1539,7 @@ EXAMPLE STRUCTURE:
       "rating": "4.0/5",
       "image": "https://fifth-product-image-url.jpg",
       "amazonUrl": "https://{self.amazon_domain}/dp/BBBBBBBBBB/?tag={self.affiliate_tag}",
-      "review": "Concise review (100-120 words) focused on "{category_name}" specific benefits. Highlight unique selling points and why it's ranked #5.",
+      "review": "Single-sentence review highlighting \"{category_name}\" specific benefits and explaining why it's ranked #5.",
       "pros": ["Point fort 1", "Point fort 2", "Point fort 3"],
       "cons": ["Point faible 1", "Point faible 2"]
     }},
@@ -1550,7 +1550,7 @@ EXAMPLE STRUCTURE:
       "rating": "3.9/5",
       "image": "https://sixth-product-image-url.jpg",
       "amazonUrl": "https://{self.amazon_domain}/dp/CCCCCCCCCC/?tag={self.affiliate_tag}",
-      "review": "Concise review (100-120 words) focused on "{category_name}" specific benefits. Highlight unique selling points and why it's ranked #6.",
+      "review": "Single-sentence review highlighting \"{category_name}\" specific benefits and explaining why it's ranked #6.",
       "pros": ["Point fort 1", "Point fort 2", "Point fort 3"],
       "cons": ["Point faible 1", "Point faible 2"]
     }},
@@ -1561,7 +1561,7 @@ EXAMPLE STRUCTURE:
       "rating": "3.8/5",
       "image": "https://seventh-product-image-url.jpg",
       "amazonUrl": "https://{self.amazon_domain}/dp/DDDDDDDDDD/?tag={self.affiliate_tag}",
-      "review": "Concise review (100-120 words) focused on "{category_name}" specific benefits. Highlight unique selling points and why it's ranked #7.",
+      "review": "Single-sentence review highlighting \"{category_name}\" specific benefits and explaining why it's ranked #7.",
       "pros": ["Point fort 1", "Point fort 2", "Point fort 3"],
       "cons": ["Point faible 1", "Point faible 2"]
     }},
@@ -1572,7 +1572,7 @@ EXAMPLE STRUCTURE:
       "rating": "3.7/5",
       "image": "https://eighth-product-image-url.jpg",
       "amazonUrl": "https://{self.amazon_domain}/dp/EEEEEEEEEE/?tag={self.affiliate_tag}",
-      "review": "Concise review (100-120 words) focused on "{category_name}" specific benefits. Highlight unique selling points and why it's ranked #8.",
+      "review": "Single-sentence review highlighting \"{category_name}\" specific benefits and explaining why it's ranked #8.",
       "pros": ["Point fort 1", "Point fort 2", "Point fort 3"],
       "cons": ["Point faible 1", "Point faible 2"]
     }},
@@ -1583,7 +1583,7 @@ EXAMPLE STRUCTURE:
       "rating": "3.6/5",
       "image": "https://ninth-product-image-url.jpg",
       "amazonUrl": "https://{self.amazon_domain}/dp/FFFFFFFFFF/?tag={self.affiliate_tag}",
-      "review": "Concise review (100-120 words) focused on "{category_name}" specific benefits. Highlight unique selling points and why it's ranked #9.",
+      "review": "Single-sentence review highlighting \"{category_name}\" specific benefits and explaining why it's ranked #9.",
       "pros": ["Point fort 1", "Point fort 2", "Point fort 3"],
       "cons": ["Point faible 1", "Point faible 2"]
     }},
@@ -1594,14 +1594,14 @@ EXAMPLE STRUCTURE:
       "rating": "3.5/5",
       "image": "https://tenth-product-image-url.jpg",
       "amazonUrl": "https://{self.amazon_domain}/dp/GGGGGGGGGG/?tag={self.affiliate_tag}",
-      "review": "Concise review (100-120 words) focused on "{category_name}" specific benefits. Highlight unique selling points and why it's ranked #10.",
+      "review": "Single-sentence review highlighting \"{category_name}\" specific benefits and explaining why it's ranked #10.",
       "pros": ["Point fort 1", "Point fort 2", "Point fort 3"],
       "cons": ["Point faible 1", "Point faible 2"]
     }}
   ]
 }}
 
-CRITICAL: Each review must be CONCISE (100-120 words), highlighting unique features and benefits specific to "{category_name}", and why the product is ranked at that position. Avoid repetitive text and generic statements. Focus on what makes this product unique for this specific category. Use information from the product data provided.
+CRITICAL: Each review must be EXACTLY ONE SENTENCE, highlighting unique features and benefits specific to "{category_name}" and why the product holds its ranking. Avoid repetitive or generic statements. Use information from the product data provided.
 
 RESPOND WITH ONLY THE JSON OBJECT - NO OTHER TEXT:"""
             

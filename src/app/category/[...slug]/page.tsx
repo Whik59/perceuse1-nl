@@ -276,28 +276,58 @@ const CategoryPage: React.FC = () => {
         <div className="bg-slate-50 py-16 border-t border-slate-100">
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div className="relative w-full h-56 sm:h-72 md:h-80 mb-12 overflow-hidden rounded-[32px]">
-              <Image
-                src="/hero4.png"
-                alt={category?.name || 'Guide d\'achat airfryer'}
-                fill
-                className="object-cover"
-                style={{ objectPosition: 'center 35%' }}
-                sizes="(max-width: 768px) 100vw, 768px"
-                priority={false}
-              />
+              <div className="relative h-full">
+                <Image
+                  src="/hero2.png"
+                  alt={`${category?.name || 'Guide d\'achat airfryer'} visuel 1`}
+                  fill
+                  className="object-cover"
+                  style={{ objectPosition: 'center 65%' }}
+                  sizes="100vw"
+                  priority={false}
+                />
+              </div>
             </div>
 
             <div className="grid gap-12 lg:grid-cols-2">
-              <CategoryContentAccordion
-                html={categoryContent.source}
-                categoryName={category?.name}
-              />
+              <div className="space-y-10">
+                <div className="relative w-full h-56 sm:h-72 md:h-80 overflow-hidden rounded-[32px]">
+                  <div className="md:hidden relative h-full">
+                    <Image
+                      src="/hero4.png"
+                      alt={`${category?.name || 'Guide d\'achat airfryer'} visuel 2`}
+                      fill
+                      className="object-cover"
+                      style={{ objectPosition: 'center 65%' }}
+                      sizes="(max-width: 768px) 100vw, 768px"
+                      priority={false}
+                    />
+                  </div>
+                  <div className="hidden md:block relative h-full">
+                    <Image
+                      src="/hero3.png"
+                      alt={`${category?.name || 'Guide d\'achat airfryer'} visuel 2`}
+                      fill
+                      className="object-cover"
+                      style={{ objectPosition: 'center 65%' }}
+                      sizes="50vw"
+                      priority={false}
+                    />
+                  </div>
+                </div>
+                <CategoryContentAccordion
+                  html={categoryContent.source}
+                  categoryName={category?.name}
+                />
+              </div>
 
               {categoryContent.buyingGuide && (
-                <BuyingGuide
-                  title={categoryContent.buyingGuide.title}
-                  sections={categoryContent.buyingGuide.sections}
-                />
+                <div className="space-y-10">
+                  <BuyingGuide
+                    title={categoryContent.buyingGuide.title}
+                    sections={categoryContent.buyingGuide.sections}
+                  />
+                </div>
               )}
             </div>
 

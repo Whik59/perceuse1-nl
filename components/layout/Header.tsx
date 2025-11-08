@@ -453,7 +453,7 @@ const Header: React.FC<HeaderProps> = ({
                       <path d="m150.744 108.13c0 13.141.332 24.1-6.31 35.77-5.361 9.489-13.853 15.324-23.341 15.324-12.952 0-20.495-9.868-20.495-24.432 0-28.75 25.76-33.968 50.146-33.968zm34.015 82.216c-2.23 1.992-5.456 2.135-7.97.806-11.196-9.298-13.189-13.615-19.356-22.487-18.502 18.882-31.596 24.527-55.601 24.527-28.37 0-50.478-17.506-50.478-52.565 0-27.373 14.85-46.018 35.96-55.126 18.313-8.066 43.884-9.489 63.43-11.718v-4.365c0-8.018.616-17.506-4.08-24.432-4.128-6.215-12.003-8.777-18.93-8.777-12.856 0-24.337 6.594-27.136 20.257-.57 3.037-2.799 6.026-5.835 6.168l-32.735-3.51c-2.751-.618-5.787-2.847-5.028-7.07 7.543-39.66 43.36-51.616 75.43-51.616 16.415 0 37.858 4.365 50.81 16.795 16.415 15.323 14.849 35.77 14.849 58.02v52.565c0 15.798 6.547 22.724 12.714 31.264 2.182 3.036 2.657 6.69-.095 8.966-6.879 5.74-19.119 16.415-25.855 22.393l-.095-.095" fill="#000000"/>
                     </g>
                   </svg>
-                  <span className="text-sm font-bold text-white tracking-wide">{getString('header.partner')}</span>
+                  <span className="text-sm font-bold text-white tracking-wide">{getString('product.ourShop')}</span>
                   <div className="w-1 h-1 bg-white rounded-full animate-pulse"></div>
                 </div>
               </div>
@@ -467,7 +467,7 @@ const Header: React.FC<HeaderProps> = ({
                       <path d="m150.744 108.13c0 13.141.332 24.1-6.31 35.77-5.361 9.489-13.853 15.324-23.341 15.324-12.952 0-20.495-9.868-20.495-24.432 0-28.75 25.76-33.968 50.146-33.968zm34.015 82.216c-2.23 1.992-5.456 2.135-7.97.806-11.196-9.298-13.189-13.615-19.356-22.487-18.502 18.882-31.596 24.527-55.601 24.527-28.37 0-50.478-17.506-50.478-52.565 0-27.373 14.85-46.018 35.96-55.126 18.313-8.066 43.884-9.489 63.43-11.718v-4.365c0-8.018.616-17.506-4.08-24.432-4.128-6.215-12.003-8.777-18.93-8.777-12.856 0-24.337 6.594-27.136 20.257-.57 3.037-2.799 6.026-5.835 6.168l-32.735-3.51c-2.751-.618-5.787-2.847-5.028-7.07 7.543-39.66 43.36-51.616 75.43-51.616 16.415 0 37.858 4.365 50.81 16.795 16.415 15.323 14.849 35.77 14.849 58.02v52.565c0 15.798 6.547 22.724 12.714 31.264 2.182 3.036 2.657 6.69-.095 8.966-6.879 5.74-19.119 16.415-25.855 22.393l-.095-.095" fill="#000000"/>
                     </g>
                   </svg>
-                  <span className="text-xs font-bold text-white whitespace-nowrap tracking-tight">{getString('header.partner')}</span>
+                  <span className="text-xs font-bold text-white whitespace-nowrap tracking-tight">{getString('product.ourShop')}</span>
                   <div className="w-1 h-1 bg-white rounded-full animate-pulse flex-shrink-0"></div>
                 </div>
               </div>
@@ -578,7 +578,7 @@ const Header: React.FC<HeaderProps> = ({
               {/* About Us Button */}
             <Link
               href="/about"
-              className="relative flex items-center space-x-1.5 sm:space-x-2 bg-orange-500 hover:bg-orange-600 active:bg-orange-700 text-white px-3 py-1.5 sm:px-4 sm:py-2 rounded-lg transition-all duration-300 group shadow-md hover:shadow-lg active:shadow-sm"
+              className="relative hidden md:flex items-center space-x-1.5 sm:space-x-2 bg-orange-500 hover:bg-orange-600 active:bg-orange-700 text-white px-3 py-1.5 sm:px-4 sm:py-2 rounded-lg transition-all duration-300 group shadow-md hover:shadow-lg active:shadow-sm"
             >
               <div className="flex items-center space-x-1 sm:space-x-2">
                 <span className="text-xs sm:text-sm font-semibold whitespace-nowrap">{getString('navigation.about')}</span>
