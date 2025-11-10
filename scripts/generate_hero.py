@@ -263,7 +263,8 @@ def generate_hero_with_gemini(keyword, page_type, output_path):
             for attempt in range(max_retries):
                 try:
                     response = client.models.generate_content(
-                        model="gemini-2.5-flash-image-preview",
+                        model="gemini-2.5-flash-preview-09-2025
+-image-preview",
                         contents=[prompt],
                         config=types.GenerateContentConfig(
                             safety_settings=safety_settings

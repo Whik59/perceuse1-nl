@@ -50,7 +50,7 @@ export const revalidate = 86400;
 
 const HomePage = async () => {
   // Fetch data on the server
-  const categories: Category[] = await getCategories();
+  const categories: Category[] = await getCategories(true);
 
   return <HomeClient categories={categories} />;
 };

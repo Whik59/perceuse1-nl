@@ -659,6 +659,7 @@ RESPOND WITH ONLY VALID JSON - NO MARKDOWN, NO EXPLANATIONS, NO CODE BLOCKS - JU
             # Process and validate categories
             processed_categories = []
             total_subcategories = 0
+            seen_subcategory_names = {}
             
             for category in categories:
                 # Clean category name - remove any organizational prefixes
@@ -680,11 +681,21 @@ RESPOND WITH ONLY VALID JSON - NO MARKDOWN, NO EXPLANATIONS, NO CODE BLOCKS - JU
                     subcat_name = re.sub(r'^Type\s*\d+\s*:\s*', '', subcat_name, flags=re.IGNORECASE)
                     subcat_name = subcat_name.strip()
                     
+                    subcat_canonical = subcat.get('categoryNameCanonical', subcat_name).strip()
+                    subcat_key = subcat_canonical.lower()
+                    
+                    if subcat_key in seen_subcategory_names:
+                        origin_category = seen_subcategory_names[subcat_key]
+                        safe_print(f"[SKIP] Duplicate subcategory '{subcat_canonical}' found in '{category_name}' (already used in '{origin_category}'). Skipping to avoid cannibalization.")
+                        continue
+                    
                     subcat_slug = subcat.get('slug', self.create_slug(subcat_name))
+                    seen_subcategory_names[subcat_key] = category_name
+                    
                     subcategories.append({
                         'slug': subcat_slug,
                         'name': subcat_name,
-                        'categoryNameCanonical': subcat.get('categoryNameCanonical', subcat_name),
+                        'categoryNameCanonical': subcat_canonical,
                         'description': subcat.get('description', '')
                     })
                 

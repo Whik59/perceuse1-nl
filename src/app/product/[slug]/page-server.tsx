@@ -82,7 +82,7 @@ const ProductPage = async ({ params }: ProductPageProps) => {
     notFound();
   }
 
-  const categories = await getCategories();
+  const categories = await getCategories(true);
   
   return <ProductClient product={product} categories={categories} />;
 };

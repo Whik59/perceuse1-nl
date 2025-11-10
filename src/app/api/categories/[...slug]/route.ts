@@ -11,7 +11,7 @@ export async function GET(
     const fullSlug = slugArray.join('/');
 
     // Get all categories using the getCategories function
-    const allCategories = await getCategories();
+    const allCategories = await getCategories(true);
     
     // Find category by slug (check both main categories and subcategories)
     const category = allCategories.find((cat) => cat.slug === fullSlug);

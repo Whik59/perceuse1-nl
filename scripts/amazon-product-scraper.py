@@ -57,8 +57,8 @@ class AmazonScraper:
         self.market = market
         self.config = self.load_market_config(market)
         
-        # Ultra-optimized parallel processing settings for maximum performance
-        self.max_workers = 16  # Increased from 12 to 16 for maximum throughput
+        # Balanced parallel processing settings for reliability
+        self.max_workers = 6  # Reduced from 16 to lower load
         
         # MODIFIED: Scrape all categories (flat structure, no subcategories)
         # All categories are main categories and need products
@@ -87,8 +87,8 @@ class AmazonScraper:
         self.cache_hits = 0
         self.cache_misses = 0
         
-        # Rate limiting delays - ULTRA OPTIMIZED FOR MAXIMUM SPEED
-        self.current_delay = (0.2, 0.6)  # Minimal delays for faster scraping
+        # Rate limiting delays tuned for safer scraping
+        self.current_delay = (1.0, 2.5)
         
         
         # Simple rate limiting tracking
@@ -96,7 +96,7 @@ class AmazonScraper:
         
         # Session rotation system - ULTRA OPTIMIZED FOR MAXIMUM PERFORMANCE
         self.request_count = 0
-        self.max_requests_per_session = 30  # Increased to reduce rotation frequency
+        self.max_requests_per_session = random.randint(12, 18)
         self.session_rotation_lock = threading.Lock()
         self.last_rotation_time = time.time()
         
@@ -202,14 +202,14 @@ class AmazonScraper:
     def simulate_human_behavior(self):
         """Simulate human-like browsing behavior - ULTRA OPTIMIZED FOR MAXIMUM SPEED"""
         # Random pause like a human reading - MINIMAL FOR MAXIMUM SPEED
-        if random.random() < 0.15:  # 15% chance (reduced from 25%)
-            pause = random.uniform(0.5, 1.5)  # Very minimal pauses (reduced from 1-3)
+        if random.random() < 0.30:  # 30% chance
+            pause = random.uniform(1.5, 3.0)
             safe_print(f"  [HUMAN] Reading pause: {pause:.1f}s")
             time.sleep(pause)
         
         # Occasionally longer pause (like checking phone) - MINIMAL FREQUENCY
-        if random.random() < 0.03:  # 3% chance (reduced from 8%)
-            pause = random.uniform(2, 4)  # Minimal extended pauses (reduced from 3-8)
+        if random.random() < 0.08:  # 8% chance
+            pause = random.uniform(4, 7)
             safe_print(f"  [HUMAN] Extended pause: {pause:.1f}s")
             time.sleep(pause)
     
@@ -2441,6 +2441,8 @@ if __name__ == "__main__":
     parser.add_argument('--speed', '-s', default='normal',
                        choices=['normal', 'fast', 'turbo'],
                        help='Speed mode: normal (balanced), fast (faster), turbo (maximum speed)')
+    parser.add_argument('--category', '-C',
+                       help='Scrape only the category whose name or slug matches this value (case-insensitive)')
     
     args = parser.parse_args()
     
@@ -2471,6 +2473,31 @@ if __name__ == "__main__":
     if args.test_single:
         safe_print("\n[TEST] Single category test mode")
         scraper.test_single_category()
+        exit(0)
+
+    # Handle single category scraping
+    if args.category:
+        search_term = args.category.strip().lower()
+        safe_print(f"\n[INFO] Searching for category matching: '{search_term}'")
+        target_category = next(
+            (
+                cat for cat in scraper.categories
+                if cat.get('name', '').lower() == search_term
+                or cat.get('categoryNameCanonical', '').lower() == search_term
+                or cat.get('slug', '').lower() == search_term
+            ),
+            None
+        )
+
+        if not target_category:
+            safe_print(f"[ERROR] No category found matching '{args.category}'.")
+            safe_print("[INFO] Try using the exact subcategory name or slug as it appears in data/categories.json.")
+            exit(1)
+
+        safe_print(f"\n[START] Scraping single category: {target_category.get('name')} (ID {target_category.get('categoryId')})")
+        products = scraper.scrape_category_products(target_category)
+        safe_print(f"\n[SUCCESS] Scraped {len(products)} products for category '{target_category.get('name')}'.")
+        safe_print("[INFO] Individual product files were saved to the corresponding category folder.")
         exit(0)
     
     # Automatically run full scraping

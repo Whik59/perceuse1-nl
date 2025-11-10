@@ -84,7 +84,7 @@ const CategoryPage = async ({ params }: CategoryPageProps) => {
     notFound();
   }
 
-  const categories = await getCategories();
+  const categories = await getCategories(true);
   const products = getProducts();
   
   return <CategoryClient category={category} categories={categories} products={products} />;

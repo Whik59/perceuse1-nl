@@ -392,13 +392,9 @@ const Header: React.FC<HeaderProps> = ({
     }))
     .sort((a, b) => b.subcategoryCount - a.subcategoryCount);
 
-  // Smart category selection - display up to 6 categories for better spacing
+  // Display all parent categories in the menu
   const getOptimalCategories = () => {
-    // Take the first 6 categories from parentCategories (already sorted by subcategory count)
-    // Reduced from 7 to 6 to give more space for full category names
-    const selectedCategories = parentCategories.slice(0, 6);
-    
-    return selectedCategories;
+    return parentCategories;
   };
 
   const optimalCategories = getOptimalCategories();

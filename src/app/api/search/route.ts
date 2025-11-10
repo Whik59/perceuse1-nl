@@ -26,7 +26,7 @@ export async function GET(request: NextRequest) {
 
     // Get all categories and products
     const [categories, products] = await Promise.all([
-      getCategories(),
+      getCategories(true),
       getProducts()
     ]);
 

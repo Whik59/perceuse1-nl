@@ -7,7 +7,8 @@ This document calculates the estimated costs for using Google Gemini API to enha
 - **Total: 400 items**
 
 ## Model Used
-Both enhancers use: **`gemini-2.5-flash`**
+Both enhancers use: **`gemini-2.5-flash-preview-09-2025
+`**
 
 ## API Calls Per Item
 

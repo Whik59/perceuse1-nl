@@ -37,7 +37,7 @@ export async function generateMetadata(): Promise<Metadata> {
 }
 
 const CategoriesPage = async () => {
-  const categories = await getCategories();
+  const categories = await getCategories(true);
   const topCategories = categories
     .filter((category) => category.level === 0)
     .sort((a, b) => (a.categoryNameCanonical || '').localeCompare(b.categoryNameCanonical || ''));

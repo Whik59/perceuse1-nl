@@ -8,7 +8,8 @@
 - **Cost**: ~$0.50 - $2.00 per generation (depends on prompt size)
 
 ### Category Enhancer (PER SUBCATEGORY)
-- **Model**: `gemini-2.5-flash` (cheaper)
+- **Model**: `gemini-2.5-flash-preview-09-2025
+` (cheaper)
 - **Current calls per subcategory**:
   1. `enhance_category_description()` - 1 call
   2. `generate_category_content()` - 1 call

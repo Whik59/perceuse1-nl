@@ -10,7 +10,7 @@ export async function GET(
     const slug = resolvedParams.slug;
 
     // Get all categories using the getCategories function
-    const allCategories = await getCategories();
+    const allCategories = await getCategories(true);
     
     // Find category by slug (check both main categories and subcategories)
     // The slug might be hierarchical like "robot-aspirateur/laveur"
