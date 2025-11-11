@@ -1,0 +1,43 @@
+{
+  "productId": "B07KVCY5B6",
+  "name": "HILTI Taladro UD 30 230V - Unid: 1",
+  "slug": "hilti-taladro-ud-30-230v-unid-1",
+  "description": "Perceuse visseuse hilti | Perceuse avec câble | De haute qualité | Perceuse visseuse hilti | Perceuse avec câble",
+  "shortDescription": "HILTI Taladro UD 30 230V - Unid: 1",
+  "price": "619,12",
+  "compareAtPrice": 711,
+  "images": [
+    "https://m.media-amazon.com/images/I/51pDJNLc-JL._AC_SL1200_.jpg",
+    "https://m.media-amazon.com/images/I/31aRLo0JusL._AC_.jpg"
+  ],
+  "videos": [],
+  "category": "Perceuse plus de 500€",
+  "tags": [
+    "marque : hilti",
+    "perceuse plus de 500€"
+  ],
+  "amazonUrl": "https://amazon.fr/dp/B07KVCY5B6/?tag=clickclickh01-21",
+  "amazonASIN": "B07KVCY5B6",
+  "affiliateId": "clickclickh01-21",
+  "originalAmazonTitle": "HILTI Taladro UD 30 230V - Unid: 1",
+  "amazonPrice": "619,12€",
+  "amazonRating": 4.0,
+  "amazonReviewCount": 5,
+  "brand": "Marque : HILTI",
+  "seo": {
+    "title": "",
+    "description": "",
+    "keywords": []
+  },
+  "reviews": {
+    "averageRating": 4.0,
+    "totalReviews": 5,
+    "breakdown": {
+      "5": 60,
+      "4": 25,
+      "3": 10,
+      "2": 3,
+      "1": 2
+    }
+  }
+}

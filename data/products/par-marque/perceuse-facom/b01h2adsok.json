@@ -1,0 +1,43 @@
+{
+  "productId": "B01H2ADSOK",
+  "name": "'Expert e230402 – Perceuse Réversible 3/8 (10 mm)",
+  "slug": "expert-e230402-perceuse-reversible-38-10-mm",
+  "description": "",
+  "shortDescription": "'Expert e230402 – Perceuse Réversible 3/8 (10 mm)",
+  "price": "91,78",
+  "compareAtPrice": 105,
+  "images": [
+    "https://m.media-amazon.com/images/I/61uol3rX2KL._AC_SL1000_.jpg",
+    "https://m.media-amazon.com/images/I/41XgZH2EcfL._AC_.jpg"
+  ],
+  "videos": [],
+  "category": "Perceuse Facom",
+  "tags": [
+    "marque : expert",
+    "perceuse facom"
+  ],
+  "amazonUrl": "https://amazon.fr/dp/B01H2ADSOK/?tag=clickclickh01-21",
+  "amazonASIN": "B01H2ADSOK",
+  "affiliateId": "clickclickh01-21",
+  "originalAmazonTitle": "'Expert e230402 – Perceuse Réversible 3/8 (10 mm)",
+  "amazonPrice": "91,78€",
+  "amazonRating": 0,
+  "amazonReviewCount": 45,
+  "brand": "Marque : Expert",
+  "seo": {
+    "title": "",
+    "description": "",
+    "keywords": []
+  },
+  "reviews": {
+    "averageRating": 0,
+    "totalReviews": 45,
+    "breakdown": {
+      "5": 60,
+      "4": 25,
+      "3": 10,
+      "2": 3,
+      "1": 2
+    }
+  }
+}

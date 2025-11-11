@@ -217,9 +217,9 @@ const ProductDetailPage: React.FC = () => {
         }
         const productData = await response.json();
         
-        // Additional client-side check: Verify product has > 200 reviews and reviewAnalysis
+        // Additional client-side check: Verify product has > 800 reviews and reviewAnalysis
         const reviewCount = productData.amazonReviewCount || productData.reviews?.totalReviews || 0;
-        if (reviewCount <= 200 || !productData.reviewAnalysis) {
+        if (reviewCount <= 800 || !productData.reviewAnalysis) {
           // Product doesn't meet requirements - redirect to 404
           window.location.href = '/404';
           return;

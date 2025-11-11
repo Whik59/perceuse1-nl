@@ -8,6 +8,7 @@ import subprocess
 import sys
 import argparse
 import os
+import shutil
 from pathlib import Path
 
 def run_command(command, description):
@@ -75,6 +76,27 @@ def main():
     if os.path.basename(os.getcwd()) == 'scripts':
         os.chdir('..')
         print("📁 Changed to project root directory")
+    
+    # Clear data folder before starting
+    data_path = 'data'
+    if os.path.exists(data_path):
+        print("🗑️  Clearing data folder...")
+        try:
+            # Remove all contents but keep the directory structure
+            for item in os.listdir(data_path):
+                item_path = os.path.join(data_path, item)
+                if os.path.isdir(item_path):
+                    shutil.rmtree(item_path)
+                    print(f"  ✅ Removed directory: {item}/")
+                else:
+                    os.remove(item_path)
+                    print(f"  ✅ Removed file: {item}")
+            print("✅ Data folder cleared successfully")
+        except Exception as e:
+            print(f"⚠️  Warning: Could not fully clear data folder: {e}")
+            print("   Continuing anyway...")
+    else:
+        print("📁 Data folder does not exist, will be created")
     
     # Ensure data directory exists
     if not os.path.exists('data'):

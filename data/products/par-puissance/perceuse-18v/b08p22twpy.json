@@ -1,0 +1,46 @@
+{
+  "productId": "B08P22TWPY",
+  "name": "Perceuse visseuse 55Nm 18V HIKOKI - sans batterie - DS18DDW4Z",
+  "slug": "perceuse-visseuse-55nm-18v-hikoki-sans-batterie-ds",
+  "description": "Moteur sans balais, ne nécessitant pratiquement aucun entretien | Mandrin sans clé en métal de 13 mm avec mécanisme de verrouillage | Réglage du couple en 20 étapes + réglage du perçage | Electronique de commande (commande par rétroaction) | Frein électrique",
+  "shortDescription": "Perceuse visseuse 55Nm 18V HIKOKI - sans batterie - DS18DDW4Z",
+  "price": "53,90",
+  "compareAtPrice": 61,
+  "images": [
+    "https://m.media-amazon.com/images/I/719XeKpp7rL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/81TjIGwFkKL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/71rRL6BPGgL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/71o0jzkuyBL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/710NKvUj67L._AC_SL1500_.jpg"
+  ],
+  "videos": [],
+  "category": "Perceuse 18V",
+  "tags": [
+    "marque : hikoki",
+    "perceuse 18v"
+  ],
+  "amazonUrl": "https://amazon.fr/dp/B08P22TWPY/?tag=clickclickh01-21",
+  "amazonASIN": "B08P22TWPY",
+  "affiliateId": "clickclickh01-21",
+  "originalAmazonTitle": "Perceuse visseuse 55Nm 18V HIKOKI - sans batterie - DS18DDW4Z",
+  "amazonPrice": "53,90€",
+  "amazonRating": 4.4,
+  "amazonReviewCount": 150,
+  "brand": "Marque : HIKOKI",
+  "seo": {
+    "title": "",
+    "description": "",
+    "keywords": []
+  },
+  "reviews": {
+    "averageRating": 4.4,
+    "totalReviews": 150,
+    "breakdown": {
+      "5": 60,
+      "4": 25,
+      "3": 10,
+      "2": 3,
+      "1": 2
+    }
+  }
+}

@@ -111,12 +111,12 @@ export async function GET(
             continue; // Skip unpublished products
           }
           
-          // Filter: Only show products with more than 200 reviews (same as AI enhancer)
+          // Filter: Only show products with more than 800 reviews (same as AI enhancer)
           // Note: This filter applies to the product list API, but top3Products in categoryContent
           // are displayed separately and come from the AI-generated category content
           const reviewCount = parseInt(String(productData.amazonReviewCount || productData.reviews?.totalReviews || 0));
-          if (reviewCount <= 200) {
-            continue; // Skip products with ≤ 200 reviews
+          if (reviewCount <= 800) {
+            continue; // Skip products with ≤ 800 reviews
           }
           
           // Note: We don't filter by reviewAnalysis here because this API is used for category product lists

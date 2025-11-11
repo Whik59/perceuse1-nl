@@ -24,9 +24,9 @@ export async function generateMetadata({ params }: ProductPageProps): Promise<Me
     };
   }
   
-  // Filter: Only show products with more than 200 reviews AND reviewAnalysis
+  // Filter: Only show products with more than 800 reviews AND reviewAnalysis
   const reviewCount = product.amazonReviewCount || product.reviews?.totalReviews || 0;
-  if (reviewCount <= 200 || !product.reviewAnalysis) {
+  if (reviewCount <= 800 || !product.reviewAnalysis) {
     return {
       title: 'Produit non trouvé',
       description: 'Le produit demandé n\'a pas été trouvé.',
@@ -91,10 +91,10 @@ const ProductPage = async ({ params }: ProductPageProps) => {
     notFound();
   }
   
-  // Filter: Only show products with more than 200 reviews AND reviewAnalysis (AI-generated reviews)
+  // Filter: Only show products with more than 800 reviews AND reviewAnalysis (AI-generated reviews)
   const reviewCount = product.amazonReviewCount || product.reviews?.totalReviews || 0;
-  if (reviewCount <= 200) {
-    notFound(); // Product has ≤ 200 reviews - don't show page
+  if (reviewCount <= 800) {
+    notFound(); // Product has ≤ 800 reviews - don't show page
   }
   
   // Also check if reviewAnalysis exists (product was enhanced by AI)

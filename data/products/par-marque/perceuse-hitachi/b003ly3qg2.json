@@ -1,0 +1,42 @@
+{
+  "productId": "B003LY3QG2",
+  "name": "Hitachi Mandrin SSBF 3/8\" x 24 1,0-10 mm (Import Allemagne)",
+  "slug": "hitachi-mandrin-ssbf-38-x-24-10-10-mm-import-allem",
+  "description": "",
+  "shortDescription": "Hitachi Mandrin SSBF 3/8\" x 24 1,0-10 mm (Import Allemagne)",
+  "price": "16,03",
+  "compareAtPrice": 18,
+  "images": [
+    "https://m.media-amazon.com/images/I/51OGZKEHa0L._AC_UL320_.jpg"
+  ],
+  "videos": [],
+  "category": "Perceuse Hitachi",
+  "tags": [
+    "marque : hikoki",
+    "perceuse hitachi"
+  ],
+  "amazonUrl": "https://amazon.fr/dp/B003LY3QG2/?tag=clickclickh01-21",
+  "amazonASIN": "B003LY3QG2",
+  "affiliateId": "clickclickh01-21",
+  "originalAmazonTitle": "Hitachi Mandrin SSBF 3/8\" x 24 1,0-10 mm (Import Allemagne)",
+  "amazonPrice": "16,03€",
+  "amazonRating": 4.1,
+  "amazonReviewCount": 55,
+  "brand": "Marque : HIKOKI",
+  "seo": {
+    "title": "",
+    "description": "",
+    "keywords": []
+  },
+  "reviews": {
+    "averageRating": 4.1,
+    "totalReviews": 55,
+    "breakdown": {
+      "5": 60,
+      "4": 25,
+      "3": 10,
+      "2": 3,
+      "1": 2
+    }
+  }
+}

@@ -58,7 +58,7 @@ class AmazonScraper:
         self.config = self.load_market_config(market)
         
         # Balanced parallel processing settings for reliability
-        self.max_workers = 6  # Reduced from 16 to lower load
+        self.max_workers = 4  # Balanced between speed and reliability
         
         # MODIFIED: Scrape all categories (flat structure, no subcategories)
         # All categories are main categories and need products
@@ -88,15 +88,15 @@ class AmazonScraper:
         self.cache_misses = 0
         
         # Rate limiting delays tuned for safer scraping
-        self.current_delay = (1.0, 2.5)
+        self.current_delay = (1.5, 3.0)  # Balanced delay range
         
         
         # Simple rate limiting tracking
         self.consecutive_503_errors = 0
         
-        # Session rotation system - ULTRA OPTIMIZED FOR MAXIMUM PERFORMANCE
+        # Session rotation system - balanced for reliability
         self.request_count = 0
-        self.max_requests_per_session = random.randint(12, 18)
+        self.max_requests_per_session = random.randint(10, 15)  # Balanced range
         self.session_rotation_lock = threading.Lock()
         self.last_rotation_time = time.time()
         
@@ -179,8 +179,8 @@ class AmazonScraper:
             if hasattr(self.session, 'close'):
                 self.session.close()
             
-            # Wait a bit before creating new session - reduced wait time
-            time.sleep(random.uniform(1, 2.5))  # Reduced from 2-5s
+            # Wait a bit before creating new session - balanced wait time
+            time.sleep(random.uniform(1.5, 3.0))  # Balanced wait time
             
             # Create new session with different fingerprint
             self.session = self.setup_advanced_session()
@@ -356,8 +356,8 @@ class AmazonScraper:
     
     def make_request(self, url, retries=2):
         """Make HTTP request with adaptive retry logic and CAPTCHA detection"""
-        # Global delay before any request - ULTRA OPTIMIZED FOR MAXIMUM SPEED
-        global_delay = random.uniform(0.3, 1.0)  # Reduced from 0.5-2s
+        # Global delay before any request - balanced for reliability
+        global_delay = random.uniform(0.5, 1.5)  # Balanced delay
         time.sleep(global_delay)
         
         for attempt in range(retries):
@@ -366,12 +366,12 @@ class AmazonScraper:
                 if self.should_rotate_session():
                     self.rotate_session()
                 
-                # Adaptive delays based on attempt number - ULTRA OPTIMIZED FOR MAXIMUM SPEED
+                # Adaptive delays based on attempt number - balanced
                 if attempt == 0:
-                    delay = random.uniform(1, 2.5)  # Reduced from 2-5s
+                    delay = random.uniform(1.5, 3.0)  # Balanced delay
                 else:
-                    # Minimal delays for retries while staying safe
-                    delay = random.uniform(3, 6) + (attempt * 2)  # Reduced from 5-10s
+                    # Moderate delays for retries
+                    delay = random.uniform(4, 7) + (attempt * 1.5)  # Balanced retry delay
                 
                 time.sleep(delay)
                 
@@ -462,9 +462,43 @@ class AmazonScraper:
         safe_print(f"  [ERROR] Failed to make request after {retries} attempts")
         return None
     
+    def load_base_keyword(self):
+        """Load base keyword from keyword_structure.json or common.json"""
+        try:
+            # Try keyword_structure.json first
+            keyword_structure_path = os.path.join(os.path.dirname(__file__), '..', 'data', 'keyword_structure.json')
+            if os.path.exists(keyword_structure_path):
+                with open(keyword_structure_path, 'r', encoding='utf-8') as f:
+                    keyword_data = json.load(f)
+                    if 'base_keyword' in keyword_data:
+                        return keyword_data['base_keyword']
+            
+            # Fallback to common.json
+            common_path = os.path.join(os.path.dirname(__file__), '..', 'locales', 'common.json')
+            if os.path.exists(common_path):
+                with open(common_path, 'r', encoding='utf-8') as f:
+                    common_data = json.load(f)
+                    # Get defaultProductCategory and convert to singular (e.g., "perceuses" -> "perceuse")
+                    default_category = common_data.get('defaultProductCategory')
+                    if default_category:
+                        # Simple plural to singular conversion (remove 's' at the end)
+                        if default_category.endswith('s') and len(default_category) > 1:
+                            return default_category[:-1]
+                        return default_category
+            
+            # No fallback - raise error if not found
+            raise ValueError("Base keyword not found in keyword_structure.json or common.json")
+        except Exception as e:
+            safe_print(f"[ERROR] Could not load base keyword: {e}")
+            raise
+    
     def load_categories(self):
         """Load hierarchical category structure from data/categories.json"""
         try:
+            # Load base keyword first
+            self.base_keyword = self.load_base_keyword()
+            safe_print(f"[INFO] Base keyword loaded: '{self.base_keyword}'")
+            
             categories_path = os.path.join(os.path.dirname(__file__), '..', 'data', 'categories.json')
             with open(categories_path, 'r', encoding='utf-8') as f:
                 categories_data = json.load(f)
@@ -492,13 +526,28 @@ class AmazonScraper:
                 # Create subcategories if they exist
                 if 'subcategories' in main_category and main_category['subcategories']:
                     for subcat in main_category['subcategories']:
+                        # For price categories (par-prix), use only the base keyword (e.g., "perceuse") instead of full category name
+                        # Extract base keyword from subcategory name (first word before price info)
+                        is_price_category = main_category.get('slug', '').lower() == 'par-prix' and 'priceRange' in subcat
+                        
+                        if is_price_category:
+                            # Use the base keyword from configuration (loaded from keyword_structure.json or common.json)
+                            # Capitalize first letter to match subcategory name format
+                            base_keyword = self.base_keyword.capitalize()
+                            # Use just the base keyword for price categories (price filter will be applied separately)
+                            target_keywords = [base_keyword, f"{base_keyword} amazon"]
+                            safe_print(f"[PRICE] Using base keyword '{base_keyword}' for price category '{subcat['name']}' (price filter will be applied)")
+                        else:
+                            # For non-price categories, use the full category name
+                            target_keywords = [subcat['name'], f"{subcat['name']} amazon", f"{main_category['name']} {subcat['name']}"]
+                        
                         subcategory = {
                             'categoryId': category_id_counter,
                             'name': subcat['name'],
                             'slug': f"{main_category['slug']}/{subcat['slug']}",  # Hierarchical slug
                             'level': 1,
                             'parentId': main_cat['categoryId'],
-                            'targetKeywords': [subcat['name'], f"{subcat['name']} amazon", f"{main_category['name']} {subcat['name']}"],
+                            'targetKeywords': target_keywords,
                             'needs_products': True,
                             'recommended_products': 30,  # 25-30 products per subcategory
                             'description': subcat['description']
@@ -1618,8 +1667,8 @@ class AmazonScraper:
                     
                     safe_print(f"  [START] Processing first {len(products_to_process_list)} products from page (in order, need {products_needed} more)...")
                     
-                    # Process in small batches (3-4 at a time) for speed while allowing early stopping
-                    batch_size = min(4, products_needed + 2)  # Small batches for quick stopping
+                    # Process in moderate batches for balanced performance
+                    batch_size = min(4, products_needed + 2)  # Balanced batch size
                     
                     for batch_start in range(0, len(products_to_process_list), batch_size):
                         # Check if we already have enough products
@@ -1686,7 +1735,8 @@ class AmazonScraper:
                         break
                     
                     # Rate limiting between pages (adaptive)
-                    time.sleep(random.uniform(*self.current_delay))
+                    page_delay = random.uniform(self.current_delay[0] * 1.2, self.current_delay[1] * 1.2)
+                    time.sleep(page_delay)
                     
                     if len(products_on_page) < 5:  # Not many products left
                         break
@@ -1730,9 +1780,9 @@ class AmazonScraper:
         
         total_products = 0
         
-        # Process categories in parallel (4 at a time for optimized testing)
+        # Process categories in parallel - balanced for testing
         safe_print(f"[SPEED] Processing categories in parallel (4 at a time)...")
-        batch_size = 4
+        batch_size = 4  # Balanced batch size
         total_batches = (len(sample_categories) + batch_size - 1) // batch_size
         
         for batch_num in range(total_batches):
@@ -1742,7 +1792,7 @@ class AmazonScraper:
             
             safe_print(f"\n--- Batch {batch_num + 1}/{total_batches} ---")
             
-            with concurrent.futures.ThreadPoolExecutor(max_workers=4) as executor:
+            with concurrent.futures.ThreadPoolExecutor(max_workers=3) as executor:
                 future_to_category = {
                     executor.submit(self.scrape_category_products, category): category 
                     for category in batch_categories
@@ -1790,8 +1840,8 @@ class AmazonScraper:
         
         total_products = 0
         
-        # Process categories in batches of 8 for ULTRA OPTIMIZED parallel processing
-        batch_size = 8  # Increased from 6 to 8 for maximum throughput
+        # Process categories in balanced batches
+        batch_size = 6  # Balanced batch size
         total_batches = (len(remaining_categories) + batch_size - 1) // batch_size
         
         for batch_num in range(total_batches):
@@ -1801,8 +1851,8 @@ class AmazonScraper:
             
             safe_print(f"\n--- Batch {batch_num + 1}/{total_batches} (Categories {start_idx + 1}-{end_idx}) ---")
             
-            # Process batch in parallel with ULTRA OPTIMIZED workers
-            with concurrent.futures.ThreadPoolExecutor(max_workers=8) as executor:
+            # Process batch in parallel with balanced workers
+            with concurrent.futures.ThreadPoolExecutor(max_workers=5) as executor:
                 future_to_category = {
                     executor.submit(self.scrape_category_products, category): category 
                     for category in batch_categories
@@ -1823,10 +1873,10 @@ class AmazonScraper:
                 
                 safe_print(f"[BATCH] Completed batch {batch_num + 1}: {batch_products} products")
             
-            # ULTRA OPTIMIZED rest between batches - MINIMAL FOR MAXIMUM SPEED
+            # Rest between batches - balanced rest time
             if batch_num < total_batches - 1:  # Don't rest after last batch
                 safe_print(f"[REST] Resting between batches...")
-                time.sleep(random.uniform(1, 2))  # Minimal rest time for maximum performance
+                time.sleep(random.uniform(2, 3))  # Balanced rest time
         
         safe_print(f"\n[SUCCESS] Full Scraping Complete!")
         safe_print(f"[STATS] Total Products: {total_products}")

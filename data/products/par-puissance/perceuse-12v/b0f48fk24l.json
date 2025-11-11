@@ -1,0 +1,42 @@
+{
+  "productId": "B0F48FK24L",
+  "name": "Bosch Professional 12V System Perceuse sans fil GRC 12V-60 3/8 SN",
+  "slug": "bosch-professional-12v-system-perceuse-sans-fil-gr",
+  "description": "DESIGN COMPACT :Manipulez facilement les vis dans les espaces restreints grâce à notre système compact 12V. | POIGNÉE ERGONOMIQUE :Profitez d’un contrôle et d’un confort exceptionnels avec une circonférence plus fine. | VITESSE VARIABLE :Réglez la vitesse sans effort grâce à la gâchette intuitive à vitesse variable. | LUMIÈRE LED :Illuminez les zones sombres pour une meilleure visibilité pendant le travail. | CONTENU : GRC 12V-60 3/8 SN",
+  "shortDescription": "Bosch Professional 12V System Perceuse sans fil GRC 12V-60 3/8 SN",
+  "price": "169,00",
+  "compareAtPrice": 194,
+  "images": [
+    "https://m.media-amazon.com/images/I/71nSrVwEZ2L._AC_UL320_.jpg"
+  ],
+  "videos": [],
+  "category": "Perceuse 12V",
+  "tags": [
+    "bosch",
+    "perceuse 12v"
+  ],
+  "amazonUrl": "https://amazon.fr/dp/B0F48FK24L/?tag=clickclickh01-21",
+  "amazonASIN": "B0F48FK24L",
+  "affiliateId": "clickclickh01-21",
+  "originalAmazonTitle": "Bosch Professional 12V System Perceuse sans fil GRC 12V-60 3/8 SN",
+  "amazonPrice": "169,00€",
+  "amazonRating": 4.6,
+  "amazonReviewCount": 37,
+  "brand": "Bosch",
+  "seo": {
+    "title": "",
+    "description": "",
+    "keywords": []
+  },
+  "reviews": {
+    "averageRating": 4.6,
+    "totalReviews": 37,
+    "breakdown": {
+      "5": 60,
+      "4": 25,
+      "3": 10,
+      "2": 3,
+      "1": 2
+    }
+  }
+}

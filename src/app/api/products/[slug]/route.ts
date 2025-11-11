@@ -16,7 +16,7 @@ export async function GET(
     const slug = resolvedParams.slug;
 
     // Use getProductBySlug which handles recursive directory scanning and caching
-    // Don't include low review products - only show products with > 200 reviews
+    // Don't include low review products - only show products with > 800 reviews
     const product = getProductBySlug(slug, false, false);
     
     if (!product) {
@@ -25,7 +25,7 @@ export async function GET(
     
     // Additional filter: Check review count and reviewAnalysis
     const reviewCount = product.amazonReviewCount || product.reviews?.totalReviews || 0;
-    if (reviewCount <= 200) {
+    if (reviewCount <= 800) {
       return NextResponse.json({ error: 'Product not found' }, { status: 404 });
     }
     

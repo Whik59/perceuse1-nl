@@ -151,8 +151,7 @@ def generate_about_image(keyword, language, output_path):
             for attempt in range(max_retries):
                 try:
                     response = client.models.generate_content(
-                        model="gemini-2.5-flash
--image-preview",
+                        model="gemini-2.5-flash-image-preview",
                         contents=[prompt],
                         config=types.GenerateContentConfig(
                             safety_settings=safety_settings

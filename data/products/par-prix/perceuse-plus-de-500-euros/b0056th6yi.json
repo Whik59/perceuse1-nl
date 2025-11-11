@@ -1,0 +1,42 @@
+{
+  "productId": "B0056TH6YI",
+  "name": "Perceuse à percussion BOSCH 1500W GSB 162-RE - 060118B000",
+  "slug": "perceuse-a-percussion-bosch-1500w-gsb-162-re-06011",
+  "description": "Puissance absorbée nominale : 1500 W | Vitesse de rotation nominale : 0 – 555 / 1,890 tr/min | Puissance restituée: 840 W | Puissance absorbée nominale : 1500 W | Vitesse de rotation nominale : 0 – 555 / 1,890 tr/min",
+  "shortDescription": "Perceuse à percussion BOSCH 1500W GSB 162-RE - 060118B000",
+  "price": "632,90",
+  "compareAtPrice": 727,
+  "images": [
+    "https://m.media-amazon.com/images/I/61Xt3s5EqsL._AC_UL320_.jpg"
+  ],
+  "videos": [],
+  "category": "Perceuse plus de 500€",
+  "tags": [
+    "bosch",
+    "perceuse plus de 500€"
+  ],
+  "amazonUrl": "https://amazon.fr/dp/B0056TH6YI/?tag=clickclickh01-21",
+  "amazonASIN": "B0056TH6YI",
+  "affiliateId": "clickclickh01-21",
+  "originalAmazonTitle": "Perceuse à percussion BOSCH 1500W GSB 162-RE - 060118B000",
+  "amazonPrice": "632,90€",
+  "amazonRating": 4.8,
+  "amazonReviewCount": 17,
+  "brand": "Bosch",
+  "seo": {
+    "title": "",
+    "description": "",
+    "keywords": []
+  },
+  "reviews": {
+    "averageRating": 4.8,
+    "totalReviews": 17,
+    "breakdown": {
+      "5": 60,
+      "4": 25,
+      "3": 10,
+      "2": 3,
+      "1": 2
+    }
+  }
+}

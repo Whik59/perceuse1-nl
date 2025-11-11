@@ -158,7 +158,7 @@ const Top3Products: React.FC<Top3ProductsProps> = ({ title, products }) => {
 
   // Use the title and description from the props, or fallback to localized strings
   const heroTitle = title || getString('topProducts.hero.title', { categoryName });
-  const heroDescription = getString('topProducts.hero.description') || getString('categoryPage.hero.subtitle') || 'Comparatif expert, avis détaillés et meilleures offres vérifiées pour choisir le drone idéal.';
+  const heroDescription = getString('topProducts.hero.description') || getString('categoryPage.hero.subtitle') || 'Comparatif expert, avis détaillés et meilleures offres vérifiées pour choisir le produit idéal.';
 
   return (
     <div className="bg-white rounded-3xl shadow-xl border border-orange-200/80 overflow-hidden">

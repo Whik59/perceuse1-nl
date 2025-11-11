@@ -160,11 +160,11 @@ async function main() {
         const data = readJson<any>(fullPath);
         if (!data) continue;
         
-        // Filter: Only include products with more than 200 reviews (same as getProducts.ts)
+        // Filter: Only include products with more than 800 reviews (same as getProducts.ts)
         const reviewCount = parseInt(String(data.amazonReviewCount || data.reviews?.totalReviews || 0));
-        if (reviewCount <= 200) {
+        if (reviewCount <= 800) {
           filteredByReviews++;
-          continue; // Skip products with ≤ 200 reviews
+          continue; // Skip products with ≤ 800 reviews
         }
         
         // Filter: Only include products with reviewAnalysis (AI-generated reviews)
@@ -256,7 +256,7 @@ async function main() {
   console.log(`  Products scheduled:   ${products.length} (daily ${DAILY_PRODUCTS})`);
   if (filteredByReviews > 0 || filteredByReviewAnalysis > 0) {
     console.log(`  Products filtered out:`);
-    if (filteredByReviews > 0) console.log(`    - ${filteredByReviews} with ≤ 200 reviews`);
+    if (filteredByReviews > 0) console.log(`    - ${filteredByReviews} with ≤ 800 reviews`);
     if (filteredByReviewAnalysis > 0) console.log(`    - ${filteredByReviewAnalysis} without reviewAnalysis`);
   }
   console.log(`  First slot:           ${isoAt(START_DATE)}`);

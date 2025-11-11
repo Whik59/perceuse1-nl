@@ -71,11 +71,11 @@ def load_products(products_dir: str) -> List[Dict[str, Any]]:
                         with open(filepath, 'r', encoding='utf-8') as f:
                             product = json.load(f)
                             
-                            # Filter: Only include products with more than 200 reviews (same as getProducts.ts)
+                            # Filter: Only include products with more than 800 reviews (same as getProducts.ts)
                             review_count = int(product.get('amazonReviewCount') or product.get('reviews', {}).get('totalReviews') or 0)
-                            if review_count <= 200:
+                            if review_count <= 800:
                                 filtered_by_reviews += 1
-                                continue  # Skip products with ≤ 200 reviews
+                                continue  # Skip products with ≤ 800 reviews
                             
                             # Filter: Only include products with reviewAnalysis (AI-generated reviews)
                             if not product.get('reviewAnalysis'):
@@ -91,7 +91,7 @@ def load_products(products_dir: str) -> List[Dict[str, Any]]:
     
     print(f"Successfully loaded {len(products)} products")
     if filtered_by_reviews > 0 or filtered_by_review_analysis > 0:
-        print(f"  Filtered out: {filtered_by_reviews} with ≤200 reviews, {filtered_by_review_analysis} without reviewAnalysis")
+        print(f"  Filtered out: {filtered_by_reviews} with ≤800 reviews, {filtered_by_review_analysis} without reviewAnalysis")
     return products
 
 def create_url_element(urlset: ET.Element, url: str, priority: float, changefreq: str, lastmod: str = None) -> None:

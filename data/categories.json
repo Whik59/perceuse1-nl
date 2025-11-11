@@ -3,437 +3,473 @@
     "slug": "par-type",
     "name": "Par Type",
     "categoryNameCanonical": "Par Type",
-    "description": "Classement des drones selon leur conception, leur structure et leur mode de vol principal.",
+    "description": "Trouvez la perceuse idéale en fonction de son type de conception et de sa spécialisation, des modèles polyvalents aux outils spécialisés.",
     "subcategories": [
       {
-        "slug": "drone-quadricoptere",
-        "name": "Drones Quadricoptères",
-        "categoryNameCanonical": "Drones Quadricoptères",
-        "description": "Drones classiques à quatre hélices, polyvalents pour le loisir et la prise de vue.",
+        "slug": "perceuse-visseuse",
+        "name": "Perceuse Visseuse",
+        "categoryNameCanonical": "Perceuse Visseuse",
+        "description": "Pour visser, dévisser et percer dans des matériaux courants. L'outil polyvalent par excellence.",
         "publish": false,
         "publishAt": "2025-11-09T08:00:00.000Z"
       },
       {
-        "slug": "drone-fpv",
-        "name": "Drones FPV (Vue à la Première Personne)",
-        "categoryNameCanonical": "Drones FPV (Vue à la Première Personne)",
-        "description": "Drones conçus pour une expérience de vol immersive avec des lunettes ou un écran.",
+        "slug": "perceuse-a-percussion",
+        "name": "Perceuse à Percussion",
+        "categoryNameCanonical": "Perceuse à Percussion",
+        "description": "Idéale pour percer les matériaux durs comme la brique, le parpaing ou le béton léger.",
         "publish": false,
         "publishAt": "2025-11-09T08:00:00.000Z"
       },
       {
-        "slug": "drone-de-course",
-        "name": "Drones de Course",
-        "categoryNameCanonical": "Drones de Course",
-        "description": "Drones rapides et agiles, optimisés pour la compétition et la vitesse.",
+        "slug": "perceuse-a-choc",
+        "name": "Perceuse à Choc",
+        "categoryNameCanonical": "Perceuse à Choc",
+        "description": "Conçue pour le vissage et dévissage intensif et difficile grâce à son couple élevé.",
         "publish": false,
         "publishAt": "2025-11-09T08:00:00.000Z"
       },
       {
-        "slug": "drone-cinematique",
-        "name": "Drones Cinématiques (Cinewhoop)",
-        "categoryNameCanonical": "Drones Cinématiques (Cinewhoop)",
-        "description": "Drones stables avec protections d'hélices pour des prises de vues fluides et sécurisées.",
+        "slug": "perceuse-a-colonne",
+        "name": "Perceuse à Colonne",
+        "categoryNameCanonical": "Perceuse à Colonne",
+        "description": "Pour un perçage de haute précision en atelier, fixée sur un établi.",
         "publish": false,
         "publishAt": "2025-11-09T08:00:00.000Z"
       },
       {
-        "slug": "drone-pliable",
-        "name": "Drones Pliables",
-        "categoryNameCanonical": "Drones Pliables",
-        "description": "Drones compacts et portables dont les bras peuvent être repliés pour un transport facile.",
+        "slug": "perceuse-d-angle",
+        "name": "Perceuse d'Angle",
+        "categoryNameCanonical": "Perceuse d'Angle",
+        "description": "Parfaite pour travailler dans les espaces restreints et les angles difficiles d'accès.",
         "publish": false,
         "publishAt": "2025-11-10T08:00:00.000Z"
       },
       {
-        "slug": "drone-jouet",
-        "name": "Drones Jouets",
-        "categoryNameCanonical": "Drones Jouets",
-        "description": "Drones amusants et faciles à piloter, parfaits pour les enfants et le divertissement.",
+        "slug": "perceuse-burineur",
+        "name": "Perceuse Burineur",
+        "categoryNameCanonical": "Perceuse Burineur",
+        "description": "Combine les fonctions de perçage et de burinage pour les travaux de démolition légers.",
         "publish": false,
         "publishAt": "2025-11-10T08:00:00.000Z"
       },
       {
-        "slug": "drone-acrobatique",
-        "name": "Drones Acrobatiques",
-        "categoryNameCanonical": "Drones Acrobatiques",
-        "description": "Drones capables d'effectuer des figures et des flips pour le vol freestyle.",
+        "slug": "mini-perceuse",
+        "name": "Mini Perceuse",
+        "categoryNameCanonical": "Mini Perceuse",
+        "description": "Pour les travaux de précision, le modélisme, la bijouterie et l'artisanat.",
         "publish": false,
         "publishAt": "2025-11-10T08:00:00.000Z"
       },
       {
-        "slug": "drone-etanche-amphibie",
-        "name": "Drones Étanche et Amphibie",
-        "categoryNameCanonical": "Drones Étanche et Amphibie",
-        "description": "Drones résistants à l'eau, capables de décoller ou d'atterrir sur l'eau.",
+        "slug": "perceuse-carotteuse",
+        "name": "Perceuse Carotteuse",
+        "categoryNameCanonical": "Perceuse Carotteuse",
+        "description": "Outil spécialisé pour réaliser des trous de grand diamètre dans le béton et la maçonnerie.",
         "publish": false,
         "publishAt": "2025-11-10T08:00:00.000Z"
       },
       {
-        "slug": "drone-avion",
-        "name": "Drones Avion (Aile Volante)",
-        "categoryNameCanonical": "Drones Avion (Aile Volante)",
-        "description": "Drones à voilure fixe pour des vols de longue durée et une plus grande portée.",
+        "slug": "perceuse-fraiseuse",
+        "name": "Perceuse Fraiseuse",
+        "categoryNameCanonical": "Perceuse Fraiseuse",
+        "description": "Machines combinées pour des opérations de perçage et de fraisage de précision.",
         "publish": false,
         "publishAt": "2025-11-10T08:00:00.000Z"
+      },
+      {
+        "slug": "chignole-manuelle",
+        "name": "Chignole Manuelle",
+        "categoryNameCanonical": "Chignole Manuelle",
+        "description": "Outil traditionnel pour percer sans électricité, idéal pour les travaux délicats sur le bois.",
+        "publish": false,
+        "publishAt": "2025-11-11T08:00:00.000Z"
       }
     ],
     "publish": false,
     "publishAt": "2025-11-09T08:00:00.000Z"
   },
   {
-    "slug": "par-taille",
-    "name": "Par Taille",
-    "categoryNameCanonical": "Par Taille",
-    "description": "Sélection de drones en fonction de leur taille et de leur poids, du plus petit au plus grand.",
+    "slug": "par-puissance",
+    "name": "Par Puissance",
+    "categoryNameCanonical": "Par Puissance",
+    "description": "Sélectionnez votre perceuse en fonction de sa puissance et de sa source d'alimentation, adaptées à l'intensité de vos travaux.",
     "subcategories": [
       {
-        "slug": "drone-mini",
-        "name": "Drones Mini",
-        "categoryNameCanonical": "Drones Mini",
-        "description": "Drones légers et compacts, souvent de moins de 250g, faciles à transporter.",
+        "slug": "perceuse-12v",
+        "name": "Perceuse 12V",
+        "categoryNameCanonical": "Perceuse 12V",
+        "description": "Légères et compactes, idéales pour les petits travaux de vissage et de perçage.",
         "publish": false,
         "publishAt": "2025-11-11T08:00:00.000Z"
       },
       {
-        "slug": "drone-nano",
-        "name": "Drones Nano",
-        "categoryNameCanonical": "Drones Nano",
-        "description": "Les plus petits drones, parfaits pour voler en intérieur en toute sécurité.",
+        "slug": "perceuse-18v",
+        "name": "Perceuse 18V",
+        "categoryNameCanonical": "Perceuse 18V",
+        "description": "Le standard de puissance polyvalent pour la majorité des travaux de bricolage et professionnels.",
         "publish": false,
         "publishAt": "2025-11-11T08:00:00.000Z"
       },
       {
-        "slug": "drone-taille-moyenne",
-        "name": "Drones de Taille Moyenne",
-        "categoryNameCanonical": "Drones de Taille Moyenne",
-        "description": "Drones polyvalents offrant un bon équilibre entre portabilité et performance.",
+        "slug": "perceuse-20v",
+        "name": "Perceuse 20V",
+        "categoryNameCanonical": "Perceuse 20V",
+        "description": "Offrant un surplus de puissance pour des applications plus exigeantes.",
         "publish": false,
         "publishAt": "2025-11-11T08:00:00.000Z"
       },
       {
-        "slug": "drone-grand",
-        "name": "Drones Grands",
-        "categoryNameCanonical": "Drones Grands",
-        "description": "Drones de grande taille pour une meilleure stabilité et capacité d'emport.",
+        "slug": "perceuse-36v",
+        "name": "Perceuse 36V",
+        "categoryNameCanonical": "Perceuse 36V",
+        "description": "Pour les applications les plus intensives nécessitant un maximum de couple et d'autonomie.",
         "publish": false,
-        "publishAt": "2025-11-11T08:00:00.000Z"
+        "publishAt": "2025-11-12T08:00:00.000Z"
+      },
+      {
+        "slug": "perceuse-brushless",
+        "name": "Perceuse Brushless",
+        "categoryNameCanonical": "Perceuse Brushless",
+        "description": "Moteur sans charbon pour plus de puissance, d'autonomie et une durée de vie prolongée.",
+        "publish": false,
+        "publishAt": "2025-11-12T08:00:00.000Z"
+      },
+      {
+        "slug": "perceuse-electrique-filaire",
+        "name": "Perceuse Électrique Filaire",
+        "categoryNameCanonical": "Perceuse Électrique Filaire",
+        "description": "Pour une puissance continue et maximale, sans se soucier de l'autonomie de la batterie.",
+        "publish": false,
+        "publishAt": "2025-11-12T08:00:00.000Z"
+      },
+      {
+        "slug": "perceuse-pneumatique",
+        "name": "Perceuse Pneumatique",
+        "categoryNameCanonical": "Perceuse Pneumatique",
+        "description": "Alimentées par air comprimé, utilisées dans les garages et les ateliers industriels.",
+        "publish": false,
+        "publishAt": "2025-11-12T08:00:00.000Z"
       }
     ],
     "publish": false,
     "publishAt": "2025-11-11T08:00:00.000Z"
   },
   {
-    "slug": "par-prix",
-    "name": "Par Prix",
-    "categoryNameCanonical": "Par Prix",
-    "description": "Trouvez le drone parfait pour votre budget grâce à nos fourchettes de prix.",
+    "slug": "par-materiau",
+    "name": "Par Matériau",
+    "categoryNameCanonical": "Par Matériau",
+    "description": "Choisissez une perceuse optimisée pour le perçage de matériaux spécifiques, du plus tendre au plus résistant.",
     "subcategories": [
       {
-        "slug": "drone-moins-de-50-euros",
-        "name": "Drone moins de 50€",
-        "categoryNameCanonical": "Drone moins de 50€",
-        "description": "Découvrez notre sélection de drones d'entrée de gamme à moins de 50€.",
-        "priceRange": {
-          "lowPrice": 0,
-          "highPrice": 5000
-        },
-        "publish": false,
-        "publishAt": "2025-11-12T08:00:00.000Z"
-      },
-      {
-        "slug": "drone-entre-50-et-100-euros",
-        "name": "Drone entre 50€ et 100€",
-        "categoryNameCanonical": "Drone entre 50€ et 100€",
-        "description": "Explorez les drones pour débutants et loisirs entre 50€ et 100€.",
-        "priceRange": {
-          "lowPrice": 5000,
-          "highPrice": 10000
-        },
-        "publish": false,
-        "publishAt": "2025-11-12T08:00:00.000Z"
-      },
-      {
-        "slug": "drone-entre-100-et-200-euros",
-        "name": "Drone entre 100€ et 200€",
-        "categoryNameCanonical": "Drone entre 100€ et 200€",
-        "description": "Trouvez des drones avec de meilleures caméras et fonctionnalités entre 100€ et 200€.",
-        "priceRange": {
-          "lowPrice": 10000,
-          "highPrice": 20000
-        },
-        "publish": false,
-        "publishAt": "2025-11-12T08:00:00.000Z"
-      },
-      {
-        "slug": "drone-entre-200-et-500-euros",
-        "name": "Drone entre 200€ et 500€",
-        "categoryNameCanonical": "Drone entre 200€ et 500€",
-        "description": "Drones de milieu de gamme avec GPS et caméra 4K, entre 200€ et 500€.",
-        "priceRange": {
-          "lowPrice": 20000,
-          "highPrice": 50000
-        },
-        "publish": false,
-        "publishAt": "2025-11-12T08:00:00.000Z"
-      },
-      {
-        "slug": "drone-entre-500-et-1000-euros",
-        "name": "Drone entre 500€ et 1000€",
-        "categoryNameCanonical": "Drone entre 500€ et 1000€",
-        "description": "Drones avancés de grandes marques pour les passionnés, entre 500€ et 1000€.",
-        "priceRange": {
-          "lowPrice": 50000,
-          "highPrice": 100000
-        },
+        "slug": "perceuse-pour-beton",
+        "name": "Perceuse pour Béton",
+        "categoryNameCanonical": "Perceuse pour Béton",
+        "description": "Modèles à percussion ou perforateurs puissants pour percer le béton et la maçonnerie.",
         "publish": false,
         "publishAt": "2025-11-13T08:00:00.000Z"
       },
       {
-        "slug": "drone-entre-1000-et-2000-euros",
-        "name": "Drone entre 1000€ et 2000€",
-        "categoryNameCanonical": "Drone entre 1000€ et 2000€",
-        "description": "Drones semi-professionnels avec des performances de haut niveau, entre 1000€ et 2000€.",
-        "priceRange": {
-          "lowPrice": 100000,
-          "highPrice": 200000
-        },
+        "slug": "perceuse-pour-acier",
+        "name": "Perceuse pour Acier",
+        "categoryNameCanonical": "Perceuse pour Acier",
+        "description": "Perceuses avec un couple élevé et une vitesse variable pour percer les métaux.",
         "publish": false,
         "publishAt": "2025-11-13T08:00:00.000Z"
       },
       {
-        "slug": "drone-plus-de-2000-euros",
-        "name": "Drone plus de 2000€",
-        "categoryNameCanonical": "Drone plus de 2000€",
-        "description": "Sélection de drones professionnels haut de gamme pour des usages spécialisés.",
-        "priceRange": {
-          "lowPrice": 200000,
-          "highPrice": null
-        },
+        "slug": "perceuse-pour-bois",
+        "name": "Perceuse pour Bois",
+        "categoryNameCanonical": "Perceuse pour Bois",
+        "description": "Perceuses visseuses polyvalentes pour tous types de travaux sur bois.",
         "publish": false,
         "publishAt": "2025-11-13T08:00:00.000Z"
+      },
+      {
+        "slug": "perceuse-pour-carrelage",
+        "name": "Perceuse pour Carrelage",
+        "categoryNameCanonical": "Perceuse pour Carrelage",
+        "description": "Outils avec vitesse réglable pour un perçage délicat de la faïence et du carrelage sans les casser.",
+        "publish": false,
+        "publishAt": "2025-11-13T08:00:00.000Z"
+      },
+      {
+        "slug": "perceuse-pour-brique",
+        "name": "Perceuse pour Brique",
+        "categoryNameCanonical": "Perceuse pour Brique",
+        "description": "Perceuses à percussion adaptées pour percer efficacement les murs en briques.",
+        "publish": false,
+        "publishAt": "2025-11-13T08:00:00.000Z"
+      },
+      {
+        "slug": "perceuse-pour-verre",
+        "name": "Perceuse pour Verre",
+        "categoryNameCanonical": "Perceuse pour Verre",
+        "description": "Modèles à vitesse lente et précise, à utiliser avec des forêts diamantées spécifiques.",
+        "publish": false,
+        "publishAt": "2025-11-14T08:00:00.000Z"
+      },
+      {
+        "slug": "perceuse-pour-plastique",
+        "name": "Perceuse pour Plastique",
+        "categoryNameCanonical": "Perceuse pour Plastique",
+        "description": "Perceuses légères et contrôlables pour des trous propres dans les matériaux plastiques.",
+        "publish": false,
+        "publishAt": "2025-11-14T08:00:00.000Z"
       }
     ],
     "publish": false,
     "publishAt": "2025-11-12T08:00:00.000Z"
   },
   {
-    "slug": "par-fonctionnalite",
-    "name": "Par Fonctionnalité",
-    "categoryNameCanonical": "Par Fonctionnalité",
-    "description": "Filtrez les drones en fonction de leurs caractéristiques techniques et de leurs capacités.",
+    "slug": "par-prix",
+    "name": "Par Prix",
+    "categoryNameCanonical": "Par Prix",
+    "description": "Filtrez les perceuses en fonction de votre budget, des modèles d'entrée de gamme aux équipements professionnels haut de gamme.",
     "subcategories": [
       {
-        "slug": "drone-avec-camera-4k",
-        "name": "Drones avec Caméra 4K",
-        "categoryNameCanonical": "Drones avec Caméra 4K",
-        "description": "Drones équipés d'une caméra haute résolution pour des vidéos et photos de qualité professionnelle.",
-        "publish": false,
-        "publishAt": "2025-11-13T08:00:00.000Z"
-      },
-      {
-        "slug": "drone-avec-gps",
-        "name": "Drones avec GPS",
-        "categoryNameCanonical": "Drones avec GPS",
-        "description": "Drones dotés d'un GPS pour un vol stationnaire stable, le retour automatique et le suivi d'itinéraires.",
+        "slug": "perceuse-moins-de-50-euros",
+        "name": "Perceuse moins de 50€",
+        "categoryNameCanonical": "Perceuse moins de 50€",
+        "description": "Découvrez notre sélection de perceuses pour les petits budgets et les usages occasionnels.",
+        "priceRange": {
+          "lowPrice": 0,
+          "highPrice": 5000
+        },
         "publish": false,
         "publishAt": "2025-11-14T08:00:00.000Z"
       },
       {
-        "slug": "drone-avec-suivi-automatique",
-        "name": "Drones avec Suivi Automatique (Active Track)",
-        "categoryNameCanonical": "Drones avec Suivi Automatique (Active Track)",
-        "description": "Drones capables de suivre et filmer automatiquement un sujet en mouvement.",
+        "slug": "perceuse-entre-50-et-100-euros",
+        "name": "Perceuse entre 50€ et 100€",
+        "categoryNameCanonical": "Perceuse entre 50€ et 100€",
+        "description": "Trouvez des perceuses offrant un excellent rapport qualité-prix pour le bricolage régulier.",
+        "priceRange": {
+          "lowPrice": 5000,
+          "highPrice": 10000
+        },
         "publish": false,
         "publishAt": "2025-11-14T08:00:00.000Z"
       },
       {
-        "slug": "drone-brushless",
-        "name": "Drones Brushless",
-        "categoryNameCanonical": "Drones Brushless",
-        "description": "Drones équipés de moteurs sans balais pour plus de puissance, d'efficacité et de durabilité.",
-        "publish": false,
-        "publishAt": "2025-11-14T08:00:00.000Z"
-      },
-      {
-        "slug": "drone-longue-portee",
-        "name": "Drones Longue Portée",
-        "categoryNameCanonical": "Drones Longue Portée",
-        "description": "Drones conçus pour voler sur de longues distances tout en maintenant une connexion stable.",
-        "publish": false,
-        "publishAt": "2025-11-14T08:00:00.000Z"
-      },
-      {
-        "slug": "drone-temps-de-vol-prolonge",
-        "name": "Drones avec Temps de Vol Prolongé",
-        "categoryNameCanonical": "Drones avec Temps de Vol Prolongé",
-        "description": "Drones avec une autonomie de batterie supérieure pour des sessions de vol plus longues.",
-        "publish": false,
-        "publishAt": "2025-11-14T08:00:00.000Z"
-      },
-      {
-        "slug": "drone-evitement-obstacles",
-        "name": "Drones avec Évitement d'Obstacles",
-        "categoryNameCanonical": "Drones avec Évitement d'Obstacles",
-        "description": "Drones intelligents équipés de capteurs pour détecter et éviter les obstacles automatiquement.",
+        "slug": "perceuse-entre-100-et-200-euros",
+        "name": "Perceuse entre 100€ et 200€",
+        "categoryNameCanonical": "Perceuse entre 100€ et 200€",
+        "description": "Explorez les modèles de marques reconnues avec plus de fonctionnalités et de puissance.",
+        "priceRange": {
+          "lowPrice": 10000,
+          "highPrice": 20000
+        },
         "publish": false,
         "publishAt": "2025-11-15T08:00:00.000Z"
       },
       {
-        "slug": "drone-avec-ecran",
-        "name": "Drones avec Écran sur Radiocommande",
-        "categoryNameCanonical": "Drones avec Écran sur Radiocommande",
-        "description": "Drones livrés avec une télécommande dotée d'un écran intégré pour le retour vidéo.",
+        "slug": "perceuse-entre-200-et-350-euros",
+        "name": "Perceuse entre 200€ et 350€",
+        "categoryNameCanonical": "Perceuse entre 200€ et 350€",
+        "description": "Gamme de perceuses semi-professionnelles et professionnelles pour un usage intensif.",
+        "priceRange": {
+          "lowPrice": 20000,
+          "highPrice": 35000
+        },
+        "publish": false,
+        "publishAt": "2025-11-15T08:00:00.000Z"
+      },
+      {
+        "slug": "perceuse-entre-350-et-500-euros",
+        "name": "Perceuse entre 350€ et 500€",
+        "categoryNameCanonical": "Perceuse entre 350€ et 500€",
+        "description": "Outils haute performance pour les artisans et les bricoleurs les plus exigeants.",
+        "priceRange": {
+          "lowPrice": 35000,
+          "highPrice": 50000
+        },
+        "publish": false,
+        "publishAt": "2025-11-15T08:00:00.000Z"
+      },
+      {
+        "slug": "perceuse-plus-de-500-euros",
+        "name": "Perceuse plus de 500€",
+        "categoryNameCanonical": "Perceuse plus de 500€",
+        "description": "Le meilleur des perceuses professionnelles, incluant les systèmes spécialisés et les packs complets.",
+        "priceRange": {
+          "lowPrice": 50000,
+          "highPrice": null
+        },
         "publish": false,
         "publishAt": "2025-11-15T08:00:00.000Z"
       }
     ],
     "publish": false,
-    "publishAt": "2025-11-13T08:00:00.000Z"
+    "publishAt": "2025-11-14T08:00:00.000Z"
   },
   {
-    "slug": "par-marque",
-    "name": "Par Marque",
-    "categoryNameCanonical": "Par Marque",
-    "description": "Retrouvez les drones des marques les plus populaires et les plus recherchées sur Amazon.",
+    "slug": "par-fonctionnalite",
+    "name": "Par Fonctionnalité",
+    "categoryNameCanonical": "Par Fonctionnalité",
+    "description": "Affinez votre recherche avec des fonctionnalités spécifiques qui améliorent le confort, la performance et la polyvalence.",
     "subcategories": [
       {
-        "slug": "drone-dji",
-        "name": "Drones DJI",
-        "categoryNameCanonical": "Drones DJI",
-        "description": "Découvrez les drones leaders du marché de la marque DJI, réputés pour leur qualité et leur innovation.",
-        "publish": false,
-        "publishAt": "2025-11-15T08:00:00.000Z"
-      },
-      {
-        "slug": "drone-xiaomi",
-        "name": "Drones Xiaomi",
-        "categoryNameCanonical": "Drones Xiaomi",
-        "description": "Explorez les drones Xiaomi, connus pour leur excellent rapport qualité-prix.",
-        "publish": false,
-        "publishAt": "2025-11-15T08:00:00.000Z"
-      },
-      {
-        "slug": "drone-hubsan",
-        "name": "Drones Hubsan",
-        "categoryNameCanonical": "Drones Hubsan",
-        "description": "Drones Hubsan, un choix populaire pour les débutants et les amateurs.",
+        "slug": "perceuse-sans-fil",
+        "name": "Perceuse Sans Fil",
+        "categoryNameCanonical": "Perceuse Sans Fil",
+        "description": "Pour une liberté de mouvement totale sur tous vos chantiers.",
         "publish": false,
         "publishAt": "2025-11-16T08:00:00.000Z"
       },
       {
-        "slug": "drone-snaptain",
-        "name": "Drones Snaptain",
-        "categoryNameCanonical": "Drones Snaptain",
-        "description": "Trouvez des drones Snaptain abordables et faciles à utiliser pour toute la famille.",
+        "slug": "perceuse-avec-batterie",
+        "name": "Perceuse avec Batterie",
+        "categoryNameCanonical": "Perceuse avec Batterie",
+        "description": "Ensembles complets incluant une ou plusieurs batteries et un chargeur.",
         "publish": false,
         "publishAt": "2025-11-16T08:00:00.000Z"
       },
       {
-        "slug": "drone-parrot",
-        "name": "Drones Parrot",
-        "categoryNameCanonical": "Drones Parrot",
-        "description": "Sélection de drones de la marque française Parrot, pionnière dans le domaine.",
+        "slug": "perceuse-filaire",
+        "name": "Perceuse Filaire",
+        "categoryNameCanonical": "Perceuse Filaire",
+        "description": "Bénéficiez d'une puissance constante et illimitée pour les travaux de longue durée.",
         "publish": false,
         "publishAt": "2025-11-16T08:00:00.000Z"
       },
       {
-        "slug": "drone-betafpv",
-        "name": "Drones BetaFPV",
-        "categoryNameCanonical": "Drones BetaFPV",
-        "description": "Drones et accessoires BetaFPV spécialisés dans le vol en immersion (FPV).",
+        "slug": "perceuse-avec-aspirateur",
+        "name": "Perceuse avec Aspirateur",
+        "categoryNameCanonical": "Perceuse avec Aspirateur",
+        "description": "Systèmes d'aspiration intégrés ou adaptables pour un travail propre et sans poussière.",
         "publish": false,
         "publishAt": "2025-11-16T08:00:00.000Z"
       },
       {
-        "slug": "drone-potensic",
-        "name": "Drones Potensic",
-        "categoryNameCanonical": "Drones Potensic",
-        "description": "Drones Potensic, offrant des fonctionnalités avancées à des prix compétitifs.",
+        "slug": "perceuse-ergonomique",
+        "name": "Perceuse Ergonomique",
+        "categoryNameCanonical": "Perceuse Ergonomique",
+        "description": "Modèles conçus pour un confort d'utilisation optimal et une fatigue réduite.",
         "publish": false,
         "publishAt": "2025-11-16T08:00:00.000Z"
+      },
+      {
+        "slug": "perceuse-avec-lumiere-led",
+        "name": "Perceuse avec Lumière LED",
+        "categoryNameCanonical": "Perceuse avec Lumière LED",
+        "description": "Éclairage intégré pour une meilleure visibilité dans les zones de travail sombres.",
+        "publish": false,
+        "publishAt": "2025-11-17T08:00:00.000Z"
+      },
+      {
+        "slug": "perceuse-avec-mandrin-auto-serrant",
+        "name": "Perceuse avec Mandrin Auto-Serrant",
+        "categoryNameCanonical": "Perceuse avec Mandrin Auto-Serrant",
+        "description": "Pour un changement rapide et facile des forets et embouts sans clé.",
+        "publish": false,
+        "publishAt": "2025-11-17T08:00:00.000Z"
+      },
+      {
+        "slug": "perceuse-a-couple-reglable",
+        "name": "Perceuse à Couple Réglable",
+        "categoryNameCanonical": "Perceuse à Couple Réglable",
+        "description": "Contrôlez précisément la force de vissage pour éviter d'endommager les matériaux et les têtes de vis.",
+        "publish": false,
+        "publishAt": "2025-11-17T08:00:00.000Z"
       }
     ],
     "publish": false,
     "publishAt": "2025-11-15T08:00:00.000Z"
   },
   {
-    "slug": "par-usage",
-    "name": "Par Usage",
-    "categoryNameCanonical": "Par Usage",
-    "description": "Choisissez un drone adapté à votre niveau d'expérience et à l'utilisation que vous souhaitez en faire.",
+    "slug": "par-marque",
+    "name": "Par Marque",
+    "categoryNameCanonical": "Par Marque",
+    "description": "Retrouvez les perceuses des marques les plus populaires et fiables du marché, plébiscitées par les professionnels et les bricoleurs.",
     "subcategories": [
       {
-        "slug": "drone-pour-debutant",
-        "name": "Drones pour Débutants",
-        "categoryNameCanonical": "Drones pour Débutants",
-        "description": "Drones faciles à piloter, stables et robustes, idéaux pour apprendre les bases du vol.",
+        "slug": "perceuse-bosch",
+        "name": "Perceuse Bosch",
+        "categoryNameCanonical": "Perceuse Bosch",
+        "description": "Découvrez la fiabilité et l'innovation des gammes Bosch Vert (Bricolage) et Bosch Bleu (Professionnel).",
         "publish": false,
         "publishAt": "2025-11-17T08:00:00.000Z"
       },
       {
-        "slug": "drone-pour-enfant",
-        "name": "Drones pour Enfants",
-        "categoryNameCanonical": "Drones pour Enfants",
-        "description": "Drones sûrs, amusants et colorés, conçus pour les plus jeunes pilotes.",
-        "publish": false,
-        "publishAt": "2025-11-17T08:00:00.000Z"
-      },
-      {
-        "slug": "drone-pour-adolescent",
-        "name": "Drones pour Adolescents",
-        "categoryNameCanonical": "Drones pour Adolescents",
-        "description": "Drones avec plus de fonctionnalités pour les ados cherchant à progresser.",
-        "publish": false,
-        "publishAt": "2025-11-17T08:00:00.000Z"
-      },
-      {
-        "slug": "drone-pour-adulte",
-        "name": "Drones pour Adultes",
-        "categoryNameCanonical": "Drones pour Adultes",
-        "description": "Drones performants pour les adultes, pour le loisir ou la prise de vue avancée.",
-        "publish": false,
-        "publishAt": "2025-11-17T08:00:00.000Z"
-      },
-      {
-        "slug": "drone-professionnel",
-        "name": "Drones Professionnels",
-        "categoryNameCanonical": "Drones Professionnels",
-        "description": "Drones haut de gamme pour des applications professionnelles : cinéma, inspection, cartographie.",
+        "slug": "perceuse-makita",
+        "name": "Perceuse Makita",
+        "categoryNameCanonical": "Perceuse Makita",
+        "description": "Explorez la performance et la robustesse des outils Makita, un choix de prédilection des professionnels.",
         "publish": false,
         "publishAt": "2025-11-18T08:00:00.000Z"
       },
       {
-        "slug": "drone-photographie-video",
-        "name": "Drones pour la Photographie et Vidéo",
-        "categoryNameCanonical": "Drones pour la Photographie et Vidéo",
-        "description": "Drones avec caméras de haute qualité et stabilisation pour des images aériennes époustouflantes.",
+        "slug": "perceuse-dewalt",
+        "name": "Perceuse Dewalt",
+        "categoryNameCanonical": "Perceuse Dewalt",
+        "description": "La puissance et la durabilité garanties pour les chantiers les plus exigeants.",
         "publish": false,
         "publishAt": "2025-11-18T08:00:00.000Z"
       },
       {
-        "slug": "drone-agricole",
-        "name": "Drones Agricoles",
-        "categoryNameCanonical": "Drones Agricoles",
-        "description": "Drones spécialisés pour l'agriculture de précision, la pulvérisation et l'analyse des cultures.",
+        "slug": "perceuse-ryobi",
+        "name": "Perceuse Ryobi",
+        "categoryNameCanonical": "Perceuse Ryobi",
+        "description": "La polyvalence du concept ONE+ où une seule batterie est compatible avec des centaines d'outils.",
         "publish": false,
         "publishAt": "2025-11-18T08:00:00.000Z"
       },
       {
-        "slug": "drone-interieur",
-        "name": "Drones d'Intérieur",
-        "categoryNameCanonical": "Drones d'Intérieur",
-        "description": "Petits drones légers avec protections, conçus pour voler en toute sécurité à l'intérieur.",
+        "slug": "perceuse-milwaukee",
+        "name": "Perceuse Milwaukee",
+        "categoryNameCanonical": "Perceuse Milwaukee",
+        "description": "Des outils haute performance conçus pour les applications professionnelles intensives.",
         "publish": false,
         "publishAt": "2025-11-18T08:00:00.000Z"
       },
       {
-        "slug": "drone-de-loisir",
-        "name": "Drones de Loisir",
-        "categoryNameCanonical": "Drones de Loisir",
-        "description": "Drones pour le plaisir de voler, explorer et s'amuser en extérieur.",
+        "slug": "perceuse-hitachi",
+        "name": "Perceuse Hitachi",
+        "categoryNameCanonical": "Perceuse Hitachi",
+        "description": "Retrouvez les outils de la marque Hitachi, désormais connue sous le nom de Hikoki.",
         "publish": false,
         "publishAt": "2025-11-18T08:00:00.000Z"
+      },
+      {
+        "slug": "perceuse-einhell",
+        "name": "Perceuse Einhell",
+        "categoryNameCanonical": "Perceuse Einhell",
+        "description": "Le meilleur du bricolage avec des outils performants et accessibles.",
+        "publish": false,
+        "publishAt": "2025-11-19T08:00:00.000Z"
+      },
+      {
+        "slug": "perceuse-black-decker",
+        "name": "Perceuse Black et Decker",
+        "categoryNameCanonical": "Perceuse Black et Decker",
+        "description": "Des outils fiables et faciles à utiliser pour tous vos projets à la maison.",
+        "publish": false,
+        "publishAt": "2025-11-19T08:00:00.000Z"
+      },
+      {
+        "slug": "perceuse-festool",
+        "name": "Perceuse Festool",
+        "categoryNameCanonical": "Perceuse Festool",
+        "description": "Des systèmes d'outillage de haute précision pour des résultats parfaits.",
+        "publish": false,
+        "publishAt": "2025-11-19T08:00:00.000Z"
+      },
+      {
+        "slug": "perceuse-facom",
+        "name": "Perceuse Facom",
+        "categoryNameCanonical": "Perceuse Facom",
+        "description": "La qualité et la garantie d'une grande marque d'outillage professionnel.",
+        "publish": false,
+        "publishAt": "2025-11-19T08:00:00.000Z"
+      },
+      {
+        "slug": "perceuse-aeg",
+        "name": "Perceuse AEG",
+        "categoryNameCanonical": "Perceuse AEG",
+        "description": "Puissance et performance depuis plus d'un siècle pour les professionnels.",
+        "publish": false,
+        "publishAt": "2025-11-19T08:00:00.000Z"
       }
     ],
     "publish": false,
@@ -443,148 +479,198 @@
     "slug": "par-style",
     "name": "Par Style",
     "categoryNameCanonical": "Par Style",
-    "description": "Sélection de drones par couleur et design pour ceux qui apprécient l'esthétique.",
+    "description": "Choisissez une perceuse qui correspond à vos préférences esthétiques ou aux couleurs de votre équipement existant.",
     "subcategories": [
       {
-        "slug": "drone-noir",
-        "name": "Drones Noirs",
-        "categoryNameCanonical": "Drones Noirs",
-        "description": "Drones au design sobre et élégant de couleur noire.",
+        "slug": "perceuse-or",
+        "name": "Perceuse Or",
+        "categoryNameCanonical": "Perceuse Or",
+        "description": "Modèles avec des accents dorés pour une touche distinctive.",
         "publish": false,
-        "publishAt": "2025-11-19T08:00:00.000Z"
+        "publishAt": "2025-11-20T08:00:00.000Z"
       },
       {
-        "slug": "drone-blanc",
-        "name": "Drones Blancs",
-        "categoryNameCanonical": "Drones Blancs",
-        "description": "Drones au style moderne et épuré de couleur blanche.",
+        "slug": "perceuse-bleue",
+        "name": "Perceuse Bleue",
+        "categoryNameCanonical": "Perceuse Bleue",
+        "description": "Retrouvez les couleurs iconiques de marques comme Bosch Professionnel.",
         "publish": false,
-        "publishAt": "2025-11-19T08:00:00.000Z"
+        "publishAt": "2025-11-20T08:00:00.000Z"
       },
       {
-        "slug": "drone-bleu",
-        "name": "Drones Bleus",
-        "categoryNameCanonical": "Drones Bleus",
-        "description": "Drones avec des touches de bleu pour un look original.",
+        "slug": "perceuse-noire",
+        "name": "Perceuse Noire",
+        "categoryNameCanonical": "Perceuse Noire",
+        "description": "Designs sobres et élégants pour votre atelier.",
         "publish": false,
-        "publishAt": "2025-11-19T08:00:00.000Z"
+        "publishAt": "2025-11-20T08:00:00.000Z"
       },
       {
-        "slug": "drone-or",
-        "name": "Drones Or",
-        "categoryNameCanonical": "Drones Or",
-        "description": "Drones avec des finitions dorées pour une touche de luxe.",
+        "slug": "perceuse-blanche",
+        "name": "Perceuse Blanche",
+        "categoryNameCanonical": "Perceuse Blanche",
+        "description": "Pour ceux qui préfèrent un outillage au design épuré.",
         "publish": false,
-        "publishAt": "2025-11-19T08:00:00.000Z"
+        "publishAt": "2025-11-20T08:00:00.000Z"
       }
     ],
     "publish": false,
-    "publishAt": "2025-11-19T08:00:00.000Z"
+    "publishAt": "2025-11-20T08:00:00.000Z"
+  },
+  {
+    "slug": "par-usage",
+    "name": "Par Usage",
+    "categoryNameCanonical": "Par Usage",
+    "description": "Trouvez la perceuse parfaitement adaptée à votre profil d'utilisateur et à vos projets spécifiques.",
+    "subcategories": [
+      {
+        "slug": "perceuse-de-bricolage",
+        "name": "Perceuse de Bricolage",
+        "categoryNameCanonical": "Perceuse de Bricolage",
+        "description": "Pour les travaux d'entretien, de montage de meubles et de décoration à la maison.",
+        "publish": false,
+        "publishAt": "2025-11-21T08:00:00.000Z"
+      },
+      {
+        "slug": "perceuse-professionnelle",
+        "name": "Perceuse Professionnelle",
+        "categoryNameCanonical": "Perceuse Professionnelle",
+        "description": "Outils robustes, puissants et endurants conçus pour un usage quotidien et intensif.",
+        "publish": false,
+        "publishAt": "2025-11-21T08:00:00.000Z"
+      },
+      {
+        "slug": "perceuse-de-chantier",
+        "name": "Perceuse de Chantier",
+        "categoryNameCanonical": "Perceuse de Chantier",
+        "description": "Modèles résistants aux chocs, à la poussière et aux conditions difficiles des chantiers.",
+        "publish": false,
+        "publishAt": "2025-11-21T08:00:00.000Z"
+      },
+      {
+        "slug": "perceuse-pour-artisanat",
+        "name": "Perceuse pour Artisanat",
+        "categoryNameCanonical": "Perceuse pour Artisanat",
+        "description": "Outils de précision pour le modélisme, la création de bijoux et les projets DIY.",
+        "publish": false,
+        "publishAt": "2025-11-21T08:00:00.000Z"
+      },
+      {
+        "slug": "perceuse-pour-electronique",
+        "name": "Perceuse pour Électronique",
+        "categoryNameCanonical": "Perceuse pour Électronique",
+        "description": "Mini-perceuses de précision pour percer des circuits imprimés et des petits boîtiers.",
+        "publish": false,
+        "publishAt": "2025-11-22T08:00:00.000Z"
+      },
+      {
+        "slug": "perceuse-pour-charpente",
+        "name": "Perceuse pour Charpente",
+        "categoryNameCanonical": "Perceuse pour Charpente",
+        "description": "Perceuses puissantes avec un couple élevé pour percer de grosses sections de bois.",
+        "publish": false,
+        "publishAt": "2025-11-22T08:00:00.000Z"
+      },
+      {
+        "slug": "perceuse-pour-carrosserie",
+        "name": "Perceuse pour Carrosserie",
+        "categoryNameCanonical": "Perceuse pour Carrosserie",
+        "description": "Outils précis et maniables pour les travaux sur tôle et métaux fins.",
+        "publish": false,
+        "publishAt": "2025-11-22T08:00:00.000Z"
+      },
+      {
+        "slug": "perceuse-pour-debutant",
+        "name": "Perceuse pour Débutant",
+        "categoryNameCanonical": "Perceuse pour Débutant",
+        "description": "Modèles légers, faciles à manier et sécuritaires pour s'initier au bricolage.",
+        "publish": false,
+        "publishAt": "2025-11-22T08:00:00.000Z"
+      }
+    ],
+    "publish": false,
+    "publishAt": "2025-11-21T08:00:00.000Z"
   },
   {
     "slug": "pieces-et-accessoires",
     "name": "Pièces et Accessoires",
     "categoryNameCanonical": "Pièces et Accessoires",
-    "description": "Toutes les pièces détachées et accessoires pour réparer, améliorer ou transporter votre drone.",
+    "description": "Équipez et entretenez votre perceuse avec notre large sélection de pièces détachées et d'accessoires compatibles.",
     "subcategories": [
       {
-        "slug": "batteries-pour-drone",
-        "name": "Batteries pour drone",
-        "categoryNameCanonical": "Batteries pour drone",
-        "description": "Batteries supplémentaires et de rechange pour prolonger votre temps de vol.",
+        "slug": "batteries-pour-perceuse",
+        "name": "Batteries pour Perceuse",
+        "categoryNameCanonical": "Batteries pour Perceuse",
+        "description": "Batteries de rechange ou supplémentaires pour ne jamais être à court d'énergie.",
         "publish": false,
-        "publishAt": "2025-11-20T08:00:00.000Z"
+        "publishAt": "2025-11-23T08:00:00.000Z"
       },
       {
-        "slug": "helices-pour-drone",
-        "name": "Hélices de Rechange pour drone",
-        "categoryNameCanonical": "Hélices de Rechange pour drone",
-        "description": "Jeux d'hélices de remplacement pour maintenir les performances de vol de votre drone.",
+        "slug": "chargeurs-pour-perceuse",
+        "name": "Chargeurs pour Perceuse",
+        "categoryNameCanonical": "Chargeurs pour Perceuse",
+        "description": "Chargeurs standards et rapides compatibles avec vos batteries.",
         "publish": false,
-        "publishAt": "2025-11-20T08:00:00.000Z"
+        "publishAt": "2025-11-23T08:00:00.000Z"
       },
       {
-        "slug": "sacs-transport-pour-drone",
-        "name": "Sacs de Transport et Étuis pour drone",
-        "categoryNameCanonical": "Sacs de Transport et Étuis pour drone",
-        "description": "Sacs à dos, valises et étuis rigides pour protéger et transporter votre drone et ses accessoires.",
+        "slug": "embouts-de-vissage-pour-perceuse",
+        "name": "Embouts de Vissage pour Perceuse",
+        "categoryNameCanonical": "Embouts de Vissage pour Perceuse",
+        "description": "Coffrets d'embouts plats, cruciformes, Torx et spéciaux pour tous types de vis.",
         "publish": false,
-        "publishAt": "2025-11-20T08:00:00.000Z"
+        "publishAt": "2025-11-23T08:00:00.000Z"
       },
       {
-        "slug": "radiocommandes-pour-drone",
-        "name": "Radiocommandes et Contrôleurs pour drone",
-        "categoryNameCanonical": "Radiocommandes et Contrôleurs pour drone",
-        "description": "Télécommandes de remplacement ou améliorées pour un contrôle précis de votre drone.",
+        "slug": "mandrins-pour-perceuse",
+        "name": "Mandrins pour Perceuse",
+        "categoryNameCanonical": "Mandrins pour Perceuse",
+        "description": "Mandrins à clé ou auto-serrants pour remplacer ou améliorer votre perceuse.",
         "publish": false,
-        "publishAt": "2025-11-20T08:00:00.000Z"
+        "publishAt": "2025-11-23T08:00:00.000Z"
       },
       {
-        "slug": "chargeurs-pour-drone",
-        "name": "Chargeurs de Batterie pour drone",
-        "categoryNameCanonical": "Chargeurs de Batterie pour drone",
-        "description": "Hubs de charge multiples et chargeurs rapides pour recharger vos batteries efficacement.",
+        "slug": "brosses-pour-perceuse",
+        "name": "Brosses pour Perceuse",
+        "categoryNameCanonical": "Brosses pour Perceuse",
+        "description": "Brosses rotatives pour décaper, nettoyer ou polir des surfaces.",
         "publish": false,
-        "publishAt": "2025-11-21T08:00:00.000Z"
+        "publishAt": "2025-11-23T08:00:00.000Z"
       },
       {
-        "slug": "protections-helices-pour-drone",
-        "name": "Protections d'Hélices pour drone",
-        "categoryNameCanonical": "Protections d'Hélices pour drone",
-        "description": "Accessoires de sécurité pour protéger les hélices, idéal pour les débutants et le vol en intérieur.",
+        "slug": "coffrets-et-mallettes-pour-perceuse",
+        "name": "Coffrets et Mallettes pour Perceuse",
+        "categoryNameCanonical": "Coffrets et Mallettes pour Perceuse",
+        "description": "Solutions de rangement et de transport pour protéger votre outil et ses accessoires.",
         "publish": false,
-        "publishAt": "2025-11-21T08:00:00.000Z"
+        "publishAt": "2025-11-24T08:00:00.000Z"
       },
       {
-        "slug": "trains-atterrissage-pour-drone",
-        "name": "Trains d'Atterrissage pour drone",
-        "categoryNameCanonical": "Trains d'Atterrissage pour drone",
-        "description": "Extensions de train d'atterrissage pour surélever votre drone et protéger la caméra.",
+        "slug": "supports-pour-perceuse",
+        "name": "Supports pour Perceuse",
+        "categoryNameCanonical": "Supports pour Perceuse",
+        "description": "Transformez votre perceuse portative en perceuse à colonne pour plus de précision.",
         "publish": false,
-        "publishAt": "2025-11-21T08:00:00.000Z"
+        "publishAt": "2025-11-24T08:00:00.000Z"
       },
       {
-        "slug": "cameras-nacelles-pour-drone",
-        "name": "Caméras et Nacelles pour drone",
-        "categoryNameCanonical": "Caméras et Nacelles pour drone",
-        "description": "Caméras de remplacement et stabilisateurs (gimbal) pour une qualité d'image optimale.",
+        "slug": "flexibles-pour-perceuse",
+        "name": "Flexibles pour Perceuse",
+        "categoryNameCanonical": "Flexibles pour Perceuse",
+        "description": "Rallonges flexibles pour atteindre les zones difficiles d'accès.",
         "publish": false,
-        "publishAt": "2025-11-21T08:00:00.000Z"
+        "publishAt": "2025-11-24T08:00:00.000Z"
       },
       {
-        "slug": "moteurs-pour-drone",
-        "name": "Moteurs Brushless pour drone",
-        "categoryNameCanonical": "Moteurs Brushless pour drone",
-        "description": "Moteurs de rechange ou de performance pour la réparation ou l'amélioration de votre drone.",
+        "slug": "scies-cloche-pour-perceuse",
+        "name": "Scies Cloche pour Perceuse",
+        "categoryNameCanonical": "Scies Cloche pour Perceuse",
+        "description": "Pour réaliser des trous de grand diamètre dans le bois, le plâtre ou le métal.",
         "publish": false,
-        "publishAt": "2025-11-21T08:00:00.000Z"
-      },
-      {
-        "slug": "esc-pour-drone",
-        "name": "ESC (Contrôleurs de Vitesse) pour drone",
-        "categoryNameCanonical": "ESC (Contrôleurs de Vitesse) pour drone",
-        "description": "Composants électroniques pour contrôler la vitesse des moteurs de votre drone.",
-        "publish": false,
-        "publishAt": "2025-11-22T08:00:00.000Z"
-      },
-      {
-        "slug": "lunettes-fpv-pour-drone",
-        "name": "Lunettes FPV pour drone",
-        "categoryNameCanonical": "Lunettes FPV pour drone",
-        "description": "Lunettes et masques vidéo pour une expérience de vol en immersion totale.",
-        "publish": false,
-        "publishAt": "2025-11-22T08:00:00.000Z"
-      },
-      {
-        "slug": "chassis-cadres-pour-drone",
-        "name": "Châssis et Cadres pour drone",
-        "categoryNameCanonical": "Châssis et Cadres pour drone",
-        "description": "Cadres de remplacement ou personnalisés pour construire ou réparer votre drone.",
-        "publish": false,
-        "publishAt": "2025-11-22T08:00:00.000Z"
+        "publishAt": "2025-11-24T08:00:00.000Z"
       }
     ],
     "publish": false,
-    "publishAt": "2025-11-20T08:00:00.000Z"
+    "publishAt": "2025-11-22T08:00:00.000Z"
   }
 ]

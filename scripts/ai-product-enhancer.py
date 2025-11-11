@@ -30,12 +30,33 @@ def safe_print(message):
         print(message.encode('utf-8', errors='ignore').decode('utf-8'))
 
 def safe_float(value, default=0):
-    """Safely convert value to float, handling string cases"""
+    """Safely convert value to float, handling string cases including French decimal format"""
     if isinstance(value, str):
         if 'not available' in value.lower() or value.strip() == '' or value.lower() == 'n/a':
             return default
-        # Remove currency symbols and clean the string
-        cleaned = re.sub(r'[€$£¥₹,]', '', value.strip())
+        # Remove currency symbols
+        cleaned = re.sub(r'[€$£¥₹]', '', value.strip())
+        # Remove spaces (thousands separators)
+        cleaned = cleaned.replace(' ', '')
+        # Handle French decimal format: replace comma with dot if comma is the last punctuation
+        # Pattern: number,number (French) vs number.number (English)
+        if ',' in cleaned and '.' not in cleaned:
+            # French format: replace comma with dot
+            cleaned = cleaned.replace(',', '.')
+        elif ',' in cleaned and '.' in cleaned:
+            # Both comma and dot: determine which is decimal separator
+            # Usually comma is thousands separator and dot is decimal (e.g., "1.234,56")
+            # Or dot is thousands and comma is decimal (rare, e.g., "1,234.56")
+            # Check position: if comma comes after dot, comma is decimal (European)
+            dot_pos = cleaned.rfind('.')
+            comma_pos = cleaned.rfind(',')
+            if comma_pos > dot_pos:
+                # Comma is decimal separator (European format like "1.234,56")
+                cleaned = cleaned.replace('.', '').replace(',', '.')
+            else:
+                # Dot is decimal separator (US format like "1,234.56")
+                cleaned = cleaned.replace(',', '')
+        
         if cleaned == '':
             return default
         try:
@@ -942,7 +963,7 @@ Respond with ONLY the review text in {language_name}:"""
     
     def enhance_single_product(self, product_file):
         """Enhance a single product file
-        Only processes products with amazonReviewCount > 200
+        Only processes products with amazonReviewCount > 800
         """
         safe_print(f"\n[ENHANCE] Processing: {os.path.basename(product_file)}")
         
@@ -958,15 +979,21 @@ Respond with ONLY the review text in {language_name}:"""
             if review_count == 0:
                 review_count = safe_int(product.get('reviews', {}).get('totalReviews', 0))
             
-            if review_count <= 200:
-                safe_print(f"[SKIP] Product has only {review_count} reviews (need > 200)")
+            if review_count <= 800:
+                safe_print(f"[SKIP] Product has only {review_count} reviews (need > 800)")
+                return False
+            
+            # Check price (should be > 40)
+            price = safe_float(product.get('price', 0))
+            if price <= 40:
+                safe_print(f"[SKIP] Product price is {price}€ (need > 40€)")
                 return False
             
             # Extract current data
             original_name = product.get('name', '')
             original_description = product.get('description', '')
             features = product.get('features', [])
-            price = product.get('price', '0')
+            price_str = product.get('price', '0')
             specifications = product.get('specifications', {})
             
             safe_print(f"[ENHANCE] Original name: {original_name[:50]}...")
@@ -975,14 +1002,14 @@ Respond with ONLY the review text in {language_name}:"""
             # AI Enhancements
             enhanced_name = self.optimize_product_name(original_name)
             enhanced_slug = self.create_seo_slug(enhanced_name)
-            enhanced_description = self.enhance_description(original_description, features, price, enhanced_name)
+            enhanced_description = self.enhance_description(original_description, features, price_str, enhanced_name)
             enhanced_specs = self.enhance_specifications(specifications, enhanced_name)
-            faq = self.generate_faq(enhanced_name, features, price)
-            review_analysis = self.generate_product_review(enhanced_name, features, price, enhanced_specs)
-            quick_review = self.generate_quick_review(enhanced_name, features, price)
+            faq = self.generate_faq(enhanced_name, features, price_str)
+            review_analysis = self.generate_product_review(enhanced_name, features, price_str, enhanced_specs)
+            quick_review = self.generate_quick_review(enhanced_name, features, price_str)
             
             # Generate optimized short description
-            short_desc = self.create_short_description(enhanced_name, features, price)
+            short_desc = self.create_short_description(enhanced_name, features, price_str)
             
             # Update product data
             product.update({
@@ -1026,12 +1053,13 @@ Respond with ONLY the review text in {language_name}:"""
                     product_files.append(os.path.join(root, file))
         return product_files
     
-    def filter_products_by_review_count(self, product_files, min_reviews=200):
-        """Filter products by review count and check for duplicates by ASIN"""
+    def filter_products_by_review_count(self, product_files, min_reviews=800, min_price=40):
+        """Filter products by review count, price, and check for duplicates by ASIN"""
         valid_products = []
         seen_asins = set()
         skipped_enhanced = 0
         skipped_low_reviews = 0
+        skipped_low_price = 0
         skipped_duplicates = 0
         
         for file_path in product_files:
@@ -1051,9 +1079,15 @@ Respond with ONLY the review text in {language_name}:"""
                     if review_count == 0:
                         review_count = safe_int(product.get('reviews', {}).get('totalReviews', 0))
                     
-                    # Filter: Only process products with > 200 reviews
+                    # Filter: Only process products with > 800 reviews
                     if review_count <= min_reviews:
                         skipped_low_reviews += 1
+                        continue
+                    
+                    # Filter: Only process products with price > 40
+                    price = safe_float(product.get('price', 0))
+                    if price <= min_price:
+                        skipped_low_price += 1
                         continue
                     
                     # Check for duplicates by ASIN
@@ -1075,26 +1109,27 @@ Respond with ONLY the review text in {language_name}:"""
                 safe_print(f"[WARNING] Could not read {file_path}: {e}")
                 continue
         
-        return valid_products, skipped_enhanced, skipped_low_reviews, skipped_duplicates
+        return valid_products, skipped_enhanced, skipped_low_reviews, skipped_low_price, skipped_duplicates
     
     def enhance_all_products(self):
         """Enhance all products in the products directory (only products with > 200 reviews)"""
         safe_print("[START] AI Product Enhancement")
         safe_print("=" * 60)
-        safe_print("[FILTER] Only processing products with amazonReviewCount > 200")
+        safe_print("[FILTER] Only processing products with amazonReviewCount > 800")
         safe_print("[FILTER] Checking for duplicates by ASIN")
         
         # Find all product files recursively
         all_product_files = self.find_all_product_files()
         safe_print(f"[INFO] Found {len(all_product_files)} total product files")
         
-        # Filter by review count and check duplicates
-        valid_products, skipped_enhanced, skipped_low_reviews, skipped_duplicates = \
-            self.filter_products_by_review_count(all_product_files, min_reviews=200)
+        # Filter by review count, price, and check duplicates
+        valid_products, skipped_enhanced, skipped_low_reviews, skipped_low_price, skipped_duplicates = \
+            self.filter_products_by_review_count(all_product_files, min_reviews=800, min_price=40)
         
         safe_print(f"[INFO] Products to enhance: {len(valid_products)}")
         safe_print(f"[INFO] Skipped - Already enhanced: {skipped_enhanced}")
-        safe_print(f"[INFO] Skipped - Low review count (≤200): {skipped_low_reviews}")
+        safe_print(f"[INFO] Skipped - Low review count (≤800): {skipped_low_reviews}")
+        safe_print(f"[INFO] Skipped - Low price (≤40€): {skipped_low_price}")
         safe_print(f"[INFO] Skipped - Duplicates: {skipped_duplicates}")
         
         enhanced_count = 0
@@ -1204,27 +1239,29 @@ Respond with ONLY the review text in {language_name}:"""
     def enhance_all_products_fast(self):
         """
         FAST batch enhancement using async processing - optimized for 10,000+ products
-        Only processes products with amazonReviewCount > 200 and checks for duplicates
+        Only processes products with amazonReviewCount > 800 and checks for duplicates
         """
         safe_print("[START] FAST AI Product Enhancement (Batch Mode)")
         safe_print("=" * 60)
-        safe_print("[FILTER] Only processing products with amazonReviewCount > 200")
+        safe_print("[FILTER] Only processing products with amazonReviewCount > 800")
+        safe_print("[FILTER] Only processing products with price > 40€")
         safe_print("[FILTER] Checking for duplicates by ASIN")
         
         # Find all product files recursively
         all_product_files = self.find_all_product_files()
         safe_print(f"[INFO] Found {len(all_product_files)} total product files")
         
-        # Filter by review count and check duplicates
-        valid_products, skipped_enhanced, skipped_low_reviews, skipped_duplicates = \
-            self.filter_products_by_review_count(all_product_files, min_reviews=200)
+        # Filter by review count, price, and check duplicates
+        valid_products, skipped_enhanced, skipped_low_reviews, skipped_low_price, skipped_duplicates = \
+            self.filter_products_by_review_count(all_product_files, min_reviews=800, min_price=40)
         
         # Extract just the file paths for processing
         product_files = [file_path for file_path, _, _ in valid_products]
         
         safe_print(f"[INFO] Products to enhance: {len(product_files)}")
         safe_print(f"[INFO] Skipped - Already enhanced: {skipped_enhanced}")
-        safe_print(f"[INFO] Skipped - Low review count (≤200): {skipped_low_reviews}")
+        safe_print(f"[INFO] Skipped - Low review count (≤800): {skipped_low_reviews}")
+        safe_print(f"[INFO] Skipped - Low price (≤40€): {skipped_low_price}")
         safe_print(f"[INFO] Skipped - Duplicates: {skipped_duplicates}")
         safe_print(f"[INFO] Batch size: {self.batch_size}, Concurrent requests: {self.max_concurrent_requests}")
         safe_print(f"[INFO] Estimated time: {len(product_files) * 2 / self.max_concurrent_requests / 60:.1f} minutes")
@@ -1261,27 +1298,29 @@ Respond with ONLY the review text in {language_name}:"""
     def enhance_all_products_ultra_fast(self):
         """
         ULTRA-FAST batch enhancement - optimized for maximum speed with minimal AI calls
-        Only processes products with amazonReviewCount > 200 and checks for duplicates
+        Only processes products with amazonReviewCount > 800 and checks for duplicates
         """
         safe_print("[START] ULTRA-FAST AI Product Enhancement")
         safe_print("=" * 60)
-        safe_print("[FILTER] Only processing products with amazonReviewCount > 200")
+        safe_print("[FILTER] Only processing products with amazonReviewCount > 800")
+        safe_print("[FILTER] Only processing products with price > 40€")
         safe_print("[FILTER] Checking for duplicates by ASIN")
         
         # Find all product files recursively
         all_product_files = self.find_all_product_files()
         safe_print(f"[INFO] Found {len(all_product_files)} total product files")
         
-        # Filter by review count and check duplicates
-        valid_products, skipped_enhanced, skipped_low_reviews, skipped_duplicates = \
-            self.filter_products_by_review_count(all_product_files, min_reviews=200)
+        # Filter by review count, price, and check duplicates
+        valid_products, skipped_enhanced, skipped_low_reviews, skipped_low_price, skipped_duplicates = \
+            self.filter_products_by_review_count(all_product_files, min_reviews=800, min_price=40)
         
         # Extract just the file paths for processing
         product_files = [file_path for file_path, _, _ in valid_products]
         
         safe_print(f"[INFO] Products to enhance: {len(product_files)}")
         safe_print(f"[INFO] Skipped - Already enhanced: {skipped_enhanced}")
-        safe_print(f"[INFO] Skipped - Low review count (≤200): {skipped_low_reviews}")
+        safe_print(f"[INFO] Skipped - Low review count (≤800): {skipped_low_reviews}")
+        safe_print(f"[INFO] Skipped - Low price (≤40€): {skipped_low_price}")
         safe_print(f"[INFO] Skipped - Duplicates: {skipped_duplicates}")
         safe_print(f"[INFO] ULTRA-FAST mode: Batch size: {self.batch_size}, Concurrent: {self.max_concurrent_requests}")
         safe_print(f"[INFO] Estimated time: {len(product_files) * 1 / self.max_concurrent_requests / 60:.1f} minutes")
@@ -1496,7 +1535,7 @@ Return JSON:
 
     def enhance_single_product_fast(self, product_file):
         """Enhance a single product file - SAME APPROACH AS CATEGORY ENHANCER
-        Only processes products with amazonReviewCount > 200
+        Only processes products with amazonReviewCount > 800
         """
         try:
             # Load product data
@@ -1510,8 +1549,13 @@ Return JSON:
             if review_count == 0:
                 review_count = safe_int(product.get('reviews', {}).get('totalReviews', 0))
             
-            if review_count <= 200:
-                raise Exception(f"Product has only {review_count} reviews (need > 200)")
+            if review_count <= 800:
+                raise Exception(f"Product has only {review_count} reviews (need > 800)")
+            
+            # Check price (should be > 40)
+            price_float = safe_float(product.get('price', 0))
+            if price_float <= 40:
+                raise Exception(f"Product price is {price_float}€ (need > 40€)")
             
             # Extract current data
             original_name = product.get('name', '')
@@ -2250,15 +2294,15 @@ def main():
                 enhanced, failed = enhancer.enhance_all_products_ultra_fast()
                 
             elif choice == '4':
-                # Find all products recursively and filter by review count
+                # Find all products recursively and filter by review count and price
                 all_product_files = enhancer.find_all_product_files()
-                valid_products, _, _, _ = enhancer.filter_products_by_review_count(all_product_files, min_reviews=200)
+                valid_products, _, _, _, _ = enhancer.filter_products_by_review_count(all_product_files, min_reviews=800, min_price=40)
                 
                 if not valid_products:
-                    safe_print("[ERROR] No products found with > 200 reviews!")
+                    safe_print("[ERROR] No products found with > 800 reviews and price > 40€!")
                     continue
                 
-                safe_print(f"\n📦 Available products (with > 200 reviews): {len(valid_products)}")
+                safe_print(f"\n📦 Available products (with > 800 reviews and price > 40€): {len(valid_products)}")
                 for i, (file_path, product_data, review_count) in enumerate(valid_products[:20], 1):
                     product_name = product_data.get('name', os.path.basename(file_path))[:60]
                     safe_print(f"  {i}. {product_name} ({review_count} reviews)")
@@ -2276,8 +2320,8 @@ def main():
             elif choice == '5':
                 # Show statistics
                 all_product_files = enhancer.find_all_product_files()
-                valid_products, skipped_enhanced, skipped_low_reviews, skipped_duplicates = \
-                    enhancer.filter_products_by_review_count(all_product_files, min_reviews=200)
+                valid_products, skipped_enhanced, skipped_low_reviews, skipped_low_price, skipped_duplicates = \
+                    enhancer.filter_products_by_review_count(all_product_files, min_reviews=800, min_price=40)
                 
                 # Count enhanced products
                 enhanced_count = 0
@@ -2292,10 +2336,11 @@ def main():
                 
                 safe_print(f"\n📊 Enhancement Statistics:")
                 safe_print(f"   Total product files: {len(all_product_files)}")
-                safe_print(f"   Products with > 200 reviews: {len(valid_products)}")
+                safe_print(f"   Products with > 800 reviews and price > 40€: {len(valid_products)}")
                 safe_print(f"   Enhanced products: {enhanced_count}")
                 safe_print(f"   Skipped - Already enhanced: {skipped_enhanced}")
-                safe_print(f"   Skipped - Low review count (≤200): {skipped_low_reviews}")
+                safe_print(f"   Skipped - Low review count (≤800): {skipped_low_reviews}")
+                safe_print(f"   Skipped - Low price (≤40€): {skipped_low_price}")
                 safe_print(f"   Skipped - Duplicates: {skipped_duplicates}")
                 safe_print(f"   Products directory: {enhancer.products_dir}")
                 safe_print(f"   Cache entries: {len(enhancer.content_cache) if hasattr(enhancer, 'content_cache') else 0}")

@@ -1,98 +1,98 @@
 {
   "categories": {
-    "title": "Catégories de drones",
+    "title": "Catégories de perceuses",
     "hero": {
-      "title": "Trouvez le drone idéal pour vos besoins",
-      "subtitle": "Comparatifs, fiches détaillées et tops par budget pour choisir le meilleur drone."
+      "title": "Trouvez la perceuse idéale pour vos besoins",
+      "subtitle": "Comparatifs, fiches détaillées et tops par budget pour choisir la meilleure perceuse."
     },
-    "subtitle": "Explorez nos guides spécialisés de drones",
-    "helpDescription": "Nos experts en drones vous aident à dénicher le modèle adapté à vos besoins : loisir, photographie, vidéo ou usage professionnel."
+    "subtitle": "Explorez nos guides spécialisés de perceuses",
+    "helpDescription": "Nos experts en perceuses vous aident à dénicher le modèle adapté à vos besoins : bricolage, rénovation, travaux professionnels ou usage intensif."
   },
-  "siteName": "Acheter Drone France",
-  "companyName": "Acheter Drone SASU",
-  "domainName": "acheter-drone.fr",
-  "defaultProductCategory": "drones",
+  "siteName": "Acheter Perceuse France",
+  "companyName": "Acheter Perceuse SASU",
+  "domainName": "acheter-perceuse.fr",
+  "defaultProductCategory": "perceuses",
   "navigation": {
     "about": "À propos"
   },
-  "products": "Drones",
-  "productNotFound": "Drone introuvable",
+  "products": "Perceuses",
+  "productNotFound": "Perceuse introuvable",
   "support": {
     "title": "Service client",
-    "subtitle": "Nous répondons à toutes vos questions sur les drones, la réglementation, les accessoires et la livraison Amazon.",
+    "subtitle": "Nous répondons à toutes vos questions sur les perceuses, les accessoires et la livraison Amazon.",
     "faq": {
       "title": "Questions fréquentes",
       "categoryTitle": "Questions fréquentes",
-      "subtitle": "Trouvez rapidement des réponses à vos questions sur les drones, la réglementation, l'autonomie, les caméras et les accessoires indispensables.",
+      "subtitle": "Trouvez rapidement des réponses à vos questions sur les perceuses, la puissance, l'autonomie, les accessoires et les techniques de perçage.",
       "contactCta": "Vous ne trouvez pas de réponse à votre question ?",
       "contactTeam": "Contactez notre équipe",
       "sendEmail": "Envoyer un e-mail",
       "questions": [
         {
           "id": "1",
-          "question": "Quelle est l'autonomie moyenne d'un drone ?",
-          "answer": "L'autonomie varie selon le modèle : les drones de loisir offrent 15 à 30 minutes de vol, tandis que les modèles professionnels peuvent atteindre 40 à 50 minutes. L'autonomie dépend de la batterie, du poids, des conditions météorologiques et de l'utilisation (photo, vidéo, vol stationnaire)."
+          "question": "Quelle est l'autonomie moyenne d'une perceuse sans fil ?",
+          "answer": "L'autonomie varie selon le modèle et la batterie : les perceuses d'entrée de gamme offrent 30 à 60 minutes d'utilisation continue, tandis que les modèles professionnels peuvent atteindre 2 à 4 heures. L'autonomie dépend de la capacité de la batterie (Ah), de l'intensité d'utilisation et du type de matériau percé (bois, métal, béton)."
         },
         {
           "id": "2",
-          "question": "Ai-je besoin d'une assurance pour voler avec un drone ?",
-          "answer": "En France, l'assurance responsabilité civile est obligatoire pour tous les drones de plus de 800g ou utilisés à des fins professionnelles. Pour les drones de loisir légers, une assurance est fortement recommandée. Vérifiez également les conditions de votre assurance habitation qui peut couvrir certains usages."
+          "question": "Ai-je besoin d'une assurance pour utiliser une perceuse ?",
+          "answer": "Pour un usage personnel, votre assurance habitation couvre généralement les dommages causés par vos outils. Pour un usage professionnel, une assurance responsabilité civile professionnelle est recommandée. Vérifiez les conditions de votre contrat d'assurance pour confirmer la couverture des outils électroportatifs."
         },
         {
           "id": "3",
-          "question": "Comment fonctionne la livraison Amazon Prime pour les drones ?",
-          "answer": "La majorité de nos recommandations sont éligibles Prime. Selon votre région, la livraison se fait sous 24 à 48 heures, avec suivi en temps réel et retour gratuit sous 30 jours si le produit ne convient pas. Les drones sont livrés dans un emballage sécurisé pour protéger l'appareil."
+          "question": "Comment fonctionne la livraison Amazon Prime pour les perceuses ?",
+          "answer": "La majorité de nos recommandations sont éligibles Prime. Selon votre région, la livraison se fait sous 24 à 48 heures, avec suivi en temps réel et retour gratuit sous 30 jours si le produit ne convient pas. Les perceuses sont livrées dans un emballage sécurisé pour protéger l'appareil."
         },
         {
           "id": "4",
-          "question": "Puis-je retourner un drone si je ne suis pas satisfait ?",
-          "answer": "Oui, Amazon et les marques partenaires offrent un droit de retour de 30 jours. Conservez l'emballage et tous les accessoires (batteries, télécommande, câbles), vérifiez que le drone n'a pas été endommagé et suivez la procédure dédiée dans votre espace client."
+          "question": "Puis-je retourner une perceuse si je ne suis pas satisfait ?",
+          "answer": "Oui, Amazon et les marques partenaires offrent un droit de retour de 30 jours. Conservez l'emballage et tous les accessoires (batteries, chargeur, mèches), vérifiez que la perceuse n'a pas été endommagée et suivez la procédure dédiée dans votre espace client."
         },
         {
           "id": "5",
-          "question": "Quel drone choisir pour débuter ?",
-          "answer": "Pour débuter, privilégiez un drone compact et stable avec des fonctionnalités de sécurité (retour automatique, protection des hélices, mode débutant). Les drones avec caméra intégrée et stabilisation sont idéaux pour apprendre tout en capturant de belles images. Budget recommandé : 100 à 300€."
+          "question": "Quelle perceuse choisir pour débuter ?",
+          "answer": "Pour débuter, privilégiez une perceuse-visseuse sans fil compacte et légère avec des fonctionnalités de sécurité (embrayage réglable, LED intégrée, poignée ergonomique). Les modèles avec batterie lithium et chargeur rapide sont idéaux pour apprendre tout en réalisant vos premiers travaux. Budget recommandé : 50 à 150€."
         },
         {
           "id": "6",
-          "question": "Quels accessoires sont essentiels avec un drone ?",
-          "answer": "Les accessoires indispensables incluent : batteries supplémentaires, chargeur rapide, carte mémoire haute vitesse, filtre ND pour la caméra, protection d'hélices, sac de transport et éventuellement une assurance. Pour les usages avancés, ajoutez un écran FPV, une station d'atterrissage et des accessoires de maintenance."
+          "question": "Quels accessoires sont essentiels avec une perceuse ?",
+          "answer": "Les accessoires indispensables incluent : batteries supplémentaires, chargeur rapide, jeu de mèches varié (bois, métal, béton), embouts de vissage, coffret de rangement et éventuellement un support de perçage. Pour les usages avancés, ajoutez des mèches spécialisées, un guide de perçage, des accessoires de vissage et des outils de maintenance."
         },
         {
           "id": "7",
-          "question": "Le drone est-il facile à piloter pour un débutant ?",
-          "answer": "Oui, les drones modernes sont équipés de systèmes de stabilisation GPS, de modes de vol automatiques (suivi, orbite, retour à la maison) et de modes débutant qui limitent la vitesse et l'altitude. Commencez dans un espace ouvert, suivez le manuel et pratiquez progressivement. La plupart des modèles sont intuitifs après quelques vols."
+          "question": "La perceuse est-elle facile à utiliser pour un débutant ?",
+          "answer": "Oui, les perceuses modernes sont équipées de systèmes de contrôle électronique, d'embrayages réglables pour éviter de serrer trop fort, de LED pour éclairer la zone de travail et de poignées ergonomiques. Commencez par des matériaux tendres (bois, placo), suivez le manuel et pratiquez progressivement. La plupart des modèles sont intuitifs après quelques utilisations."
         },
         {
           "id": "8",
-          "question": "Quelle réglementation dois-je respecter pour voler avec un drone ?",
-          "answer": "En France, la réglementation dépend du poids et de l'usage : drones de moins de 800g (loisir) nécessitent une formation en ligne gratuite, drones de plus de 800g ou usage professionnel nécessitent une déclaration et parfois une formation. Respectez les zones interdites (aéroports, zones militaires), limitez l'altitude à 120m et gardez le drone en vue. Consultez le site de la DGAC pour les règles à jour."
+          "question": "Quelles précautions dois-je prendre pour utiliser une perceuse en sécurité ?",
+          "answer": "Portez toujours des lunettes de protection, des gants et un masque si vous percez des matériaux poussiéreux. Vérifiez l'absence de câbles électriques ou de canalisations avant de percer. Utilisez la bonne mèche pour chaque matériau, maintenez fermement la perceuse et évitez les vêtements amples. Pour les travaux en hauteur, utilisez un escabeau stable. Consultez le manuel pour les spécificités de votre modèle."
         }
       ]
     }
   },
   "product": {
-    "alsoLikeSubtitle": "Autres drones qui pourraient vous intéresser",
-    "ourShop": "acheter-drone.fr",
+    "alsoLikeSubtitle": "Autres perceuses qui pourraient vous intéresser",
+    "ourShop": "acheter-perceuse.fr",
     "whyChoose": {
       "subtitle": "Découvrez les fonctionnalités clés et les avantages techniques de ce modèle"
     },
     "altTexts": {
-      "ourShop": "Notre boutique drone",
-      "professionalTools": "Drones premium",
-      "professionalTools2": "Accessoires pour drone"
+      "ourShop": "Notre boutique perceuse",
+      "professionalTools": "Perceuses premium",
+      "professionalTools2": "Accessoires pour perceuse"
     }
   },
   "topProducts": {
     "hero": {
       "title": "Avis, tests : les meilleurs {categoryName}",
-      "description": "Comparatif expert, avis détaillés et meilleures offres vérifiées pour choisir le drone idéal."
+      "description": "Comparatif expert, avis détaillés et meilleures offres vérifiées pour choisir la perceuse idéale."
     }
   },
   "hero": {
     "expertise": {
-      "title": "Drones parfaits !",
-      "subtitle": "Vols stables, photos nettes et sélection d'experts pour chaque budget et usage.",
+      "title": "Perceuses parfaites !",
+      "subtitle": "Puissance optimale, précision garantie et sélection d'experts pour chaque budget et usage.",
       "cta": "Découvrir les meilleures offres"
     },
     "trust": {
@@ -104,53 +104,53 @@
     },
     "features": {
       "quality": {
-        "title": "Stabilisation professionnelle",
-        "description": "Systèmes GPS et gyroscopes avancés pour des vols stables et des images nettes même par vent modéré."
+        "title": "Puissance professionnelle",
+        "description": "Moteurs haute performance et systèmes de contrôle avancés pour des perçages précis et efficaces sur tous les matériaux."
       },
       "design": {
         "title": "Autonomie prolongée",
-        "description": "Batteries haute capacité et technologies d'optimisation énergétique pour des vols de 30 à 50 minutes."
+        "description": "Batteries lithium haute capacité et technologies d'optimisation énergétique pour des sessions de travail prolongées."
       },
       "innovation": {
-        "title": "Caméras 4K",
-        "description": "Capteurs haute résolution, stabilisateurs mécaniques et modes de vol intelligents pour des prises de vues cinématographiques."
+        "title": "Technologie avancée",
+        "description": "Moteurs brushless, contrôle électronique, LED intégrées et systèmes de sécurité pour des performances optimales."
       },
       "support": {
         "title": "Support expert",
-        "description": "Guides pratiques, conseils réglementaires et assistance personnalisée pour profiter pleinement de votre drone."
+        "description": "Guides pratiques, conseils techniques et assistance personnalisée pour profiter pleinement de votre perceuse."
       }
     }
   },
   "homepage": {
     "hero": {
       "featured": {
-        "title": "Drones parfaits !",
-        "subtitle": "Essayez nos comparatifs pour trouver le drone idéal : stabilité garantie, images nettes, prix compétitifs.",
-        "loading": "Votre sélection de drones est en cours de chargement..."
+        "title": "Perceuses parfaites !",
+        "subtitle": "Essayez nos comparatifs pour trouver la perceuse idéale : puissance garantie, précision optimale, prix compétitifs.",
+        "loading": "Votre sélection de perceuses est en cours de chargement..."
       }
     },
     "intro": {
-      "eyebrow": "Guide drone 2025",
-      "title": "Comparatifs, tests et conseils pour choisir le drone parfait",
-      "description": "Notre équipe d'experts analyse chaque drone comme si nous achetions pour notre propre usage : performances de vol, qualité d'image, autonomie, réglementation et retours clients. Vous repartez avec une sélection claire, des conseils utiles et des guides pratiques pour voler en toute sécurité.",
+      "eyebrow": "Guide perceuse 2025",
+      "title": "Comparatifs, tests et conseils pour choisir la perceuse parfaite",
+      "description": "Notre équipe d'experts analyse chaque perceuse comme si nous achetions pour notre propre usage : puissance, couple, autonomie, ergonomie et retours clients. Vous repartez avec une sélection claire, des conseils utiles et des guides pratiques pour vos travaux en toute sécurité.",
       "bullets": [
         {
           "title": "Comparateurs neutres",
-          "description": "Classements Top 10 par budget, usage (loisir, photo, vidéo, professionnel), autonomie et fonctionnalités premium."
+          "description": "Classements Top 10 par budget, usage (bricolage, rénovation, professionnel), puissance et fonctionnalités premium."
         },
         {
           "title": "Tests en conditions réelles",
-          "description": "Mesures de stabilité, qualité d'image, autonomie réelle, portée de transmission et résistance aux conditions météorologiques."
+          "description": "Mesures de puissance, couple, autonomie réelle, ergonomie et résistance à l'usage intensif sur différents matériaux."
         },
         {
           "title": "Guides pratiques",
-          "description": "Checklists d'achat, guides réglementaires, conseils de pilotage et astuces pour capturer de belles images dès le premier vol."
+          "description": "Checklists d'achat, guides techniques, conseils d'utilisation et astuces pour réaliser vos travaux dès le premier usage."
         }
       ]
     },
     "authority": {
-      "title": "Pourquoi nos avis drone font autorité",
-      "description": "Nous couvrons l'intégralité du marché drone français, du modèle d'entrée de gamme aux drones professionnels premium.",
+      "title": "Pourquoi nos avis perceuse font autorité",
+      "description": "Nous couvrons l'intégralité du marché perceuse français, du modèle d'entrée de gamme aux perceuses professionnelles premium.",
       "stats": [
         {
           "value": "+150",
@@ -158,7 +158,7 @@
         },
         {
           "value": "48 h",
-          "label": "Tests par appareil (vols, caméra, autonomie, réglementation)"
+          "label": "Tests par appareil (puissance, couple, autonomie, ergonomie)"
         },
         {
           "value": "4,9/5",
@@ -168,59 +168,59 @@
       "bullets": [
         "Méthodologie transparente : critères pondérés, vérification des avis Amazon et tests en conditions réelles.",
         "Veille quotidienne sur les promos Amazon, Fnac et spécialistes pour vous signaler les vraies bonnes affaires.",
-        "Guides exclusifs sur la réglementation, les techniques de pilotage et les meilleures pratiques pour voler en sécurité."
+        "Guides exclusifs sur les techniques de perçage, les conseils d'utilisation et les meilleures pratiques pour travailler en sécurité."
       ]
     },
     "faqPreview": {
-      "title": "Questions fréquentes sur les drones",
+      "title": "Questions fréquentes sur les perceuses",
       "subtitle": "Avant d'investir, obtenez des réponses claires et actionnables.",
       "questions": [
         {
-          "question": "Comment choisir un drone adapté à mon niveau ?",
-          "answer": "Identifiez votre usage (loisir, photographie, vidéo, professionnel), votre budget et votre expérience de pilotage. Nous recommandons des drones avec mode débutant, stabilisation GPS et retour automatique pour les novices, et des modèles plus avancés avec caméras 4K pour les utilisateurs expérimentés."
+          "question": "Comment choisir une perceuse adaptée à mon niveau ?",
+          "answer": "Identifiez votre usage (bricolage, rénovation, professionnel), votre budget et votre expérience. Nous recommandons des perceuses-visseuses sans fil avec embrayage réglable et LED pour les débutants, et des modèles plus puissants avec percussion pour les utilisateurs expérimentés."
         },
         {
-          "question": "Quelle différence entre un drone de loisir et un drone professionnel ?",
-          "answer": "Les drones de loisir (moins de 800g) sont plus accessibles, faciles à piloter et soumis à une réglementation simplifiée. Les drones professionnels offrent une meilleure autonomie, des caméras haute qualité, une portée de transmission étendue et des fonctionnalités avancées (suivi automatique, cartographie, inspections)."
+          "question": "Quelle différence entre une perceuse d'entrée de gamme et une perceuse professionnelle ?",
+          "answer": "Les perceuses d'entrée de gamme sont plus accessibles, légères et adaptées au bricolage occasionnel. Les perceuses professionnelles offrent une meilleure autonomie, une puissance supérieure, une meilleure résistance à l'usage intensif et des fonctionnalités avancées (moteur brushless, contrôle électronique, percussion puissante)."
         },
         {
-          "question": "Faut-il une formation pour piloter un drone ?",
-          "answer": "Oui, en France, une formation en ligne gratuite est obligatoire pour tous les drones, même de loisir. Pour les drones de plus de 800g ou usage professionnel, une formation plus poussée et une déclaration peuvent être nécessaires. Consultez le site de la DGAC pour les exigences à jour."
+          "question": "Faut-il une formation pour utiliser une perceuse ?",
+          "answer": "Non, aucune formation officielle n'est requise pour un usage personnel. Cependant, il est fortement recommandé de lire le manuel, de suivre les consignes de sécurité et de commencer par des travaux simples. Pour un usage professionnel, une formation aux outils électroportatifs peut être utile."
         },
         {
-          "question": "Quels accessoires acheter pour compléter mon drone ?",
-          "answer": "Batteries supplémentaires, carte mémoire haute vitesse, filtre ND pour la caméra, protection d'hélices, sac de transport et chargeur rapide sont essentiels. Pour les usages avancés, ajoutez un écran FPV, une station d'atterrissage, des accessoires de maintenance et une assurance responsabilité civile."
+          "question": "Quels accessoires acheter pour compléter ma perceuse ?",
+          "answer": "Batteries supplémentaires, chargeur rapide, jeu de mèches varié (bois, métal, béton), embouts de vissage, coffret de rangement et support de perçage sont essentiels. Pour les usages avancés, ajoutez des mèches spécialisées, un guide de perçage, des accessoires de vissage et des outils de maintenance."
         },
         {
-          "question": "Comment entretenir un drone pour prolonger sa durée de vie ?",
-          "answer": "Inspectez les hélices avant chaque vol, nettoyez régulièrement la caméra et les capteurs, vérifiez les connexions de la batterie, stockez le drone dans un endroit sec et à l'abri de la poussière, et effectuez les mises à jour logicielles régulièrement. Remplacez les hélices endommagées immédiatement."
+          "question": "Comment entretenir une perceuse pour prolonger sa durée de vie ?",
+          "answer": "Nettoyez régulièrement la perceuse après chaque utilisation, vérifiez les connexions de la batterie, lubrifiez les parties mobiles si nécessaire, stockez la perceuse dans un endroit sec et à l'abri de la poussière, et rechargez les batteries régulièrement même si elles ne sont pas utilisées. Remplacez les mèches usées immédiatement."
         },
         {
-          "question": "Quels usages sont possibles avec un drone ?",
-          "answer": "Photographie aérienne, vidéos cinématographiques, inspections immobilières, agriculture de précision, surveillance, cartographie, événements sportifs, réalisation de films, et bien plus encore. Les drones modernes offrent une polyvalence exceptionnelle selon le modèle choisi."
+          "question": "Quels usages sont possibles avec une perceuse ?",
+          "answer": "Perçage dans le bois, métal, béton, placo, vissage et dévissage, montage de meubles, travaux de rénovation, installation d'étagères, travaux de plomberie et électricité, et bien plus encore. Les perceuses modernes offrent une polyvalence exceptionnelle selon le modèle choisi."
         },
         {
-          "question": "Un drone consomme-t-il beaucoup d'énergie ?",
-          "answer": "La consommation dépend du modèle et de l'usage. Les batteries lithium-polymère offrent une bonne autonomie (15-50 minutes selon le modèle). Prévoyez des batteries supplémentaires pour des sessions de vol prolongées. Les chargeurs rapides permettent de recharger en 1-2 heures."
+          "question": "Une perceuse consomme-t-elle beaucoup d'énergie ?",
+          "answer": "La consommation dépend du modèle et de l'usage. Les batteries lithium offrent une bonne autonomie (30 minutes à 4 heures selon le modèle et l'intensité). Prévoyez des batteries supplémentaires pour des sessions de travail prolongées. Les chargeurs rapides permettent de recharger en 30 minutes à 2 heures selon le modèle."
         }
       ]
     },
     "ctaBanner": {
-      "title": "Prêt à trouver le drone idéal ?",
+      "title": "Prêt à trouver la perceuse idéale ?",
       "subtitle": "Accédez à nos comparatifs par budget, usage et fonctionnalités, mis à jour chaque semaine.",
-      "button": "Consulter les comparatifs drone"
+      "button": "Consulter les comparatifs perceuse"
     },
     "whyChoose": {
-      "subtitle": "Pourquoi nous faire confiance pour choisir votre drone",
+      "subtitle": "Pourquoi nous faire confiance pour choisir votre perceuse",
       "advantage1": {
         "title": "Sélection testée",
-        "description": "Chaque drone est évalué sur les performances de vol, la qualité d'image, l'autonomie et la facilité de pilotage."
+        "description": "Chaque perceuse est évaluée sur la puissance, le couple, l'autonomie et la facilité d'utilisation."
       },
       "advantage3": {
         "title": "Support expert",
-        "description": "Guides réglementaires, conseils de pilotage et astuces pour exploiter pleinement votre drone en toute sécurité."
+        "description": "Guides techniques, conseils d'utilisation et astuces pour exploiter pleinement votre perceuse en toute sécurité."
       },
-      "cta": "Rejoignez plus de 20 000 pilotes satisfaits"
+      "cta": "Rejoignez plus de 20 000 bricoleurs satisfaits"
     }
   },
   "categoriesPage": {
@@ -359,31 +359,31 @@
     "language": "fr",
     "locale": "fr-FR",
     "site": {
-      "name": "Acheter Drone",
-      "description": "Choisissez le drone parfait : comparatifs, tests, guides et accessoires pour voler en sécurité et capturer de belles images.",
-      "url": "https://acheter-drone.fr",
+      "name": "Acheter Perceuse",
+      "description": "Choisissez la perceuse parfaite : comparatifs, tests, guides et accessoires pour vos travaux de bricolage et rénovation.",
+      "url": "https://acheter-perceuse.fr",
       "logo": "/logo.png",
       "favicon": "/favicon.ico"
     },
     "seo": {
-      "defaultTitle": "Drones - Comparatifs et guides pour acheter un drone",
-      "titleTemplate": "%s | Acheter Drone",
-      "defaultDescription": "Comparez les meilleurs drones, découvrez nos tests, avis et guides exclusives pour choisir le drone adapté à vos besoins.",
+      "defaultTitle": "Perceuses - Comparatifs et guides pour acheter une perceuse",
+      "titleTemplate": "%s | Acheter Perceuse",
+      "defaultDescription": "Comparez les meilleures perceuses, découvrez nos tests, avis et guides exclusifs pour choisir la perceuse adaptée à vos besoins.",
       "keywords": [
-        "Drone",
-        "Acheter drone",
-        "Drone pas cher",
-        "Meilleur drone 2025",
-        "Drone débutant",
-        "Drone photographie",
-        "Drone vidéo",
-        "Accessoires drone",
-        "Comparatif drone"
+        "Perceuse",
+        "Acheter perceuse",
+        "Perceuse pas cher",
+        "Meilleure perceuse 2025",
+        "Perceuse débutant",
+        "Perceuse visseuse",
+        "Perceuse à percussion",
+        "Accessoires perceuse",
+        "Comparatif perceuse"
       ],
-      "ogImage": "/og-image-drone.jpg"
+      "ogImage": "/og-image-perceuse.jpg"
     },
     "business": {
-      "email": "contact@acheter-drone.fr",
+      "email": "contact@acheter-perceuse.fr",
       "phone": "+33 1 84 60 32 10",
       "address": "15 avenue de l'Aviation, 75015 Paris, France",
       "socialMedia": {
@@ -393,7 +393,7 @@
       }
     },
     "affiliate": {
-      "amazonTag": "acheter-drone-21",
+      "amazonTag": "acheter-perceuse-21",
       "disclaimer": "En tant que partenaire Amazon, nous gagnons sur les ventes éligibles."
     }
   },

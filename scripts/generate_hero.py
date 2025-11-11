@@ -263,8 +263,7 @@ def generate_hero_with_gemini(keyword, page_type, output_path):
             for attempt in range(max_retries):
                 try:
                     response = client.models.generate_content(
-                        model="gemini-2.5-flash
--image-preview",
+                        model="gemini-2.5-flash-image-preview",
                         contents=[prompt],
                         config=types.GenerateContentConfig(
                             safety_settings=safety_settings
@@ -315,10 +314,10 @@ def generate_hero_with_gemini(keyword, page_type, output_path):
         return None
 
 def generate_all_hero_images(keyword):
-    """Generate all 6 hero images for different page types."""
+    """Generate hero images (hero1, hero2, hero3) for different page types."""
     
     hero_images = {
-        "home": ["hero.png", "hero1.png"],
+        "home": ["hero1.png"],
         "category": ["hero2.png", "hero3.png"]
     }
     
@@ -363,7 +362,7 @@ def main():
     os.makedirs("public", exist_ok=True)
     
     if args.page_type == "all":
-        # Generate all 6 hero images (use English keyword for AI)
+        # Generate all 3 hero images (hero1, hero2, hero3) (use English keyword for AI)
         results = generate_all_hero_images(ai_keyword)
         
         if results:

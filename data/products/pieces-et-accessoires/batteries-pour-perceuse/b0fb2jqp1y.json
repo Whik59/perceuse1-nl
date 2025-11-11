@@ -1,0 +1,42 @@
+{
+  "productId": "B0FB2JQP1Y",
+  "name": "Batterie 2,0 Ah pour perceuse sans fil 21 V",
+  "slug": "batterie-20-ah-pour-perceuse-sans-fil-21-v",
+  "description": "MHPRO Batterie 2,0 Ah pour perceuse sans fil 21 V | MHPRO Batterie 2,0 Ah pour perceuse sans fil 21 V",
+  "shortDescription": "Batterie 2,0 Ah pour perceuse sans fil 21 V",
+  "price": "17,99",
+  "compareAtPrice": 20,
+  "images": [
+    "https://m.media-amazon.com/images/I/81zewAH3j0L._AC_UL320_.jpg"
+  ],
+  "videos": [],
+  "category": "Batteries pour Perceuse",
+  "tags": [
+    "marque : mhpro",
+    "batteries pour perceuse"
+  ],
+  "amazonUrl": "https://amazon.fr/dp/B0FB2JQP1Y/?tag=clickclickh01-21",
+  "amazonASIN": "B0FB2JQP1Y",
+  "affiliateId": "clickclickh01-21",
+  "originalAmazonTitle": "Batterie 2,0 Ah pour perceuse sans fil 21 V",
+  "amazonPrice": "17,99€",
+  "amazonRating": 5.0,
+  "amazonReviewCount": 3,
+  "brand": "Marque : MHPRO",
+  "seo": {
+    "title": "",
+    "description": "",
+    "keywords": []
+  },
+  "reviews": {
+    "averageRating": 5.0,
+    "totalReviews": 3,
+    "breakdown": {
+      "5": 60,
+      "4": 25,
+      "3": 10,
+      "2": 3,
+      "1": 2
+    }
+  }
+}

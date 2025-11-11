@@ -1,0 +1,43 @@
+{
+  "productId": "B00069LFPE",
+  "name": "METABO Mandrin 635304000",
+  "slug": "metabo-mandrin-635304000",
+  "description": "Veuillez choisir votre véhicule dans la liste déroulante pour vérifier sa compatibilité avec le produit. | Veuillez choisir votre véhicule dans la liste déroulante pour vérifier sa compatibilité avec le produit.",
+  "shortDescription": "METABO Mandrin 635304000",
+  "price": "31,55",
+  "compareAtPrice": 36,
+  "images": [
+    "https://m.media-amazon.com/images/I/61-slDEYMCL._AC_SL1200_.jpg",
+    "https://m.media-amazon.com/images/I/41vH1rqlg2L._AC_.jpg"
+  ],
+  "videos": [],
+  "category": "Perceuse moins de 50€",
+  "tags": [
+    "marque : metabo",
+    "perceuse moins de 50€"
+  ],
+  "amazonUrl": "https://amazon.fr/dp/B00069LFPE/?tag=clickclickh01-21",
+  "amazonASIN": "B00069LFPE",
+  "affiliateId": "clickclickh01-21",
+  "originalAmazonTitle": "METABO Mandrin 635304000",
+  "amazonPrice": "31,55€",
+  "amazonRating": 4.6,
+  "amazonReviewCount": 92,
+  "brand": "Marque : metabo",
+  "seo": {
+    "title": "",
+    "description": "",
+    "keywords": []
+  },
+  "reviews": {
+    "averageRating": 4.6,
+    "totalReviews": 92,
+    "breakdown": {
+      "5": 60,
+      "4": 25,
+      "3": 10,
+      "2": 3,
+      "1": 2
+    }
+  }
+}
