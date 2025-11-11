@@ -52,27 +52,46 @@ def load_categories(categories_file: str) -> List[Dict[str, Any]]:
         return []
 
 def load_products(products_dir: str) -> List[Dict[str, Any]]:
-    """Load all products from JSON files"""
+    """Load all products from JSON files (recursively) with filtering"""
     products = []
+    filtered_by_reviews = 0
+    filtered_by_review_analysis = 0
     
     if not os.path.exists(products_dir):
         print(f"Error: {products_dir} directory not found")
         return products
     
-    product_files = [f for f in os.listdir(products_dir) if f.endswith('.json')]
-    print(f"Found {len(product_files)} product files")
+    def load_products_recursively(directory: str):
+        """Recursively load all JSON product files from directory and subdirectories"""
+        for root, dirs, files in os.walk(directory):
+            for filename in files:
+                if filename.endswith('.json'):
+                    try:
+                        filepath = os.path.join(root, filename)
+                        with open(filepath, 'r', encoding='utf-8') as f:
+                            product = json.load(f)
+                            
+                            # Filter: Only include products with more than 200 reviews (same as getProducts.ts)
+                            review_count = int(product.get('amazonReviewCount') or product.get('reviews', {}).get('totalReviews') or 0)
+                            if review_count <= 200:
+                                filtered_by_reviews += 1
+                                continue  # Skip products with ≤ 200 reviews
+                            
+                            # Filter: Only include products with reviewAnalysis (AI-generated reviews)
+                            if not product.get('reviewAnalysis'):
+                                filtered_by_review_analysis += 1
+                                continue  # Skip products without AI-generated review analysis
+                            
+                            products.append(product)
+                    except (json.JSONDecodeError, IOError) as e:
+                        print(f"Error loading {filename}: {e}")
+                        continue
     
-    for filename in product_files:
-        try:
-            filepath = os.path.join(products_dir, filename)
-            with open(filepath, 'r', encoding='utf-8') as f:
-                product = json.load(f)
-                products.append(product)
-        except (json.JSONDecodeError, IOError) as e:
-            print(f"Error loading {filename}: {e}")
-            continue
+    load_products_recursively(products_dir)
     
     print(f"Successfully loaded {len(products)} products")
+    if filtered_by_reviews > 0 or filtered_by_review_analysis > 0:
+        print(f"  Filtered out: {filtered_by_reviews} with ≤200 reviews, {filtered_by_review_analysis} without reviewAnalysis")
     return products
 
 def create_url_element(urlset: ET.Element, url: str, priority: float, changefreq: str, lastmod: str = None) -> None:
