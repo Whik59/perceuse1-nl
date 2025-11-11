@@ -23,23 +23,40 @@ interface Top3ProductsProps {
   products: Top3Product[];
 }
 
-// Helper function to parse price and calculate discount
+// Helper function to parse price and calculate artificial original price for discount display
 const calculateDiscountPrice = (priceString: string, discountPercent: number) => {
-  // Extract numeric value from price string (handles "59.0€", "59,00 €", etc.)
-  const priceMatch = priceString.replace(',', '.').match(/(\d+\.?\d*)/);
-  if (!priceMatch) return { original: priceString, discounted: priceString, discount: 0 };
+  // Extract numeric value from price string (handles "1158,97€", "1158.97 €", etc.)
+  // Remove spaces (French thousand separators) and convert comma to dot
+  const cleanPrice = priceString.replace(/\s/g, '').replace(',', '.');
+  const priceMatch = cleanPrice.match(/(\d+\.?\d*)/);
+  if (!priceMatch) return { original: priceString, current: priceString, discount: 0 };
   
-  const originalPrice = parseFloat(priceMatch[1]);
-  const discount = originalPrice * (discountPercent / 100);
-  const discountedPrice = originalPrice - discount;
+  // The priceString is the REAL price (current price)
+  const currentPrice = parseFloat(priceMatch[1]);
   
-  // Format back to French price format
-  const formattedDiscounted = discountedPrice.toFixed(2).replace('.', ',') + '€';
-  const formattedOriginal = originalPrice.toFixed(2).replace('.', ',') + '€';
+  // Calculate artificial original price (higher) to show discount
+  // Formula: originalPrice = currentPrice / (1 - discountPercent / 100)
+  // Example: if currentPrice = 1158.97 and discount = 25%, originalPrice = 1158.97 / 0.75 = 1545.29
+  const originalPrice = currentPrice / (1 - discountPercent / 100);
+  
+  // Format back to French price format (with space as thousand separator)
+  const formatPrice = (price: number) => {
+    const parts = price.toFixed(2).split('.');
+    const integerPart = parts[0];
+    const decimalPart = parts[1];
+    // Add space as thousand separator for numbers >= 1000
+    const formattedInteger = integerPart.length > 3 
+      ? integerPart.replace(/\B(?=(\d{3})+(?!\d))/g, ' ')
+      : integerPart;
+    return formattedInteger + ',' + decimalPart + '€';
+  };
+  
+  const formattedCurrent = formatPrice(currentPrice);
+  const formattedOriginal = formatPrice(originalPrice);
   
   return {
-    original: formattedOriginal,
-    discounted: formattedDiscounted,
+    original: formattedOriginal,  // Artificial original price (barré)
+    current: formattedCurrent,     // Real current price (main price)
     discount: Math.round(discountPercent)
   };
 };
@@ -139,76 +156,40 @@ const Top3Products: React.FC<Top3ProductsProps> = ({ title, products }) => {
     return title.trim();
   }, [title]);
 
-  const heroTitle = getString('topProducts.hero.title', { categoryName });
-  const heroDescription = getString('topProducts.hero.description', { categoryName });
+  // Use the title and description from the props, or fallback to localized strings
+  const heroTitle = title || getString('topProducts.hero.title', { categoryName });
+  const heroDescription = getString('topProducts.hero.description') || getString('categoryPage.hero.subtitle') || 'Comparatif expert, avis détaillés et meilleures offres vérifiées pour choisir le drone idéal.';
 
   return (
     <div className="bg-white rounded-3xl shadow-xl border border-orange-200/80 overflow-hidden">
-      <div className="px-4 pt-5 sm:px-6 lg:px-8 lg:pt-8">
-        <div className="relative overflow-hidden rounded-[36px] border border-orange-100 bg-white">
-          {/* Mobile Layout */}
-          <div className="lg:hidden space-y-2">
-            <div className="relative h-[220px] w-full overflow-hidden rounded-3xl bg-white">
-              <Image
-                src="/hero2.png"
-                alt={`${title} visuel`}
-                fill
-                className="object-contain translate-y-[-18%]"
-                style={{ objectPosition: 'center' }}
-                loading="lazy"
-                sizes="100vw"
-              />
-            </div>
-
-            <div className="bg-white px-6 py-6 flex flex-col justify-center items-center space-y-2 rounded-[32px] relative z-10 w-fit mx-auto min-w-[240px] max-w-xs shadow-lg border border-orange-100">
-              <h2 className="text-xl font-bold text-[#FF8A00] leading-snug tracking-tight text-center">
+      <div className="px-4 pt-4 sm:px-6 lg:px-8 lg:pt-6">
+        {/* Header Section - Text Left, Smaller Image Right - No Frame */}
+        <div className="pb-4 lg:pb-5 mb-4 lg:mb-5">
+          <div className="grid grid-cols-1 lg:grid-cols-[1fr_auto] gap-4 lg:gap-6 items-center">
+            {/* Left Column - Text Content (Left Aligned) */}
+            <div className="space-y-2 text-left">
+              <h2 className="text-xl md:text-2xl lg:text-3xl font-bold text-[#FF8A00] leading-tight">
                 {heroTitle}
               </h2>
-              <p className="text-sm text-[#232F3E] leading-relaxed font-medium text-center">
+              <p className="text-sm md:text-base text-[#232F3E] leading-relaxed font-medium">
                 {heroDescription}
               </p>
             </div>
-          </div>
 
-          {/* Desktop Layout */}
-          <div className="hidden lg:block">
-            <div className="absolute inset-0 grid grid-cols-3 items-stretch z-0">
-              <div className="bg-white p-4 flex items-center justify-center translate-x-4 -translate-y-10">
+            {/* Right Column - Smaller Image (hero2.png) */}
+            <div className="relative w-full lg:w-[200px] h-[240px] sm:h-[260px] md:h-[280px] lg:h-[140px] rounded-lg overflow-hidden order-first lg:order-last flex-shrink-0">
+              <div className="absolute inset-0 w-full h-full lg:h-[140%] lg:-top-[20%]">
                 <Image
                   src="/hero2.png"
-                  alt={`${title} visuel 1`}
-                  width={800}
-                  height={600}
-                  className="w-auto h-auto max-w-md"
+                  alt={`${title} visuel`}
+                  fill
+                  className="object-contain lg:object-cover"
+                  style={{ objectPosition: 'center center' }}
+                  sizes="(max-width: 640px) 100vw, (max-width: 1024px) 100vw, 200px"
                   loading="lazy"
-                  sizes="33vw"
+                  priority={false}
                 />
               </div>
-              <div />
-              <div className="bg-white p-4 flex items-center justify-center -translate-x-4 -translate-y-10">
-                <Image
-                  src="/hero1.png"
-                  alt={`${title} visuel 2`}
-                  width={800}
-                  height={600}
-                  className="w-auto h-auto max-w-md"
-                  loading="lazy"
-                  sizes="33vw"
-                />
-              </div>
-            </div>
-
-            <div className="relative z-10 grid grid-cols-3 gap-0 items-center py-12">
-              <div className="h-full" />
-              <div className="bg-white px-10 py-10 flex flex-col justify-center items-center space-y-3 rounded-[40px] mx-auto w-fit min-w-[300px] max-w-md shadow-xl border border-orange-100">
-                <h2 className="text-3xl font-bold text-[#FF8A00] leading-tight tracking-tight text-center">
-                  {heroTitle}
-                </h2>
-                <p className="text-sm text-[#232F3E] leading-relaxed font-medium text-center px-2">
-                  {heroDescription}
-                </p>
-              </div>
-              <div className="h-full" />
             </div>
           </div>
         </div>
@@ -296,7 +277,7 @@ const Top3Products: React.FC<Top3ProductsProps> = ({ title, products }) => {
                           {priceInfo.original}
                         </span>
                         <span className="text-base sm:text-lg font-bold text-[#E47911]">
-                          {priceInfo.discounted}
+                          {priceInfo.current}
                         </span>
                         <span className="inline-flex items-center px-1.5 py-0.5 rounded-md bg-orange-100 border border-orange-300 text-[#C45500] text-[11px] font-bold">
                           -{priceInfo.discount}%

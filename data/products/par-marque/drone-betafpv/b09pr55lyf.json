@@ -1,0 +1,48 @@
+{
+  "productId": "B09PR55LYF",
+  "name": "BETAFPV ExpressLRS Lite Receiver with Flat SMD Ceramic Antenna High Refresh Rate Long Range Performance Compatible for 65/75/85mm FPV Racing Whoop Drone V1.2",
+  "slug": "betafpv-expresslrs-lite-receiver-with-flat-smd-cer",
+  "description": "Updated: Building on the open-source ExpressLRS framework – renowned for delivering ultra-low latency, blistering speeds, and exceptional range – the upgraded Lite Receiver flat antenna V1.2 now features an extra-thin 3mm board, an ultra-lightweight 0.46g design, and enlarged soldering pads. Optimised impedance matching elevates signal reliability and sensitivity, enabling 300m range at 25mW transmitter power and up to 1000m at 50mW, pushing the boundaries of long-range potential in micro-sized receivers | Enhanced Signal Reliability & Sensitivity: The flat antenna V1.2’s optimised impedance matching unlocks a transformative leap in signal reliability and sensitivity. Where the original flat antenna V1.1 achieved 500-600m at 50 transmitter power/500Hz, the V1.2 now delivers a robust 1000m under identical conditions, alongside superior signal consistency. This precision-tuned design minimises packet loss during high-speed manoeuvres and enhances low-power efficiency, ensuring crisp responsiveness at 25 (300m range) and unwavering stability at max output | Lightweight Design, Simplified Installation: In response to community feedback, the flat antenna V1.2 now features enlarged soldering pads designed to simplify installation and reduce errors – a critical upgrade for both novices and seasoned builders. Combined with a 13.2% weight reduction (now just 0.46g), the updated design retains its compact footprint while shedding unnecessary mass, freeing up crucial weight budgets for performance-focused builds | Flat Antenna: The Lite Receiver flat antenna V1.2 boasts a 3mm ultra-thin board and 0.46g lightweight design, perfect for space-limited drones. Its low-profile, crash-resistant build offers greater durability than traditional tower antennas. The V1.2’s optimised impedance matching enhances signal reliability and sensitivity, extending its range to 1,000m. This upgrade focuses on refining the flat antenna’s crash resistance, providing pilots with unmatched range and durability in a compact form | Note: Now the firmware version of Lite Receiver flat antenna V1.2 is ELRS 3.3.0; ELRS Innovative team has officially released version 3.3.0. If you want to flash official ELRS firmware, please download the latest ExpressLRS-Configurator or read our manual for flashing it. Significantly, the TX module and receiver have to be in the same ELRS version, otherwise, the frequency cannot match successfully",
+  "shortDescription": "BETAFPV ExpressLRS Lite Receiver with Flat SMD Ceramic Antenna High Refresh Rate Long Range Performa",
+  "price": "16,99",
+  "compareAtPrice": 19,
+  "images": [
+    "https://m.media-amazon.com/images/I/51W9IH9sfwL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/71FacNpGa9L._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/71q-NA+AhtL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/71WM3+a3XyL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/619T8cTghyL._AC_SL1500_.jpg"
+  ],
+  "videos": [],
+  "category": "Drones BetaFPV",
+  "tags": [
+    "visiter la boutique betafpv",
+    "drones betafpv"
+  ],
+  "amazonUrl": "https://amazon.fr/dp/B09PR55LYF/?tag=clickclickh01-21",
+  "amazonASIN": "B09PR55LYF",
+  "affiliateId": "clickclickh01-21",
+  "originalAmazonTitle": "BETAFPV ExpressLRS Lite Receiver with Flat SMD Ceramic Antenna High Refresh Rate Long Range Performance Compatible for 65/75/85mm FPV Racing Whoop Drone V1.2",
+  "amazonPrice": "16,99€",
+  "amazonRating": 4.4,
+  "amazonReviewCount": 119,
+  "brand": "Visiter la boutique BETAFPV",
+  "seo": {
+    "title": "",
+    "description": "",
+    "keywords": []
+  },
+  "reviews": {
+    "averageRating": 4.4,
+    "totalReviews": 119,
+    "breakdown": {
+      "1": 2,
+      "2": 3,
+      "3": 10,
+      "4": 25,
+      "5": 60
+    }
+  },
+  "publish": false,
+  "publishAt": "2025-11-28T12:10:57.000Z"
+}

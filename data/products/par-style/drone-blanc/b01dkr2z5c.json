@@ -1,0 +1,48 @@
+{
+  "productId": "B01DKR2Z5C",
+  "name": "DJI Phantom 4 – Drone cuadricóptero avec télécommande et caméra HD, Blanc",
+  "slug": "dji-phantom-4-drone-cuadricoptero-avec-telecommand",
+  "description": "Évite obstacles automatiquement | Jusqu'à 28 minutes de temps de vol et jusqu'à 5 km de portée de contrôle | Vitesse maximale de 18 Km/h | Stabilisateur intégré pour une meilleure stabilité de photo et vidéo plus fluide | rastrea cibles mobiles automatiquement en utilisant activetrack",
+  "shortDescription": "DJI Phantom 4 – Drone cuadricóptero avec télécommande et caméra HD, Blanc",
+  "price": "260,99",
+  "compareAtPrice": 300,
+  "images": [
+    "https://m.media-amazon.com/images/I/51kDOqQ7+nL._AC_SL1200_.jpg",
+    "https://m.media-amazon.com/images/I/51ePDVq7BaL._AC_SL1200_.jpg",
+    "https://m.media-amazon.com/images/I/51J-stCwdBL._AC_SL1200_.jpg",
+    "https://m.media-amazon.com/images/I/51VKXwkAN0L._AC_SL1200_.jpg",
+    "https://m.media-amazon.com/images/I/61olgXEUgrL._AC_SL1200_.jpg"
+  ],
+  "videos": [],
+  "category": "Drones Blancs",
+  "tags": [
+    "visiter la boutique dji",
+    "drones blancs"
+  ],
+  "amazonUrl": "https://amazon.fr/dp/B01DKR2Z5C/?tag=clickclickh01-21",
+  "amazonASIN": "B01DKR2Z5C",
+  "affiliateId": "clickclickh01-21",
+  "originalAmazonTitle": "DJI Phantom 4 – Drone cuadricóptero avec télécommande et caméra HD, Blanc",
+  "amazonPrice": "260,99€",
+  "amazonRating": 4,
+  "amazonReviewCount": 50,
+  "brand": "Visiter la boutique DJI",
+  "seo": {
+    "title": "",
+    "description": "",
+    "keywords": []
+  },
+  "reviews": {
+    "averageRating": 4,
+    "totalReviews": 50,
+    "breakdown": {
+      "1": 2,
+      "2": 3,
+      "3": 10,
+      "4": 25,
+      "5": 60
+    }
+  },
+  "publish": false,
+  "publishAt": "2025-12-06T12:10:57.000Z"
+}

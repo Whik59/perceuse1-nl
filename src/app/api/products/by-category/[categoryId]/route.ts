@@ -2,6 +2,7 @@ import { NextRequest, NextResponse } from 'next/server';
 import fs from 'fs';
 import path from 'path';
 import { memoryCache, CACHE_KEYS } from '../../../../../../lib/cache';
+import { parseEuropeanPrice } from '../../../../../../lib/utils';
 
 export const runtime = 'nodejs';
 
@@ -110,6 +111,17 @@ export async function GET(
             continue; // Skip unpublished products
           }
           
+          // Filter: Only show products with more than 200 reviews (same as AI enhancer)
+          // Note: This filter applies to the product list API, but top3Products in categoryContent
+          // are displayed separately and come from the AI-generated category content
+          const reviewCount = parseInt(String(productData.amazonReviewCount || productData.reviews?.totalReviews || 0));
+          if (reviewCount <= 200) {
+            continue; // Skip products with ≤ 200 reviews
+          }
+          
+          // Note: We don't filter by reviewAnalysis here because this API is used for category product lists
+          // Individual product pages have stricter filtering (require reviewAnalysis)
+          
           // Transform the scraped data to match the expected Product interface
           const transformedProduct = {
             productId: productData.productId, // Keep as string for now
@@ -118,8 +130,8 @@ export async function GET(
             shortDescription: productData.shortDescription || productData.description?.substring(0, 200) || '',
             longDescription: productData.description || '',
             categoryIds: [categoryId], // Use the current category ID
-            basePrice: parseFloat(productData.price?.toString().replace(/[€,]/g, '').replace(',', '.') || '0'),
-            compareAtPrice: productData.compareAtPrice,
+            basePrice: parseEuropeanPrice(productData.price),
+            compareAtPrice: typeof productData.compareAtPrice === 'number' ? productData.compareAtPrice : parseEuropeanPrice(productData.compareAtPrice),
             onSale: productData.compareAtPrice > 0,
             variations: [],
             imagePaths: productData.images || [],
@@ -148,7 +160,7 @@ export async function GET(
             amazonUrl: productData.amazonUrl || '',
             amazonASIN: productData.amazonASIN || productData.productId,
             originalAmazonTitle: productData.originalAmazonTitle,
-            amazonPrice: parseFloat(productData.amazonPrice?.toString().replace(/[€,]/g, '').replace(',', '.') || productData.price?.toString().replace(/[€,]/g, '').replace(',', '.') || '0'),
+            amazonPrice: parseEuropeanPrice(productData.amazonPrice || productData.price),
             amazonRating: productData.amazonRating,
             amazonReviewCount: productData.amazonReviewCount,
             affiliateId: productData.affiliateId || 'friteuseexp-21'

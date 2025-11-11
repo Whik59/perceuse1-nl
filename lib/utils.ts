@@ -87,15 +87,92 @@ export function getString(key: string, replacements: Record<string, string> = {}
 }
 
 /**
+ * Parse European price string to number
+ * Handles multiple European formats:
+ * - French/Belgian: "1 199,00 €" or "1199,00" (space for thousands, comma for decimals)
+ * - German/Dutch/Austrian/Spanish/Italian: "1.199,00 €" (point for thousands, comma for decimals)
+ * - UK/US: "1,199.00 €" (comma for thousands, point for decimals)
+ * - Plain: "1199.00" or "1199,00"
+ * @param priceString - The price string to parse
+ * @returns The parsed number
+ */
+export function parseEuropeanPrice(priceString: string | number | undefined): number {
+  if (typeof priceString === 'number') {
+    return priceString;
+  }
+  if (!priceString) {
+    return 0;
+  }
+  
+  // Remove currency symbols
+  let cleaned = priceString.toString()
+    .replace(/€/g, '')
+    .replace(/EUR/gi, '')
+    .replace(/\$/g, '')
+    .trim();
+  
+  // Remove all spaces (used as thousand separators in some formats)
+  cleaned = cleaned.replace(/\s/g, '');
+  
+  // Detect format by checking for both comma and point
+  const hasComma = cleaned.includes(',');
+  const hasPoint = cleaned.includes('.');
+  
+  if (hasComma && hasPoint) {
+    // Has both: determine which is decimal separator
+    const commaIndex = cleaned.lastIndexOf(',');
+    const pointIndex = cleaned.lastIndexOf('.');
+    
+    if (commaIndex > pointIndex) {
+      // Comma is decimal separator (European format: "1.199,00")
+      // Remove point (thousands separator) and replace comma with dot
+      cleaned = cleaned.replace(/\./g, '').replace(',', '.');
+    } else {
+      // Point is decimal separator (UK/US format: "1,199.00")
+      // Remove comma (thousands separator), keep point
+      cleaned = cleaned.replace(/,/g, '');
+    }
+  } else if (hasComma) {
+    // Only comma: could be decimal separator (European) or thousand separator (US/UK style)
+    // Check if there are exactly 2 digits after comma (likely decimal)
+    const parts = cleaned.split(',');
+    if (parts.length === 2 && parts[1].length <= 2) {
+      // Comma is decimal separator (European format: "1199,00")
+      cleaned = cleaned.replace(',', '.');
+    } else {
+      // Comma is thousand separator (unlikely but handle it)
+      cleaned = cleaned.replace(/,/g, '');
+    }
+  } else if (hasPoint) {
+    // Only point: could be decimal separator or thousand separator
+    // Check if there are exactly 2 digits after point (likely decimal)
+    const parts = cleaned.split('.');
+    if (parts.length === 2 && parts[1].length <= 2) {
+      // Point is decimal separator (US/UK format: "1199.00")
+      // Keep as is
+    } else {
+      // Point is thousand separator (European format: "1.199" without decimals)
+      cleaned = cleaned.replace(/\./g, '');
+    }
+  }
+  
+  // Parse as float
+  const parsed = parseFloat(cleaned);
+  return isNaN(parsed) ? 0 : parsed;
+}
+
+/**
  * Format currency value
  * @param amount - The amount to format
  * @param currency - The currency code (default: 'EUR')
  * @returns Formatted currency string
  */
 export function formatCurrency(amount: number, currency: string = 'EUR'): string {
-  return new Intl.NumberFormat('es-ES', {
+  return new Intl.NumberFormat('fr-FR', {
     style: 'currency',
     currency: currency,
+    minimumFractionDigits: 2,
+    maximumFractionDigits: 2,
   }).format(amount);
 }
 

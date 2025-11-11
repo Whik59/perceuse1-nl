@@ -1,0 +1,48 @@
+{
+  "productId": "B0B3HRD5B4",
+  "name": "Contrôleur de vitesse électronique ESC 120 A compatible avec moteurs inductifs ou non inductifs Turbo Fit pour drone, voiture, camion, chenilles",
+  "slug": "controleur-de-vitesse-electronique-esc-120-a-compa",
+  "description": "Compatibilité : prend en charge les batteries au lithium 1-2S, compatible avec les moteurs inductifs et non inductifs, prend en charge la fonction TURBO, convient pour les voitures 1:10 et 1:12, drift/tout-terrain/rallye. | 3 modes : mode course (avant et frein uniquement), mode pratique (avec marche arrière), mode escalade. | Paramètres de fonctionnement du produit : 120 A, sortie BEC 5 V/3 A, résistance interne 0,0006 Ohm, courant continu/courant de crête 120 A/760 A. | Paramètres du produit : taille 43 x 36 x 33 mm, nombre de batteries : 2-3 lithium, 4-9 NiMH, soudure sans prise 4.0/3.5/prise T-plug/prise XT60. | Remarque : la polarité positive et négative de l'alimentation ne peut pas être inversée, sinon l'ESC brûle immédiatement. Batterie 2S recommandée.",
+  "shortDescription": "Contrôleur de vitesse électronique ESC 120 A compatible avec moteurs inductifs ou non inductifs Turb",
+  "price": "28,02",
+  "compareAtPrice": 32,
+  "images": [
+    "https://m.media-amazon.com/images/I/61sX+jj3H9L._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/61yl8iW5IHL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/61kM8Hl79UL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/71QD+quiI3L._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/61vfcavye0L._AC_SL1500_.jpg"
+  ],
+  "videos": [],
+  "category": "ESC (Contrôleurs de Vitesse) pour drone",
+  "tags": [
+    "marque : wangcl",
+    "esc (contrôleurs de vitesse) pour drone"
+  ],
+  "amazonUrl": "https://amazon.fr/dp/B0B3HRD5B4/?tag=clickclickh01-21",
+  "amazonASIN": "B0B3HRD5B4",
+  "affiliateId": "clickclickh01-21",
+  "originalAmazonTitle": "Contrôleur de vitesse électronique ESC 120 A compatible avec moteurs inductifs ou non inductifs Turbo Fit pour drone, voiture, camion, chenilles",
+  "amazonPrice": "28,02€",
+  "amazonRating": 2.6,
+  "amazonReviewCount": 18,
+  "brand": "Marque : WANGCL",
+  "seo": {
+    "title": "",
+    "description": "",
+    "keywords": []
+  },
+  "reviews": {
+    "averageRating": 2.6,
+    "totalReviews": 18,
+    "breakdown": {
+      "1": 2,
+      "2": 3,
+      "3": 10,
+      "4": 25,
+      "5": 60
+    }
+  },
+  "publish": false,
+  "publishAt": "2025-12-21T12:10:57.000Z"
+}

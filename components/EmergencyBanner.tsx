@@ -93,30 +93,9 @@ const EmergencyBanner: React.FC = () => {
 
         {/* Mobile Layout */}
         <div className="sm:hidden">
-          <div className="flex items-center justify-center space-x-1">
-            <AlertTriangle className="w-3 h-3 text-yellow-300 animate-bounce" />
-            <span className="font-bold text-xs">{getString('banner.emergencyDiscount')}</span>
-          </div>
-          
-          <div className="flex items-center justify-center space-x-1 mt-1">
-            <Clock className="w-2 h-2" />
-            <span className="text-xs font-medium">{getString('banner.timeLeft')}:</span>
-            <div className="flex items-center space-x-1 bg-white/20 backdrop-blur-sm px-1.5 py-0.5 rounded-full">
-              <span className="font-bold text-xs">
-                {timeLeft.hours.toString().padStart(2, '0')}
-              </span>
-              <span className="text-xs">{getString('banner.hours')}</span>
-              <span className="text-white/60">:</span>
-              <span className="font-bold text-xs">
-                {timeLeft.minutes.toString().padStart(2, '0')}
-              </span>
-              <span className="text-xs">{getString('banner.minutes')}</span>
-              <span className="text-white/60">:</span>
-              <span className="font-bold text-xs">
-                {timeLeft.seconds.toString().padStart(2, '0')}
-              </span>
-              <span className="text-xs">{getString('banner.seconds')}</span>
-            </div>
+          <div className="flex items-center justify-center space-x-2">
+            <AlertTriangle className="w-4 h-4 text-yellow-300 animate-bounce" />
+            <span className="font-bold text-base">{getString('banner.emergencyDiscount')}</span>
           </div>
         </div>
       </div>

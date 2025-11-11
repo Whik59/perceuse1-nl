@@ -1,0 +1,48 @@
+{
+  "productId": "B09VGQN2NR",
+  "name": "DTXMX Flysky FS-i6X 2.4G Radio Transmetteur et Récepteur FS-iA10B 10CH RC Contrôleur pour RC Avion Hélicoptère FPV Drone Bateau",
+  "slug": "dtxmx-flysky-fs-i6x-24g-radio-transmetteur-et-rece",
+  "description": "Fréquence de saut multicanal --- Cette bande passante du système va de 2,408 GHz à 2,475 GHz. Celui-ci est divisé en 135 canaux. Chaque émetteur saute entre 16 canaux (32 pour les versions japonaise et coréenne) afin de réduire les interférences des autres émetteurs. | Système de reconnaissance d'identité unique --- Chaque émetteur et récepteur possède son propre identifiant unique. Une fois que l'émetteur et le récepteur ont été couplés, ils ne communiqueront qu'entre eux, empêchant d'autres systèmes de se connecter accidentellement ou d'interférer avec le fonctionnement des systèmes. | Communication bidirectionnelle --- Capable d'envoyer et de recevoir des données, chaque émetteur est capable de recevoir des données de température, d'altitude et de nombreux autres types de capteurs, d'étalonnage servo et de prise en charge i-BUS. | Antenne à gain omnidirectionnel --- L'antenne omnidirectionnelle à gain élevé à haut rendement réduit les interférences, tout en utilisant moins d'énergie et en maintenant une connexion solide et fiable. | Faible consommation d'énergie --- Le système est construit à l'aide de composants très sensibles à faible consommation d'énergie, maintenant une sensibilité élevée du récepteur, tout en consommant aussi peu qu'un dixième de la puissance d'un système FM standard, prolongeant considérablement la durée de vie de la batterie.",
+  "shortDescription": "DTXMX Flysky FS-i6X 2.4G Radio Transmetteur et Récepteur FS-iA10B 10CH RC Contrôleur pour RC Avion H",
+  "price": "85,49",
+  "compareAtPrice": 98,
+  "images": [
+    "https://m.media-amazon.com/images/I/71e1oKNgOsL._AC_SL1156_.jpg",
+    "https://m.media-amazon.com/images/I/81DCvC0BoPL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/61jr8KxFxWL._AC_SL1200_.jpg",
+    "https://m.media-amazon.com/images/I/61RN9G7cddL._AC_SL1200_.jpg",
+    "https://m.media-amazon.com/images/I/71TdZYePKgL._AC_SL1200_.jpg"
+  ],
+  "videos": [],
+  "category": "Radiocommandes et Contrôleurs pour drone",
+  "tags": [
+    "marque : dtxmx",
+    "radiocommandes et contrôleurs pour drone"
+  ],
+  "amazonUrl": "https://amazon.fr/dp/B09VGQN2NR/?tag=clickclickh01-21",
+  "amazonASIN": "B09VGQN2NR",
+  "affiliateId": "clickclickh01-21",
+  "originalAmazonTitle": "DTXMX Flysky FS-i6X 2.4G Radio Transmetteur et Récepteur FS-iA10B 10CH RC Contrôleur pour RC Avion Hélicoptère FPV Drone Bateau",
+  "amazonPrice": "85,49€",
+  "amazonRating": 4.6,
+  "amazonReviewCount": 138,
+  "brand": "Marque : DTXMX",
+  "seo": {
+    "title": "",
+    "description": "",
+    "keywords": []
+  },
+  "reviews": {
+    "averageRating": 4.6,
+    "totalReviews": 138,
+    "breakdown": {
+      "1": 2,
+      "2": 3,
+      "3": 10,
+      "4": 25,
+      "5": 60
+    }
+  },
+  "publish": false,
+  "publishAt": "2025-12-24T12:10:57.000Z"
+}

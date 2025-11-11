@@ -295,6 +295,10 @@
     "imageAlt": {
       "category": "Catégorie drone",
       "guide": "Guide d'achat drone"
+    },
+    "hero": {
+      "title": "Avis, tests : les meilleurs {categoryName}",
+      "subtitle": "Comparatif expert, avis détaillés et meilleures offres vérifiées pour choisir le drone idéal."
     }
   },
   "metadata": {
@@ -312,6 +316,12 @@
     "introduction": "Nous sommes passionnés par les drones et la photographie aérienne. Depuis plus de huit ans, nous testons les meilleurs drones du marché afin de vous aider à trouver le modèle adapté à vos besoins : loisir, photographie, vidéo ou usage professionnel.\n\nNos comparatifs couvrent toutes les gammes : drones débutants pour apprendre, modèles avec caméras 4K pour la photographie, appareils professionnels pour inspections et cartographie, et options compactes pour voyager. Nous travaillons main dans la main avec Amazon pour garantir des prix à jour, des stocks fiables et une livraison rapide.",
     "mission": "Notre mission est de démocratiser l'accès aux drones, en vous guidant vers le modèle qui correspond à votre budget, votre niveau et vos objectifs. Nous plaçons la transparence, l'indépendance et le conseil personnalisé au cœur de chaque recommandation.",
     "missionTitle": "Notre Mission",
+    "contactInfo": {
+      "emailLabel": "E-mail",
+      "phoneLabel": "Téléphone",
+      "responseTimeLabel": "Temps de réponse",
+      "responseTimeValue": "Sous 24 heures"
+    },
     "whyChooseUs": {
       "quality": "Uniquement des drones testés, notés et approuvés par nos experts",
       "expertise": "Années d'expérience en tests comparatifs et en techniques de pilotage",

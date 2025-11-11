@@ -1,0 +1,46 @@
+{
+  "productId": "B0041G5YAA",
+  "name": "Parrot Carte de navigation pour AR.Drone",
+  "slug": "parrot-carte-de-navigation-pour-ardrone",
+  "description": "<b>Description du produit</b>: Parrot - PF070007AA | <b>Type de produit</b>: Carte de navigation | <b>Utilisation</b>: Carte de navigation pour AR.Drone | <b>Description du produit</b>: Parrot - PF070007AA | <b>Type de produit</b>: Carte de navigation",
+  "shortDescription": "Parrot Carte de navigation pour AR.Drone",
+  "price": "14,90",
+  "compareAtPrice": 17,
+  "images": [
+    "https://m.media-amazon.com/images/I/71jVmE9GUrL._AC_SL1145_.jpg",
+    "https://m.media-amazon.com/images/I/51SyL2Ru-qL._AC_.jpg",
+    "https://m.media-amazon.com/images/I/41Ddtx4SzRL._AC_.jpg"
+  ],
+  "videos": [],
+  "category": "Drones Parrot",
+  "tags": [
+    "marque : parrot",
+    "drones parrot"
+  ],
+  "amazonUrl": "https://amazon.fr/dp/B0041G5YAA/?tag=clickclickh01-21",
+  "amazonASIN": "B0041G5YAA",
+  "affiliateId": "clickclickh01-21",
+  "originalAmazonTitle": "Parrot Carte de navigation pour AR.Drone",
+  "amazonPrice": "14,90€",
+  "amazonRating": 4.5,
+  "amazonReviewCount": 11,
+  "brand": "Marque : Parrot",
+  "seo": {
+    "title": "",
+    "description": "",
+    "keywords": []
+  },
+  "reviews": {
+    "averageRating": 4.5,
+    "totalReviews": 11,
+    "breakdown": {
+      "1": 2,
+      "2": 3,
+      "3": 10,
+      "4": 25,
+      "5": 60
+    }
+  },
+  "publish": false,
+  "publishAt": "2025-11-30T12:10:57.000Z"
+}

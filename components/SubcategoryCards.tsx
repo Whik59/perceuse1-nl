@@ -1,10 +1,10 @@
 'use client';
 
-import React, { useState, useEffect, useMemo, useCallback } from 'react';
+import React, { useState, useEffect, useMemo } from 'react';
 import Image from 'next/image';
 import Link from 'next/link';
 import { Category } from '../lib/types';
-import { ChevronLeft, ChevronRight } from 'lucide-react';
+import { ChevronRight } from 'lucide-react';
 import { getString } from '../lib/utils';
 
 interface SubcategoryWithImage extends Category {
@@ -27,7 +27,6 @@ const SubcategoryCards: React.FC<SubcategoryCardsProps> = ({
 }) => {
   const [subcategoriesWithImages, setSubcategoriesWithImages] = useState<SubcategoryWithImage[]>([]);
   const [isLoading, setIsLoading] = useState(true);
-  const [currentSlide, setCurrentSlide] = useState(0);
 
   // Memoize filtered subcategories to prevent unnecessary re-filtering
   const subcategories = useMemo(() => 
@@ -111,134 +110,72 @@ const SubcategoryCards: React.FC<SubcategoryCardsProps> = ({
     return null;
   }
 
-  // Slider functions with useCallback to prevent unnecessary re-renders
-  const itemsPerSlide = 4;
-  const totalSlides = Math.ceil(subcategoriesWithImages.length / itemsPerSlide);
-
-  const nextSlide = useCallback(() => {
-    setCurrentSlide((prev) => (prev + 1) % totalSlides);
-  }, [totalSlides]);
-
-  const prevSlide = useCallback(() => {
-    setCurrentSlide((prev) => (prev - 1 + totalSlides) % totalSlides);
-  }, [totalSlides]);
-
   return (
     <section className="py-12 bg-gray-50">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-
-        {/* Slider Container */}
-        <div className="relative">
-          {/* Navigation Arrows */}
-          {totalSlides > 1 && (
-            <>
-              <button
-                onClick={prevSlide}
-                className="absolute left-0 top-1/2 -translate-y-1/2 z-10 w-10 h-10 bg-white hover:bg-gray-50 rounded-full shadow-lg flex items-center justify-center transition-all duration-300 hover:scale-110"
-                disabled={currentSlide === 0}
-              >
-                <ChevronLeft className="w-5 h-5 text-gray-600" />
-              </button>
-              <button
-                onClick={nextSlide}
-                className="absolute right-0 top-1/2 -translate-y-1/2 z-10 w-10 h-10 bg-white hover:bg-gray-50 rounded-full shadow-lg flex items-center justify-center transition-all duration-300 hover:scale-110"
-                disabled={currentSlide === totalSlides - 1}
-              >
-                <ChevronRight className="w-5 h-5 text-gray-600" />
-              </button>
-            </>
-          )}
-
-          {/* Subcategories Grid */}
-          <div className="overflow-hidden mx-12">
+        {/* Subcategories List - One per line */}
+        <div className="space-y-4">
             {isLoading ? (
-              <div className="text-center py-8">
-                <div className="animate-pulse">
-                  <div className="grid grid-cols-2 md:grid-cols-4 gap-6">
+            <div className="space-y-4">
                     {Array.from({ length: 4 }).map((_, index) => (
-                      <div key={index} className="bg-white rounded-xl shadow-sm p-6">
-                        <div className="w-16 h-16 bg-gray-200 rounded-full mx-auto mb-4"></div>
-                        <div className="h-4 bg-gray-200 rounded mb-2"></div>
-                        <div className="h-3 bg-gray-200 rounded w-3/4 mx-auto"></div>
+                <div key={index} className="bg-white rounded-xl shadow-sm p-6 animate-pulse">
+                  <div className="flex items-center gap-6">
+                    <div className="w-20 h-20 bg-gray-200 rounded-full flex-shrink-0"></div>
+                    <div className="flex-1 space-y-2">
+                      <div className="h-5 bg-gray-200 rounded w-1/3"></div>
+                      <div className="h-4 bg-gray-200 rounded w-2/3"></div>
                       </div>
-                    ))}
                   </div>
                 </div>
-                <p className="text-gray-500 mt-4">{getString('subcategoryCards.loading')}</p>
+              ))}
               </div>
             ) : subcategoriesWithImages.length > 0 ? (
-              <div 
-                className="flex transition-transform duration-500 ease-in-out"
-                style={{ transform: `translateX(-${currentSlide * 100}%)` }}
-              >
-                {Array.from({ length: totalSlides }).map((_, slideIndex) => (
-                  <div key={slideIndex} className="w-full flex-shrink-0">
-                    <div className="grid grid-cols-2 md:grid-cols-4 gap-6 px-2">
-                      {subcategoriesWithImages
-                        .slice(slideIndex * itemsPerSlide, (slideIndex + 1) * itemsPerSlide)
-                        .map((subcategory) => (
+            <div className="space-y-4">
+              {subcategoriesWithImages.map((subcategory) => (
                         <Link key={subcategory.slug} href={`/category/${subcategory.slug}`}>
-                          <div className="group bg-white rounded-xl shadow-sm hover:shadow-xl transition-all duration-300 p-6 text-center min-h-[200px] flex flex-col justify-center">
-                            <div className="space-y-4">
-                              {/* Round Image Frame */}
-                              <div className="relative mx-auto w-24 h-24">
-                                <div className="w-24 h-24 rounded-full overflow-hidden shadow-lg group-hover:shadow-2xl transition-all duration-500 ring-2 ring-gray-100 group-hover:ring-orange-200">
+                  <div className="group bg-white rounded-xl shadow-sm hover:shadow-xl transition-all duration-300 p-6 flex items-center gap-6 hover:bg-orange-50/30">
+                    {/* Round Image */}
+                    <div className="relative flex-shrink-0 w-20 h-20 md:w-24 md:h-24">
+                      <div className="w-20 h-20 md:w-24 md:h-24 rounded-full overflow-hidden shadow-md group-hover:shadow-lg transition-all duration-300">
                                   {subcategory.hasImage && subcategory.imageUrl ? (
                                     <Image
                                       src={subcategory.imageUrl}
                                       alt={subcategory.categoryNameCanonical || subcategory.name || 'Subcategory image'}
                                       width={96}
                                       height={96}
-                                      className="w-full h-full object-cover transition-all duration-700 group-hover:scale-110"
+                            className="w-full h-full object-cover transition-all duration-300 group-hover:scale-110"
                                     />
                                   ) : (
-                                    <div className="w-full h-full bg-gradient-to-br from-orange-50 to-orange-100 flex items-center justify-center transition-all duration-700 group-hover:scale-110">
-                                      <span className="text-orange-500 font-bold text-3xl">🔧</span>
+                          <div className="w-full h-full bg-gradient-to-br from-orange-50 to-orange-100 flex items-center justify-center">
+                            <span className="text-orange-500 font-bold text-2xl md:text-3xl">🔧</span>
                                     </div>
                                   )}
                                 </div>
-                                {/* Hover Overlay */}
-                                <div className="absolute inset-0 rounded-full bg-gradient-to-br from-orange-900/0 via-orange-900/0 to-orange-900/10 opacity-0 group-hover:opacity-100 transition-all duration-300"></div>
                               </div>
                               
                               {/* Category Info */}
-                              <div className="space-y-2">
-                                <h3 className="text-gray-900 font-semibold text-lg group-hover:text-orange-600 transition-colors duration-300 leading-tight">
-                                  {subcategory.categoryNameCanonical}
+                    <div className="flex-1 min-w-0">
+                      <h3 className="text-gray-900 font-semibold text-lg md:text-xl group-hover:text-orange-600 transition-colors duration-300 mb-2">
+                        {subcategory.categoryNameCanonical || subcategory.name}
                                 </h3>
-                                <p className="hidden md:block text-gray-600 text-sm line-clamp-2">
+                      {subcategory.description && (
+                        <p className="text-gray-600 text-sm md:text-base line-clamp-2">
                                   {subcategory.description}
                                 </p>
+                      )}
                               </div>
+
+                    {/* Arrow Icon */}
+                    <div className="flex-shrink-0 text-gray-400 group-hover:text-orange-500 transition-colors duration-300">
+                      <ChevronRight className="w-6 h-6 md:w-8 md:h-8" />
                             </div>
                           </div>
                         </Link>
-                      ))}
-                    </div>
-                  </div>
                 ))}
               </div>
             ) : (
               <div className="text-center py-8">
                 <p className="text-gray-500">{getString('subcategoryCards.noSubcategories')}</p>
-              </div>
-            )}
-          </div>
-
-          {/* Dots Indicator */}
-          {totalSlides > 1 && (
-            <div className="flex justify-center mt-8 space-x-2">
-              {Array.from({ length: totalSlides }).map((_, index) => (
-                <button
-                  key={index}
-                  onClick={() => setCurrentSlide(index)}
-                  className={`w-3 h-3 rounded-full transition-all duration-300 ${
-                    index === currentSlide
-                      ? 'bg-orange-600 scale-125'
-                      : 'bg-gray-300 hover:bg-gray-400'
-                  }`}
-                />
-              ))}
             </div>
           )}
         </div>

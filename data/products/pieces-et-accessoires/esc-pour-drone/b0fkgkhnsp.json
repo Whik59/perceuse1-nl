@@ -1,0 +1,48 @@
+{
+  "productId": "B0FKGKHNSP",
+  "name": "ESC Mini contrôleur de micrologiciel 4 en 1 45 A Régulateur de vitesse électronique avec double espacement des trous pour drone FPV RC",
+  "slug": "esc-mini-controleur-de-micrologiciel-4-en-1-45-a-r",
+  "description": "Puce de contrôle principale : puce de contrôle principale EMF8BB21F16G, fréquence de fonctionnement jusqu'à 48 MHz, pilote IC 3 en 1. 3 onces d'épaisseur de cuivre, plaque à six couches, réduit considérablement la chaleur et conduit à une plus grande efficacité | Design : mini contrôleur de micrologiciel ESC intégré avec 4 pièces ESC haute performance 45 A, design avec double espacement des trous. Grâce à ce haut degré d'intégration, l'appareil n'a que la taille habituelle d'un traversier, et l'installation et le câblage sont très faciles | Fonctions : pile ESC 45a avec firmware Blheli S, prise en charge d'une variété de possibilités de réglage des paramètres ESC ou de mise à jour du firmware ESC | Faible bruit : moteur d'entraînement matériel PWM, silencieux, réponse de l'accélérateur plus fluide. Technologie de continuation active pour récupérer l'énergie de la batterie et prolonger la durée de navigation | Réponse rapide : le drone ESC prend en charge non seulement le mode gaz PWM normal, ONESHOT125, ONESHOT42 et Multshot ultra-haute vitesse, mais aussi les derniers signaux de gaz numériques Dshot 150, 300 et 600 pour une réponse rapide et sans interférences",
+  "shortDescription": "ESC Mini contrôleur de micrologiciel 4 en 1 45 A Régulateur de vitesse électronique avec double espa",
+  "price": "42,99",
+  "compareAtPrice": 49,
+  "images": [
+    "https://m.media-amazon.com/images/I/71HrXhVkxIL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/71XamiNkWcL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/71OvektCU8L._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/71EIvAeoSvL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/61cvKJhA-sL._AC_SL1500_.jpg"
+  ],
+  "videos": [],
+  "category": "ESC (Contrôleurs de Vitesse) pour drone",
+  "tags": [
+    "marque : hominas",
+    "esc (contrôleurs de vitesse) pour drone"
+  ],
+  "amazonUrl": "https://amazon.fr/dp/B0FKGKHNSP/?tag=clickclickh01-21",
+  "amazonASIN": "B0FKGKHNSP",
+  "affiliateId": "clickclickh01-21",
+  "originalAmazonTitle": "ESC Mini contrôleur de micrologiciel 4 en 1 45 A Régulateur de vitesse électronique avec double espacement des trous pour drone FPV RC",
+  "amazonPrice": "42,99€",
+  "amazonRating": 0,
+  "amazonReviewCount": 50,
+  "brand": "Marque : Hominas",
+  "seo": {
+    "title": "",
+    "description": "",
+    "keywords": []
+  },
+  "reviews": {
+    "averageRating": 0,
+    "totalReviews": 50,
+    "breakdown": {
+      "1": 2,
+      "2": 3,
+      "3": 10,
+      "4": 25,
+      "5": 60
+    }
+  },
+  "publish": false,
+  "publishAt": "2025-12-22T12:10:57.000Z"
+}

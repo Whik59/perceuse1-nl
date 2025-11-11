@@ -1,0 +1,45 @@
+{
+  "productId": "B073DNQHLH",
+  "name": "Les drones de loisir (Serial makers)",
+  "slug": "les-drones-de-loisir-serial-makers",
+  "description": "",
+  "shortDescription": "Les drones de loisir (Serial makers)",
+  "price": "14,99",
+  "compareAtPrice": 17,
+  "images": [
+    "https://m.media-amazon.com/images/I/91+xgrUZHLL._SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/51MQTDTsTQL.jpg"
+  ],
+  "videos": [],
+  "category": "Drones de Loisir",
+  "tags": [
+    "les",
+    "drones de loisir"
+  ],
+  "amazonUrl": "https://amazon.fr/dp/B073DNQHLH/?tag=clickclickh01-21",
+  "amazonASIN": "B073DNQHLH",
+  "affiliateId": "clickclickh01-21",
+  "originalAmazonTitle": "Les drones de loisir (Serial makers)",
+  "amazonPrice": "14,99€",
+  "amazonRating": 4.3,
+  "amazonReviewCount": 51,
+  "brand": "Les",
+  "seo": {
+    "title": "",
+    "description": "",
+    "keywords": []
+  },
+  "reviews": {
+    "averageRating": 4.3,
+    "totalReviews": 51,
+    "breakdown": {
+      "1": 2,
+      "2": 3,
+      "3": 10,
+      "4": 25,
+      "5": 60
+    }
+  },
+  "publish": false,
+  "publishAt": "2025-12-16T12:10:57.000Z"
+}

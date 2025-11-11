@@ -23,6 +23,15 @@ export async function generateMetadata({ params }: ProductPageProps): Promise<Me
       description: 'Le produit demandé n\'a pas été trouvé.',
     };
   }
+  
+  // Filter: Only show products with more than 200 reviews AND reviewAnalysis
+  const reviewCount = product.amazonReviewCount || product.reviews?.totalReviews || 0;
+  if (reviewCount <= 200 || !product.reviewAnalysis) {
+    return {
+      title: 'Produit non trouvé',
+      description: 'Le produit demandé n\'a pas été trouvé.',
+    };
+  }
 
   const siteConfig = getLocalizedSiteConfig();
   const seoData = generateProductSEO(product, siteConfig);
@@ -80,6 +89,17 @@ const ProductPage = async ({ params }: ProductPageProps) => {
   // getProductBySlug now filters by publish status, but we double-check here
   if (!product || product.publish === false || (product.publishAt && new Date(product.publishAt) > new Date())) {
     notFound();
+  }
+  
+  // Filter: Only show products with more than 200 reviews AND reviewAnalysis (AI-generated reviews)
+  const reviewCount = product.amazonReviewCount || product.reviews?.totalReviews || 0;
+  if (reviewCount <= 200) {
+    notFound(); // Product has ≤ 200 reviews - don't show page
+  }
+  
+  // Also check if reviewAnalysis exists (product was enhanced by AI)
+  if (!product.reviewAnalysis) {
+    notFound(); // No AI-generated review analysis - don't show page
   }
 
   const categories = await getCategories(true);

@@ -1,0 +1,48 @@
+{
+  "productId": "B0DXTYJG6D",
+  "name": "BETAFPV Matrix 1S G4 3IN1 HD Brushless Flight Controller, Built-in Serial ELRS RX with 5V 3A BEC, 12A ESC, 16MB Blackbox, SH1.0-6Pin Connector for O4 Air Unit for DIY 1S HD Meteor65/75 Pro Whoop",
+  "slug": "betafpv-matrix-1s-g4-3in1-hd-brushless-flight-cont",
+  "description": "New BEC Stable HD Image Transmission: Digital image transmission requires higher current, and 1S whoops often fly at voltages as low as 3.3V, placing significant demands on the BEC. To meet these challenges, an advanced BEC has been developed, capable of delivering over 3A of current at ultra-low voltages down to 2.85V ensuring stable digital image transmission even in critical situations | Enhanced Continuous 12A ESC: HD image transmission adds weight to 1S whoops, demanding stronger power and higher ESC overcurrent capacity. Our engineers exceeded expectations, delivering a robust ESC with 12A continuous output and 18A peak capacity on the iconic \"cross\" flight controller. This ensures optimal thrust-to-weight ratio, reliable performance, and worry-free high-definition flights | Individual Power Supply for IMU: Unlike traditional shared power supply designs, the Matrix 1S 3IN1 HD FC features an independent 3.3V LDO power supply exclusively for the IMU. This innovation eliminates interference, creating a cleaner and more stable environment that enhances flight precision, improves sensitivity, and reduces the risk of performance issues—ensuring unmatched stability during every flight | Effortless Setup and Maintenance: The Matrix 1S 3IN1 HD FC is designed to maximize your flight time by minimizing setup hassle. Equipped with convenient motor plugs and a SH1.0-6Pin HD digital port, it allows for a completely solder-free installation and maintenance process. Pilots can focus more on enjoying high-definition flight experiences instead of dealing with complex tools | External Device: This Matirx 1S 3IN1 HD Flight Controller not only includes a SH1.0-6Pin connector for DJI O4 Air Unit which is easy to install without soldering, but also reserves 2 complete full-featured serial ports that can be used for external serial receivers, GPS, HD VTX or other serial devices",
+  "shortDescription": "BETAFPV Matrix 1S G4 3IN1 HD Brushless Flight Controller, Built-in Serial ELRS RX with 5V 3A BEC, 12",
+  "price": "49,99",
+  "compareAtPrice": 57,
+  "images": [
+    "https://m.media-amazon.com/images/I/61TGX859IML._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/71Ao4rKQnAL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/71LQOAMCKsL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/61AlGGLNBBL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/81X0p5zzfIL._AC_SL1500_.jpg"
+  ],
+  "videos": [],
+  "category": "Drones BetaFPV",
+  "tags": [
+    "visiter la boutique betafpv",
+    "drones betafpv"
+  ],
+  "amazonUrl": "https://amazon.fr/dp/B0DXTYJG6D/?tag=clickclickh01-21",
+  "amazonASIN": "B0DXTYJG6D",
+  "affiliateId": "clickclickh01-21",
+  "originalAmazonTitle": "BETAFPV Matrix 1S G4 3IN1 HD Brushless Flight Controller, Built-in Serial ELRS RX with 5V 3A BEC, 12A ESC, 16MB Blackbox, SH1.0-6Pin Connector for O4 Air Unit for DIY 1S HD Meteor65/75 Pro Whoop",
+  "amazonPrice": "49,99€",
+  "amazonRating": 3.7,
+  "amazonReviewCount": 4,
+  "brand": "Visiter la boutique BETAFPV",
+  "seo": {
+    "title": "",
+    "description": "",
+    "keywords": []
+  },
+  "reviews": {
+    "averageRating": 3.7,
+    "totalReviews": 4,
+    "breakdown": {
+      "1": 2,
+      "2": 3,
+      "3": 10,
+      "4": 25,
+      "5": 60
+    }
+  },
+  "publish": false,
+  "publishAt": "2025-11-29T12:10:57.000Z"
+}

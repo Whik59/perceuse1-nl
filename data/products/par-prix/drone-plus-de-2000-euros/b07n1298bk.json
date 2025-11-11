@@ -1,0 +1,48 @@
+{
+  "productId": "B07N1298BK",
+  "name": "DJI Mavic 2 Enterprise Thermal (Dual) - Édition Universelle",
+  "slug": "dji-mavic-2-enterprise-thermal-dual-edition-univer",
+  "description": "DJI Mavic 2 Enterprise Dual avec caméra thermique FLIR MSX | FLIR MSX - Les données des caméras visuelles et thermiques sont combinées en temps réel | Enregistrement vidéo 4K à 30 fps | Détection d'obstacle omnidirectionnel, vitesse maximale de 72 km/h. | Jusqu'à 31 minutes de temps de vol",
+  "shortDescription": "DJI Mavic 2 Enterprise Thermal (Dual) - Édition Universelle",
+  "price": "2799,00",
+  "compareAtPrice": 3218,
+  "images": [
+    "https://m.media-amazon.com/images/I/51wgFzd0qpL._AC_SL1000_.jpg",
+    "https://m.media-amazon.com/images/I/51X4rNQegcL._AC_SL1000_.jpg",
+    "https://m.media-amazon.com/images/I/411Wk4401TL._AC_SL1000_.jpg",
+    "https://m.media-amazon.com/images/I/61Ni8N7fWNL._AC_SL1000_.jpg",
+    "https://m.media-amazon.com/images/I/31luCjxNsOL._AC_.jpg"
+  ],
+  "videos": [],
+  "category": "Drone plus de 2000€",
+  "tags": [
+    "visiter la boutique dji",
+    "drone plus de 2000€"
+  ],
+  "amazonUrl": "https://amazon.fr/dp/B07N1298BK/?tag=clickclickh01-21",
+  "amazonASIN": "B07N1298BK",
+  "affiliateId": "clickclickh01-21",
+  "originalAmazonTitle": "DJI Mavic 2 Enterprise Thermal (Dual) - Édition Universelle",
+  "amazonPrice": "2799,00€",
+  "amazonRating": 0,
+  "amazonReviewCount": 45,
+  "brand": "Visiter la boutique DJI",
+  "seo": {
+    "title": "",
+    "description": "",
+    "keywords": []
+  },
+  "reviews": {
+    "averageRating": 0,
+    "totalReviews": 45,
+    "breakdown": {
+      "1": 2,
+      "2": 3,
+      "3": 10,
+      "4": 25,
+      "5": 60
+    }
+  },
+  "publish": false,
+  "publishAt": "2025-12-05T12:10:57.000Z"
+}

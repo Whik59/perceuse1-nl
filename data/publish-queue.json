@@ -1,0 +1,1949 @@
+{
+  "generatedAt": "2025-11-11T12:13:02.011Z",
+  "daily": {
+    "categories": 5,
+    "products": 50
+  },
+  "startDate": "2025-11-12T12:13:01.588Z",
+  "intervalMinutes": 0,
+  "items": [
+    {
+      "type": "category",
+      "slug": "par-type",
+      "filePath": "data\\categories.json",
+      "publishAt": "2025-11-12T12:13:01.588Z"
+    },
+    {
+      "type": "category",
+      "slug": "par-type/drone-quadricoptere",
+      "filePath": "data\\categories.json",
+      "publishAt": "2025-11-12T12:13:01.588Z"
+    },
+    {
+      "type": "category",
+      "slug": "par-type/drone-fpv",
+      "filePath": "data\\categories.json",
+      "publishAt": "2025-11-12T12:13:01.588Z"
+    },
+    {
+      "type": "category",
+      "slug": "par-type/drone-de-course",
+      "filePath": "data\\categories.json",
+      "publishAt": "2025-11-12T12:13:01.588Z"
+    },
+    {
+      "type": "category",
+      "slug": "par-type/drone-cinematique",
+      "filePath": "data\\categories.json",
+      "publishAt": "2025-11-12T12:13:01.588Z"
+    },
+    {
+      "type": "category",
+      "slug": "par-type/drone-pliable",
+      "filePath": "data\\categories.json",
+      "publishAt": "2025-11-13T12:13:01.000Z"
+    },
+    {
+      "type": "category",
+      "slug": "par-type/drone-jouet",
+      "filePath": "data\\categories.json",
+      "publishAt": "2025-11-13T12:13:01.000Z"
+    },
+    {
+      "type": "category",
+      "slug": "par-type/drone-acrobatique",
+      "filePath": "data\\categories.json",
+      "publishAt": "2025-11-13T12:13:01.000Z"
+    },
+    {
+      "type": "category",
+      "slug": "par-type/drone-etanche-amphibie",
+      "filePath": "data\\categories.json",
+      "publishAt": "2025-11-13T12:13:01.000Z"
+    },
+    {
+      "type": "category",
+      "slug": "par-type/drone-avion",
+      "filePath": "data\\categories.json",
+      "publishAt": "2025-11-13T12:13:01.000Z"
+    },
+    {
+      "type": "category",
+      "slug": "par-taille",
+      "filePath": "data\\categories.json",
+      "publishAt": "2025-11-14T12:13:01.000Z"
+    },
+    {
+      "type": "category",
+      "slug": "par-taille/drone-mini",
+      "filePath": "data\\categories.json",
+      "publishAt": "2025-11-14T12:13:01.000Z"
+    },
+    {
+      "type": "category",
+      "slug": "par-taille/drone-nano",
+      "filePath": "data\\categories.json",
+      "publishAt": "2025-11-14T12:13:01.000Z"
+    },
+    {
+      "type": "category",
+      "slug": "par-taille/drone-taille-moyenne",
+      "filePath": "data\\categories.json",
+      "publishAt": "2025-11-14T12:13:01.000Z"
+    },
+    {
+      "type": "category",
+      "slug": "par-taille/drone-grand",
+      "filePath": "data\\categories.json",
+      "publishAt": "2025-11-14T12:13:01.000Z"
+    },
+    {
+      "type": "category",
+      "slug": "par-prix",
+      "filePath": "data\\categories.json",
+      "publishAt": "2025-11-15T12:13:01.000Z"
+    },
+    {
+      "type": "category",
+      "slug": "par-prix/drone-moins-de-50-euros",
+      "filePath": "data\\categories.json",
+      "publishAt": "2025-11-15T12:13:01.000Z"
+    },
+    {
+      "type": "category",
+      "slug": "par-prix/drone-entre-50-et-100-euros",
+      "filePath": "data\\categories.json",
+      "publishAt": "2025-11-15T12:13:01.000Z"
+    },
+    {
+      "type": "category",
+      "slug": "par-prix/drone-entre-100-et-200-euros",
+      "filePath": "data\\categories.json",
+      "publishAt": "2025-11-15T12:13:01.000Z"
+    },
+    {
+      "type": "category",
+      "slug": "par-prix/drone-entre-200-et-500-euros",
+      "filePath": "data\\categories.json",
+      "publishAt": "2025-11-15T12:13:01.000Z"
+    },
+    {
+      "type": "category",
+      "slug": "par-prix/drone-entre-500-et-1000-euros",
+      "filePath": "data\\categories.json",
+      "publishAt": "2025-11-16T12:13:01.000Z"
+    },
+    {
+      "type": "category",
+      "slug": "par-prix/drone-entre-1000-et-2000-euros",
+      "filePath": "data\\categories.json",
+      "publishAt": "2025-11-16T12:13:01.000Z"
+    },
+    {
+      "type": "category",
+      "slug": "par-prix/drone-plus-de-2000-euros",
+      "filePath": "data\\categories.json",
+      "publishAt": "2025-11-16T12:13:01.000Z"
+    },
+    {
+      "type": "category",
+      "slug": "par-fonctionnalite",
+      "filePath": "data\\categories.json",
+      "publishAt": "2025-11-16T12:13:01.000Z"
+    },
+    {
+      "type": "category",
+      "slug": "par-fonctionnalite/drone-avec-camera-4k",
+      "filePath": "data\\categories.json",
+      "publishAt": "2025-11-16T12:13:01.000Z"
+    },
+    {
+      "type": "category",
+      "slug": "par-fonctionnalite/drone-avec-gps",
+      "filePath": "data\\categories.json",
+      "publishAt": "2025-11-17T12:13:01.000Z"
+    },
+    {
+      "type": "category",
+      "slug": "par-fonctionnalite/drone-avec-suivi-automatique",
+      "filePath": "data\\categories.json",
+      "publishAt": "2025-11-17T12:13:01.000Z"
+    },
+    {
+      "type": "category",
+      "slug": "par-fonctionnalite/drone-brushless",
+      "filePath": "data\\categories.json",
+      "publishAt": "2025-11-17T12:13:01.000Z"
+    },
+    {
+      "type": "category",
+      "slug": "par-fonctionnalite/drone-longue-portee",
+      "filePath": "data\\categories.json",
+      "publishAt": "2025-11-17T12:13:01.000Z"
+    },
+    {
+      "type": "category",
+      "slug": "par-fonctionnalite/drone-temps-de-vol-prolonge",
+      "filePath": "data\\categories.json",
+      "publishAt": "2025-11-17T12:13:01.000Z"
+    },
+    {
+      "type": "category",
+      "slug": "par-fonctionnalite/drone-evitement-obstacles",
+      "filePath": "data\\categories.json",
+      "publishAt": "2025-11-18T12:13:01.000Z"
+    },
+    {
+      "type": "category",
+      "slug": "par-fonctionnalite/drone-avec-ecran",
+      "filePath": "data\\categories.json",
+      "publishAt": "2025-11-18T12:13:01.000Z"
+    },
+    {
+      "type": "category",
+      "slug": "par-marque",
+      "filePath": "data\\categories.json",
+      "publishAt": "2025-11-18T12:13:01.000Z"
+    },
+    {
+      "type": "category",
+      "slug": "par-marque/drone-dji",
+      "filePath": "data\\categories.json",
+      "publishAt": "2025-11-18T12:13:01.000Z"
+    },
+    {
+      "type": "category",
+      "slug": "par-marque/drone-xiaomi",
+      "filePath": "data\\categories.json",
+      "publishAt": "2025-11-18T12:13:01.000Z"
+    },
+    {
+      "type": "category",
+      "slug": "par-marque/drone-hubsan",
+      "filePath": "data\\categories.json",
+      "publishAt": "2025-11-19T12:13:01.000Z"
+    },
+    {
+      "type": "category",
+      "slug": "par-marque/drone-snaptain",
+      "filePath": "data\\categories.json",
+      "publishAt": "2025-11-19T12:13:01.000Z"
+    },
+    {
+      "type": "category",
+      "slug": "par-marque/drone-parrot",
+      "filePath": "data\\categories.json",
+      "publishAt": "2025-11-19T12:13:01.000Z"
+    },
+    {
+      "type": "category",
+      "slug": "par-marque/drone-betafpv",
+      "filePath": "data\\categories.json",
+      "publishAt": "2025-11-19T12:13:01.000Z"
+    },
+    {
+      "type": "category",
+      "slug": "par-marque/drone-potensic",
+      "filePath": "data\\categories.json",
+      "publishAt": "2025-11-19T12:13:01.000Z"
+    },
+    {
+      "type": "category",
+      "slug": "par-usage",
+      "filePath": "data\\categories.json",
+      "publishAt": "2025-11-20T12:13:01.000Z"
+    },
+    {
+      "type": "category",
+      "slug": "par-usage/drone-pour-debutant",
+      "filePath": "data\\categories.json",
+      "publishAt": "2025-11-20T12:13:01.000Z"
+    },
+    {
+      "type": "category",
+      "slug": "par-usage/drone-pour-enfant",
+      "filePath": "data\\categories.json",
+      "publishAt": "2025-11-20T12:13:01.000Z"
+    },
+    {
+      "type": "category",
+      "slug": "par-usage/drone-pour-adolescent",
+      "filePath": "data\\categories.json",
+      "publishAt": "2025-11-20T12:13:01.000Z"
+    },
+    {
+      "type": "category",
+      "slug": "par-usage/drone-pour-adulte",
+      "filePath": "data\\categories.json",
+      "publishAt": "2025-11-20T12:13:01.000Z"
+    },
+    {
+      "type": "category",
+      "slug": "par-usage/drone-professionnel",
+      "filePath": "data\\categories.json",
+      "publishAt": "2025-11-21T12:13:01.000Z"
+    },
+    {
+      "type": "category",
+      "slug": "par-usage/drone-photographie-video",
+      "filePath": "data\\categories.json",
+      "publishAt": "2025-11-21T12:13:01.000Z"
+    },
+    {
+      "type": "category",
+      "slug": "par-usage/drone-agricole",
+      "filePath": "data\\categories.json",
+      "publishAt": "2025-11-21T12:13:01.000Z"
+    },
+    {
+      "type": "category",
+      "slug": "par-usage/drone-interieur",
+      "filePath": "data\\categories.json",
+      "publishAt": "2025-11-21T12:13:01.000Z"
+    },
+    {
+      "type": "category",
+      "slug": "par-usage/drone-de-loisir",
+      "filePath": "data\\categories.json",
+      "publishAt": "2025-11-21T12:13:01.000Z"
+    },
+    {
+      "type": "category",
+      "slug": "par-style",
+      "filePath": "data\\categories.json",
+      "publishAt": "2025-11-22T12:13:01.000Z"
+    },
+    {
+      "type": "category",
+      "slug": "par-style/drone-noir",
+      "filePath": "data\\categories.json",
+      "publishAt": "2025-11-22T12:13:01.000Z"
+    },
+    {
+      "type": "category",
+      "slug": "par-style/drone-blanc",
+      "filePath": "data\\categories.json",
+      "publishAt": "2025-11-22T12:13:01.000Z"
+    },
+    {
+      "type": "category",
+      "slug": "par-style/drone-bleu",
+      "filePath": "data\\categories.json",
+      "publishAt": "2025-11-22T12:13:01.000Z"
+    },
+    {
+      "type": "category",
+      "slug": "par-style/drone-or",
+      "filePath": "data\\categories.json",
+      "publishAt": "2025-11-22T12:13:01.000Z"
+    },
+    {
+      "type": "category",
+      "slug": "pieces-et-accessoires",
+      "filePath": "data\\categories.json",
+      "publishAt": "2025-11-23T12:13:01.000Z"
+    },
+    {
+      "type": "category",
+      "slug": "pieces-et-accessoires/batteries-pour-drone",
+      "filePath": "data\\categories.json",
+      "publishAt": "2025-11-23T12:13:01.000Z"
+    },
+    {
+      "type": "category",
+      "slug": "pieces-et-accessoires/helices-pour-drone",
+      "filePath": "data\\categories.json",
+      "publishAt": "2025-11-23T12:13:01.000Z"
+    },
+    {
+      "type": "category",
+      "slug": "pieces-et-accessoires/sacs-transport-pour-drone",
+      "filePath": "data\\categories.json",
+      "publishAt": "2025-11-23T12:13:01.000Z"
+    },
+    {
+      "type": "category",
+      "slug": "pieces-et-accessoires/radiocommandes-pour-drone",
+      "filePath": "data\\categories.json",
+      "publishAt": "2025-11-23T12:13:01.000Z"
+    },
+    {
+      "type": "category",
+      "slug": "pieces-et-accessoires/chargeurs-pour-drone",
+      "filePath": "data\\categories.json",
+      "publishAt": "2025-11-24T12:13:01.000Z"
+    },
+    {
+      "type": "category",
+      "slug": "pieces-et-accessoires/protections-helices-pour-drone",
+      "filePath": "data\\categories.json",
+      "publishAt": "2025-11-24T12:13:01.000Z"
+    },
+    {
+      "type": "category",
+      "slug": "pieces-et-accessoires/trains-atterrissage-pour-drone",
+      "filePath": "data\\categories.json",
+      "publishAt": "2025-11-24T12:13:01.000Z"
+    },
+    {
+      "type": "category",
+      "slug": "pieces-et-accessoires/cameras-nacelles-pour-drone",
+      "filePath": "data\\categories.json",
+      "publishAt": "2025-11-24T12:13:01.000Z"
+    },
+    {
+      "type": "category",
+      "slug": "pieces-et-accessoires/moteurs-pour-drone",
+      "filePath": "data\\categories.json",
+      "publishAt": "2025-11-24T12:13:01.000Z"
+    },
+    {
+      "type": "category",
+      "slug": "pieces-et-accessoires/esc-pour-drone",
+      "filePath": "data\\categories.json",
+      "publishAt": "2025-11-25T12:13:01.000Z"
+    },
+    {
+      "type": "category",
+      "slug": "pieces-et-accessoires/lunettes-fpv-pour-drone",
+      "filePath": "data\\categories.json",
+      "publishAt": "2025-11-25T12:13:01.000Z"
+    },
+    {
+      "type": "category",
+      "slug": "pieces-et-accessoires/chassis-cadres-pour-drone",
+      "filePath": "data\\categories.json",
+      "publishAt": "2025-11-25T12:13:01.000Z"
+    },
+    {
+      "type": "product",
+      "slug": "dji-mini-fly-more-combo-drone-test-avis",
+      "filePath": "data\\products\\par-fonctionnalite\\drone-avec-camera-4k\\b07fszqk27.json",
+      "publishAt": "2025-11-25T12:13:01.000Z"
+    },
+    {
+      "type": "product",
+      "slug": "dji-air-rc-n3-double-camera-cmos-test-avis",
+      "filePath": "data\\products\\par-fonctionnalite\\drone-avec-camera-4k\\b07fvzfx73.json",
+      "publishAt": "2025-11-25T12:13:01.000Z"
+    },
+    {
+      "type": "product",
+      "slug": "smart-dji-air-fly-more-combo-test-avis",
+      "filePath": "data\\products\\par-fonctionnalite\\drone-avec-camera-4k\\b097py59c6.json",
+      "publishAt": "2025-11-25T12:13:01.000Z"
+    },
+    {
+      "type": "product",
+      "slug": "drone-potensic-atom-gps-249g-shakevanish-test-avis",
+      "filePath": "data\\products\\par-fonctionnalite\\drone-avec-camera-4k\\b0c9q9s42s.json",
+      "publishAt": "2025-11-25T12:13:01.000Z"
+    },
+    {
+      "type": "product",
+      "slug": "potensic-atom-drone-gps-gimbal-axes-test-avis",
+      "filePath": "data\\products\\par-fonctionnalite\\drone-avec-camera-4k\\b0cdwq15xm.json",
+      "publishAt": "2025-11-25T12:13:01.000Z"
+    },
+    {
+      "type": "product",
+      "slug": "gigastone-microsdxc-256go-v30-usb-c-ans-test-avis",
+      "filePath": "data\\products\\par-fonctionnalite\\drone-avec-camera-4k\\b0cw9rnb4g.json",
+      "publishAt": "2025-11-25T12:13:01.000Z"
+    },
+    {
+      "type": "product",
+      "slug": "dji-flip-drone-camera-stabilisation-axes-test-avis",
+      "filePath": "data\\products\\par-fonctionnalite\\drone-avec-camera-4k\\b0dj1h6kcp.json",
+      "publishAt": "2025-11-25T12:13:01.000Z"
+    },
+    {
+      "type": "product",
+      "slug": "holy-stone-hs360s-drone-gps-fpv-test-avis",
+      "filePath": "data\\products\\par-fonctionnalite\\drone-avec-camera-4k\\b0fl1zm3cd.json",
+      "publishAt": "2025-11-25T12:13:01.000Z"
+    },
+    {
+      "type": "product",
+      "slug": "smart-dji-controller-ecran-fhd-test-avis",
+      "filePath": "data\\products\\par-fonctionnalite\\drone-avec-ecran\\b07frwqpgv.json",
+      "publishAt": "2025-11-25T12:13:01.000Z"
+    },
+    {
+      "type": "product",
+      "slug": "intelligent-dji-controleur-mavic-ocusync-2-0-test-avis",
+      "filePath": "data\\products\\par-fonctionnalite\\drone-avec-ecran\\b07mt83gxv.json",
+      "publishAt": "2025-11-25T12:13:01.000Z"
+    },
+    {
+      "type": "product",
+      "slug": "pro-certificat-competence-drone-a1-a3-code-test-avis",
+      "filePath": "data\\products\\par-fonctionnalite\\drone-avec-ecran\\b08v972phd.json",
+      "publishAt": "2025-11-25T12:13:01.000Z"
+    },
+    {
+      "type": "product",
+      "slug": "pro-lb-249-dji-mini-fly-more-test-avis",
+      "filePath": "data\\products\\par-fonctionnalite\\drone-avec-ecran\\b0dp2321g5.json",
+      "publishAt": "2025-11-25T12:13:01.000Z"
+    },
+    {
+      "type": "product",
+      "slug": "300mah-batterie-lipo-betafpv-bt2-0-whoop-test-avis",
+      "filePath": "data\\products\\par-fonctionnalite\\drone-brushless\\b081c8ljht.json",
+      "publishAt": "2025-11-25T12:13:01.000Z"
+    },
+    {
+      "type": "product",
+      "slug": "betafpv-literadio-frsky-telecommande-fpv-mode-test-avis",
+      "filePath": "data\\products\\par-marque\\drone-betafpv\\b08npc38wm.json",
+      "publishAt": "2025-11-25T12:13:01.000Z"
+    },
+    {
+      "type": "product",
+      "slug": "chargeur-lihv-lipo-ports-type-c-bt2-0-test-avis",
+      "filePath": "data\\products\\par-marque\\drone-betafpv\\b09br387vc.json",
+      "publishAt": "2025-11-25T12:13:01.000Z"
+    },
+    {
+      "type": "product",
+      "slug": "dji-phantom-advanced-drone-quadricoptere-camera-test-avis",
+      "filePath": "data\\products\\par-marque\\drone-dji\\b00wags478.json",
+      "publishAt": "2025-11-25T12:13:01.000Z"
+    },
+    {
+      "type": "product",
+      "slug": "dji-phantom-drone-capteurs-optiques-min-test-avis",
+      "filePath": "data\\products\\par-marque\\drone-dji\\b01cfxqzd0.json",
+      "publishAt": "2025-11-25T12:13:01.000Z"
+    },
+    {
+      "type": "product",
+      "slug": "drone-dji-spark-fly-more-combo-test-avis",
+      "filePath": "data\\products\\par-marque\\drone-dji\\b071pb1y59.json",
+      "publishAt": "2025-11-25T12:13:01.000Z"
+    },
+    {
+      "type": "product",
+      "slug": "pro-dji-mavic-combo-platinum-drone-test-avis",
+      "filePath": "data\\products\\par-marque\\drone-dji\\b075frz3rl.json",
+      "publishAt": "2025-11-25T12:13:01.000Z"
+    },
+    {
+      "type": "product",
+      "slug": "pro-dji-mini-fly-more-combo-test-avis",
+      "filePath": "data\\products\\par-marque\\drone-dji\\b07fs2pmw5.json",
+      "publishAt": "2025-11-25T12:13:01.000Z"
+    },
+    {
+      "type": "product",
+      "slug": "dji-mini-ultraleger-pliable-drone-camera-test-avis",
+      "filePath": "data\\products\\par-marque\\drone-dji\\b07fsq6bgv.json",
+      "publishAt": "2025-11-25T12:13:01.000Z"
+    },
+    {
+      "type": "product",
+      "slug": "pro-15km-dji-air-unit-fpv-test-avis",
+      "filePath": "data\\products\\par-marque\\drone-dji\\b07ftgvx27.json",
+      "publishAt": "2025-11-25T12:13:01.000Z"
+    },
+    {
+      "type": "product",
+      "slug": "pro-radiocommande-dji-rc-n3-drone-mini-test-avis",
+      "filePath": "data\\products\\par-marque\\drone-dji\\b07ftjm482.json",
+      "publishAt": "2025-11-25T12:13:01.000Z"
+    },
+    {
+      "type": "product",
+      "slug": "100m-ryze-tello-boost-edition-drone-test-avis",
+      "filePath": "data\\products\\par-marque\\drone-dji\\b07gndqys3.json",
+      "publishAt": "2025-11-25T12:13:01.000Z"
+    },
+    {
+      "type": "product",
+      "slug": "protection-dji-care-refresh-mavic-air-test-avis",
+      "filePath": "data\\products\\par-marque\\drone-dji\\b07r78l2n1.json",
+      "publishAt": "2025-11-25T12:13:01.000Z"
+    },
+    {
+      "type": "product",
+      "slug": "dji-air-fly-more-combo-drone-test-avis",
+      "filePath": "data\\products\\par-marque\\drone-dji\\b08yqwcb49.json",
+      "publishAt": "2025-11-25T12:13:01.000Z"
+    },
+    {
+      "type": "product",
+      "slug": "4k-mini-rallonge-train-atterrissage-heiyrc-dji-test-avis",
+      "filePath": "data\\products\\par-marque\\drone-dji\\b09h2ylx5v.json",
+      "publishAt": "2025-11-25T12:13:01.000Z"
+    },
+    {
+      "type": "product",
+      "slug": "pro-dji-radiocommande-haute-performance-o3-test-avis",
+      "filePath": "data\\products\\par-marque\\drone-dji\\b09j13zxgh.json",
+      "publishAt": "2025-11-25T12:13:01.000Z"
+    },
+    {
+      "type": "product",
+      "slug": "batterie-vol-intelligente-standard-dji-mini-test-avis",
+      "filePath": "data\\products\\par-marque\\drone-dji\\b09ww28ldc.json",
+      "publishAt": "2025-11-25T12:13:01.000Z"
+    },
+    {
+      "type": "product",
+      "slug": "dji-radiocommande-ecran-integre-technologie-o3-test-avis",
+      "filePath": "data\\products\\par-marque\\drone-dji\\b09zp3gzsn.json",
+      "publishAt": "2025-11-25T12:13:01.000Z"
+    },
+    {
+      "type": "product",
+      "slug": "dji-osmo-mobile-stabilisateur-axes-pliable-test-avis",
+      "filePath": "data\\products\\par-marque\\drone-dji\\b0b7xcg225.json",
+      "publishAt": "2025-11-25T12:13:01.000Z"
+    },
+    {
+      "type": "product",
+      "slug": "dji-mini-fly-more-dji-drone-test-avis",
+      "filePath": "data\\products\\par-marque\\drone-dji\\b0bl3r3l45.json",
+      "publishAt": "2025-11-25T12:13:01.000Z"
+    },
+    {
+      "type": "product",
+      "slug": "38m-dji-mini-drone-camera-leger-test-avis",
+      "filePath": "data\\products\\par-marque\\drone-dji\\b0bl3t49jf.json",
+      "publishAt": "2025-11-25T12:13:01.000Z"
+    },
+    {
+      "type": "product",
+      "slug": "dji-mini-drone-pliable-camera-video-test-avis",
+      "filePath": "data\\products\\par-marque\\drone-dji\\b0bq2t2th9.json",
+      "publishAt": "2025-11-25T12:13:01.000Z"
+    },
+    {
+      "type": "product",
+      "slug": "radiocommande-dji-fpv-avata-neo-test-avis",
+      "filePath": "data\\products\\par-marque\\drone-dji\\b0cs6jcx2w.json",
+      "publishAt": "2025-11-25T12:13:01.000Z"
+    },
+    {
+      "type": "product",
+      "slug": "dji-motion-controleur-fpv-controle-mouvement-test-avis",
+      "filePath": "data\\products\\par-marque\\drone-dji\\b0cs6ldckc.json",
+      "publishAt": "2025-11-25T12:13:01.000Z"
+    },
+    {
+      "type": "product",
+      "slug": "dji-goggles-fpv-casque-drone-1080p-test-avis",
+      "filePath": "data\\products\\par-marque\\drone-dji\\b0dhlj3576.json",
+      "publishAt": "2025-11-25T12:13:01.000Z"
+    },
+    {
+      "type": "product",
+      "slug": "afunta-helices-garde-hubsan-h107-kit-test-avis",
+      "filePath": "data\\products\\par-marque\\drone-hubsan\\b00r0y30xs.json",
+      "publishAt": "2025-11-25T12:13:01.000Z"
+    },
+    {
+      "type": "product",
+      "slug": "parrot-drone-bebop-rouge-fpv-stabilisation-test-avis",
+      "filePath": "data\\products\\par-marque\\drone-parrot\\b00oor9060.json",
+      "publishAt": "2025-11-25T12:13:01.000Z"
+    },
+    {
+      "type": "product",
+      "slug": "parrot-minidrone-airborne-night-blaze-rouge-test-avis",
+      "filePath": "data\\products\\par-marque\\drone-parrot\\b0111o8f9g.json",
+      "publishAt": "2025-11-25T12:13:01.000Z"
+    },
+    {
+      "type": "product",
+      "slug": "21mp-drone-parrot-anafi-skycontroller-180-test-avis",
+      "filePath": "data\\products\\par-marque\\drone-parrot\\b07d5r2jkl.json",
+      "publishAt": "2025-11-25T12:13:01.000Z"
+    },
+    {
+      "type": "product",
+      "slug": "helices-optimisees-parrot-anafi-gris-test-avis",
+      "filePath": "data\\products\\par-marque\\drone-parrot\\b07dcs5vcx.json",
+      "publishAt": "2025-11-25T12:13:01.000Z"
+    },
+    {
+      "type": "product",
+      "slug": "hoverair-drone-camera-suivi-mains-libres-test-avis",
+      "filePath": "data\\products\\par-marque\\drone-parrot\\b0cdp59qnh.json",
+      "publishAt": "2025-11-25T12:13:01.000Z"
+    },
+    {
+      "type": "product",
+      "slug": "simrex-x300c-drone-pliable-camera-720p-test-avis",
+      "filePath": "data\\products\\par-marque\\drone-parrot\\b0cjxy5qw1.json",
+      "publishAt": "2025-11-25T12:13:01.000Z"
+    },
+    {
+      "type": "product",
+      "slug": "lekufee-etui-rigide-etanche-portable-drone-test-avis",
+      "filePath": "data\\products\\par-marque\\drone-parrot\\b0dh2fnh5c.json",
+      "publishAt": "2025-11-25T12:13:01.000Z"
+    },
+    {
+      "type": "product",
+      "slug": "pro-k-f-concept-kit-filtres-nd8-64-test-avis",
+      "filePath": "data\\products\\par-marque\\drone-parrot\\b0dh4lbkc2.json",
+      "publishAt": "2025-11-25T12:13:01.000Z"
+    },
+    {
+      "type": "product",
+      "slug": "potensic-kit-helice-pales-drone-atom-test-avis",
+      "filePath": "data\\products\\par-marque\\drone-potensic\\b0blz7f8n3.json",
+      "publishAt": "2025-11-25T12:13:01.000Z"
+    },
+    {
+      "type": "product",
+      "slug": "2-0mm-cables-spade-connecteurs-prise-lipo-test-avis",
+      "filePath": "data\\products\\par-marque\\drone-snaptain\\b07yqy9v6f.json",
+      "publishAt": "2025-11-25T12:13:01.000Z"
+    },
+    {
+      "type": "product",
+      "slug": "55cm-piste-atterrissage-drone-cyh-pliable-test-avis",
+      "filePath": "data\\products\\par-marque\\drone-xiaomi\\b08hxv4x77.json",
+      "publishAt": "2025-11-25T12:13:01.000Z"
+    },
+    {
+      "type": "product",
+      "slug": "lp570-symik-tapis-atterrissage-drone-57cm-test-avis",
+      "filePath": "data\\products\\par-marque\\drone-xiaomi\\b08r65vqyr.json",
+      "publishAt": "2025-11-25T12:13:01.000Z"
+    },
+    {
+      "type": "product",
+      "slug": "pro-50cm-kenobee-tapis-atterrissage-drone-test-avis",
+      "filePath": "data\\products\\par-marque\\drone-xiaomi\\b0967wbjh4.json",
+      "publishAt": "2025-11-26T12:13:01.000Z"
+    },
+    {
+      "type": "product",
+      "slug": "50cm-tapis-atterrissage-drone-cynova-pliable-test-avis",
+      "filePath": "data\\products\\par-marque\\drone-xiaomi\\b098dzhbvn.json",
+      "publishAt": "2025-11-26T12:13:01.000Z"
+    },
+    {
+      "type": "product",
+      "slug": "hub-usb-c-multifonction-6-en-1-ultra-rapide-test-avis",
+      "filePath": "data\\products\\par-marque\\drone-xiaomi\\b09bqshcp4.json",
+      "publishAt": "2025-11-26T12:13:01.000Z"
+    },
+    {
+      "type": "product",
+      "slug": "75cm-piste-atterrissage-drone-pliable-etanche-test-avis",
+      "filePath": "data\\products\\par-marque\\drone-xiaomi\\b09pfyrhyb.json",
+      "publishAt": "2025-11-26T12:13:01.000Z"
+    },
+    {
+      "type": "product",
+      "slug": "64cm-helipad-drone-reflechissant-nuit-fpvtosky-test-avis",
+      "filePath": "data\\products\\par-marque\\drone-xiaomi\\b0bkqb2zjq.json",
+      "publishAt": "2025-11-26T12:13:01.000Z"
+    },
+    {
+      "type": "product",
+      "slug": "40min-potensic-atom-drone-gps-2-5k-test-avis",
+      "filePath": "data\\products\\par-prix\\drone-entre-100-et-200-euros\\b0d8szc9mk.json",
+      "publishAt": "2025-11-26T12:13:01.000Z"
+    },
+    {
+      "type": "product",
+      "slug": "pro-drone-gps-adulte-debutant-follow-test-avis",
+      "filePath": "data\\products\\par-prix\\drone-entre-100-et-200-euros\\b0f5mkvc7t.json",
+      "publishAt": "2025-11-26T12:13:01.000Z"
+    },
+    {
+      "type": "product",
+      "slug": "professionnel-drone-gps-pliable-fpv-longue-test-avis",
+      "filePath": "data\\products\\par-prix\\drone-entre-100-et-200-euros\\b0f5mlcmxh.json",
+      "publishAt": "2025-11-26T12:13:01.000Z"
+    },
+    {
+      "type": "product",
+      "slug": "pro-dji-mavic-combo-fly-more-test-avis",
+      "filePath": "data\\products\\par-prix\\drone-entre-1000-et-2000-euros\\b01m1080nt.json",
+      "publishAt": "2025-11-26T12:13:01.000Z"
+    },
+    {
+      "type": "product",
+      "slug": "smart-dji-mavic-air-fly-more-test-avis",
+      "filePath": "data\\products\\par-prix\\drone-entre-1000-et-2000-euros\\b08n4w357f.json",
+      "publishAt": "2025-11-26T12:13:01.000Z"
+    },
+    {
+      "type": "product",
+      "slug": "smart-dji-avata-fly-bundle-fpv-test-avis",
+      "filePath": "data\\products\\par-prix\\drone-entre-1000-et-2000-euros\\b0b21fgvwq.json",
+      "publishAt": "2025-11-26T12:13:01.000Z"
+    },
+    {
+      "type": "product",
+      "slug": "holy-stone-hs160-fpv-mini-drone-test-avis",
+      "filePath": "data\\products\\par-prix\\drone-entre-200-et-500-euros\\b074k4dpqv.json",
+      "publishAt": "2025-11-26T12:13:01.000Z"
+    },
+    {
+      "type": "product",
+      "slug": "pro-contixo-drone-f24-gps-uhd-test-avis",
+      "filePath": "data\\products\\par-prix\\drone-entre-200-et-500-euros\\b07mppz57m.json",
+      "publishAt": "2025-11-26T12:13:01.000Z"
+    },
+    {
+      "type": "product",
+      "slug": "pro-drone-fpv-rtf-betafpv-cetus-test-avis",
+      "filePath": "data\\products\\par-prix\\drone-entre-200-et-500-euros\\b09bjpnbwj.json",
+      "publishAt": "2025-11-26T12:13:01.000Z"
+    },
+    {
+      "type": "product",
+      "slug": "drone-loolinn-debutant-gps-moins-250g-test-avis",
+      "filePath": "data\\products\\par-prix\\drone-entre-200-et-500-euros\\b09ncc2xkv.json",
+      "publishAt": "2025-11-26T12:13:01.000Z"
+    },
+    {
+      "type": "product",
+      "slug": "quadricoptere-fpv-pliable-flux-optique-min-test-avis",
+      "filePath": "data\\products\\par-prix\\drone-entre-50-et-100-euros\\b0957khh4n.json",
+      "publishAt": "2025-11-26T12:13:01.000Z"
+    },
+    {
+      "type": "product",
+      "slug": "tableau-alu-dibond-100x50-vue-drone-test-avis",
+      "filePath": "data\\products\\par-prix\\drone-entre-50-et-100-euros\\b0cwbw8vm6.json",
+      "publishAt": "2025-11-26T12:13:01.000Z"
+    },
+    {
+      "type": "product",
+      "slug": "toile-100x50-vue-drone-automne-lac-test-avis",
+      "filePath": "data\\products\\par-prix\\drone-entre-50-et-100-euros\\b0cwby4zsc.json",
+      "publishAt": "2025-11-26T12:13:01.000Z"
+    },
+    {
+      "type": "product",
+      "slug": "tableau-bois-panoramique-drone-automne-lac-test-avis",
+      "filePath": "data\\products\\par-prix\\drone-entre-50-et-100-euros\\b0cwc3l92t.json",
+      "publishAt": "2025-11-26T12:13:01.000Z"
+    },
+    {
+      "type": "product",
+      "slug": "drone-moteur-sans-balais-camera-1080p-test-avis",
+      "filePath": "data\\products\\par-prix\\drone-entre-50-et-100-euros\\b0d7zsn3nl.json",
+      "publishAt": "2025-11-26T12:13:01.000Z"
+    },
+    {
+      "type": "product",
+      "slug": "smart-dji-mavic-zoom-controller-drone-test-avis",
+      "filePath": "data\\products\\par-prix\\drone-entre-500-et-1000-euros\\b07m7dfq8z.json",
+      "publishAt": "2025-11-26T12:13:01.000Z"
+    },
+    {
+      "type": "product",
+      "slug": "48mp-dji-mavic-air-drone-quadricoptere-test-avis",
+      "filePath": "data\\products\\par-prix\\drone-entre-500-et-1000-euros\\b087g8nm3s.json",
+      "publishAt": "2025-11-26T12:13:01.000Z"
+    },
+    {
+      "type": "product",
+      "slug": "pro-48mp-dji-mini-smart-control-test-avis",
+      "filePath": "data\\products\\par-prix\\drone-entre-500-et-1000-euros\\b09wdbdgbz.json",
+      "publishAt": "2025-11-26T12:13:01.000Z"
+    },
+    {
+      "type": "product",
+      "slug": "dji-mini-dji-mini-drone-camera-test-avis",
+      "filePath": "data\\products\\par-prix\\drone-entre-500-et-1000-euros\\b0bl3nzt5d.json",
+      "publishAt": "2025-11-26T12:13:01.000Z"
+    },
+    {
+      "type": "product",
+      "slug": "dji-avata-explorer-drone-fpv-motion-test-avis",
+      "filePath": "data\\products\\par-prix\\drone-entre-500-et-1000-euros\\b0bqysbgs4.json",
+      "publishAt": "2025-11-26T12:13:01.000Z"
+    },
+    {
+      "type": "product",
+      "slug": "660mah-kit-batteries-lipo-3-7v-chargeur-test-avis",
+      "filePath": "data\\products\\par-prix\\drone-moins-de-50-euros\\b07282gtsg.json",
+      "publishAt": "2025-11-26T12:13:01.000Z"
+    },
+    {
+      "type": "product",
+      "slug": "h107l-cable-usb-charge-drone-vhbw-test-avis",
+      "filePath": "data\\products\\par-prix\\drone-moins-de-50-euros\\b075jccfrc.json",
+      "publishAt": "2025-11-26T12:13:01.000Z"
+    },
+    {
+      "type": "product",
+      "slug": "pro-lp500-symik-tapis-atterrissage-drone-test-avis",
+      "filePath": "data\\products\\par-prix\\drone-moins-de-50-euros\\b087854r92.json",
+      "publishAt": "2025-11-26T12:13:01.000Z"
+    },
+    {
+      "type": "product",
+      "slug": "nd8-pl-freewell-filtre-hybride-mavic-air-test-avis",
+      "filePath": "data\\products\\par-prix\\drone-moins-de-50-euros\\b087t9kt1k.json",
+      "publishAt": "2025-11-26T12:13:01.000Z"
+    },
+    {
+      "type": "product",
+      "slug": "jsver-etui-voyage-eva-dji-mini-test-avis",
+      "filePath": "data\\products\\par-prix\\drone-moins-de-50-euros\\b08slrx5y7.json",
+      "publishAt": "2025-11-26T12:13:01.000Z"
+    },
+    {
+      "type": "product",
+      "slug": "pro-pgytech-tapis-atterrissage-drone-dji-test-avis",
+      "filePath": "data\\products\\par-prix\\drone-moins-de-50-euros\\b09n6qrnts.json",
+      "publishAt": "2025-11-26T12:13:01.000Z"
+    },
+    {
+      "type": "product",
+      "slug": "funmo-stroboscopes-drone-anti-collision-couleurs-pcs-test-av",
+      "filePath": "data\\products\\par-prix\\drone-moins-de-50-euros\\b0c1smh9g9.json",
+      "publishAt": "2025-11-26T12:13:01.000Z"
+    },
+    {
+      "type": "product",
+      "slug": "drone-quadricoptere-debutant-mode-sans-tete-test-avis",
+      "filePath": "data\\products\\par-prix\\drone-moins-de-50-euros\\b0cbjddlwp.json",
+      "publishAt": "2025-11-26T12:13:01.000Z"
+    },
+    {
+      "type": "product",
+      "slug": "tapis-atterrissage-drone-universel-pliable-etanche-test-avis",
+      "filePath": "data\\products\\par-prix\\drone-moins-de-50-euros\\b0cznxw62b.json",
+      "publishAt": "2025-11-26T12:13:01.000Z"
+    },
+    {
+      "type": "product",
+      "slug": "pro-dji-mavic-fly-more-drone-test-avis",
+      "filePath": "data\\products\\par-prix\\drone-plus-de-2000-euros\\b0bv21wgh6.json",
+      "publishAt": "2025-11-26T12:13:01.000Z"
+    },
+    {
+      "type": "product",
+      "slug": "pro-drone-dji-mavic-ecran-hasselblad-test-avis",
+      "filePath": "data\\products\\par-prix\\drone-plus-de-2000-euros\\b0bzshhfvs.json",
+      "publishAt": "2025-11-26T12:13:01.000Z"
+    },
+    {
+      "type": "product",
+      "slug": "professionnel-chassis-drone-agricole-axes-4030-test-avis",
+      "filePath": "data\\products\\par-prix\\drone-plus-de-2000-euros\\b0fqwlmr3s.json",
+      "publishAt": "2025-11-26T12:13:01.000Z"
+    },
+    {
+      "type": "product",
+      "slug": "dji-phantom-professional-drone-uav-camera-test-avis",
+      "filePath": "data\\products\\par-style\\drone-blanc\\b00x9oydd4.json",
+      "publishAt": "2025-11-26T12:13:01.000Z"
+    },
+    {
+      "type": "product",
+      "slug": "pro-helices-stealth-master-airscrew-dji-test-avis",
+      "filePath": "data\\products\\par-style\\drone-bleu\\b0bsh7v5md.json",
+      "publishAt": "2025-11-26T12:13:01.000Z"
+    },
+    {
+      "type": "product",
+      "slug": "amazon-basics-etui-rigide-etanche-camera-test-avis",
+      "filePath": "data\\products\\par-style\\drone-noir\\b01l0lvdjo.json",
+      "publishAt": "2025-11-26T12:13:01.000Z"
+    },
+    {
+      "type": "product",
+      "slug": "amazon-basics-boitier-rigide-protection-drone-test-avis",
+      "filePath": "data\\products\\par-style\\drone-noir\\b01l0lvlly.json",
+      "publishAt": "2025-11-26T12:13:01.000Z"
+    },
+    {
+      "type": "product",
+      "slug": "sac-lowepro-nova-160-reflex-objectifs-test-avis",
+      "filePath": "data\\products\\par-style\\drone-noir\\b073c7vkh3.json",
+      "publishAt": "2025-11-26T12:13:01.000Z"
+    },
+    {
+      "type": "product",
+      "slug": "pro-camkix-helices-pliables-liberation-rapide-test-avis",
+      "filePath": "data\\products\\par-style\\drone-noir\\b0753d4zyd.json",
+      "publishAt": "2025-11-26T12:13:01.000Z"
+    },
+    {
+      "type": "product",
+      "slug": "revell-control-magic-mover-drone-induction-test-avis",
+      "filePath": "data\\products\\par-style\\drone-noir\\b07jrg9bq8.json",
+      "publishAt": "2025-11-26T12:13:01.000Z"
+    },
+    {
+      "type": "product",
+      "slug": "etui-rigide-eva-mousse-protection-drones-test-avis",
+      "filePath": "data\\products\\par-style\\drone-noir\\b094y4wdl1.json",
+      "publishAt": "2025-11-26T12:13:01.000Z"
+    },
+    {
+      "type": "product",
+      "slug": "pro-startrc-pieds-atterrissage-etendu-dji-test-avis",
+      "filePath": "data\\products\\par-style\\drone-noir\\b0b291vddk.json",
+      "publishAt": "2025-11-26T12:13:01.000Z"
+    },
+    {
+      "type": "product",
+      "slug": "simrex-x800-drone-fpv-noir-pliable-test-avis",
+      "filePath": "data\\products\\par-style\\drone-noir\\b0dfcj9bqr.json",
+      "publishAt": "2025-11-26T12:13:01.000Z"
+    },
+    {
+      "type": "product",
+      "slug": "cable-cuivre-etame-awg-mmobiel-drones-test-avis",
+      "filePath": "data\\products\\par-style\\drone-noir\\b0dgtqq4xh.json",
+      "publishAt": "2025-11-26T12:13:01.000Z"
+    },
+    {
+      "type": "product",
+      "slug": "intelligent-hoverair-drone-camera-suivi-main-test-avis",
+      "filePath": "data\\products\\par-style\\drone-noir\\b0dwx2t856.json",
+      "publishAt": "2025-11-26T12:13:01.000Z"
+    },
+    {
+      "type": "product",
+      "slug": "pro-pare-soleil-controleur-dji-mavic-anti-reflet-test-avis",
+      "filePath": "data\\products\\par-style\\drone-or\\b0719j3ywr.json",
+      "publishAt": "2025-11-26T12:13:01.000Z"
+    },
+    {
+      "type": "product",
+      "slug": "helices-pliables-lancement-rapide-dji-spark-test-avis",
+      "filePath": "data\\products\\par-style\\drone-or\\b07412hbjf.json",
+      "publishAt": "2025-11-27T12:13:01.000Z"
+    },
+    {
+      "type": "product",
+      "slug": "camkix-helices-dji-mavic-air-pliables-test-avis",
+      "filePath": "data\\products\\par-style\\drone-or\\b07b675d64.json",
+      "publishAt": "2025-11-27T12:13:01.000Z"
+    },
+    {
+      "type": "product",
+      "slug": "helices-pales-faible-bruit-dji-mini-test-avis",
+      "filePath": "data\\products\\par-style\\drone-or\\b0b9g3hkqk.json",
+      "publishAt": "2025-11-27T12:13:01.000Z"
+    },
+    {
+      "type": "product",
+      "slug": "helice-air-remplacement-faible-bruit-degagement-test-avis",
+      "filePath": "data\\products\\par-style\\drone-or\\b0d5y8kk4k.json",
+      "publishAt": "2025-11-27T12:13:01.000Z"
+    },
+    {
+      "type": "product",
+      "slug": "pro-helices-mavic-degagement-rapide-faible-test-avis",
+      "filePath": "data\\products\\par-style\\drone-or\\b0dgl8q851.json",
+      "publishAt": "2025-11-27T12:13:01.000Z"
+    },
+    {
+      "type": "product",
+      "slug": "pro-hengrongshen-helices-9453f-mavic-degagement-test-avis",
+      "filePath": "data\\products\\par-style\\drone-or\\b0dgl8rnsh.json",
+      "publishAt": "2025-11-27T12:13:01.000Z"
+    },
+    {
+      "type": "product",
+      "slug": "pro-lowepro-droneguard-leger-sac-drone-test-avis",
+      "filePath": "data\\products\\par-taille\\drone-grand\\b06xgmzl8w.json",
+      "publishAt": "2025-11-27T12:13:01.000Z"
+    },
+    {
+      "type": "product",
+      "slug": "pro-tarion-pb-01-sac-photo-dslr-test-avis",
+      "filePath": "data\\products\\par-taille\\drone-grand\\b079k8l72h.json",
+      "publishAt": "2025-11-27T12:13:01.000Z"
+    },
+    {
+      "type": "product",
+      "slug": "dji-air-fly-more-ecran-camera-test-avis",
+      "filePath": "data\\products\\par-taille\\drone-grand\\b07fvzffxd.json",
+      "publishAt": "2025-11-27T12:13:01.000Z"
+    },
+    {
+      "type": "product",
+      "slug": "dji-mavic-mini-combo-care-refresh-test-avis",
+      "filePath": "data\\products\\par-taille\\drone-grand\\b07rjmj77b.json",
+      "publishAt": "2025-11-27T12:13:01.000Z"
+    },
+    {
+      "type": "product",
+      "slug": "k-f-concept-sac-dos-photo-dslr-test-avis",
+      "filePath": "data\\products\\par-taille\\drone-grand\\b09yrttpbj.json",
+      "publishAt": "2025-11-27T12:13:01.000Z"
+    },
+    {
+      "type": "product",
+      "slug": "51cm-fpvtosky-tapis-atterrissage-drone-universel-test-avis",
+      "filePath": "data\\products\\par-taille\\drone-grand\\b0bz6zqwkr.json",
+      "publishAt": "2025-11-27T12:13:01.000Z"
+    },
+    {
+      "type": "product",
+      "slug": "dji-air-drone-double-camera-rc-n2-test-avis",
+      "filePath": "data\\products\\par-taille\\drone-grand\\b0c7gt17l3.json",
+      "publishAt": "2025-11-27T12:13:01.000Z"
+    },
+    {
+      "type": "product",
+      "slug": "pro-freewell-kit-objectifs-grand-angle-test-avis",
+      "filePath": "data\\products\\par-taille\\drone-grand\\b0cp5yhhlt.json",
+      "publishAt": "2025-11-27T12:13:01.000Z"
+    },
+    {
+      "type": "product",
+      "slug": "insta360-camera-action-360-etancheite-test-avis",
+      "filePath": "data\\products\\par-taille\\drone-grand\\b0d1nw3lrh.json",
+      "publishAt": "2025-11-27T12:13:01.000Z"
+    },
+    {
+      "type": "product",
+      "slug": "25l-k-f-alpha-sac-dos-photo-test-avis",
+      "filePath": "data\\products\\par-taille\\drone-grand\\b0dgg6tgty.json",
+      "publishAt": "2025-11-27T12:13:01.000Z"
+    },
+    {
+      "type": "product",
+      "slug": "pro-k-f-concept-sac-photo-dslr-test-avis",
+      "filePath": "data\\products\\par-taille\\drone-grand\\b0dt6f5ld2.json",
+      "publishAt": "2025-11-27T12:13:01.000Z"
+    },
+    {
+      "type": "product",
+      "slug": "quadrirotor-drone-double-camera-altitude-geste-test-avis",
+      "filePath": "data\\products\\par-taille\\drone-mini\\b08jcn4sv7.json",
+      "publishAt": "2025-11-27T12:13:01.000Z"
+    },
+    {
+      "type": "product",
+      "slug": "train-atterrissage-pliable-elevateurs-mavic-mini-test-avis",
+      "filePath": "data\\products\\par-taille\\drone-mini\\b09stnvsck.json",
+      "publishAt": "2025-11-27T12:13:01.000Z"
+    },
+    {
+      "type": "product",
+      "slug": "pro-48mp-dji-mini-drone-camera-test-avis",
+      "filePath": "data\\products\\par-taille\\drone-mini\\b09wdcd4ft.json",
+      "publishAt": "2025-11-27T12:13:01.000Z"
+    },
+    {
+      "type": "product",
+      "slug": "pro-jsver-etui-transport-eva-dure-test-avis",
+      "filePath": "data\\products\\par-taille\\drone-mini\\b0b6v13f24.json",
+      "publishAt": "2025-11-27T12:13:01.000Z"
+    },
+    {
+      "type": "product",
+      "slug": "pro-dji-mini-fly-more-drone-test-avis",
+      "filePath": "data\\products\\par-taille\\drone-mini\\b0cff4rydm.json",
+      "publishAt": "2025-11-27T12:13:01.000Z"
+    },
+    {
+      "type": "product",
+      "slug": "fpvtosky-protection-3-en-1-pare-soleil-joysticks-test-avis",
+      "filePath": "data\\products\\par-taille\\drone-mini\\b0chwmzs4b.json",
+      "publishAt": "2025-11-27T12:13:01.000Z"
+    },
+    {
+      "type": "product",
+      "slug": "pro-startrc-train-atterrissage-pliable-dji-test-avis",
+      "filePath": "data\\products\\par-taille\\drone-mini\\b0ckz27h33.json",
+      "publishAt": "2025-11-27T12:13:01.000Z"
+    },
+    {
+      "type": "product",
+      "slug": "startrc-pare-soleil-protecteur-ecran-joysticks-dji-test-avis",
+      "filePath": "data\\products\\par-taille\\drone-mini\\b0cl9th14q.json",
+      "publishAt": "2025-11-27T12:13:01.000Z"
+    },
+    {
+      "type": "product",
+      "slug": "dji-mini-drone-nacelle-axes-vol-test-avis",
+      "filePath": "data\\products\\par-taille\\drone-mini\\b0cq84w4xv.json",
+      "publishAt": "2025-11-27T12:13:01.000Z"
+    },
+    {
+      "type": "product",
+      "slug": "dji-bundle-fly-more-mini-drone-test-avis",
+      "filePath": "data\\products\\par-taille\\drone-mini\\b0cq87n7ts.json",
+      "publishAt": "2025-11-27T12:13:01.000Z"
+    },
+    {
+      "type": "product",
+      "slug": "dji-mini-drone-camera-leger-gps-test-avis",
+      "filePath": "data\\products\\par-taille\\drone-mini\\b0cq8dg1cx.json",
+      "publishAt": "2025-11-27T12:13:01.000Z"
+    },
+    {
+      "type": "product",
+      "slug": "10km-dji-mini-bundle-batteries-uhd-test-avis",
+      "filePath": "data\\products\\par-taille\\drone-mini\\b0cxjbf6nq.json",
+      "publishAt": "2025-11-27T12:13:01.000Z"
+    },
+    {
+      "type": "product",
+      "slug": "fpvtosky-etui-rigide-dji-mini-mini-test-avis",
+      "filePath": "data\\products\\par-taille\\drone-mini\\b0d9t99vm9.json",
+      "publishAt": "2025-11-27T12:13:01.000Z"
+    },
+    {
+      "type": "product",
+      "slug": "drone-camera-mini-uhd-stabilisation-axes-test-avis",
+      "filePath": "data\\products\\par-taille\\drone-mini\\b0f4wz3q2j.json",
+      "publishAt": "2025-11-27T12:13:01.000Z"
+    },
+    {
+      "type": "product",
+      "slug": "pro-dji-mini-ultra-leger-cmos-pouce-test-avis",
+      "filePath": "data\\products\\par-taille\\drone-mini\\b0f6xj7w9m.json",
+      "publishAt": "2025-11-27T12:13:01.000Z"
+    },
+    {
+      "type": "product",
+      "slug": "pro-dji-mini-fly-more-cmos-test-avis",
+      "filePath": "data\\products\\par-taille\\drone-mini\\b0fkgskz1g.json",
+      "publishAt": "2025-11-27T12:13:01.000Z"
+    },
+    {
+      "type": "product",
+      "slug": "betafpv-expresslrs-2-4g-nano-recepteur-fpv-test-avis",
+      "filePath": "data\\products\\par-taille\\drone-nano\\b09b28hsvb.json",
+      "publishAt": "2025-11-27T12:13:01.000Z"
+    },
+    {
+      "type": "product",
+      "slug": "pro-k-f-concept-filtre-nd2-32-drone-test-avis",
+      "filePath": "data\\products\\par-taille\\drone-nano\\b0bc92kyfn.json",
+      "publishAt": "2025-11-27T12:13:01.000Z"
+    },
+    {
+      "type": "product",
+      "slug": "k-f-concept-filtres-dji-osmo-action-test-avis",
+      "filePath": "data\\products\\par-taille\\drone-nano\\b0ch13wr3y.json",
+      "publishAt": "2025-11-27T12:13:01.000Z"
+    },
+    {
+      "type": "product",
+      "slug": "pro-k-f-concept-filtres-dji-mini-test-avis",
+      "filePath": "data\\products\\par-taille\\drone-nano\\b0ckr39fq1.json",
+      "publishAt": "2025-11-27T12:13:01.000Z"
+    },
+    {
+      "type": "product",
+      "slug": "k-f-filtre-protection-drone-dji-avata-test-avis",
+      "filePath": "data\\products\\par-taille\\drone-nano\\b0d3l1ll7s.json",
+      "publishAt": "2025-11-27T12:13:01.000Z"
+    },
+    {
+      "type": "product",
+      "slug": "filtres-cpl-nd8-nd16-k-f-concept-test-avis",
+      "filePath": "data\\products\\par-taille\\drone-nano\\b0dlwc1bly.json",
+      "publishAt": "2025-11-27T12:13:01.000Z"
+    },
+    {
+      "type": "product",
+      "slug": "valise-rigide-moyenne-amazon-basics-camera-test-avis",
+      "filePath": "data\\products\\par-taille\\drone-taille-moyenne\\b01l0lvj4s.json",
+      "publishAt": "2025-11-27T12:13:01.000Z"
+    },
+    {
+      "type": "product",
+      "slug": "pro-tapis-atterrissage-drone-etanche-pliable-test-avis",
+      "filePath": "data\\products\\par-taille\\drone-taille-moyenne\\b07b4d3v1y.json",
+      "publishAt": "2025-11-27T12:13:01.000Z"
+    },
+    {
+      "type": "product",
+      "slug": "dji-air-fly-more-ecran-double-test-avis",
+      "filePath": "data\\products\\par-taille\\drone-taille-moyenne\\b07frwp5hx.json",
+      "publishAt": "2025-11-27T12:13:01.000Z"
+    },
+    {
+      "type": "product",
+      "slug": "pro-20mp-dji-mavic-drone-hasselblad-test-avis",
+      "filePath": "data\\products\\par-taille\\drone-taille-moyenne\\b07gjjyrxx.json",
+      "publishAt": "2025-11-27T12:13:01.000Z"
+    },
+    {
+      "type": "product",
+      "slug": "dji-mavic-mini-drone-ultra-leger-2-7k-test-avis",
+      "filePath": "data\\products\\par-taille\\drone-taille-moyenne\\b07rrmpz4l.json",
+      "publishAt": "2025-11-27T12:13:01.000Z"
+    },
+    {
+      "type": "product",
+      "slug": "mini-drone-debutant-min-autonomie-batteries-test-avis",
+      "filePath": "data\\products\\par-taille\\drone-taille-moyenne\\b07t364lrd.json",
+      "publishAt": "2025-11-27T12:13:01.000Z"
+    },
+    {
+      "type": "product",
+      "slug": "dji-air-drone-quadcopter-capteur-pouce-test-avis",
+      "filePath": "data\\products\\par-taille\\drone-taille-moyenne\\b08yr9z3fj.json",
+      "publishAt": "2025-11-27T12:13:01.000Z"
+    },
+    {
+      "type": "product",
+      "slug": "loolinn-mini-drone-camera-enfant-vol-test-avis",
+      "filePath": "data\\products\\par-taille\\drone-taille-moyenne\\b098bfmdy3.json",
+      "publishAt": "2025-11-27T12:13:01.000Z"
+    },
+    {
+      "type": "product",
+      "slug": "potensic-atom-gps-drone-gimbal-axes-test-avis",
+      "filePath": "data\\products\\par-taille\\drone-taille-moyenne\\b0cdwmvmcz.json",
+      "publishAt": "2025-11-27T12:13:01.000Z"
+    },
+    {
+      "type": "product",
+      "slug": "8cm-flybotic-drone-tech-infra-rouge-jaune-test-avis",
+      "filePath": "data\\products\\par-taille\\drone-taille-moyenne\\b0cpmbqxnn.json",
+      "publishAt": "2025-11-27T12:13:01.000Z"
+    },
+    {
+      "type": "product",
+      "slug": "td31lcd-drone-camera-lcd-numerique-moteur-test-avis",
+      "filePath": "data\\products\\par-taille\\drone-taille-moyenne\\b0d964p5jw.json",
+      "publishAt": "2025-11-27T12:13:01.000Z"
+    },
+    {
+      "type": "product",
+      "slug": "ichoue-costume-bourdon-chien-manteau-hiver-test-avis",
+      "filePath": "data\\products\\par-taille\\drone-taille-moyenne\\b0d9ys6w54.json",
+      "publishAt": "2025-11-28T12:13:01.000Z"
+    },
+    {
+      "type": "product",
+      "slug": "premium-gaine-cable-modulaire-couleurs-test-avis",
+      "filePath": "data\\products\\par-taille\\drone-taille-moyenne\\b0d9ytwnfj.json",
+      "publishAt": "2025-11-28T12:13:01.000Z"
+    },
+    {
+      "type": "product",
+      "slug": "40km-h-drone-idea16-moteur-sans-balais-test-avis",
+      "filePath": "data\\products\\par-taille\\drone-taille-moyenne\\b0dcvx1lyt.json",
+      "publishAt": "2025-11-28T12:13:01.000Z"
+    },
+    {
+      "type": "product",
+      "slug": "mini-drone-ufo-led-volant-rechargeable-test-avis",
+      "filePath": "data\\products\\par-type\\drone-acrobatique\\b0b2rq8yc9.json",
+      "publishAt": "2025-11-28T12:13:01.000Z"
+    },
+    {
+      "type": "product",
+      "slug": "avion-4drc-v17-mousse-2-4ghz-quadricoptere-test-avis",
+      "filePath": "data\\products\\par-type\\drone-acrobatique\\b0bqf15b69.json",
+      "publishAt": "2025-11-28T12:13:01.000Z"
+    },
+    {
+      "type": "product",
+      "slug": "drone-12pro-moteur-brushless-fpv-pliable-test-avis",
+      "filePath": "data\\products\\par-type\\drone-acrobatique\\b0ddq11rn7.json",
+      "publishAt": "2025-11-28T12:13:01.000Z"
+    },
+    {
+      "type": "product",
+      "slug": "holy-stone-hs210f-mini-drone-2-en-1-test-avis",
+      "filePath": "data\\products\\par-type\\drone-acrobatique\\b0dpkydbvp.json",
+      "publishAt": "2025-11-28T12:13:01.000Z"
+    },
+    {
+      "type": "product",
+      "slug": "bande-led-visibilite-avion-aile-fixe-test-avis",
+      "filePath": "data\\products\\par-type\\drone-avion\\b085s6nrgg.json",
+      "publishAt": "2025-11-28T12:13:01.000Z"
+    },
+    {
+      "type": "product",
+      "slug": "helices-remplacement-dji-mini-mini-vol-test-avis",
+      "filePath": "data\\products\\par-type\\drone-avion\\b08ll8dvm1.json",
+      "publishAt": "2025-11-28T12:13:01.000Z"
+    },
+    {
+      "type": "product",
+      "slug": "dji-neo-motion-fly-more-mini-test-avis",
+      "filePath": "data\\products\\par-type\\drone-cinematique\\b07fvypt22.json",
+      "publishAt": "2025-11-28T12:13:01.000Z"
+    },
+    {
+      "type": "product",
+      "slug": "mini-drone-ufo-volant-abree-controle-test-avis",
+      "filePath": "data\\products\\par-type\\drone-cinematique\\b087m6w6b3.json",
+      "publishAt": "2025-11-28T12:13:01.000Z"
+    },
+    {
+      "type": "product",
+      "slug": "drone-enfant-loolinn-mini-telecommande-anti-collision-test-a",
+      "filePath": "data\\products\\par-type\\drone-cinematique\\b08x2wbt59.json",
+      "publishAt": "2025-11-28T12:13:01.000Z"
+    },
+    {
+      "type": "product",
+      "slug": "loolinn-mini-drone-camera-telecommande-enfants-test-avis",
+      "filePath": "data\\products\\par-type\\drone-cinematique\\b0927s2343.json",
+      "publishAt": "2025-11-28T12:13:01.000Z"
+    },
+    {
+      "type": "product",
+      "slug": "intelligent-hoverair-drone-camera-suivi-vol-test-avis",
+      "filePath": "data\\products\\par-type\\drone-cinematique\\b0dlgrp5pq.json",
+      "publishAt": "2025-11-28T12:13:01.000Z"
+    },
+    {
+      "type": "product",
+      "slug": "potensic-atom-gps-drone-2-5k-combo-test-avis",
+      "filePath": "data\\products\\par-type\\drone-cinematique\\b0dn6774pl.json",
+      "publishAt": "2025-11-28T12:13:01.000Z"
+    },
+    {
+      "type": "product",
+      "slug": "dji-neo-mini-drone-suiveur-135g-test-avis",
+      "filePath": "data\\products\\par-type\\drone-de-course\\b07ftpx71f.json",
+      "publishAt": "2025-11-28T12:13:01.000Z"
+    },
+    {
+      "type": "product",
+      "slug": "10km-dji-mini-drone-camera-uhd-test-avis",
+      "filePath": "data\\products\\par-type\\drone-de-course\\b0cxj9gm3g.json",
+      "publishAt": "2025-11-28T12:13:01.000Z"
+    },
+    {
+      "type": "product",
+      "slug": "drone-dji-flip-bundle-fly-more-test-avis",
+      "filePath": "data\\products\\par-type\\drone-de-course\\b0dj1fkdgp.json",
+      "publishAt": "2025-11-28T12:13:01.000Z"
+    },
+    {
+      "type": "product",
+      "slug": "drone-enfant-camera-720p-fpv-wifi-test-avis",
+      "filePath": "data\\products\\par-type\\drone-etanche-amphibie\\b00r8h5exg.json",
+      "publishAt": "2025-11-28T12:13:01.000Z"
+    },
+    {
+      "type": "product",
+      "slug": "drone-revell-control-video-23858-test-avis",
+      "filePath": "data\\products\\par-type\\drone-etanche-amphibie\\b074p73kpr.json",
+      "publishAt": "2025-11-28T12:13:01.000Z"
+    },
+    {
+      "type": "product",
+      "slug": "silverlit-flybotic-drone-bumper-antichoc-eau-test-avis",
+      "filePath": "data\\products\\par-type\\drone-etanche-amphibie\\b07f4jyx3m.json",
+      "publishAt": "2025-11-28T12:13:01.000Z"
+    },
+    {
+      "type": "product",
+      "slug": "holy-stone-hs210-mini-drone-quadricoptere-test-avis",
+      "filePath": "data\\products\\par-type\\drone-etanche-amphibie\\b07g32bvdl.json",
+      "publishAt": "2025-11-28T12:13:01.000Z"
+    },
+    {
+      "type": "product",
+      "slug": "4drc-mini-drone-camera-720p-fpv-test-avis",
+      "filePath": "data\\products\\par-type\\drone-etanche-amphibie\\b08zkh8pgl.json",
+      "publishAt": "2025-11-28T12:13:01.000Z"
+    },
+    {
+      "type": "product",
+      "slug": "kizmyee-ufo-mini-drone-pour-enfants-test-avis",
+      "filePath": "data\\products\\par-type\\drone-etanche-amphibie\\b09pg2r566.json",
+      "publishAt": "2025-11-28T12:13:01.000Z"
+    },
+    {
+      "type": "product",
+      "slug": "drone-ufo-crosslander-lexibook-controle-gestuel-test-avis",
+      "filePath": "data\\products\\par-type\\drone-etanche-amphibie\\b0bj1hbcxk.json",
+      "publishAt": "2025-11-28T12:13:01.000Z"
+    },
+    {
+      "type": "product",
+      "slug": "potensic-atom-combo-drone-gps-camera-test-avis",
+      "filePath": "data\\products\\par-type\\drone-etanche-amphibie\\b0bkl638fz.json",
+      "publishAt": "2025-11-28T12:13:01.000Z"
+    },
+    {
+      "type": "product",
+      "slug": "mini-drone-camera-1080p-quadricoptere-led-test-avis",
+      "filePath": "data\\products\\par-type\\drone-etanche-amphibie\\b0c43bd4kz.json",
+      "publishAt": "2025-11-28T12:13:01.000Z"
+    },
+    {
+      "type": "product",
+      "slug": "36min-mini-drone-fpv-moteur-sans-test-avis",
+      "filePath": "data\\products\\par-type\\drone-etanche-amphibie\\b0cx4ynt9k.json",
+      "publishAt": "2025-11-28T12:13:01.000Z"
+    },
+    {
+      "type": "product",
+      "slug": "mini-drone-camera-1080p-quadricoptere-enfants-test-avis",
+      "filePath": "data\\products\\par-type\\drone-etanche-amphibie\\b0cz3xdw16.json",
+      "publishAt": "2025-11-28T12:13:01.000Z"
+    },
+    {
+      "type": "product",
+      "slug": "10km-potensic-atom-drone-gimbal-3-axis-test-avis",
+      "filePath": "data\\products\\par-type\\drone-etanche-amphibie\\b0dk96gzk4.json",
+      "publishAt": "2025-11-28T12:13:01.000Z"
+    },
+    {
+      "type": "product",
+      "slug": "potensic-atom-drone-camera-hdr-gps-test-avis",
+      "filePath": "data\\products\\par-type\\drone-etanche-amphibie\\b0dk96yns1.json",
+      "publishAt": "2025-11-28T12:13:01.000Z"
+    },
+    {
+      "type": "product",
+      "slug": "6km-telecommande-dji-fpv-radio-controle-autonomie-test-avis",
+      "filePath": "data\\products\\par-type\\drone-fpv\\b07fsw42w9.json",
+      "publishAt": "2025-11-28T12:13:01.000Z"
+    },
+    {
+      "type": "product",
+      "slug": "dji-neo-bundle-fly-more-mini-test-avis",
+      "filePath": "data\\products\\par-type\\drone-fpv\\b07ftryvt5.json",
+      "publishAt": "2025-11-28T12:13:01.000Z"
+    },
+    {
+      "type": "product",
+      "slug": "parrot-anafi-drone-fpv-lunettes-cockpitglasses-test-avis",
+      "filePath": "data\\products\\par-type\\drone-fpv\\b07whdgr2r.json",
+      "publishAt": "2025-11-28T12:13:01.000Z"
+    },
+    {
+      "type": "product",
+      "slug": "kit-drone-betafpv-cetus-rtf-debutant-test-avis",
+      "filePath": "data\\products\\par-type\\drone-fpv\\b08zj9d74c.json",
+      "publishAt": "2025-11-28T12:13:01.000Z"
+    },
+    {
+      "type": "product",
+      "slug": "dji-avata-drone-fpv-stabilisee-vue-test-avis",
+      "filePath": "data\\products\\par-type\\drone-fpv\\b0b21j2r92.json",
+      "publishAt": "2025-11-28T12:13:01.000Z"
+    },
+    {
+      "type": "product",
+      "slug": "drone-fpv-rtf-betafpv-cetus-lite-test-avis",
+      "filePath": "data\\products\\par-type\\drone-fpv\\b0bl6s25lx.json",
+      "publishAt": "2025-11-28T12:13:01.000Z"
+    },
+    {
+      "type": "product",
+      "slug": "dji-flip-drone-camera-ecran-suivi-test-avis",
+      "filePath": "data\\products\\par-type\\drone-jouet\\b07ftj8rxy.json",
+      "publishAt": "2025-11-28T12:13:01.000Z"
+    },
+    {
+      "type": "product",
+      "slug": "4drc-mini-drone-enfant-debutant-mins-test-avis",
+      "filePath": "data\\products\\par-type\\drone-jouet\\b08kp8yyx7.json",
+      "publishAt": "2025-11-28T12:13:01.000Z"
+    },
+    {
+      "type": "product",
+      "slug": "drone-flybotic-lumineux-double-commande-360-test-avis",
+      "filePath": "data\\products\\par-type\\drone-jouet\\b0972tmdtc.json",
+      "publishAt": "2025-11-28T12:13:01.000Z"
+    },
+    {
+      "type": "product",
+      "slug": "asort-orb-robotique-volant-led-boomerang-test-avis",
+      "filePath": "data\\products\\par-type\\drone-jouet\\b09csqwjpw.json",
+      "publishAt": "2025-11-28T12:13:01.000Z"
+    },
+    {
+      "type": "product",
+      "slug": "holy-stone-hs210-mini-drone-nano-test-avis",
+      "filePath": "data\\products\\par-type\\drone-jouet\\b0c14gt9hg.json",
+      "publishAt": "2025-11-28T12:13:01.000Z"
+    },
+    {
+      "type": "product",
+      "slug": "pro-dji-mini-drone-pliable-camera-test-avis",
+      "filePath": "data\\products\\par-type\\drone-jouet\\b0cff1sj3p.json",
+      "publishAt": "2025-11-28T12:13:01.000Z"
+    },
+    {
+      "type": "product",
+      "slug": "50cm-piste-atterrissage-drone-startrc-dji-test-avis",
+      "filePath": "data\\products\\par-type\\drone-pliable\\b08vj3lprc.json",
+      "publishAt": "2025-11-28T12:13:01.000Z"
+    },
+    {
+      "type": "product",
+      "slug": "4drc-mini-drone-enfant-debutant-mins-test-avis",
+      "filePath": "data\\products\\par-type\\drone-pliable\\b08w385wl2.json",
+      "publishAt": "2025-11-28T12:13:01.000Z"
+    },
+    {
+      "type": "product",
+      "slug": "plateforme-atterrissage-drone-universelle-pliable-rapide-tes",
+      "filePath": "data\\products\\par-type\\drone-pliable\\b09k3l4gcc.json",
+      "publishAt": "2025-11-28T12:13:01.000Z"
+    },
+    {
+      "type": "product",
+      "slug": "65cm-piste-atterrissage-drone-cynova-universelle-test-avis",
+      "filePath": "data\\products\\par-type\\drone-pliable\\b09ky4d2lm.json",
+      "publishAt": "2025-11-28T12:13:01.000Z"
+    },
+    {
+      "type": "product",
+      "slug": "drone-enfant-quadricoptere-fpv-camera-1080p-test-avis",
+      "filePath": "data\\products\\par-type\\drone-pliable\\b09lv87bdf.json",
+      "publishAt": "2025-11-28T12:13:01.000Z"
+    },
+    {
+      "type": "product",
+      "slug": "drone-deerc-d70-mini-1080p-fpv-test-avis",
+      "filePath": "data\\products\\par-type\\drone-pliable\\b0cckzyljs.json",
+      "publishAt": "2025-11-28T12:13:01.000Z"
+    },
+    {
+      "type": "product",
+      "slug": "tl16-drone-camera-moteur-sans-balais-test-avis",
+      "filePath": "data\\products\\par-type\\drone-pliable\\b0d14xyvvt.json",
+      "publishAt": "2025-11-28T12:13:01.000Z"
+    },
+    {
+      "type": "product",
+      "slug": "td12lcd-drone-camera-moteur-sans-balais-test-avis",
+      "filePath": "data\\products\\par-type\\drone-pliable\\b0f8qh2cb4.json",
+      "publishAt": "2025-11-29T12:13:01.000Z"
+    },
+    {
+      "type": "product",
+      "slug": "td31lcd-drone-ecran-lcd-numerique-moteur-test-avis",
+      "filePath": "data\\products\\par-type\\drone-pliable\\b0f94br87y.json",
+      "publishAt": "2025-11-29T12:13:01.000Z"
+    },
+    {
+      "type": "product",
+      "slug": "drone-gps-1080p-fpv-5ghz-moteur-test-avis",
+      "filePath": "data\\products\\par-type\\drone-pliable\\b0fdvj5fhq.json",
+      "publishAt": "2025-11-29T12:13:01.000Z"
+    },
+    {
+      "type": "product",
+      "slug": "pro-drone-gps-camera-ecran-lcd-test-avis",
+      "filePath": "data\\products\\par-type\\drone-pliable\\b0fdwlqqt8.json",
+      "publishAt": "2025-11-29T12:13:01.000Z"
+    },
+    {
+      "type": "product",
+      "slug": "drone-camera-1080p-debutant-quadcopter-enfants-test-avis",
+      "filePath": "data\\products\\par-type\\drone-pliable\\b0fm4dm4yc.json",
+      "publishAt": "2025-11-29T12:13:01.000Z"
+    },
+    {
+      "type": "product",
+      "slug": "32mp-dji-mavic-air-fly-combo-test-avis",
+      "filePath": "data\\products\\par-type\\drone-quadricoptere\\b079997b64.json",
+      "publishAt": "2025-11-29T12:13:01.000Z"
+    },
+    {
+      "type": "product",
+      "slug": "60min-loolinn-drone-quadricoptere-camera-stabilite-test-avis",
+      "filePath": "data\\products\\par-type\\drone-quadricoptere\\b094r56rqh.json",
+      "publishAt": "2025-11-29T12:13:01.000Z"
+    },
+    {
+      "type": "product",
+      "slug": "drone-enfant-quadricoptere-maintien-altitude-test-avis",
+      "filePath": "data\\products\\par-type\\drone-quadricoptere\\b0cbjdv9r8.json",
+      "publishAt": "2025-11-29T12:13:01.000Z"
+    },
+    {
+      "type": "product",
+      "slug": "mini-drone-camera-1080p-led-enfant-test-avis",
+      "filePath": "data\\products\\par-type\\drone-quadricoptere\\b0crr5kdkx.json",
+      "publishAt": "2025-11-29T12:13:01.000Z"
+    },
+    {
+      "type": "product",
+      "slug": "holy-stone-hs175g-drone-gps-eis-test-avis",
+      "filePath": "data\\products\\par-type\\drone-quadricoptere\\b0d9prrmyx.json",
+      "publishAt": "2025-11-29T12:13:01.000Z"
+    },
+    {
+      "type": "product",
+      "slug": "holy-stone-hs420-mini-drone-camera-test-avis",
+      "filePath": "data\\products\\par-type\\drone-quadricoptere\\b0drx8ptgg.json",
+      "publishAt": "2025-11-29T12:13:01.000Z"
+    },
+    {
+      "type": "product",
+      "slug": "dji-mini-combo-vol-plus-drone-test-avis",
+      "filePath": "data\\products\\par-usage\\drone-de-loisir\\b0bq2skg18.json",
+      "publishAt": "2025-11-29T12:13:01.000Z"
+    },
+    {
+      "type": "product",
+      "slug": "pro-48mp-dji-mini-smart-care-test-avis",
+      "filePath": "data\\products\\par-usage\\drone-de-loisir\\b0c4b5bttn.json",
+      "publishAt": "2025-11-29T12:13:01.000Z"
+    },
+    {
+      "type": "product",
+      "slug": "sacoche-lowepro-nova-180-reflex-drone-test-avis",
+      "filePath": "data\\products\\par-usage\\drone-interieur\\b073c7bcbt.json",
+      "publishAt": "2025-11-29T12:13:01.000Z"
+    },
+    {
+      "type": "product",
+      "slug": "mini-drone-ufo-quadcopter-commande-manuelle-test-avis",
+      "filePath": "data\\products\\par-usage\\drone-interieur\\b07kd7b2dz.json",
+      "publishAt": "2025-11-29T12:13:01.000Z"
+    },
+    {
+      "type": "product",
+      "slug": "lekufee-mallette-transport-etanche-dji-mini-test-avis",
+      "filePath": "data\\products\\par-usage\\drone-interieur\\b08mxhgpx1.json",
+      "publishAt": "2025-11-29T12:13:01.000Z"
+    },
+    {
+      "type": "product",
+      "slug": "procase-etui-rigide-dji-mini-mini-test-avis",
+      "filePath": "data\\products\\par-usage\\drone-interieur\\b08p2yhh37.json",
+      "publishAt": "2025-11-29T12:13:01.000Z"
+    },
+    {
+      "type": "product",
+      "slug": "pro-lekufee-etui-rigide-dji-mavic-test-avis",
+      "filePath": "data\\products\\par-usage\\drone-interieur\\b09mlsvb5z.json",
+      "publishAt": "2025-11-29T12:13:01.000Z"
+    },
+    {
+      "type": "product",
+      "slug": "lekufee-housse-rigide-dji-mavic-mini-test-avis",
+      "filePath": "data\\products\\par-usage\\drone-interieur\\b09nsjwp7h.json",
+      "publishAt": "2025-11-29T12:13:01.000Z"
+    },
+    {
+      "type": "product",
+      "slug": "asort-mini-drone-boule-volante-magique-test-avis",
+      "filePath": "data\\products\\par-usage\\drone-interieur\\b09qd4hx34.json",
+      "publishAt": "2025-11-29T12:13:01.000Z"
+    },
+    {
+      "type": "product",
+      "slug": "drone-gyroscopique-boule-volante-lumineuse-boomerang-test-av",
+      "filePath": "data\\products\\par-usage\\drone-interieur\\b0bzhn2cm1.json",
+      "publishAt": "2025-11-29T12:13:01.000Z"
+    },
+    {
+      "type": "product",
+      "slug": "boule-volante-jouet-lumineux-boule-magique-magique-mini-test",
+      "filePath": "data\\products\\par-usage\\drone-interieur\\b0cfvhhkl9.json",
+      "publishAt": "2025-11-29T12:13:01.000Z"
+    },
+    {
+      "type": "product",
+      "slug": "k-f-concept-sac-photo-bandouliere-drones-test-avis",
+      "filePath": "data\\products\\par-usage\\drone-interieur\\b0d2kybhr1.json",
+      "publishAt": "2025-11-29T12:13:01.000Z"
+    },
+    {
+      "type": "product",
+      "slug": "pro-filtre-variable-neewer-dji-mini-test-avis",
+      "filePath": "data\\products\\par-usage\\drone-photographie-video\\b0ff9pcf6g.json",
+      "publishAt": "2025-11-29T12:13:01.000Z"
+    },
+    {
+      "type": "product",
+      "slug": "pro-dji-mini-rc-n2-drone-pliable-test-avis",
+      "filePath": "data\\products\\par-usage\\drone-pour-adulte\\b0cff38hmj.json",
+      "publishAt": "2025-11-29T12:13:01.000Z"
+    },
+    {
+      "type": "product",
+      "slug": "drone-camera-1080p-debutant-fpv-quadcopter-test-avis",
+      "filePath": "data\\products\\par-usage\\drone-pour-enfant\\b0fnqv8w86.json",
+      "publishAt": "2025-11-29T12:13:01.000Z"
+    },
+    {
+      "type": "product",
+      "slug": "pro-helices-ainiv-8pcs-dji-mini-test-avis",
+      "filePath": "data\\products\\par-usage\\drone-professionnel\\b0bb2hrjt1.json",
+      "publishAt": "2025-11-29T12:13:01.000Z"
+    },
+    {
+      "type": "product",
+      "slug": "professionnel-drone-gps-brushless-249g-rth-test-avis",
+      "filePath": "data\\products\\par-usage\\drone-professionnel\\b0f5mjwp32.json",
+      "publishAt": "2025-11-29T12:13:01.000Z"
+    },
+    {
+      "type": "product",
+      "slug": "400mah-kit-batteries-3-7v-chargeur-5en1-test-avis",
+      "filePath": "data\\products\\pieces-et-accessoires\\batteries-pour-drone\\b08jy8rkd3.json",
+      "publishAt": "2025-11-29T12:13:01.000Z"
+    },
+    {
+      "type": "product",
+      "slug": "intelligent-chargeur-nimh-nicd-2-8s-tamiya-test-avis",
+      "filePath": "data\\products\\pieces-et-accessoires\\chargeurs-pour-drone\\b0891wqy11.json",
+      "publishAt": "2025-11-29T12:13:01.000Z"
+    },
+    {
+      "type": "product",
+      "slug": "chargeur-lipo-haisito-rapide-compact-drone-test-avis",
+      "filePath": "data\\products\\pieces-et-accessoires\\chargeurs-pour-drone\\b08lmj25gq.json",
+      "publishAt": "2025-11-29T12:13:01.000Z"
+    },
+    {
+      "type": "product",
+      "slug": "chargeur-batterie-usb-3-0-hub-dji-test-avis",
+      "filePath": "data\\products\\pieces-et-accessoires\\chargeurs-pour-drone\\b08s6w7138.json",
+      "publishAt": "2025-11-29T12:13:01.000Z"
+    },
+    {
+      "type": "product",
+      "slug": "hub-chargeur-lcd-dji-mini-mini-test-avis",
+      "filePath": "data\\products\\pieces-et-accessoires\\chargeurs-pour-drone\\b096b6r7kd.json",
+      "publishAt": "2025-11-29T12:13:01.000Z"
+    },
+    {
+      "type": "product",
+      "slug": "ruizhi-esc-320a-controleur-vitesse-brosse-test-avis",
+      "filePath": "data\\products\\pieces-et-accessoires\\esc-pour-drone\\b094vmxqyn.json",
+      "publishAt": "2025-11-29T12:13:01.000Z"
+    },
+    {
+      "type": "product",
+      "slug": "helices-remplacement-dji-mini-bruit-reduit-test-avis",
+      "filePath": "data\\products\\pieces-et-accessoires\\helices-pour-drone\\b0b5gxtkms.json",
+      "publishAt": "2025-11-29T12:13:01.000Z"
+    },
+    {
+      "type": "product",
+      "slug": "helices-faible-bruit-dji-mini-4k-2-test-avis",
+      "filePath": "data\\products\\pieces-et-accessoires\\helices-pour-drone\\b0b9fq4vfx.json",
+      "publishAt": "2025-11-29T12:13:01.000Z"
+    },
+    {
+      "type": "product",
+      "slug": "valise-fpvtosky-professionnelle-dji-fpv-combo-test-avis",
+      "filePath": "data\\products\\pieces-et-accessoires\\lunettes-fpv-pour-drone\\b095ylyy7c.json",
+      "publishAt": "2025-11-29T12:13:01.000Z"
+    },
+    {
+      "type": "product",
+      "slug": "dji-casque-fpv-goggles-integra-haute-test-avis",
+      "filePath": "data\\products\\pieces-et-accessoires\\lunettes-fpv-pour-drone\\b0bqyql9c2.json",
+      "publishAt": "2025-11-29T12:13:01.000Z"
+    },
+    {
+      "type": "product",
+      "slug": "moteur-brushless-1000kv-a2212-esc-30a-test-avis",
+      "filePath": "data\\products\\pieces-et-accessoires\\moteurs-pour-drone\\b07bs7dfw3.json",
+      "publishAt": "2025-11-29T12:13:01.000Z"
+    },
+    {
+      "type": "product",
+      "slug": "drone-brushless-fpv-1080p-pliable-double-test-avis",
+      "filePath": "data\\products\\pieces-et-accessoires\\moteurs-pour-drone\\b0d7lxcgdc.json",
+      "publishAt": "2025-11-29T12:13:01.000Z"
+    },
+    {
+      "type": "product",
+      "slug": "protection-helice-360-dji-mini-mini-test-avis",
+      "filePath": "data\\products\\pieces-et-accessoires\\protections-helices-pour-drone\\b08ll9qvxl.json",
+      "publishAt": "2025-11-29T12:13:01.000Z"
+    },
+    {
+      "type": "product",
+      "slug": "kit-accessoires-dji-mini-helices-garde-test-avis",
+      "filePath": "data\\products\\pieces-et-accessoires\\protections-helices-pour-drone\\b09z5p2yyp.json",
+      "publishAt": "2025-11-29T12:13:01.000Z"
+    },
+    {
+      "type": "product",
+      "slug": "pro-skyreat-support-helice-securite-dji-test-avis",
+      "filePath": "data\\products\\pieces-et-accessoires\\protections-helices-pour-drone\\b0b4jmshmg.json",
+      "publishAt": "2025-11-29T12:13:01.000Z"
+    },
+    {
+      "type": "product",
+      "slug": "startrc-protection-helice-dji-air-securite-test-avis",
+      "filePath": "data\\products\\pieces-et-accessoires\\protections-helices-pour-drone\\b0cfvhc8yk.json",
+      "publishAt": "2025-11-29T12:13:01.000Z"
+    },
+    {
+      "type": "product",
+      "slug": "pro-sangle-reglable-dji-smart-controller-test-avis",
+      "filePath": "data\\products\\pieces-et-accessoires\\radiocommandes-pour-drone\\b0b2rj6wr5.json",
+      "publishAt": "2025-11-29T12:13:01.000Z"
+    },
+    {
+      "type": "product",
+      "slug": "pro-fpvtosky-sangle-tour-cou-dji-test-avis",
+      "filePath": "data\\products\\pieces-et-accessoires\\radiocommandes-pour-drone\\b0b4wq5lk4.json",
+      "publishAt": "2025-11-29T12:13:01.000Z"
+    },
+    {
+      "type": "product",
+      "slug": "mallette-lekufee-rigide-etanche-dji-mavic-test-avis",
+      "filePath": "data\\products\\pieces-et-accessoires\\sacs-transport-pour-drone\\b09m6sb9vq.json",
+      "publishAt": "2025-11-29T12:13:01.000Z"
+    },
+    {
+      "type": "product",
+      "slug": "pro-skyreat-etui-transport-drone-dji-test-avis",
+      "filePath": "data\\products\\pieces-et-accessoires\\sacs-transport-pour-drone\\b0b1h1c96h.json",
+      "publishAt": "2025-11-29T12:13:01.000Z"
+    },
+    {
+      "type": "product",
+      "slug": "lowepro-protactic-350-photo-modulaire-recycle-test-avis",
+      "filePath": "data\\products\\pieces-et-accessoires\\sacs-transport-pour-drone\\b0b5643c7n.json",
+      "publishAt": "2025-11-29T12:13:01.000Z"
+    },
+    {
+      "type": "product",
+      "slug": "pro-valise-fpvtosky-dji-mini-etanche-test-avis",
+      "filePath": "data\\products\\pieces-et-accessoires\\sacs-transport-pour-drone\\b0cjcjsyhc.json",
+      "publishAt": "2025-11-29T12:13:01.000Z"
+    },
+    {
+      "type": "product",
+      "slug": "smart-gestion-cables-modulaire-led-couleurs-test-avis",
+      "filePath": "data\\products\\pieces-et-accessoires\\sacs-transport-pour-drone\\b0cn2kyydc.json",
+      "publishAt": "2025-11-30T12:13:01.000Z"
+    },
+    {
+      "type": "product",
+      "slug": "tapis-souris-ergonomique-precision-multi-couleurs-test-avis",
+      "filePath": "data\\products\\pieces-et-accessoires\\sacs-transport-pour-drone\\b0d981qxl5.json",
+      "publishAt": "2025-11-30T12:13:01.000Z"
+    },
+    {
+      "type": "product",
+      "slug": "sac-transport-dji-neo-lunettes-fpv-test-avis",
+      "filePath": "data\\products\\pieces-et-accessoires\\sacs-transport-pour-drone\\b0dxf843ly.json",
+      "publishAt": "2025-11-30T12:13:01.000Z"
+    },
+    {
+      "type": "product",
+      "slug": "k-f-concept-sac-photo-dos-bandouliere-test-avis",
+      "filePath": "data\\products\\pieces-et-accessoires\\sacs-transport-pour-drone\\b0f62x8ywy.json",
+      "publishAt": "2025-11-30T12:13:01.000Z"
+    },
+    {
+      "type": "product",
+      "slug": "extensions-jambe-train-atterrissage-dji-mavic-test-avis",
+      "filePath": "data\\products\\pieces-et-accessoires\\trains-atterrissage-pour-drone\\b08q7wd3f6.json",
+      "publishAt": "2025-11-30T12:13:01.000Z"
+    }
+  ]
+}

@@ -369,7 +369,8 @@ const ProductClient: React.FC<ProductClientProps> = ({ product, categories }) =>
   const maxQuantity = getMaxQuantity();
   const isOutOfStock = maxQuantity === 0;
   
-  // Generate consistent discount percentage based on product slug (30-35%)
+  // Generate consistent discount percentage based on product slug (25-35%)
+  // Always generate an artificial original price to show discount
   const getConsistentDiscount = (slug: string) => {
     let hash = 0;
     for (let i = 0; i < slug.length; i++) {
@@ -377,16 +378,14 @@ const ProductClient: React.FC<ProductClientProps> = ({ product, categories }) =>
       hash = ((hash << 5) - hash) + char;
       hash = hash & hash; // Convert to 32-bit integer
     }
-    return 30 + (Math.abs(hash) % 6); // Returns 30-35
+    return 25 + (Math.abs(hash) % 11); // Returns 25-35
   };
   
-  const fakeDiscountPercentage = compareAtPrice && compareAtPrice > currentPrice 
-    ? getConsistentDiscount(product.slug) 
-    : 0;
-  const fakeCompareAtPrice = fakeDiscountPercentage > 0
-    ? Math.round(currentPrice / (1 - fakeDiscountPercentage / 100) * 100) / 100
-    : compareAtPrice;
-  const savings = fakeCompareAtPrice && fakeCompareAtPrice > currentPrice ? fakeCompareAtPrice - currentPrice : 0;
+  // Always generate artificial discount (real price is currentPrice, create higher original price)
+  const fakeDiscountPercentage = getConsistentDiscount(product.slug);
+  // Calculate artificial original price: originalPrice = currentPrice / (1 - discountPercent / 100)
+  const fakeCompareAtPrice = Math.round((currentPrice / (1 - fakeDiscountPercentage / 100)) * 100) / 100;
+  const savings = fakeCompareAtPrice - currentPrice;
 
   // Generate fallback values for missing properties
   const productData = product as Product & { 

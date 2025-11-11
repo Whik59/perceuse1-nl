@@ -33,162 +33,84 @@ const HomeClient: React.FC<HomeClientProps> = ({ categories }) => {
       showFloatingButtons={true}
       showBanner={false}
     >
-      {/* Hero Section with Two Columns */}
-      <section className="relative pt-0 pb-8 md:pb-12 overflow-hidden -mt-16 lg:-mt-12">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative">
-          {/* Mobile Layout */}
-          <div className="lg:hidden space-y-1">
-            {/* Top Image - Mobile */}
-            <div className="bg-white p-1 flex items-center justify-center overflow-hidden">
-                <div className="w-full h-[300px] overflow-hidden">
+      {/* Hero Section - Image Left, Text Right - Enhanced Design */}
+      <section className="relative pt-20 md:pt-24 lg:pt-4 pb-8 md:pb-10 overflow-hidden -mt-16 lg:-mt-12 bg-gradient-to-b from-white to-orange-50/30">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div className="grid grid-cols-1 lg:grid-cols-2 gap-6 lg:gap-12 items-center">
+            {/* Left Column - Hero Image (hero1.png) - Smaller with 10% crop */}
+            <div className="order-2 lg:order-1">
+              <div className="relative w-full h-[260px] sm:h-[340px] lg:h-[420px] rounded-2xl overflow-hidden">
+                <div className="absolute inset-0 w-full h-[120%] -top-[10%]">
                   <Image
-                    src="/hero2.png"
-                    alt={getString('product.altTexts.professionalTools2')}
-                    width={500}
-                    height={375}
-                    className="w-full h-full object-cover object-center"
-                    style={{ objectPosition: 'center 15%' }}
+                    src="/hero1.png"
+                    alt={getString('product.altTexts.professionalTools')}
+                    fill
+                    className="object-cover"
+                    style={{ objectPosition: 'center center' }}
+                    sizes="(max-width: 1024px) 100vw, 50vw"
                     priority={true}
-                    sizes="100vw"
                   />
+                </div>
                 </div>
             </div>
 
-            {/* Orange Background - Mobile */}
-            <div className="bg-gradient-to-br from-orange-500 via-orange-600 to-orange-700 px-4 py-8 flex flex-col justify-center items-center space-y-2 rounded-full relative z-10 w-fit mx-auto min-w-[280px] max-w-sm shadow-xl border border-orange-400/20 transform hover:scale-102 transition-all duration-300">
-              {/* Trust Badge */}
-              <div className="inline-flex items-center justify-center space-x-1 bg-orange-100 backdrop-blur-sm px-1.5 py-0.5 rounded-full border border-orange-200 shadow-lg w-fit mx-auto">
-                <div className="flex space-x-1">
+            {/* Right Column - Text Content - Enhanced Styling */}
+            <div className="order-1 lg:order-2 space-y-5 lg:space-y-6 text-left pt-4 lg:pt-0">
+              {/* Badge */}
+              <div className="inline-flex items-center gap-2 px-4 py-1.5 bg-orange-100 rounded-full border border-orange-200/50 shadow-sm">
+                <div className="flex items-center gap-1">
                   {[...Array(5)].map((_, i) => (
                     <Star key={i} className="w-3 h-3 fill-orange-500 text-orange-500" />
                   ))}
                 </div>
-                <span className="text-orange-600 font-bold text-sm">{getString('hero.trust.rating')}</span>
+                <span className="text-xs font-semibold text-orange-700">Sélection d'experts</span>
               </div>
 
               {/* Main Headline */}
-              <div className="space-y-1 text-center">
-                <h1 className="text-xl md:text-2xl font-bold text-white leading-tight tracking-tight">
+              <div className="space-y-3 lg:space-y-4">
+                <h1 className="text-4xl md:text-5xl lg:text-6xl font-extrabold text-gray-900 leading-[1.1] tracking-tight">
+                  <span className="bg-gradient-to-r from-orange-600 to-orange-500 bg-clip-text text-transparent">
                   {getString('hero.expertise.title')}
+                  </span>
                 </h1>
-                <p className="text-sm md:text-base text-white/90 leading-relaxed font-medium px-1">
+                <p className="text-lg md:text-xl lg:text-2xl text-gray-700 leading-relaxed font-medium max-w-xl">
                   {getString('hero.expertise.subtitle')}
                 </p>
               </div>
 
-              {/* CTA Button */}
-              <div className="pt-0">
+              {/* CTA Button - Enhanced */}
+              <div className="pt-2">
                 <Link href="/categories">
                   <Button 
-                    size="sm" 
-                    className="bg-white hover:bg-orange-50 text-orange-600 hover:text-orange-700 px-8 py-2.5 text-sm font-bold rounded-full shadow-md hover:shadow-lg transition-all duration-300 hover:scale-102 transform border border-orange-200/50 hover:border-orange-300/50"
+                    size="lg" 
+                    className="group bg-gradient-to-r from-orange-500 to-orange-600 hover:from-orange-600 hover:to-orange-700 text-white px-8 py-4 text-lg font-bold rounded-xl shadow-xl hover:shadow-2xl transition-all duration-300 transform hover:scale-105 border border-orange-400/20"
                   >
+                    <span className="flex items-center gap-2">
                     {getString('hero.expertise.cta')}
+                      <ArrowRight className="w-5 h-5 group-hover:translate-x-1 transition-transform" />
+                    </span>
                   </Button>
                 </Link>
               </div>
-            </div>
 
-            {/* Bottom Image - Mobile - Hidden */}
-            <div className="hidden bg-white p-1 flex items-center justify-center overflow-hidden">
-              <div className="w-full h-[300px] overflow-hidden">
-                  <Image
-                    src="/hero1.png"
-                    alt={getString('product.altTexts.professionalTools')}
-                    width={500}
-                    height={375}
-                    className="w-full h-full object-cover object-center"
-                    style={{ objectPosition: 'center 40%' }}
-                    loading="lazy"
-                    sizes="100vw"
-                  />
-              </div>
-            </div>
-          </div>
-
-          {/* Desktop Layout */}
-          <div className="hidden lg:block">
-            {/* Background Images */}
-            <div className="absolute inset-0 grid grid-cols-1 lg:grid-cols-3 gap-0 items-stretch z-0">
-              {/* Left Background Image */}
-              <div className="bg-white p-2 lg:p-4 flex items-center justify-center">
-                <Image
-                  src="/hero2.png"
-                  alt="Professional Massagegeräte 2"
-                  width={800}
-                  height={600}
-                  className="w-auto h-auto max-w-lg"
-                  priority={true}
-                  sizes="33vw"
-                />
-              </div>
-              
-              {/* Center Background */}
-              <div className="bg-transparent"></div>
-              
-              {/* Right Background Image */}
-              <div className="bg-white p-2 lg:p-4 flex items-center justify-center">
-                <Image
-                  src="/hero1.png"
-                  alt="Professional Massagegeräte"
-                  width={800}
-                  height={600}
-                  className="w-auto h-auto max-w-lg"
-                  loading="lazy"
-                  sizes="33vw"
-                />
-              </div>
-            </div>
-            
-            {/* Foreground Content */}
-            <div className="relative z-10 grid grid-cols-1 lg:grid-cols-3 gap-0 items-stretch">
-              {/* Left Column - Empty */}
-              <div className="bg-transparent"></div>
-
-              {/* Middle Column - Orange Background */}
-              <div className="bg-gradient-to-br from-orange-500 via-orange-600 to-orange-700 px-6 py-10 flex flex-col justify-center items-center space-y-3 rounded-full mx-4 my-16 w-fit mx-auto min-w-[320px] max-w-md shadow-xl border border-orange-400/20 transform hover:scale-102 transition-all duration-300">
-                {/* Trust Badge */}
-                <div className="inline-flex items-center justify-center space-x-1 bg-orange-100 backdrop-blur-sm px-1.5 py-0.5 rounded-full border border-orange-200 shadow-lg w-fit mx-auto">
-                  <div className="flex space-x-1">
-                    {[...Array(5)].map((_, i) => (
-                      <Star key={i} className="w-3 h-3 fill-orange-500 text-orange-500" />
-                    ))}
-                  </div>
-                  <span className="text-orange-600 font-bold text-sm">{getString('hero.trust.rating')}</span>
+              {/* Trust Indicators */}
+              <div className="flex items-center gap-6 pt-2 text-sm text-gray-600">
+                <div className="flex items-center gap-1.5">
+                  <Shield className="w-4 h-4 text-orange-500" />
+                  <span className="font-medium">Avis vérifiés</span>
                 </div>
-
-                {/* Main Headline */}
-                <div className="space-y-2 text-center">
-                  <h1 className="text-2xl md:text-3xl font-bold text-white leading-tight tracking-tight">
-                    {getString('hero.expertise.title')}
-                  </h1>
-                  <p className="text-base md:text-lg text-white/90 leading-relaxed font-medium px-2">
-                    {getString('hero.expertise.subtitle')}
-                  </p>
-                </div>
-
-                {/* CTA Button */}
-                <div className="pt-1">
-                <Link href="/categories">
-                    <Button 
-                      size="lg" 
-                      className="bg-white hover:bg-orange-50 text-orange-600 hover:text-orange-700 px-10 py-3 text-base font-bold rounded-full shadow-lg hover:shadow-xl transition-all duration-300 hover:scale-102 transform border border-orange-200/50 hover:border-orange-300/50"
-                    >
-                      {getString('hero.expertise.cta')}
-                    </Button>
-                  </Link>
+                <div className="flex items-center gap-1.5">
+                  <Award className="w-4 h-4 text-orange-500" />
+                  <span className="font-medium">Experts certifiés</span>
                 </div>
               </div>
-
-              {/* Right Column - Empty */}
-              <div className="bg-transparent"></div>
             </div>
           </div>
         </div>
       </section>
 
       {/* Intro / Value Proposition */}
-      <section className="py-16 bg-white">
+      <section className="pt-8 pb-16 bg-white">
         <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
           <p className="text-sm font-semibold uppercase tracking-[0.3em] text-orange-500 mb-3">
             {getString('homepage.intro.eyebrow')}

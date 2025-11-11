@@ -245,8 +245,6 @@ const CategoryPage: React.FC = () => {
 
   return (
     <Layout categories={categories}>
-      {/* Hero Section removed as requested */}
-
       {/* Top Products Showcase */}
       {categoryContent?.top3Products && (
         <div
@@ -254,7 +252,7 @@ const CategoryPage: React.FC = () => {
           ref={topProductsRef}
           className="bg-white border-b border-orange-100"
         >
-          <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+          <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6 md:py-8 lg:py-10">
             <Top3Products
               title={categoryContent.top3Products.title}
               products={categoryContent.top3Products.products}
@@ -272,8 +270,8 @@ const CategoryPage: React.FC = () => {
                 <div className="relative w-full h-56 sm:h-72 md:h-80 overflow-hidden rounded-[32px]">
                   <div className="md:hidden relative h-full">
                     <Image
-                      src="/hero4.png"
-                      alt={`${category?.name || getString('categoryPage.imageAlt.guide')} visuel 2`}
+                      src="/hero2.png"
+                      alt={`${category?.name || getString('categoryPage.imageAlt.guide')} visuel`}
                       fill
                       className="object-cover"
                       style={{ objectPosition: 'center 50%' }}
@@ -284,7 +282,7 @@ const CategoryPage: React.FC = () => {
                   <div className="hidden md:block relative h-full">
                     <Image
                       src="/hero3.png"
-                      alt={`${category?.name || getString('categoryPage.imageAlt.guide')} visuel 2`}
+                      alt={`${category?.name || getString('categoryPage.imageAlt.guide')} visuel`}
                       fill
                       className="object-cover"
                       style={{ objectPosition: 'center 50%' }}

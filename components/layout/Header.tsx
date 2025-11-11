@@ -606,45 +606,45 @@ const Header: React.FC<HeaderProps> = ({
         <nav className="hidden md:flex items-start justify-between border-t border-gray-200 bg-white min-h-[60px]">
           <div className="flex items-start justify-center w-full px-4 lg:px-8 py-2">
             <div className="flex flex-wrap items-center justify-center gap-x-1 gap-y-2 lg:gap-x-2">
-              {optimalCategories.map((category, categoryIndex) => {
-                const subcategories = getSubcategories(category.categoryId || 0);
-                const hasSubcategories = subcategories.length > 0;
-                const isFirstCategory = categoryIndex === 0;
-                const isLastCategory = categoryIndex === optimalCategories.length - 1;
-                
-                return (
-                  <div
-                    key={category.categoryId || 0}
-                    className="relative group"
-                    onMouseEnter={() => hasSubcategories && handleDropdownEnter(category.categoryId || 0)}
-                    onMouseLeave={handleDropdownLeave}
-                  >
-                    <Link
-                      href={`/category/${category.slug}`}
+            {optimalCategories.map((category, categoryIndex) => {
+              const subcategories = getSubcategories(category.categoryId || 0);
+              const hasSubcategories = subcategories.length > 0;
+              const isFirstCategory = categoryIndex === 0;
+              const isLastCategory = categoryIndex === optimalCategories.length - 1;
+              
+              return (
+                <div
+                  key={category.categoryId || 0}
+                  className="relative group"
+                  onMouseEnter={() => hasSubcategories && handleDropdownEnter(category.categoryId || 0)}
+                  onMouseLeave={handleDropdownLeave}
+                >
+            <Link
+              href={`/category/${category.slug}`}
                       className="flex items-center gap-1.5 px-3 lg:px-4 py-2.5 text-sm font-medium text-gray-700 hover:text-gray-900 transition-all duration-200 relative group/item rounded-md hover:bg-gray-50"
-                    >
+            >
                       <span className="whitespace-nowrap relative">
-                        {category.name || category.categoryNameCanonical}
+                {category.name || category.categoryNameCanonical}
                         {/* Hover underline effect */}
                         <span className="absolute bottom-0 left-0 w-0 h-0.5 bg-gray-900 transition-all duration-300 group-hover/item:w-full"></span>
-                      </span>
-                      {hasSubcategories && (
-                        <svg
+              </span>
+                    {hasSubcategories && (
+                      <svg
                           className={`w-3.5 h-3.5 text-gray-400 transition-all duration-200 flex-shrink-0 ${
                             activeDropdown === (category.categoryId || 0) 
                               ? 'rotate-180 text-gray-600' 
                               : 'group-hover/item:text-gray-600'
                           }`}
-                          fill="none"
-                          stroke="currentColor"
-                          viewBox="0 0 24 24"
+                        fill="none"
+                        stroke="currentColor"
+                        viewBox="0 0 24 24"
                           strokeWidth={2.5}
-                        >
-                          <path strokeLinecap="round" strokeLinejoin="round" d="M19 9l-7 7-7-7" />
-                        </svg>
-                      )}
-                    </Link>
-                    
+                      >
+                        <path strokeLinecap="round" strokeLinejoin="round" d="M19 9l-7 7-7-7" />
+                      </svg>
+                    )}
+                  </Link>
+                  
                     {/* Active indicator */}
                     {activeDropdown === (category.categoryId || 0) && (
                       <div className="absolute bottom-0 left-0 right-0 h-0.5 bg-gray-900 rounded-full"></div>
@@ -653,84 +653,84 @@ const Header: React.FC<HeaderProps> = ({
                     {/* Enhanced Dropdown Menu - Always Visible When Active */}
                     {hasSubcategories && activeDropdown === (category.categoryId || 0) && subcategories.length > 0 && (() => {
                       // Split subcategories into columns (max 7 per column for better spacing)
-                      const maxPerColumn = 7;
-                      const columns: typeof subcategories[] = [];
-                      for (let i = 0; i < subcategories.length; i += maxPerColumn) {
-                        columns.push(subcategories.slice(i, i + maxPerColumn));
-                      }
+                    const maxPerColumn = 7;
+                    const columns: typeof subcategories[] = [];
+                    for (let i = 0; i < subcategories.length; i += maxPerColumn) {
+                      columns.push(subcategories.slice(i, i + maxPerColumn));
+                    }
                       // Increase width to accommodate longer category names - wider columns for full text
                       const columnWidth = 320; // Increased from 280 to show full names
                       const dropdownWidth = columns.length > 1 
                         ? `${Math.min(columns.length * columnWidth, 1200)}px` 
                         : `${columnWidth}px`;
-                      
-                      // Determine positioning based on category position
+                    
+                    // Determine positioning based on category position
                       let positioningClass = 'left-1/2 -translate-x-1/2'; // Default: centered
-                      if (isFirstCategory) {
-                        positioningClass = 'left-0'; // First: align to left
-                      } else if (isLastCategory) {
-                        positioningClass = 'right-0'; // Last: align to right
-                      }
-                      
-                      return (
-                        <div 
+                    if (isFirstCategory) {
+                      positioningClass = 'left-0'; // First: align to left
+                    } else if (isLastCategory) {
+                      positioningClass = 'right-0'; // Last: align to right
+                    }
+                    
+                    return (
+                      <div 
                           className={`absolute top-full ${positioningClass} pt-3 z-[100]`}
                           style={{ 
                             width: dropdownWidth
                           }}
-                          onMouseEnter={() => handleDropdownEnter(category.categoryId || 0)}
-                          onMouseLeave={handleDropdownLeave}
-                        >
+                      onMouseEnter={() => handleDropdownEnter(category.categoryId || 0)}
+                      onMouseLeave={handleDropdownLeave}
+                    >
                           {/* Dropdown container with shadow */}
                           <div className="bg-white rounded-lg shadow-2xl border border-gray-200 overflow-hidden opacity-100 transform translate-y-0 transition-all duration-200">
                             {/* Dropdown header with subtle background */}
                             <div className="bg-gradient-to-r from-gray-50 to-white px-6 py-3.5 border-b border-gray-100">
                               <h3 className="text-sm font-semibold text-gray-900">
-                                {category.name || category.categoryNameCanonical}
-                              </h3>
-                            </div>
-                            
-                            {/* Dropdown items in columns */}
+                            {category.name || category.categoryNameCanonical}
+                          </h3>
+                        </div>
+                        
+                          {/* Dropdown items in columns */}
                             {subcategories.length > 0 && (
                               <div className="py-2 flex max-h-[480px] overflow-y-auto">
-                                {columns.map((column, columnIndex) => (
-                                  <div 
-                                    key={columnIndex}
+                            {columns.map((column, columnIndex) => (
+                              <div 
+                                key={columnIndex}
                                     className={`${columnIndex < columns.length - 1 ? 'border-r border-gray-100 pr-2' : ''}`}
                                     style={{ minWidth: '280px' }}
-                                  >
+                              >
                                     {column.map((subcategory) => {
-                                      const sampleProduct = subcategoryProducts[subcategory.categoryId || 0];
-                                      return (
-                                        <Link
-                                          key={subcategory.categoryId}
-                                          href={`/category/${subcategory.slug}`}
+                            const sampleProduct = subcategoryProducts[subcategory.categoryId || 0];
+                            return (
+                              <Link
+                                key={subcategory.categoryId}
+                                href={`/category/${subcategory.slug}`}
                                           className="group/item flex items-start gap-3 px-4 py-2.5 text-sm text-gray-700 hover:text-gray-900 hover:bg-gray-50 transition-colors duration-150"
-                                        >
+                              >
                                           {/* Product Image Thumbnail */}
                                           <div className="flex-shrink-0 w-10 h-10 rounded-md overflow-hidden bg-gray-100 border border-gray-200 mt-0.5">
-                                            {sampleProduct?.imagePaths && sampleProduct.imagePaths.length > 0 ? (
-                                              <Image
-                                                src={sampleProduct.imagePaths[0]}
-                                                alt={sampleProduct.title || subcategory.name || ''}
+                                  {sampleProduct?.imagePaths && sampleProduct.imagePaths.length > 0 ? (
+                                    <Image
+                                      src={sampleProduct.imagePaths[0]}
+                                      alt={sampleProduct.title || subcategory.name || ''}
                                                 width={40}
                                                 height={40}
                                                 className="w-full h-full object-cover group-hover/item:scale-105 transition-transform duration-150"
-                                                loading="lazy"
+                                      loading="lazy"
                                                 sizes="40px"
-                                              />
-                                            ) : (
+                                    />
+                                  ) : (
                                               <div className="w-full h-full flex items-center justify-center bg-gray-50">
-                                                <Package className="w-4 h-4 text-gray-400" />
-                                              </div>
-                                            )}
-                                          </div>
-                                          
+                                      <Package className="w-4 h-4 text-gray-400" />
+                                    </div>
+                                  )}
+                                </div>
+                                
                                           {/* Category Name - Full width, no truncation, allows wrapping */}
                                           <span className="flex-1 text-sm font-medium group-hover/item:text-gray-900 leading-snug pr-2 whitespace-normal">
-                                            {subcategory.name || subcategory.categoryNameCanonical}
-                                          </span>
-                                          
+                                  {subcategory.name || subcategory.categoryNameCanonical}
+                                </span>
+                                
                                           {/* Arrow indicator */}
                                           <svg 
                                             className="w-4 h-4 text-gray-400 opacity-0 group-hover/item:opacity-100 group-hover/item:translate-x-0.5 transition-all duration-150 flex-shrink-0 mt-0.5" 
@@ -739,13 +739,13 @@ const Header: React.FC<HeaderProps> = ({
                                             viewBox="0 0 24 24" 
                                             strokeWidth={2}
                                           >
-                                            <path strokeLinecap="round" strokeLinejoin="round" d="M9 5l7 7-7 7" />
-                                          </svg>
-                                        </Link>
-                                      );
-                                    })}
-                                  </div>
-                                ))}
+                                  <path strokeLinecap="round" strokeLinejoin="round" d="M9 5l7 7-7 7" />
+                                </svg>
+                              </Link>
+                            );
+                          })}
+                        </div>
+                            ))}
                               </div>
                             )}
                             
@@ -760,14 +760,14 @@ const Header: React.FC<HeaderProps> = ({
                                   <path strokeLinecap="round" strokeLinejoin="round" d="M9 5l7 7-7 7" />
                                 </svg>
                               </Link>
-                            </div>
-                          </div>
-                        </div>
-                      );
-                    })()}
-                  </div>
-                );
-              })}
+                      </div>
+                    </div>
+                      </div>
+                    );
+                  })()}
+                </div>
+              );
+            })}
             </div>
           </div>
         </nav>
@@ -778,94 +778,94 @@ const Header: React.FC<HeaderProps> = ({
             {/* Mobile Search */}
             <div className="p-4 border-b border-gray-200 bg-gray-50">
               <form onSubmit={handleSearchSubmit}>
-                <div className="relative">
-                  <input
-                    type="text"
-                    value={searchQuery}
-                    onChange={(e) => setSearchQuery(e.target.value)}
-                    placeholder={getString('header.search.placeholder')}
+              <div className="relative">
+                <input
+                  type="text"
+                  value={searchQuery}
+                  onChange={(e) => setSearchQuery(e.target.value)}
+                  placeholder={getString('header.search.placeholder')}
                     className="w-full pl-4 pr-12 py-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-gray-900 focus:border-transparent bg-white text-sm font-medium placeholder:text-gray-500 shadow-sm"
-                  />
-                  <button
-                    type="submit"
+                />
+                <button
+                  type="submit"
                     className="absolute right-4 top-1/2 transform -translate-y-1/2 text-gray-400 hover:text-gray-600 transition-colors"
-                  >
-                    <Search className="w-5 h-5" />
-                  </button>
-                </div>
-              </form>
+                >
+                  <Search className="w-5 h-5" />
+                </button>
+              </div>
+            </form>
             </div>
 
             {/* Mobile Navigation */}
             <nav className="py-1 max-h-[calc(100vh-200px)] overflow-y-auto">
-              {optimalCategories.map((category) => {
-                const subcategories = getSubcategories(category.categoryId || 0);
-                const hasSubcategories = subcategories.length > 0;
-                const isExpanded = expandedMobileCategories.has(category.categoryId || 0);
-                
-                return (
+                {optimalCategories.map((category) => {
+                  const subcategories = getSubcategories(category.categoryId || 0);
+                  const hasSubcategories = subcategories.length > 0;
+                  const isExpanded = expandedMobileCategories.has(category.categoryId || 0);
+                  
+                  return (
                   <div key={category.categoryId} className="border-b border-gray-100 last:border-b-0">
                     <div className="flex items-center justify-between group">
-                      <Link
-                        href={`/category/${category.slug}`}
+                <Link
+                  href={`/category/${category.slug}`}
                         className="flex-1 text-gray-700 hover:text-gray-900 font-semibold text-sm py-4 px-4 hover:bg-gray-50 transition-colors duration-150"
-                        onClick={() => setIsMobileMenuOpen(false)}
-                      >
-                        {category.name || category.categoryNameCanonical}
-                      </Link>
-                      {hasSubcategories && (
-                        <button
-                          onClick={() => toggleMobileCategory(category.categoryId || 0)}
+                  onClick={() => setIsMobileMenuOpen(false)}
+                >
+                  {category.name || category.categoryNameCanonical}
+                        </Link>
+                        {hasSubcategories && (
+                          <button
+                            onClick={() => toggleMobileCategory(category.categoryId || 0)}
                           className="p-4 text-gray-400 hover:text-gray-600 transition-all duration-200 hover:bg-gray-50"
-                        >
-                          <svg
-                            className={`w-5 h-5 transition-transform duration-300 ${isExpanded ? 'rotate-180' : ''}`}
-                            fill="none"
-                            stroke="currentColor"
-                            viewBox="0 0 24 24"
-                            strokeWidth={2.5}
                           >
-                            <path strokeLinecap="round" strokeLinejoin="round" d="M19 9l-7 7-7-7" />
-                          </svg>
-                        </button>
-                      )}
-                    </div>
+                            <svg
+                            className={`w-5 h-5 transition-transform duration-300 ${isExpanded ? 'rotate-180' : ''}`}
+                              fill="none"
+                              stroke="currentColor"
+                              viewBox="0 0 24 24"
+                            strokeWidth={2.5}
+                            >
+                              <path strokeLinecap="round" strokeLinejoin="round" d="M19 9l-7 7-7-7" />
+                            </svg>
+                          </button>
+                        )}
+                      </div>
                       
                     {/* Mobile Subcategories - Improved */}
-                    {hasSubcategories && isExpanded && (
+                      {hasSubcategories && isExpanded && (
                       <div className="bg-gray-50/50 border-t border-gray-100">
-                        {subcategories.map((subcategory) => {
-                          const sampleProduct = subcategoryProducts[subcategory.categoryId || 0];
-                          return (
-                            <Link
-                              key={subcategory.categoryId}
-                              href={`/category/${subcategory.slug}`}
+                          {subcategories.map((subcategory) => {
+                            const sampleProduct = subcategoryProducts[subcategory.categoryId || 0];
+                            return (
+                              <Link
+                                key={subcategory.categoryId}
+                                href={`/category/${subcategory.slug}`}
                               className="flex items-center gap-3 text-gray-600 hover:text-gray-900 font-medium text-sm py-3 px-6 hover:bg-white transition-colors duration-150 border-l-[3px] border-transparent hover:border-gray-300 group/item"
-                              onClick={() => setIsMobileMenuOpen(false)}
-                            >
-                              {/* Product Image */}
+                                onClick={() => setIsMobileMenuOpen(false)}
+                              >
+                                {/* Product Image */}
                               <div className="flex-shrink-0 w-8 h-8 rounded-md overflow-hidden bg-gray-200 border border-gray-300">
-                                {sampleProduct?.imagePaths && sampleProduct.imagePaths.length > 0 ? (
-                                  <Image
-                                    src={sampleProduct.imagePaths[0]}
-                                    alt={sampleProduct.title || subcategory.name || ''}
+                                  {sampleProduct?.imagePaths && sampleProduct.imagePaths.length > 0 ? (
+                                    <Image
+                                      src={sampleProduct.imagePaths[0]}
+                                      alt={sampleProduct.title || subcategory.name || ''}
                                     width={32}
                                     height={32}
                                     className="w-full h-full object-cover group-hover/item:scale-105 transition-transform duration-150"
-                                    loading="lazy"
+                                      loading="lazy"
                                     sizes="32px"
-                                  />
-                                ) : (
+                                    />
+                                  ) : (
                                   <div className="w-full h-full flex items-center justify-center bg-gray-100">
                                     <Package className="w-3.5 h-3.5 text-gray-400" />
-                                  </div>
-                                )}
-                              </div>
-                              
-                              {/* Category Name */}
+                                    </div>
+                                  )}
+                                </div>
+                                
+                                {/* Category Name */}
                               <span className="flex-1 truncate">
-                                {subcategory.name || subcategory.categoryNameCanonical}
-                              </span>
+                                  {subcategory.name || subcategory.categoryNameCanonical}
+                                </span>
                               
                               {/* Arrow */}
                               <svg 
@@ -877,27 +877,27 @@ const Header: React.FC<HeaderProps> = ({
                               >
                                 <path strokeLinecap="round" strokeLinejoin="round" d="M9 5l7 7-7 7" />
                               </svg>
-                            </Link>
-                          );
-                        })}
-                      </div>
-                    )}
-                  </div>
-                );
-              })}
+                              </Link>
+                            );
+                          })}
+                        </div>
+                      )}
+                    </div>
+                  );
+                })}
               
               {/* Support Button */}
               <div className="border-t border-gray-200 bg-gray-50">
-                <button
-                  onClick={() => {
-                    setIsSupportOpen(true);
-                    setIsMobileMenuOpen(false);
-                  }}
+              <button
+                onClick={() => {
+                  setIsSupportOpen(true);
+                  setIsMobileMenuOpen(false);
+                }}
                   className="w-full text-gray-700 hover:text-gray-900 font-semibold text-sm py-4 px-4 hover:bg-white transition-colors duration-150 text-left flex items-center gap-2"
-                >
+              >
                   <MessageCircle className="w-5 h-5" />
-                  {getString('header.support')}
-                </button>
+{getString('header.support')}
+              </button>
               </div>
             </nav>
           </div>

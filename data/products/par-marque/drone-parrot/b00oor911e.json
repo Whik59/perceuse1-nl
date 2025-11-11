@@ -1,0 +1,48 @@
+{
+  "productId": "B00OOR911E",
+  "name": "Parrot - Pack Drone Quadricoptère Bebop + Skycontroller - Bleu",
+  "slug": "parrot-pack-drone-quadricoptere-bebop-skycontrolle",
+  "description": "Caméra Full HD avec objectif vision à 180° corrigé | Stabilité de vol 3 axes sans compromis | Application de pilotage gratuite FreeFlight 3 pour iOS et Android | Streaming vidéo en direct sur votre Smartphone ou Tablette | GPS embarqué : contrôle de vol et retour automatique",
+  "shortDescription": "Parrot - Pack Drone Quadricoptère Bebop + Skycontroller - Bleu",
+  "price": "36,82",
+  "compareAtPrice": 42,
+  "images": [
+    "https://m.media-amazon.com/images/I/81h+UrvEHYL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/81Le1lZ13hL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/71-a+QkR6KL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/81JEzv7eXAL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/81vMW3qlTzL._AC_SL1500_.jpg"
+  ],
+  "videos": [],
+  "category": "Drones Parrot",
+  "tags": [
+    "marque : parrot",
+    "drones parrot"
+  ],
+  "amazonUrl": "https://amazon.fr/dp/B00OOR911E/?tag=clickclickh01-21",
+  "amazonASIN": "B00OOR911E",
+  "affiliateId": "clickclickh01-21",
+  "originalAmazonTitle": "Parrot - Pack Drone Quadricoptère Bebop + Skycontroller - Bleu",
+  "amazonPrice": "36,82€",
+  "amazonRating": 3.1,
+  "amazonReviewCount": 126,
+  "brand": "Marque : Parrot",
+  "seo": {
+    "title": "",
+    "description": "",
+    "keywords": []
+  },
+  "reviews": {
+    "averageRating": 3.1,
+    "totalReviews": 126,
+    "breakdown": {
+      "1": 2,
+      "2": 3,
+      "3": 10,
+      "4": 25,
+      "5": 60
+    }
+  },
+  "publish": false,
+  "publishAt": "2025-11-30T12:10:57.000Z"
+}

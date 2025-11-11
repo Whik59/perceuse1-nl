@@ -117,7 +117,7 @@ def generate_author_image(output_path):
             for attempt in range(max_retries):
                 try:
                     response = client.models.generate_content(
-                        model="gemini-2.5-flash-preview-09-2025
+                        model="gemini-2.5-flash
 -image-preview",
                         contents=[prompt],
                         config=types.GenerateContentConfig(

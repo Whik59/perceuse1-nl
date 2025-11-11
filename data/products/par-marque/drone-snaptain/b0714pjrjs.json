@@ -1,0 +1,48 @@
+{
+  "productId": "B0714PJRJS",
+  "name": "Mondo Motors, 1 Drone",
+  "slug": "mondo-motors-1-drone",
+  "description": "L’ultra drone \"x30.0 Storm\" est un drone équipé d’une caméra FPV avec système Wi-Fi pour visualiser en temps réel les photos et vidéos captées (fonctionne sous iOS et Android). | Cet appareil se contrôle avec sa télécommande 2, 4GHz. Résolution caméra: 300p. Batterie: li-poly 3, 7V 500mAh. Rechargement de la batterie via un câble USB (fourni). fréquence: 2, 4 GHz. | Fonction (Headless): en activant cette fonction, le drone se déplace comme si l’avant était dans l’alignement de la télécommande. Portée: 50M. Effets lumineux (Leds de couleur) | Produit de haute qualité",
+  "shortDescription": "Mondo Motors, 1 Drone",
+  "price": "39,99",
+  "compareAtPrice": 45,
+  "images": [
+    "https://m.media-amazon.com/images/I/71ikLi+chBL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/81LOyb90LpL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/81pRPYum3DL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/61iCrCFA1yL._AC_SL1000_.jpg",
+    "https://m.media-amazon.com/images/I/61Sm9LJPLXL._AC_SL1000_.jpg"
+  ],
+  "videos": [],
+  "category": "Drones Snaptain",
+  "tags": [
+    "marque : mondo motors",
+    "drones snaptain"
+  ],
+  "amazonUrl": "https://amazon.fr/dp/B0714PJRJS/?tag=clickclickh01-21",
+  "amazonASIN": "B0714PJRJS",
+  "affiliateId": "clickclickh01-21",
+  "originalAmazonTitle": "Mondo Motors, 1 Drone",
+  "amazonPrice": "39,99€",
+  "amazonRating": 3.7,
+  "amazonReviewCount": 17,
+  "brand": "Marque : Mondo Motors",
+  "seo": {
+    "title": "",
+    "description": "",
+    "keywords": []
+  },
+  "reviews": {
+    "averageRating": 3.7,
+    "totalReviews": 17,
+    "breakdown": {
+      "1": 2,
+      "2": 3,
+      "3": 10,
+      "4": 25,
+      "5": 60
+    }
+  },
+  "publish": false,
+  "publishAt": "2025-12-01T12:10:57.000Z"
+}

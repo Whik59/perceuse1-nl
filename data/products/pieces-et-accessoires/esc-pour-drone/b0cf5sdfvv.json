@@ -1,0 +1,48 @@
+{
+  "productId": "B0CF5SDFVV",
+  "name": "ESC 45A Contrôleur de Vitesse électronique 4 En 1 48 MHz Vitesse électronique Quadrirotor à Double Espacement des Trous RC Drone contrôleur de Vitesse électronique pour Drone",
+  "slug": "esc-45a-controleur-de-vitesse-electronique-4-en-1-",
+  "description": "Puce de Commande Principale: la puce de commande principale EMF8BB21F16G a une fréquence de fonctionnement pouvant atteindre 48 MHz et intègre un circuit d'attaque 3 en 1 et des condensateurs céramiques haute fréquence importés de haute qualité. Fabriquées à l'aide d'un processus de production de circuits imprimés haut de gamme, les pastilles sont dotées d'un revêtement de bord métallisé pour éviter tout détachement accidentel en cours d'utilisation. Avec une épaisseur de 3 onces et une conception de plaque à six couches, la génération de chaleur est considérablement réduite, ce qui se traduit par une efficacité et des performances accrues | ESC 45A Haute Performance: Ce produit est intégré avec quatre ESC 45A haute performance, avec un double espacement des trous. Grâce à son haut degré d'intégration, l'ESC occupe un volume compact comparable à celui d'un engin de déplacement standard, ce qui rend les processus d'installation et de câblage exceptionnellement simples. Conçu spécifiquement pour les traverseurs de course, cette taille et cette capacité incroyables garantissent des performances optimales et une grande facilité d'utilisation | Des Fonctions Riches : Utilisation du firmware BLHeli-S, performances puissantes, fonctions riches, et prise en charge d'une variété de façons de régler les paramètres ESC, ou de mettre à jour le firmware ESC (comme par le biais du câble de signal d'accélérateur, en utilisant d'autres cartes de développement, ou en utilisant le firmware cleanflight ou Betaflight pour régler ou mettre à jour l'ESC) | Moteur D'entraînement Matériel PWM : Le moteur PWM fonctionne avec un faible niveau de bruit et fournit une réponse fluide à l'accélérateur. Grâce à la technologie Damped Light et à la fonction de freinage régénératif, la décélération du moteur est plus sensible et plus efficace, ce qui améliore la précision du contrôle. En outre, la technologie de continuation active aide à récupérer l'énergie de la batterie, prolongeant ainsi la durée de la navigation et améliorant les performances globales | Anti-Interférence et Réponse Rapide : L'ESC prend en charge non seulement les modes d'accélération PWM traditionnels, tels que Oneshot125, Oneshot42 et les signaux d'accélération ultra-rapides Multshot, mais aussi les derniers modes d'accélération numériques dshot 150, 300 et 600 pour des capacités anti-interférences améliorées et des temps de réponse rapides. Les lignes d'entrée et de sortie sont fabriquées en fil de silicone souple, offrant une durabilité exceptionnelle et une résistance aux températures élevées. Ce matériau facilite également la soudure et garantit une connexion sûre et fiable",
+  "shortDescription": "ESC 45A Contrôleur de Vitesse électronique 4 En 1 48 MHz Vitesse électronique Quadrirotor à Double E",
+  "price": "57,09",
+  "compareAtPrice": 65,
+  "images": [
+    "https://m.media-amazon.com/images/I/61yHZf2V9iL._AC_SL1200_.jpg",
+    "https://m.media-amazon.com/images/I/710-+3ix1WL._AC_SL1000_.jpg",
+    "https://m.media-amazon.com/images/I/61G6ovEvHvL._AC_SL1000_.jpg",
+    "https://m.media-amazon.com/images/I/71OvektCU8L._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/71EIvAeoSvL._AC_SL1500_.jpg"
+  ],
+  "videos": [],
+  "category": "ESC (Contrôleurs de Vitesse) pour drone",
+  "tags": [
+    "marque : zlxhdl",
+    "esc (contrôleurs de vitesse) pour drone"
+  ],
+  "amazonUrl": "https://amazon.fr/dp/B0CF5SDFVV/?tag=clickclickh01-21",
+  "amazonASIN": "B0CF5SDFVV",
+  "affiliateId": "clickclickh01-21",
+  "originalAmazonTitle": "ESC 45A Contrôleur de Vitesse électronique 4 En 1 48 MHz Vitesse électronique Quadrirotor à Double Espacement des Trous RC Drone contrôleur de Vitesse électronique pour Drone",
+  "amazonPrice": "57,09€",
+  "amazonRating": 0,
+  "amazonReviewCount": 41,
+  "brand": "Marque : ZLXHDL",
+  "seo": {
+    "title": "",
+    "description": "",
+    "keywords": []
+  },
+  "reviews": {
+    "averageRating": 0,
+    "totalReviews": 41,
+    "breakdown": {
+      "1": 2,
+      "2": 3,
+      "3": 10,
+      "4": 25,
+      "5": 60
+    }
+  },
+  "publish": false,
+  "publishAt": "2025-12-22T12:10:57.000Z"
+}

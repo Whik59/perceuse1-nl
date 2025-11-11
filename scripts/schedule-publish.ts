@@ -140,18 +140,46 @@ async function main() {
     }
   }
 
-  // 2) Collect products from data/products/*.json
-  const productFiles = fs.existsSync(productsDir)
-    ? fs.readdirSync(productsDir).filter(f => f.endsWith('.json'))
-    : [];
+  // 2) Collect products from data/products/**/*.json (recursively)
   const products: { slug: string; filePath: string }[] = [];
-  for (const fileName of productFiles) {
-    const fp = path.join(productsDir, fileName);
-    const data = readJson<any>(fp);
-    if (!data) continue;
-    const slug: string = data.slug || fileName.replace(/\.json$/i, '').toLowerCase();
-    products.push({ slug, filePath: fp });
+  let filteredByReviews = 0;
+  let filteredByReviewAnalysis = 0;
+  
+  function collectProductsRecursively(dir: string): void {
+    if (!fs.existsSync(dir)) return;
+    
+    const entries = fs.readdirSync(dir, { withFileTypes: true });
+    
+    for (const entry of entries) {
+      const fullPath = path.join(dir, entry.name);
+      
+      if (entry.isDirectory()) {
+        // Recursively search subdirectories
+        collectProductsRecursively(fullPath);
+      } else if (entry.isFile() && entry.name.endsWith('.json')) {
+        const data = readJson<any>(fullPath);
+        if (!data) continue;
+        
+        // Filter: Only include products with more than 200 reviews (same as getProducts.ts)
+        const reviewCount = parseInt(String(data.amazonReviewCount || data.reviews?.totalReviews || 0));
+        if (reviewCount <= 200) {
+          filteredByReviews++;
+          continue; // Skip products with ≤ 200 reviews
+        }
+        
+        // Filter: Only include products with reviewAnalysis (AI-generated reviews)
+        if (!data.reviewAnalysis) {
+          filteredByReviewAnalysis++;
+          continue; // Skip products without AI-generated review analysis
+        }
+        
+        const slug: string = data.slug || entry.name.replace(/\.json$/i, '').toLowerCase();
+        products.push({ slug, filePath: fullPath });
+      }
+    }
   }
+  
+  collectProductsRecursively(productsDir);
 
   // 3) Build schedule: categories first, then products
   const catSlots = nextSlots(flatCategories.length, Math.max(1, DAILY_CATEGORIES), START_DATE, INTERVAL_MINUTES);
@@ -226,6 +254,11 @@ async function main() {
   console.log(`\nScheduling complete${DRY_RUN ? ' (dry-run)' : ''}.`);
   console.log(`  Categories scheduled: ${flatCategories.length} (daily ${DAILY_CATEGORIES})`);
   console.log(`  Products scheduled:   ${products.length} (daily ${DAILY_PRODUCTS})`);
+  if (filteredByReviews > 0 || filteredByReviewAnalysis > 0) {
+    console.log(`  Products filtered out:`);
+    if (filteredByReviews > 0) console.log(`    - ${filteredByReviews} with ≤ 200 reviews`);
+    if (filteredByReviewAnalysis > 0) console.log(`    - ${filteredByReviewAnalysis} without reviewAnalysis`);
+  }
   console.log(`  First slot:           ${isoAt(START_DATE)}`);
   if (!DRY_RUN) console.log(`  Queue written:        ${queueOutPath}`);
 }

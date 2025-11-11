@@ -1,0 +1,48 @@
+{
+  "productId": "B0179JFAYU",
+  "name": "Parrot - Drone Quadricoptère Bebop 2 - Rouge/Noir",
+  "slug": "parrot-drone-quadricoptere-bebop-2-rougenoir",
+  "description": "Pour joueurs exigeants | Produit performant | Pour joueurs exigeants | Produit performant",
+  "shortDescription": "Parrot - Drone Quadricoptère Bebop 2 - Rouge/Noir",
+  "price": "135,99",
+  "compareAtPrice": 156,
+  "images": [
+    "https://m.media-amazon.com/images/I/51Va1AwzstL._AC_SL1000_.jpg",
+    "https://m.media-amazon.com/images/I/51TSEB7lq2L._AC_SL1000_.jpg",
+    "https://m.media-amazon.com/images/I/51z4kPoLqgL._AC_SL1000_.jpg",
+    "https://m.media-amazon.com/images/I/61Wv-1zEMKL._AC_SL1000_.jpg",
+    "https://m.media-amazon.com/images/I/31tR4cIvF9L._AC_.jpg"
+  ],
+  "videos": [],
+  "category": "Drones Parrot",
+  "tags": [
+    "marque : parrot",
+    "drones parrot"
+  ],
+  "amazonUrl": "https://amazon.fr/dp/B0179JFAYU/?tag=clickclickh01-21",
+  "amazonASIN": "B0179JFAYU",
+  "affiliateId": "clickclickh01-21",
+  "originalAmazonTitle": "Parrot - Drone Quadricoptère Bebop 2 - Rouge/Noir",
+  "amazonPrice": "135,99€",
+  "amazonRating": 3.1,
+  "amazonReviewCount": 106,
+  "brand": "Marque : Parrot",
+  "seo": {
+    "title": "",
+    "description": "",
+    "keywords": []
+  },
+  "reviews": {
+    "averageRating": 3.1,
+    "totalReviews": 106,
+    "breakdown": {
+      "1": 2,
+      "2": 3,
+      "3": 10,
+      "4": 25,
+      "5": 60
+    }
+  },
+  "publish": false,
+  "publishAt": "2025-11-30T12:10:57.000Z"
+}

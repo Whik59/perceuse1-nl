@@ -216,6 +216,15 @@ const ProductDetailPage: React.FC = () => {
           throw new Error('Product not found');
         }
         const productData = await response.json();
+        
+        // Additional client-side check: Verify product has > 200 reviews and reviewAnalysis
+        const reviewCount = productData.amazonReviewCount || productData.reviews?.totalReviews || 0;
+        if (reviewCount <= 200 || !productData.reviewAnalysis) {
+          // Product doesn't meet requirements - redirect to 404
+          window.location.href = '/404';
+          return;
+        }
+        
         setProduct(productData);
         
         // Initialize selected variations with defaults
@@ -544,7 +553,8 @@ const ProductDetailPage: React.FC = () => {
   const maxQuantity = getMaxQuantity();
   const isOutOfStock = maxQuantity === 0;
   
-  // Generate consistent discount percentage based on product slug (30-35%)
+  // Generate consistent discount percentage based on product slug (25-35%)
+  // Always generate an artificial original price to show discount
   const getConsistentDiscount = (slug: string) => {
     let hash = 0;
     for (let i = 0; i < slug.length; i++) {
@@ -552,16 +562,14 @@ const ProductDetailPage: React.FC = () => {
       hash = ((hash << 5) - hash) + char;
       hash = hash & hash; // Convert to 32-bit integer
     }
-    return 30 + (Math.abs(hash) % 6); // Returns 30-35
+    return 25 + (Math.abs(hash) % 11); // Returns 25-35
   };
   
-  const fakeDiscountPercentage = compareAtPrice && compareAtPrice > currentPrice 
-    ? getConsistentDiscount(slug) 
-    : 0;
-  const fakeCompareAtPrice = fakeDiscountPercentage > 0
-    ? Math.round(currentPrice / (1 - fakeDiscountPercentage / 100) * 100) / 100
-    : compareAtPrice;
-  const savings = fakeCompareAtPrice && fakeCompareAtPrice > currentPrice ? fakeCompareAtPrice - currentPrice : 0;
+  // Always generate artificial discount (real price is currentPrice, create higher original price)
+  const fakeDiscountPercentage = getConsistentDiscount(slug);
+  // Calculate artificial original price: originalPrice = currentPrice / (1 - discountPercent / 100)
+  const fakeCompareAtPrice = Math.round((currentPrice / (1 - fakeDiscountPercentage / 100)) * 100) / 100;
+  const savings = fakeCompareAtPrice - currentPrice;
 
   // Generate fallback values for missing properties
   const productData = product as Product & { 
@@ -1475,14 +1483,14 @@ const ProductDetailPage: React.FC = () => {
                         
                         {/* Column 3: Price & 24h Timer */}
                         <div className="flex-shrink-0 text-right">
-                          {product?.onSale && (
+                          {product?.onSale && product.compareAtPrice && product.compareAtPrice > product.basePrice && (
                             <div className="flex flex-col items-end space-y-1">
                               <div className="flex items-center space-x-1">
                                 <span className="text-sm text-gray-500 line-through">
-                                  {formatCurrency(product.basePrice * 1.43)}
+                                  {formatCurrency(product.compareAtPrice)}
                                 </span>
                                 <span className="bg-red-500 text-white text-sm font-bold px-2 py-1 rounded-lg">
-                                  -30%
+                                  -{Math.round(((product.compareAtPrice - product.basePrice) / product.compareAtPrice) * 100)}%
                                 </span>
                               </div>
                               <div className="flex items-center space-x-1">
@@ -1512,7 +1520,7 @@ const ProductDetailPage: React.FC = () => {
                         </div>
                         <div>
                           <div className="font-bold text-gray-700 text-base">{getString('product.ourShop')}</div>
-                          <div className="text-lg font-bold text-gray-600">{formatCurrency(product.basePrice * 1.3)}</div>
+                          <div className="text-lg font-bold text-gray-600">{formatCurrency(product.compareAtPrice && product.compareAtPrice > product.basePrice ? product.compareAtPrice : product.basePrice * 1.3)}</div>
                         </div>
                       </div>
                       <div className="bg-gray-400 text-white font-bold px-4 py-2 rounded-lg cursor-not-allowed opacity-50 text-sm">
@@ -1552,13 +1560,13 @@ const ProductDetailPage: React.FC = () => {
                           <div className="flex items-center space-x-1">
                             <div className="flex flex-col">
                               <span className="text-lg font-bold text-gray-900">{formatCurrency(product.basePrice)}</span>
-                              {product?.onSale && (
+                              {product?.onSale && product.compareAtPrice && product.compareAtPrice > product.basePrice && (
                                 <div className="flex items-center space-x-1 mt-0.5">
                                   <span className="text-xs text-gray-500 line-through">
-                                    {formatCurrency(product.basePrice * 1.43)}
+                                    {formatCurrency(product.compareAtPrice)}
                                   </span>
                                   <span className="bg-red-500 text-white text-xs font-bold px-1.5 py-0.5 rounded">
-                                    -30%
+                                    -{Math.round(((product.compareAtPrice - product.basePrice) / product.compareAtPrice) * 100)}%
                                   </span>
                                 </div>
                               )}
@@ -1587,7 +1595,7 @@ const ProductDetailPage: React.FC = () => {
                       </div>
                       <div>
                         <div className="font-bold text-gray-700 text-sm">{getString('product.ourShop')}</div>
-                        <div className="text-base font-bold text-gray-600">{formatCurrency(product.basePrice * 1.3)}</div>
+                        <div className="text-base font-bold text-gray-600">{formatCurrency(product.compareAtPrice && product.compareAtPrice > product.basePrice ? product.compareAtPrice : product.basePrice * 1.3)}</div>
                       </div>
                     </div>
                     <div className="bg-gray-400 text-white font-bold px-3 py-1.5 rounded-lg cursor-not-allowed opacity-50 text-xs">

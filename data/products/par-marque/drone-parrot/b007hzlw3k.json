@@ -1,0 +1,45 @@
+{
+  "productId": "B007HZLW3K",
+  "name": "Parrot Carène extérieure sans couleur pour AR.DRONE 2.0",
+  "slug": "parrot-carene-exterieure-sans-couleur-pour-ardrone",
+  "description": "<b>Description du produit</b>: Parrot - PF070050AA | <b>Type de produit</b>: Carène extérieure | <b>Compatible</b>: Pour AR.DRONE 2.0 | <b>Description du produit</b>: Parrot - PF070050AA | <b>Type de produit</b>: Carène extérieure",
+  "shortDescription": "Parrot Carène extérieure sans couleur pour AR.DRONE 2.0",
+  "price": "18,00",
+  "compareAtPrice": 20,
+  "images": [
+    "https://m.media-amazon.com/images/I/417oNBojxXL._AC_SL1072_.jpg",
+    "https://m.media-amazon.com/images/I/31sTisVFzvL._AC_.jpg"
+  ],
+  "videos": [],
+  "category": "Drones Parrot",
+  "tags": [
+    "marque : parrot",
+    "drones parrot"
+  ],
+  "amazonUrl": "https://amazon.fr/dp/B007HZLW3K/?tag=clickclickh01-21",
+  "amazonASIN": "B007HZLW3K",
+  "affiliateId": "clickclickh01-21",
+  "originalAmazonTitle": "Parrot Carène extérieure sans couleur pour AR.DRONE 2.0",
+  "amazonPrice": "18,00€",
+  "amazonRating": 4.2,
+  "amazonReviewCount": 24,
+  "brand": "Marque : Parrot",
+  "seo": {
+    "title": "",
+    "description": "",
+    "keywords": []
+  },
+  "reviews": {
+    "averageRating": 4.2,
+    "totalReviews": 24,
+    "breakdown": {
+      "1": 2,
+      "2": 3,
+      "3": 10,
+      "4": 25,
+      "5": 60
+    }
+  },
+  "publish": false,
+  "publishAt": "2025-11-30T12:10:57.000Z"
+}

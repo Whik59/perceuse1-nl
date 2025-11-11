@@ -1,0 +1,48 @@
+{
+  "productId": "B09PV86XXY",
+  "name": "BETAFPV Frsky LiteRadio 3 Remote Control Radio Transmitter with Nano Bay for External TX Module, Support FPV Simulator BETAFPV Configurator V2 Firmware Update Joystick Calibration for FPV Quad-Mode 2",
+  "slug": "betafpv-frsky-literadio-3-remote-control-radio-tra",
+  "description": "Configurateur BETAFPV Soutien: le Configurator BETAFPV V2 est un outil open-source pour les drones BetaFPV et les télécommandes. Il prend en charge Windows, MacOS et Linux (Debian). Les pilotes peuvent facilement ajuster les paramètres pour les performances de vol optimisées. IMPORTANT: N'allumez pas l'émetteur lorsqu'il est connecté au PC, car cela désactivera le port USB | Soutien Simulateur FPV: expérimentez la flexibilité ultime avec Literadio 3, votre passerelle vers des simulateurs FPV populaires tels que Velocidrone, Repoldoff, TRYP, DRL, DCL, etc. Il est également compatible avec le simulateur de vol DJI. Que vous soyez sur un bureau, un appareil Android ou une tablette, Literadio 3 assure une compatibilité transparente sur toutes les plateformes | Mise à jour pris en charge du micrologiciel: BETAFPV a publié le nouveau micrologiciel pour la télécommande de la série Literadio, apportant de nouvelles fonctionnalités et améliorations. Les pilotes peuvent flasher le dernier firmware pour profiter des nouvelles fonctionnalités. Veuillez d'abord confirmer la version du firmware et le télécharger | Batterie et module de charge intégrés: équipé d'une batterie intégrée de 2000mAh 1s et d'un module de charge intégré, il peut être chargé via USB et peut fonctionner jusqu'à 15 heures sans module externe. Pendant ce temps, un avertissement de faible puissance est conçu pour indiquer une batterie faible. Il indique une batterie faible et doit être rechargée lorsque la lumière bleue clignote lentement et que le buzzer bip en continu | Module TX Externe: Literadio 3 dispose d'un nouveau design avec une nano-baie qui prend en charge le module TX externe (protocole ELRS / CRSF / TBS uniquement). Veuillez noter que le module externe doit prendre en charge le protocole CRSF lorsque vous utilisez d'autres marques si vous êtes prêt à installer le module Nano externe TBS",
+  "shortDescription": "BETAFPV Frsky LiteRadio 3 Remote Control Radio Transmitter with Nano Bay for External TX Module, Sup",
+  "price": "54,99",
+  "compareAtPrice": 63,
+  "images": [
+    "https://m.media-amazon.com/images/I/518zxxKWLqL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/710R4WTD81L._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/71TFmemc4UL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/71hrdiCcBdL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/61SVXbpyAAL._AC_SL1500_.jpg"
+  ],
+  "videos": [],
+  "category": "Drones Nano",
+  "tags": [
+    "visiter la boutique betafpv",
+    "drones nano"
+  ],
+  "amazonUrl": "https://amazon.fr/dp/B09PV86XXY/?tag=clickclickh01-21",
+  "amazonASIN": "B09PV86XXY",
+  "affiliateId": "clickclickh01-21",
+  "originalAmazonTitle": "BETAFPV Frsky LiteRadio 3 Remote Control Radio Transmitter with Nano Bay for External TX Module, Support FPV Simulator BETAFPV Configurator V2 Firmware Update Joystick Calibration for FPV Quad-Mode 2",
+  "amazonPrice": "54,99€",
+  "amazonRating": 4.2,
+  "amazonReviewCount": 115,
+  "brand": "Visiter la boutique BETAFPV",
+  "seo": {
+    "title": "",
+    "description": "",
+    "keywords": []
+  },
+  "reviews": {
+    "averageRating": 4.2,
+    "totalReviews": 115,
+    "breakdown": {
+      "1": 2,
+      "2": 3,
+      "3": 10,
+      "4": 25,
+      "5": 60
+    }
+  },
+  "publish": false,
+  "publishAt": "2025-12-09T12:10:57.000Z"
+}

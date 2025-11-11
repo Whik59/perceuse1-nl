@@ -163,20 +163,20 @@ def main():
         else:
             print("⚠️  Continuing with next step...")
     
-    # Step 5: AI Product Enhancement
-    if not args.skip_products and not args.skip_product_enhancement:
+    # Step 5: AI Category Enhancement
+    if not args.skip_categories:
         total_steps += 1
-        command = f'python scripts/ai-product-enhancer.py --language {args.language} --mode {args.product_mode} --workers {args.product_workers}'
-        if run_command(command, "Step 5: AI Product Enhancement"):
+        command = f'python scripts/ai_category_enhancer.py --language {args.language} --all'
+        if run_command(command, "Step 5: AI Category Enhancement"):
             success_count += 1
         else:
             print("⚠️  Continuing with next step...")
     
-    # Step 6: AI Category Enhancement
-    if not args.skip_categories:
+    # Step 6: AI Product Enhancement
+    if not args.skip_products and not args.skip_product_enhancement:
         total_steps += 1
-        command = f'python scripts/ai_category_enhancer.py --language {args.language} --all'
-        if run_command(command, "Step 6: AI Category Enhancement"):
+        command = f'python scripts/ai-product-enhancer.py --language {args.language} --mode {args.product_mode} --workers {args.product_workers}'
+        if run_command(command, "Step 6: AI Product Enhancement"):
             success_count += 1
         else:
             print("⚠️  Continuing with next step...")

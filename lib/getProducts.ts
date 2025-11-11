@@ -2,6 +2,7 @@ import fs from 'fs';
 import path from 'path';
 import { Product } from './types';
 import { memoryCache, CACHE_KEYS } from './cache';
+import { parseEuropeanPrice } from './utils';
 
 const productsDirectory = path.join(process.cwd(), 'data/products');
 
@@ -61,6 +62,17 @@ export const getProducts = (includeUnpublished = false): Product[] => {
             const fileContents = fs.readFileSync(fullPath, 'utf8');
             const productData = JSON.parse(fileContents);
 
+            // Filter: Only include products with more than 200 reviews (same as AI enhancer)
+            const reviewCount = parseInt(String(productData.amazonReviewCount || productData.reviews?.totalReviews || 0));
+            if (reviewCount <= 200) {
+              continue; // Skip products with ≤ 200 reviews
+            }
+            
+            // Filter: Only include products with reviewAnalysis (AI-generated reviews)
+            if (!productData.reviewAnalysis) {
+              continue; // Skip products without AI-generated review analysis
+            }
+
             // Add publish status from the data file
             const transformedProduct = transformProductData(productData, productData.slug || entry.name.replace('.json', ''));
             if (transformedProduct) {
@@ -90,7 +102,7 @@ export const getProducts = (includeUnpublished = false): Product[] => {
   }
 };
 
-export const getProductBySlug = (slug: string, includeUnpublished = false): Product | null => {
+export const getProductBySlug = (slug: string, includeUnpublished = false, includeLowReviewProducts = false): Product | null => {
   // Check cache first
   const cacheKey = CACHE_KEYS.PRODUCTS_BY_SLUG(slug);
   const cached = memoryCache.get<Product>(cacheKey);
@@ -117,6 +129,18 @@ export const getProductBySlug = (slug: string, includeUnpublished = false): Prod
           if (fs.existsSync(filePath)) {
             const fileContents = fs.readFileSync(filePath, 'utf8');
             const productData = JSON.parse(fileContents);
+            
+            // Filter: Only return products with more than 200 reviews (same as AI enhancer)
+            // This filter applies regardless of includeUnpublished status
+            const reviewCount = parseInt(String(productData.amazonReviewCount || productData.reviews?.totalReviews || 0));
+            if (!includeLowReviewProducts && reviewCount <= 200) {
+              return null; // Skip products with ≤ 200 reviews (only allow if explicitly requested)
+            }
+            
+            // Filter: Only return products with reviewAnalysis (AI-generated reviews)
+            if (!includeLowReviewProducts && !productData.reviewAnalysis) {
+              return null; // Skip products without AI-generated review analysis
+            }
             
             // Transform and cache
             const product = transformProductData(productData, slug);
@@ -164,6 +188,18 @@ export const getProductBySlug = (slug: string, includeUnpublished = false): Prod
             // Check if this is the product we're looking for
             const productSlug = productData.slug || entry.name.replace('.json', '');
             if (productSlug === slug) {
+              // Filter: Only return products with more than 200 reviews (same as AI enhancer)
+              // This filter applies regardless of includeUnpublished status
+              const reviewCount = parseInt(String(productData.amazonReviewCount || productData.reviews?.totalReviews || 0));
+              if (!includeLowReviewProducts && reviewCount <= 200) {
+                return null; // Skip products with ≤ 200 reviews (only allow if explicitly requested)
+              }
+              
+              // Filter: Only return products with reviewAnalysis (AI-generated reviews)
+              if (!includeLowReviewProducts && !productData.reviewAnalysis) {
+                return null; // Skip products without AI-generated review analysis
+              }
+              
               // Transform and cache
               const product = transformProductData(productData, productSlug);
               if (product) {
@@ -208,9 +244,9 @@ function transformProductData(productData: any, slug: string): Product | null {
     shortDescription: productData.shortDescription || productData.description?.substring(0, 200) || '',
     longDescription: productData.description || '',
     categoryIds: [],
-    basePrice: parseFloat(productData.price?.toString().replace(/[€,]/g, '') || '0'),
-    compareAtPrice: productData.compareAtPrice,
-    onSale: productData.compareAtPrice > 0,
+    basePrice: parseEuropeanPrice(productData.price),
+    compareAtPrice: typeof productData.compareAtPrice === 'number' ? productData.compareAtPrice : parseEuropeanPrice(productData.compareAtPrice),
+    onSale: (typeof productData.compareAtPrice === 'number' ? productData.compareAtPrice : parseEuropeanPrice(productData.compareAtPrice)) > 0,
     salePercentage: productData.salePercentage,
     variations: productData.variations || [],
     imagePaths: productData.images || [`/products/${slug}.jpg`],
@@ -227,6 +263,10 @@ function transformProductData(productData: any, slug: string): Product | null {
       breakdown: { 5: 10, 4: 3, 3: 1, 2: 1, 1: 0 }
     },
     tags: productData.tags || [],
+    // AI enhanced fields
+    faq: productData.faq || [],
+    reviewAnalysis: productData.reviewAnalysis || null,
+    quickReview: productData.quickReview || null,
     relatedProducts: productData.relatedProducts || [],
     crossSellProducts: productData.crossSellProducts || [],
     featured: productData.featured || false,
@@ -237,7 +277,7 @@ function transformProductData(productData: any, slug: string): Product | null {
     amazonUrl: productData.amazonUrl || `https://amazon.fr/dp/PLACEHOLDER?tag=friteuseexp-21`,
     amazonASIN: productData.amazonASIN || productData.productId,
     originalAmazonTitle: productData.originalAmazonTitle,
-    amazonPrice: parseFloat(productData.amazonPrice?.toString().replace(/[€,]/g, '') || productData.price?.toString().replace(/[€,]/g, '') || '0'),
+    amazonPrice: parseEuropeanPrice(productData.amazonPrice || productData.price),
     amazonRating: productData.amazonRating,
     amazonReviewCount: productData.amazonReviewCount,
     affiliateId: productData.affiliateId || 'friteuseexp-21',

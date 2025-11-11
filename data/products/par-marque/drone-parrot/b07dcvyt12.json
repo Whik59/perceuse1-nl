@@ -1,0 +1,44 @@
+{
+  "productId": "B07DCVYT12",
+  "name": "Parrot Anafi – Batterie Intelligente (7.6V, Lipo, 2 cellules, 2700 mAh, autonomie : 25 Min, USB-C) - Gris",
+  "slug": "parrot-anafi-batterie-intelligente-76v-lipo-2-cell",
+  "description": "Rechargeable en USB-C (câble USB-A vers USB-C) - câble non fourni | Batterie Intelligente : vérifiez le niveau de charge de votre batterie d'une simple pression | 25 min de temps de vol supplémentaire | Compatible avec les drone suivants : Anafi, Anafi work, Anafi Therma | Rechargeable en USB-C (câble USB-A vers USB-C) - câble non fourni",
+  "shortDescription": "Parrot Anafi – Batterie Intelligente (7.6V, Lipo, 2 cellules, 2700 mAh, autonomie : 25 Min, USB-C) -",
+  "price": "88,90",
+  "compareAtPrice": 102,
+  "images": [
+    "https://m.media-amazon.com/images/I/51X978JF8WL._AC_UL320_.jpg"
+  ],
+  "videos": [],
+  "category": "Drones Parrot",
+  "tags": [
+    "marque : parrot",
+    "drones parrot"
+  ],
+  "amazonUrl": "https://amazon.fr/dp/B07DCVYT12/?tag=clickclickh01-21",
+  "amazonASIN": "B07DCVYT12",
+  "affiliateId": "clickclickh01-21",
+  "originalAmazonTitle": "Parrot Anafi – Batterie Intelligente (7.6V, Lipo, 2 cellules, 2700 mAh, autonomie : 25 Min, USB-C) - Gris",
+  "amazonPrice": "88,90€",
+  "amazonRating": 4.3,
+  "amazonReviewCount": 10,
+  "brand": "Marque : Parrot",
+  "seo": {
+    "title": "",
+    "description": "",
+    "keywords": []
+  },
+  "reviews": {
+    "averageRating": 4.3,
+    "totalReviews": 10,
+    "breakdown": {
+      "1": 2,
+      "2": 3,
+      "3": 10,
+      "4": 25,
+      "5": 60
+    }
+  },
+  "publish": false,
+  "publishAt": "2025-11-30T12:10:57.000Z"
+}
