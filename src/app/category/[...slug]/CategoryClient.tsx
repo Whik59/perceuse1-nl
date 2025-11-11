@@ -627,7 +627,7 @@ const CategoryClient: React.FC<CategoryClientProps> = ({ category, categories, p
               <div className="relative w-full h-56 sm:h-72 md:h-80 rounded-3xl overflow-hidden shadow-lg ring-4 ring-orange-100">
                 <Image
                   src="/hero3.png"
-                  alt={category?.name || 'Catégorie airfryer'}
+                  alt={category?.name || getString('categoryPage.imageAlt.category')}
                   fill
                   className="object-cover"
                   sizes="(max-width: 768px) 100vw, 768px"

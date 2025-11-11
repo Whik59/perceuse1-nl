@@ -201,7 +201,7 @@ const HomeClient: React.FC<HomeClientProps> = ({ categories }) => {
               {getString('homepage.intro.description')}
             </p>
           </div>
-
+          
           <div className="mt-10 grid gap-6 md:grid-cols-3">
             {introBullets.map((bullet: { title: string; description: string }, index: number) => {
               const Icon = introIcons[index % introIcons.length];
@@ -222,8 +222,8 @@ const HomeClient: React.FC<HomeClientProps> = ({ categories }) => {
                 </div>
               );
             })}
-          </div>
-        </div>
+                                    </div>
+                                </div>
       </section>
 
       {/* Authority / Proof Section */}
@@ -248,8 +248,8 @@ const HomeClient: React.FC<HomeClientProps> = ({ categories }) => {
                   </li>
                 ))}
               </ul>
-            </div>
-
+                              </div>
+                              
             <div className="grid gap-4 sm:grid-cols-3">
               {authorityStats.map((stat: { value: string; label: string }) => (
                 <div
@@ -258,15 +258,15 @@ const HomeClient: React.FC<HomeClientProps> = ({ categories }) => {
                 >
                   <span className="text-3xl font-extrabold text-orange-600">
                     {stat.value}
-                  </span>
+                                  </span>
                   <p className="mt-2 text-xs font-semibold uppercase tracking-[0.2em] text-slate-500">
                     {stat.label}
                   </p>
+                            </div>
+                        ))}
+                      </div>
+                    </div>
                 </div>
-              ))}
-            </div>
-          </div>
-        </div>
       </section>
 
       {/* FAQ Preview */}
@@ -279,7 +279,7 @@ const HomeClient: React.FC<HomeClientProps> = ({ categories }) => {
             <p className="mt-3 text-base text-slate-600 leading-relaxed">
               {getString('homepage.faqPreview.subtitle')}
             </p>
-          </div>
+            </div>
 
           <div className="mt-10 space-y-4">
             {faqQuestions.map((faq: { question: string; answer: string }) => (
@@ -296,7 +296,7 @@ const HomeClient: React.FC<HomeClientProps> = ({ categories }) => {
               </div>
             ))}
           </div>
-
+          
         </div>
       </section>
 
@@ -326,7 +326,7 @@ const HomeClient: React.FC<HomeClientProps> = ({ categories }) => {
           </div>
         </section>
       )}
-
+      
       {/* Author Section */}
       <section className="py-16 bg-gray-50">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">

@@ -365,7 +365,11 @@ export const generateProductReviewSnippet = (productSlug: string, productTitle: 
  * @param market - The market code (e.g., "fr", "de", "es")
  * @returns Amazon search URL with affiliate tag
  */
-export const getAmazonSearchUrl = (keyword: string, market: string = 'fr'): string => {
+export const getAmazonSearchUrl = (
+  keyword: string, 
+  market: string = 'fr',
+  priceRange?: { lowPrice: number; highPrice?: number | null }
+): string => {
   // Load country config
   let countryConfig: any;
   try {
@@ -394,6 +398,23 @@ export const getAmazonSearchUrl = (keyword: string, market: string = 'fr'): stri
   // Encode keyword for URL
   const encodedKeyword = encodeURIComponent(keyword);
   
-  // Build Amazon search URL with affiliate tag
-  return `https://www.${domain}/s?k=${encodedKeyword}&tag=${affiliateTag}`;
+  // Build base Amazon search URL with affiliate tag
+  let url = `https://www.${domain}/s?k=${encodedKeyword}&tag=${affiliateTag}`;
+  
+  // Add price filters if priceRange is provided
+  // NOTE: priceRange values are in CENTS, but Amazon URLs use EUROS
+  // Convert cents to euros by dividing by 100
+  if (priceRange) {
+    const lowPriceEuros = Math.floor(priceRange.lowPrice / 100);
+    
+    if (priceRange.highPrice && priceRange.highPrice > 0) {
+      const highPriceEuros = Math.floor(priceRange.highPrice / 100);
+      url += `&low-price=${lowPriceEuros}&high-price=${highPriceEuros}`;
+    } else {
+      // Only minimum price (no upper limit)
+      url += `&low-price=${lowPriceEuros}`;
+    }
+  }
+  
+  return url;
 };

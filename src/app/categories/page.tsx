@@ -95,7 +95,7 @@ const CategoriesPage = async () => {
                 <ArrowRight className="h-4 w-4" />
               </div>
               <h2 className="text-xl font-semibold text-slate-900">
-                Guides airfryer les plus consultés
+                {getString('categoriesPage.interlinks.title')}
               </h2>
             </div>
 
@@ -198,9 +198,9 @@ const CategoriesPage = async () => {
       <section className="border-t border-slate-100 bg-white py-16">
         <div className="mx-auto max-w-5xl px-4 sm:px-6 lg:px-8">
           <div className="text-center">
-            <h2 className="text-3xl font-bold text-slate-900">FAQ catégories airfryer</h2>
+            <h2 className="text-3xl font-bold text-slate-900">{getString('categoriesPage.faqSection.title')}</h2>
             <p className="mt-3 text-base text-slate-600">
-              Nos réponses expertes pour trouver la gamme qui correspond à vos projets de cuisine.
+              {getString('categoriesPage.faqSection.subtitle')}
             </p>
           </div>
 

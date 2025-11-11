@@ -106,6 +106,12 @@ export interface Category {
   children?: Category[]; // For nested display
   faq?: FAQItem[]; // AI-generated FAQ for the category
   
+  // Price range for price subcategories (in cents)
+  priceRange?: {
+    lowPrice: number; // Price in cents (e.g., 5000 for 50€)
+    highPrice: number | null; // Price in cents, or null for no upper limit
+  };
+  
   // Publish control fields
   publish?: boolean;
   publishAt?: string; // ISO date string
@@ -124,6 +130,12 @@ export interface SubCategory {
   seo?: SEOData;
   productCount?: number;
   faq?: FAQItem[];
+  
+  // Price range for price subcategories (in cents)
+  priceRange?: {
+    lowPrice: number; // Price in cents (e.g., 10000 for 100€)
+    highPrice: number | null; // Price in cents, or null for no upper limit
+  };
   
   // Publish control fields
   publish?: boolean;

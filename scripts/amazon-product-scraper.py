@@ -174,7 +174,6 @@ class AmazonScraper:
     def rotate_session(self):
         """Rotate browser session to avoid detection"""
         with self.session_rotation_lock:
-            safe_print(f"  [ROTATION] Rotating browser session...")
             
             # Close current session
             if hasattr(self.session, 'close'):
@@ -193,7 +192,6 @@ class AmazonScraper:
             self.consecutive_503_errors = 0
             self.last_rotation_time = time.time()
             
-            safe_print(f"  [ROTATION] New session created")
     
     def should_rotate_session(self):
         """Check if session should be rotated"""
@@ -360,7 +358,6 @@ class AmazonScraper:
         """Make HTTP request with adaptive retry logic and CAPTCHA detection"""
         # Global delay before any request - ULTRA OPTIMIZED FOR MAXIMUM SPEED
         global_delay = random.uniform(0.3, 1.0)  # Reduced from 0.5-2s
-        safe_print(f"  [GLOBAL] Pre-request delay: {global_delay:.1f}s")
         time.sleep(global_delay)
         
         for attempt in range(retries):
@@ -376,7 +373,6 @@ class AmazonScraper:
                     # Minimal delays for retries while staying safe
                     delay = random.uniform(3, 6) + (attempt * 2)  # Reduced from 5-10s
                 
-                safe_print(f"  [DELAY] Attempt {attempt + 1}/{retries}: Waiting {delay:.1f}s before request...")
                 time.sleep(delay)
                 
                 # Simulate human behavior (less frequently)
@@ -391,7 +387,6 @@ class AmazonScraper:
                 
                 # Adaptive timeout based on attempt - slightly reduced
                 timeout = 12 + (attempt * 4)  # Reduced from 15+5s
-                safe_print(f"  [TIMEOUT] Using {timeout}s timeout for attempt {attempt + 1}")
                 
                 response = self.session.get(url, headers=headers, timeout=timeout)
                 
@@ -435,7 +430,6 @@ class AmazonScraper:
                         return None
                 
                 response.raise_for_status()
-                safe_print(f"  [SUCCESS] Request successful on attempt {attempt + 1}")
                 return response
                 
             except requests.exceptions.Timeout as e:
@@ -509,6 +503,15 @@ class AmazonScraper:
                             'recommended_products': 30,  # 25-30 products per subcategory
                             'description': subcat['description']
                         }
+                        
+                        # Add priceRange if it exists in the subcategory (for price subcategories)
+                        if 'priceRange' in subcat:
+                            subcategory['priceRange'] = subcat['priceRange']
+                            low_price = subcat['priceRange'].get('lowPrice', 0) / 100
+                            high_price = subcat['priceRange'].get('highPrice')
+                            high_price_display = high_price / 100 if high_price else '∞'
+                            safe_print(f"[PRICE] Loaded price range for '{subcat['name']}': {low_price}€ - {high_price_display}€")
+                        
                         categories.append(subcategory)
                         category_id_counter += 1
             
@@ -523,10 +526,19 @@ class AmazonScraper:
             safe_print(f"[ERROR] Error loading categories: {e}")
             return []
     
-    def search_products(self, keyword, page=1, fallback_mode=False):
-        """Search for products with advanced filtering and smart fallback"""
-        # Check cache first
-        cache_key = self.get_cache_key('search', f"{keyword}_{page}_{fallback_mode}")
+    def search_products(self, keyword, page=1, fallback_mode=False, price_range=None):
+        """Search for products with advanced filtering and smart fallback
+        Args:
+            keyword: Search keyword
+            page: Page number
+            fallback_mode: Use fallback search mode
+            price_range: Dict with 'lowPrice' and 'highPrice' in cents (e.g., {'lowPrice': 10000, 'highPrice': 20000})
+        """
+        # Check cache first (include price range in cache key)
+        price_key = ""
+        if price_range:
+            price_key = f"_price_{price_range.get('lowPrice', 0)}_{price_range.get('highPrice', 'none')}"
+        cache_key = self.get_cache_key('search', f"{keyword}_{page}_{fallback_mode}{price_key}")
         cached_result = self.get_cached_data(cache_key)
         if cached_result:
             safe_print(f"[CACHE] Using cached search results for '{keyword}' page {page}")
@@ -535,10 +547,29 @@ class AmazonScraper:
         # Build search URL with best seller sort using the domain from config
         domain = self.config.get('amazon_domain', f"amazon{self.config['amazon_tld']}")
             
-        # Sort by best sellers (salesrank) - "Meilleures ventes" in French
+        # Base URL with keyword and sort
         search_url = f"https://{domain}/s?k={keyword.replace(' ', '+')}&s=salesrank&page={page}&ref=sr_pg_{page}"
         
-        safe_print(f"[SEARCH] Page {page}: {search_url}")
+        # Add price filters if price_range is provided
+        if price_range:
+            low_price_cents = price_range.get('lowPrice', 0)
+            high_price_cents = price_range.get('highPrice')
+            
+            # Amazon price filter format: low-price and high-price in euros (not cents)
+            # Format: &low-price=50&high-price=100 (for 50€ to 100€)
+            # Convert cents to euros (divide by 100)
+            low_price_euros = low_price_cents / 100
+            if high_price_cents:
+                high_price_euros = high_price_cents / 100
+                search_url += f"&low-price={int(low_price_euros)}&high-price={int(high_price_euros)}"
+            else:
+                # No upper limit: only low-price (minimum price)
+                search_url += f"&low-price={int(low_price_euros)}"
+        
+        safe_print(f"\n{'='*80}")
+        safe_print(f"[SEARCH URL] Page {page}:")
+        safe_print(f"{search_url}")
+        safe_print(f"{'='*80}\n")
         
         response = self.make_request(search_url, retries=2)
         if not response:
@@ -710,16 +741,27 @@ class AmazonScraper:
             if price_range:
                 price_text = price_range.get_text().strip()
             
-            # Method 2: Combine price parts
+            # Method 2: Combine price parts (handle French format with spaces as thousand separators)
             if not price_text:
                 whole_elem = container.find('span', class_='a-price-whole')
+                decimal_elem = container.find('span', class_='a-price-decimal')
                 fraction_elem = container.find('span', class_='a-price-fraction')
                 currency_elem = container.find('span', class_='a-price-symbol')
                 
                 if whole_elem:
-                    price_text = whole_elem.get_text().strip()
+                    # Get whole part (may contain spaces as thousand separators, e.g., "1 149")
+                    whole_text = whole_elem.get_text().strip()
+                    price_text = whole_text
+                    
+                    # Add decimal separator if present
+                    if decimal_elem:
+                        price_text += decimal_elem.get_text().strip()
+                    
+                    # Add fraction part (decimal digits)
                     if fraction_elem:
                         price_text += fraction_elem.get_text().strip()
+                    
+                    # Add currency symbol if present
                     if currency_elem:
                         price_text += currency_elem.get_text().strip()
             
@@ -746,13 +788,22 @@ class AmazonScraper:
                         price_text = match.group(0)
                         break
             
-            # Extract numeric price value
+            # Extract numeric price value (handle French format: spaces as thousand separators, comma as decimal)
             if price_text:
-                price_match = re.search(r'(\d+[,\.]\d*)', price_text.replace(',', '.'))
+                # Remove currency symbols
+                price_clean = price_text.replace('€', '').replace('EUR', '').replace('euros', '').strip()
+                
+                # Handle French format: "1 149,00" -> 1149.00
+                # Remove spaces (thousand separators) and replace comma with dot
+                price_clean = price_clean.replace(' ', '').replace(',', '.')
+                
+                # Extract number
+                price_match = re.search(r'(\d+\.?\d*)', price_clean)
                 if price_match:
                     try:
                         price_value = float(price_match.group(1))
-                        product['price'] = f"{price_value}€"
+                        # Format as French price: "1149,00€"
+                        product['price'] = f"{price_value:.2f}€".replace('.', ',')
                     except:
                         product['price'] = price_text
                 else:
@@ -798,49 +849,39 @@ class AmazonScraper:
             for elem in review_elems:
                 text = elem.get_text()
                 if '(' in text and ')' in text:
-                    # Match patterns like "(1,234)" or "(1 234)" or "(1234)"
-                    review_match = re.search(r'\(([\d\s,]+)\)', text)
+                    # Match patterns like "(1,234)" or "(1 234)" or "(1234)" or "(2 k)"
+                    review_match = re.search(r'\(([\d\s,.]+k?)\)', text, re.I)
                     if review_match:
-                        try:
-                            count_str = review_match.group(1).replace(' ', '').replace(',', '')
-                            review_count = int(count_str)
-                            if review_count > 0:
-                                break
-                        except:
-                            continue
+                        count_text = review_match.group(1).strip()
+                        review_count = self.parse_review_count(count_text)
+                        if review_count > 0:
+                            break
             
             # Method 2: Look for review count in aria-label attributes
             if review_count == 0:
                 aria_labels = container.find_all(attrs={'aria-label': re.compile(r'ratings?|reviews?|avis', re.I)})
                 for elem in aria_labels:
                     aria_label = elem.get('aria-label', '')
-                    review_match = re.search(r'([\d,]+)', aria_label.replace(',', ''))
-                    if review_match:
-                        try:
-                            review_count = int(review_match.group(1))
-                            if review_count > 0:
-                                break
-                        except:
-                            continue
+                    if aria_label:
+                        review_count = self.parse_review_count(aria_label)
+                        if review_count > 0:
+                            break
             
             # Method 3: Look for review count in text content with patterns
             if review_count == 0:
                 all_text = container.get_text()
-                # Match patterns like "1,234 avis" or "1,234 reviews" or "1,234 ratings"
+                # Match patterns like "1,234 avis" or "1,234 reviews" or "2 k avis" or "(2 k)"
                 review_patterns = [
-                    r'([\d,]+)\s*(?:avis|reviews?|ratings?)',
-                    r'\(([\d,]+)\)',
+                    r'([\d.,\s]+k?)\s*(?:avis|reviews?|ratings?)',  # Handles "2 k avis"
+                    r'\(([\d.,\s]+k?)\)',  # Handles "(2 k)"
                 ]
                 for pattern in review_patterns:
                     review_match = re.search(pattern, all_text, re.I)
                     if review_match:
-                        try:
-                            count_str = review_match.group(1).replace(',', '')
-                            review_count = int(count_str)
-                            if review_count > 0:
-                                break
-                        except:
-                            continue
+                        count_text = review_match.group(1).strip()
+                        review_count = self.parse_review_count(count_text)
+                        if review_count > 0:
+                            break
             
             product['review_count'] = review_count
             
@@ -850,14 +891,7 @@ class AmazonScraper:
                 return None
             
             # Quality filtering (disabled - accept all products)
-            if rating == 0:
-                safe_print(f"  [INFO] No rating for '{title_text[:30]}...' - will scrape anyway")
-            elif rating < 1.0:
-                safe_print(f"  [INFO] Low rating ({rating}/5) for '{title_text[:30]}...' - will scrape anyway")
-            
             # Price will be extracted from product detail page, so no filtering here
-            if price_value == 0:
-                safe_print(f"  [INFO] No price on search page for '{title_text[:30]}...' - will get from product page")
             
             # Main image
             img_elem = container.find('img', class_='s-image')
@@ -1007,7 +1041,6 @@ class AmazonScraper:
         try:
             # Extract hiRes images (highest quality)
             hires_images = re.findall(r'"hiRes":"([^"]+)"', response_text)
-            safe_print(f"  [DEBUG] Found {len(hires_images)} hiRes images, using first 5")
             
             for img_url in hires_images[:5]:  # Limit to 5 images
                 clean_url = img_url.replace('\\/', '/')
@@ -1017,7 +1050,6 @@ class AmazonScraper:
             # If we don't have 5 images yet, get large images
             if len(carousel_images) < 5:
                 large_images = re.findall(r'"large":"([^"]+)"', response_text)
-                safe_print(f"  [DEBUG] Found {len(large_images)} large images, adding to reach 5 total")
                 
                 for img_url in large_images:
                     if len(carousel_images) >= 5:
@@ -1029,7 +1061,6 @@ class AmazonScraper:
             # If still not enough, get main images
             if len(carousel_images) < 5:
                 main_images = re.findall(r'"main":"([^"]+)"', response_text)
-                safe_print(f"  [DEBUG] Found {len(main_images)} main images, adding to reach 5 total")
                 
                 for img_url in main_images:
                     if len(carousel_images) >= 5:
@@ -1120,6 +1151,54 @@ class AmazonScraper:
         safe_print(f"  [OK] Extracted {len(final_images)} carousel images and {len(final_videos)} videos")
         return final_images, final_videos
     
+    def parse_review_count(self, text):
+        """
+        Parse review count from text, handling 'k' notation (thousands) and spaces
+        Examples: "2 k" -> 2000, "2,0 k" -> 2000, "2 000" -> 2000, "1,234" -> 1234
+        """
+        if not text:
+            return 0
+        
+        text_original = text.strip()
+        text_lower = text_original.lower()
+        
+        # Handle "k" notation (thousands) - e.g., "2 k", "2,0 k", "2.0k", "2,0k"
+        k_pattern = r'([\d.,\s]+)\s*k\b'
+        k_match = re.search(k_pattern, text_lower)
+        if k_match:
+            try:
+                # Extract number with comma or dot as decimal separator
+                num_str = k_match.group(1).strip()
+                # Remove all spaces (thousand separators)
+                num_str = re.sub(r'\s+', '', num_str)
+                # Replace comma with dot for decimal parsing (French format: "2,0" = 2.0)
+                num_str = num_str.replace(',', '.')
+                num_value = float(num_str)
+                # Convert to integer (multiply by 1000 for "k")
+                result = int(num_value * 1000)
+                return result
+            except Exception as e:
+                safe_print(f"  [WARNING] Could not parse k notation '{text_original}': {e}")
+        
+        # Handle regular numbers (no "k") - e.g., "2 000", "2,000", "2000"
+        # Remove all whitespace (including non-breaking spaces) and separators
+        num_str = re.sub(r'\s+', '', text_original)  # Remove all whitespace
+        # Try to extract number pattern
+        num_match = re.search(r'([\d,]+)', num_str)
+        if num_match:
+            try:
+                # Remove comma separators and convert to int
+                count_str = num_match.group(1).replace(',', '').replace('.', '')
+                if count_str:
+                    result = int(count_str)
+                    if result > 0:
+                        return result
+            except Exception as e:
+                safe_print(f"  [WARNING] Could not parse number '{text_original}': {e}")
+        
+        safe_print(f"  [WARNING] Could not parse review count from '{text_original}'")
+        return 0
+    
     def extract_review_count_from_detail_page(self, soup, response_text):
         """Extract review count from Amazon product detail page with multiple methods"""
         review_count = 0
@@ -1128,29 +1207,23 @@ class AmazonScraper:
         review_elem = soup.find('span', {'id': 'acrCustomerReviewText'})
         if review_elem:
             review_text = review_elem.get_text().strip()
-            # Extract number from text like "1,234 ratings" or "1.234 avis"
-            review_match = re.search(r'([\d.,]+)', review_text.replace(',', '').replace('.', ''))
-            if review_match:
-                try:
-                    review_count = int(review_match.group(1))
-                    return review_count
-                except:
-                    pass
+            review_count = self.parse_review_count(review_text)
+            if review_count > 0:
+                return review_count
         
         # Method 2: Look for review count in various span classes
         review_spans = soup.find_all('span', class_=re.compile(r'review|rating|avis', re.I))
         for span in review_spans:
-            text = span.get_text()
-            # Look for patterns like "(1,234)" or "1,234 avis" or "1,234 reviews"
-            review_match = re.search(r'\(?([\d.,]+)\)?\s*(?:avis|reviews?|ratings?)', text, re.I)
+            text = span.get_text().strip()
+            if not text:
+                continue
+            # Look for patterns like "(1,234)" or "1,234 avis" or "1,234 reviews" or "2 k avis"
+            review_match = re.search(r'\(?([\d.,\s]+k?)\)?\s*(?:avis|reviews?|ratings?)', text, re.I)
             if review_match:
-                try:
-                    count_str = review_match.group(1).replace(',', '').replace('.', '')
-                    review_count = int(count_str)
-                    if review_count > 0:
-                        return review_count
-                except:
-                    continue
+                count_text = review_match.group(1).strip()
+                review_count = self.parse_review_count(count_text)
+                if review_count > 0:
+                    return review_count
         
         # Method 3: Extract from response text using regex patterns
         try:
@@ -1178,34 +1251,112 @@ class AmazonScraper:
         for link in review_links:
             aria_label = link.get('aria-label', '')
             if aria_label:
-                review_match = re.search(r'([\d.,]+)', aria_label.replace(',', '').replace('.', ''))
-                if review_match:
-                    try:
-                        review_count = int(review_match.group(1))
-                        if review_count > 0:
-                            return review_count
-                    except:
-                        continue
+                review_count = self.parse_review_count(aria_label)
+                if review_count > 0:
+                    return review_count
         
         return review_count
     
     def extract_price_from_detail_page(self, soup):
-        """Extract price from Amazon product detail page with multiple methods"""
+        """Extract price from Amazon product detail page with multiple methods
+        Prioritizes main product price, not alternative seller prices
+        """
         price_text = ""
         price_value = 0
         
-        # Method 1: Main price display (most common)
-        price_elem = soup.find('span', class_='a-price-whole')
-        if price_elem:
-            price_text = price_elem.get_text().strip()
-            # Look for fraction part
-            fraction_elem = soup.find('span', class_='a-price-fraction')
-            if fraction_elem:
-                price_text += "." + fraction_elem.get_text().strip()
-            # Look for currency symbol
-            currency_elem = soup.find('span', class_='a-price-symbol')
-            if currency_elem:
-                price_text += currency_elem.get_text().strip()
+        # Method 1: Main price display - look for the primary price (not alternative sellers)
+        # The main price is usually in a div with id="corePriceDisplay_desktop_feature_div" or similar
+        # or in a span with class="a-price" that's not inside "olp" (Other Listings Price) sections
+        # Look for "Prix, page produit" text to identify the main price
+        
+        # Try to find the main price container first (avoid alternative sellers)
+        # Look for text containing "Prix, page produit" or "price" to find main price section
+        main_price_container = None
+        all_divs = soup.find_all('div')
+        for div in all_divs:
+            div_text = div.get_text().lower()
+            # Look for "prix, page produit" or similar main price indicators
+            if 'prix, page produit' in div_text or ('prix' in div_text and 'page produit' in div_text):
+                # Check if this div contains a price-whole element
+                if div.find('span', class_='a-price-whole'):
+                    main_price_container = div
+                    break
+        
+        # Fallback to standard price containers
+        if not main_price_container:
+            main_price_container = soup.find('div', {'id': 'corePriceDisplay_desktop_feature_div'})
+        if not main_price_container:
+            main_price_container = soup.find('div', {'id': 'price'})
+        if not main_price_container:
+            main_price_container = soup.find('div', class_=re.compile(r'price', re.I))
+        
+        # If we found a main price container, extract from it
+        if main_price_container:
+            price_elem = main_price_container.find('span', class_='a-price-whole')
+            if price_elem:
+                # Get whole part (may contain spaces as thousand separators, e.g., "1 149")
+                # Note: get_text() will include nested spans like a-price-decimal, so we get "1 149,"
+                whole_text = price_elem.get_text().strip()
+                
+                # Build price text from parts
+                price_text = whole_text
+                
+                # Check if decimal separator is already included (from nested a-price-decimal span)
+                # If not, look for it separately
+                if ',' not in price_text and '.' not in price_text:
+                    decimal_elem = main_price_container.find('span', class_='a-price-decimal')
+                    if decimal_elem:
+                        decimal_text = decimal_elem.get_text().strip()
+                        price_text += decimal_text
+                
+                # Look for fraction part (decimal digits)
+                fraction_elem = main_price_container.find('span', class_='a-price-fraction')
+                if fraction_elem:
+                    fraction_text = fraction_elem.get_text().strip()
+                    price_text += fraction_text
+                
+                # Look for currency symbol
+                currency_elem = main_price_container.find('span', class_='a-price-symbol')
+                if currency_elem:
+                    currency_text = currency_elem.get_text().strip()
+                    price_text += currency_text
+        
+        # Method 1b: If no main container found, try direct search but exclude "olp" (other listings)
+        if not price_text:
+            # Find all price-whole spans, but exclude those in "olp" sections (alternative sellers)
+            all_price_wholes = soup.find_all('span', class_='a-price-whole')
+            for price_elem in all_price_wholes:
+                # Check if this price is NOT in an alternative seller section
+                parent = price_elem.find_parent()
+                if parent:
+                    parent_text = parent.get_text().lower()
+                    # Skip if it's in an "autres vendeurs" or "other sellers" section
+                    if 'autres vendeurs' in parent_text or 'other sellers' in parent_text or 'olp' in str(parent.get('class', [])).lower():
+                        continue
+                    
+                    # This looks like the main price
+                    # Note: get_text() will include nested spans like a-price-decimal
+                    price_text = price_elem.get_text().strip()
+                    
+                    # Check if decimal separator is already included (from nested a-price-decimal span)
+                    # If not, look for it separately
+                    if ',' not in price_text and '.' not in price_text:
+                        decimal_elem = parent.find('span', class_='a-price-decimal')
+                        if decimal_elem:
+                            price_text += decimal_elem.get_text().strip()
+                    
+                    # Look for fraction part
+                    fraction_elem = parent.find('span', class_='a-price-fraction')
+                    if fraction_elem:
+                        price_text += fraction_elem.get_text().strip()
+                    
+                    # Look for currency symbol
+                    currency_elem = parent.find('span', class_='a-price-symbol')
+                    if currency_elem:
+                        price_text += currency_elem.get_text().strip()
+                    
+                    if price_text:
+                        break
         
         # Method 2: Price range (for products with multiple options)
         if not price_text:
@@ -1255,22 +1406,43 @@ class AmazonScraper:
                     price_text = match.group(0)
                     break
         
-        # Extract numeric price value
+        # Extract numeric price value (handle French format: spaces as thousand separators, comma as decimal)
         if price_text:
             # Handle price ranges (take the first price)
             if '-' in price_text:
                 price_text = price_text.split('-')[0].strip()
             
-            price_match = re.search(r'(\d+[,\.]\d*)', price_text.replace(',', '.'))
+            # Remove currency symbols
+            price_clean = price_text.replace('€', '').replace('EUR', '').replace('euros', '').strip()
+            
+            # Fix double commas (can happen if decimal separator is included twice)
+            price_clean = price_clean.replace(',,', ',').replace('..', '.')
+            
+            # Handle French format: "1 636,89" -> 1636.89
+            # Remove ALL types of spaces (including non-breaking spaces U+00A0, thin spaces, etc.)
+            # Use regex to remove all Unicode whitespace characters
+            price_clean = re.sub(r'\s+', '', price_clean)  # Remove all whitespace characters
+            # Replace comma with dot for decimal parsing
+            price_clean = price_clean.replace(',', '.')
+            
+            # Extract number - match the FULL number (not just first digit)
+            # Pattern: match all digits and decimal part
+            price_match = re.search(r'(\d+\.?\d*)', price_clean)
             if price_match:
+                matched_text = price_match.group(1)
                 try:
-                    price_value = float(price_match.group(1))
-                    return f"{price_value}€"
-                except:
+                    price_value = float(matched_text)
+                    # Format as French price: "1636,89€"
+                    formatted_price = f"{price_value:.2f}€".replace('.', ',')
+                    return formatted_price
+                except Exception as e:
+                    safe_print(f"  [WARNING] Could not convert price '{matched_text}' to float: {e}")
                     return price_text
             else:
+                safe_print(f"  [WARNING] No number pattern found in price text: '{price_clean}' (original: '{price_text}')")
                 return price_text
         
+        safe_print(f"  [WARNING] No price text found in detail page")
         return None
     
     def get_detailed_product_info(self, product):
@@ -1337,10 +1509,16 @@ class AmazonScraper:
         # Extract price from product detail page (more accurate than search results)
         detail_price = self.extract_price_from_detail_page(soup)
         if detail_price:
+            # Always use detail page price (it's more accurate)
+            old_price = product.get('price', 'N/A')
             product['price'] = detail_price
-            safe_print(f"  [PRICE] Updated price from product page: {detail_price}")
+            safe_print(f"  [PRICE] Updated price from product page: {old_price} -> {detail_price}")
         else:
-            safe_print(f"  [WARNING] No price found on product detail page")
+            # If no price found on detail page, keep search result price but warn
+            if product.get('price'):
+                safe_print(f"  [WARNING] No price found on product detail page, using search result price: {product.get('price')}")
+            else:
+                safe_print(f"  [WARNING] No price found on product detail page or search results")
         
         # Extract review count from product detail page (more accurate than search results)
         detail_review_count = self.extract_review_count_from_detail_page(soup, response.text)
@@ -1390,12 +1568,19 @@ class AmazonScraper:
         target_keywords = category.get('targetKeywords', [])
         recommended_products = category.get('recommended_products', 30)  # Default: 25-30 products per subcategory
         
+        # Get priceRange if this is a price subcategory
+        price_range = category.get('priceRange')
+        
         if not target_keywords:
             safe_print(f"[WARNING] No target keywords for {category_name}")
             return []
         
         safe_print(f"[TARGET] Keywords: {target_keywords}")
         safe_print(f"[TARGET] Recommended products: {recommended_products}")
+        if price_range:
+            low_price_display = price_range.get('lowPrice', 0) / 100
+            high_price_display = price_range.get('highPrice') / 100 if price_range.get('highPrice') else '∞'
+            safe_print(f"[PRICE] Price filter: {low_price_display}€ - {high_price_display}€")
         
         all_products = []
         
@@ -1416,8 +1601,8 @@ class AmazonScraper:
                         
                     safe_print(f"  [PAGE] Page {page} (need {recommended_products - len(all_products)} more products)...")
                     
-                    # Try normal search - returns first non-sponsored products in page order
-                    products_on_page = self.search_products(search_term, page, fallback_mode=False)
+                    # Try normal search with price range filter if available
+                    products_on_page = self.search_products(search_term, page, fallback_mode=False, price_range=price_range)
                     
                     if not products_on_page:
                         safe_print(f"  [WARNING] No products found on page {page}")
@@ -1668,6 +1853,44 @@ class AmazonScraper:
             if not asin:
                 safe_print(f"[WARNING] No ASIN found for product, skipping save")
                 return None
+            
+            # Validate price against category price range if this is a price category
+            price_range = category.get('priceRange')
+            if price_range:
+                try:
+                    # Get product price (convert to cents for comparison)
+                    product_price_str = product.get('price', '0').replace('€', '').replace(',', '.').replace(' ', '').strip()
+                    
+                    # If price is 0 or not available, trust Amazon's price filter and allow it
+                    # (Amazon already filtered by price, so unavailable prices are likely within range)
+                    if not product_price_str or product_price_str == '0' or not product_price_str.replace('.', '').isdigit():
+                        safe_print(f"[INFO] Product {asin} has no price shown, but came from price-filtered search - allowing (Amazon already filtered)")
+                        # Continue - trust Amazon's price filter
+                    else:
+                        product_price_cents = int(float(product_price_str) * 100)
+                        low_price_cents = price_range.get('lowPrice', 0)
+                        high_price_cents = price_range.get('highPrice')
+                        
+                        # Check if product price matches the category price range
+                        # Allow small tolerance (2%) for Amazon's price filter inaccuracy
+                        tolerance_cents = int(low_price_cents * 0.02) if low_price_cents > 0 else 0
+                        
+                        price_valid = True
+                        # Allow products slightly under threshold (within 2% tolerance)
+                        if product_price_cents < (low_price_cents - tolerance_cents):
+                            price_valid = False
+                        if high_price_cents and product_price_cents > high_price_cents:
+                            price_valid = False
+                        
+                        if not price_valid:
+                            product_price_euros = product_price_cents / 100
+                            low_price_euros = low_price_cents / 100
+                            high_price_euros = high_price_cents / 100 if high_price_cents else '∞'
+                            safe_print(f"[SKIP] Product price {product_price_euros}€ doesn't match category range {low_price_euros}€-{high_price_euros}€ for '{category.get('name')}'")
+                            return None
+                except Exception as e:
+                    safe_print(f"[WARNING] Could not validate price for product {asin}: {e}")
+                    # Continue anyway if price validation fails - trust Amazon's filter
             
             # Convert to site format
             site_product = self.convert_to_site_format(product, category)
@@ -2446,13 +2669,13 @@ if __name__ == "__main__":
     
     args = parser.parse_args()
     
-    safe_print("[START] Professional Amazon Product Scraper - ULTRA SPEED OPTIMIZED VERSION")
+    safe_print("[START] Professional Amazon Product Scraper - OPTIMIZED VERSION")
     safe_print("=" * 60)
     safe_print(f"[MARKET] Target country: {args.country.upper()}")
-    safe_print(f"[SPEED] Mode: ULTRA SPEED OPTIMIZED (Workers: 16, Delays: 0.3-1.0s, Session: 20 req)")
-    safe_print(f"[PERFORMANCE] Expected: 400-500 products in 15 minutes (27-33 products/min)")
     
     scraper = AmazonScraper(market=args.country)
+    safe_print(f"[SPEED] Mode: BALANCED (Workers: {scraper.max_workers}, Batch: 8, Delays: 1.3-3.5s, Session: {scraper.max_requests_per_session} req)")
+    safe_print(f"[PERFORMANCE] Processing categories in parallel with rate limiting for reliability")
     
     if not scraper.categories:
         safe_print("[ERROR] No categories found!")

@@ -108,6 +108,9 @@ class AIProductEnhancer:
         self.request_delay = 0.1  # Minimal delay for speed
         self.print_lock = Lock()  # Thread-safe printing
         
+        # Content cache for AI responses
+        self.content_cache = {}
+        
     def determine_enhancement_tier(self, product_data):
         """Determine enhancement quality tier based on product value"""
         price = safe_float(product_data.get('price', 0))
@@ -250,8 +253,7 @@ Respond ONLY with JSON array.
                 raise Exception("AI API key not configured - stopping script")
             
             genai.configure(api_key=API_KEY)
-            model = genai.GenerativeModel('gemini-2.5-flash-preview-09-2025
-')
+            model = genai.GenerativeModel('gemini-2.5-flash-preview-09-2025')
             
             # System prompt for target language
             language_name = self.language_map.get(self.output_language, self.output_language.title())
@@ -311,6 +313,7 @@ Respond ONLY with JSON array.
         cache_key = self.get_cache_key('name_optimization', product_data or {}) if product_data else None
         
         # Ultra-short prompt for speed
+        language_name = self.language_map.get(self.output_language, self.output_language.title())
         prompt = f"SEO name (60 chars) for: {original_name} in {language_name}"
         response = await self.get_ai_response_async(prompt, session_id, cache_key=cache_key)
         
@@ -420,6 +423,7 @@ Fragen über das tatsächliche Produkt: {product_name}"""
         cache_key = self.get_cache_key('short_description', product_data or {}) if product_data else None
         
         # Ultra-short prompt for speed
+        language_name = self.language_map.get(self.output_language, self.output_language.title())
         prompt = f"Short desc (100 chars) for: {product_name}, {price}€ in {language_name}"
         response = await self.get_ai_response_async(prompt, session_id, cache_key=cache_key)
         
@@ -641,7 +645,9 @@ Füge wichtige Spezifikationen für das Produkt hinzu:
         # Create a more specific prompt for FAQ generation with SEO focus
         features_text = "\n".join(features[:3]) if features else "Hochwertiges Produkt"
         
-        prompt = f"""Generiere genau 8 SEO-optimierte FAQ für dieses Produkt:
+        language_name = self.language_map.get(self.output_language, self.output_language.title())
+        
+        prompt = f"""Generate exactly 5 SEO-optimized FAQ questions and answers for this product in {language_name}:
 
 Produkt: {product_name}
 Preis: {price}€
@@ -935,7 +941,9 @@ Respond with ONLY the review text in {language_name}:"""
     
     
     def enhance_single_product(self, product_file):
-        """Enhance a single product file"""
+        """Enhance a single product file
+        Only processes products with amazonReviewCount > 200
+        """
         safe_print(f"\n[ENHANCE] Processing: {os.path.basename(product_file)}")
         
         try:
@@ -943,6 +951,16 @@ Respond with ONLY the review text in {language_name}:"""
             with open(product_file, 'r', encoding='utf-8') as f:
                 product = json.load(f)
             
+            # Check review count (should already be filtered, but verify)
+            review_count = safe_int(product.get('amazonReviewCount', 0))
+            if review_count == 0:
+                review_count = safe_int(product.get('review_count', 0))
+            if review_count == 0:
+                review_count = safe_int(product.get('reviews', {}).get('totalReviews', 0))
+            
+            if review_count <= 200:
+                safe_print(f"[SKIP] Product has only {review_count} reviews (need > 200)")
+                return False
             
             # Extract current data
             original_name = product.get('name', '')
@@ -952,6 +970,7 @@ Respond with ONLY the review text in {language_name}:"""
             specifications = product.get('specifications', {})
             
             safe_print(f"[ENHANCE] Original name: {original_name[:50]}...")
+            safe_print(f"[ENHANCE] Review count: {review_count}")
             
             # AI Enhancements
             enhanced_name = self.optimize_product_name(original_name)
@@ -998,36 +1017,92 @@ Respond with ONLY the review text in {language_name}:"""
             safe_print(f"[ERROR] Failed to enhance {product_file}: {e}")
             return False
     
+    def find_all_product_files(self):
+        """Recursively find all product JSON files in subdirectories"""
+        product_files = []
+        for root, dirs, files in os.walk(self.products_dir):
+            for file in files:
+                if file.endswith('.json') and not file.startswith('.'):
+                    product_files.append(os.path.join(root, file))
+        return product_files
+    
+    def filter_products_by_review_count(self, product_files, min_reviews=200):
+        """Filter products by review count and check for duplicates by ASIN"""
+        valid_products = []
+        seen_asins = set()
+        skipped_enhanced = 0
+        skipped_low_reviews = 0
+        skipped_duplicates = 0
+        
+        for file_path in product_files:
+            try:
+                with open(file_path, 'r', encoding='utf-8') as f:
+                    product = json.load(f)
+                    
+                    # Skip if already enhanced
+                    if product.get('enhanced', False):
+                        skipped_enhanced += 1
+                        continue
+                    
+                    # Get review count (check multiple possible fields)
+                    review_count = safe_int(product.get('amazonReviewCount', 0))
+                    if review_count == 0:
+                        review_count = safe_int(product.get('review_count', 0))
+                    if review_count == 0:
+                        review_count = safe_int(product.get('reviews', {}).get('totalReviews', 0))
+                    
+                    # Filter: Only process products with > 200 reviews
+                    if review_count <= min_reviews:
+                        skipped_low_reviews += 1
+                        continue
+                    
+                    # Check for duplicates by ASIN
+                    asin = product.get('amazonASIN', '').upper() or product.get('productId', '').upper()
+                    if not asin:
+                        # Try to extract ASIN from filename
+                        filename = os.path.basename(file_path)
+                        asin = filename.replace('.json', '').upper()
+                    
+                    if asin in seen_asins:
+                        skipped_duplicates += 1
+                        safe_print(f"[SKIP] Duplicate ASIN: {asin} (already processed)")
+                        continue
+                    
+                    seen_asins.add(asin)
+                    valid_products.append((file_path, product, review_count))
+                    
+            except Exception as e:
+                safe_print(f"[WARNING] Could not read {file_path}: {e}")
+                continue
+        
+        return valid_products, skipped_enhanced, skipped_low_reviews, skipped_duplicates
+    
     def enhance_all_products(self):
-        """Enhance all products in the products directory"""
+        """Enhance all products in the products directory (only products with > 200 reviews)"""
         safe_print("[START] AI Product Enhancement")
         safe_print("=" * 60)
+        safe_print("[FILTER] Only processing products with amazonReviewCount > 200")
+        safe_print("[FILTER] Checking for duplicates by ASIN")
         
-        # Find all product JSON files (skip already enhanced ones)
-        product_files = []
-        skipped_count = 0
-        for file in os.listdir(self.products_dir):
-            if file.endswith('.json') and not file.startswith('.'):
-                file_path = os.path.join(self.products_dir, file)
-                # Check if already enhanced
-                try:
-                    with open(file_path, 'r', encoding='utf-8') as f:
-                        product = json.load(f)
-                        if product.get('enhanced', False):
-                            skipped_count += 1
-                            continue
-                except:
-                    pass  # If can't read, process it
-                product_files.append(file_path)
+        # Find all product files recursively
+        all_product_files = self.find_all_product_files()
+        safe_print(f"[INFO] Found {len(all_product_files)} total product files")
         
-        safe_print(f"[INFO] Found {len(product_files)} products to enhance")
-        safe_print(f"[INFO] Skipped {skipped_count} already enhanced products")
+        # Filter by review count and check duplicates
+        valid_products, skipped_enhanced, skipped_low_reviews, skipped_duplicates = \
+            self.filter_products_by_review_count(all_product_files, min_reviews=200)
+        
+        safe_print(f"[INFO] Products to enhance: {len(valid_products)}")
+        safe_print(f"[INFO] Skipped - Already enhanced: {skipped_enhanced}")
+        safe_print(f"[INFO] Skipped - Low review count (≤200): {skipped_low_reviews}")
+        safe_print(f"[INFO] Skipped - Duplicates: {skipped_duplicates}")
         
         enhanced_count = 0
         failed_count = 0
         
-        for i, product_file in enumerate(product_files, 1):
-            safe_print(f"\n[PROGRESS] {i}/{len(product_files)}")
+        for i, (product_file, product_data, review_count) in enumerate(valid_products, 1):
+            product_name = product_data.get('name', os.path.basename(product_file))[:50]
+            safe_print(f"\n[PROGRESS] {i}/{len(valid_products)} - {product_name}... ({review_count} reviews)")
             
             if self.enhance_single_product(product_file):
                 enhanced_count += 1
@@ -1035,7 +1110,7 @@ Respond with ONLY the review text in {language_name}:"""
                 failed_count += 1
             
             # Add delay to avoid overwhelming AI service
-            if i < len(product_files):
+            if i < len(valid_products):
                 time.sleep(random.uniform(2, 5))
         
         # Summary
@@ -1129,29 +1204,28 @@ Respond with ONLY the review text in {language_name}:"""
     def enhance_all_products_fast(self):
         """
         FAST batch enhancement using async processing - optimized for 10,000+ products
+        Only processes products with amazonReviewCount > 200 and checks for duplicates
         """
         safe_print("[START] FAST AI Product Enhancement (Batch Mode)")
         safe_print("=" * 60)
+        safe_print("[FILTER] Only processing products with amazonReviewCount > 200")
+        safe_print("[FILTER] Checking for duplicates by ASIN")
         
-        # Find all product JSON files (skip already enhanced ones)
-        product_files = []
-        skipped_count = 0
-        for file in os.listdir(self.products_dir):
-            if file.endswith('.json') and not file.startswith('.'):
-                file_path = os.path.join(self.products_dir, file)
-                # Check if already enhanced
-                try:
-                    with open(file_path, 'r', encoding='utf-8') as f:
-                        product = json.load(f)
-                        if product.get('enhanced', False):
-                            skipped_count += 1
-                            continue
-                except:
-                    pass  # If can't read, process it
-                product_files.append(file_path)
+        # Find all product files recursively
+        all_product_files = self.find_all_product_files()
+        safe_print(f"[INFO] Found {len(all_product_files)} total product files")
         
-        safe_print(f"[INFO] Found {len(product_files)} products to enhance")
-        safe_print(f"[INFO] Skipped {skipped_count} already enhanced products")
+        # Filter by review count and check duplicates
+        valid_products, skipped_enhanced, skipped_low_reviews, skipped_duplicates = \
+            self.filter_products_by_review_count(all_product_files, min_reviews=200)
+        
+        # Extract just the file paths for processing
+        product_files = [file_path for file_path, _, _ in valid_products]
+        
+        safe_print(f"[INFO] Products to enhance: {len(product_files)}")
+        safe_print(f"[INFO] Skipped - Already enhanced: {skipped_enhanced}")
+        safe_print(f"[INFO] Skipped - Low review count (≤200): {skipped_low_reviews}")
+        safe_print(f"[INFO] Skipped - Duplicates: {skipped_duplicates}")
         safe_print(f"[INFO] Batch size: {self.batch_size}, Concurrent requests: {self.max_concurrent_requests}")
         safe_print(f"[INFO] Estimated time: {len(product_files) * 2 / self.max_concurrent_requests / 60:.1f} minutes")
         
@@ -1187,29 +1261,28 @@ Respond with ONLY the review text in {language_name}:"""
     def enhance_all_products_ultra_fast(self):
         """
         ULTRA-FAST batch enhancement - optimized for maximum speed with minimal AI calls
+        Only processes products with amazonReviewCount > 200 and checks for duplicates
         """
         safe_print("[START] ULTRA-FAST AI Product Enhancement")
         safe_print("=" * 60)
+        safe_print("[FILTER] Only processing products with amazonReviewCount > 200")
+        safe_print("[FILTER] Checking for duplicates by ASIN")
         
-        # Find all product JSON files (skip already enhanced ones)
-        product_files = []
-        skipped_count = 0
-        for file in os.listdir(self.products_dir):
-            if file.endswith('.json') and not file.startswith('.'):
-                file_path = os.path.join(self.products_dir, file)
-                # Check if already enhanced
-                try:
-                    with open(file_path, 'r', encoding='utf-8') as f:
-                        product = json.load(f)
-                        if product.get('enhanced', False):
-                            skipped_count += 1
-                            continue
-                except:
-                    pass  # If can't read, process it
-                product_files.append(file_path)
+        # Find all product files recursively
+        all_product_files = self.find_all_product_files()
+        safe_print(f"[INFO] Found {len(all_product_files)} total product files")
         
-        safe_print(f"[INFO] Found {len(product_files)} products to enhance")
-        safe_print(f"[INFO] Skipped {skipped_count} already enhanced products")
+        # Filter by review count and check duplicates
+        valid_products, skipped_enhanced, skipped_low_reviews, skipped_duplicates = \
+            self.filter_products_by_review_count(all_product_files, min_reviews=200)
+        
+        # Extract just the file paths for processing
+        product_files = [file_path for file_path, _, _ in valid_products]
+        
+        safe_print(f"[INFO] Products to enhance: {len(product_files)}")
+        safe_print(f"[INFO] Skipped - Already enhanced: {skipped_enhanced}")
+        safe_print(f"[INFO] Skipped - Low review count (≤200): {skipped_low_reviews}")
+        safe_print(f"[INFO] Skipped - Duplicates: {skipped_duplicates}")
         safe_print(f"[INFO] ULTRA-FAST mode: Batch size: {self.batch_size}, Concurrent: {self.max_concurrent_requests}")
         safe_print(f"[INFO] Estimated time: {len(product_files) * 1 / self.max_concurrent_requests / 60:.1f} minutes")
         
@@ -1283,7 +1356,7 @@ Return JSON:
   "name": "Short SEO name (max 50 chars, remove 'avec', 'et', 'pour')",
   "description": "Detailed HTML description (300 words) - MUST be different from shortDesc, focus on benefits and features",
   "specs": {{"detailed": "specifications"}},
-  "faq": [{{"q": "detailed question", "a": "comprehensive answer"}}],
+  "faq": [{{"q": "question 1", "a": "answer 1"}}, {{"q": "question 2", "a": "answer 2"}}, {{"q": "question 3", "a": "answer 3"}}, {{"q": "question 4", "a": "answer 4"}}, {{"q": "question 5", "a": "answer 5"}}],
   "review": {{"overall_rating":4.5,"summary":"summary","strengths":["strength1","strength2"],"weaknesses":["weakness1","weakness2"],"detailed_review":"detailed text","recommendation":"recommendation","value_for_money":"value assessment","final_verdict":{{"overall_assessment":"Overall assessment as excellent compromise between quality and accessibility","key_technical_specifications_features":["spec1","spec2","spec3"],"points_to_consider_user_feedback":"Points to consider with user feedback insights","final_recommendation":"Final recommendation as judicious investment with quality/price ratio analysis","target_audience_identification":"Target audience identification (families, specific user types)"}},"feature_steps":[{{"step":1,"title":"Feature title","description":"Brief description","expanded_content":"Detailed explanation"}},{{"step":2,"title":"Feature title","description":"Brief description","expanded_content":"Detailed explanation"}},{{"step":3,"title":"Feature title","description":"Brief description","expanded_content":"Detailed explanation"}},{{"step":4,"title":"Feature title","description":"Brief description","expanded_content":"Detailed explanation"}},{{"step":5,"title":"Feature title","description":"Brief description","expanded_content":"Detailed explanation"}}]}},
   "customerReviews": [{{"author":"Customer Name","rating":5,"text":"Review text","verified":true,"helpful":12,"date":"2024-01-15"}},{{"author":"Customer Name","rating":4,"text":"Review text","verified":true,"helpful":8,"date":"2024-01-10"}}],
   "quickReview": "Concise professional review (30-40 words) highlighting main value proposition and target audience",
@@ -1298,7 +1371,7 @@ Return JSON:
   "name": "Short SEO name (max 50 chars, remove 'avec', 'et', 'pour')",
   "description": "HTML description (200 words) - MUST be different from shortDesc, focus on benefits and features",
   "specs": {{"key": "value"}},
-  "faq": [{{"q": "question", "a": "answer"}}],
+  "faq": [{{"q": "question 1", "a": "answer 1"}}, {{"q": "question 2", "a": "answer 2"}}, {{"q": "question 3", "a": "answer 3"}}, {{"q": "question 4", "a": "answer 4"}}, {{"q": "question 5", "a": "answer 5"}}],
   "review": {{"overall_rating":4.0,"summary":"summary","strengths":["strength1","strength2"],"weaknesses":["weakness1"],"detailed_review":"review text","recommendation":"recommendation","value_for_money":"value assessment","final_verdict":{{"overall_assessment":"Overall assessment as excellent compromise between quality and accessibility","key_technical_specifications_features":["spec1","spec2","spec3"],"points_to_consider_user_feedback":"Points to consider with user feedback insights","final_recommendation":"Final recommendation as judicious investment with quality/price ratio analysis","target_audience_identification":"Target audience identification (families, specific user types)"}},"feature_steps":[{{"step":1,"title":"Feature title","description":"Brief description","expanded_content":"Detailed explanation"}},{{"step":2,"title":"Feature title","description":"Brief description","expanded_content":"Detailed explanation"}},{{"step":3,"title":"Feature title","description":"Brief description","expanded_content":"Detailed explanation"}},{{"step":4,"title":"Feature title","description":"Brief description","expanded_content":"Detailed explanation"}},{{"step":5,"title":"Feature title","description":"Brief description","expanded_content":"Detailed explanation"}}]}},
   "customerReviews": [{{"author":"Customer Name","rating":5,"text":"Review text","verified":true,"helpful":10,"date":"2024-01-15"}},{{"author":"Customer Name","rating":4,"text":"Review text","verified":true,"helpful":6,"date":"2024-01-10"}}],
   "quickReview": "Concise professional review (30-40 words) highlighting main value proposition and target audience",
@@ -1313,7 +1386,7 @@ Return JSON:
   "name": "Simple name",
   "description": "Basic description - MUST be different from shortDesc, focus on benefits and features",
   "specs": {{"basic": "spec"}},
-  "faq": [{{"q": "Q", "a": "A"}}],
+  "faq": [{{"q": "question 1", "a": "answer 1"}}, {{"q": "question 2", "a": "answer 2"}}, {{"q": "question 3", "a": "answer 3"}}, {{"q": "question 4", "a": "answer 4"}}, {{"q": "question 5", "a": "answer 5"}}],
   "review": {{"overall_rating":4.0,"summary":"basic summary","strengths":["good quality"],"weaknesses":["limited features"],"detailed_review":"basic review","recommendation":"basic recommendation","value_for_money":"good value","final_verdict":{{"overall_assessment":"Overall assessment as excellent compromise between quality and accessibility","key_technical_specifications_features":["spec1","spec2","spec3"],"points_to_consider_user_feedback":"Points to consider with user feedback insights","final_recommendation":"Final recommendation as judicious investment with quality/price ratio analysis","target_audience_identification":"Target audience identification (families, specific user types)"}},"feature_steps":[{{"step":1,"title":"Feature title","description":"Brief description","expanded_content":"Detailed explanation"}},{{"step":2,"title":"Feature title","description":"Brief description","expanded_content":"Detailed explanation"}},{{"step":3,"title":"Feature title","description":"Brief description","expanded_content":"Detailed explanation"}},{{"step":4,"title":"Feature title","description":"Brief description","expanded_content":"Detailed explanation"}},{{"step":5,"title":"Feature title","description":"Brief description","expanded_content":"Detailed explanation"}}]}},
   "customerReviews": [{{"author":"Customer Name","rating":4,"text":"Basic review text","verified":true,"helpful":8,"date":"2024-01-15"}},{{"author":"Customer Name","rating":5,"text":"Basic review text","verified":true,"helpful":5,"date":"2024-01-10"}}],
   "quickReview": "Concise professional review (30-40 words) highlighting main value proposition and target audience",
@@ -1405,8 +1478,8 @@ Return JSON:
         if len(enhanced_data.get('specifications', {})) >= 3:
             quality_score += 20
         
-        # Check FAQ quality
-        if len(enhanced_data.get('faq', [])) >= 3:
+        # Check FAQ quality (should have at least 5 FAQs)
+        if len(enhanced_data.get('faq', [])) >= 5:
             quality_score += 20
         
         # Check short description quality
@@ -1422,11 +1495,23 @@ Return JSON:
         return True
 
     def enhance_single_product_fast(self, product_file):
-        """Enhance a single product file - SAME APPROACH AS CATEGORY ENHANCER"""
+        """Enhance a single product file - SAME APPROACH AS CATEGORY ENHANCER
+        Only processes products with amazonReviewCount > 200
+        """
         try:
             # Load product data
             with open(product_file, 'r', encoding='utf-8') as f:
                 product = json.load(f)
+            
+            # Check review count (should already be filtered, but verify)
+            review_count = safe_int(product.get('amazonReviewCount', 0))
+            if review_count == 0:
+                review_count = safe_int(product.get('review_count', 0))
+            if review_count == 0:
+                review_count = safe_int(product.get('reviews', {}).get('totalReviews', 0))
+            
+            if review_count <= 200:
+                raise Exception(f"Product has only {review_count} reviews (need > 200)")
             
             # Extract current data
             original_name = product.get('name', '')
@@ -1745,7 +1830,7 @@ Focus on robot/technology specifications for: {original_name}"""
         language_name = self.language_map.get(self.output_language, self.output_language.title())
         features_text = ", ".join(features[:3]) if features else "key features"
         
-        prompt = f"""Generate 5 SEO-optimized FAQ questions and answers for: {original_name}
+        prompt = f"""Generate exactly 5 SEO-optimized FAQ questions and answers for: {original_name}
 Language: {language_name}
 Format: [{{"question":"Is it easy to use?","answer":"Yes, it's very simple..."}}]
 
@@ -2046,8 +2131,7 @@ Respond ONLY with description:"""
                 return self._get_fallback_response(prompt)
             
             genai.configure(api_key=API_KEY)
-            model = genai.GenerativeModel('gemini-2.5-flash-preview-09-2025
--lite')
+            model = genai.GenerativeModel('gemini-2.5-flash-preview-09-2025')
             
             # System prompt for target language
             language_name = self.language_map.get(self.output_language, self.output_language.title())
@@ -2166,19 +2250,23 @@ def main():
                 enhanced, failed = enhancer.enhance_all_products_ultra_fast()
                 
             elif choice == '4':
-                product_files = [f for f in os.listdir(enhancer.products_dir) if f.endswith('.json')]
-                if not product_files:
-                    safe_print("[ERROR] No product files found!")
+                # Find all products recursively and filter by review count
+                all_product_files = enhancer.find_all_product_files()
+                valid_products, _, _, _ = enhancer.filter_products_by_review_count(all_product_files, min_reviews=200)
+                
+                if not valid_products:
+                    safe_print("[ERROR] No products found with > 200 reviews!")
                     continue
-                    
-                safe_print("\n📦 Available products:")
-                for i, file in enumerate(product_files[:10], 1):
-                    safe_print(f"  {i}. {file}")
+                
+                safe_print(f"\n📦 Available products (with > 200 reviews): {len(valid_products)}")
+                for i, (file_path, product_data, review_count) in enumerate(valid_products[:20], 1):
+                    product_name = product_data.get('name', os.path.basename(file_path))[:60]
+                    safe_print(f"  {i}. {product_name} ({review_count} reviews)")
                 
                 try:
-                    file_choice = int(input("\nSelect product number: ")) - 1
-                    if 0 <= file_choice < len(product_files):
-                        product_file = os.path.join(enhancer.products_dir, product_files[file_choice])
+                    file_choice = int(input(f"\nSelect product number (1-{min(20, len(valid_products))}): ")) - 1
+                    if 0 <= file_choice < len(valid_products) and file_choice < 20:
+                        product_file = valid_products[file_choice][0]
                         enhancer.enhance_single_product(product_file)
                     else:
                         safe_print("[ERROR] Invalid selection")
@@ -2187,25 +2275,30 @@ def main():
             
             elif choice == '5':
                 # Show statistics
-                product_files = len([f for f in os.listdir(enhancer.products_dir) if f.endswith('.json')])
+                all_product_files = enhancer.find_all_product_files()
+                valid_products, skipped_enhanced, skipped_low_reviews, skipped_duplicates = \
+                    enhancer.filter_products_by_review_count(all_product_files, min_reviews=200)
                 
-                # Count enhanced products by checking for 'enhanced' field
+                # Count enhanced products
                 enhanced_count = 0
-                for file in os.listdir(enhancer.products_dir):
-                    if file.endswith('.json'):
-                        try:
-                            with open(os.path.join(enhancer.products_dir, file), 'r', encoding='utf-8') as f:
-                                product = json.load(f)
-                                if product.get('enhanced', False):
-                                    enhanced_count += 1
-                        except:
-                            pass
+                for file_path, _, _ in valid_products:
+                    try:
+                        with open(file_path, 'r', encoding='utf-8') as f:
+                            product = json.load(f)
+                            if product.get('enhanced', False):
+                                enhanced_count += 1
+                    except:
+                        pass
                 
                 safe_print(f"\n📊 Enhancement Statistics:")
-                safe_print(f"   Total products: {product_files}")
+                safe_print(f"   Total product files: {len(all_product_files)}")
+                safe_print(f"   Products with > 200 reviews: {len(valid_products)}")
                 safe_print(f"   Enhanced products: {enhanced_count}")
+                safe_print(f"   Skipped - Already enhanced: {skipped_enhanced}")
+                safe_print(f"   Skipped - Low review count (≤200): {skipped_low_reviews}")
+                safe_print(f"   Skipped - Duplicates: {skipped_duplicates}")
                 safe_print(f"   Products directory: {enhancer.products_dir}")
-                safe_print(f"   Cache entries: {len(enhancer.content_cache)}")
+                safe_print(f"   Cache entries: {len(enhancer.content_cache) if hasattr(enhancer, 'content_cache') else 0}")
             
             elif choice == '6':
                 safe_print("\n👋 Goodbye!")

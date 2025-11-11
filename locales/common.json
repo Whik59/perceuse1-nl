@@ -1,164 +1,164 @@
 {
   "categories": {
-    "title": "Catégories d'airfryer",
+    "title": "Catégories de drones",
     "hero": {
-      "title": "Trouvez l'airfryer idéal pour votre cuisine",
-      "subtitle": "Comparatifs, fiches détaillées et tops par budget pour choisir la meilleure friteuse sans huile."
+      "title": "Trouvez le drone idéal pour vos besoins",
+      "subtitle": "Comparatifs, fiches détaillées et tops par budget pour choisir le meilleur drone."
     },
-    "subtitle": "Explorez nos guides spécialisés d'airfryer",
-    "helpDescription": "Nos experts en cuisson saine vous aident à dénicher l'airfryer adapté à vos habitudes alimentaires."
+    "subtitle": "Explorez nos guides spécialisés de drones",
+    "helpDescription": "Nos experts en drones vous aident à dénicher le modèle adapté à vos besoins : loisir, photographie, vidéo ou usage professionnel."
   },
-  "siteName": "Airfryer Expert France",
-  "companyName": "Airfryer Expert SASU",
-  "domainName": "airfryer-expert.fr",
-  "defaultProductCategory": "airfryers",
+  "siteName": "Acheter Drone France",
+  "companyName": "Acheter Drone SASU",
+  "domainName": "acheter-drone.fr",
+  "defaultProductCategory": "drones",
   "navigation": {
     "about": "À propos"
   },
-  "products": "Airfryers",
-  "productNotFound": "Airfryer introuvable",
+  "products": "Drones",
+  "productNotFound": "Drone introuvable",
   "support": {
     "title": "Service client",
-    "subtitle": "Nous répondons à toutes vos questions sur les airfryers, la cuisson saine et la livraison Amazon.",
+    "subtitle": "Nous répondons à toutes vos questions sur les drones, la réglementation, les accessoires et la livraison Amazon.",
     "faq": {
       "title": "Questions fréquentes",
       "categoryTitle": "Questions fréquentes",
-      "subtitle": "Trouvez rapidement des réponses à vos questions sur les airfryers, l'entretien, la consommation d'énergie et les accessoires indispensables.",
+      "subtitle": "Trouvez rapidement des réponses à vos questions sur les drones, la réglementation, l'autonomie, les caméras et les accessoires indispensables.",
       "contactCta": "Vous ne trouvez pas de réponse à votre question ?",
       "contactTeam": "Contactez notre équipe",
       "sendEmail": "Envoyer un e-mail",
       "questions": [
         {
           "id": "1",
-          "question": "Quelle est la durée de vie moyenne d'un airfryer ?",
-          "answer": "Un airfryer bien entretenu dure généralement 5 à 8 ans. Nettoyez régulièrement la cuve et les grilles, évitez les surchauffes prolongées et suivez les conseils du fabricant pour prolonger la durée de vie de la résistance et du ventilateur."
+          "question": "Quelle est l'autonomie moyenne d'un drone ?",
+          "answer": "L'autonomie varie selon le modèle : les drones de loisir offrent 15 à 30 minutes de vol, tandis que les modèles professionnels peuvent atteindre 40 à 50 minutes. L'autonomie dépend de la batterie, du poids, des conditions météorologiques et de l'utilisation (photo, vidéo, vol stationnaire)."
         },
         {
           "id": "2",
-          "question": "Les airfryers consomment-ils beaucoup d'énergie ?",
-          "answer": "Les airfryers sont plus économes qu'un four classique : la cuisson est plus rapide et la chaleur est concentrée. Pour optimiser la consommation, préchauffez quelques minutes, évitez d'ouvrir le panier et utilisez les programmes automatiques."
+          "question": "Ai-je besoin d'une assurance pour voler avec un drone ?",
+          "answer": "En France, l'assurance responsabilité civile est obligatoire pour tous les drones de plus de 800g ou utilisés à des fins professionnelles. Pour les drones de loisir légers, une assurance est fortement recommandée. Vérifiez également les conditions de votre assurance habitation qui peut couvrir certains usages."
         },
         {
           "id": "3",
-          "question": "Comment fonctionne la livraison Amazon Prime pour les airfryers ?",
-          "answer": "La majorité de nos recommandations sont éligibles Prime. Selon votre région, la livraison se fait sous 24 à 48 heures, avec suivi en temps réel et retour gratuit sous 30 jours si le produit ne convient pas."
+          "question": "Comment fonctionne la livraison Amazon Prime pour les drones ?",
+          "answer": "La majorité de nos recommandations sont éligibles Prime. Selon votre région, la livraison se fait sous 24 à 48 heures, avec suivi en temps réel et retour gratuit sous 30 jours si le produit ne convient pas. Les drones sont livrés dans un emballage sécurisé pour protéger l'appareil."
         },
         {
           "id": "4",
-          "question": "Puis-je retourner un airfryer si je ne suis pas satisfait ?",
-          "answer": "Oui, Amazon et les marques partenaires offrent un droit de retour de 30 jours. Conservez l'emballage et les accessoires, nettoyez le panier avant renvoi et suivez la procédure dédiée dans votre espace client."
+          "question": "Puis-je retourner un drone si je ne suis pas satisfait ?",
+          "answer": "Oui, Amazon et les marques partenaires offrent un droit de retour de 30 jours. Conservez l'emballage et tous les accessoires (batteries, télécommande, câbles), vérifiez que le drone n'a pas été endommagé et suivez la procédure dédiée dans votre espace client."
         },
         {
           "id": "5",
-          "question": "Quel airfryer choisir pour une famille ?",
-          "answer": "Pour 3 à 5 personnes, privilégiez une capacité de 5 à 7 litres avec un panier carré. Sélectionnez un modèle doté de programmes automatiques, de la cuisson en deux zones ou d'un plateau rotatif pour des repas complets en une seule cuisson."
+          "question": "Quel drone choisir pour débuter ?",
+          "answer": "Pour débuter, privilégiez un drone compact et stable avec des fonctionnalités de sécurité (retour automatique, protection des hélices, mode débutant). Les drones avec caméra intégrée et stabilisation sont idéaux pour apprendre tout en capturant de belles images. Budget recommandé : 100 à 300€."
         },
         {
           "id": "6",
-          "question": "Quels accessoires sont utiles avec un airfryer ?",
-          "answer": "Les kits de brochettes, séparateurs de panier, tapis en silicone, moules à muffins et plaques de cuisson antiadhésives permettent d'élargir vos recettes : gratins, pains, desserts et grillades sans effort."
+          "question": "Quels accessoires sont essentiels avec un drone ?",
+          "answer": "Les accessoires indispensables incluent : batteries supplémentaires, chargeur rapide, carte mémoire haute vitesse, filtre ND pour la caméra, protection d'hélices, sac de transport et éventuellement une assurance. Pour les usages avancés, ajoutez un écran FPV, une station d'atterrissage et des accessoires de maintenance."
         },
         {
           "id": "7",
-          "question": "L'airfryer est-il facile à nettoyer ?",
-          "answer": "Oui : la plupart des paniers passent au lave-vaisselle. Pour un nettoyage rapide, pulvérisez un peu d'eau chaude savonneuse, laissez agir et essuyez avec un chiffon doux. Évitez les éponges abrasives qui rayent le revêtement antiadhésif."
+          "question": "Le drone est-il facile à piloter pour un débutant ?",
+          "answer": "Oui, les drones modernes sont équipés de systèmes de stabilisation GPS, de modes de vol automatiques (suivi, orbite, retour à la maison) et de modes débutant qui limitent la vitesse et l'altitude. Commencez dans un espace ouvert, suivez le manuel et pratiquez progressivement. La plupart des modèles sont intuitifs après quelques vols."
         },
         {
           "id": "8",
-          "question": "Quels aliments puis-je cuire dans un airfryer ?",
-          "answer": "Frites croustillantes, légumes rôtis, viandes grillées, poissons, pâtisseries, snacks surgelés et même desserts : l'airfryer est polyvalent. Utilisez un spray d'huile léger pour améliorer la coloration et les saveurs."
+          "question": "Quelle réglementation dois-je respecter pour voler avec un drone ?",
+          "answer": "En France, la réglementation dépend du poids et de l'usage : drones de moins de 800g (loisir) nécessitent une formation en ligne gratuite, drones de plus de 800g ou usage professionnel nécessitent une déclaration et parfois une formation. Respectez les zones interdites (aéroports, zones militaires), limitez l'altitude à 120m et gardez le drone en vue. Consultez le site de la DGAC pour les règles à jour."
         }
       ]
     }
   },
   "product": {
-    "alsoLikeSubtitle": "Autres airfryers qui pourraient vous intéresser",
-    "ourShop": "airfryer-expert.fr",
+    "alsoLikeSubtitle": "Autres drones qui pourraient vous intéresser",
+    "ourShop": "acheter-drone.fr",
     "whyChoose": {
-      "subtitle": "Découvrez les fonctionnalités clés et les avantages nutritionnels de ce modèle"
+      "subtitle": "Découvrez les fonctionnalités clés et les avantages techniques de ce modèle"
     },
     "altTexts": {
-      "ourShop": "Notre boutique airfryer",
-      "professionalTools": "Airfryers premium",
-      "professionalTools2": "Accessoires pour airfryer"
+      "ourShop": "Notre boutique drone",
+      "professionalTools": "Drones premium",
+      "professionalTools2": "Accessoires pour drone"
     }
   },
   "topProducts": {
     "hero": {
       "title": "Avis, tests : les meilleurs {categoryName}",
-      "description": "Comparatif expert, avis détaillés et meilleures offres vérifiées pour choisir l’Airfryer idéal."
+      "description": "Comparatif expert, avis détaillés et meilleures offres vérifiées pour choisir le drone idéal."
     }
   },
   "hero": {
     "expertise": {
-      "title": "Airfryers parfaits !",
-      "subtitle": "Croustillant sans huile, recettes rapides et sélection d'experts pour chaque budget.",
+      "title": "Drones parfaits !",
+      "subtitle": "Vols stables, photos nettes et sélection d'experts pour chaque budget et usage.",
       "cta": "Découvrir les meilleures offres"
     },
     "trust": {
       "rating": "4,9/5",
       "badge": "★★★★★ Clients ravis",
-      "reviews": "Plus de 3 200 avis vérifiés",
+      "reviews": "Plus de 2 800 avis vérifiés",
       "delivery": "Livraison Prime 24h",
       "guarantee": "Garantie étendue 2 ans"
     },
     "features": {
       "quality": {
-        "title": "Cuisson homogène",
-        "description": "Technologie de circulation d'air à 360° pour des résultats dorés et croustillants à chaque fournée."
+        "title": "Stabilisation professionnelle",
+        "description": "Systèmes GPS et gyroscopes avancés pour des vols stables et des images nettes même par vent modéré."
       },
       "design": {
-        "title": "Capacité familiale",
-        "description": "Paniers XXL, doubles zones et accessoires inclus pour cuisiner des repas complets en une seule fois."
+        "title": "Autonomie prolongée",
+        "description": "Batteries haute capacité et technologies d'optimisation énergétique pour des vols de 30 à 50 minutes."
       },
       "innovation": {
-        "title": "Programmes intelligents",
-        "description": "12 menus automatiques, modes déshydratation et maintien au chaud pour réussir toutes vos recettes santé."
+        "title": "Caméras 4K",
+        "description": "Capteurs haute résolution, stabilisateurs mécaniques et modes de vol intelligents pour des prises de vues cinématographiques."
       },
       "support": {
-        "title": "Support nutrition",
-        "description": "Guides, recettes et assistance personnalisée pour adopter une cuisine légère au quotidien."
+        "title": "Support expert",
+        "description": "Guides pratiques, conseils réglementaires et assistance personnalisée pour profiter pleinement de votre drone."
       }
     }
   },
   "homepage": {
     "hero": {
       "featured": {
-        "title": "Airfryers parfaits !",
-        "subtitle": "Essayez nos comparatifs pour trouver la friteuse sans huile idéale : croustillant garanti, 90% de matières grasses en moins.",
-        "loading": "Votre sélection d'airfryers est en cours de chargement..."
+        "title": "Drones parfaits !",
+        "subtitle": "Essayez nos comparatifs pour trouver le drone idéal : stabilité garantie, images nettes, prix compétitifs.",
+        "loading": "Votre sélection de drones est en cours de chargement..."
       }
     },
     "intro": {
-      "eyebrow": "Guide airfryer 2025",
-      "title": "Comparatifs, tests et recettes pour passer à la cuisson sans huile",
-      "description": "Notre équipe d'experts analyse chaque airfryer comme si nous achetions pour notre propre cuisine : performances, accessoires, consommation, bruit et retours clients. Vous repartez avec une sélection claire, des conseils utiles et des recettes faciles à reproduire.",
+      "eyebrow": "Guide drone 2025",
+      "title": "Comparatifs, tests et conseils pour choisir le drone parfait",
+      "description": "Notre équipe d'experts analyse chaque drone comme si nous achetions pour notre propre usage : performances de vol, qualité d'image, autonomie, réglementation et retours clients. Vous repartez avec une sélection claire, des conseils utiles et des guides pratiques pour voler en toute sécurité.",
       "bullets": [
         {
           "title": "Comparateurs neutres",
-          "description": "Classements Top 10 par budget, capacité, technologie double tiroir et fonctionnalités premium."
+          "description": "Classements Top 10 par budget, usage (loisir, photo, vidéo, professionnel), autonomie et fonctionnalités premium."
         },
         {
-          "title": "Tests en situation réelle",
-          "description": "Mesures de croustillant, homogénéité de cuisson et entretien après 30 recettes salées et sucrées."
+          "title": "Tests en conditions réelles",
+          "description": "Mesures de stabilité, qualité d'image, autonomie réelle, portée de transmission et résistance aux conditions météorologiques."
         },
         {
           "title": "Guides pratiques",
-          "description": "Checklists d'achat, tableaux de temps de cuisson et astuces pour réduire le gras tout en conservant le goût."
+          "description": "Checklists d'achat, guides réglementaires, conseils de pilotage et astuces pour capturer de belles images dès le premier vol."
         }
       ]
     },
     "authority": {
-      "title": "Pourquoi nos avis airfryer font autorité",
-      "description": "Nous couvrons l'intégralité du marché airfryer français, du modèle compact pas cher aux airfryers connectés premium.",
+      "title": "Pourquoi nos avis drone font autorité",
+      "description": "Nous couvrons l'intégralité du marché drone français, du modèle d'entrée de gamme aux drones professionnels premium.",
       "stats": [
         {
-          "value": "+120",
+          "value": "+150",
           "label": "Modèles analysés et mis à jour"
         },
         {
-          "value": "36 h",
-          "label": "Tests par appareil (cuissons, consommation, entretien)"
+          "value": "48 h",
+          "label": "Tests par appareil (vols, caméra, autonomie, réglementation)"
         },
         {
           "value": "4,9/5",
@@ -166,154 +166,168 @@
         }
       ],
       "bullets": [
-        "Méthodologie transparente : critères pondérés, vérification des avis Amazon et tests maison.",
-        "Veille quotidienne sur les promos Amazon, Darty et Boulanger pour vous signaler les vraies bonnes affaires.",
-        "Recettes exclusives et plans de repas pour profiter pleinement de votre airfryer dès la première semaine."
+        "Méthodologie transparente : critères pondérés, vérification des avis Amazon et tests en conditions réelles.",
+        "Veille quotidienne sur les promos Amazon, Fnac et spécialistes pour vous signaler les vraies bonnes affaires.",
+        "Guides exclusifs sur la réglementation, les techniques de pilotage et les meilleures pratiques pour voler en sécurité."
       ]
     },
     "faqPreview": {
-      "title": "Questions fréquentes sur les airfryers",
+      "title": "Questions fréquentes sur les drones",
       "subtitle": "Avant d'investir, obtenez des réponses claires et actionnables.",
       "questions": [
         {
-          "question": "Comment choisir un airfryer adapté à ma famille ?",
-          "answer": "Identifiez le nombre de convives, l'espace sur votre plan de travail et vos recettes préférées. Nous recommandons au moins 5 L pour 4 personnes et un panier carré pour optimiser la surface de cuisson."
+          "question": "Comment choisir un drone adapté à mon niveau ?",
+          "answer": "Identifiez votre usage (loisir, photographie, vidéo, professionnel), votre budget et votre expérience de pilotage. Nous recommandons des drones avec mode débutant, stabilisation GPS et retour automatique pour les novices, et des modèles plus avancés avec caméras 4K pour les utilisateurs expérimentés."
         },
         {
-          "question": "Quelle différence entre un airfryer simple et double tiroir ?",
-          "answer": "Le double tiroir permet de cuire deux recettes simultanément à des températures distinctes. Idéal pour cuisiner protéines et légumes en même temps ou pour satisfaire différents régimes alimentaires."
+          "question": "Quelle différence entre un drone de loisir et un drone professionnel ?",
+          "answer": "Les drones de loisir (moins de 800g) sont plus accessibles, faciles à piloter et soumis à une réglementation simplifiée. Les drones professionnels offrent une meilleure autonomie, des caméras haute qualité, une portée de transmission étendue et des fonctionnalités avancées (suivi automatique, cartographie, inspections)."
         },
         {
-          "question": "Faut-il préchauffer un airfryer ?",
-          "answer": "Oui, un préchauffage de 3 à 5 minutes améliore la dorure et réduit le temps de cuisson. Nos tableaux indiquent quand c'est indispensable selon la recette."
+          "question": "Faut-il une formation pour piloter un drone ?",
+          "answer": "Oui, en France, une formation en ligne gratuite est obligatoire pour tous les drones, même de loisir. Pour les drones de plus de 800g ou usage professionnel, une formation plus poussée et une déclaration peuvent être nécessaires. Consultez le site de la DGAC pour les exigences à jour."
         },
         {
-          "question": "Quels accessoires acheter pour compléter mon airfryer ?",
-          "answer": "Tapis en silicone, brochettes, moules à muffins et plaques grill permettent d'étendre vos recettes : pains, desserts, viandes saisies et poissons délicats sans ajout d'huile."
+          "question": "Quels accessoires acheter pour compléter mon drone ?",
+          "answer": "Batteries supplémentaires, carte mémoire haute vitesse, filtre ND pour la caméra, protection d'hélices, sac de transport et chargeur rapide sont essentiels. Pour les usages avancés, ajoutez un écran FPV, une station d'atterrissage, des accessoires de maintenance et une assurance responsabilité civile."
         },
         {
-          "question": "Comment nettoyer un airfryer sans abîmer le revêtement ?",
-          "answer": "Laissez refroidir, puis utilisez une éponge douce et un savon neutre. Les paniers amovibles passent au lave-vaisselle, mais un trempage dans l'eau chaude et le bicarbonate enlève les résidus incrustés."
+          "question": "Comment entretenir un drone pour prolonger sa durée de vie ?",
+          "answer": "Inspectez les hélices avant chaque vol, nettoyez régulièrement la caméra et les capteurs, vérifiez les connexions de la batterie, stockez le drone dans un endroit sec et à l'abri de la poussière, et effectuez les mises à jour logicielles régulièrement. Remplacez les hélices endommagées immédiatement."
         },
         {
-          "question": "Quels aliments se cuisent le mieux dans un airfryer ?",
-          "answer": "Frites, légumes rôtis, poulets entiers, poissons, toasts, pâtisseries et snacks surgelés obtiennent une texture croustillante. Utilisez une légère pulvérisation d'huile pour accentuer la coloration."
+          "question": "Quels usages sont possibles avec un drone ?",
+          "answer": "Photographie aérienne, vidéos cinématographiques, inspections immobilières, agriculture de précision, surveillance, cartographie, événements sportifs, réalisation de films, et bien plus encore. Les drones modernes offrent une polyvalence exceptionnelle selon le modèle choisi."
         },
         {
-          "question": "Un airfryer consomme-t-il moins qu'un four traditionnel ?",
-          "answer": "Oui : la chambre de cuisson est plus compacte et l'air circule plus rapidement. Pour des portions quotidiennes, le gain énergétique dépasse souvent 40 % par rapport à un four ventilé classique."
+          "question": "Un drone consomme-t-il beaucoup d'énergie ?",
+          "answer": "La consommation dépend du modèle et de l'usage. Les batteries lithium-polymère offrent une bonne autonomie (15-50 minutes selon le modèle). Prévoyez des batteries supplémentaires pour des sessions de vol prolongées. Les chargeurs rapides permettent de recharger en 1-2 heures."
         }
       ]
     },
     "ctaBanner": {
-      "title": "Prêt à trouver l'airfryer idéal ?",
-      "subtitle": "Accédez à nos comparatifs par budget, capacité et fonctionnalités, mis à jour chaque semaine.",
-      "button": "Consulter les comparatifs airfryer"
+      "title": "Prêt à trouver le drone idéal ?",
+      "subtitle": "Accédez à nos comparatifs par budget, usage et fonctionnalités, mis à jour chaque semaine.",
+      "button": "Consulter les comparatifs drone"
     },
     "whyChoose": {
-      "subtitle": "Pourquoi nous faire confiance pour choisir votre airfryer",
+      "subtitle": "Pourquoi nous faire confiance pour choisir votre drone",
       "advantage1": {
         "title": "Sélection testée",
-        "description": "Chaque airfryer est évalué sur la qualité de cuisson, la consommation énergétique et la facilité de nettoyage."
+        "description": "Chaque drone est évalué sur les performances de vol, la qualité d'image, l'autonomie et la facilité de pilotage."
       },
       "advantage3": {
-        "title": "Support culinaire",
-        "description": "Recettes exclusives, plans de repas et astuces pour exploiter pleinement votre airfryer jour après jour."
+        "title": "Support expert",
+        "description": "Guides réglementaires, conseils de pilotage et astuces pour exploiter pleinement votre drone en toute sécurité."
       },
-      "cta": "Rejoignez plus de 25 000 cuisiniers satisfaits"
+      "cta": "Rejoignez plus de 20 000 pilotes satisfaits"
     }
   },
   "categoriesPage": {
     "hero": {
-      "eyebrow": "Explorer les univers airfryer",
-      "title": "Toutes nos catégories d'airfryers comparées et mises à jour",
-      "description": "Retrouvez en un coup d'œil nos guides par capacité, budget, technologie ou usage. Chaque catégorie renvoie vers un comparatif détaillé, des tests pratiques et des recettes adaptées pour rentabiliser votre airfryer dès la première semaine.",
+      "eyebrow": "Explorer les univers drone",
+      "title": "Toutes nos catégories de drones comparées et mises à jour",
+      "description": "Retrouvez en un coup d'œil nos guides par usage, budget, autonomie ou fonctionnalités. Chaque catégorie renvoie vers un comparatif détaillé, des tests pratiques et des guides adaptés pour profiter pleinement de votre drone dès le premier vol.",
       "highlights": [
         {
           "title": "Comparatifs par besoin",
-          "description": "Classements dédiés aux familles nombreuses, aux étudiants, aux cuisines premium ou aux petits espaces."
+          "description": "Classements dédiés aux débutants, aux photographes, aux vidéastes, aux professionnels ou aux petits budgets."
         },
         {
           "title": "Tests sur le terrain",
-          "description": "Durée de préchauffage, homogénéité de cuisson, consommation électrique et bruit mesurés en conditions réelles."
+          "description": "Stabilité de vol, qualité d'image, autonomie réelle, portée de transmission et résistance aux conditions météorologiques mesurées en conditions réelles."
         },
         {
-          "title": "Recettes associées",
-          "description": "Sélection de menus prêts à l'emploi pour chaque catégorie : batch cooking, apéritifs healthy, desserts sans friture."
+          "title": "Guides associés",
+          "description": "Sélection de guides prêts à l'emploi pour chaque catégorie : réglementation, techniques de pilotage, captation d'images, maintenance."
         }
       ]
     },
+    "interlinks": {
+      "title": "Guides drone les plus consultés"
+    },
+    "viewAll": "Voir toutes les sous-catégories",
     "overview": {
-      "title": "Choisissez la bonne catégorie d'airfryer",
-      "description": "Nos catégories sont pensées pour répondre à un besoin précis : volume familial, double tiroir synchronisé, cuisson multifonction ou encore budget serré. Cliquez sur la catégorie qui vous correspond pour accéder au Top 10, aux tests et aux offres Amazon vérifiées.",
+      "title": "Choisissez la bonne catégorie de drone",
+      "description": "Nos catégories sont pensées pour répondre à un besoin précis : loisir, photographie aérienne, vidéographie, usage professionnel ou budget serré. Cliquez sur la catégorie qui vous correspond pour accéder au Top 10, aux tests et aux offres Amazon vérifiées.",
       "bullets": [
-        "Capacité : du format compact 2 L pour studio à la cuve XXL 9 L pour repas de famille.",
-        "Technologie : panier simple, double tiroir, airfryer-four hybride ou modèle connecté.",
-        "Usage : fritures légères, rôtis croustillants, desserts express, snacks pour enfants ou réchauffage sans micro-ondes."
+        "Usage : du modèle d'entrée de gamme pour débuter aux drones professionnels pour inspections et cartographie.",
+        "Fonctionnalités : caméras 4K, stabilisation avancée, suivi automatique, modes de vol intelligents ou modèles compacts.",
+        "Budget : du drone pas cher à moins de 100€ aux modèles premium à plus de 2000€ pour usage professionnel."
       ]
     },
+    "faqSection": {
+      "title": "FAQ catégories drone",
+      "subtitle": "Nos réponses expertes pour trouver le modèle qui correspond à vos besoins."
+    },
     "metadata": {
-      "title": "Catégories airfryer - Comparatifs par capacité, budget et technologies",
-      "description": "Parcourez toutes nos catégories d'airfryers : compacts, familiaux, doubles tiroirs, modèles connectés et multifonctions. Accédez aux tests, avis et meilleures offres Amazon.",
+      "title": "Catégories drone - Comparatifs par usage, budget et fonctionnalités",
+      "description": "Parcourez toutes nos catégories de drones : débutants, photographie, vidéo, professionnels, compacts et modèles premium. Accédez aux tests, avis et meilleures offres Amazon.",
       "keywords": [
-        "catégories airfryer",
-        "comparatif airfryer par capacité",
-        "airfryer double tiroir",
-        "meilleur airfryer familial",
-        "airfryer pas cher",
-        "tests airfryer 2025"
+        "catégories drone",
+        "comparatif drone par usage",
+        "drone photographie",
+        "meilleur drone débutant",
+        "drone pas cher",
+        "tests drone 2025"
       ]
     },
     "faq": [
       {
-        "question": "Quelle catégorie d'airfryer choisir pour un couple ou une personne seule ?",
-        "answer": "Optez pour la catégorie des airfryers 2 à 3 litres : ils tiennent sur un plan de travail étroit, chauffent en moins de 3 minutes et consomment peu d'énergie. Nous y listons des modèles faciles à nettoyer, parfaits pour les portions individuelles."
+        "question": "Quelle catégorie de drone choisir pour débuter ?",
+        "answer": "Optez pour la catégorie des drones débutants : ils sont stables, faciles à piloter, équipés de modes de sécurité (retour automatique, protection des hélices) et souvent à prix accessible. Nous y listons des modèles avec caméra intégrée, parfaits pour apprendre tout en capturant de belles images."
       },
       {
-        "question": "Quel airfryer privilégier pour préparer deux plats en même temps ?",
-        "answer": "Consultez notre catégorie \"airfryer double tiroir\" : vous y trouverez des appareils avec deux zones de cuisson indépendantes, idéales pour synchroniser protéines et accompagnements sans mélange de saveurs."
+        "question": "Quel drone privilégier pour la photographie aérienne ?",
+        "answer": "Consultez notre catégorie \"drone photographie\" : vous y trouverez des appareils avec caméras haute résolution (4K, voire 6K), stabilisateurs mécaniques, filtres ND et modes de vol optimisés pour la capture d'images de qualité professionnelle."
       },
       {
-        "question": "Existe-t-il des airfryers capables de remplacer un four ?",
-        "answer": "Oui, nos guides \"airfryer four\" regroupent les modèles avec grille rotative, brochette ou cuisson 360°. Ils conviennent pour les pizzas, pains, gratins et gâteaux, tout en gardant une consommation réduite."
+        "question": "Existe-t-il des drones capables de voler par mauvais temps ?",
+        "answer": "Oui, nos guides \"drones professionnels\" regroupent les modèles résistants aux conditions météorologiques difficiles : protection contre la pluie, stabilité par vent fort, capteurs avancés et construction robuste. Ils conviennent pour les inspections, la surveillance et les usages professionnels."
       },
       {
-        "question": "Comment identifier la bonne catégorie si je veux surtout faire des desserts ?",
-        "answer": "Dirigez-vous vers nos airfryers multifonctions et connectés : ils proposent des programmes automatiques pour brownies, muffins ou tartes, avec contrôle précis de la température pour éviter de dessécher les pâtisseries."
+        "question": "Comment identifier la bonne catégorie si je veux surtout filmer des vidéos ?",
+        "answer": "Dirigez-vous vers nos drones vidéo et cinématographiques : ils proposent des caméras 4K/6K, des stabilisateurs avancés, des modes de vol intelligents (suivi, orbite, waypoints) et une transmission vidéo de qualité pour créer des productions visuelles exceptionnelles."
       }
     ]
   },
+  "categoryPage": {
+    "imageAlt": {
+      "category": "Catégorie drone",
+      "guide": "Guide d'achat drone"
+    }
+  },
   "metadata": {
-    "title": "Acheter un airfryer - Comparatif des meilleures friteuses sans huile",
-    "description": "Découvrez les meilleurs airfryers 2025 : tests, avis, recettes et offres Amazon. Comparez les capacités, programmes et prix pour trouver l'airfryer parfait."
+    "title": "Acheter un drone - Comparatif des meilleurs drones 2025",
+    "description": "Découvrez les meilleurs drones 2025 : tests, avis, guides et offres Amazon. Comparez les performances, caméras, autonomies et prix pour trouver le drone parfait."
   },
   "about": {
     "hero": {
       "title": "À propos",
-      "subtitle": "Votre partenaire de confiance pour choisir un airfryer performant et sain",
+      "subtitle": "Votre partenaire de confiance pour choisir un drone performant et adapté",
       "expertise": "Sélection experte",
       "trusted": "Fiable par des milliers",
-      "customers": "Cuisiniers satisfaits"
+      "customers": "Pilotes satisfaits"
     },
-    "introduction": "Nous sommes passionnés par la cuisine saine et les airfryers de nouvelle génération. Depuis plus de sept ans, nous testons les meilleures friteuses sans huile afin de vous aider à obtenir des plats croustillants et savoureux en un minimum de temps.\n\nNos comparatifs couvrent toutes les gammes : airfryers compacts pour studio, modèles familiaux XXL, appareils doubles tiroirs et options four multifonctions. Nous travaillons main dans la main avec Amazon pour garantir des prix à jour, des stocks fiables et une livraison rapide.",
-    "mission": "Notre mission est de démocratiser la cuisson à l'air chaud, en vous guidant vers l'airfryer qui correspond à votre budget, votre famille et vos objectifs nutritionnels. Nous plaçons la transparence, l'indépendance et le conseil personnalisé au cœur de chaque recommandation.",
+    "introduction": "Nous sommes passionnés par les drones et la photographie aérienne. Depuis plus de huit ans, nous testons les meilleurs drones du marché afin de vous aider à trouver le modèle adapté à vos besoins : loisir, photographie, vidéo ou usage professionnel.\n\nNos comparatifs couvrent toutes les gammes : drones débutants pour apprendre, modèles avec caméras 4K pour la photographie, appareils professionnels pour inspections et cartographie, et options compactes pour voyager. Nous travaillons main dans la main avec Amazon pour garantir des prix à jour, des stocks fiables et une livraison rapide.",
+    "mission": "Notre mission est de démocratiser l'accès aux drones, en vous guidant vers le modèle qui correspond à votre budget, votre niveau et vos objectifs. Nous plaçons la transparence, l'indépendance et le conseil personnalisé au cœur de chaque recommandation.",
     "missionTitle": "Notre Mission",
     "whyChooseUs": {
-      "quality": "Uniquement des airfryers testés, notés et approuvés par nos experts",
-      "expertise": "Années d'expérience en tests comparatifs et en élaboration de recettes airfryer",
+      "quality": "Uniquement des drones testés, notés et approuvés par nos experts",
+      "expertise": "Années d'expérience en tests comparatifs et en techniques de pilotage",
       "customerService": "Support client réactif pour vous accompagner avant et après l'achat",
       "amazonPartnership": "Partenaire Amazon pour des prix compétitifs et un service fiable",
       "localSupport": "Conseillers basés en France, disponibles en français",
-      "trust": "Communauté active de passionnés qui partagent retours et recettes"
+      "trust": "Communauté active de passionnés qui partagent retours et techniques"
     },
     "whyChooseUsTitle": "Pourquoi Nous Choisir ?",
-    "whyChooseUsSubtitle": "Découvrez ce qui rend nos recommandations d'airfryer uniques",
-    "expertise": "Notre équipe réalise des tests pratiques et compare les airfryers sur la cuisson, le bruit, l'ergonomie, la sécurité et les programmes intelligents. Nous analysons les retours clients, mesurons la consommation électrique et créons des tableaux comparatifs clairs pour vous faire gagner du temps.\n\nNous restons à l'affût des innovations : cuissons en deux zones, sondes connectées, modes fermentation ou séchage. Avec nos guides, vous cuisinez sainement, rapidement et sans compromis sur le goût.",
+    "whyChooseUsSubtitle": "Découvrez ce qui rend nos recommandations de drone uniques",
+    "expertise": "Notre équipe réalise des tests pratiques et compare les drones sur les performances de vol, la qualité d'image, l'autonomie, la portée de transmission et la facilité de pilotage. Nous analysons les retours clients, mesurons l'autonomie réelle et créons des tableaux comparatifs clairs pour vous faire gagner du temps.\n\nNous restons à l'affût des innovations : caméras 4K/6K, stabilisateurs avancés, modes de vol intelligents, suivi automatique ou résistance aux conditions météorologiques. Avec nos guides, vous volez en sécurité, capturez de belles images et exploitez pleinement votre drone.",
     "expertiseTitle": "Notre Expertise",
     "values": {
       "quality": {
         "title": "Qualité",
-        "description": "Nous recommandons des airfryers fiables, robustes et faciles à entretenir, validés par des tests poussés."
+        "description": "Nous recommandons des drones fiables, robustes et faciles à piloter, validés par des tests poussés en conditions réelles."
       },
       "trust": {
         "title": "Confiance",
@@ -321,47 +335,47 @@
       },
       "customerFirst": {
         "title": "Client d'abord",
-        "description": "Guides pas-à-pas, recettes gratuites et assistance personnalisée pour réussir vos repas du quotidien."
+        "description": "Guides pas-à-pas, conseils réglementaires et assistance personnalisée pour voler en toute sécurité."
       },
       "innovation": {
         "title": "Innovation",
-        "description": "Suivi des nouvelles technologies airfryer : cuisson intelligente, applications mobiles, accessoires exclusifs."
+        "description": "Suivi des nouvelles technologies drone : caméras haute résolution, stabilisateurs avancés, modes de vol intelligents, accessoires exclusifs."
       }
     },
     "valuesTitle": "Nos Valeurs",
-    "valuesSubtitle": "Les principes qui guident nos comparatifs airfryer"
+    "valuesSubtitle": "Les principes qui guident nos comparatifs drone"
   },
   "siteConfig": {
     "language": "fr",
     "locale": "fr-FR",
     "site": {
-      "name": "Airfryer Expert",
-      "description": "Choisissez l'airfryer parfait : comparatifs, tests, recettes et accessoires pour une cuisson croustillante et saine.",
-      "url": "https://airfryer-expert.fr",
+      "name": "Acheter Drone",
+      "description": "Choisissez le drone parfait : comparatifs, tests, guides et accessoires pour voler en sécurité et capturer de belles images.",
+      "url": "https://acheter-drone.fr",
       "logo": "/logo.png",
       "favicon": "/favicon.ico"
     },
     "seo": {
-      "defaultTitle": "Airfryers - Comparatifs et recettes pour friteuses sans huile",
-      "titleTemplate": "%s | Airfryer Expert",
-      "defaultDescription": "Comparez les meilleurs airfryers, découvrez nos tests, avis et recettes exclusives pour réussir votre cuisine sans huile.",
+      "defaultTitle": "Drones - Comparatifs et guides pour acheter un drone",
+      "titleTemplate": "%s | Acheter Drone",
+      "defaultDescription": "Comparez les meilleurs drones, découvrez nos tests, avis et guides exclusives pour choisir le drone adapté à vos besoins.",
       "keywords": [
-        "Airfryer",
-        "Friteuse sans huile",
-        "Air fryer pas cher",
-        "Meilleur airfryer 2025",
-        "Airfryer familial",
-        "Airfryer double tiroir",
-        "Accessoires airfryer",
-        "Recettes airfryer",
-        "Comparatif airfryer"
+        "Drone",
+        "Acheter drone",
+        "Drone pas cher",
+        "Meilleur drone 2025",
+        "Drone débutant",
+        "Drone photographie",
+        "Drone vidéo",
+        "Accessoires drone",
+        "Comparatif drone"
       ],
-      "ogImage": "/og-image-airfryer.jpg"
+      "ogImage": "/og-image-drone.jpg"
     },
     "business": {
-      "email": "contact@airfryer-expert.fr",
+      "email": "contact@acheter-drone.fr",
       "phone": "+33 1 84 60 32 10",
-      "address": "12 avenue de la Cuisine Saine, 75010 Paris, France",
+      "address": "15 avenue de l'Aviation, 75015 Paris, France",
       "socialMedia": {
         "facebook": "",
         "instagram": "",
@@ -369,17 +383,17 @@
       }
     },
     "affiliate": {
-      "amazonTag": "airfryer-21",
+      "amazonTag": "acheter-drone-21",
       "disclaimer": "En tant que partenaire Amazon, nous gagnons sur les ventes éligibles."
     }
   },
   "author": {
     "id": "author",
-    "name": "Claire Martin",
-    "title": "Experte Airfryer",
-    "bio": " Passionnée de cuisine saine depuis plus de 10 ans, je teste des airfryers de toutes les marques – Philips, Ninja, Cosori, Moulinex ou Cecotec. J'expérimente chaque modèle avec des dizaines de recettes pour évaluer leur polyvalence, leur consommation et leur durabilité. Grâce à {domainName}, je partage mes retours sincères, mes astuces d'entretien et mes plans de repas pour vous aider à adopter une alimentation croustillante et légère sans passer des heures en cuisine.",
-    "expertise": "Airfryers, Friteuses sans huile, Recettes saines, Nutrition, Accessoires airfryer, Batch cooking, Cuisine rapide",
-    "experience": "10+ ans d'expérience",
+    "name": "Thomas Dubois",
+    "title": "Expert Drone",
+    "bio": "Passionné de drones et de photographie aérienne depuis plus de 12 ans, je teste des drones de toutes les marques – DJI, Parrot, Autel, Holy Stone ou Ryze. J'expérimente chaque modèle avec des dizaines de vols pour évaluer leur stabilité, leur qualité d'image, leur autonomie et leur facilité de pilotage. Grâce à {domainName}, je partage mes retours sincères, mes conseils réglementaires et mes techniques de pilotage pour vous aider à choisir le drone adapté à vos besoins et voler en toute sécurité.",
+    "expertise": "Drones, Photographie aérienne, Vidéographie, Réglementation drone, Pilotage, Accessoires drone, Techniques de vol",
+    "experience": "12+ ans d'expérience",
     "image": "author.png"
   }
 }

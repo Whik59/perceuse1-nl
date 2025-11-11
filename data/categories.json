@@ -1,0 +1,354 @@
+[
+  {
+    "slug": "par-type",
+    "name": "Par Type",
+    "categoryNameCanonical": "Par Type",
+    "description": "Classement des drones en fonction de leur conception principale et de leur spécialisation.",
+    "subcategories": [
+      {
+        "slug": "drone-de-course-fpv",
+        "name": "Drone de Course FPV",
+        "categoryNameCanonical": "Drone de Course FPV",
+        "description": "Drones rapides et agiles conçus pour la course en immersion (First Person View)."
+      },
+      {
+        "slug": "drone-cinematique",
+        "name": "Drone Cinématique",
+        "categoryNameCanonical": "Drone Cinématique",
+        "description": "Drones conçus pour capturer des images vidéo fluides et de haute qualité, type cinewhoop."
+      },
+      {
+        "slug": "drone-acrobatique",
+        "name": "Drone Acrobatique",
+        "categoryNameCanonical": "Drone Acrobatique",
+        "description": "Drones capables de réaliser des figures et des retournements complexes en vol."
+      },
+      {
+        "slug": "drone-professionnel",
+        "name": "Drone Professionnel",
+        "categoryNameCanonical": "Drone Professionnel",
+        "description": "Drones haut de gamme pour des applications commerciales comme la cartographie ou l'inspection."
+      },
+      {
+        "slug": "drone-agricole",
+        "name": "Drone Agricole",
+        "categoryNameCanonical": "Drone Agricole",
+        "description": "Drones spécialisés pour l'agriculture, notamment pour la pulvérisation ou l'analyse des cultures."
+      },
+      {
+        "slug": "drone-jouet",
+        "name": "Drone Jouet",
+        "categoryNameCanonical": "Drone Jouet",
+        "description": "Drones simples et ludiques, parfaits pour le divertissement et les enfants."
+      },
+      {
+        "slug": "drone-amphibie-etanche",
+        "name": "Drone Amphibie et Étanche",
+        "categoryNameCanonical": "Drone Amphibie et Étanche",
+        "description": "Drones conçus pour résister à l'eau et pouvant atterrir ou décoller depuis une surface aquatique."
+      }
+    ]
+  },
+  {
+    "slug": "par-taille",
+    "name": "Par Taille",
+    "categoryNameCanonical": "Par Taille",
+    "description": "Sélection de drones en fonction de leur taille et de leur portabilité.",
+    "subcategories": [
+      {
+        "slug": "mini-drone",
+        "name": "Mini Drone",
+        "categoryNameCanonical": "Mini Drone",
+        "description": "Petits drones légers, souvent utilisés en intérieur ou pour débuter."
+      },
+      {
+        "slug": "drone-pliable-compact",
+        "name": "Drone Pliable et Compact",
+        "categoryNameCanonical": "Drone Pliable et Compact",
+        "description": "Drones avec bras repliables pour un transport et un rangement faciles."
+      },
+      {
+        "slug": "drone-de-grande-taille",
+        "name": "Drone de Grande Taille",
+        "categoryNameCanonical": "Drone de Grande Taille",
+        "description": "Drones plus grands et plus stables, souvent utilisés pour des applications professionnelles."
+      }
+    ]
+  },
+  {
+    "slug": "par-prix",
+    "name": "Par Prix",
+    "categoryNameCanonical": "Par Prix",
+    "description": "Filtrez les drones en fonction de votre budget avec nos fourchettes de prix.",
+    "subcategories": [
+      {
+        "slug": "drone-moins-de-50-euros",
+        "name": "drone moins de 50€",
+        "categoryNameCanonical": "drone moins de 50€",
+        "description": "Sélection de drones d'entrée de gamme et jouets à moins de 50 euros.",
+        "priceRange": {
+          "lowPrice": 0,
+          "highPrice": 5000
+        }
+      },
+      {
+        "slug": "drone-entre-50-et-100-euros",
+        "name": "drone entre 50€ et 100€",
+        "categoryNameCanonical": "drone entre 50€ et 100€",
+        "description": "Trouvez des drones pour débutants avec des fonctionnalités de base entre 50 et 100 euros.",
+        "priceRange": {
+          "lowPrice": 5000,
+          "highPrice": 10000
+        }
+      },
+      {
+        "slug": "drone-entre-100-et-200-euros",
+        "name": "drone entre 100€ et 200€",
+        "categoryNameCanonical": "drone entre 100€ et 200€",
+        "description": "Drones intermédiaires avec de meilleures caméras et plus de stabilité, entre 100 et 200 euros.",
+        "priceRange": {
+          "lowPrice": 10000,
+          "highPrice": 20000
+        }
+      },
+      {
+        "slug": "drone-entre-200-et-500-euros",
+        "name": "drone entre 200€ et 500€",
+        "categoryNameCanonical": "drone entre 200€ et 500€",
+        "description": "Gamme de drones amateurs avancés avec GPS et caméras 4K, entre 200 et 500 euros.",
+        "priceRange": {
+          "lowPrice": 20000,
+          "highPrice": 50000
+        }
+      },
+      {
+        "slug": "drone-entre-500-et-1000-euros",
+        "name": "drone entre 500€ et 1000€",
+        "categoryNameCanonical": "drone entre 500€ et 1000€",
+        "description": "Drones semi-professionnels offrant d'excellentes performances de vol et de capture d'images.",
+        "priceRange": {
+          "lowPrice": 50000,
+          "highPrice": 100000
+        }
+      },
+      {
+        "slug": "drone-plus-de-1000-euros",
+        "name": "drone plus de 1000€",
+        "categoryNameCanonical": "drone plus de 1000€",
+        "description": "Le meilleur des drones professionnels et haut de gamme pour des résultats exceptionnels.",
+        "priceRange": {
+          "lowPrice": 100000,
+          "highPrice": null
+        }
+      }
+    ]
+  },
+  {
+    "slug": "par-fonctionnalite",
+    "name": "Par Fonctionnalité",
+    "categoryNameCanonical": "Par Fonctionnalité",
+    "description": "Choisissez votre drone en fonction de ses caractéristiques techniques et de ses capacités.",
+    "subcategories": [
+      {
+        "slug": "drone-avec-camera-4k",
+        "name": "Drone avec Caméra 4K",
+        "categoryNameCanonical": "Drone avec Caméra 4K",
+        "description": "Drones capables d'enregistrer des vidéos en ultra haute définition 4K."
+      },
+      {
+        "slug": "drone-longue-portee",
+        "name": "Drone Longue Portée",
+        "categoryNameCanonical": "Drone Longue Portée",
+        "description": "Drones avec une portée de signal étendue pour voler plus loin en toute sécurité."
+      },
+      {
+        "slug": "drone-avec-suivi-automatique",
+        "name": "Drone avec Suivi Automatique",
+        "categoryNameCanonical": "Drone avec Suivi Automatique",
+        "description": "Drones équipés de la technologie Active Track pour suivre automatiquement un sujet."
+      },
+      {
+        "slug": "drone-avec-gps",
+        "name": "Drone avec GPS",
+        "categoryNameCanonical": "Drone avec GPS",
+        "description": "Drones dotés d'un GPS pour un vol stationnaire stable et une fonction de retour au point de départ."
+      },
+      {
+        "slug": "drone-moteur-brushless",
+        "name": "Drone avec Moteur Brushless",
+        "categoryNameCanonical": "Drone avec Moteur Brushless",
+        "description": "Drones équipés de moteurs sans balais pour plus de puissance, d'efficacité et de durabilité."
+      },
+      {
+        "slug": "drone-connecte-wifi",
+        "name": "Drone Connecté Wi-Fi",
+        "categoryNameCanonical": "Drone Connecté Wi-Fi",
+        "description": "Drones qui se connectent à votre smartphone ou tablette via Wi-Fi pour le retour vidéo."
+      }
+    ]
+  },
+  {
+    "slug": "par-marque",
+    "name": "Par Marque",
+    "categoryNameCanonical": "Par Marque",
+    "description": "Retrouvez les drones des marques les plus populaires et les plus recherchées sur Amazon.",
+    "subcategories": [
+      {
+        "slug": "drone-dji",
+        "name": "Drone DJI",
+        "categoryNameCanonical": "Drone DJI",
+        "description": "Découvrez les drones leaders du marché de la marque DJI, réputés pour leur qualité et leur innovation."
+      },
+      {
+        "slug": "drone-xiaomi",
+        "name": "Drone Xiaomi",
+        "categoryNameCanonical": "Drone Xiaomi",
+        "description": "Explorez la gamme de drones Xiaomi, offrant un excellent rapport qualité-prix."
+      },
+      {
+        "slug": "drone-hubsan",
+        "name": "Drone Hubsan",
+        "categoryNameCanonical": "Drone Hubsan",
+        "description": "Drones Hubsan, parfaits pour les débutants et les amateurs cherchant des modèles fiables."
+      },
+      {
+        "slug": "drone-snaptain",
+        "name": "Drone Snaptain",
+        "categoryNameCanonical": "Drone Snaptain",
+        "description": "Sélection de drones Snaptain, connus pour leurs modèles faciles à piloter pour toute la famille."
+      },
+      {
+        "slug": "drone-parrot",
+        "name": "Drone Parrot",
+        "categoryNameCanonical": "Drone Parrot",
+        "description": "Drones de la marque française Parrot, pionnière dans les drones grand public."
+      },
+      {
+        "slug": "drone-betafpv",
+        "name": "Drone BetaFPV",
+        "categoryNameCanonical": "Drone BetaFPV",
+        "description": "Drones spécialisés BetaFPV pour les passionnés de course et de vol en immersion (FPV)."
+      },
+      {
+        "slug": "drone-potensic",
+        "name": "Drone Potensic",
+        "categoryNameCanonical": "Drone Potensic",
+        "description": "Drones Potensic, offrant des options abordables et riches en fonctionnalités pour les amateurs."
+      }
+    ]
+  },
+  {
+    "slug": "par-style",
+    "name": "Par Style",
+    "categoryNameCanonical": "Par Style",
+    "description": "Choisissez un drone qui correspond à votre style personnel.",
+    "subcategories": [
+      {
+        "slug": "drone-couleur-or",
+        "name": "Drone Couleur Or",
+        "categoryNameCanonical": "Drone Couleur Or",
+        "description": "Sélection de drones avec des finitions ou des accents de couleur or pour un look distinctif."
+      }
+    ]
+  },
+  {
+    "slug": "par-usage",
+    "name": "Par Usage",
+    "categoryNameCanonical": "Par Usage",
+    "description": "Trouvez le drone parfait en fonction de l'utilisateur ou de l'application prévue.",
+    "subcategories": [
+      {
+        "slug": "drone-pour-debutant",
+        "name": "Drone pour Débutant",
+        "categoryNameCanonical": "Drone pour Débutant",
+        "description": "Drones faciles à piloter avec des fonctionnalités d'assistance, idéaux pour apprendre."
+      },
+      {
+        "slug": "drone-pour-enfant-et-adolescent",
+        "name": "Drone pour Enfant et Adolescent",
+        "categoryNameCanonical": "Drone pour Enfant et Adolescent",
+        "description": "Drones robustes et sécurisés, conçus pour les jeunes pilotes de 8 à 16 ans."
+      },
+      {
+        "slug": "drone-pour-adulte",
+        "name": "Drone pour Adulte",
+        "categoryNameCanonical": "Drone pour Adulte",
+        "description": "Drones avec des fonctionnalités avancées pour les amateurs et les passionnés adultes."
+      },
+      {
+        "slug": "drone-pour-photographie-et-video",
+        "name": "Drone pour Photographie et Vidéo",
+        "categoryNameCanonical": "Drone pour Photographie et Vidéo",
+        "description": "Drones équipés de caméras haute résolution et de stabilisateurs pour des prises de vue aériennes."
+      },
+      {
+        "slug": "drone-d-interieur",
+        "name": "Drone d'Intérieur",
+        "categoryNameCanonical": "Drone d'Intérieur",
+        "description": "Petits drones légers avec protections d'hélices, parfaits pour voler en toute sécurité à l'intérieur."
+      },
+      {
+        "slug": "drone-pour-la-peche",
+        "name": "Drone pour la Pêche",
+        "categoryNameCanonical": "Drone pour la Pêche",
+        "description": "Drones capables de transporter et de larguer des lignes de pêche ou des appâts."
+      }
+    ]
+  },
+  {
+    "slug": "pieces-et-accessoires",
+    "name": "Pièces et Accessoires",
+    "categoryNameCanonical": "Pièces et Accessoires",
+    "description": "Toutes les pièces de rechange et accessoires pour entretenir, réparer ou améliorer votre drone.",
+    "subcategories": [
+      {
+        "slug": "batteries-pour-drone",
+        "name": "Batteries pour drone",
+        "categoryNameCanonical": "Batteries pour drone",
+        "description": "Batteries supplémentaires et de rechange pour prolonger votre temps de vol."
+      },
+      {
+        "slug": "helices-de-rechange-pour-drone",
+        "name": "Hélices de rechange pour drone",
+        "categoryNameCanonical": "Hélices de rechange pour drone",
+        "description": "Jeux d'hélices pour remplacer les hélices endommagées et assurer un vol optimal."
+      },
+      {
+        "slug": "sacs-de-transport-et-etuis-pour-drone",
+        "name": "Sacs de transport et étuis pour drone",
+        "categoryNameCanonical": "Sacs de transport et étuis pour drone",
+        "description": "Protégez votre drone et ses accessoires pendant le transport avec nos sacs et étuis."
+      },
+      {
+        "slug": "radiocommandes-et-controleurs-pour-drone",
+        "name": "Radiocommandes et contrôleurs pour drone",
+        "categoryNameCanonical": "Radiocommandes et contrôleurs pour drone",
+        "description": "Manettes et radiocommandes pour un pilotage précis de votre drone."
+      },
+      {
+        "slug": "chargeurs-de-batterie-pour-drone",
+        "name": "Chargeurs de batterie pour drone",
+        "categoryNameCanonical": "Chargeurs de batterie pour drone",
+        "description": "Chargeurs simples ou multiples pour recharger efficacement les batteries de votre drone."
+      },
+      {
+        "slug": "protections-d-helices-pour-drone",
+        "name": "Protections d'hélices pour drone",
+        "categoryNameCanonical": "Protections d'hélices pour drone",
+        "description": "Accessoires de sécurité pour protéger les hélices contre les chocs, idéal pour les débutants."
+      },
+      {
+        "slug": "pistes-d-atterrissage-pour-drone",
+        "name": "Pistes d'atterrissage pour drone",
+        "categoryNameCanonical": "Pistes d'atterrissage pour drone",
+        "description": "Surfaces pliables pour sécuriser le décollage et l'atterrissage de votre drone sur tous les terrains."
+      },
+      {
+        "slug": "filtres-d-objectif-pour-drone",
+        "name": "Filtres d'objectif pour drone",
+        "categoryNameCanonical": "Filtres d'objectif pour drone",
+        "description": "Filtres ND, polarisants et UV pour améliorer la qualité de vos photos et vidéos aériennes."
+      }
+    ]
+  }
+]

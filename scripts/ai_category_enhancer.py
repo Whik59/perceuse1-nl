@@ -360,27 +360,126 @@ Respond ONLY with the title:"""
         
         return self.get_ai_response(prompt)
     
+    def generate_category_synonyms(self, category_name):
+        """Generate synonym variations for a category name to capture all search variations"""
+        category_lower = category_name.lower()
+        
+        # Extract base product keyword (e.g., "drone" from "drone grand")
+        base_keywords = ['drone', 'chaise', 'table', 'airfryer', 'aspirateur', 'blender', 'robot', 'mixeur']
+        base_product = None
+        for base in base_keywords:
+            if base in category_lower:
+                base_product = base
+                break
+        
+        if not base_product:
+            # Try to extract first word as base product
+            words = category_lower.split()
+            if words:
+                base_product = words[0]
+        
+        # French synonym mappings
+        synonyms_map = {
+            # Size variations
+            'grand': ['grande taille', 'grand format', 'large', 'xl', 'xxl'],
+            'petit': ['petite taille', 'petit format', 'mini', 'compact', 'small'],
+            'moyen': ['moyenne taille', 'medium', 'm'],
+            
+            # Material variations
+            'inox': ['acier inoxydable', 'inoxydable', 'stainless steel'],
+            'plastique': ['polycarbonate', 'résine'],
+            'metal': ['métal', 'acier'],
+            
+            # Price variations
+            'pas cher': ['économique', 'budget', 'entrée de gamme', 'bas prix'],
+            'haut de gamme': ['premium', 'luxe', 'luxueux', 'professionnel'],
+            
+            # Feature variations
+            'connecté': ['connectée', 'wifi', 'bluetooth', 'smart'],
+            'automatique': ['auto', 'programmable'],
+        }
+        
+        # Generate variations
+        variations = []
+        
+        # Check if category contains any synonym terms
+        for term, synonyms in synonyms_map.items():
+            if term in category_lower:
+                # Replace term with each synonym to create variations
+                for synonym in synonyms:
+                    variation = category_lower.replace(term, synonym)
+                    if variation != category_lower:
+                        variations.append(f"{base_product} {synonym}" if base_product else variation)
+                # Also add the original term variations
+                for synonym in synonyms:
+                    if synonym not in category_lower:
+                        variations.append(f"{base_product} {synonym}" if base_product else f"{category_lower} {synonym}")
+        
+        # Add common long-tail variations regardless of category content
+        if base_product:
+            variations.extend([
+                f"{base_product} pas cher",
+                f"{base_product} économique",
+                f"{base_product} haut de gamme",
+                f"{base_product} premium",
+                f"meilleur {base_product}",
+                f"comparatif {base_product}",
+                f"avis {base_product}",
+                f"{base_product} prix",
+                f"{base_product} avis",
+                f"test {base_product}",
+            ])
+        
+        return list(set(variations))  # Remove duplicates
+    
     def enhance_category_keywords(self, category_name):
-        """Generate SEO keywords for a category including long-tail variations"""
+        """Generate SEO keywords for a category including long-tail variations and synonyms"""
         keywords = self.get_product_keywords()
         
-        prompt = f"""Generate 8-12 SEO keywords for: {category_name}, including long-tail variations like "{category_name.lower()} pas cher", "{category_name.lower()} haut de gamme", "meilleur {category_name.lower()}", "comparatif {category_name.lower()}", "avis {category_name.lower()}", "{category_name.lower()} prix"
+        # Generate synonym variations
+        synonym_variations = self.generate_category_synonyms(category_name)
+        
+        prompt = f"""Generate 15-20 SEO keywords for: {category_name}, including:
+
+1. SYNONYM VARIATIONS (CRITICAL - include all ways people search for the same thing):
+   - If category contains "grand", also include: "grande taille", "grand format", "large"
+   - If category contains "petit", also include: "petite taille", "petit format", "mini", "compact"
+   - If category contains "inox", also include: "acier inoxydable", "inoxydable"
+   - If category contains "pas cher", also include: "économique", "budget", "entrée de gamme"
+   - If category contains "haut de gamme", also include: "premium", "luxe", "luxueux"
+   - Include ALL synonym variations to capture different search patterns
+
+2. LONG-TAIL KEYWORDS:
+   - "{category_name.lower()} pas cher", "{category_name.lower()} haut de gamme"
+   - "meilleur {category_name.lower()}", "comparatif {category_name.lower()}"
+   - "avis {category_name.lower()}", "{category_name.lower()} prix"
+   - "{category_name.lower()} test", "{category_name.lower()} avis"
+
+3. SEARCH INTENT KEYWORDS:
+   - Purchase intent: "acheter {category_name.lower()}", "{category_name.lower()} pas cher"
+   - Comparison: "comparatif {category_name.lower()}", "meilleur {category_name.lower()}"
+   - Reviews: "avis {category_name.lower()}", "test {category_name.lower()}"
 
 REQUIREMENTS:
-- Include long-tail terms (e.g., "{category_name.lower()} pas cher", "meilleur {category_name.lower()}")
-- Mention key product benefits
-- Include geographic terms (country-specific)
-- Include purchase terms (cheap, offer, best, comparison)
-- Include review/rating terms (avis, test, comparatif)
+- Include ALL synonym variations (this is critical for SEO)
+- Include long-tail terms
+- Include purchase, comparison, and review terms
 - Based on existing keywords: {', '.join(keywords[:3])}
+- Minimum 15 keywords, maximum 20 keywords
+
+SYNONYM VARIATIONS TO INCLUDE (if applicable): {', '.join(synonym_variations[:10])}
 
 Format: keyword1, keyword2, keyword3, etc.
-Respond ONLY with the keywords:"""
+Respond ONLY with the keywords (comma-separated):"""
         
         response = self.get_ai_response(prompt)
         # Convert to array
-        keywords = [kw.strip() for kw in response.split(',') if kw.strip()]
-        return keywords[:12]  # Limit to 12 keywords (increased from 5)
+        generated_keywords = [kw.strip() for kw in response.split(',') if kw.strip()]
+        
+        # Add synonym variations to ensure they're included
+        all_keywords = list(set(generated_keywords + synonym_variations[:8]))  # Combine and deduplicate
+        
+        return all_keywords[:20]  # Limit to 20 keywords (increased from 12)
     
     def generate_category_faq(self, category_name, category_id=None):
         """Generate FAQ for a category based on actual products"""
@@ -833,6 +932,21 @@ Respond ONLY with the HTML:"""
         
         if batch_data.get('title') and batch_data.get('description'):
             # Batch call succeeded - use the data
+            # Generate synonyms for targetKeywords and keywords enhancement
+            synonym_variations_batch = self.generate_category_synonyms(category_name)
+            target_keywords_batch = [category_name]
+            # Add top 5 synonym variations for scraping
+            for synonym in synonym_variations_batch[:5]:
+                if synonym not in target_keywords_batch:
+                    target_keywords_batch.append(synonym)
+            
+            # Enhance keywords with synonyms from batch data
+            generated_keywords_batch = batch_data.get('keywords', [category_name.lower()])
+            all_keywords_batch = generated_keywords_batch.copy()
+            for synonym in synonym_variations_batch[:10]:
+                if not any(synonym.lower() == kw.lower() for kw in all_keywords_batch):
+                    all_keywords_batch.append(synonym)
+            
             enhanced_category = {
                 'categoryId': category_id,
                 'categoryNameCanonical': category_name,
@@ -844,17 +958,27 @@ Respond ONLY with the HTML:"""
                 'seo': {
                     'title': batch_data['title'],
                     'description': batch_data['description'],
-                    'keywords': batch_data.get('keywords', [category_name.lower()]),
+                    'keywords': all_keywords_batch[:20],  # Include synonyms
                     'enhancedAt': datetime.now().isoformat()
                 },
+                'targetKeywords': target_keywords_batch,  # For product scraping - includes synonyms
                 'faq': batch_data.get('faq', []),
                 'productCount': category.get('productCount', 0),
                 'enhancedAt': datetime.now().isoformat()
             }
+            
             enhanced_category['content'] = self._post_process_content(enhanced_category.get('content', ''))
         else:
             # Fallback to individual calls if batch failed
             safe_print(f"[FALLBACK] Using individual calls for {category_name}")
+            # Generate synonyms for targetKeywords
+            synonym_variations = self.generate_category_synonyms(category_name)
+            target_keywords = [category_name]
+            # Add top 5 synonym variations for scraping
+            for synonym in synonym_variations[:5]:
+                if synonym not in target_keywords:
+                    target_keywords.append(synonym)
+            
             enhanced_category = {
                 'categoryId': category_id,
                 'categoryNameCanonical': category_name,
@@ -866,9 +990,10 @@ Respond ONLY with the HTML:"""
                 'seo': {
                     'title': self.enhance_category_title(category_name),
                     'description': self.enhance_category_description(category_name, category_id),
-                    'keywords': self.enhance_category_keywords(category_name),
+                    'keywords': self.enhance_category_keywords(category_name),  # Already includes synonyms
                     'enhancedAt': datetime.now().isoformat()
                 },
+                'targetKeywords': target_keywords,  # For product scraping - includes synonyms
                 'faq': self.generate_category_faq(category_name, category_id),
                 'productCount': category.get('productCount', 0),
                 'enhancedAt': datetime.now().isoformat()
@@ -1014,6 +1139,9 @@ Respond ONLY with the HTML:"""
         # Extract category-specific keywords for focused content
         category_keywords = self._extract_category_specific_keywords(category_name)
         
+        # Generate synonym variations for this category
+        synonym_variations = self.generate_category_synonyms(category_name)
+        
         prompt = f"""Generate complete SEO content for: "{category_name}" in {language_name}
 
 CRITICAL: CATEGORY-SPECIFIC CONTENT - DO NOT WRITE GENERIC INFORMATION
@@ -1027,13 +1155,21 @@ CRITICAL: CATEGORY-SPECIFIC CONTENT - DO NOT WRITE GENERIC INFORMATION
 
 CATEGORY KEYWORDS TO EMPHASIZE: {', '.join(category_keywords) if category_keywords else category_name}
 
+SYNONYM VARIATIONS TO INCLUDE (CRITICAL FOR SEO):
+{', '.join(synonym_variations[:15]) if synonym_variations else 'None'}
+
 REQUIREMENTS:
 - Write ALL content in {language_name}
 - SEO title: Maximum 60 characters, include benefit
 - SEO description: Maximum 160 characters, include emoji ✅, compelling call-to-action
-- Keywords: 8-12 relevant SEO keywords including long-tail variations (e.g., "{category_name.lower()} pas cher", "{category_name.lower()} haut de gamme", "meilleur {category_name.lower()}", "comparatif {category_name.lower()}")
+- Keywords: 15-20 relevant SEO keywords including:
+  * SYNONYM VARIATIONS (e.g., if category is "drone grand", include: "drone grande taille", "drone grand format", "drone large")
+  * LONG-TAIL KEYWORDS (e.g., "{category_name.lower()} pas cher", "{category_name.lower()} haut de gamme", "meilleur {category_name.lower()}", "comparatif {category_name.lower()}")
+  * SEARCH INTENT KEYWORDS (e.g., "avis {category_name.lower()}", "{category_name.lower()} prix", "test {category_name.lower()}")
 - FAQ: Exactly 11 questions people actually search on Google about "{category_name}" with helpful answers (max 50 words each)
 - Content: SEO-optimized HTML (500-600 words) with proper H2, H3 structure, lists, benefits, and natural keyword integration
+- CRITICAL: Naturally include synonym variations in the content (e.g., mention both "grand" and "grande taille" if applicable)
+- CRITICAL: Use synonym variations in headings and body text to capture all search variations
 - Add a concluding "<h3>Sources externes</h3>" section in the HTML with bullet links to the external sources you provide
 - CRITICAL: Include long-tail keywords naturally throughout the content
 - CRITICAL: Use proper heading hierarchy: H2 for main sections, H3 for subsections
@@ -1046,7 +1182,7 @@ STRICT JSON FORMAT:
 {{
   "title": "SEO title (60 chars max)",
   "description": "SEO description (160 chars max) ✅",
-  "keywords": ["keyword1", "keyword2", "long-tail keyword 1", "long-tail keyword 2", "keyword5", "keyword6", "keyword7", "keyword8"],
+  "keywords": ["keyword1", "keyword2", "synonym variation 1", "synonym variation 2", "long-tail keyword 1", "long-tail keyword 2", "keyword7", "keyword8", "keyword9", "keyword10", "keyword11", "keyword12", "keyword13", "keyword14", "keyword15"],
   "faq": [
     {{"question": "Question 1 about {category_name}?", "answer": "Helpful answer (max 50 words)"}},
     {{"question": "Question 2 about {category_name}?", "answer": "Helpful answer (max 50 words)"}},
@@ -1103,10 +1239,29 @@ RESPOND WITH ONLY THE JSON OBJECT - NO OTHER TEXT:"""
                     if faq_count < 11:
                         safe_print(f"[WARNING] Expected 11 FAQs but got {faq_count} for {category_name}")
                     
+                    # Enhance keywords with synonyms if not already included
+                    generated_keywords = data.get('keywords', [category_name.lower()])
+                    synonym_variations = self.generate_category_synonyms(category_name)
+                    
+                    # Merge keywords and synonyms, removing duplicates (case-insensitive)
+                    all_keywords = generated_keywords.copy()
+                    for synonym in synonym_variations:
+                        # Check if synonym is not already in keywords (case-insensitive)
+                        if not any(synonym.lower() == kw.lower() for kw in all_keywords):
+                            all_keywords.append(synonym)
+                    
+                    # Create targetKeywords for scraping (include category name and key synonyms)
+                    target_keywords = [category_name]
+                    # Add top 5 synonym variations for scraping
+                    for synonym in synonym_variations[:5]:
+                        if synonym not in target_keywords:
+                            target_keywords.append(synonym)
+                    
                     return {
                         'title': data.get('title', f"{category_name} - Best Quality"),
                         'description': data.get('description', f"{category_name} ✅ Premium Quality"),
-                        'keywords': data.get('keywords', [category_name.lower()]),
+                        'keywords': all_keywords[:20],  # Limit to 20 keywords including synonyms
+                        'targetKeywords': target_keywords,  # For product scraping - includes synonyms
                         'faq': faq_list if faq_list else data.get('faq', []),
                         'content': data.get('content', f"<div><h2>{category_name}</h2><p>Quality products</p></div>")
                     }
@@ -1219,8 +1374,14 @@ RESPOND WITH ONLY THE JSON OBJECT - NO OTHER TEXT:"""
             category_keywords = self._extract_main_product_keywords(category_name)
             products_data = self._filter_main_products(all_products_data, category_keywords, category_name)
             
-            # Sort by review count
-            products_data.sort(key=lambda p: p.get('amazonReviewCount', p.get('review_count', p.get('reviews', {}).get('totalReviews', 0))), reverse=True)
+            # Sort by review count (descending) first, then by rating (descending) as tiebreaker
+            products_data.sort(
+                key=lambda p: (
+                    p.get('amazonReviewCount', p.get('review_count', p.get('reviews', {}).get('totalReviews', 0))),
+                    p.get('amazonRating', p.get('rating', 0))
+                ),
+                reverse=True
+            )
             products_data = products_data[:10]
             
             if not products_data:
@@ -1256,8 +1417,23 @@ RESPOND WITH ONLY THE JSON OBJECT - NO OTHER TEXT:"""
             keywords = self.get_product_keywords()
             category_keywords_for_content = self._extract_category_specific_keywords(category_name)
             
+            # Generate synonym variations for this category
+            synonym_variations = self.generate_category_synonyms(category_name)
+            
             # MEGA-BATCH PROMPT: Top 10 + Comparison Table + Buying Guide
             prompt = f"""Generate complete product content for: "{category_name}" in {self.language_map.get(self.output_language, self.output_language.title())}
+
+🔴 CRITICAL RANKING INFORMATION:
+- Products are PRE-SORTED by review count (highest first), then by rating (highest first)
+- Product #1 in the list has the MOST reviews, Product #2 has the second most, etc.
+- You MUST respect this ranking order - products with more reviews should generally rank higher
+- However, you can make minor adjustments based on value/quality if a product with slightly fewer reviews is significantly better
+
+SYNONYM VARIATIONS TO USE (CRITICAL FOR SEO):
+{', '.join(synonym_variations[:15]) if synonym_variations else 'None'}
+
+IMPORTANT: Naturally include these synonym variations in your content to capture all search variations.
+For example, if category is "drone grand", mention both "grand" and "grande taille" in the content.
 
 PRODUCTS DATA (ONLY USE THESE {len(products_data)} PRODUCTS):
 {json.dumps(products_for_ai, ensure_ascii=False, indent=2)}
@@ -1428,9 +1604,17 @@ RESPOND WITH ONLY THE JSON OBJECT - NO OTHER TEXT:"""
             category_keywords = self._extract_main_product_keywords(category_name)
             products_data = self._filter_main_products(all_products_data, category_keywords, category_name)
             
-            # Sort products by review count (descending) to prioritize products with most reviews
-            products_data.sort(key=lambda p: p.get('amazonReviewCount', p.get('review_count', p.get('reviews', {}).get('totalReviews', 0))), reverse=True)
-            safe_print(f"[INFO] Sorted {len(products_data)} products by review count (highest first)")
+            # Sort products by review count (descending) first, then by rating (descending) as tiebreaker
+            # This prioritizes products with the most reviews, and among products with similar review counts, 
+            # those with higher ratings come first
+            products_data.sort(
+                key=lambda p: (
+                    p.get('amazonReviewCount', p.get('review_count', p.get('reviews', {}).get('totalReviews', 0))),
+                    p.get('amazonRating', p.get('rating', 0))
+                ),
+                reverse=True
+            )
+            safe_print(f"[INFO] Sorted {len(products_data)} products by review count (highest first), then by rating (highest first)")
             
             # Take only top 10 after filtering and sorting (changed to Top 10 for better SEO)
             products_data = products_data[:10]
@@ -1449,6 +1633,12 @@ RESPOND WITH ONLY THE JSON OBJECT - NO OTHER TEXT:"""
             
             # Generate Top 10 products review using AI with real product data (changed to Top 10 for better SEO)
             prompt = f"""Create a Top 10 products review for the {len(products_data)} available {category_name} products.
+
+🔴 CRITICAL RANKING INFORMATION:
+- Products are PRE-SORTED by review count (highest first), then by rating (highest first)
+- Product #1 in the list has the MOST reviews, Product #2 has the second most, etc.
+- You MUST respect this ranking order - products with more reviews should generally rank higher
+- However, you can make minor adjustments based on value/quality if a product with slightly fewer reviews is significantly better
 
 PRODUCTS DATA (ONLY USE THESE {len(products_data)} PRODUCTS - DO NOT INVENT ANY ADDITIONAL PRODUCTS):
 {json.dumps([{

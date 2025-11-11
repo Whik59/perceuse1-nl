@@ -14,6 +14,7 @@ import BuyingGuide from '../../../../components/BuyingGuide';
 import InternalLinks from '../../../../components/InternalLinks';
 import CategoryContentAccordion from '../../../../components/CategoryContentAccordion';
 import Author from '../../../../components/Author';
+import ProductTestLinks from '../../../../components/ProductTestLinks';
 import { Category, Product } from '../../../../lib/types';
 import { getString, getAmazonSearchUrl } from '../../../../lib/utils';
 import { getCategoryContent, CategoryContent } from '../../../../lib/getCategoryContent';
@@ -43,6 +44,7 @@ const CategoryPage: React.FC = () => {
 
   const [categories, setCategories] = useState<Category[]>([]);
   const [categoryContent, setCategoryContent] = useState<CategoryContent | null>(null);
+  const [categoryProducts, setCategoryProducts] = useState<Product[]>([]);
   const [author, setAuthor] = useState(() => {
     const authorData = getAuthor();
     return authorData;
@@ -148,6 +150,9 @@ const CategoryPage: React.FC = () => {
         const uniqueProducts = allProducts.filter((product, index, self) => 
           index === self.findIndex(p => p.productId === product.productId)
         );
+        
+        // Set category products for internal linking
+        setCategoryProducts(uniqueProducts);
         
         // Load category content if available
         // Products are loaded but not displayed as cards - only Top 10 products are shown
@@ -268,7 +273,7 @@ const CategoryPage: React.FC = () => {
                   <div className="md:hidden relative h-full">
                     <Image
                       src="/hero4.png"
-                      alt={`${category?.name || 'Guide d\'achat airfryer'} visuel 2`}
+                      alt={`${category?.name || getString('categoryPage.imageAlt.guide')} visuel 2`}
                       fill
                       className="object-cover"
                       style={{ objectPosition: 'center 50%' }}
@@ -279,7 +284,7 @@ const CategoryPage: React.FC = () => {
                   <div className="hidden md:block relative h-full">
                     <Image
                       src="/hero3.png"
-                      alt={`${category?.name || 'Guide d\'achat airfryer'} visuel 2`}
+                      alt={`${category?.name || getString('categoryPage.imageAlt.guide')} visuel 2`}
                       fill
                       className="object-cover"
                       style={{ objectPosition: 'center 50%' }}
@@ -406,6 +411,15 @@ const CategoryPage: React.FC = () => {
         </div>
       )}
 
+      {/* Product Test Links Section - Internal linking to product pages */}
+      {categoryProducts.length > 0 && (
+        <ProductTestLinks 
+          products={categoryProducts}
+          title="Retrouver nos différents tests"
+          maxProducts={6}
+        />
+      )}
+
       {/* Author Section - Always displayed */}
       <div className="bg-slate-50 py-16 border-t border-slate-100">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -424,7 +438,11 @@ const CategoryPage: React.FC = () => {
             {/* Desktop: Horizontal layout */}
             <div className="hidden sm:flex items-center justify-center">
               <a
-                href={getAmazonSearchUrl(category.categoryNameCanonical || category.name, 'fr')}
+                href={getAmazonSearchUrl(
+                  category.categoryNameCanonical || category.name, 
+                  'fr',
+                  category.priceRange // Pass priceRange (in cents) - will be converted to euros in the function
+                )}
                 target="_blank"
                 rel="noopener noreferrer nofollow"
                 className="group block w-full"
@@ -476,7 +494,11 @@ const CategoryPage: React.FC = () => {
             {/* Mobile: Vertical layout */}
             <div className="sm:hidden w-full px-1">
               <a
-                href={getAmazonSearchUrl(category.categoryNameCanonical || category.name, 'fr')}
+                href={getAmazonSearchUrl(
+                  category.categoryNameCanonical || category.name, 
+                  'fr',
+                  category.priceRange // Pass priceRange (in cents) - will be converted to euros in the function
+                )}
                 target="_blank"
                 rel="noopener noreferrer nofollow"
                 className="group block"
