@@ -1,0 +1,46 @@
+{
+  "productId": "B00DUGZFWY",
+  "name": "Bestseller",
+  "slug": "bestseller",
+  "description": "Die schmale, kompakte Tasche ist ideal zum Transportieren von Laptops mit einer Bildschirmdiagonalen von 15,6 Zoll (39,62 cm) | Zubehörfächer für Maus, iPod, Handy und Stifte | Mit gepolstertem Schulterriemen | Innenmaße: 37,33 x 5,58 x 28,44 cm (L x B x H) | Außenmaße: 39,37 x 7,11 x 30,48 cm (L x B x H)",
+  "shortDescription": "Bestseller",
+  "price": "24,49",
+  "compareAtPrice": 28,
+  "images": [
+    "https://m.media-amazon.com/images/I/71wWjW7zTLL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/81WDXkGdG3L._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/61mS9Q-ocWL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/71zRZAmagwL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/71pfXRd5vHL._AC_SL1500_.jpg"
+  ],
+  "videos": [],
+  "category": "Taschen & Organizer für Kinderwagen",
+  "tags": [
+    "besuche den amazon basics-store",
+    "taschen & organizer für kinderwagen"
+  ],
+  "amazonUrl": "https://amazon.de/dp/B00DUGZFWY/?tag=clickclickh0b-21",
+  "amazonASIN": "B00DUGZFWY",
+  "affiliateId": "clickclickh0b-21",
+  "originalAmazonTitle": "Bestseller",
+  "amazonPrice": "24,49€",
+  "amazonRating": 4.6,
+  "amazonReviewCount": 94,
+  "brand": "Besuche den Amazon Basics-Store",
+  "seo": {
+    "title": "",
+    "description": "",
+    "keywords": []
+  },
+  "reviews": {
+    "averageRating": 4.6,
+    "totalReviews": 94,
+    "breakdown": {
+      "5": 60,
+      "4": 25,
+      "3": 10,
+      "2": 3,
+      "1": 2
+    }
+  }
+}

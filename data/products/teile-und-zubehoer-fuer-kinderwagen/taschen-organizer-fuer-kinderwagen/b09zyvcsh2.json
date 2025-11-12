@@ -1,0 +1,46 @@
+{
+  "productId": "B09ZYVCSH2",
+  "name": "Bestseller",
+  "slug": "bestseller",
+  "description": "",
+  "shortDescription": "Bestseller",
+  "price": "29,90",
+  "compareAtPrice": 34,
+  "images": [
+    "https://m.media-amazon.com/images/I/718k+CyeGiL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/71OPTkSo4lL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/71GIdvOK+8L._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/71pNIEXzaOL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/716qp6SKfqL._AC_SL1500_.jpg"
+  ],
+  "videos": [],
+  "category": "Taschen & Organizer für Kinderwagen",
+  "tags": [
+    "besuche den tantomi-store",
+    "taschen & organizer für kinderwagen"
+  ],
+  "amazonUrl": "https://amazon.de/dp/B09ZYVCSH2/?tag=clickclickh0b-21",
+  "amazonASIN": "B09ZYVCSH2",
+  "affiliateId": "clickclickh0b-21",
+  "originalAmazonTitle": "Bestseller",
+  "amazonPrice": "29,90€",
+  "amazonRating": 4.3,
+  "amazonReviewCount": 551,
+  "brand": "Besuche den TANTOMI-Store",
+  "seo": {
+    "title": "",
+    "description": "",
+    "keywords": []
+  },
+  "reviews": {
+    "averageRating": 4.3,
+    "totalReviews": 551,
+    "breakdown": {
+      "5": 60,
+      "4": 25,
+      "3": 10,
+      "2": 3,
+      "1": 2
+    }
+  }
+}

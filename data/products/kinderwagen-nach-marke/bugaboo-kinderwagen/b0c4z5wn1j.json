@@ -1,0 +1,46 @@
+{
+  "productId": "B0C4Z5WN1J",
+  "name": "Bugaboo Dragonfly Regenabdeckung",
+  "slug": "bugaboo-dragonfly-regenabdeckung",
+  "description": "Leistungsstarker Regenschutz für den Bugaboo Dragonfly Kinderwagen",
+  "shortDescription": "Bugaboo Dragonfly Regenabdeckung",
+  "price": "15,31",
+  "compareAtPrice": 17,
+  "images": [
+    "https://m.media-amazon.com/images/I/61HFP1uZp2L._SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/71komFYMzLL._SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/71gP5UOxfxL._SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/31m4Ts0vL8L.jpg",
+    "https://m.media-amazon.com/images/I/41LGE0+EZ8L.jpg"
+  ],
+  "videos": [],
+  "category": "Bugaboo Kinderwagen",
+  "tags": [
+    "besuche den bugaboo-store",
+    "bugaboo kinderwagen"
+  ],
+  "amazonUrl": "https://amazon.de/dp/B0C4Z5WN1J/?tag=clickclickh0b-21",
+  "amazonASIN": "B0C4Z5WN1J",
+  "affiliateId": "clickclickh0b-21",
+  "originalAmazonTitle": "Bugaboo Dragonfly Regenabdeckung",
+  "amazonPrice": "15,31€",
+  "amazonRating": 4.9,
+  "amazonReviewCount": 61,
+  "brand": "Besuche den Bugaboo-Store",
+  "seo": {
+    "title": "",
+    "description": "",
+    "keywords": []
+  },
+  "reviews": {
+    "averageRating": 4.9,
+    "totalReviews": 61,
+    "breakdown": {
+      "5": 60,
+      "4": 25,
+      "3": 10,
+      "2": 3,
+      "1": 2
+    }
+  }
+}

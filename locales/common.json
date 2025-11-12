@@ -1,97 +1,97 @@
 {
   "categories": {
-    "title": "LED-Lampen Kategorien",
+    "title": "Kinderwagen Kategorien",
     "hero": {
-      "title": "Finden Sie die perfekte LED-Lampe für Ihre Bedürfnisse",
-      "subtitle": "Vergleiche, detaillierte Datenblätter und Top 10 nach Budget, um die beste LED-Lampe zu wählen."
+      "title": "Finden Sie den perfekten Kinderwagen für Ihre Bedürfnisse",
+      "subtitle": "Vergleiche, detaillierte Datenblätter und Top 10 nach Budget, um den besten Kinderwagen zu wählen."
     },
-    "subtitle": "Entdecken Sie unsere spezialisierten LED-Lampen Ratgeber",
-    "helpDescription": "Unsere LED-Lampen Experten helfen Ihnen, das richtige Modell für Ihre Bedürfnisse zu finden: Wohnraum, Büro, Außenbereich oder professionelle Beleuchtung."
+    "subtitle": "Entdecken Sie unsere spezialisierten Kinderwagen Ratgeber",
+    "helpDescription": "Unsere Kinderwagen Experten helfen Ihnen, das richtige Modell für Ihre Bedürfnisse zu finden: Stadt, Reisen, Zwillinge oder Sport."
   },
-  "siteName": "LED Lampe Kaufen Deutschland",
-  "companyName": "LED Lampe Kaufen GmbH",
-  "domainName": "ledlampe-kaufen.de",
-  "defaultProductCategory": "led-lampen",
+  "siteName": "Kinderwagen Kaufen Deutschland",
+  "companyName": "Kinderwagen Kaufen GmbH",
+  "domainName": "kaufen-kinderwagen.de",
+  "defaultProductCategory": "kinderwagen",
   "navigation": {
     "about": "Über uns"
   },
-  "products": "LED-Lampen",
-  "productNotFound": "LED-Lampe nicht gefunden",
+  "products": "Kinderwagen",
+  "productNotFound": "Kinderwagen nicht gefunden",
   "support": {
     "title": "Kundenservice",
-    "subtitle": "Wir beantworten alle Ihre Fragen zu LED-Lampen, Zubehör und Amazon-Lieferung.",
+    "subtitle": "Wir beantworten alle Ihre Fragen zu Kinderwagen, Zubehör und Amazon-Lieferung.",
     "faq": {
       "title": "Häufig gestellte Fragen",
       "categoryTitle": "Häufig gestellte Fragen",
-      "subtitle": "Finden Sie schnell Antworten auf Ihre Fragen zu LED-Lampen, Helligkeit, Farbtemperatur, Lebensdauer und Zubehör.",
+      "subtitle": "Finden Sie schnell Antworten auf Ihre Fragen zu Kinderwagen, Gewicht, Faltbarkeit, Sicherheit und Zubehör.",
       "contactCta": "Können Sie keine Antwort auf Ihre Frage finden?",
       "contactTeam": "Kontaktieren Sie unser Team",
       "sendEmail": "E-Mail senden",
       "questions": [
         {
           "id": "1",
-          "question": "Wie lange hält eine LED-Lampe durchschnittlich?",
-          "answer": "Die Lebensdauer variiert je nach Modell und Qualität: Einsteigermodelle bieten 15.000 bis 25.000 Stunden Betriebsdauer, während hochwertige Modelle 30.000 bis 50.000 Stunden erreichen können. Die Lebensdauer hängt von der Qualität der LED-Chips, der Wärmeableitung und der Nutzungsintensität ab."
+          "question": "Wie viel wiegt ein durchschnittlicher Kinderwagen?",
+          "answer": "Das Gewicht variiert je nach Modell und Typ: Leichtgewichtsmodelle wiegen 5-8 kg, Standard-Kinderwagen 8-12 kg, während robuste Reisekinderwagen 12-15 kg wiegen können. Das Gewicht hängt von der Konstruktion, den Materialien und den Funktionen ab."
         },
         {
           "id": "2",
-          "question": "Brauche ich eine spezielle Fassung für LED-Lampen?",
-          "answer": "LED-Lampen sind in allen gängigen Fassungen erhältlich (E27, E14, GU10, G9, etc.). Sie können herkömmliche Glühbirnen direkt ersetzen, ohne Änderungen an der Installation vorzunehmen. Achten Sie nur auf die richtige Fassungsgröße und Spannung (230V in Deutschland)."
+          "question": "Passt jeder Kinderwagen in mein Auto?",
+          "answer": "Die meisten modernen Kinderwagen sind faltbar und passen in die meisten Kofferräume. Kompakt faltbare Modelle sind ideal für kleinere Autos. Prüfen Sie die Faltmaße und das Gewicht vor dem Kauf. Viele Modelle können in zwei Teilen gefaltet werden, um Platz zu sparen."
         },
         {
           "id": "3",
-          "question": "Wie funktioniert die Amazon Prime Lieferung für LED-Lampen?",
-          "answer": "Die meisten unserer Empfehlungen sind Prime-berechtigt. Je nach Ihrer Region erfolgt die Lieferung innerhalb von 24 bis 48 Stunden, mit Echtzeit-Tracking und kostenloser Rücksendung innerhalb von 30 Tagen, falls das Produkt nicht geeignet ist. LED-Lampen werden in sicherer Verpackung geliefert, um das Gerät zu schützen."
+          "question": "Wie funktioniert die Amazon Prime Lieferung für Kinderwagen?",
+          "answer": "Die meisten unserer Empfehlungen sind Prime-berechtigt. Je nach Ihrer Region erfolgt die Lieferung innerhalb von 24 bis 48 Stunden, mit Echtzeit-Tracking und kostenloser Rücksendung innerhalb von 30 Tagen, falls das Produkt nicht geeignet ist. Kinderwagen werden in sicherer Verpackung geliefert, um das Produkt zu schützen."
         },
         {
           "id": "4",
-          "question": "Kann ich eine LED-Lampe zurückgeben, wenn ich nicht zufrieden bin?",
-          "answer": "Ja, Amazon und Partnermarken bieten ein Rückgaberecht von 30 Tagen. Bewahren Sie die Verpackung und alle Zubehörteile auf, prüfen Sie, ob die LED-Lampe nicht beschädigt ist, und folgen Sie dem spezifischen Verfahren in Ihrem Kundenkonto."
+          "question": "Kann ich einen Kinderwagen zurückgeben, wenn ich nicht zufrieden bin?",
+          "answer": "Ja, Amazon und Partnermarken bieten ein Rückgaberecht von 30 Tagen. Bewahren Sie die Verpackung und alle Zubehörteile auf, prüfen Sie, ob der Kinderwagen nicht beschädigt ist, und folgen Sie dem spezifischen Verfahren in Ihrem Kundenkonto."
         },
         {
           "id": "5",
-          "question": "Welche LED-Lampe sollte ich für den Einstieg wählen?",
-          "answer": "Für den Einstieg wählen Sie eine kompakte LED-Lampe mit dimmbarer Funktion, guter Farbwiedergabe (CRI > 80) und angenehmer Farbtemperatur (2700K-3000K für warmes Licht). Modelle mit E27-Fassung und 8-12W Leistung sind ideal für den Wohnbereich. Empfohlenes Budget: €10 bis €30."
+          "question": "Welchen Kinderwagen sollte ich für den Einstieg wählen?",
+          "answer": "Für den Einstieg wählen Sie einen kompakten, leicht faltbaren Kinderwagen mit guter Manövrierbarkeit, verstellbarem Sitz und Sonnenschutz. Modelle mit 3-Rad-System und Federung sind ideal für den Stadtgebrauch. Empfohlenes Budget: €150 bis €400."
         },
         {
           "id": "6",
-          "question": "Welches Zubehör ist für LED-Lampen unverzichtbar?",
-          "answer": "Das unverzichtbare Zubehör umfasst: Dimmer (falls nicht bereits vorhanden), Lampenschirme, Steckdosenleisten mit Timer, Bewegungsmelder und eventuell Smart-Home-Bridges für intelligente Steuerung. Für den Außenbereich fügen Sie wetterfeste Gehäuse und Zeitschaltuhren hinzu."
+          "question": "Welches Zubehör ist für einen Kinderwagen unverzichtbar?",
+          "answer": "Das unverzichtbare Zubehör umfasst: Regenverdeck, Sonnenschutz, Einkaufstasche, Fußsack für den Winter, Trinkflaschenhalter und eventuell ein Adapter für die Babyschale. Für Reisen fügen Sie Reisekoffer, Transporttasche und zusätzliche Reifen hinzu."
         },
         {
           "id": "7",
-          "question": "Sind LED-Lampen einfach zu installieren?",
-          "answer": "Ja, LED-Lampen sind sehr einfach zu installieren. Schrauben Sie einfach die alte Glühbirne heraus und die neue LED-Lampe hinein. Achten Sie darauf, dass die Fassung passt und die Spannung korrekt ist. Die meisten Modelle sind sofort einsatzbereit ohne zusätzliche Installation."
+          "question": "Ist ein Kinderwagen einfach zu bedienen?",
+          "answer": "Ja, moderne Kinderwagen sind mit intuitiven Faltmechanismen, verstellbaren Griffen, einfacher Lenkung und klaren Bedienungsanleitungen ausgestattet. Die meisten Modelle können mit einer Hand gefaltet werden und sind nach ein paar Versuchen sehr einfach zu bedienen."
         },
         {
           "id": "8",
-          "question": "Welche Vorsichtsmaßnahmen sollte ich bei der Verwendung von LED-Lampen beachten?",
-          "answer": "Stellen Sie sicher, dass die Spannung korrekt ist (230V in Deutschland), verwenden Sie nur kompatible Dimmer für dimmbare Modelle, vermeiden Sie direkten Kontakt mit Wasser (außer bei speziellen wasserdichten Modellen), lassen Sie die Lampe nach dem Einschalten nicht unbeaufsichtigt und prüfen Sie regelmäßig auf Überhitzung."
+          "question": "Welche Sicherheitsvorkehrungen sollte ich bei der Verwendung eines Kinderwagens beachten?",
+          "answer": "Stellen Sie sicher, dass der Kinderwagen die europäischen Sicherheitsstandards (EN 1888) erfüllt, verwenden Sie immer die Gurte, prüfen Sie regelmäßig die Bremsen und Reifen, falten Sie den Kinderwagen nicht, wenn das Kind darin ist, und vermeiden Sie das Abstellen auf unebenen Flächen. Prüfen Sie regelmäßig auf Verschleiß."
         }
       ]
     }
   },
   "product": {
-    "alsoLikeSubtitle": "Andere LED-Lampen, die Sie interessieren könnten",
-    "ourShop": "ledlampe-kaufen.de",
+    "alsoLikeSubtitle": "Andere Kinderwagen, die Sie interessieren könnten",
+    "ourShop": "kaufen-kinderwagen.de",
     "whyChoose": {
       "subtitle": "Entdecken Sie die wichtigsten Funktionen und technischen Vorteile dieses Modells"
     },
     "altTexts": {
-      "ourShop": "Unser LED-Lampen Shop",
-      "professionalTools": "Premium LED-Lampen",
-      "professionalTools2": "Zubehör für LED-Lampen"
+      "ourShop": "Unser Kinderwagen Shop",
+      "professionalTools": "Premium Kinderwagen",
+      "professionalTools2": "Zubehör für Kinderwagen"
     }
   },
   "topProducts": {
     "hero": {
       "title": "Bewertungen, Tests: die besten {categoryName}",
-      "description": "Expertenvergleich, detaillierte Bewertungen und verifizierte beste Angebote, um die perfekte LED-Lampe zu wählen."
+      "description": "Expertenvergleich, detaillierte Bewertungen und verifizierte beste Angebote, um den perfekten Kinderwagen zu wählen."
     }
   },
   "hero": {
     "expertise": {
-      "title": "Perfekte LED-Lampen!",
+      "title": "Perfekte Kinderwagen!",
       "subtitle": "Optimale Leistung, garantierte Qualität und Expertenauswahl für jedes Budget und jeden Einsatzbereich.",
       "cta": "Entdecken Sie die besten Angebote",
       "expertSelection": "Expertenauswahl",
@@ -107,53 +107,53 @@
     },
     "features": {
       "quality": {
-        "title": "Hochwertige Beleuchtung",
-        "description": "Hervorragende Farbwiedergabe, gleichmäßige Lichtverteilung und langlebige LED-Chips für kristallklares, angenehmes Licht."
+        "title": "Hochwertige Konstruktion",
+        "description": "Robuste Materialien, langlebige Verarbeitung und zuverlässige Mechanik für jahrelange sichere Nutzung und Komfort für Ihr Kind."
       },
       "design": {
-        "title": "Lange Lebensdauer",
-        "description": "Robuste LED-Technologie mit hoher Lebensdauer und Energieeffizienz für jahrelange zuverlässige Beleuchtung."
+        "title": "Leicht und kompakt",
+        "description": "Leichtgewichtige Konstruktion mit kompakter Faltfunktion für einfachen Transport und platzsparende Aufbewahrung."
       },
       "innovation": {
-        "title": "Moderne Technologie",
-        "description": "Dimmbare Funktionen, Smart-Home-Integration, verschiedene Farbtemperaturen und energiesparende Technologien für optimale Beleuchtung."
+        "title": "Moderne Funktionen",
+        "description": "Verstellbare Sitze, Federung, große Reifen, Sonnenschutz, Regenverdeck und intelligente Faltmechanismen für optimalen Komfort."
       },
       "support": {
         "title": "Experten-Support",
-        "description": "Praktische Ratgeber, technische Beratung und persönliche Unterstützung, um das Beste aus Ihrer LED-Lampe herauszuholen."
+        "description": "Praktische Ratgeber, technische Beratung und persönliche Unterstützung, um das Beste aus Ihrem Kinderwagen herauszuholen."
       }
     }
   },
   "homepage": {
     "hero": {
       "featured": {
-        "title": "Perfekte LED-Lampen!",
-        "subtitle": "Probieren Sie unsere Vergleiche, um die perfekte LED-Lampe zu finden: garantierte Leistung, optimale Beleuchtung, wettbewerbsfähige Preise.",
-        "loading": "Ihre ausgewählten LED-Lampen werden geladen..."
+        "title": "Perfekte Kinderwagen!",
+        "subtitle": "Probieren Sie unsere Vergleiche, um den perfekten Kinderwagen zu finden: garantierte Leistung, optimale Sicherheit, wettbewerbsfähige Preise.",
+        "loading": "Ihre ausgewählten Kinderwagen werden geladen..."
       }
     },
     "intro": {
-      "eyebrow": "LED-Lampen Ratgeber 2025",
-      "title": "Vergleiche, Tests und Beratung, um die perfekte LED-Lampe zu wählen",
-      "description": "Unser Expertenteam analysiert jede LED-Lampe, als würden wir für den eigenen Gebrauch kaufen: Lichtqualität, Farbwiedergabe, Lebensdauer, Energieeffizienz und Kundenbewertungen. Sie verlassen uns mit einer klaren Auswahl, nützlichen Ratschlägen und praktischen Ratgebern für Ihre Beleuchtung in allen Bereichen.",
+      "eyebrow": "Kinderwagen Ratgeber 2025",
+      "title": "Vergleiche, Tests und Beratung, um den perfekten Kinderwagen zu wählen",
+      "description": "Unser Expertenteam analysiert jeden Kinderwagen, als würden wir für den eigenen Gebrauch kaufen: Sicherheit, Gewicht, Faltbarkeit, Manövrierbarkeit und Kundenbewertungen. Sie verlassen uns mit einer klaren Auswahl, nützlichen Ratschlägen und praktischen Ratgebern für Ihre täglichen Spaziergänge in allen Situationen.",
       "bullets": [
         {
           "title": "Neutrale Vergleiche",
-          "description": "Top 10 Rankings nach Budget, Einsatzbereich (Wohnraum, Büro, Außenbereich), Helligkeit und Premium-Funktionen."
+          "description": "Top 10 Rankings nach Budget, Einsatzbereich (Stadt, Reisen, Zwillinge), Gewicht und Premium-Funktionen."
         },
         {
           "title": "Tests unter realen Bedingungen",
-          "description": "Messungen von Lichtqualität, Farbwiedergabe, echter Lebensdauer, Energieeffizienz und Widerstandsfähigkeit gegen verschiedene Umgebungsbedingungen."
+          "description": "Messungen von Sicherheit, Gewicht, echter Faltbarkeit, Manövrierbarkeit und Widerstandsfähigkeit gegen verschiedene Nutzungsbedingungen."
         },
         {
           "title": "Praktische Ratgeber",
-          "description": "Kauf-Checklisten, technische Ratgeber, Installationshinweise und Tipps für Ihre ersten Installationen ab dem ersten Gebrauch."
+          "description": "Kauf-Checklisten, technische Ratgeber, Nutzungshinweise und Tipps für Ihre ersten Spaziergänge ab dem ersten Gebrauch."
         }
       ]
     },
     "authority": {
-      "title": "Warum unsere LED-Lampen Bewertungen maßgeblich sind",
-      "description": "Wir decken den gesamten deutschen LED-Lampen Markt ab, von Einsteigermodellen bis hin zu Premium-Profimodellen.",
+      "title": "Warum unsere Kinderwagen Bewertungen maßgeblich sind",
+      "description": "Wir decken den gesamten deutschen Kinderwagen Markt ab, von Einsteigermodellen bis hin zu Premium-Profimodellen.",
       "stats": [
         {
           "value": "+150",
@@ -161,7 +161,7 @@
         },
         {
           "value": "48 Std",
-          "label": "Tests pro Gerät (Lichtqualität, Lebensdauer, Energieeffizienz, Farbwiedergabe)"
+          "label": "Tests pro Gerät (Sicherheit, Gewicht, Faltbarkeit, Manövrierbarkeit)"
         },
         {
           "value": "4,9/5",
@@ -170,154 +170,154 @@
       ],
       "bullets": [
         "Transparente Methodik: gewichtete Kriterien, Verifizierung von Amazon-Bewertungen und Tests unter realen Bedingungen.",
-        "Tägliche Überwachung von Amazon, MediaMarkt und Fachhändler-Angeboten, um Sie über echte gute Deals zu informieren.",
-        "Exklusive Ratgeber zu Installationsmethoden, Nutzungshinweisen und Best Practices für sichere Beleuchtung."
+        "Tägliche Überwachung von Amazon, BabyOne und Fachhändler-Angeboten, um Sie über echte gute Deals zu informieren.",
+        "Exklusive Ratgeber zu Nutzungsmethoden, Pflegehinweisen und Best Practices für sichere Spaziergänge."
       ]
     },
     "faqPreview": {
-      "title": "Häufig gestellte Fragen zu LED-Lampen",
+      "title": "Häufig gestellte Fragen zu Kinderwagen",
       "subtitle": "Erhalten Sie vor Ihrer Investition klare und nützliche Antworten.",
       "questions": [
         {
-          "question": "Wie wähle ich eine LED-Lampe, die zu meinem Bedarf passt?",
-          "answer": "Identifizieren Sie Ihren Einsatzbereich (Wohnraum, Büro, Außenbereich), Ihr Budget und Ihre Anforderungen. Wir empfehlen LED-Lampen mit guter Farbwiedergabe (CRI > 80) und dimmbarer Funktion für den Wohnbereich, und leistungsstärkere Modelle mit hoher Helligkeit für professionelle Anwendungen."
+          "question": "Wie wähle ich einen Kinderwagen, der zu meinem Bedarf passt?",
+          "answer": "Identifizieren Sie Ihren Einsatzbereich (Stadt, Reisen, Zwillinge), Ihr Budget und Ihre Anforderungen. Wir empfehlen leichte, faltbare Kinderwagen mit guter Manövrierbarkeit für die Stadt, und robustere Modelle mit großen Reifen für unebenes Gelände."
         },
         {
-          "question": "Was ist der Unterschied zwischen einem Einsteigermodell und einer professionellen LED-Lampe?",
-          "answer": "Einsteigermodelle sind erschwinglicher, kompakter und für gelegentliche Nutzung geeignet. Professionelle LED-Lampen bieten bessere Lebensdauer, überlegene Lichtqualität, bessere Energieeffizienz und erweiterte Funktionen (Smart-Home-Integration, verschiedene Farbtemperaturen, hohe Helligkeit)."
+          "question": "Was ist der Unterschied zwischen einem Einsteigermodell und einem professionellen Kinderwagen?",
+          "answer": "Einsteigermodelle sind erschwinglicher, leichter und für gelegentliche Nutzung geeignet. Professionelle Kinderwagen bieten bessere Federung, überlegene Materialqualität, bessere Faltbarkeit und erweiterte Funktionen (verstellbare Sitze, große Reifen, Zwillingsoptionen)."
         },
         {
-          "question": "Ist eine spezielle Installation für LED-Lampen erforderlich?",
-          "answer": "Nein, keine offizielle Installation ist erforderlich. LED-Lampen können direkt in vorhandene Fassungen geschraubt werden. Es wird jedoch empfohlen, die Anleitung zu lesen, die Sicherheitshinweise zu befolgen und mit einfachen Installationen zu beginnen. Für Smart-Home-Modelle kann eine zusätzliche App-Installation erforderlich sein."
+          "question": "Ist eine spezielle Montage für Kinderwagen erforderlich?",
+          "answer": "Nein, die meisten Kinderwagen sind vormontiert oder benötigen nur eine einfache Montage der Räder. Es wird jedoch empfohlen, die Anleitung zu lesen, die Sicherheitshinweise zu befolgen und alle Teile vor dem ersten Gebrauch zu prüfen. Für einige Modelle kann eine Anpassung der Griffhöhe erforderlich sein."
         },
         {
-          "question": "Welches Zubehör sollte ich kaufen, um meine LED-Lampe zu ergänzen?",
-          "answer": "Dimmer, Lampenschirme, Steckdosenleisten mit Timer, Bewegungsmelder und Smart-Home-Bridges sind unverzichtbar. Für den Außenbereich fügen Sie wetterfeste Gehäuse, Zeitschaltuhren und Bewegungsmelder hinzu."
+          "question": "Welches Zubehör sollte ich kaufen, um meinen Kinderwagen zu ergänzen?",
+          "answer": "Regenverdeck, Sonnenschutz, Einkaufstasche, Fußsack, Trinkflaschenhalter und Adapter für Babyschale sind unverzichtbar. Für Reisen fügen Sie Reisekoffer, Transporttasche und zusätzliche Reifen hinzu."
         },
         {
-          "question": "Wie pflege ich eine LED-Lampe, um ihre Lebensdauer zu verlängern?",
-          "answer": "Reinigen Sie die LED-Lampe regelmäßig mit einem trockenen Tuch, vermeiden Sie direkten Kontakt mit Wasser, prüfen Sie die Fassung auf Korrosion, lagern Sie die Lampe an einem trockenen Ort und schützen Sie sie vor Staub, und verwenden Sie nur kompatible Dimmer für dimmbare Modelle."
+          "question": "Wie pflege ich einen Kinderwagen, um seine Lebensdauer zu verlängern?",
+          "answer": "Reinigen Sie den Kinderwagen regelmäßig mit einem feuchten Tuch, prüfen Sie die Reifen auf Verschleiß, ölen Sie bewegliche Teile regelmäßig, lagern Sie den Kinderwagen an einem trockenen Ort und schützen Sie ihn vor direkter Sonneneinstrahlung, und ersetzen Sie beschädigte Teile sofort."
         },
         {
-          "question": "Welche Anwendungen sind mit LED-Lampen möglich?",
-          "answer": "Wohnraumbeleuchtung, Bürobeleuchtung, Außenbeleuchtung, Akzentbeleuchtung, dekorative Beleuchtung und vieles mehr. Moderne LED-Lampen bieten außergewöhnliche Vielseitigkeit je nach gewähltem Modell und Zubehör."
+          "question": "Welche Anwendungen sind mit Kinderwagen möglich?",
+          "answer": "Stadtspaziergänge, Reisen, Jogging, Einkaufen, Ausflüge, Strandbesuche und vieles mehr. Moderne Kinderwagen bieten außergewöhnliche Vielseitigkeit je nach gewähltem Modell und Zubehör."
         },
         {
-          "question": "Verbrauchen LED-Lampen viel Energie?",
-          "answer": "Der Verbrauch hängt vom Modell und der Nutzung ab. LED-Lampen sind sehr energieeffizient und verbrauchen 80-90% weniger Energie als herkömmliche Glühbirnen. Eine 8-12W LED-Lampe entspricht einer 60W Glühbirne. Planen Sie für längere Nutzung mehrere Lampen ein."
+          "question": "Wie schwer ist ein typischer Kinderwagen?",
+          "answer": "Das Gewicht hängt vom Modell und der Nutzung ab. Leichtgewichtsmodelle wiegen 5-8 kg, Standard-Kinderwagen 8-12 kg, während robuste Reisekinderwagen 12-15 kg wiegen. Wählen Sie je nach Ihren Transportanforderungen: leichter für häufiges Ein- und Ausladen, robuster für unebenes Gelände."
         }
       ]
     },
     "ctaBanner": {
-      "title": "Bereit, die perfekte LED-Lampe zu finden?",
+      "title": "Bereit, den perfekten Kinderwagen zu finden?",
       "subtitle": "Zugang zu unseren Vergleichen nach Budget, Einsatzbereich und Funktionen, wöchentlich aktualisiert.",
-      "button": "LED-Lampen Vergleiche ansehen"
+      "button": "Kinderwagen Vergleiche ansehen"
     },
     "whyChoose": {
-      "subtitle": "Warum uns vertrauen, um Ihre LED-Lampe zu wählen",
+      "subtitle": "Warum uns vertrauen, um Ihren Kinderwagen zu wählen",
       "advantage1": {
         "title": "Getestete Auswahl",
-        "description": "Jede LED-Lampe wird auf Lichtqualität, Farbwiedergabe, Lebensdauer und Benutzerfreundlichkeit bewertet."
+        "description": "Jeder Kinderwagen wird auf Sicherheit, Gewicht, Faltbarkeit, Manövrierbarkeit und Benutzerfreundlichkeit bewertet."
       },
       "advantage3": {
         "title": "Experten-Support",
-        "description": "Technische Ratgeber, Installationshinweise und Tipps, um das Beste aus Ihrer LED-Lampe herauszuholen, sicher und effizient."
+        "description": "Technische Ratgeber, Nutzungshinweise und Tipps, um das Beste aus Ihrem Kinderwagen herauszuholen, sicher und effizient."
       },
-      "cta": "Schließen Sie sich mehr als 20.000 zufriedenen LED-Lampen Enthusiasten an"
+      "cta": "Schließen Sie sich mehr als 20.000 zufriedenen Kinderwagen Enthusiasten an"
     }
   },
   "categoriesPage": {
     "hero": {
-      "eyebrow": "Erkunden Sie die LED-Lampen Welten",
-      "title": "Alle unsere LED-Lampen Kategorien verglichen und aktualisiert",
-      "description": "Finden Sie auf einen Blick unsere Ratgeber nach Einsatzbereich, Budget, Helligkeit oder Funktionen. Jede Kategorie verweist auf einen detaillierten Vergleich, praktische Tests und angepasste Ratgeber, um das Beste aus Ihrer LED-Lampe ab dem ersten Gebrauch herauszuholen.",
+      "eyebrow": "Erkunden Sie die Kinderwagen Welten",
+      "title": "Alle unsere Kinderwagen Kategorien verglichen und aktualisiert",
+      "description": "Finden Sie auf einen Blick unsere Ratgeber nach Einsatzbereich, Budget, Gewicht oder Funktionen. Jede Kategorie verweist auf einen detaillierten Vergleich, praktische Tests und angepasste Ratgeber, um das Beste aus Ihrem Kinderwagen ab dem ersten Gebrauch herauszuholen.",
       "highlights": [
         {
           "title": "Vergleiche nach Bedarf",
-          "description": "Rankings für Einsteiger, Wohnraum, Büro oder kleine Budgets."
+          "description": "Rankings für Einsteiger, Stadt, Reisen oder kleine Budgets."
         },
         {
           "title": "Tests im Feld",
-          "description": "Lichtqualität, Farbwiedergabe, echte Lebensdauer, Energieeffizienz und Widerstandsfähigkeit gegen verschiedene Umgebungsbedingungen unter realen Bedingungen gemessen."
+          "description": "Sicherheit, Gewicht, echte Faltbarkeit, Manövrierbarkeit und Widerstandsfähigkeit gegen verschiedene Nutzungsbedingungen unter realen Bedingungen gemessen."
         },
         {
           "title": "Zugehörige Ratgeber",
-          "description": "Auswahl von sofort einsatzbereiten Ratgebern für jede Kategorie: Techniken, Installationshinweise, Wartung."
+          "description": "Auswahl von sofort einsatzbereiten Ratgebern für jede Kategorie: Techniken, Nutzungshinweise, Wartung."
         }
       ]
     },
     "interlinks": {
-      "title": "Meist konsultierte LED-Lampen Ratgeber"
+      "title": "Meist konsultierte Kinderwagen Ratgeber"
     },
     "viewAll": "Alle Unterkategorien ansehen",
     "overview": {
-      "title": "Wählen Sie die richtige LED-Lampen Kategorie",
-      "description": "Unsere Kategorien sind darauf ausgelegt, einen spezifischen Bedarf zu erfüllen: Wohnraum, Büro, professionelle Nutzung oder begrenztes Budget. Klicken Sie auf die Kategorie, die zu Ihnen passt, um Zugang zu den Top 10, Tests und verifizierten Amazon-Angeboten zu erhalten.",
+      "title": "Wählen Sie die richtige Kinderwagen Kategorie",
+      "description": "Unsere Kategorien sind darauf ausgelegt, einen spezifischen Bedarf zu erfüllen: Stadt, Reisen, professionelle Nutzung oder begrenztes Budget. Klicken Sie auf die Kategorie, die zu Ihnen passt, um Zugang zu den Top 10, Tests und verifizierten Amazon-Angeboten zu erhalten.",
       "bullets": [
-        "Einsatzbereich: von Einsteigermodellen zum Start bis hin zu professionellen LED-Lampen für intensiven Gebrauch.",
-        "Funktionen: dimmbar, Smart-Home-Integration, verschiedene Farbtemperaturen, hohe Helligkeit oder kompakte Modelle.",
-        "Budget: von günstigen LED-Lampen unter €10 bis hin zu Premium-Modellen über €100 für professionelle Anwendungen."
+        "Einsatzbereich: von Einsteigermodellen zum Start bis hin zu professionellen Kinderwagen für intensiven Gebrauch.",
+        "Funktionen: faltbar, verstellbarer Sitz, große Reifen, Federung, Sonnenschutz oder kompakte Modelle.",
+        "Budget: von günstigen Kinderwagen unter €100 bis hin zu Premium-Modellen über €800 für professionelle Anwendungen."
       ]
     },
     "faqSection": {
-      "title": "FAQ LED-Lampen Kategorien",
+      "title": "FAQ Kinderwagen Kategorien",
       "subtitle": "Unsere Expertenantworten, um das Modell zu finden, das zu Ihren Bedürfnissen passt."
     },
     "metadata": {
-      "title": "LED-Lampen Kategorien - Vergleiche nach Einsatzbereich, Budget und Funktionen",
-      "description": "Sehen Sie alle unsere LED-Lampen Kategorien: Einsteiger, Wohnraum, professionell, kompakt und Premium-Modelle. Zugang zu Tests, Bewertungen und besten Amazon-Angeboten.",
+      "title": "Kinderwagen Kategorien - Vergleiche nach Einsatzbereich, Budget und Funktionen",
+      "description": "Sehen Sie alle unsere Kinderwagen Kategorien: Einsteiger, Stadt, professionell, kompakt und Premium-Modelle. Zugang zu Tests, Bewertungen und besten Amazon-Angeboten.",
       "keywords": [
-        "LED-Lampen Kategorien",
-        "LED-Lampe Vergleich nach Einsatzbereich",
-        "LED-Lampe Wohnraum",
-        "beste LED-Lampe Einsteiger",
-        "günstige LED-Lampe",
-        "LED-Lampe Tests 2025"
+        "Kinderwagen Kategorien",
+        "Kinderwagen Vergleich nach Einsatzbereich",
+        "Kinderwagen Stadt",
+        "bester Kinderwagen Einsteiger",
+        "günstiger Kinderwagen",
+        "Kinderwagen Tests 2025"
       ]
     },
     "faq": [
       {
-        "question": "Welche LED-Lampen Kategorie sollte ich für den Einstieg wählen?",
-        "answer": "Wählen Sie die Kategorie Einsteiger LED-Lampen: Sie sind zuverlässig, einfach zu verwenden, mit praktischen Funktionen (dimmbar, gute Farbwiedergabe, lange Lebensdauer) und oft erschwinglich. Wir listen Modelle mit E27-Fassung und 8-12W Leistung auf, perfekt zum Lernen, während Sie schöne Beleuchtung erhalten."
+        "question": "Welche Kinderwagen Kategorie sollte ich für den Einstieg wählen?",
+        "answer": "Wählen Sie die Kategorie Einsteiger Kinderwagen: Sie sind zuverlässig, einfach zu verwenden, mit praktischen Funktionen (faltbar, verstellbarer Sitz, gute Manövrierbarkeit) und oft erschwinglich. Wir listen Modelle mit 3-Rad-System und Federung auf, perfekt zum Lernen, während Sie sichere Spaziergänge genießen."
       },
       {
-        "question": "Welche LED-Lampe sollte ich für professionelle Nutzung priorisieren?",
-        "answer": "Konsultieren Sie unsere Kategorie \"professionelle LED-Lampen\": Dort finden Sie Geräte mit hoher Lichtqualität, langer Lebensdauer, erweiterten Smart-Home-Funktionen, hoher Energieeffizienz und robuster Konstruktion für intensiven Gebrauch und professionelle Anwendungen."
+        "question": "Welchen Kinderwagen sollte ich für professionelle Nutzung priorisieren?",
+        "answer": "Konsultieren Sie unsere Kategorie \"professionelle Kinderwagen\": Dort finden Sie Geräte mit hoher Sicherheit, robuster Konstruktion, erweiterten Funktionen, hoher Faltbarkeit und langlebiger Materialqualität für intensiven Gebrauch und professionelle Anwendungen."
       },
       {
-        "question": "Gibt es LED-Lampen, die für schwere Nutzung geeignet sind?",
-        "answer": "Ja, unsere Ratgeber \"professionelle LED-Lampen\" gruppieren Modelle, die für schwere Bedingungen geeignet sind: robuste Konstruktion, überlegene Lichtqualität, bessere Widerstandsfähigkeit gegen Umwelteinflüsse und erweiterte Funktionen. Sie sind geeignet für Bürobeleuchtung, Außenbereich und professionelle Nutzung."
+        "question": "Gibt es Kinderwagen, die für schwere Nutzung geeignet sind?",
+        "answer": "Ja, unsere Ratgeber \"professionelle Kinderwagen\" gruppieren Modelle, die für schwere Bedingungen geeignet sind: robuste Konstruktion, überlegene Materialqualität, bessere Widerstandsfähigkeit gegen Verschleiß und erweiterte Funktionen. Sie sind geeignet für tägliche Nutzung, Reisen und professionelle Anwendungen."
       },
       {
-        "question": "Wie identifiziere ich die richtige Kategorie, wenn ich hauptsächlich Wohnraumnutzung möchte?",
-        "answer": "Gehen Sie zu unseren Wohnraum LED-Lampen: Sie bieten gute Leistung, Benutzerfreundlichkeit, dimmbare Funktion, angenehme Farbtemperatur und kompakte Abmessungen für den Heimgebrauch und gelegentliche Projekte."
+        "question": "Wie identifiziere ich die richtige Kategorie, wenn ich hauptsächlich Stadtnutzung möchte?",
+        "answer": "Gehen Sie zu unseren Stadt Kinderwagen: Sie bieten gute Leistung, Benutzerfreundlichkeit, kompakte Faltbarkeit, leichte Konstruktion und gute Manövrierbarkeit für den täglichen Gebrauch und gelegentliche Projekte."
       }
     ]
   },
   "categoryPage": {
     "imageAlt": {
-      "category": "LED-Lampen Kategorie",
-      "guide": "LED-Lampen Kaufratgeber"
+      "category": "Kinderwagen Kategorie",
+      "guide": "Kinderwagen Kaufratgeber"
     },
     "hero": {
       "title": "Bewertungen, Tests: die besten {categoryName}",
-      "subtitle": "Expertenvergleich, detaillierte Bewertungen und verifizierte beste Angebote, um die perfekte LED-Lampe zu wählen."
+      "subtitle": "Expertenvergleich, detaillierte Bewertungen und verifizierte beste Angebote, um den perfekten Kinderwagen zu wählen."
     }
   },
   "metadata": {
-    "title": "LED-Lampe kaufen - Vergleich der besten LED-Lampen 2025",
-    "description": "Entdecken Sie die besten LED-Lampen 2025: Tests, Bewertungen, Ratgeber und Amazon-Angebote. Vergleichen Sie Leistung, Lichtqualität, Lebensdauer und Preise, um die perfekte LED-Lampe zu finden."
+    "title": "Kinderwagen kaufen - Vergleich der besten Kinderwagen 2025",
+    "description": "Entdecken Sie die besten Kinderwagen 2025: Tests, Bewertungen, Ratgeber und Amazon-Angebote. Vergleichen Sie Leistung, Sicherheit, Gewicht und Preise, um den perfekten Kinderwagen zu finden."
   },
   "about": {
     "hero": {
       "title": "Über uns",
-      "subtitle": "Ihr vertrauenswürdiger Partner, um eine leistungsstarke und geeignete LED-Lampe zu wählen",
+      "subtitle": "Ihr vertrauenswürdiger Partner, um einen leistungsstarken und geeigneten Kinderwagen zu wählen",
       "expertise": "Expertenauswahl",
       "trusted": "Vertraut von Tausenden",
       "customers": "Zufriedene Kunden"
     },
-    "introduction": "Wir sind leidenschaftlich für LED-Lampen und moderne Beleuchtung. Seit mehr als acht Jahren testen wir die besten LED-Lampen auf dem Markt, um Ihnen zu helfen, das Modell zu finden, das zu Ihren Bedürfnissen passt: Wohnraum, Büro oder professionelle Beleuchtung.\n\nUnsere Vergleiche decken alle Bereiche ab: Einsteiger LED-Lampen zum Lernen, Modelle mit hoher Leistung für professionelle Arbeit, Geräte für intensiven Gebrauch und kompakte Optionen für den Heimgebrauch. Wir arbeiten eng mit Amazon zusammen, um aktuelle Preise, zuverlässige Verfügbarkeit und schnelle Lieferung zu gewährleisten.",
-    "mission": "Unsere Mission ist es, den Zugang zu LED-Lampen zu demokratisieren, indem wir Sie zum Modell führen, das zu Ihrem Budget, Ihrem Niveau und Ihren Zielen passt. Wir stellen Transparenz, Unabhängigkeit und persönliche Beratung in den Mittelpunkt jeder Empfehlung.",
+    "introduction": "Wir sind leidenschaftlich für Kinderwagen und Babyausstattung. Seit mehr als acht Jahren testen wir die besten Kinderwagen auf dem Markt, um Ihnen zu helfen, das Modell zu finden, das zu Ihren Bedürfnissen passt: Stadt, Reisen oder professionelle Nutzung.\n\nUnsere Vergleiche decken alle Bereiche ab: Einsteiger Kinderwagen zum Lernen, Modelle mit hoher Leistung für professionelle Arbeit, Geräte für intensiven Gebrauch und kompakte Optionen für den Heimgebrauch. Wir arbeiten eng mit Amazon zusammen, um aktuelle Preise, zuverlässige Verfügbarkeit und schnelle Lieferung zu gewährleisten.",
+    "mission": "Unsere Mission ist es, den Zugang zu Kinderwagen zu demokratisieren, indem wir Sie zum Modell führen, das zu Ihrem Budget, Ihrem Niveau und Ihren Zielen passt. Wir stellen Transparenz, Unabhängigkeit und persönliche Beratung in den Mittelpunkt jeder Empfehlung.",
     "missionTitle": "Unsere Mission",
     "contactInfo": {
       "emailLabel": "E-Mail",
@@ -328,27 +328,27 @@
       "methods": {
         "title": "Kontaktmethoden",
         "phone": "Telefon: +49 30 123 4567",
-        "email": "E-Mail: info@ledlampe-kaufen.de",
+        "email": "E-Mail: info@kaufen-kinderwagen.de",
         "whatsapp": "WhatsApp: +49 151 234 5678",
         "hours": "Servicezeiten: Montag bis Freitag, 9:00 - 18:00"
       }
     },
     "whyChooseUs": {
-      "quality": "Nur getestete, bewertete und von unseren Experten genehmigte LED-Lampen",
-      "expertise": "Jahrelange Erfahrung in vergleichenden Tests und Beleuchtungstechniken",
+      "quality": "Nur getestete, bewertete und von unseren Experten genehmigte Kinderwagen",
+      "expertise": "Jahrelange Erfahrung in vergleichenden Tests und Nutzungstechniken",
       "customerService": "Reaktionsschneller Kundenservice, um Sie vor und nach dem Kauf zu begleiten",
       "amazonPartnership": "Amazon-Partner für wettbewerbsfähige Preise und zuverlässigen Service",
       "localSupport": "Berater mit Sitz in Deutschland, verfügbar auf Deutsch",
       "trust": "Aktive Gemeinschaft von Enthusiasten, die Feedback und Techniken teilen"
     },
     "whyChooseUsTitle": "Warum uns wählen?",
-    "whyChooseUsSubtitle": "Entdecken Sie, was unsere LED-Lampen Empfehlungen einzigartig macht",
-    "expertise": "Unser Team führt praktische Tests durch und vergleicht LED-Lampen auf Leistung, Lichtqualität, Farbwiedergabe, Lebensdauer, Energieeffizienz und Benutzerfreundlichkeit. Wir analysieren Kundenfeedback, messen echte Lebensdauer und erstellen klare Vergleichstabellen, um Ihnen Zeit zu sparen.\n\nWir bleiben auf dem Laufenden über Innovationen: dimmbare Funktionen, Smart-Home-Integration, verschiedene Farbtemperaturen, hohe Energieeffizienz oder Widerstandsfähigkeit gegen verschiedene Umgebungsbedingungen. Mit unseren Ratgebern installieren Sie sicher, nutzen effiziente Beleuchtung und nutzen Ihre LED-Lampe optimal.",
+    "whyChooseUsSubtitle": "Entdecken Sie, was unsere Kinderwagen Empfehlungen einzigartig macht",
+    "expertise": "Unser Team führt praktische Tests durch und vergleicht Kinderwagen auf Leistung, Sicherheit, Gewicht, Faltbarkeit, Manövrierbarkeit und Benutzerfreundlichkeit. Wir analysieren Kundenfeedback, messen echte Faltbarkeit und erstellen klare Vergleichstabellen, um Ihnen Zeit zu sparen.\n\nWir bleiben auf dem Laufenden über Innovationen: verstellbare Sitze, Federung, große Reifen, intelligente Faltmechanismen oder Widerstandsfähigkeit gegen verschiedene Nutzungsbedingungen. Mit unseren Ratgebern nutzen Sie sicher, effizient und optimal Ihren Kinderwagen.",
     "expertiseTitle": "Unsere Expertise",
     "values": {
       "quality": {
         "title": "Qualität",
-        "description": "Wir empfehlen zuverlässige, robuste und einfach zu verwendende LED-Lampen, validiert durch umfassende Tests unter realen Bedingungen."
+        "description": "Wir empfehlen zuverlässige, robuste und einfach zu verwendende Kinderwagen, validiert durch umfassende Tests unter realen Bedingungen."
       },
       "trust": {
         "title": "Vertrauen",
@@ -356,45 +356,45 @@
       },
       "customerFirst": {
         "title": "Kunde zuerst",
-        "description": "Schritt-für-Schritt Ratgeber, Installationshinweise und persönliche Unterstützung für sichere Beleuchtung."
+        "description": "Schritt-für-Schritt Ratgeber, Nutzungshinweise und persönliche Unterstützung für sichere Spaziergänge."
       },
       "innovation": {
         "title": "Innovation",
-        "description": "Verfolgung neuer LED-Lampen Technologien: dimmbare Funktionen, Smart-Home-Integration, verschiedene Farbtemperaturen, hohe Energieeffizienz, exklusives Zubehör."
+        "description": "Verfolgung neuer Kinderwagen Technologien: verstellbare Sitze, Federung, große Reifen, intelligente Faltmechanismen, exklusives Zubehör."
       }
     },
     "valuesTitle": "Unsere Werte",
-    "valuesSubtitle": "Die Prinzipien, die unsere LED-Lampen Vergleiche leiten"
+    "valuesSubtitle": "Die Prinzipien, die unsere Kinderwagen Vergleiche leiten"
   },
   "siteConfig": {
     "language": "de",
     "locale": "de-DE",
     "site": {
-      "name": "LED Lampe Kaufen",
-      "description": "Wählen Sie die perfekte LED-Lampe: Vergleiche, Tests, Ratgeber und Zubehör für Ihre Wohnraum- und professionellen Projekte.",
-      "url": "https://ledlampe-kaufen.de",
+      "name": "Kinderwagen Kaufen",
+      "description": "Wählen Sie den perfekten Kinderwagen: Vergleiche, Tests, Ratgeber und Zubehör für Ihre Stadt- und Reise-Projekte.",
+      "url": "https://kaufen-kinderwagen.de",
       "logo": "/logo.png",
       "favicon": "/favicon.ico"
     },
     "seo": {
-      "defaultTitle": "LED-Lampen - Vergleiche und Ratgeber zum Kauf einer LED-Lampe",
-      "titleTemplate": "%s | LED Lampe Kaufen",
-      "defaultDescription": "Vergleichen Sie die besten LED-Lampen, entdecken Sie unsere Tests, Bewertungen und exklusive Ratgeber, um die LED-Lampe zu wählen, die zu Ihren Bedürfnissen passt.",
+      "defaultTitle": "Kinderwagen - Vergleiche und Ratgeber zum Kauf eines Kinderwagens",
+      "titleTemplate": "%s | Kinderwagen Kaufen",
+      "defaultDescription": "Vergleichen Sie die besten Kinderwagen, entdecken Sie unsere Tests, Bewertungen und exklusive Ratgeber, um den Kinderwagen zu wählen, der zu Ihren Bedürfnissen passt.",
       "keywords": [
-        "LED-Lampe",
-        "LED-Lampe kaufen",
-        "Günstige LED-Lampe",
-        "Beste LED-Lampe 2025",
-        "LED-Lampe Einsteiger",
-        "Dimmbare LED-Lampe",
-        "LED-Lampe mit Smart-Home",
-        "LED-Lampe Zubehör",
-        "LED-Lampe Vergleich"
+        "Kinderwagen",
+        "Kinderwagen kaufen",
+        "Günstiger Kinderwagen",
+        "Bester Kinderwagen 2025",
+        "Kinderwagen Einsteiger",
+        "Leichter Kinderwagen",
+        "Kinderwagen mit Federung",
+        "Kinderwagen Zubehör",
+        "Kinderwagen Vergleich"
       ],
-      "ogImage": "/og-image-led-lampe.jpg"
+      "ogImage": "/og-image-kinderwagen.jpg"
     },
     "business": {
-      "email": "info@ledlampe-kaufen.de",
+      "email": "info@kaufen-kinderwagen.de",
       "phone": "+49 30 123 4567",
       "whatsapp": "+49 151 234 5678",
       "address": "Friedrichstraße 123, 10117 Berlin, Deutschland",
@@ -405,16 +405,16 @@
       }
     },
     "affiliate": {
-      "amazonTag": "ledlampe-kaufen-21",
+      "amazonTag": "kaufen-kinderwagen-21",
       "disclaimer": "Als Amazon-Partner verdienen wir an qualifizierten Verkäufen."
     }
   },
   "author": {
     "id": "author",
     "name": "Thomas Müller",
-    "title": "LED-Lampen Experte",
-    "bio": "Leidenschaftlich für LED-Lampen und moderne Beleuchtung seit mehr als 12 Jahren, teste ich LED-Lampen aller Marken – Philips, Osram, Paulmann, Eglo oder Ledvance. Ich teste jedes Modell mit Dutzenden von Nutzungssitzungen, um ihre Lichtqualität, Farbwiedergabe, Lebensdauer und Benutzerfreundlichkeit zu bewerten. Über {domainName} teile ich mein ehrliches Feedback, meine Installationshinweise und meine Techniken, um Ihnen zu helfen, die LED-Lampe zu wählen, die zu Ihren Bedürfnissen passt und sicher zu nutzen.",
-    "expertise": "LED-Lampen, Moderne Beleuchtung, Wohnraumbeleuchtung, Bürobeleuchtung, Außenbeleuchtung, Zubehör, Installationsmethoden",
+    "title": "Kinderwagen Experte",
+    "bio": "Leidenschaftlich für Kinderwagen und Babyausstattung seit mehr als 12 Jahren, teste ich Kinderwagen aller Marken – Bugaboo, Stokke, Cybex, Joie oder Maxi-Cosi. Ich teste jedes Modell mit Dutzenden von Nutzungssitzungen, um ihre Sicherheit, Gewicht, Faltbarkeit, Manövrierbarkeit und Benutzerfreundlichkeit zu bewerten. Über {domainName} teile ich mein ehrliches Feedback, meine Nutzungshinweise und meine Techniken, um Ihnen zu helfen, den Kinderwagen zu wählen, der zu Ihren Bedürfnissen passt und sicher zu nutzen.",
+    "expertise": "Kinderwagen, Babyausstattung, Stadtkinderwagen, Reisekinderwagen, Zwillingskinderwagen, Zubehör, Nutzungsmethoden",
     "experience": "12+ Jahre Erfahrung",
     "image": "author.png"
   }

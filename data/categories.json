@@ -1,79 +1,63 @@
 [
   {
-    "slug": "led-lampe-nach-typ",
+    "slug": "kinderwagen-nach-typ",
     "name": "Nach Typ",
     "categoryNameCanonical": "Nach Typ",
-    "description": "Finden Sie die perfekte LED Lampe basierend auf ihrer Bauform und ihrem Hauptverwendungszweck, von Deckenleuchten bis hin zu speziellen Arbeitslampen.",
+    "description": "Finden Sie den perfekten Kinderwagen-Typ, der Ihren Bedürfnissen entspricht, von Kombikinderwagen bis zu leichten Buggys.",
     "subcategories": [
       {
-        "slug": "led-lampe-deckenleuchten",
-        "name": "LED Deckenleuchten",
-        "categoryNameCanonical": "LED Deckenleuchten",
-        "description": "LED Lampen für die Deckenmontage, ideal für die allgemeine Raumausleuchtung.",
+        "slug": "kombikinderwagen",
+        "name": "Kombikinderwagen",
+        "categoryNameCanonical": "Kombikinderwagen",
+        "description": "Multifunktionale Kinderwagen, die von Geburt an mit Babywanne und später als Sportwagen genutzt werden können.",
         "publish": false,
         "publishAt": "2025-11-03T08:00:00.000Z"
       },
       {
-        "slug": "led-lampe-wandleuchten",
-        "name": "LED Wandleuchten",
-        "categoryNameCanonical": "LED Wandleuchten",
-        "description": "LED Lampen zur Montage an der Wand für Akzentbeleuchtung oder als zusätzliche Lichtquelle.",
+        "slug": "buggys-sportwagen",
+        "name": "Buggys & Sportwagen",
+        "categoryNameCanonical": "Buggys & Sportwagen",
+        "description": "Leichte und wendige Buggys, ideal für Kleinkinder, Reisen und den Stadtgebrauch.",
         "publish": false,
         "publishAt": "2025-11-03T08:00:00.000Z"
       },
       {
-        "slug": "led-lampe-stehlampen",
-        "name": "LED Stehlampen",
-        "categoryNameCanonical": "LED Stehlampen",
-        "description": "Freistehende LED Lampen, die flexibel im Raum platziert werden können.",
+        "slug": "geschwisterwagen-zwillingswagen",
+        "name": "Geschwisterwagen & Zwillingswagen",
+        "categoryNameCanonical": "Geschwisterwagen & Zwillingswagen",
+        "description": "Doppelkinderwagen für Zwillinge oder Geschwister unterschiedlichen Alters, nebeneinander oder hintereinander.",
         "publish": false,
         "publishAt": "2025-11-03T08:00:00.000Z"
       },
       {
-        "slug": "led-lampe-tischlampen",
-        "name": "LED Tischlampen",
-        "categoryNameCanonical": "LED Tischlampen",
-        "description": "Kompakte LED Lampen für Schreibtische, Nachttische oder Beistelltische.",
+        "slug": "reisesysteme-kinderwagen",
+        "name": "Reisesysteme",
+        "categoryNameCanonical": "Reisesysteme",
+        "description": "Sets bestehend aus Kinderwagengestell, Babyschale und oft auch Babywanne für maximale Flexibilität unterwegs.",
         "publish": false,
         "publishAt": "2025-11-03T08:00:00.000Z"
       },
       {
-        "slug": "led-lampe-einbaustrahler",
-        "name": "LED Einbaustrahler",
-        "categoryNameCanonical": "LED Einbaustrahler",
-        "description": "Diskrete LED Lampen zum Einbau in Decken, Wände oder Böden.",
+        "slug": "jogger-kinderwagen",
+        "name": "Jogger-Kinderwagen",
+        "categoryNameCanonical": "Jogger-Kinderwagen",
+        "description": "Sportliche Dreirad-Kinderwagen für aktive Eltern, geeignet zum Joggen und für unebenes Gelände.",
         "publish": false,
         "publishAt": "2025-11-03T08:00:00.000Z"
       },
       {
-        "slug": "led-lampe-klemmlampen",
-        "name": "LED Klemmlampen",
-        "categoryNameCanonical": "LED Klemmlampen",
-        "description": "Flexible LED Lampen, die an Tischen, Regalen oder Bettgestellen befestigt werden können.",
+        "slug": "klassische-kinderwagen",
+        "name": "Klassische Kinderwagen",
+        "categoryNameCanonical": "Klassische Kinderwagen",
+        "description": "Traditionelle und oft retro-designte Kinderwagen mit großen Rädern und ausgezeichneter Federung.",
         "publish": false,
         "publishAt": "2025-11-03T08:00:00.000Z"
       },
       {
-        "slug": "led-lampe-lichterketten",
-        "name": "LED Lichterketten",
-        "categoryNameCanonical": "LED Lichterketten",
-        "description": "Dekorative LED Lampen in Kettenform für stimmungsvolle Beleuchtung im Innen- und Außenbereich.",
-        "publish": false,
-        "publishAt": "2025-11-04T08:00:00.000Z"
-      },
-      {
-        "slug": "led-lampe-leuchtmittel",
-        "name": "LED Leuchtmittel & Birnen",
-        "categoryNameCanonical": "LED Leuchtmittel & Birnen",
-        "description": "Einzelne LED Birnen zum Austausch in bestehenden Lampenfassungen.",
-        "publish": false,
-        "publishAt": "2025-11-04T08:00:00.000Z"
-      },
-      {
-        "slug": "led-lampe-taschenlampen",
-        "name": "LED Taschenlampen & Stirnlampen",
-        "categoryNameCanonical": "LED Taschenlampen & Stirnlampen",
-        "description": "Tragbare und mobile LED Lampen für unterwegs, Camping oder Notfälle.",
+        "slug": "kinderwagen-3-in-1",
+        "name": "3-in-1 Kinderwagen",
+        "categoryNameCanonical": "3-in-1 Kinderwagen",
+        "description": "All-in-One-Lösungen, die Babywanne, Sportsitz und eine kompatible Babyschale kombinieren.",
         "publish": false,
         "publishAt": "2025-11-04T08:00:00.000Z"
       }
@@ -82,246 +66,270 @@
     "publishAt": "2025-11-03T08:00:00.000Z"
   },
   {
-    "slug": "led-lampe-nach-leistung",
-    "name": "Nach Leistung & Helligkeit",
-    "categoryNameCanonical": "Nach Leistung & Helligkeit",
-    "description": "Wählen Sie Ihre LED Lampe nach der gewünschten Helligkeit und Leistung, gemessen in Lumen oder Watt, für verschiedene Beleuchtungsanforderungen.",
+    "slug": "kinderwagen-nach-kapazitaet",
+    "name": "Nach Kapazität",
+    "categoryNameCanonical": "Nach Kapazität",
+    "description": "Wählen Sie Ihren Kinderwagen basierend auf der Anzahl der Kinder, die Sie transportieren möchten.",
     "subcategories": [
       {
-        "slug": "led-lampe-akzentbeleuchtung",
-        "name": "LED Lampe für Akzentbeleuchtung (Unter 400 Lumen)",
-        "categoryNameCanonical": "LED Lampe für Akzentbeleuchtung (Unter 400 Lumen)",
-        "description": "LED Lampen mit geringer Helligkeit für dekorative Zwecke und Stimmungslicht.",
+        "slug": "kinderwagen-fuer-ein-kind",
+        "name": "Kinderwagen für ein Kind",
+        "categoryNameCanonical": "Kinderwagen für ein Kind",
+        "description": "Standard-Kinderwagen, konzipiert für den Transport eines einzelnen Kindes.",
         "publish": false,
         "publishAt": "2025-11-04T08:00:00.000Z"
       },
       {
-        "slug": "led-lampe-raumbeleuchtung",
-        "name": "LED Lampe für allgemeine Raumbeleuchtung (400-800 Lumen)",
-        "categoryNameCanonical": "LED Lampe für allgemeine Raumbeleuchtung (400-800 Lumen)",
-        "description": "LED Lampen mit mittlerer Helligkeit, ideal zur Grundbeleuchtung von Wohnräumen.",
+        "slug": "kinderwagen-fuer-zwei-kinder",
+        "name": "Kinderwagen für zwei Kinder",
+        "categoryNameCanonical": "Kinderwagen für zwei Kinder",
+        "description": "Lösungen für den Transport von zwei Kindern, sei es als Zwillings- oder Geschwisterwagen.",
         "publish": false,
         "publishAt": "2025-11-04T08:00:00.000Z"
       },
       {
-        "slug": "led-lampe-arbeitsplatzbeleuchtung",
-        "name": "LED Lampe für Arbeitsplatzbeleuchtung (800-1500 Lumen)",
-        "categoryNameCanonical": "LED Lampe für Arbeitsplatzbeleuchtung (800-1500 Lumen)",
-        "description": "Helle LED Lampen für konzentriertes Arbeiten in Küche, Büro oder Werkstatt.",
+        "slug": "kinderwagen-fuer-zwillinge",
+        "name": "Kinderwagen für Zwillinge",
+        "categoryNameCanonical": "Kinderwagen für Zwillinge",
+        "description": "Speziell entwickelte Kinderwagen für Zwillinge mit zwei Sitzen oder Babywannen nebeneinander.",
         "publish": false,
         "publishAt": "2025-11-04T08:00:00.000Z"
       },
       {
-        "slug": "led-lampe-sehr-hell",
-        "name": "LED Lampe mit hoher Lichtleistung (Über 1500 Lumen)",
-        "categoryNameCanonical": "LED Lampe mit hoher Lichtleistung (Über 1500 Lumen)",
-        "description": "Sehr helle LED Lampen zur Ausleuchtung großer Bereiche wie Garagen, Außenbereiche oder Baustellen.",
+        "slug": "kinderwagen-fuer-geschwister",
+        "name": "Kinderwagen für Geschwister",
+        "categoryNameCanonical": "Kinderwagen für Geschwister",
+        "description": "Flexible Kinderwagen für Kinder unterschiedlichen Alters, oft mit Tandem-Anordnung der Sitze.",
         "publish": false,
-        "publishAt": "2025-11-05T08:00:00.000Z"
+        "publishAt": "2025-11-04T08:00:00.000Z"
+      },
+      {
+        "slug": "erweiterbare-kinderwagen",
+        "name": "Erweiterbare Kinderwagen",
+        "categoryNameCanonical": "Erweiterbare Kinderwagen",
+        "description": "Kinderwagen, die von einem Einzel- zu einem Geschwisterwagen umgebaut werden können.",
+        "publish": false,
+        "publishAt": "2025-11-04T08:00:00.000Z"
       }
     ],
     "publish": false,
     "publishAt": "2025-11-04T08:00:00.000Z"
   },
   {
-    "slug": "led-lampe-nach-material",
-    "name": "Nach Material",
-    "categoryNameCanonical": "Nach Material",
-    "description": "Entdecken Sie LED Lampen aus verschiedenen Materialien, die zu Ihrem Einrichtungsstil passen.",
+    "slug": "kinderwagen-nach-funktionen",
+    "name": "Nach Funktionen",
+    "categoryNameCanonical": "Nach Funktionen",
+    "description": "Filtern Sie Kinderwagen nach spezifischen Merkmalen und Funktionen für mehr Komfort und Sicherheit.",
     "subcategories": [
       {
-        "slug": "led-lampe-metall",
-        "name": "LED Lampe aus Metall",
-        "categoryNameCanonical": "LED Lampe aus Metall",
-        "description": "Robuste und moderne LED Lampen aus Materialien wie Aluminium, Stahl oder Chrom.",
+        "slug": "all-terrain-kinderwagen",
+        "name": "All-Terrain-Kinderwagen",
+        "categoryNameCanonical": "All-Terrain-Kinderwagen",
+        "description": "Robuste Kinderwagen mit großen, oft luftgefüllten Reifen für jedes Gelände, von Stadt bis Landweg.",
         "publish": false,
         "publishAt": "2025-11-05T08:00:00.000Z"
       },
       {
-        "slug": "led-lampe-kunststoff",
-        "name": "LED Lampe aus Kunststoff",
-        "categoryNameCanonical": "LED Lampe aus Kunststoff",
-        "description": "Leichte und vielseitige LED Lampen in verschiedenen Farben und Formen.",
+        "slug": "kompakte-kinderwagen",
+        "name": "Kompakte Kinderwagen",
+        "categoryNameCanonical": "Kompakte Kinderwagen",
+        "description": "Leicht zusammenklappbare und platzsparende Kinderwagen, ideal für die Reise und kleine Kofferräume.",
         "publish": false,
         "publishAt": "2025-11-05T08:00:00.000Z"
       },
       {
-        "slug": "led-lampe-holz",
-        "name": "LED Lampe aus Holz",
-        "categoryNameCanonical": "LED Lampe aus Holz",
-        "description": "LED Lampen mit Holzelementen für eine warme und natürliche Atmosphäre.",
+        "slug": "leichte-kinderwagen",
+        "name": "Leichte Kinderwagen",
+        "categoryNameCanonical": "Leichte Kinderwagen",
+        "description": "Kinderwagen mit geringem Gewicht für einfaches Tragen und Manövrieren.",
         "publish": false,
         "publishAt": "2025-11-05T08:00:00.000Z"
       },
       {
-        "slug": "led-lampe-glas",
-        "name": "LED Lampe aus Glas",
-        "categoryNameCanonical": "LED Lampe aus Glas",
-        "description": "Elegante LED Lampen mit Schirmen oder Details aus klarem, mattem oder farbigem Glas.",
+        "slug": "kinderwagen-mit-federung",
+        "name": "Kinderwagen mit Federung",
+        "categoryNameCanonical": "Kinderwagen mit Federung",
+        "description": "Modelle mit fortschrittlicher Federung für eine besonders sanfte Fahrt auf unebenem Untergrund.",
         "publish": false,
         "publishAt": "2025-11-05T08:00:00.000Z"
       },
       {
-        "slug": "led-lampe-stoff",
-        "name": "LED Lampe mit Stoffschirm",
-        "categoryNameCanonical": "LED Lampe mit Stoffschirm",
-        "description": "Klassische LED Lampen mit Stoffschirmen für ein weiches und diffuses Licht.",
+        "slug": "kinderwagen-mit-umsetzbarer-sitzeinheit",
+        "name": "Kinderwagen mit umsetzbarer Sitzeinheit",
+        "categoryNameCanonical": "Kinderwagen mit umsetzbarer Sitzeinheit",
+        "description": "Kinderwagen, bei denen der Sitz sowohl in als auch gegen die Fahrtrichtung montiert werden kann.",
         "publish": false,
         "publishAt": "2025-11-05T08:00:00.000Z"
+      },
+      {
+        "slug": "kinderwagen-mit-babyschale",
+        "name": "Kinderwagen mit Babyschale",
+        "categoryNameCanonical": "Kinderwagen mit Babyschale",
+        "description": "Komplettsets, die eine passende Babyschale für das Auto beinhalten.",
+        "publish": false,
+        "publishAt": "2025-11-05T08:00:00.000Z"
+      },
+      {
+        "slug": "kinderwagen-mit-schwenkraedern",
+        "name": "Kinderwagen mit Schwenkrädern",
+        "categoryNameCanonical": "Kinderwagen mit Schwenkrädern",
+        "description": "Wendige Modelle mit feststellbaren 360-Grad-Schwenkrädern vorne für müheloses Navigieren.",
+        "publish": false,
+        "publishAt": "2025-11-06T08:00:00.000Z"
       }
     ],
     "publish": false,
     "publishAt": "2025-11-05T08:00:00.000Z"
   },
   {
-    "slug": "led-lampe-nach-preis",
-    "name": "Nach Preis",
-    "categoryNameCanonical": "Nach Preis",
-    "description": "Filtern Sie LED Lampen nach Ihrem Budget. Finden Sie die passende Beleuchtung in jeder Preisklasse.",
+    "slug": "kinderwagen-nach-marke",
+    "name": "Nach Marke",
+    "categoryNameCanonical": "Nach Marke",
+    "description": "Entdecken Sie Kinderwagen von führenden und beliebten Marken.",
     "subcategories": [
       {
-        "slug": "led-lampe-unter-20",
-        "name": "LED Lampe unter 20€",
-        "categoryNameCanonical": "LED Lampe unter 20€",
-        "description": "Preisgünstige LED Lampen und Leuchtmittel für den schnellen Einsatz.",
-        "priceRange": {
-          "lowPrice": 0,
-          "highPrice": 2000
-        },
+        "slug": "lg-kinderwagen",
+        "name": "LG Kinderwagen",
+        "categoryNameCanonical": "LG Kinderwagen",
+        "description": "Entdecken Sie das Kinderwagen-Sortiment von LG.",
         "publish": false,
         "publishAt": "2025-11-06T08:00:00.000Z"
       },
       {
-        "slug": "led-lampe-20-50",
-        "name": "LED Lampe 20€-50€",
-        "categoryNameCanonical": "LED Lampe 20€-50€",
-        "description": "LED Lampen im mittleren Preissegment mit gutem Preis-Leistungs-Verhältnis.",
-        "priceRange": {
-          "lowPrice": 2000,
-          "highPrice": 5000
-        },
+        "slug": "abc-design-kinderwagen",
+        "name": "ABC Design Kinderwagen",
+        "categoryNameCanonical": "ABC Design Kinderwagen",
+        "description": "Finden Sie beliebte und zuverlässige Kinderwagen-Modelle von ABC Design.",
         "publish": false,
         "publishAt": "2025-11-06T08:00:00.000Z"
       },
       {
-        "slug": "led-lampe-50-100",
-        "name": "LED Lampe 50€-100€",
-        "categoryNameCanonical": "LED Lampe 50€-100€",
-        "description": "Hochwertige LED Lampen mit erweiterten Funktionen oder aus besseren Materialien.",
-        "priceRange": {
-          "lowPrice": 5000,
-          "highPrice": 10000
-        },
+        "slug": "cybex-kinderwagen",
+        "name": "Cybex Kinderwagen",
+        "categoryNameCanonical": "Cybex Kinderwagen",
+        "description": "Entdecken Sie stilvolle und sichere Premium-Kinderwagen von Cybex.",
         "publish": false,
         "publishAt": "2025-11-06T08:00:00.000Z"
       },
       {
-        "slug": "led-lampe-100-200",
-        "name": "LED Lampe 100€-200€",
-        "categoryNameCanonical": "LED Lampe 100€-200€",
-        "description": "Designer LED Lampen und Modelle von bekannten Marken.",
-        "priceRange": {
-          "lowPrice": 10000,
-          "highPrice": 20000
-        },
+        "slug": "bugaboo-kinderwagen",
+        "name": "Bugaboo Kinderwagen",
+        "categoryNameCanonical": "Bugaboo Kinderwagen",
+        "description": "Hochwertige und modulare Kinderwagen von der niederländischen Premium-Marke Bugaboo.",
         "publish": false,
         "publishAt": "2025-11-06T08:00:00.000Z"
       },
       {
-        "slug": "led-lampe-200-500",
-        "name": "LED Lampe 200€-500€",
-        "categoryNameCanonical": "LED Lampe 200€-500€",
-        "description": "Premium LED Lampen und Beleuchtungssysteme für gehobene Ansprüche.",
-        "priceRange": {
-          "lowPrice": 20000,
-          "highPrice": 50000
-        },
+        "slug": "britax-roemer-kinderwagen",
+        "name": "Britax Römer Kinderwagen",
+        "categoryNameCanonical": "Britax Römer Kinderwagen",
+        "description": "Sichere und praktische Kinderwagen und Reisesysteme von Britax Römer.",
         "publish": false,
         "publishAt": "2025-11-06T08:00:00.000Z"
       },
       {
-        "slug": "led-lampe-ueber-500",
-        "name": "LED Lampe über 500€",
-        "categoryNameCanonical": "LED Lampe über 500€",
-        "description": "Exklusive High-End LED Beleuchtungslösungen und große Leuchten.",
-        "priceRange": {
-          "lowPrice": 50000,
-          "highPrice": null
-        },
+        "slug": "chicco-kinderwagen",
+        "name": "Chicco Kinderwagen",
+        "categoryNameCanonical": "Chicco Kinderwagen",
+        "description": "Praktische und erschwingliche Kinderwagen-Lösungen von der italienischen Marke Chicco.",
         "publish": false,
-        "publishAt": "2025-11-06T08:00:00.000Z"
+        "publishAt": "2025-11-07T08:00:00.000Z"
+      },
+      {
+        "slug": "anex-kinderwagen",
+        "name": "Anex Kinderwagen",
+        "categoryNameCanonical": "Anex Kinderwagen",
+        "description": "Moderne und stilvolle Kinderwagen von Anex, die Design und Funktionalität vereinen.",
+        "publish": false,
+        "publishAt": "2025-11-07T08:00:00.000Z"
+      },
+      {
+        "slug": "doona-kinderwagen",
+        "name": "Doona Kinderwagen",
+        "categoryNameCanonical": "Doona Kinderwagen",
+        "description": "Innovative Babyschalen, die sich mit einem Klick in einen Kinderwagen verwandeln.",
+        "publish": false,
+        "publishAt": "2025-11-07T08:00:00.000Z"
+      },
+      {
+        "slug": "cosatto-kinderwagen",
+        "name": "Cosatto Kinderwagen",
+        "categoryNameCanonical": "Cosatto Kinderwagen",
+        "description": "Auffällige und farbenfrohe Kinderwagen mit einzigartigen Mustern von Cosatto.",
+        "publish": false,
+        "publishAt": "2025-11-07T08:00:00.000Z"
+      },
+      {
+        "slug": "cam-kinderwagen",
+        "name": "Cam Kinderwagen",
+        "categoryNameCanonical": "Cam Kinderwagen",
+        "description": "Italienisches Design und Funktionalität in den Kinderwagen von Cam il mondo del bambino.",
+        "publish": false,
+        "publishAt": "2025-11-07T08:00:00.000Z"
       }
     ],
     "publish": false,
     "publishAt": "2025-11-06T08:00:00.000Z"
   },
   {
-    "slug": "led-lampe-nach-funktionen",
-    "name": "Nach Funktionen",
-    "categoryNameCanonical": "Nach Funktionen",
-    "description": "Wählen Sie LED Lampen mit spezifischen technischen Merkmalen für mehr Komfort und Funktionalität.",
+    "slug": "kinderwagen-nach-verwendung",
+    "name": "Nach Verwendung",
+    "categoryNameCanonical": "Nach Verwendung",
+    "description": "Wählen Sie den passenden Kinderwagen für Ihren Lebensstil und spezielle Anforderungen.",
     "subcategories": [
       {
-        "slug": "led-lampe-dimmbar",
-        "name": "Dimmbare LED Lampe",
-        "categoryNameCanonical": "Dimmbare LED Lampe",
-        "description": "LED Lampen, deren Helligkeit stufenlos oder in Stufen reguliert werden kann.",
+        "slug": "kinderwagen-fuer-die-stadt",
+        "name": "Kinderwagen für die Stadt",
+        "categoryNameCanonical": "Kinderwagen für die Stadt",
+        "description": "Wendie, leichte und oft kompakte Kinderwagen, perfekt für öffentliche Verkehrsmittel und enge Gehwege.",
         "publish": false,
         "publishAt": "2025-11-07T08:00:00.000Z"
       },
       {
-        "slug": "led-lampe-akku",
-        "name": "LED Lampe mit Akku",
-        "categoryNameCanonical": "LED Lampe mit Akku",
-        "description": "Kabellose, wiederaufladbare LED Lampen für den flexiblen Einsatz ohne Steckdose.",
-        "publish": false,
-        "publishAt": "2025-11-07T08:00:00.000Z"
-      },
-      {
-        "slug": "led-lampe-bewegungsmelder",
-        "name": "LED Lampe mit Bewegungsmelder",
-        "categoryNameCanonical": "LED Lampe mit Bewegungsmelder",
-        "description": "LED Lampen, die sich bei Bewegung automatisch einschalten, ideal für Flure, Außenbereiche oder als Nachtlicht.",
-        "publish": false,
-        "publishAt": "2025-11-07T08:00:00.000Z"
-      },
-      {
-        "slug": "led-lampe-smart-home",
-        "name": "Smart Home LED Lampe (Alexa & App)",
-        "categoryNameCanonical": "Smart Home LED Lampe (Alexa & App)",
-        "description": "Intelligente LED Lampen, die per App oder Sprachbefehl (z.B. mit Alexa) gesteuert werden können.",
-        "publish": false,
-        "publishAt": "2025-11-07T08:00:00.000Z"
-      },
-      {
-        "slug": "led-lampe-fernbedienung",
-        "name": "LED Lampe mit Fernbedienung",
-        "categoryNameCanonical": "LED Lampe mit Fernbedienung",
-        "description": "Bequem steuerbare LED Lampen mit einer mitgelieferten Fernbedienung.",
-        "publish": false,
-        "publishAt": "2025-11-07T08:00:00.000Z"
-      },
-      {
-        "slug": "led-lampe-farbwechsel",
-        "name": "LED Lampe mit Farbwechsel (RGB)",
-        "categoryNameCanonical": "LED Lampe mit Farbwechsel (RGB)",
-        "description": "LED Lampen, die in verschiedenen Farben leuchten können, für eine individuelle Atmosphäre.",
-        "publish": false,
-        "publishAt": "2025-11-07T08:00:00.000Z"
-      },
-      {
-        "slug": "led-lampe-biegsam",
-        "name": "Flexible & biegsame LED Lampe",
-        "categoryNameCanonical": "Flexible & biegsame LED Lampe",
-        "description": "LED Lampen mit flexiblem Arm oder Gehäuse zur präzisen Ausrichtung des Lichts.",
+        "slug": "kinderwagen-fuer-reisen",
+        "name": "Kinderwagen für Reisen",
+        "categoryNameCanonical": "Kinderwagen für Reisen",
+        "description": "Besonders leichte und kompakt faltbare Buggys, die oft als Handgepäck im Flugzeug zugelassen sind.",
         "publish": false,
         "publishAt": "2025-11-08T08:00:00.000Z"
       },
       {
-        "slug": "led-lampe-batteriebetrieben",
-        "name": "Batteriebetriebene LED Lampe",
-        "categoryNameCanonical": "Batteriebetriebene LED Lampe",
-        "description": "Mobile LED Lampen, die mit Standardbatterien betrieben werden.",
+        "slug": "kinderwagen-fuer-gelaende",
+        "name": "Kinderwagen für Gelände",
+        "categoryNameCanonical": "Kinderwagen für Gelände",
+        "description": "Robuste Kinderwagen mit guter Federung und großen Reifen für Spaziergänge in der Natur und auf unebenen Wegen.",
+        "publish": false,
+        "publishAt": "2025-11-08T08:00:00.000Z"
+      },
+      {
+        "slug": "kinderwagen-fuer-neugeborene",
+        "name": "Kinderwagen für Neugeborene",
+        "categoryNameCanonical": "Kinderwagen für Neugeborene",
+        "description": "Modelle mit flacher Liegeposition oder Babywanne, die ab der Geburt geeignet sind.",
+        "publish": false,
+        "publishAt": "2025-11-08T08:00:00.000Z"
+      },
+      {
+        "slug": "kinderwagen-ab-6-monate",
+        "name": "Kinderwagen ab 6 Monate",
+        "categoryNameCanonical": "Kinderwagen ab 6 Monate",
+        "description": "Buggys und Sportwagen für Babys, die bereits selbstständig sitzen können.",
+        "publish": false,
+        "publishAt": "2025-11-08T08:00:00.000Z"
+      },
+      {
+        "slug": "kinderwagen-ab-1-jahr",
+        "name": "Kinderwagen ab 1 Jahr",
+        "categoryNameCanonical": "Kinderwagen ab 1 Jahr",
+        "description": "Leichte und robuste Buggys für Kleinkinder, die Komfort auf längeren Ausflügen bieten.",
+        "publish": false,
+        "publishAt": "2025-11-08T08:00:00.000Z"
+      },
+      {
+        "slug": "kinderwagen-fuer-den-winter",
+        "name": "Kinderwagen für den Winter",
+        "categoryNameCanonical": "Kinderwagen für den Winter",
+        "description": "Modelle mit großen Rädern, gutem Schutz vor Kälte und passendem Winterzubehör.",
         "publish": false,
         "publishAt": "2025-11-08T08:00:00.000Z"
       }
@@ -330,204 +338,170 @@
     "publishAt": "2025-11-07T08:00:00.000Z"
   },
   {
-    "slug": "led-lampe-nach-marke",
-    "name": "Nach Marke",
-    "categoryNameCanonical": "Nach Marke",
-    "description": "Kaufen Sie LED Lampen von führenden und vertrauenswürdigen Herstellern.",
+    "slug": "teile-und-zubehoer-fuer-kinderwagen",
+    "name": "Teile und Zubehör für Kinderwagen",
+    "categoryNameCanonical": "Teile und Zubehör für Kinderwagen",
+    "description": "Erweitern und personalisieren Sie Ihren Kinderwagen mit praktischem Zubehör und Ersatzteilen.",
     "subcategories": [
       {
-        "slug": "led-lampe-philips",
-        "name": "Philips LED Lampe",
-        "categoryNameCanonical": "Philips LED Lampe",
-        "description": "Entdecken Sie innovative und hochwertige LED Beleuchtungslösungen von Philips, einschließlich der beliebten Hue-Serie.",
+        "slug": "adapter-fuer-kinderwagen",
+        "name": "Adapter für Kinderwagen",
+        "categoryNameCanonical": "Adapter für Kinderwagen",
+        "description": "Adapter zur Befestigung von Babyschalen verschiedener Marken auf Ihrem Kinderwagengestell.",
         "publish": false,
-        "publishAt": "2025-11-08T08:00:00.000Z"
+        "publishAt": "2025-11-09T08:00:00.000Z"
       },
       {
-        "slug": "led-lampe-brennenstuhl",
-        "name": "Brennenstuhl LED Lampe",
-        "categoryNameCanonical": "Brennenstuhl LED Lampe",
-        "description": "Robuste LED Lampen und Strahler von Brennenstuhl, ideal für Baustellen, Werkstätten und den Außenbereich.",
+        "slug": "fusssaecke-fuer-kinderwagen",
+        "name": "Fußsäcke für Kinderwagen",
+        "categoryNameCanonical": "Fußsäcke für Kinderwagen",
+        "description": "Warme und kuschelige Fußsäcke, die Ihr Kind bei kaltem Wetter schützen.",
         "publish": false,
-        "publishAt": "2025-11-08T08:00:00.000Z"
+        "publishAt": "2025-11-09T08:00:00.000Z"
       },
       {
-        "slug": "led-lampe-briloner",
-        "name": "Briloner LED Lampe",
-        "categoryNameCanonical": "Briloner LED Lampe",
-        "description": "Moderne und stilvolle LED Wohnraumleuchten von Briloner zu attraktiven Preisen.",
+        "slug": "regenschutz-fuer-kinderwagen",
+        "name": "Regenschutz für Kinderwagen",
+        "categoryNameCanonical": "Regenschutz für Kinderwagen",
+        "description": "Transparente Regenverdecke, um Ihr Kind und den Kinderwagen bei Regen trocken zu halten.",
         "publish": false,
-        "publishAt": "2025-11-08T08:00:00.000Z"
+        "publishAt": "2025-11-09T08:00:00.000Z"
       },
       {
-        "slug": "led-lampe-bosch",
-        "name": "Bosch LED Lampe",
-        "categoryNameCanonical": "Bosch LED Lampe",
-        "description": "Leistungsstarke LED Arbeitsleuchten von Bosch Professional für Handwerker und anspruchsvolle Heimwerker.",
+        "slug": "sonnenschutz-fuer-kinderwagen",
+        "name": "Sonnenschutz für Kinderwagen",
+        "categoryNameCanonical": "Sonnenschutz für Kinderwagen",
+        "description": "Sonnenschirme, Sonnensegel und Verdecke mit UV-Schutz für sonnige Tage.",
         "publish": false,
-        "publishAt": "2025-11-08T08:00:00.000Z"
+        "publishAt": "2025-11-09T08:00:00.000Z"
+      },
+      {
+        "slug": "taschen-organizer-fuer-kinderwagen",
+        "name": "Taschen & Organizer für Kinderwagen",
+        "categoryNameCanonical": "Taschen & Organizer für Kinderwagen",
+        "description": "Praktische Organizer, Wickeltaschen und Netze zur Befestigung am Schiebegriff.",
+        "publish": false,
+        "publishAt": "2025-11-09T08:00:00.000Z"
+      },
+      {
+        "slug": "mitfahrbretter-fuer-kinderwagen",
+        "name": "Mitfahrbretter für Kinderwagen",
+        "categoryNameCanonical": "Mitfahrbretter für Kinderwagen",
+        "description": "Buggy Boards, auf denen ein älteres Geschwisterkind während der Fahrt stehen kann.",
+        "publish": false,
+        "publishAt": "2025-11-09T08:00:00.000Z"
+      },
+      {
+        "slug": "getraenkehalter-fuer-kinderwagen",
+        "name": "Getränkehalter für Kinderwagen",
+        "categoryNameCanonical": "Getränkehalter für Kinderwagen",
+        "description": "Becher- und Flaschenhalter zur praktischen Befestigung am Kinderwagen.",
+        "publish": false,
+        "publishAt": "2025-11-09T08:00:00.000Z"
+      },
+      {
+        "slug": "bezuege-auflagen-fuer-kinderwagen",
+        "name": "Bezüge & Auflagen für Kinderwagen",
+        "categoryNameCanonical": "Bezüge & Auflagen für Kinderwagen",
+        "description": "Weiche Sitzauflagen und Ersatzbezüge für mehr Komfort und einen neuen Look.",
+        "publish": false,
+        "publishAt": "2025-11-10T08:00:00.000Z"
+      },
+      {
+        "slug": "ersatzraeder-fuer-kinderwagen",
+        "name": "Ersatzräder für Kinderwagen",
+        "categoryNameCanonical": "Ersatzräder für Kinderwagen",
+        "description": "Ersatzräder, Schläuche und Achsen für die Wartung Ihres Kinderwagens.",
+        "publish": false,
+        "publishAt": "2025-11-10T08:00:00.000Z"
+      },
+      {
+        "slug": "spielzeug-anhaenger-fuer-kinderwagen",
+        "name": "Spielzeug & Anhänger für Kinderwagen",
+        "categoryNameCanonical": "Spielzeug & Anhänger für Kinderwagen",
+        "description": "Kinderwagenketten, Spielbögen und Anhänger zur Unterhaltung Ihres Babys unterwegs.",
+        "publish": false,
+        "publishAt": "2025-11-10T08:00:00.000Z"
+      },
+      {
+        "slug": "beleuchtung-fuer-kinderwagen",
+        "name": "Beleuchtung für Kinderwagen",
+        "categoryNameCanonical": "Beleuchtung für Kinderwagen",
+        "description": "Lichter und Reflektoren für bessere Sichtbarkeit und Sicherheit bei Dämmerung und Dunkelheit.",
+        "publish": false,
+        "publishAt": "2025-11-10T08:00:00.000Z"
+      },
+      {
+        "slug": "diebstahlschutz-fuer-kinderwagen",
+        "name": "Diebstahlschutz für Kinderwagen",
+        "categoryNameCanonical": "Diebstahlschutz für Kinderwagen",
+        "description": "Spezielle Schlösser und Alarmsysteme, um Ihren Kinderwagen vor Diebstahl zu schützen.",
+        "publish": false,
+        "publishAt": "2025-11-10T08:00:00.000Z"
       }
     ],
     "publish": false,
     "publishAt": "2025-11-08T08:00:00.000Z"
   },
   {
-    "slug": "led-lampe-nach-stil-farbe",
-    "name": "Nach Stil & Farbe",
-    "categoryNameCanonical": "Nach Stil & Farbe",
-    "description": "Finden Sie die LED Lampe, die perfekt zu Ihrem persönlichen Stil und Farbschema passt.",
+    "slug": "kinderwagen-nach-farbe",
+    "name": "Nach Farbe",
+    "categoryNameCanonical": "Nach Farbe",
+    "description": "Finden Sie Kinderwagen in Ihrer Lieblingsfarbe, von klassischen Tönen bis zu bunten Designs.",
     "subcategories": [
       {
-        "slug": "led-lampe-modern",
-        "name": "Moderne LED Lampe",
-        "categoryNameCanonical": "Moderne LED Lampe",
-        "description": "LED Lampen mit klaren Linien und minimalistischem Design.",
-        "publish": false,
-        "publishAt": "2025-11-09T08:00:00.000Z"
-      },
-      {
-        "slug": "led-lampe-antik-vintage",
-        "name": "Antike & Vintage LED Lampe",
-        "categoryNameCanonical": "Antike & Vintage LED Lampe",
-        "description": "LED Lampen im Retro-Look, oft mit Filament-Leuchtmitteln und nostalgischem Charme.",
-        "publish": false,
-        "publishAt": "2025-11-09T08:00:00.000Z"
-      },
-      {
-        "slug": "led-lampe-industrial",
-        "name": "Industrial LED Lampe",
-        "categoryNameCanonical": "Industrial LED Lampe",
-        "description": "LED Lampen im industriellen Stil, oft aus Metall in Schwarz, Grau oder Kupfer.",
-        "publish": false,
-        "publishAt": "2025-11-09T08:00:00.000Z"
-      },
-      {
-        "slug": "led-lampe-boho",
-        "name": "Boho LED Lampe",
-        "categoryNameCanonical": "Boho LED Lampe",
-        "description": "LED Lampen aus natürlichen Materialien wie Rattan, Holz oder Stoff für eine gemütliche Atmosphäre.",
-        "publish": false,
-        "publishAt": "2025-11-09T08:00:00.000Z"
-      },
-      {
-        "slug": "led-lampe-schwarz",
-        "name": "Schwarze LED Lampe",
-        "categoryNameCanonical": "Schwarze LED Lampe",
-        "description": "Elegante und zeitlose LED Lampen in der Farbe Schwarz.",
-        "publish": false,
-        "publishAt": "2025-11-09T08:00:00.000Z"
-      },
-      {
-        "slug": "led-lampe-weiss",
-        "name": "Weiße LED Lampe",
-        "categoryNameCanonical": "Weiße LED Lampe",
-        "description": "Dezente und helle LED Lampen in der Farbe Weiß.",
-        "publish": false,
-        "publishAt": "2025-11-09T08:00:00.000Z"
-      },
-      {
-        "slug": "led-lampe-chrom-silber",
-        "name": "Chrom & Silberne LED Lampe",
-        "categoryNameCanonical": "Chrom & Silberne LED Lampe",
-        "description": "Glänzende LED Lampen in Chrom- oder Silberoptik für einen modernen Look.",
+        "slug": "kinderwagen-schwarz",
+        "name": "Kinderwagen Schwarz",
+        "categoryNameCanonical": "Kinderwagen Schwarz",
+        "description": "Zeitlose und elegante Kinderwagen in klassischem Schwarz.",
         "publish": false,
         "publishAt": "2025-11-10T08:00:00.000Z"
       },
       {
-        "slug": "led-lampe-bunt",
-        "name": "Bunte LED Lampe",
-        "categoryNameCanonical": "Bunte LED Lampe",
-        "description": "Auffällige LED Lampen in verschiedenen Farben oder mit mehrfarbigen Elementen.",
-        "publish": false,
-        "publishAt": "2025-11-10T08:00:00.000Z"
-      }
-    ],
-    "publish": false,
-    "publishAt": "2025-11-09T08:00:00.000Z"
-  },
-  {
-    "slug": "led-lampe-nach-verwendung",
-    "name": "Nach Verwendung",
-    "categoryNameCanonical": "Nach Verwendung",
-    "description": "Suchen Sie gezielt nach LED Lampen, die für einen bestimmten Raum oder eine spezielle Anwendung optimiert sind.",
-    "subcategories": [
-      {
-        "slug": "led-lampe-aussen",
-        "name": "LED Lampe für Außen & Garten",
-        "categoryNameCanonical": "LED Lampe für Außen & Garten",
-        "description": "Wetterfeste LED Lampen für Balkon, Terrasse, Garten oder den Eingangsbereich.",
-        "publish": false,
-        "publishAt": "2025-11-10T08:00:00.000Z"
-      },
-      {
-        "slug": "led-lampe-badezimmer",
-        "name": "LED Lampe für Badezimmer",
-        "categoryNameCanonical": "LED Lampe für Badezimmer",
-        "description": "Feuchtraumgeeignete LED Lampen mit entsprechender IP-Schutzart für das Bad.",
-        "publish": false,
-        "publishAt": "2025-11-10T08:00:00.000Z"
-      },
-      {
-        "slug": "led-lampe-wohnzimmer",
-        "name": "LED Lampe für Wohnzimmer",
-        "categoryNameCanonical": "LED Lampe für Wohnzimmer",
-        "description": "Stimmungsvolle und funktionale LED Lampen für den zentralen Wohnbereich.",
-        "publish": false,
-        "publishAt": "2025-11-10T08:00:00.000Z"
-      },
-      {
-        "slug": "led-lampe-schlafzimmer",
-        "name": "LED Lampe für Schlafzimmer",
-        "categoryNameCanonical": "LED Lampe für Schlafzimmer",
-        "description": "LED Lampen mit warmem, dimmbarem Licht für eine entspannte Atmosphäre im Schlafzimmer.",
-        "publish": false,
-        "publishAt": "2025-11-10T08:00:00.000Z"
-      },
-      {
-        "slug": "led-lampe-kueche",
-        "name": "LED Lampe für Küche",
-        "categoryNameCanonical": "LED Lampe für Küche",
-        "description": "Helle und praktische LED Lampen zur Ausleuchtung von Arbeitsplatten und Essbereichen.",
+        "slug": "kinderwagen-grau",
+        "name": "Kinderwagen Grau",
+        "categoryNameCanonical": "Kinderwagen Grau",
+        "description": "Moderne und vielseitige Kinderwagen in verschiedenen Grautönen.",
         "publish": false,
         "publishAt": "2025-11-11T08:00:00.000Z"
       },
       {
-        "slug": "led-lampe-arbeitszimmer",
-        "name": "LED Lampe für Arbeitszimmer & Büro",
-        "categoryNameCanonical": "LED Lampe für Arbeitszimmer & Büro",
-        "description": "Funktionale LED Schreibtischlampen und Deckenleuchten für konzentriertes Arbeiten.",
+        "slug": "kinderwagen-beige",
+        "name": "Kinderwagen Beige",
+        "categoryNameCanonical": "Kinderwagen Beige",
+        "description": "Elegante und neutrale Kinderwagen in sanften Beige- und Cremetönen.",
         "publish": false,
         "publishAt": "2025-11-11T08:00:00.000Z"
       },
       {
-        "slug": "led-lampe-kinderzimmer",
-        "name": "LED Lampe für Kinderzimmer",
-        "categoryNameCanonical": "LED Lampe für Kinderzimmer",
-        "description": "Sichere und verspielte LED Lampen, oft mit kinderfreundlichen Motiven und als Nachtlicht.",
+        "slug": "kinderwagen-blau",
+        "name": "Kinderwagen Blau",
+        "categoryNameCanonical": "Kinderwagen Blau",
+        "description": "Kinderwagen in beruhigenden und stilvollen Blautönen, von Marine bis Hellblau.",
         "publish": false,
         "publishAt": "2025-11-11T08:00:00.000Z"
       },
       {
-        "slug": "led-lampe-camping",
-        "name": "LED Lampe für Camping & Wohnmobil",
-        "categoryNameCanonical": "LED Lampe für Camping & Wohnmobil",
-        "description": "Tragbare, robuste und batterie- oder akkubetriebene LED Lampen für den mobilen Einsatz.",
+        "slug": "kinderwagen-rosa",
+        "name": "Kinderwagen Rosa",
+        "categoryNameCanonical": "Kinderwagen Rosa",
+        "description": "Entdecken Sie Kinderwagen in zarten Rosatönen und kräftigem Pink.",
         "publish": false,
         "publishAt": "2025-11-11T08:00:00.000Z"
       },
       {
-        "slug": "led-lampe-baustelle",
-        "name": "LED Lampe für Baustelle & Werkstatt",
-        "categoryNameCanonical": "LED Lampe für Baustelle & Werkstatt",
-        "description": "Besonders robuste und helle LED Strahler für den professionellen Einsatz.",
+        "slug": "kinderwagen-braun",
+        "name": "Kinderwagen Braun",
+        "categoryNameCanonical": "Kinderwagen Braun",
+        "description": "Kinderwagen in warmen Erdtönen mit hochwertigen braunen Stoffen oder Lederdetails.",
         "publish": false,
         "publishAt": "2025-11-11T08:00:00.000Z"
       },
       {
-        "slug": "led-lampe-pflanzen",
-        "name": "LED Lampe für Pflanzenzucht",
-        "categoryNameCanonical": "LED Lampe für Pflanzenzucht",
-        "description": "Spezielle LED Lampen mit einem für das Pflanzenwachstum optimierten Lichtspektrum.",
+        "slug": "kinderwagen-orange",
+        "name": "Kinderwagen Orange",
+        "categoryNameCanonical": "Kinderwagen Orange",
+        "description": "Auffällige und fröhliche Kinderwagen in leuchtendem Orange.",
         "publish": false,
         "publishAt": "2025-11-11T08:00:00.000Z"
       }
@@ -536,56 +510,80 @@
     "publishAt": "2025-11-10T08:00:00.000Z"
   },
   {
-    "slug": "led-lampe-teile-zubehoer",
-    "name": "Teile und Zubehör",
-    "categoryNameCanonical": "Teile und Zubehör",
-    "description": "Finden Sie Ersatzteile und praktisches Zubehör zur Erweiterung und Wartung Ihrer LED Lampen.",
+    "slug": "kinderwagen-nach-preis",
+    "name": "Nach Preis",
+    "categoryNameCanonical": "Nach Preis",
+    "description": "Shoppen Sie Kinderwagen, die zu Ihrem Budget passen, von günstigen Modellen bis hin zu Premium-Optionen.",
     "subcategories": [
       {
-        "slug": "led-lampe-adapter-netzteile",
-        "name": "Adapter & Netzteile für LED Lampe",
-        "categoryNameCanonical": "Adapter & Netzteile für LED Lampe",
-        "description": "Ersatz-Netzteile, USB-Adapter und Stromkabel für Ihre LED Lampen.",
+        "slug": "kinderwagen-unter-250-euro",
+        "name": "Kinderwagen unter 250€",
+        "categoryNameCanonical": "Kinderwagen unter 250€",
+        "description": "Finden Sie preiswerte Kinderwagen und Buggys für den kleinen Geldbeutel.",
+        "priceRange": {
+          "lowPrice": 0,
+          "highPrice": 25000
+        },
         "publish": false,
         "publishAt": "2025-11-12T08:00:00.000Z"
       },
       {
-        "slug": "led-lampe-abdeckungen",
-        "name": "Abdeckungen & Schirme für LED Lampe",
-        "categoryNameCanonical": "Abdeckungen & Schirme für LED Lampe",
-        "description": "Ersatzschirme, Diffusoren und Abdeckungen zur Anpassung des Lichts Ihrer LED Lampe.",
+        "slug": "kinderwagen-250-500-euro",
+        "name": "Kinderwagen 250€-500€",
+        "categoryNameCanonical": "Kinderwagen 250€-500€",
+        "description": "Entdecken Sie eine große Auswahl an Kinderwagen mit gutem Preis-Leistungs-Verhältnis.",
+        "priceRange": {
+          "lowPrice": 25000,
+          "highPrice": 50000
+        },
         "publish": false,
         "publishAt": "2025-11-12T08:00:00.000Z"
       },
       {
-        "slug": "led-lampe-montagematerial",
-        "name": "Montagematerial für LED Lampe",
-        "categoryNameCanonical": "Montagematerial für LED Lampe",
-        "description": "Halterungen, Klemmen und Befestigungssets für die sichere Montage Ihrer LED Lampen.",
+        "slug": "kinderwagen-500-750-euro",
+        "name": "Kinderwagen 500€-750€",
+        "categoryNameCanonical": "Kinderwagen 500€-750€",
+        "description": "Hochwertige Kinderwagen im mittleren Preissegment mit vielen Komfortfunktionen.",
+        "priceRange": {
+          "lowPrice": 50000,
+          "highPrice": 75000
+        },
         "publish": false,
         "publishAt": "2025-11-12T08:00:00.000Z"
       },
       {
-        "slug": "led-lampe-ersatz-akkus",
-        "name": "Ersatz-Akkus & Batterien für LED Lampe",
-        "categoryNameCanonical": "Ersatz-Akkus & Batterien für LED Lampe",
-        "description": "Zusätzliche oder Ersatzakkus und passende Batterien für Ihre kabellosen LED Lampen.",
+        "slug": "kinderwagen-750-1000-euro",
+        "name": "Kinderwagen 750€-1000€",
+        "categoryNameCanonical": "Kinderwagen 750€-1000€",
+        "description": "Modelle von Top-Marken mit erstklassiger Ausstattung und Materialien.",
+        "priceRange": {
+          "lowPrice": 75000,
+          "highPrice": 100000
+        },
         "publish": false,
         "publishAt": "2025-11-12T08:00:00.000Z"
       },
       {
-        "slug": "led-lampe-fernbedienungen",
-        "name": "Ersatz-Fernbedienungen für LED Lampe",
-        "categoryNameCanonical": "Ersatz-Fernbedienungen für LED Lampe",
-        "description": "Zusätzliche oder Ersatz-Fernbedienungen zur Steuerung Ihrer LED Lampen.",
+        "slug": "kinderwagen-1000-1500-euro",
+        "name": "Kinderwagen 1000€-1500€",
+        "categoryNameCanonical": "Kinderwagen 1000€-1500€",
+        "description": "Premium-Kinderwagen mit exklusivem Design und höchster Funktionalität.",
+        "priceRange": {
+          "lowPrice": 100000,
+          "highPrice": 150000
+        },
         "publish": false,
         "publishAt": "2025-11-12T08:00:00.000Z"
       },
       {
-        "slug": "led-lampe-bewegungssensoren",
-        "name": "Bewegungssensoren für LED Lampe",
-        "categoryNameCanonical": "Bewegungssensoren für LED Lampe",
-        "description": "Externe Bewegungs- und Dämmerungssensoren zum Nachrüsten Ihrer LED Beleuchtung.",
+        "slug": "kinderwagen-ueber-1500-euro",
+        "name": "Kinderwagen über 1500€",
+        "categoryNameCanonical": "Kinderwagen über 1500€",
+        "description": "Luxus-Kinderwagen und exklusive Sondereditionen für höchste Ansprüche.",
+        "priceRange": {
+          "lowPrice": 150000,
+          "highPrice": null
+        },
         "publish": false,
         "publishAt": "2025-11-12T08:00:00.000Z"
       }

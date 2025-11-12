@@ -1,0 +1,46 @@
+{
+  "productId": "B0CNXPDJKB",
+  "name": "DOONA I NITRO SCHWARZ",
+  "slug": "doona-i-nitro-schwarz",
+  "description": "Kinderwagen mit schwarzen Babyschalen",
+  "shortDescription": "DOONA I NITRO SCHWARZ",
+  "price": "469,00",
+  "compareAtPrice": 539,
+  "images": [
+    "https://m.media-amazon.com/images/I/71Jd-xvzNVL._SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/71jsk1DdsHL._SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/71Ywli3yEyL._SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/7103iK+lUZL._SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/71RcLdyK41L._SL1500_.jpg"
+  ],
+  "videos": [],
+  "category": "Doona Kinderwagen",
+  "tags": [
+    "marke: doona",
+    "doona kinderwagen"
+  ],
+  "amazonUrl": "https://amazon.de/dp/B0CNXPDJKB/?tag=clickclickh0b-21",
+  "amazonASIN": "B0CNXPDJKB",
+  "affiliateId": "clickclickh0b-21",
+  "originalAmazonTitle": "DOONA I NITRO SCHWARZ",
+  "amazonPrice": "469,00€",
+  "amazonRating": 4.0,
+  "amazonReviewCount": 11,
+  "brand": "Marke: Doona",
+  "seo": {
+    "title": "",
+    "description": "",
+    "keywords": []
+  },
+  "reviews": {
+    "averageRating": 4.0,
+    "totalReviews": 11,
+    "breakdown": {
+      "5": 60,
+      "4": 25,
+      "3": 10,
+      "2": 3,
+      "1": 2
+    }
+  }
+}

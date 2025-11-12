@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2025-11-12T15:12:10.756Z",
+  "generatedAt": "2025-11-12T17:22:37.544Z",
   "daily": {
     "categories": 7,
     "products": 50
@@ -9,524 +9,632 @@
   "items": [
     {
       "type": "category",
-      "slug": "led-lampe-nach-typ",
+      "slug": "kinderwagen-nach-typ",
       "filePath": "data\\categories.json",
       "publishAt": "2025-11-03T08:00:00.000Z"
     },
     {
       "type": "category",
-      "slug": "led-lampe-nach-typ/led-lampe-deckenleuchten",
+      "slug": "kinderwagen-nach-typ/kombikinderwagen",
       "filePath": "data\\categories.json",
       "publishAt": "2025-11-03T08:00:00.000Z"
     },
     {
       "type": "category",
-      "slug": "led-lampe-nach-typ/led-lampe-wandleuchten",
+      "slug": "kinderwagen-nach-typ/buggys-sportwagen",
       "filePath": "data\\categories.json",
       "publishAt": "2025-11-03T08:00:00.000Z"
     },
     {
       "type": "category",
-      "slug": "led-lampe-nach-typ/led-lampe-stehlampen",
+      "slug": "kinderwagen-nach-typ/geschwisterwagen-zwillingswagen",
       "filePath": "data\\categories.json",
       "publishAt": "2025-11-03T08:00:00.000Z"
     },
     {
       "type": "category",
-      "slug": "led-lampe-nach-typ/led-lampe-tischlampen",
+      "slug": "kinderwagen-nach-typ/reisesysteme-kinderwagen",
       "filePath": "data\\categories.json",
       "publishAt": "2025-11-03T08:00:00.000Z"
     },
     {
       "type": "category",
-      "slug": "led-lampe-nach-typ/led-lampe-einbaustrahler",
+      "slug": "kinderwagen-nach-typ/jogger-kinderwagen",
       "filePath": "data\\categories.json",
       "publishAt": "2025-11-03T08:00:00.000Z"
     },
     {
       "type": "category",
-      "slug": "led-lampe-nach-typ/led-lampe-klemmlampen",
+      "slug": "kinderwagen-nach-typ/klassische-kinderwagen",
       "filePath": "data\\categories.json",
       "publishAt": "2025-11-03T08:00:00.000Z"
     },
     {
       "type": "category",
-      "slug": "led-lampe-nach-typ/led-lampe-lichterketten",
+      "slug": "kinderwagen-nach-typ/kinderwagen-3-in-1",
       "filePath": "data\\categories.json",
       "publishAt": "2025-11-04T08:00:00.000Z"
     },
     {
       "type": "category",
-      "slug": "led-lampe-nach-typ/led-lampe-leuchtmittel",
+      "slug": "kinderwagen-nach-kapazitaet",
       "filePath": "data\\categories.json",
       "publishAt": "2025-11-04T08:00:00.000Z"
     },
     {
       "type": "category",
-      "slug": "led-lampe-nach-typ/led-lampe-taschenlampen",
+      "slug": "kinderwagen-nach-kapazitaet/kinderwagen-fuer-ein-kind",
       "filePath": "data\\categories.json",
       "publishAt": "2025-11-04T08:00:00.000Z"
     },
     {
       "type": "category",
-      "slug": "led-lampe-nach-leistung",
+      "slug": "kinderwagen-nach-kapazitaet/kinderwagen-fuer-zwei-kinder",
       "filePath": "data\\categories.json",
       "publishAt": "2025-11-04T08:00:00.000Z"
     },
     {
       "type": "category",
-      "slug": "led-lampe-nach-leistung/led-lampe-akzentbeleuchtung",
+      "slug": "kinderwagen-nach-kapazitaet/kinderwagen-fuer-zwillinge",
       "filePath": "data\\categories.json",
       "publishAt": "2025-11-04T08:00:00.000Z"
     },
     {
       "type": "category",
-      "slug": "led-lampe-nach-leistung/led-lampe-raumbeleuchtung",
+      "slug": "kinderwagen-nach-kapazitaet/kinderwagen-fuer-geschwister",
       "filePath": "data\\categories.json",
       "publishAt": "2025-11-04T08:00:00.000Z"
     },
     {
       "type": "category",
-      "slug": "led-lampe-nach-leistung/led-lampe-arbeitsplatzbeleuchtung",
+      "slug": "kinderwagen-nach-kapazitaet/erweiterbare-kinderwagen",
       "filePath": "data\\categories.json",
       "publishAt": "2025-11-04T08:00:00.000Z"
     },
     {
       "type": "category",
-      "slug": "led-lampe-nach-leistung/led-lampe-sehr-hell",
+      "slug": "kinderwagen-nach-funktionen",
       "filePath": "data\\categories.json",
       "publishAt": "2025-11-05T08:00:00.000Z"
     },
     {
       "type": "category",
-      "slug": "led-lampe-nach-material",
+      "slug": "kinderwagen-nach-funktionen/all-terrain-kinderwagen",
       "filePath": "data\\categories.json",
       "publishAt": "2025-11-05T08:00:00.000Z"
     },
     {
       "type": "category",
-      "slug": "led-lampe-nach-material/led-lampe-metall",
+      "slug": "kinderwagen-nach-funktionen/kompakte-kinderwagen",
       "filePath": "data\\categories.json",
       "publishAt": "2025-11-05T08:00:00.000Z"
     },
     {
       "type": "category",
-      "slug": "led-lampe-nach-material/led-lampe-kunststoff",
+      "slug": "kinderwagen-nach-funktionen/leichte-kinderwagen",
       "filePath": "data\\categories.json",
       "publishAt": "2025-11-05T08:00:00.000Z"
     },
     {
       "type": "category",
-      "slug": "led-lampe-nach-material/led-lampe-holz",
+      "slug": "kinderwagen-nach-funktionen/kinderwagen-mit-federung",
       "filePath": "data\\categories.json",
       "publishAt": "2025-11-05T08:00:00.000Z"
     },
     {
       "type": "category",
-      "slug": "led-lampe-nach-material/led-lampe-glas",
+      "slug": "kinderwagen-nach-funktionen/kinderwagen-mit-umsetzbarer-sitzeinheit",
       "filePath": "data\\categories.json",
       "publishAt": "2025-11-05T08:00:00.000Z"
     },
     {
       "type": "category",
-      "slug": "led-lampe-nach-material/led-lampe-stoff",
+      "slug": "kinderwagen-nach-funktionen/kinderwagen-mit-babyschale",
       "filePath": "data\\categories.json",
       "publishAt": "2025-11-05T08:00:00.000Z"
     },
     {
       "type": "category",
-      "slug": "led-lampe-nach-preis",
+      "slug": "kinderwagen-nach-funktionen/kinderwagen-mit-schwenkraedern",
       "filePath": "data\\categories.json",
       "publishAt": "2025-11-06T08:00:00.000Z"
     },
     {
       "type": "category",
-      "slug": "led-lampe-nach-preis/led-lampe-unter-20",
+      "slug": "kinderwagen-nach-marke",
       "filePath": "data\\categories.json",
       "publishAt": "2025-11-06T08:00:00.000Z"
     },
     {
       "type": "category",
-      "slug": "led-lampe-nach-preis/led-lampe-20-50",
+      "slug": "kinderwagen-nach-marke/lg-kinderwagen",
       "filePath": "data\\categories.json",
       "publishAt": "2025-11-06T08:00:00.000Z"
     },
     {
       "type": "category",
-      "slug": "led-lampe-nach-preis/led-lampe-50-100",
+      "slug": "kinderwagen-nach-marke/abc-design-kinderwagen",
       "filePath": "data\\categories.json",
       "publishAt": "2025-11-06T08:00:00.000Z"
     },
     {
       "type": "category",
-      "slug": "led-lampe-nach-preis/led-lampe-100-200",
+      "slug": "kinderwagen-nach-marke/cybex-kinderwagen",
       "filePath": "data\\categories.json",
       "publishAt": "2025-11-06T08:00:00.000Z"
     },
     {
       "type": "category",
-      "slug": "led-lampe-nach-preis/led-lampe-200-500",
+      "slug": "kinderwagen-nach-marke/bugaboo-kinderwagen",
       "filePath": "data\\categories.json",
       "publishAt": "2025-11-06T08:00:00.000Z"
     },
     {
       "type": "category",
-      "slug": "led-lampe-nach-preis/led-lampe-ueber-500",
+      "slug": "kinderwagen-nach-marke/britax-roemer-kinderwagen",
       "filePath": "data\\categories.json",
       "publishAt": "2025-11-06T08:00:00.000Z"
     },
     {
       "type": "category",
-      "slug": "led-lampe-nach-funktionen",
+      "slug": "kinderwagen-nach-marke/chicco-kinderwagen",
       "filePath": "data\\categories.json",
       "publishAt": "2025-11-07T08:00:00.000Z"
     },
     {
       "type": "category",
-      "slug": "led-lampe-nach-funktionen/led-lampe-dimmbar",
+      "slug": "kinderwagen-nach-marke/anex-kinderwagen",
       "filePath": "data\\categories.json",
       "publishAt": "2025-11-07T08:00:00.000Z"
     },
     {
       "type": "category",
-      "slug": "led-lampe-nach-funktionen/led-lampe-akku",
+      "slug": "kinderwagen-nach-marke/doona-kinderwagen",
       "filePath": "data\\categories.json",
       "publishAt": "2025-11-07T08:00:00.000Z"
     },
     {
       "type": "category",
-      "slug": "led-lampe-nach-funktionen/led-lampe-bewegungsmelder",
+      "slug": "kinderwagen-nach-marke/cosatto-kinderwagen",
       "filePath": "data\\categories.json",
       "publishAt": "2025-11-07T08:00:00.000Z"
     },
     {
       "type": "category",
-      "slug": "led-lampe-nach-funktionen/led-lampe-smart-home",
+      "slug": "kinderwagen-nach-marke/cam-kinderwagen",
       "filePath": "data\\categories.json",
       "publishAt": "2025-11-07T08:00:00.000Z"
     },
     {
       "type": "category",
-      "slug": "led-lampe-nach-funktionen/led-lampe-fernbedienung",
+      "slug": "kinderwagen-nach-verwendung",
       "filePath": "data\\categories.json",
       "publishAt": "2025-11-07T08:00:00.000Z"
     },
     {
       "type": "category",
-      "slug": "led-lampe-nach-funktionen/led-lampe-farbwechsel",
+      "slug": "kinderwagen-nach-verwendung/kinderwagen-fuer-die-stadt",
       "filePath": "data\\categories.json",
       "publishAt": "2025-11-07T08:00:00.000Z"
     },
     {
       "type": "category",
-      "slug": "led-lampe-nach-funktionen/led-lampe-biegsam",
+      "slug": "kinderwagen-nach-verwendung/kinderwagen-fuer-reisen",
       "filePath": "data\\categories.json",
       "publishAt": "2025-11-08T08:00:00.000Z"
     },
     {
       "type": "category",
-      "slug": "led-lampe-nach-funktionen/led-lampe-batteriebetrieben",
+      "slug": "kinderwagen-nach-verwendung/kinderwagen-fuer-gelaende",
       "filePath": "data\\categories.json",
       "publishAt": "2025-11-08T08:00:00.000Z"
     },
     {
       "type": "category",
-      "slug": "led-lampe-nach-marke",
+      "slug": "kinderwagen-nach-verwendung/kinderwagen-fuer-neugeborene",
       "filePath": "data\\categories.json",
       "publishAt": "2025-11-08T08:00:00.000Z"
     },
     {
       "type": "category",
-      "slug": "led-lampe-nach-marke/led-lampe-philips",
+      "slug": "kinderwagen-nach-verwendung/kinderwagen-ab-6-monate",
       "filePath": "data\\categories.json",
       "publishAt": "2025-11-08T08:00:00.000Z"
     },
     {
       "type": "category",
-      "slug": "led-lampe-nach-marke/led-lampe-brennenstuhl",
+      "slug": "kinderwagen-nach-verwendung/kinderwagen-ab-1-jahr",
       "filePath": "data\\categories.json",
       "publishAt": "2025-11-08T08:00:00.000Z"
     },
     {
       "type": "category",
-      "slug": "led-lampe-nach-marke/led-lampe-briloner",
+      "slug": "kinderwagen-nach-verwendung/kinderwagen-fuer-den-winter",
       "filePath": "data\\categories.json",
       "publishAt": "2025-11-08T08:00:00.000Z"
     },
     {
       "type": "category",
-      "slug": "led-lampe-nach-marke/led-lampe-bosch",
+      "slug": "teile-und-zubehoer-fuer-kinderwagen",
       "filePath": "data\\categories.json",
       "publishAt": "2025-11-08T08:00:00.000Z"
     },
     {
       "type": "category",
-      "slug": "led-lampe-nach-stil-farbe",
+      "slug": "teile-und-zubehoer-fuer-kinderwagen/adapter-fuer-kinderwagen",
       "filePath": "data\\categories.json",
       "publishAt": "2025-11-09T08:00:00.000Z"
     },
     {
       "type": "category",
-      "slug": "led-lampe-nach-stil-farbe/led-lampe-modern",
+      "slug": "teile-und-zubehoer-fuer-kinderwagen/fusssaecke-fuer-kinderwagen",
       "filePath": "data\\categories.json",
       "publishAt": "2025-11-09T08:00:00.000Z"
     },
     {
       "type": "category",
-      "slug": "led-lampe-nach-stil-farbe/led-lampe-antik-vintage",
+      "slug": "teile-und-zubehoer-fuer-kinderwagen/regenschutz-fuer-kinderwagen",
       "filePath": "data\\categories.json",
       "publishAt": "2025-11-09T08:00:00.000Z"
     },
     {
       "type": "category",
-      "slug": "led-lampe-nach-stil-farbe/led-lampe-industrial",
+      "slug": "teile-und-zubehoer-fuer-kinderwagen/sonnenschutz-fuer-kinderwagen",
       "filePath": "data\\categories.json",
       "publishAt": "2025-11-09T08:00:00.000Z"
     },
     {
       "type": "category",
-      "slug": "led-lampe-nach-stil-farbe/led-lampe-boho",
+      "slug": "teile-und-zubehoer-fuer-kinderwagen/taschen-organizer-fuer-kinderwagen",
       "filePath": "data\\categories.json",
       "publishAt": "2025-11-09T08:00:00.000Z"
     },
     {
       "type": "category",
-      "slug": "led-lampe-nach-stil-farbe/led-lampe-schwarz",
+      "slug": "teile-und-zubehoer-fuer-kinderwagen/mitfahrbretter-fuer-kinderwagen",
       "filePath": "data\\categories.json",
       "publishAt": "2025-11-09T08:00:00.000Z"
     },
     {
       "type": "category",
-      "slug": "led-lampe-nach-stil-farbe/led-lampe-weiss",
+      "slug": "teile-und-zubehoer-fuer-kinderwagen/getraenkehalter-fuer-kinderwagen",
       "filePath": "data\\categories.json",
       "publishAt": "2025-11-09T08:00:00.000Z"
     },
     {
       "type": "category",
-      "slug": "led-lampe-nach-stil-farbe/led-lampe-chrom-silber",
+      "slug": "teile-und-zubehoer-fuer-kinderwagen/bezuege-auflagen-fuer-kinderwagen",
       "filePath": "data\\categories.json",
       "publishAt": "2025-11-10T08:00:00.000Z"
     },
     {
       "type": "category",
-      "slug": "led-lampe-nach-stil-farbe/led-lampe-bunt",
+      "slug": "teile-und-zubehoer-fuer-kinderwagen/ersatzraeder-fuer-kinderwagen",
       "filePath": "data\\categories.json",
       "publishAt": "2025-11-10T08:00:00.000Z"
     },
     {
       "type": "category",
-      "slug": "led-lampe-nach-verwendung",
+      "slug": "teile-und-zubehoer-fuer-kinderwagen/spielzeug-anhaenger-fuer-kinderwagen",
       "filePath": "data\\categories.json",
       "publishAt": "2025-11-10T08:00:00.000Z"
     },
     {
       "type": "category",
-      "slug": "led-lampe-nach-verwendung/led-lampe-aussen",
+      "slug": "teile-und-zubehoer-fuer-kinderwagen/beleuchtung-fuer-kinderwagen",
       "filePath": "data\\categories.json",
       "publishAt": "2025-11-10T08:00:00.000Z"
     },
     {
       "type": "category",
-      "slug": "led-lampe-nach-verwendung/led-lampe-badezimmer",
+      "slug": "teile-und-zubehoer-fuer-kinderwagen/diebstahlschutz-fuer-kinderwagen",
       "filePath": "data\\categories.json",
       "publishAt": "2025-11-10T08:00:00.000Z"
     },
     {
       "type": "category",
-      "slug": "led-lampe-nach-verwendung/led-lampe-wohnzimmer",
+      "slug": "kinderwagen-nach-farbe",
       "filePath": "data\\categories.json",
       "publishAt": "2025-11-10T08:00:00.000Z"
     },
     {
       "type": "category",
-      "slug": "led-lampe-nach-verwendung/led-lampe-schlafzimmer",
+      "slug": "kinderwagen-nach-farbe/kinderwagen-schwarz",
       "filePath": "data\\categories.json",
       "publishAt": "2025-11-10T08:00:00.000Z"
     },
     {
       "type": "category",
-      "slug": "led-lampe-nach-verwendung/led-lampe-kueche",
+      "slug": "kinderwagen-nach-farbe/kinderwagen-grau",
       "filePath": "data\\categories.json",
       "publishAt": "2025-11-11T08:00:00.000Z"
     },
     {
       "type": "category",
-      "slug": "led-lampe-nach-verwendung/led-lampe-arbeitszimmer",
+      "slug": "kinderwagen-nach-farbe/kinderwagen-beige",
       "filePath": "data\\categories.json",
       "publishAt": "2025-11-11T08:00:00.000Z"
     },
     {
       "type": "category",
-      "slug": "led-lampe-nach-verwendung/led-lampe-kinderzimmer",
+      "slug": "kinderwagen-nach-farbe/kinderwagen-blau",
       "filePath": "data\\categories.json",
       "publishAt": "2025-11-11T08:00:00.000Z"
     },
     {
       "type": "category",
-      "slug": "led-lampe-nach-verwendung/led-lampe-camping",
+      "slug": "kinderwagen-nach-farbe/kinderwagen-rosa",
       "filePath": "data\\categories.json",
       "publishAt": "2025-11-11T08:00:00.000Z"
     },
     {
       "type": "category",
-      "slug": "led-lampe-nach-verwendung/led-lampe-baustelle",
+      "slug": "kinderwagen-nach-farbe/kinderwagen-braun",
       "filePath": "data\\categories.json",
       "publishAt": "2025-11-11T08:00:00.000Z"
     },
     {
       "type": "category",
-      "slug": "led-lampe-nach-verwendung/led-lampe-pflanzen",
+      "slug": "kinderwagen-nach-farbe/kinderwagen-orange",
       "filePath": "data\\categories.json",
       "publishAt": "2025-11-11T08:00:00.000Z"
     },
     {
       "type": "category",
-      "slug": "led-lampe-teile-zubehoer",
+      "slug": "kinderwagen-nach-preis",
       "filePath": "data\\categories.json",
       "publishAt": "2025-11-11T08:00:00.000Z"
     },
     {
       "type": "category",
-      "slug": "led-lampe-teile-zubehoer/led-lampe-adapter-netzteile",
+      "slug": "kinderwagen-nach-preis/kinderwagen-unter-250-euro",
       "filePath": "data\\categories.json",
       "publishAt": "2025-11-12T08:00:00.000Z"
     },
     {
       "type": "category",
-      "slug": "led-lampe-teile-zubehoer/led-lampe-abdeckungen",
+      "slug": "kinderwagen-nach-preis/kinderwagen-250-500-euro",
       "filePath": "data\\categories.json",
       "publishAt": "2025-11-12T08:00:00.000Z"
     },
     {
       "type": "category",
-      "slug": "led-lampe-teile-zubehoer/led-lampe-montagematerial",
+      "slug": "kinderwagen-nach-preis/kinderwagen-500-750-euro",
       "filePath": "data\\categories.json",
       "publishAt": "2025-11-12T08:00:00.000Z"
     },
     {
       "type": "category",
-      "slug": "led-lampe-teile-zubehoer/led-lampe-ersatz-akkus",
+      "slug": "kinderwagen-nach-preis/kinderwagen-750-1000-euro",
       "filePath": "data\\categories.json",
       "publishAt": "2025-11-12T08:00:00.000Z"
     },
     {
       "type": "category",
-      "slug": "led-lampe-teile-zubehoer/led-lampe-fernbedienungen",
+      "slug": "kinderwagen-nach-preis/kinderwagen-1000-1500-euro",
       "filePath": "data\\categories.json",
       "publishAt": "2025-11-12T08:00:00.000Z"
     },
     {
       "type": "category",
-      "slug": "led-lampe-teile-zubehoer/led-lampe-bewegungssensoren",
+      "slug": "kinderwagen-nach-preis/kinderwagen-ueber-1500-euro",
       "filePath": "data\\categories.json",
       "publishAt": "2025-11-12T08:00:00.000Z"
     },
     {
       "type": "product",
-      "slug": "premium-smart-device-zubehorset-varianten-test-bewertung",
-      "filePath": "data\\products\\led-lampe-nach-funktionen\\led-lampe-bewegungsmelder\\b0bpx1zzxj.json",
+      "slug": "lionelo-amber-3-in-1-kombikinderwagen-set-blau-test-bewertun",
+      "filePath": "data\\products\\kinderwagen-nach-farbe\\kinderwagen-blau\\b08whw1xld.json",
       "publishAt": "2025-11-12T08:00:00.000Z"
     },
     {
       "type": "product",
-      "slug": "24w-led-doppelkopf-schreibtischlampe-dimmbar-klemmbar-test-b",
-      "filePath": "data\\products\\led-lampe-nach-leistung\\led-lampe-arbeitsplatzbeleuchtung\\b0c2zb4b51.json",
+      "slug": "kesser-loops-4in1-kinderwagen-set-ece-test-bewertung",
+      "filePath": "data\\products\\kinderwagen-nach-farbe\\kinderwagen-grau\\b08p9tj488.json",
       "publishAt": "2025-11-12T08:00:00.000Z"
     },
     {
       "type": "product",
-      "slug": "100x25cm-led-deckenpanel-dimmbar-28w-fernbedienung-test-bewe",
-      "filePath": "data\\products\\led-lampe-nach-leistung\\led-lampe-sehr-hell\\b08gfmmwms.json",
+      "slug": "beaba-wickeltasche-sydney-modulierbar-schwarz-test-bewertung",
+      "filePath": "data\\products\\kinderwagen-nach-farbe\\kinderwagen-schwarz\\b01name7cc.json",
       "publishAt": "2025-11-12T08:00:00.000Z"
     },
     {
       "type": "product",
-      "slug": "bosch-dhl555bl-serie-lufterbaustein-led-53cm-test-bewertung",
-      "filePath": "data\\products\\led-lampe-nach-marke\\led-lampe-bosch\\b07jb95tc5.json",
+      "slug": "lionelo-amber-3in1-kombikinderwagen-komplettset-test-bewertu",
+      "filePath": "data\\products\\kinderwagen-nach-funktionen\\kinderwagen-mit-babyschale\\b0cv7zpxdj.json",
       "publishAt": "2025-11-12T08:00:00.000Z"
     },
     {
       "type": "product",
-      "slug": "brennenstuhl-led-handleuchte-1000-akku-ip54-test-bewertung",
-      "filePath": "data\\products\\led-lampe-nach-marke\\led-lampe-brennenstuhl\\b07w3mh86t.json",
+      "slug": "vihir-buggy-board-mit-sitz-universal-test-bewertung",
+      "filePath": "data\\products\\kinderwagen-nach-funktionen\\kinderwagen-mit-federung\\b0b5zmgk2x.json",
       "publishAt": "2025-11-12T08:00:00.000Z"
     },
     {
       "type": "product",
-      "slug": "300w-mars-hydro-e3000-led-grow-test-bewertung",
-      "filePath": "data\\products\\led-lampe-nach-preis\\led-lampe-100-200\\b0bvplknyc.json",
+      "slug": "lionelo-emma-plus-kinderwagen-bis-kg-test-bewertung",
+      "filePath": "data\\products\\kinderwagen-nach-funktionen\\kinderwagen-mit-umsetzbarer-sitzeinheit\\b0dj2wyrrp.json",
       "publishAt": "2025-11-12T08:00:00.000Z"
     },
     {
       "type": "product",
-      "slug": "100cm-zmh-led-deckenleuchte-schwarz-dimmbar-test-bewertung",
-      "filePath": "data\\products\\led-lampe-nach-preis\\led-lampe-100-200\\b0fj8hwsfv.json",
+      "slug": "lionelo-emma-plus-kinderwagen-leicht-modern-test-bewertung",
+      "filePath": "data\\products\\kinderwagen-nach-funktionen\\leichte-kinderwagen\\b0djr7pcrs.json",
       "publishAt": "2025-11-12T08:00:00.000Z"
     },
     {
       "type": "product",
-      "slug": "100cm-zmh-led-deckenleuchte-dimmbar-90w-test-bewertung",
-      "filePath": "data\\products\\led-lampe-nach-preis\\led-lampe-100-200\\b0fj8jdmgb.json",
+      "slug": "chicco-echo-lite-buggy-grun-geburt-test-bewertung",
+      "filePath": "data\\products\\kinderwagen-nach-funktionen\\leichte-kinderwagen\\b0dlwj2nqg.json",
       "publishAt": "2025-11-12T08:00:00.000Z"
     },
     {
       "type": "product",
-      "slug": "steinel-aussenleuchte-silber-bewegungsmelder-test-bewertung",
-      "filePath": "data\\products\\led-lampe-nach-preis\\led-lampe-20-50\\b0065hlr5y.json",
+      "slug": "buggy-board-led-rader-dinositz-universell-test-bewertung",
+      "filePath": "data\\products\\kinderwagen-nach-kapazitaet\\kinderwagen-fuer-ein-kind\\b0fcmhh6tj.json",
       "publishAt": "2025-11-12T08:00:00.000Z"
     },
     {
       "type": "product",
-      "slug": "beurer-tageslichtlampe-10-000-lux-led-test-bewertung",
-      "filePath": "data\\products\\led-lampe-nach-preis\\led-lampe-20-50\\b00moiwoak.json",
+      "slug": "chicco-ohlala-twin-geschwisterwagen-faltbar-test-bewertung",
+      "filePath": "data\\products\\kinderwagen-nach-kapazitaet\\kinderwagen-fuer-geschwister\\b07yp34p45.json",
       "publishAt": "2025-11-12T08:00:00.000Z"
     },
     {
       "type": "product",
-      "slug": "45x45cm-led-panel-deckenleuchte-rgb-dimmbar-test-bewertung",
-      "filePath": "data\\products\\led-lampe-nach-preis\\led-lampe-50-100\\b0cm6kb1yg.json",
+      "slug": "kinderkraft-aveo-dreirad-dunkelgrau-monate-test-bewertung",
+      "filePath": "data\\products\\kinderwagen-nach-kapazitaet\\kinderwagen-fuer-zwei-kinder\\b0c2d8wcp3.json",
       "publishAt": "2025-11-12T08:00:00.000Z"
     },
     {
       "type": "product",
-      "slug": "730w-spider-farmer-se7000-led-grow-test-bewertung",
-      "filePath": "data\\products\\led-lampe-nach-preis\\led-lampe-ueber-500\\b08s6txmh4.json",
+      "slug": "abc-design-adapter-2017-maxi-cosi-cybex-test-bewertung",
+      "filePath": "data\\products\\kinderwagen-nach-marke\\abc-design-kinderwagen\\b01itcko2y.json",
       "publishAt": "2025-11-12T08:00:00.000Z"
     },
     {
       "type": "product",
-      "slug": "40cm-led-deckenleuchte-dimmbar-fernbedienung-36w-test-bewert",
-      "filePath": "data\\products\\led-lampe-nach-stil-farbe\\led-lampe-modern\\b0dhs1kyby.json",
+      "slug": "britax-romer-jockey-zweithalterung-adapter-test-bewertung",
+      "filePath": "data\\products\\kinderwagen-nach-marke\\britax-roemer-kinderwagen\\b003eurb5a.json",
       "publishAt": "2025-11-12T08:00:00.000Z"
     },
     {
       "type": "product",
-      "slug": "led-einbaustrahler-6er-set-warmweiss-bad-test-bewertung",
-      "filePath": "data\\products\\led-lampe-nach-typ\\led-lampe-einbaustrahler\\b08ppklzqw.json",
+      "slug": "rockit-kinderwagenschaukler-usb-baby-einschlafhilfe-leise-te",
+      "filePath": "data\\products\\kinderwagen-nach-marke\\cam-kinderwagen\\b0bnp1g2zd.json",
       "publishAt": "2025-11-12T08:00:00.000Z"
     },
     {
       "type": "product",
-      "slug": "ml6-ledlenser-led-laterne-750lm-powerbank-test-bewertung",
-      "filePath": "data\\products\\led-lampe-nach-verwendung\\led-lampe-camping\\b07fd2vpj3.json",
+      "slug": "chicco-trolley-buggy-schwarz-geburt-15kg-test-bewertung",
+      "filePath": "data\\products\\kinderwagen-nach-marke\\chicco-kinderwagen\\b07ylxh11c.json",
       "publishAt": "2025-11-12T08:00:00.000Z"
     },
     {
       "type": "product",
-      "slug": "ml6-ledlenser-warm-led-laterne-750lm-test-bewertung",
-      "filePath": "data\\products\\led-lampe-nach-verwendung\\led-lampe-camping\\b07y3xg9lm.json",
+      "slug": "leichter-reisebuggy-einhandfaltbar-5-punkt-gurt-test-bewertu",
+      "filePath": "data\\products\\kinderwagen-nach-marke\\cosatto-kinderwagen\\b095yyyhc6.json",
       "publishAt": "2025-11-12T08:00:00.000Z"
     },
     {
       "type": "product",
-      "slug": "premium-versand-service-spanien-schnell-sicher-test-bewertun",
-      "filePath": "data\\products\\led-lampe-teile-zubehoer\\led-lampe-adapter-netzteile\\b076yrswgw.json",
+      "slug": "lionelo-julie-one-buggy-kinderwagen-22kg-test-bewertung",
+      "filePath": "data\\products\\kinderwagen-nach-marke\\lg-kinderwagen\\b08bf4l3hn.json",
       "publishAt": "2025-11-12T08:00:00.000Z"
     },
     {
       "type": "product",
-      "slug": "80cm-lange-villa-wandleuchte-schwarz-ip65-test-bewertung",
-      "filePath": "data\\products\\led-lampe-teile-zubehoer\\led-lampe-montagematerial\\b09c36g3sq.json",
+      "slug": "hauck-freerider-geschwisterbuggy-schwarz-flexibel-test-bewer",
+      "filePath": "data\\products\\kinderwagen-nach-typ\\geschwisterwagen-zwillingswagen\\b009m3hz2m.json",
+      "publishAt": "2025-11-12T08:00:00.000Z"
+    },
+    {
+      "type": "product",
+      "slug": "hauck-roadster-duo-slx-zwillingsbuggy-grau-silber-test-bewer",
+      "filePath": "data\\products\\kinderwagen-nach-typ\\geschwisterwagen-zwillingswagen\\b07xzpbx4n.json",
+      "publishAt": "2025-11-12T08:00:00.000Z"
+    },
+    {
+      "type": "product",
+      "slug": "graco-stadium-duo-geschwisterwagen-zwillingswagen-0-15-test-",
+      "filePath": "data\\products\\kinderwagen-nach-typ\\geschwisterwagen-zwillingswagen\\b09nmb2vnk.json",
+      "publishAt": "2025-11-12T08:00:00.000Z"
+    },
+    {
+      "type": "product",
+      "slug": "baby-jogger-gleitbrett-geschwister-mitfahrbrett-test-bewertu",
+      "filePath": "data\\products\\kinderwagen-nach-typ\\jogger-kinderwagen\\b07p37flbb.json",
+      "publishAt": "2025-11-12T08:00:00.000Z"
+    },
+    {
+      "type": "product",
+      "slug": "lionelo-aurora-3-in-1-babybett-beistellbett-wiege-test-bewer",
+      "filePath": "data\\products\\kinderwagen-nach-typ\\kinderwagen-3-in-1\\b0c2hh97ld.json",
+      "publishAt": "2025-11-12T08:00:00.000Z"
+    },
+    {
+      "type": "product",
+      "slug": "lionelo-annet-buggy-22kg-liegefunktion-eva-test-bewertung",
+      "filePath": "data\\products\\kinderwagen-nach-typ\\klassische-kinderwagen\\b0bb316673.json",
+      "publishAt": "2025-11-12T08:00:00.000Z"
+    },
+    {
+      "type": "product",
+      "slug": "hauck-rapid-air-schwarz-dreirad-buggy-test-bewertung",
+      "filePath": "data\\products\\kinderwagen-nach-typ\\klassische-kinderwagen\\b0dgt1g9jc.json",
+      "publishAt": "2025-11-12T08:00:00.000Z"
+    },
+    {
+      "type": "product",
+      "slug": "lionelo-amber-3-in-1-kombikinderwagen-set-grau-test-bewertun",
+      "filePath": "data\\products\\kinderwagen-nach-typ\\kombikinderwagen\\b08wh8csy4.json",
+      "publishAt": "2025-11-12T08:00:00.000Z"
+    },
+    {
+      "type": "product",
+      "slug": "maxi-cosi-zelia-trio-kinderwagen-3-in-1-grau-test-bewertung",
+      "filePath": "data\\products\\kinderwagen-nach-typ\\kombikinderwagen\\b09ks5ht2r.json",
+      "publishAt": "2025-11-12T08:00:00.000Z"
+    },
+    {
+      "type": "product",
+      "slug": "lionelo-amber-3in1-kombikinderwagen-set-test-bewertung",
+      "filePath": "data\\products\\kinderwagen-nach-typ\\kombikinderwagen\\b0fk5m3pr9.json",
+      "publishAt": "2025-11-12T08:00:00.000Z"
+    },
+    {
+      "type": "product",
+      "slug": "kinderkraft-aveo-dreirad-rosa-monate-test-bewertung",
+      "filePath": "data\\products\\kinderwagen-nach-verwendung\\kinderwagen-ab-1-jahr\\b0c2d7bj26.json",
+      "publishAt": "2025-11-12T08:00:00.000Z"
+    },
+    {
+      "type": "product",
+      "slug": "momi-estelle-kinderwagen-klappbar-leicht-komfortabel-test-be",
+      "filePath": "data\\products\\kinderwagen-nach-verwendung\\kinderwagen-ab-6-monate\\b08zjp3kx6.json",
+      "publishAt": "2025-11-12T08:00:00.000Z"
+    },
+    {
+      "type": "product",
+      "slug": "lionelo-annet-buggy-22kg-liegefunktion-kompakt-test-bewertun",
+      "filePath": "data\\products\\kinderwagen-nach-verwendung\\kinderwagen-fuer-gelaende\\b09688rvnn.json",
+      "publishAt": "2025-11-12T08:00:00.000Z"
+    },
+    {
+      "type": "product",
+      "slug": "maxi-cosi-sommerbezug-passend-fur-maxi-cosi-mica-test-bewert",
+      "filePath": "data\\products\\teile-und-zubehoer-fuer-kinderwagen\\bezuege-auflagen-fuer-kinderwagen\\b08g51gs45.json",
+      "publishAt": "2025-11-12T08:00:00.000Z"
+    },
+    {
+      "type": "product",
+      "slug": "kaiser-thermo-aktion-fusssack-schwarz-winter-test-bewertung",
+      "filePath": "data\\products\\teile-und-zubehoer-fuer-kinderwagen\\fusssaecke-fuer-kinderwagen\\b000znpuos.json",
+      "publishAt": "2025-11-12T08:00:00.000Z"
+    },
+    {
+      "type": "product",
+      "slug": "vihir-buggy-board-mit-sitz-universal-test-bewertung",
+      "filePath": "data\\products\\teile-und-zubehoer-fuer-kinderwagen\\mitfahrbretter-fuer-kinderwagen\\b0b5znm58w.json",
+      "publishAt": "2025-11-12T08:00:00.000Z"
+    },
+    {
+      "type": "product",
+      "slug": "universal-buggy-board-mit-sitz-kiddy-test-bewertung",
+      "filePath": "data\\products\\teile-und-zubehoer-fuer-kinderwagen\\mitfahrbretter-fuer-kinderwagen\\b0cfxld35l.json",
+      "publishAt": "2025-11-12T08:00:00.000Z"
+    },
+    {
+      "type": "product",
+      "slug": "buggy-board-mit-vergrossertem-sitz-trittbrett-test-bewertung",
+      "filePath": "data\\products\\teile-und-zubehoer-fuer-kinderwagen\\mitfahrbretter-fuer-kinderwagen\\b0dkx79tqc.json",
+      "publishAt": "2025-11-12T08:00:00.000Z"
+    },
+    {
+      "type": "product",
+      "slug": "kinderwagen-buggy-board-sitz-universal-2-6-test-bewertung",
+      "filePath": "data\\products\\teile-und-zubehoer-fuer-kinderwagen\\mitfahrbretter-fuer-kinderwagen\\b0f6y8jztc.json",
       "publishAt": "2025-11-12T08:00:00.000Z"
     }
   ]
