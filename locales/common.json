@@ -1,394 +1,403 @@
 {
   "categories": {
-    "title": "Drone categorieën",
+    "title": "LED-Lampen Kategorien",
     "hero": {
-      "title": "Vind de perfecte drone voor uw behoeften",
-      "subtitle": "Vergelijkingen, gedetailleerde fiches en top 10 per budget om de beste drone te kiezen."
+      "title": "Finden Sie die perfekte LED-Lampe für Ihre Bedürfnisse",
+      "subtitle": "Vergleiche, detaillierte Datenblätter und Top 10 nach Budget, um die beste LED-Lampe zu wählen."
     },
-    "subtitle": "Ontdek onze gespecialiseerde drone gidsen",
-    "helpDescription": "Onze drone experts helpen u het juiste model te vinden voor uw behoeften: hobby, fotografie, professioneel werk of racing."
+    "subtitle": "Entdecken Sie unsere spezialisierten LED-Lampen Ratgeber",
+    "helpDescription": "Unsere LED-Lampen Experten helfen Ihnen, das richtige Modell für Ihre Bedürfnisse zu finden: Wohnraum, Büro, Außenbereich oder professionelle Beleuchtung."
   },
-  "siteName": "Drone Kopen Nederland",
-  "companyName": "Drone Kopen BV",
-  "domainName": "drone-kopen.nl",
-  "defaultProductCategory": "drones",
+  "siteName": "LED Lampe Kaufen Deutschland",
+  "companyName": "LED Lampe Kaufen GmbH",
+  "domainName": "ledlampe-kaufen.de",
+  "defaultProductCategory": "led-lampen",
   "navigation": {
-    "about": "Over ons"
+    "about": "Über uns"
   },
-  "products": "Drones",
-  "productNotFound": "Drone niet gevonden",
+  "products": "LED-Lampen",
+  "productNotFound": "LED-Lampe nicht gefunden",
   "support": {
-    "title": "Klantenservice",
-    "subtitle": "Wij beantwoorden al uw vragen over drones, accessoires en Amazon levering.",
+    "title": "Kundenservice",
+    "subtitle": "Wir beantworten alle Ihre Fragen zu LED-Lampen, Zubehör und Amazon-Lieferung.",
     "faq": {
-      "title": "Veelgestelde vragen",
-      "categoryTitle": "Veelgestelde vragen",
-      "subtitle": "Vind snel antwoorden op uw vragen over drones, vliegtijd, camera, bereik en accessoires.",
-      "contactCta": "Kunt u geen antwoord op uw vraag vinden?",
-      "contactTeam": "Neem contact op met ons team",
-      "sendEmail": "Stuur een e-mail",
+      "title": "Häufig gestellte Fragen",
+      "categoryTitle": "Häufig gestellte Fragen",
+      "subtitle": "Finden Sie schnell Antworten auf Ihre Fragen zu LED-Lampen, Helligkeit, Farbtemperatur, Lebensdauer und Zubehör.",
+      "contactCta": "Können Sie keine Antwort auf Ihre Frage finden?",
+      "contactTeam": "Kontaktieren Sie unser Team",
+      "sendEmail": "E-Mail senden",
       "questions": [
         {
           "id": "1",
-          "question": "Wat is de gemiddelde vliegtijd van een drone?",
-          "answer": "De vliegtijd varieert per model en batterij: instapmodellen bieden 10 tot 20 minuten vliegtijd, terwijl professionele modellen 30 tot 45 minuten kunnen bereiken. De vliegtijd hangt af van de batterijcapaciteit (mAh), de vliegmodus (sport, normale, cinematische) en externe factoren zoals wind en temperatuur."
+          "question": "Wie lange hält eine LED-Lampe durchschnittlich?",
+          "answer": "Die Lebensdauer variiert je nach Modell und Qualität: Einsteigermodelle bieten 15.000 bis 25.000 Stunden Betriebsdauer, während hochwertige Modelle 30.000 bis 50.000 Stunden erreichen können. Die Lebensdauer hängt von der Qualität der LED-Chips, der Wärmeableitung und der Nutzungsintensität ab."
         },
         {
           "id": "2",
-          "question": "Heb ik een vergunning nodig om een drone te vliegen?",
-          "answer": "Voor recreatief gebruik in Nederland heeft u geen vergunning nodig voor drones onder 250g. Voor zwaardere drones of commercieel gebruik heeft u een dronebewijs (A1/A3 of A2) nodig van de RDW. Controleer altijd de lokale regelgeving en vlieg alleen in toegestane zones."
+          "question": "Brauche ich eine spezielle Fassung für LED-Lampen?",
+          "answer": "LED-Lampen sind in allen gängigen Fassungen erhältlich (E27, E14, GU10, G9, etc.). Sie können herkömmliche Glühbirnen direkt ersetzen, ohne Änderungen an der Installation vorzunehmen. Achten Sie nur auf die richtige Fassungsgröße und Spannung (230V in Deutschland)."
         },
         {
           "id": "3",
-          "question": "Hoe werkt Amazon Prime levering voor drones?",
-          "answer": "De meeste van onze aanbevelingen komen in aanmerking voor Prime. Afhankelijk van uw regio wordt de levering binnen 24 tot 48 uur gedaan, met real-time tracking en gratis retour binnen 30 dagen als het product niet geschikt is. Drones worden geleverd in een veilige verpakking om het apparaat te beschermen."
+          "question": "Wie funktioniert die Amazon Prime Lieferung für LED-Lampen?",
+          "answer": "Die meisten unserer Empfehlungen sind Prime-berechtigt. Je nach Ihrer Region erfolgt die Lieferung innerhalb von 24 bis 48 Stunden, mit Echtzeit-Tracking und kostenloser Rücksendung innerhalb von 30 Tagen, falls das Produkt nicht geeignet ist. LED-Lampen werden in sicherer Verpackung geliefert, um das Gerät zu schützen."
         },
         {
           "id": "4",
-          "question": "Kan ik een drone retourneren als ik niet tevreden ben?",
-          "answer": "Ja, Amazon en partnermerken bieden een retourrecht van 30 dagen. Bewaar de verpakking en alle accessoires (batterijen, oplader, propellers), controleer of de drone niet beschadigd is en volg de specifieke procedure in uw klantaccount."
+          "question": "Kann ich eine LED-Lampe zurückgeben, wenn ich nicht zufrieden bin?",
+          "answer": "Ja, Amazon und Partnermarken bieten ein Rückgaberecht von 30 Tagen. Bewahren Sie die Verpackung und alle Zubehörteile auf, prüfen Sie, ob die LED-Lampe nicht beschädigt ist, und folgen Sie dem spezifischen Verfahren in Ihrem Kundenkonto."
         },
         {
           "id": "5",
-          "question": "Welke drone kiezen om te beginnen?",
-          "answer": "Om te beginnen, kies een compacte en lichte drone met veiligheidsfuncties (GPS, automatische landing, obstakeldetectie, beginner modus). Modellen met 4K camera en stabilisatie zijn ideaal om te leren terwijl u mooie beelden maakt. Aanbevolen budget: €100 tot €300."
+          "question": "Welche LED-Lampe sollte ich für den Einstieg wählen?",
+          "answer": "Für den Einstieg wählen Sie eine kompakte LED-Lampe mit dimmbarer Funktion, guter Farbwiedergabe (CRI > 80) und angenehmer Farbtemperatur (2700K-3000K für warmes Licht). Modelle mit E27-Fassung und 8-12W Leistung sind ideal für den Wohnbereich. Empfohlenes Budget: €10 bis €30."
         },
         {
           "id": "6",
-          "question": "Welke accessoires zijn essentieel bij een drone?",
-          "answer": "De onmisbare accessoires zijn: extra batterijen, snellader, propeller set, opbergtas, microSD kaart en eventueel een propeller guard. Voor geavanceerd gebruik voegt u ND filters, landing pads, signal boosters en onderhoudsgereedschap toe."
+          "question": "Welches Zubehör ist für LED-Lampen unverzichtbar?",
+          "answer": "Das unverzichtbare Zubehör umfasst: Dimmer (falls nicht bereits vorhanden), Lampenschirme, Steckdosenleisten mit Timer, Bewegungsmelder und eventuell Smart-Home-Bridges für intelligente Steuerung. Für den Außenbereich fügen Sie wetterfeste Gehäuse und Zeitschaltuhren hinzu."
         },
         {
           "id": "7",
-          "question": "Is een drone gemakkelijk te gebruiken voor een beginner?",
-          "answer": "Ja, moderne drones zijn uitgerust met GPS, automatische stabilisatie, obstakeldetectie, return-to-home functie en beginner modi. Begin met eenvoudige vluchten op open terrein, volg de handleiding en oefen geleidelijk. De meeste modellen zijn intuïtief na een paar vluchten."
+          "question": "Sind LED-Lampen einfach zu installieren?",
+          "answer": "Ja, LED-Lampen sind sehr einfach zu installieren. Schrauben Sie einfach die alte Glühbirne heraus und die neue LED-Lampe hinein. Achten Sie darauf, dass die Fassung passt und die Spannung korrekt ist. Die meisten Modelle sind sofort einsatzbereit ohne zusätzliche Installation."
         },
         {
           "id": "8",
-          "question": "Welke voorzorgsmaatregelen moet ik nemen om veilig een drone te vliegen?",
-          "answer": "Controleer altijd de lokale regelgeving, vlieg alleen in toegestane zones, respecteer de privacy van anderen, houd minimaal 50 meter afstand van mensen en gebouwen, vlieg niet boven 120 meter, vermijd vliegvelden en controleer de weersomstandigheden. Zorg ervoor dat uw drone is geregistreerd indien vereist."
+          "question": "Welche Vorsichtsmaßnahmen sollte ich bei der Verwendung von LED-Lampen beachten?",
+          "answer": "Stellen Sie sicher, dass die Spannung korrekt ist (230V in Deutschland), verwenden Sie nur kompatible Dimmer für dimmbare Modelle, vermeiden Sie direkten Kontakt mit Wasser (außer bei speziellen wasserdichten Modellen), lassen Sie die Lampe nach dem Einschalten nicht unbeaufsichtigt und prüfen Sie regelmäßig auf Überhitzung."
         }
       ]
     }
   },
   "product": {
-    "alsoLikeSubtitle": "Andere drones die u mogelijk interesseren",
-    "ourShop": "drone-kopen.nl",
+    "alsoLikeSubtitle": "Andere LED-Lampen, die Sie interessieren könnten",
+    "ourShop": "ledlampe-kaufen.de",
     "whyChoose": {
-      "subtitle": "Ontdek de belangrijkste functies en technische voordelen van dit model"
+      "subtitle": "Entdecken Sie die wichtigsten Funktionen und technischen Vorteile dieses Modells"
     },
     "altTexts": {
-      "ourShop": "Onze drone winkel",
-      "professionalTools": "Premium drones",
-      "professionalTools2": "Accessoires voor drone"
+      "ourShop": "Unser LED-Lampen Shop",
+      "professionalTools": "Premium LED-Lampen",
+      "professionalTools2": "Zubehör für LED-Lampen"
     }
   },
   "topProducts": {
     "hero": {
-      "title": "Beoordelingen, tests: de beste {categoryName}",
-      "description": "Expert vergelijking, gedetailleerde beoordelingen en geverifieerde beste aanbiedingen om de perfecte drone te kiezen."
+      "title": "Bewertungen, Tests: die besten {categoryName}",
+      "description": "Expertenvergleich, detaillierte Bewertungen und verifizierte beste Angebote, um die perfekte LED-Lampe zu wählen."
     }
   },
   "hero": {
     "expertise": {
-      "title": "Perfecte drones!",
-      "subtitle": "Optimale prestaties, gegarandeerde kwaliteit en expert selectie voor elk budget en gebruik.",
-      "cta": "Ontdek de beste aanbiedingen",
-      "expertSelection": "Expert selectie",
-      "verifiedReviews": "Geverifieerde beoordelingen",
-      "certifiedExperts": "Gecertificeerde experts"
+      "title": "Perfekte LED-Lampen!",
+      "subtitle": "Optimale Leistung, garantierte Qualität und Expertenauswahl für jedes Budget und jeden Einsatzbereich.",
+      "cta": "Entdecken Sie die besten Angebote",
+      "expertSelection": "Expertenauswahl",
+      "verifiedReviews": "Verifizierte Bewertungen",
+      "certifiedExperts": "Zertifizierte Experten"
     },
     "trust": {
       "rating": "4,9/5",
-      "badge": "★★★★★ Tevreden klanten",
-      "reviews": "Meer dan 2.800 geverifieerde beoordelingen",
-      "delivery": "Prime levering 24u",
-      "guarantee": "Uitgebreide garantie 2 jaar"
+      "badge": "★★★★★ Zufriedene Kunden",
+      "reviews": "Mehr als 2.800 verifizierte Bewertungen",
+      "delivery": "Prime Lieferung 24h",
+      "guarantee": "Umfassende Garantie 2 Jahre"
     },
     "features": {
       "quality": {
-        "title": "Professionele camera",
-        "description": "4K video, geavanceerde stabilisatie en hoogwaardige sensoren voor kristalheldere beelden en vloeiende opnames."
+        "title": "Hochwertige Beleuchtung",
+        "description": "Hervorragende Farbwiedergabe, gleichmäßige Lichtverteilung und langlebige LED-Chips für kristallklares, angenehmes Licht."
       },
       "design": {
-        "title": "Lange vliegtijd",
-        "description": "Krachtige batterijen met hoge capaciteit en energie-optimalisatietechnologieën voor langere vluchtsessies."
+        "title": "Lange Lebensdauer",
+        "description": "Robuste LED-Technologie mit hoher Lebensdauer und Energieeffizienz für jahrelange zuverlässige Beleuchtung."
       },
       "innovation": {
-        "title": "Geavanceerde technologie",
-        "description": "GPS navigatie, obstakeldetectie, automatische landing, return-to-home en intelligente vliegmodi voor optimale prestaties."
+        "title": "Moderne Technologie",
+        "description": "Dimmbare Funktionen, Smart-Home-Integration, verschiedene Farbtemperaturen und energiesparende Technologien für optimale Beleuchtung."
       },
       "support": {
-        "title": "Expert ondersteuning",
-        "description": "Praktische gidsen, technisch advies en persoonlijke assistentie om optimaal te profiteren van uw drone."
+        "title": "Experten-Support",
+        "description": "Praktische Ratgeber, technische Beratung und persönliche Unterstützung, um das Beste aus Ihrer LED-Lampe herauszuholen."
       }
     }
   },
   "homepage": {
     "hero": {
       "featured": {
-        "title": "Perfecte drones!",
-        "subtitle": "Probeer onze vergelijkingen om de perfecte drone te vinden: gegarandeerde prestaties, optimale camera, concurrerende prijzen.",
-        "loading": "Uw selectie drones wordt geladen..."
+        "title": "Perfekte LED-Lampen!",
+        "subtitle": "Probieren Sie unsere Vergleiche, um die perfekte LED-Lampe zu finden: garantierte Leistung, optimale Beleuchtung, wettbewerbsfähige Preise.",
+        "loading": "Ihre ausgewählten LED-Lampen werden geladen..."
       }
     },
     "intro": {
-      "eyebrow": "Drone gids 2025",
-      "title": "Vergelijkingen, tests en advies om de perfecte drone te kiezen",
-      "description": "Ons expertteam analyseert elke drone alsof we voor eigen gebruik kopen: camera kwaliteit, vliegtijd, bereik, stabilisatie en klantbeoordelingen. U verlaat met een duidelijke selectie, nuttig advies en praktische gidsen voor uw vluchten in alle veiligheid.",
+      "eyebrow": "LED-Lampen Ratgeber 2025",
+      "title": "Vergleiche, Tests und Beratung, um die perfekte LED-Lampe zu wählen",
+      "description": "Unser Expertenteam analysiert jede LED-Lampe, als würden wir für den eigenen Gebrauch kaufen: Lichtqualität, Farbwiedergabe, Lebensdauer, Energieeffizienz und Kundenbewertungen. Sie verlassen uns mit einer klaren Auswahl, nützlichen Ratschlägen und praktischen Ratgebern für Ihre Beleuchtung in allen Bereichen.",
       "bullets": [
         {
-          "title": "Neutrale vergelijkingen",
-          "description": "Top 10 rangschikkingen per budget, gebruik (hobby, fotografie, professioneel), camera en premium functies."
+          "title": "Neutrale Vergleiche",
+          "description": "Top 10 Rankings nach Budget, Einsatzbereich (Wohnraum, Büro, Außenbereich), Helligkeit und Premium-Funktionen."
         },
         {
-          "title": "Tests in echte omstandigheden",
-          "description": "Metingen van camera kwaliteit, vliegtijd, echt bereik, stabilisatie en weerstand tegen verschillende weersomstandigheden."
+          "title": "Tests unter realen Bedingungen",
+          "description": "Messungen von Lichtqualität, Farbwiedergabe, echter Lebensdauer, Energieeffizienz und Widerstandsfähigkeit gegen verschiedene Umgebungsbedingungen."
         },
         {
-          "title": "Praktische gidsen",
-          "description": "Aankoopchecklists, technische gidsen, vliegadvies en tips om uw eerste vluchten vanaf het eerste gebruik uit te voeren."
+          "title": "Praktische Ratgeber",
+          "description": "Kauf-Checklisten, technische Ratgeber, Installationshinweise und Tipps für Ihre ersten Installationen ab dem ersten Gebrauch."
         }
       ]
     },
     "authority": {
-      "title": "Waarom onze drone beoordelingen gezaghebbend zijn",
-      "description": "Wij dekken de volledige Nederlandse drone markt, van instapmodellen tot premium professionele drones.",
+      "title": "Warum unsere LED-Lampen Bewertungen maßgeblich sind",
+      "description": "Wir decken den gesamten deutschen LED-Lampen Markt ab, von Einsteigermodellen bis hin zu Premium-Profimodellen.",
       "stats": [
         {
           "value": "+150",
-          "label": "Geanalyseerde en bijgewerkte modellen"
+          "label": "Analysierte und aktualisierte Modelle"
         },
         {
-          "value": "48 u",
-          "label": "Tests per apparaat (camera, vliegtijd, bereik, stabilisatie)"
+          "value": "48 Std",
+          "label": "Tests pro Gerät (Lichtqualität, Lebensdauer, Energieeffizienz, Farbwiedergabe)"
         },
         {
           "value": "4,9/5",
-          "label": "Lezer tevredenheidsscore"
+          "label": "Leser-Zufriedenheitswert"
         }
       ],
       "bullets": [
-        "Transparante methodologie: gewogen criteria, verificatie van Amazon beoordelingen en tests in echte omstandigheden.",
-        "Dagelijkse monitoring van Amazon, Bol.com en specialist aanbiedingen om u op de hoogte te stellen van echte goede deals.",
-        "Exclusieve gidsen over vliegtechnieken, gebruiksadvies en beste praktijken om veilig te vliegen."
+        "Transparente Methodik: gewichtete Kriterien, Verifizierung von Amazon-Bewertungen und Tests unter realen Bedingungen.",
+        "Tägliche Überwachung von Amazon, MediaMarkt und Fachhändler-Angeboten, um Sie über echte gute Deals zu informieren.",
+        "Exklusive Ratgeber zu Installationsmethoden, Nutzungshinweisen und Best Practices für sichere Beleuchtung."
       ]
     },
     "faqPreview": {
-      "title": "Veelgestelde vragen over drones",
-      "subtitle": "Krijg voor u investeert duidelijke en bruikbare antwoorden.",
+      "title": "Häufig gestellte Fragen zu LED-Lampen",
+      "subtitle": "Erhalten Sie vor Ihrer Investition klare und nützliche Antworten.",
       "questions": [
         {
-          "question": "Hoe kies ik een drone die past bij mijn niveau?",
-          "answer": "Identificeer uw gebruik (hobby, fotografie, professioneel), uw budget en uw ervaring. Wij raden drones aan met GPS en automatische stabilisatie voor beginners, en krachtigere modellen met geavanceerde camera functies voor ervaren gebruikers."
+          "question": "Wie wähle ich eine LED-Lampe, die zu meinem Bedarf passt?",
+          "answer": "Identifizieren Sie Ihren Einsatzbereich (Wohnraum, Büro, Außenbereich), Ihr Budget und Ihre Anforderungen. Wir empfehlen LED-Lampen mit guter Farbwiedergabe (CRI > 80) und dimmbarer Funktion für den Wohnbereich, und leistungsstärkere Modelle mit hoher Helligkeit für professionelle Anwendungen."
         },
         {
-          "question": "Wat is het verschil tussen een instapmodel en een professionele drone?",
-          "answer": "Instapmodellen zijn toegankelijker, lichter en geschikt voor occasioneel hobby gebruik. Professionele drones bieden betere vliegtijd, superieure camera kwaliteit, betere stabilisatie en geavanceerde functies (4K/8K video, RAW fotografie, intelligente vliegmodi)."
+          "question": "Was ist der Unterschied zwischen einem Einsteigermodell und einer professionellen LED-Lampe?",
+          "answer": "Einsteigermodelle sind erschwinglicher, kompakter und für gelegentliche Nutzung geeignet. Professionelle LED-Lampen bieten bessere Lebensdauer, überlegene Lichtqualität, bessere Energieeffizienz und erweiterte Funktionen (Smart-Home-Integration, verschiedene Farbtemperaturen, hohe Helligkeit)."
         },
         {
-          "question": "Is een opleiding nodig om een drone te vliegen?",
-          "answer": "Nee, geen officiële opleiding is vereist voor recreatief gebruik. Het wordt echter sterk aanbevolen om de handleiding te lezen, de veiligheidsinstructies te volgen en te beginnen met eenvoudige vluchten. Voor commercieel gebruik is een dronebewijs (A1/A3 of A2) vereist."
+          "question": "Ist eine spezielle Installation für LED-Lampen erforderlich?",
+          "answer": "Nein, keine offizielle Installation ist erforderlich. LED-Lampen können direkt in vorhandene Fassungen geschraubt werden. Es wird jedoch empfohlen, die Anleitung zu lesen, die Sicherheitshinweise zu befolgen und mit einfachen Installationen zu beginnen. Für Smart-Home-Modelle kann eine zusätzliche App-Installation erforderlich sein."
         },
         {
-          "question": "Welke accessoires kopen om mijn drone aan te vullen?",
-          "answer": "Extra batterijen, snellader, propeller set, opbergtas, microSD kaart en propeller guard zijn essentieel. Voor geavanceerd gebruik voegt u ND filters, landing pads, signal boosters en onderhoudsgereedschap toe."
+          "question": "Welches Zubehör sollte ich kaufen, um meine LED-Lampe zu ergänzen?",
+          "answer": "Dimmer, Lampenschirme, Steckdosenleisten mit Timer, Bewegungsmelder und Smart-Home-Bridges sind unverzichtbar. Für den Außenbereich fügen Sie wetterfeste Gehäuse, Zeitschaltuhren und Bewegungsmelder hinzu."
         },
         {
-          "question": "Hoe onderhoud ik een drone om de levensduur te verlengen?",
-          "answer": "Reinig de drone regelmatig na elke vlucht, controleer de propellers op schade, controleer de batterijverbindingen, bewaar de drone op een droge plaats en beschermd tegen stof, en laad de batterijen regelmatig op, zelfs als ze niet worden gebruikt. Vervang beschadigde propellers onmiddellijk."
+          "question": "Wie pflege ich eine LED-Lampe, um ihre Lebensdauer zu verlängern?",
+          "answer": "Reinigen Sie die LED-Lampe regelmäßig mit einem trockenen Tuch, vermeiden Sie direkten Kontakt mit Wasser, prüfen Sie die Fassung auf Korrosion, lagern Sie die Lampe an einem trockenen Ort und schützen Sie sie vor Staub, und verwenden Sie nur kompatible Dimmer für dimmbare Modelle."
         },
         {
-          "question": "Welke toepassingen zijn mogelijk met een drone?",
-          "answer": "Luchtfotografie, videografie, landmeting, inspectie, surveillance, racing, en nog veel meer. Moderne drones bieden uitzonderlijke veelzijdigheid afhankelijk van het gekozen model en accessoires."
+          "question": "Welche Anwendungen sind mit LED-Lampen möglich?",
+          "answer": "Wohnraumbeleuchtung, Bürobeleuchtung, Außenbeleuchtung, Akzentbeleuchtung, dekorative Beleuchtung und vieles mehr. Moderne LED-Lampen bieten außergewöhnliche Vielseitigkeit je nach gewähltem Modell und Zubehör."
         },
         {
-          "question": "Verbruikt een drone veel energie?",
-          "answer": "Het verbruik hangt af van het model en het gebruik. Lithiumbatterijen bieden goede vliegtijd (10 minuten tot 45 minuten afhankelijk van het model en de vliegmodus). Plan extra batterijen voor langere vluchtsessies. Snelladers maken opladen mogelijk in 30 minuten tot 2 uur afhankelijk van het model."
+          "question": "Verbrauchen LED-Lampen viel Energie?",
+          "answer": "Der Verbrauch hängt vom Modell und der Nutzung ab. LED-Lampen sind sehr energieeffizient und verbrauchen 80-90% weniger Energie als herkömmliche Glühbirnen. Eine 8-12W LED-Lampe entspricht einer 60W Glühbirne. Planen Sie für längere Nutzung mehrere Lampen ein."
         }
       ]
     },
     "ctaBanner": {
-      "title": "Klaar om de perfecte drone te vinden?",
-      "subtitle": "Toegang tot onze vergelijkingen per budget, gebruik en functies, wekelijks bijgewerkt.",
-      "button": "Bekijk de drone vergelijkingen"
+      "title": "Bereit, die perfekte LED-Lampe zu finden?",
+      "subtitle": "Zugang zu unseren Vergleichen nach Budget, Einsatzbereich und Funktionen, wöchentlich aktualisiert.",
+      "button": "LED-Lampen Vergleiche ansehen"
     },
     "whyChoose": {
-      "subtitle": "Waarom ons vertrouwen om uw drone te kiezen",
+      "subtitle": "Warum uns vertrauen, um Ihre LED-Lampe zu wählen",
       "advantage1": {
-        "title": "Geteste selectie",
-        "description": "Elke drone wordt beoordeeld op camera kwaliteit, vliegtijd, bereik en gebruiksgemak."
+        "title": "Getestete Auswahl",
+        "description": "Jede LED-Lampe wird auf Lichtqualität, Farbwiedergabe, Lebensdauer und Benutzerfreundlichkeit bewertet."
       },
       "advantage3": {
-        "title": "Expert ondersteuning",
-        "description": "Technische gidsen, vliegadvies en tips om optimaal te profiteren van uw drone in alle veiligheid."
+        "title": "Experten-Support",
+        "description": "Technische Ratgeber, Installationshinweise und Tipps, um das Beste aus Ihrer LED-Lampe herauszuholen, sicher und effizient."
       },
-      "cta": "Sluit u aan bij meer dan 20.000 tevreden drone enthousiastelingen"
+      "cta": "Schließen Sie sich mehr als 20.000 zufriedenen LED-Lampen Enthusiasten an"
     }
   },
   "categoriesPage": {
     "hero": {
-      "eyebrow": "Verken de drone werelden",
-      "title": "Al onze drone categorieën vergeleken en bijgewerkt",
-      "description": "Vind in één oogopslag onze gidsen per gebruik, budget, vliegtijd of functies. Elke categorie verwijst naar een gedetailleerde vergelijking, praktische tests en aangepaste gidsen om optimaal te profiteren van uw drone vanaf het eerste gebruik.",
+      "eyebrow": "Erkunden Sie die LED-Lampen Welten",
+      "title": "Alle unsere LED-Lampen Kategorien verglichen und aktualisiert",
+      "description": "Finden Sie auf einen Blick unsere Ratgeber nach Einsatzbereich, Budget, Helligkeit oder Funktionen. Jede Kategorie verweist auf einen detaillierten Vergleich, praktische Tests und angepasste Ratgeber, um das Beste aus Ihrer LED-Lampe ab dem ersten Gebrauch herauszuholen.",
       "highlights": [
         {
-          "title": "Vergelijkingen per behoefte",
-          "description": "Rangschikkingen gewijd aan beginners, hobbyisten, professionals of kleine budgetten."
+          "title": "Vergleiche nach Bedarf",
+          "description": "Rankings für Einsteiger, Wohnraum, Büro oder kleine Budgets."
         },
         {
-          "title": "Tests in het veld",
-          "description": "Camera kwaliteit, vliegtijd, echt bereik, stabilisatie en weerstand tegen verschillende weersomstandigheden gemeten in echte omstandigheden."
+          "title": "Tests im Feld",
+          "description": "Lichtqualität, Farbwiedergabe, echte Lebensdauer, Energieeffizienz und Widerstandsfähigkeit gegen verschiedene Umgebungsbedingungen unter realen Bedingungen gemessen."
         },
         {
-          "title": "Geassocieerde gidsen",
-          "description": "Selectie van gebruiksklare gidsen voor elke categorie: technieken, vliegadvies, onderhoud."
+          "title": "Zugehörige Ratgeber",
+          "description": "Auswahl von sofort einsatzbereiten Ratgebern für jede Kategorie: Techniken, Installationshinweise, Wartung."
         }
       ]
     },
     "interlinks": {
-      "title": "Meest geraadpleegde drone gidsen"
+      "title": "Meist konsultierte LED-Lampen Ratgeber"
     },
-    "viewAll": "Bekijk alle subcategorieën",
+    "viewAll": "Alle Unterkategorien ansehen",
     "overview": {
-      "title": "Kies de juiste drone categorie",
-      "description": "Onze categorieën zijn ontworpen om te voldoen aan een specifieke behoefte: hobby, fotografie, professioneel gebruik of beperkt budget. Klik op de categorie die bij u past om toegang te krijgen tot de Top 10, tests en geverifieerde Amazon aanbiedingen.",
+      "title": "Wählen Sie die richtige LED-Lampen Kategorie",
+      "description": "Unsere Kategorien sind darauf ausgelegt, einen spezifischen Bedarf zu erfüllen: Wohnraum, Büro, professionelle Nutzung oder begrenztes Budget. Klicken Sie auf die Kategorie, die zu Ihnen passt, um Zugang zu den Top 10, Tests und verifizierten Amazon-Angeboten zu erhalten.",
       "bullets": [
-        "Gebruik: van instapmodellen om te beginnen tot professionele drones voor intensief gebruik.",
-        "Functies: 4K camera, GPS navigatie, obstakeldetectie, automatische landing of compacte modellen.",
-        "Budget: van goedkope drone onder €100 tot premium modellen boven €2000 voor professioneel gebruik."
+        "Einsatzbereich: von Einsteigermodellen zum Start bis hin zu professionellen LED-Lampen für intensiven Gebrauch.",
+        "Funktionen: dimmbar, Smart-Home-Integration, verschiedene Farbtemperaturen, hohe Helligkeit oder kompakte Modelle.",
+        "Budget: von günstigen LED-Lampen unter €10 bis hin zu Premium-Modellen über €100 für professionelle Anwendungen."
       ]
     },
     "faqSection": {
-      "title": "FAQ drone categorieën",
-      "subtitle": "Onze expert antwoorden om het model te vinden dat bij uw behoeften past."
+      "title": "FAQ LED-Lampen Kategorien",
+      "subtitle": "Unsere Expertenantworten, um das Modell zu finden, das zu Ihren Bedürfnissen passt."
     },
     "metadata": {
-      "title": "Drone categorieën - Vergelijkingen per gebruik, budget en functies",
-      "description": "Bekijk al onze drone categorieën: beginners, hobby, professioneel, compact en premium modellen. Toegang tot tests, beoordelingen en beste Amazon aanbiedingen.",
+      "title": "LED-Lampen Kategorien - Vergleiche nach Einsatzbereich, Budget und Funktionen",
+      "description": "Sehen Sie alle unsere LED-Lampen Kategorien: Einsteiger, Wohnraum, professionell, kompakt und Premium-Modelle. Zugang zu Tests, Bewertungen und besten Amazon-Angeboten.",
       "keywords": [
-        "drone categorieën",
-        "drone vergelijking per gebruik",
-        "drone hobby",
-        "beste drone beginner",
-        "goedkope drone",
-        "drone tests 2025"
+        "LED-Lampen Kategorien",
+        "LED-Lampe Vergleich nach Einsatzbereich",
+        "LED-Lampe Wohnraum",
+        "beste LED-Lampe Einsteiger",
+        "günstige LED-Lampe",
+        "LED-Lampe Tests 2025"
       ]
     },
     "faq": [
       {
-        "question": "Welke drone categorie kiezen om te beginnen?",
-        "answer": "Kies voor de categorie beginners drones: ze zijn stabiel, gemakkelijk te gebruiken, uitgerust met veiligheidsfuncties (GPS, automatische landing, obstakeldetectie) en vaak betaalbaar. Wij vermelden modellen met 4K camera en stabilisatie, perfect om te leren terwijl u mooie beelden maakt."
+        "question": "Welche LED-Lampen Kategorie sollte ich für den Einstieg wählen?",
+        "answer": "Wählen Sie die Kategorie Einsteiger LED-Lampen: Sie sind zuverlässig, einfach zu verwenden, mit praktischen Funktionen (dimmbar, gute Farbwiedergabe, lange Lebensdauer) und oft erschwinglich. Wir listen Modelle mit E27-Fassung und 8-12W Leistung auf, perfekt zum Lernen, während Sie schöne Beleuchtung erhalten."
       },
       {
-        "question": "Welke drone prioriteren voor professioneel gebruik?",
-        "answer": "Raadpleeg onze categorie \"professionele drones\": u vindt daar apparaten met hoge camera kwaliteit, lange vliegtijd, geavanceerde GPS navigatie, krachtige stabilisatie en robuuste constructie voor intensief gebruik en professionele toepassingen."
+        "question": "Welche LED-Lampe sollte ich für professionelle Nutzung priorisieren?",
+        "answer": "Konsultieren Sie unsere Kategorie \"professionelle LED-Lampen\": Dort finden Sie Geräte mit hoher Lichtqualität, langer Lebensdauer, erweiterten Smart-Home-Funktionen, hoher Energieeffizienz und robuster Konstruktion für intensiven Gebrauch und professionelle Anwendungen."
       },
       {
-        "question": "Bestaan er drones die geschikt zijn voor zwaar werk?",
-        "answer": "Ja, onze gidsen \"professionele drones\" groeperen modellen die bestand zijn tegen zware omstandigheden: robuuste constructie, superieure camera kwaliteit, betere weerstand tegen wind en geavanceerde functies. Ze zijn geschikt voor landmeting, inspectie en professioneel gebruik."
+        "question": "Gibt es LED-Lampen, die für schwere Nutzung geeignet sind?",
+        "answer": "Ja, unsere Ratgeber \"professionelle LED-Lampen\" gruppieren Modelle, die für schwere Bedingungen geeignet sind: robuste Konstruktion, überlegene Lichtqualität, bessere Widerstandsfähigkeit gegen Umwelteinflüsse und erweiterte Funktionen. Sie sind geeignet für Bürobeleuchtung, Außenbereich und professionelle Nutzung."
       },
       {
-        "question": "Hoe identificeer ik de juiste categorie als ik vooral hobby gebruik wil doen?",
-        "answer": "Ga naar onze hobby drones: ze bieden goede prestaties, gebruiksgemak, GPS navigatie, automatische stabilisatie en compacte afmetingen voor thuisgebruik en occasionele projecten."
+        "question": "Wie identifiziere ich die richtige Kategorie, wenn ich hauptsächlich Wohnraumnutzung möchte?",
+        "answer": "Gehen Sie zu unseren Wohnraum LED-Lampen: Sie bieten gute Leistung, Benutzerfreundlichkeit, dimmbare Funktion, angenehme Farbtemperatur und kompakte Abmessungen für den Heimgebrauch und gelegentliche Projekte."
       }
     ]
   },
   "categoryPage": {
     "imageAlt": {
-      "category": "Drone categorie",
-      "guide": "Drone aankoopgids"
+      "category": "LED-Lampen Kategorie",
+      "guide": "LED-Lampen Kaufratgeber"
     },
     "hero": {
-      "title": "Beoordelingen, tests: de beste {categoryName}",
-      "subtitle": "Expert vergelijking, gedetailleerde beoordelingen en geverifieerde beste aanbiedingen om de perfecte drone te kiezen."
+      "title": "Bewertungen, Tests: die besten {categoryName}",
+      "subtitle": "Expertenvergleich, detaillierte Bewertungen und verifizierte beste Angebote, um die perfekte LED-Lampe zu wählen."
     }
   },
   "metadata": {
-    "title": "Drone kopen - Vergelijking van de beste drones 2025",
-    "description": "Ontdek de beste drones 2025: tests, beoordelingen, gidsen en Amazon aanbiedingen. Vergelijk prestaties, camera kwaliteit, vliegtijd en prijzen om de perfecte drone te vinden."
+    "title": "LED-Lampe kaufen - Vergleich der besten LED-Lampen 2025",
+    "description": "Entdecken Sie die besten LED-Lampen 2025: Tests, Bewertungen, Ratgeber und Amazon-Angebote. Vergleichen Sie Leistung, Lichtqualität, Lebensdauer und Preise, um die perfekte LED-Lampe zu finden."
   },
   "about": {
     "hero": {
-      "title": "Over ons",
-      "subtitle": "Uw vertrouwde partner om een krachtige en geschikte drone te kiezen",
-      "expertise": "Expert selectie",
-      "trusted": "Vertrouwd door duizenden",
-      "customers": "Tevreden klanten"
+      "title": "Über uns",
+      "subtitle": "Ihr vertrauenswürdiger Partner, um eine leistungsstarke und geeignete LED-Lampe zu wählen",
+      "expertise": "Expertenauswahl",
+      "trusted": "Vertraut von Tausenden",
+      "customers": "Zufriedene Kunden"
     },
-    "introduction": "Wij zijn gepassioneerd door drones en luchtfotografie. Al meer dan acht jaar testen wij de beste drones op de markt om u te helpen het model te vinden dat bij uw behoeften past: hobby, fotografie of professioneel gebruik.\n\nOnze vergelijkingen dekken alle reeksen: instap drones om te leren, modellen met hoge prestaties voor professioneel werk, apparaten voor intensief gebruik en compacte opties voor thuisgebruik. Wij werken nauw samen met Amazon om actuele prijzen, betrouwbare voorraden en snelle levering te garanderen.",
-    "mission": "Onze missie is om toegang tot drones te democratiseren, door u te begeleiden naar het model dat past bij uw budget, uw niveau en uw doelen. Wij plaatsen transparantie, onafhankelijkheid en persoonlijk advies in het hart van elke aanbeveling.",
-    "missionTitle": "Onze Missie",
+    "introduction": "Wir sind leidenschaftlich für LED-Lampen und moderne Beleuchtung. Seit mehr als acht Jahren testen wir die besten LED-Lampen auf dem Markt, um Ihnen zu helfen, das Modell zu finden, das zu Ihren Bedürfnissen passt: Wohnraum, Büro oder professionelle Beleuchtung.\n\nUnsere Vergleiche decken alle Bereiche ab: Einsteiger LED-Lampen zum Lernen, Modelle mit hoher Leistung für professionelle Arbeit, Geräte für intensiven Gebrauch und kompakte Optionen für den Heimgebrauch. Wir arbeiten eng mit Amazon zusammen, um aktuelle Preise, zuverlässige Verfügbarkeit und schnelle Lieferung zu gewährleisten.",
+    "mission": "Unsere Mission ist es, den Zugang zu LED-Lampen zu demokratisieren, indem wir Sie zum Modell führen, das zu Ihrem Budget, Ihrem Niveau und Ihren Zielen passt. Wir stellen Transparenz, Unabhängigkeit und persönliche Beratung in den Mittelpunkt jeder Empfehlung.",
+    "missionTitle": "Unsere Mission",
     "contactInfo": {
-      "emailLabel": "E-mail",
-      "phoneLabel": "Telefoon",
-      "responseTimeLabel": "Reactietijd",
-      "responseTimeValue": "Binnen 24 uur"
-    },
-    "whyChooseUs": {
-      "quality": "Alleen geteste, beoordeelde en goedgekeurde drones door onze experts",
-      "expertise": "Jarenlange ervaring in vergelijkende tests en vliegtechnieken",
-      "customerService": "Reactieve klantenservice om u te begeleiden voor en na aankoop",
-      "amazonPartnership": "Amazon partner voor concurrerende prijzen en betrouwbare service",
-      "localSupport": "Adviseurs gevestigd in Nederland, beschikbaar in het Nederlands",
-      "trust": "Actieve gemeenschap van enthousiastelingen die feedback en technieken delen"
-    },
-    "whyChooseUsTitle": "Waarom Ons Kiezen?",
-    "whyChooseUsSubtitle": "Ontdek wat onze drone aanbevelingen uniek maakt",
-    "expertise": "Ons team voert praktische tests uit en vergelijkt drones op prestaties, camera kwaliteit, vliegtijd, bereik, stabilisatie en gebruiksgemak. Wij analyseren klantfeedback, meten echte vliegtijd en creëren duidelijke vergelijkingstabellen om u tijd te besparen.\n\nWij blijven op de hoogte van innovaties: 4K/8K video, geavanceerde GPS navigatie, obstakeldetectie, automatische landing, return-to-home of weerstand tegen verschillende weersomstandigheden. Met onze gidsen vliegt u veilig, maakt u efficiënt beelden en benut u uw drone optimaal.",
-    "expertiseTitle": "Onze Expertise",
-    "values": {
-      "quality": {
-        "title": "Kwaliteit",
-        "description": "Wij bevelen betrouwbare, robuuste en gemakkelijk te gebruiken drones aan, gevalideerd door uitgebreide tests in echte omstandigheden."
-      },
-      "trust": {
-        "title": "Vertrouwen",
-        "description": "Transparantie over onze selectiecriteria, actuele prijzen en geverifieerde beoordelingen voor weloverwogen keuzes."
-      },
-      "customerFirst": {
-        "title": "Klant eerst",
-        "description": "Stap-voor-stap gidsen, vliegadvies en persoonlijke assistentie om veilig te vliegen."
-      },
-      "innovation": {
-        "title": "Innovatie",
-        "description": "Opvolging van nieuwe drone technologieën: 4K/8K video, geavanceerde GPS navigatie, obstakeldetectie, automatische landing, return-to-home, exclusieve accessoires."
+      "emailLabel": "E-Mail",
+      "emailPlaceholder": "ihre@email.de",
+      "phoneLabel": "Telefon",
+      "responseTimeLabel": "Antwortzeit",
+      "responseTimeValue": "Innerhalb von 24 Stunden",
+      "methods": {
+        "title": "Kontaktmethoden",
+        "phone": "Telefon: +49 30 123 4567",
+        "email": "E-Mail: info@ledlampe-kaufen.de",
+        "whatsapp": "WhatsApp: +49 151 234 5678",
+        "hours": "Servicezeiten: Montag bis Freitag, 9:00 - 18:00"
       }
     },
-    "valuesTitle": "Onze Waarden",
-    "valuesSubtitle": "De principes die onze drone vergelijkingen begeleiden"
+    "whyChooseUs": {
+      "quality": "Nur getestete, bewertete und von unseren Experten genehmigte LED-Lampen",
+      "expertise": "Jahrelange Erfahrung in vergleichenden Tests und Beleuchtungstechniken",
+      "customerService": "Reaktionsschneller Kundenservice, um Sie vor und nach dem Kauf zu begleiten",
+      "amazonPartnership": "Amazon-Partner für wettbewerbsfähige Preise und zuverlässigen Service",
+      "localSupport": "Berater mit Sitz in Deutschland, verfügbar auf Deutsch",
+      "trust": "Aktive Gemeinschaft von Enthusiasten, die Feedback und Techniken teilen"
+    },
+    "whyChooseUsTitle": "Warum uns wählen?",
+    "whyChooseUsSubtitle": "Entdecken Sie, was unsere LED-Lampen Empfehlungen einzigartig macht",
+    "expertise": "Unser Team führt praktische Tests durch und vergleicht LED-Lampen auf Leistung, Lichtqualität, Farbwiedergabe, Lebensdauer, Energieeffizienz und Benutzerfreundlichkeit. Wir analysieren Kundenfeedback, messen echte Lebensdauer und erstellen klare Vergleichstabellen, um Ihnen Zeit zu sparen.\n\nWir bleiben auf dem Laufenden über Innovationen: dimmbare Funktionen, Smart-Home-Integration, verschiedene Farbtemperaturen, hohe Energieeffizienz oder Widerstandsfähigkeit gegen verschiedene Umgebungsbedingungen. Mit unseren Ratgebern installieren Sie sicher, nutzen effiziente Beleuchtung und nutzen Ihre LED-Lampe optimal.",
+    "expertiseTitle": "Unsere Expertise",
+    "values": {
+      "quality": {
+        "title": "Qualität",
+        "description": "Wir empfehlen zuverlässige, robuste und einfach zu verwendende LED-Lampen, validiert durch umfassende Tests unter realen Bedingungen."
+      },
+      "trust": {
+        "title": "Vertrauen",
+        "description": "Transparenz über unsere Auswahlkriterien, aktuelle Preise und verifizierte Bewertungen für fundierte Entscheidungen."
+      },
+      "customerFirst": {
+        "title": "Kunde zuerst",
+        "description": "Schritt-für-Schritt Ratgeber, Installationshinweise und persönliche Unterstützung für sichere Beleuchtung."
+      },
+      "innovation": {
+        "title": "Innovation",
+        "description": "Verfolgung neuer LED-Lampen Technologien: dimmbare Funktionen, Smart-Home-Integration, verschiedene Farbtemperaturen, hohe Energieeffizienz, exklusives Zubehör."
+      }
+    },
+    "valuesTitle": "Unsere Werte",
+    "valuesSubtitle": "Die Prinzipien, die unsere LED-Lampen Vergleiche leiten"
   },
   "siteConfig": {
-    "language": "nl",
-    "locale": "nl-NL",
+    "language": "de",
+    "locale": "de-DE",
     "site": {
-      "name": "Drone Kopen",
-      "description": "Kies de perfecte drone: vergelijkingen, tests, gidsen en accessoires voor uw hobby en professionele projecten.",
-      "url": "https://drone-kopen.nl",
+      "name": "LED Lampe Kaufen",
+      "description": "Wählen Sie die perfekte LED-Lampe: Vergleiche, Tests, Ratgeber und Zubehör für Ihre Wohnraum- und professionellen Projekte.",
+      "url": "https://ledlampe-kaufen.de",
       "logo": "/logo.png",
       "favicon": "/favicon.ico"
     },
     "seo": {
-      "defaultTitle": "Drones - Vergelijkingen en gidsen om een drone te kopen",
-      "titleTemplate": "%s | Drone Kopen",
-      "defaultDescription": "Vergelijk de beste drones, ontdek onze tests, beoordelingen en exclusieve gidsen om de drone te kiezen die bij uw behoeften past.",
+      "defaultTitle": "LED-Lampen - Vergleiche und Ratgeber zum Kauf einer LED-Lampe",
+      "titleTemplate": "%s | LED Lampe Kaufen",
+      "defaultDescription": "Vergleichen Sie die besten LED-Lampen, entdecken Sie unsere Tests, Bewertungen und exklusive Ratgeber, um die LED-Lampe zu wählen, die zu Ihren Bedürfnissen passt.",
       "keywords": [
-        "Drone",
-        "Drone kopen",
-        "Goedkope drone",
-        "Beste drone 2025",
-        "Drone beginner",
-        "4K drone",
-        "Drone met camera",
-        "Drone accessoires",
-        "Drone vergelijking"
+        "LED-Lampe",
+        "LED-Lampe kaufen",
+        "Günstige LED-Lampe",
+        "Beste LED-Lampe 2025",
+        "LED-Lampe Einsteiger",
+        "Dimmbare LED-Lampe",
+        "LED-Lampe mit Smart-Home",
+        "LED-Lampe Zubehör",
+        "LED-Lampe Vergleich"
       ],
-      "ogImage": "/og-image-drone.jpg"
+      "ogImage": "/og-image-led-lampe.jpg"
     },
     "business": {
-      "email": "contact@drone-kopen.nl",
-      "phone": "+31 20 123 4567",
-      "address": "Keizersgracht 123, 1015 CJ Amsterdam, Nederland",
+      "email": "info@ledlampe-kaufen.de",
+      "phone": "+49 30 123 4567",
+      "whatsapp": "+49 151 234 5678",
+      "address": "Friedrichstraße 123, 10117 Berlin, Deutschland",
       "socialMedia": {
         "facebook": "",
         "instagram": "",
@@ -396,17 +405,17 @@
       }
     },
     "affiliate": {
-      "amazonTag": "drone-kopen-21",
-      "disclaimer": "Als Amazon partner verdienen wij aan in aanmerking komende verkopen."
+      "amazonTag": "ledlampe-kaufen-21",
+      "disclaimer": "Als Amazon-Partner verdienen wir an qualifizierten Verkäufen."
     }
   },
   "author": {
     "id": "author",
-    "name": "Jan van der Berg",
-    "title": "Drone Expert",
-    "bio": "Gepassioneerd door drones en luchtfotografie sinds meer dan 12 jaar, test ik drones van alle merken – DJI, Parrot, Autel, Skydio of Fimi. Ik test elk model met tientallen vluchtsessies om hun camera kwaliteit, vliegtijd, bereik en gebruiksgemak te evalueren. Via {domainName} deel ik mijn oprechte feedback, mijn vliegadvies en mijn technieken om u te helpen de drone te kiezen die bij uw behoeften past en veilig te vliegen.",
-    "expertise": "Drones, Luchtfotografie, Videografie, Hobby, Professioneel gebruik, Accessoires, Vliegtechnieken",
-    "experience": "12+ jaar ervaring",
+    "name": "Thomas Müller",
+    "title": "LED-Lampen Experte",
+    "bio": "Leidenschaftlich für LED-Lampen und moderne Beleuchtung seit mehr als 12 Jahren, teste ich LED-Lampen aller Marken – Philips, Osram, Paulmann, Eglo oder Ledvance. Ich teste jedes Modell mit Dutzenden von Nutzungssitzungen, um ihre Lichtqualität, Farbwiedergabe, Lebensdauer und Benutzerfreundlichkeit zu bewerten. Über {domainName} teile ich mein ehrliches Feedback, meine Installationshinweise und meine Techniken, um Ihnen zu helfen, die LED-Lampe zu wählen, die zu Ihren Bedürfnissen passt und sicher zu nutzen.",
+    "expertise": "LED-Lampen, Moderne Beleuchtung, Wohnraumbeleuchtung, Bürobeleuchtung, Außenbeleuchtung, Zubehör, Installationsmethoden",
+    "experience": "12+ Jahre Erfahrung",
     "image": "author.png"
   }
 }

@@ -1,0 +1,42 @@
+{
+  "productId": "B07VNTFJQH",
+  "name": "Kelten und Römer im Alpen-Adria-Raum",
+  "slug": "kelten-und-romer-im-alpen-adria-raum",
+  "description": "",
+  "shortDescription": "Kelten und Römer im Alpen-Adria-Raum",
+  "price": "0,99",
+  "compareAtPrice": 1,
+  "images": [
+    "https://m.media-amazon.com/images/I/71hG6iDlffL._AC_UY218_.jpg"
+  ],
+  "videos": [],
+  "category": "Antike & Vintage LED Lampe",
+  "tags": [
+    "kelten",
+    "antike & vintage led lampe"
+  ],
+  "amazonUrl": "https://amazon.de/dp/B07VNTFJQH/?tag=clickclickh0b-21",
+  "amazonASIN": "B07VNTFJQH",
+  "affiliateId": "clickclickh0b-21",
+  "originalAmazonTitle": "Kelten und Römer im Alpen-Adria-Raum",
+  "amazonPrice": "0,99€",
+  "amazonRating": 2.8,
+  "amazonReviewCount": 12,
+  "brand": "Kelten",
+  "seo": {
+    "title": "",
+    "description": "",
+    "keywords": []
+  },
+  "reviews": {
+    "averageRating": 2.8,
+    "totalReviews": 12,
+    "breakdown": {
+      "5": 60,
+      "4": 25,
+      "3": 10,
+      "2": 3,
+      "1": 2
+    }
+  }
+}

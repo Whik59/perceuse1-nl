@@ -1,0 +1,43 @@
+{
+  "productId": "3442738881",
+  "name": "Nachtzug nach Lissabon: Roman - Geschenkausgabe",
+  "slug": "nachtzug-nach-lissabon-roman-geschenkausgabe",
+  "description": "",
+  "shortDescription": "Nachtzug nach Lissabon: Roman - Geschenkausgabe",
+  "price": "13,00",
+  "compareAtPrice": 14,
+  "images": [
+    "https://m.media-amazon.com/images/I/81wh7BrEsWL._SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/517s3TWDz8L.jpg"
+  ],
+  "videos": [],
+  "category": "LED Lampe für allgemeine Raumbeleuchtung (400-800 Lumen)",
+  "tags": [
+    "nachtzug",
+    "led lampe für allgemeine raumbeleuchtung (400-800 lumen)"
+  ],
+  "amazonUrl": "https://amazon.de/dp/3442738881/?tag=clickclickh0b-21",
+  "amazonASIN": "3442738881",
+  "affiliateId": "clickclickh0b-21",
+  "originalAmazonTitle": "Nachtzug nach Lissabon: Roman - Geschenkausgabe",
+  "amazonPrice": "13,00€",
+  "amazonRating": 4.3,
+  "amazonReviewCount": 1,
+  "brand": "Nachtzug",
+  "seo": {
+    "title": "",
+    "description": "",
+    "keywords": []
+  },
+  "reviews": {
+    "averageRating": 4.3,
+    "totalReviews": 1,
+    "breakdown": {
+      "5": 60,
+      "4": 25,
+      "3": 10,
+      "2": 3,
+      "1": 2
+    }
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "productId": "3406536328",
+  "name": "Geschichte der antiken Technik (C.H.BECK Wissen)",
+  "slug": "geschichte-der-antiken-technik-chbeck-wissen",
+  "description": "",
+  "shortDescription": "Geschichte der antiken Technik (C.H.BECK Wissen)",
+  "price": "14,00",
+  "compareAtPrice": 16,
+  "images": [
+    "https://m.media-amazon.com/images/I/51SI-hO5PEL._SL1000_.jpg",
+    "https://m.media-amazon.com/images/I/31aEMhWmtgL.jpg"
+  ],
+  "videos": [],
+  "category": "Antike & Vintage LED Lampe",
+  "tags": [
+    "geschichte",
+    "antike & vintage led lampe"
+  ],
+  "amazonUrl": "https://amazon.de/dp/3406536328/?tag=clickclickh0b-21",
+  "amazonASIN": "3406536328",
+  "affiliateId": "clickclickh0b-21",
+  "originalAmazonTitle": "Geschichte der antiken Technik (C.H.BECK Wissen)",
+  "amazonPrice": "14,00€",
+  "amazonRating": 4.2,
+  "amazonReviewCount": 33,
+  "brand": "Geschichte",
+  "seo": {
+    "title": "",
+    "description": "",
+    "keywords": []
+  },
+  "reviews": {
+    "averageRating": 4.2,
+    "totalReviews": 33,
+    "breakdown": {
+      "5": 60,
+      "4": 25,
+      "3": 10,
+      "2": 3,
+      "1": 2
+    }
+  }
+}

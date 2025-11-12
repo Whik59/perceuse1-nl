@@ -1,0 +1,43 @@
+{
+  "productId": "3869712066",
+  "name": "Als Rom noch nicht Antike war: Reise in die Römerzeit",
+  "slug": "als-rom-noch-nicht-antike-war-reise-in-die-romerze",
+  "description": "",
+  "shortDescription": "Als Rom noch nicht Antike war: Reise in die Römerzeit",
+  "price": "32,00",
+  "compareAtPrice": 36,
+  "images": [
+    "https://m.media-amazon.com/images/I/91s-kLl8SBL._SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/51M2I0O4+EL.jpg"
+  ],
+  "videos": [],
+  "category": "Antike & Vintage LED Lampe",
+  "tags": [
+    "als",
+    "antike & vintage led lampe"
+  ],
+  "amazonUrl": "https://amazon.de/dp/3869712066/?tag=clickclickh0b-21",
+  "amazonASIN": "3869712066",
+  "affiliateId": "clickclickh0b-21",
+  "originalAmazonTitle": "Als Rom noch nicht Antike war: Reise in die Römerzeit",
+  "amazonPrice": "32,00€",
+  "amazonRating": 3.8,
+  "amazonReviewCount": 5,
+  "brand": "Als",
+  "seo": {
+    "title": "",
+    "description": "",
+    "keywords": []
+  },
+  "reviews": {
+    "averageRating": 3.8,
+    "totalReviews": 5,
+    "breakdown": {
+      "5": 60,
+      "4": 25,
+      "3": 10,
+      "2": 3,
+      "1": 2
+    }
+  }
+}

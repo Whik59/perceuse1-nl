@@ -1,0 +1,46 @@
+{
+  "productId": "3962194177",
+  "name": "Mythen der Antike: Die Ilias (Graphic Novel)",
+  "slug": "mythen-der-antike-die-ilias-graphic-novel",
+  "description": "",
+  "shortDescription": "Mythen der Antike: Die Ilias (Graphic Novel)",
+  "price": "35,00",
+  "compareAtPrice": 40,
+  "images": [
+    "https://m.media-amazon.com/images/I/71SWOJrmI8L._SL1251_.jpg",
+    "https://m.media-amazon.com/images/I/81WxirIQVCL._SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/81fsJlywnvL._SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/91yjEERwsJL._SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/91L0N01X7aL._SL1500_.jpg"
+  ],
+  "videos": [],
+  "category": "Antike & Vintage LED Lampe",
+  "tags": [
+    "mythen",
+    "antike & vintage led lampe"
+  ],
+  "amazonUrl": "https://amazon.de/dp/3962194177/?tag=clickclickh0b-21",
+  "amazonASIN": "3962194177",
+  "affiliateId": "clickclickh0b-21",
+  "originalAmazonTitle": "Mythen der Antike: Die Ilias (Graphic Novel)",
+  "amazonPrice": "35,00€",
+  "amazonRating": 4.8,
+  "amazonReviewCount": 90,
+  "brand": "Mythen",
+  "seo": {
+    "title": "",
+    "description": "",
+    "keywords": []
+  },
+  "reviews": {
+    "averageRating": 4.8,
+    "totalReviews": 90,
+    "breakdown": {
+      "5": 60,
+      "4": 25,
+      "3": 10,
+      "2": 3,
+      "1": 2
+    }
+  }
+}

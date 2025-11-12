@@ -1,0 +1,43 @@
+{
+  "productId": "3608988033",
+  "name": "Welten im Aufbruch: Eine Globalgeschichte der Antike",
+  "slug": "welten-im-aufbruch-eine-globalgeschichte-der-antik",
+  "description": "",
+  "shortDescription": "Welten im Aufbruch: Eine Globalgeschichte der Antike",
+  "price": "38,00",
+  "compareAtPrice": 43,
+  "images": [
+    "https://m.media-amazon.com/images/I/61m-2tTejmL._SL1000_.jpg",
+    "https://m.media-amazon.com/images/I/41-6NzR2fdL.jpg"
+  ],
+  "videos": [],
+  "category": "Antike & Vintage LED Lampe",
+  "tags": [
+    "lg",
+    "antike & vintage led lampe"
+  ],
+  "amazonUrl": "https://amazon.de/dp/3608988033/?tag=clickclickh0b-21",
+  "amazonASIN": "3608988033",
+  "affiliateId": "clickclickh0b-21",
+  "originalAmazonTitle": "Welten im Aufbruch: Eine Globalgeschichte der Antike",
+  "amazonPrice": "38,00€",
+  "amazonRating": 4.4,
+  "amazonReviewCount": 25,
+  "brand": "LG",
+  "seo": {
+    "title": "",
+    "description": "",
+    "keywords": []
+  },
+  "reviews": {
+    "averageRating": 4.4,
+    "totalReviews": 25,
+    "breakdown": {
+      "5": 60,
+      "4": 25,
+      "3": 10,
+      "2": 3,
+      "1": 2
+    }
+  }
+}

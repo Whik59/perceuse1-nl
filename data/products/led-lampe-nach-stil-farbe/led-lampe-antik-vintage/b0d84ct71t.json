@@ -1,0 +1,42 @@
+{
+  "productId": "B0D84CT71T",
+  "name": "Pompeii [dt./OV]",
+  "slug": "pompeii-dtov",
+  "description": "",
+  "shortDescription": "Pompeii [dt./OV]",
+  "price": "3,99",
+  "compareAtPrice": 4,
+  "images": [
+    "https://m.media-amazon.com/images/I/91z4RcL+o6L._AC_UY218_.jpg"
+  ],
+  "videos": [],
+  "category": "Antike & Vintage LED Lampe",
+  "tags": [
+    "pompeii",
+    "antike & vintage led lampe"
+  ],
+  "amazonUrl": "https://amazon.de/dp/B0D84CT71T/?tag=clickclickh0b-21",
+  "amazonASIN": "B0D84CT71T",
+  "affiliateId": "clickclickh0b-21",
+  "originalAmazonTitle": "Pompeii [dt./OV]",
+  "amazonPrice": "3,99€",
+  "amazonRating": 4.1,
+  "amazonReviewCount": 61,
+  "brand": "Pompeii",
+  "seo": {
+    "title": "",
+    "description": "",
+    "keywords": []
+  },
+  "reviews": {
+    "averageRating": 4.1,
+    "totalReviews": 61,
+    "breakdown": {
+      "5": 60,
+      "4": 25,
+      "3": 10,
+      "2": 3,
+      "1": 2
+    }
+  }
+}

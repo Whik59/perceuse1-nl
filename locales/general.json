@@ -1,574 +1,573 @@
 {
   "categories": {
-    "browseAll": "Alle categorieën bekijken",
-    "discoverNow": "Nu ontdekken",
-    "noProducts": "Geen producten beschikbaar in deze categorie",
-    "loading": "Categorieën laden...",
-    "error": "Fout bij het laden van categorieën",
-    "collectionsAvailable": "Beschikbare collecties",
-    "discover": "Ontdekken",
-    "subcategories": "Subcategorieën",
-    "popular": "Populair",
-    "rating": "Beoordeling",
-    "products": "Producten",
-    "viewAll": "Alles bekijken",
-    "showMore": "Meer tonen",
-    "showLess": "Minder tonen",
-    "filterBy": "Filteren op",
-    "sortBy": "Sorteren op",
-    "priceRange": "Prijsbereik",
-    "inStock": "Op voorraad",
-    "onSale": "In de aanbieding",
-    "newArrivals": "Nieuw",
-    "bestSellers": "Bestsellers",
-    "topRated": "Best beoordeeld",
-    "searchPlaceholder": "Zoeken in categorieën...",
-    "allSubcategories": "Alle subcategorieën",
-    "subcategoriesDescription": "Ontdek alle beschikbare subcategorieën",
-    "needHelp": "Hulp nodig?",
-    "backToHome": "Terug naar home",
-    "exploreBySpecialty": "Verken per specialiteit",
-    "refineSearch": "Verfijn uw zoekopdracht met onze gespecialiseerde subcategorieën",
-    "viewCollection": "Collectie bekijken",
-    "priceAscending": "Prijs: laag naar hoog",
-    "priceDescending": "Prijs: hoog naar laag",
-    "productsFound": "Producten gevonden",
-    "productFound": "Product gevonden",
-    "allSpecialtiesIncluded": "(alle specialiteiten inbegrepen)",
-    "minimumRating": "Minimum beoordeling",
-    "allRatings": "Alle beoordelingen",
-    "fourStarsAndUp": "4★ en hoger",
-    "threeStarsAndUp": "3★ en hoger",
-    "twoStarsAndUp": "2★ en hoger",
-    "inStockOnly": "Alleen op voorraad",
-    "noProductsFound": "Geen producten gevonden",
-    "modifyFilters": "Probeer uw filters aan te passen of ontdek onze andere categorieën",
-    "viewMoreProducts": "Meer producten bekijken",
-    "relatedTerms": "Gerelateerde termen",
-    "collections": "Collecties",
-    "mostPopularCategories": "Meest populaire categorieën",
-    "discoverCollections": "Ontdek onze zorgvuldig geselecteerde collecties voor alle smaken",
-    "viewAllCategories": "Alle categorieën bekijken",
-    "availableCategories": "Beschikbare categorieën",
-    "viewAllSubcategories": "Bekijk alle subcategorieën",
-    "subcategoriesCount": "{count} subcategorieën",
-    "clickToShowAdvice": "Klik om advies te tonen",
-    "clickToShowContent": "Klik om inhoud te tonen"
+    "browseAll": "Alle Kategorien anzeigen",
+    "discoverNow": "Jetzt entdecken",
+    "noProducts": "Keine Produkte in dieser Kategorie verfügbar",
+    "loading": "Kategorien werden geladen...",
+    "error": "Fehler beim Laden der Kategorien",
+    "collectionsAvailable": "Verfügbare Kollektionen",
+    "discover": "Entdecken",
+    "subcategories": "Unterkategorien",
+    "popular": "Beliebt",
+    "rating": "Bewertung",
+    "products": "Produkte",
+    "viewAll": "Alle anzeigen",
+    "showMore": "Mehr anzeigen",
+    "showLess": "Weniger anzeigen",
+    "filterBy": "Filtern nach",
+    "sortBy": "Sortieren nach",
+    "priceRange": "Preisspanne",
+    "inStock": "Auf Lager",
+    "onSale": "Im Angebot",
+    "newArrivals": "Neu",
+    "bestSellers": "Bestseller",
+    "topRated": "Am besten bewertet",
+    "searchPlaceholder": "In Kategorien suchen...",
+    "allSubcategories": "Alle Unterkategorien",
+    "subcategoriesDescription": "Entdecken Sie alle verfügbaren Unterkategorien",
+    "needHelp": "Brauchen Sie Hilfe?",
+    "backToHome": "Zurück zur Startseite",
+    "exploreBySpecialty": "Nach Spezialität erkunden",
+    "refineSearch": "Verfeinern Sie Ihre Suche mit unseren spezialisierten Unterkategorien",
+    "viewCollection": "Kollektion anzeigen",
+    "priceAscending": "Preis: niedrig bis hoch",
+    "priceDescending": "Preis: hoch bis niedrig",
+    "productsFound": "Produkte gefunden",
+    "productFound": "Produkt gefunden",
+    "allSpecialtiesIncluded": "(alle Spezialitäten enthalten)",
+    "minimumRating": "Mindestbewertung",
+    "allRatings": "Alle Bewertungen",
+    "fourStarsAndUp": "4★ und höher",
+    "threeStarsAndUp": "3★ und höher",
+    "twoStarsAndUp": "2★ und höher",
+    "inStockOnly": "Nur auf Lager",
+    "noProductsFound": "Keine Produkte gefunden",
+    "modifyFilters": "Versuchen Sie, Ihre Filter anzupassen oder entdecken Sie unsere anderen Kategorien",
+    "viewMoreProducts": "Mehr Produkte anzeigen",
+    "relatedTerms": "Verwandte Begriffe",
+    "collections": "Kollektionen",
+    "mostPopularCategories": "Beliebteste Kategorien",
+    "discoverCollections": "Entdecken Sie unsere sorgfältig ausgewählten Kollektionen für jeden Geschmack",
+    "viewAllCategories": "Alle Kategorien anzeigen",
+    "availableCategories": "Verfügbare Kategorien",
+    "viewAllSubcategories": "Alle Unterkategorien anzeigen",
+    "subcategoriesCount": "{count} Unterkategorien",
+    "clickToShowAdvice": "Klicken Sie, um Rat anzuzeigen",
+    "clickToShowContent": "Klicken Sie, um Inhalte anzuzeigen"
   },
   "navigation": {
-    "home": "Home",
-    "products": "Producten",
-    "categories": "Categorieën",
-    "about": "Over ons",
-    "cart": "Winkelwagen",
-    "checkout": "Afrekenen",
-    "account": "Mijn account",
-    "contact": "Contact"
+    "home": "Startseite",
+    "products": "Produkte",
+    "categories": "Kategorien",
+    "about": "Über uns",
+    "cart": "Warenkorb",
+    "checkout": "Zur Kasse",
+    "account": "Mein Konto",
+    "contact": "Kontakt"
   },
   "product": {
-    "description": "Beschrijving",
-    "specifications": "Specificaties",
-    "customerReviews": "Klantbeoordelingen",
-    "faq": "Veelgestelde vragen",
-    "quickReview": "Onze beoordeling in 30 seconden",
+    "description": "Beschreibung",
+    "specifications": "Spezifikationen",
+    "customerReviews": "Kundenbewertungen",
+    "faq": "Häufig gestellte Fragen",
+    "quickReview": "Unsere Bewertung in 30 Sekunden",
     "reviewAnalysis": "Analyse",
-    "reviewAnalysisSummary": "Volledige productanalyse",
-    "reviewAnalysisStrengths": "Sterke punten",
-    "reviewAnalysisWeaknesses": "Punten om te verbeteren",
-    "expertReview": "Expert beoordeling",
-    "pros": "Sterke punten",
-    "cons": "Zwakke punten",
-    "reviewAnalysisDetailed": "Gedetailleerde analyse",
-    "reviewAnalysisRecommendation": "Aanbeveling",
-    "reviewAnalysisValue": "Prijs-kwaliteitverhouding",
-    "reviewAnalysisFinalVerdict": "Ons eindverdict",
+    "reviewAnalysisSummary": "Vollständige Produktanalyse",
+    "reviewAnalysisStrengths": "Stärken",
+    "reviewAnalysisWeaknesses": "Verbesserungspunkte",
+    "expertReview": "Expertenbewertung",
+    "pros": "Vorteile",
+    "cons": "Nachteile",
+    "reviewAnalysisDetailed": "Detaillierte Analyse",
+    "reviewAnalysisRecommendation": "Empfehlung",
+    "reviewAnalysisValue": "Preis-Leistungs-Verhältnis",
+    "reviewAnalysisFinalVerdict": "Unser Endurteil",
     "heroReviews": {
-      "title": "Onze diepgaande test",
+      "title": "Unser umfassender Test",
       "subtitle": ""
     },
-    "alsoLike": "U vindt dit misschien ook leuk",
-    "buyNow": "Nu kopen",
-    "viewProduct": "Bekijken",
+    "alsoLike": "Das könnte Ihnen auch gefallen",
+    "buyNow": "Jetzt kaufen",
+    "viewProduct": "Anzeigen",
     "whyChoose": {
-      "title": "Waarom kiezen voor {productTitle}",
-      "subtitle": "Ontdek de belangrijkste functies en voordelen van dit product"
+      "title": "Warum {productTitle} wählen",
+      "subtitle": "Entdecken Sie die wichtigsten Funktionen und Vorteile dieses Produkts"
     },
-    "overallAssessment": "Algemene beoordeling",
-    "pointsToConsider": "Punten om te overwegen",
-    "finalRecommendation": "Laatste aanbeveling",
-    "targetAudience": "Doelgroep",
+    "overallAssessment": "Gesamtbewertung",
+    "pointsToConsider": "Zu beachtende Punkte",
+    "finalRecommendation": "Letzte Empfehlung",
+    "targetAudience": "Zielgruppe",
     "loading": "Laden...",
-    "notFound": "Product niet gevonden",
-    "notFoundDescription": "Het gezochte product is niet beschikbaar",
-    "viewersCount": "Personen bekijken dit product",
-    "lastOrderBy": "Laatste bestelling door",
-    "temporarilyUnavailable": "Tijdelijk niet beschikbaar",
-    "limitedStock": "Beperkte voorraad",
-    "remaining": "over",
-    "inStock": "Op voorraad",
-    "savings": "Besparing van",
-    "paymentInstallments": "Betalen in termijnen",
-    "secureTransaction": "Veilige transactie",
-    "delivery48h": "Levering binnen 48 uur",
-    "outOfStock": "Niet op voorraad",
-    "offer24h": "24 uur aanbieding",
-    "checkAvailability": "Beschikbaarheid controleren",
-    "quantity": "Hoeveelheid",
-    "redirecting": "Doorverwijzen...",
-    "buyOnAmazon": "Kopen",
-    "favorites": "Favorieten",
-    "share": "Delen",
-    "technicalSpecifications": "Technische specificaties",
-    "noSpecifications": "Geen specificaties beschikbaar voor dit product",
-    "frequentlyAskedQuestions": "Veelgestelde vragen",
-    "basedOnReviews": "Gebaseerd op",
-    "reviews": "beoordelingen",
-    "review": "beoordeling",
-    "verifiedPurchase": "Geverifieerde aankoop",
-    "verifiedPositiveReviews": "{count} geverifieerde positieve beoordelingen",
-    "clientsRecommend": "klanten bevelen dit product aan",
-    "similarProductsLoading": "Vergelijkbare producten laden...",
-    "limitedOffer": "Beperkte aanbieding",
-    "expiresIn": "Verloopt over",
-    "addToCartForDiscount": "Klik hieronder",
-    "cartDiscountDisclaimer": "Product toevoegen aan winkelwagen = 30% korting!",
-    "quickPreview": "Snelle voorvertoning",
-    "saveAmount": "Bespaar {amount}",
-    "filters": "Filters",
-    "products": "Producten",
-    "product": "product",
-    "productPlural": "producten",
-    "showDetails": "Bekijk details",
-    "hideDetails": "Verberg details",
+    "notFound": "Produkt nicht gefunden",
+    "notFoundDescription": "Das gesuchte Produkt ist nicht verfügbar",
+    "viewersCount": "Personen sehen sich dieses Produkt an",
+    "lastOrderBy": "Letzte Bestellung von",
+    "temporarilyUnavailable": "Vorübergehend nicht verfügbar",
+    "limitedStock": "Begrenzte Verfügbarkeit",
+    "remaining": "verbleibend",
+    "inStock": "Auf Lager",
+    "savings": "Ersparnis von",
+    "paymentInstallments": "Ratenzahlung",
+    "secureTransaction": "Sichere Transaktion",
+    "delivery48h": "Lieferung innerhalb von 48 Stunden",
+    "outOfStock": "Nicht auf Lager",
+    "offer24h": "24-Stunden-Angebot",
+    "checkAvailability": "Verfügbarkeit prüfen",
+    "quantity": "Menge",
+    "redirecting": "Weiterleitung...",
+    "buyOnAmazon": "Kaufen",
+    "favorites": "Favoriten",
+    "share": "Teilen",
+    "technicalSpecifications": "Technische Spezifikationen",
+    "noSpecifications": "Keine Spezifikationen für dieses Produkt verfügbar",
+    "frequentlyAskedQuestions": "Häufig gestellte Fragen",
+    "basedOnReviews": "Basierend auf",
+    "reviews": "Bewertungen",
+    "review": "Bewertung",
+    "verifiedPurchase": "Verifizierter Kauf",
+    "verifiedPositiveReviews": "{count} verifizierte positive Bewertungen",
+    "clientsRecommend": "Kunden empfehlen dieses Produkt",
+    "similarProductsLoading": "Ähnliche Produkte werden geladen...",
+    "limitedOffer": "Begrenztes Angebot",
+    "expiresIn": "Läuft ab in",
+    "addToCartForDiscount": "Klicken Sie unten",
+    "cartDiscountDisclaimer": "Produkt zum Warenkorb hinzufügen = 30% Rabatt!",
+    "quickPreview": "Schnelle Vorschau",
+    "saveAmount": "Sparen Sie {amount}",
+    "filters": "Filter",
+    "products": "Produkte",
+    "product": "Produkt",
+    "productPlural": "Produkte",
+    "showDetails": "Details anzeigen",
+    "hideDetails": "Details ausblenden",
     "sort": {
-      "newest": "Nieuwste",
-      "priceLow": "Prijs: laag naar hoog",
-      "priceHigh": "Prijs: hoog naar laag",
-      "rating": "Best beoordeeld"
+      "newest": "Neueste",
+      "priceLow": "Preis: niedrig bis hoch",
+      "priceHigh": "Preis: hoch bis niedrig",
+      "rating": "Am besten bewertet"
     },
-    "priceRange": "Prijsbereik",
-    "minRating": "Minimum beoordeling",
-    "allRatings": "Alle beoordelingen",
-    "4stars": "4 sterren en hoger",
-    "3stars": "3 sterren en hoger",
-    "2stars": "2 sterren en hoger",
-    "1star": "1 ster en hoger",
-    "availability": "Beschikbaarheid",
-    "noProducts": "Geen producten beschikbaar",
-    "noProductsDescription": "Geen producten gevonden die overeenkomen met de geselecteerde filters"
+    "priceRange": "Preisspanne",
+    "minRating": "Mindestbewertung",
+    "allRatings": "Alle Bewertungen",
+    "4stars": "4 Sterne und höher",
+    "3stars": "3 Sterne und höher",
+    "2stars": "2 Sterne und höher",
+    "1star": "1 Stern und höher",
+    "availability": "Verfügbarkeit",
+    "noProducts": "Keine Produkte verfügbar",
+    "noProductsDescription": "Keine Produkte gefunden, die den ausgewählten Filtern entsprechen"
   },
   "common": {
-    "close": "Sluiten",
-    "cancel": "Annuleren",
-    "confirm": "Bevestigen",
+    "close": "Schließen",
+    "cancel": "Abbrechen",
+    "confirm": "Bestätigen",
     "loading": "Laden...",
-    "error": "Er is een fout opgetreden",
-    "home": "Home",
-    "linkCopied": "Link gekopieerd",
-    "qualityExceptional": "Uitzonderlijke kwaliteit",
-    "amazonShipping": "Amazon levering"
+    "error": "Ein Fehler ist aufgetreten",
+    "home": "Startseite",
+    "linkCopied": "Link kopiert",
+    "qualityExceptional": "Außergewöhnliche Qualität",
+    "amazonShipping": "Amazon Lieferung"
   },
   "homepage": {
-    "title": "Home",
+    "title": "Startseite",
     "loading": "Laden...",
     "whyChooseUs": {
-      "title": "Waarom ons kiezen?",
+      "title": "Warum uns wählen?",
       "advantage2": {
-        "title": "Snelle levering",
-        "description": "Gratis levering binnen 24-48 uur in heel Nederland. Uw tevredenheid is onze prioriteit, daarom garanderen wij snelle en veilige leveringen."
+        "title": "Schnelle Lieferung",
+        "description": "Kostenloser Versand innerhalb von 24-48 Stunden in ganz Deutschland. Ihre Zufriedenheit ist unsere Priorität, daher garantieren wir schnelle und sichere Lieferungen."
       },
       "advantage4": {
-        "title": "Uitgebreide garantie",
-        "description": "2 jaar garantie op al onze producten. Uw tevredenheid is gegarandeerd met onze eersteklas klantenservice."
+        "title": "Umfassende Garantie",
+        "description": "2 Jahre Garantie auf alle unsere Produkte. Ihre Zufriedenheit ist mit unserem erstklassigen Kundenservice garantiert."
       },
       "comparison": {
-        "title": "Vergelijking met de concurrentie",
-        "us": "Wij",
-        "others": "Anderen",
-        "criteria": "Criteria",
-        "quality": "Kwaliteit",
-        "standardQuality": "Standaardkwaliteit",
-        "fastShipping": "Snelle levering 24u",
-        "slowShipping": "Langzame levering 5-7 dagen",
-        "warranty": "Garantie 2 jaar",
-        "limitedWarranty": "Beperkte garantie",
-        "support": "Gespecialiseerde ondersteuning",
-        "basicSupport": "Basisondersteuning",
-        "tableFooter": "Vergelijking van de {count} beste {categoryName} gebaseerd op specificaties en klantbeoordelingen. Klik op een regel om het product te bekijken. Prijzen kunnen variëren."
+        "title": "Vergleich mit der Konkurrenz",
+        "us": "Wir",
+        "others": "Andere",
+        "criteria": "Kriterien",
+        "quality": "Qualität",
+        "standardQuality": "Standardqualität",
+        "fastShipping": "Schnelle Lieferung 24h",
+        "slowShipping": "Langsame Lieferung 5-7 Tage",
+        "warranty": "Garantie 2 Jahre",
+        "limitedWarranty": "Begrenzte Garantie",
+        "support": "Spezialisierter Support",
+        "basicSupport": "Basis-Support",
+        "tableFooter": "Vergleich der {count} besten {categoryName} basierend auf Spezifikationen und Kundenbewertungen. Klicken Sie auf eine Zeile, um das Produkt anzuzeigen. Preise können variieren."
       }
     }
   },
   "errors": {
-    "somethingWrong": "Er is iets misgegaan",
-    "tryAgain": "Opnieuw proberen",
-    "pageNotFound": "Pagina niet gevonden",
-    "productNotFound": "Product niet gevonden",
-    "categoryNotFound": "Categorie niet gevonden",
-    "amazonRedirectError": "Fout bij doorverwijzing naar Amazon",
-    "amazonUnavailable": "Amazon niet beschikbaar",
+    "somethingWrong": "Etwas ist schief gelaufen",
+    "tryAgain": "Erneut versuchen",
+    "pageNotFound": "Seite nicht gefunden",
+    "productNotFound": "Produkt nicht gefunden",
+    "categoryNotFound": "Kategorie nicht gefunden",
+    "amazonRedirectError": "Fehler bei der Weiterleitung zu Amazon",
+    "amazonUnavailable": "Amazon nicht verfügbar",
     "404": {
       "title": "404",
-      "heading": "Pagina niet gevonden",
-      "description": "Sorry, we konden de gezochte pagina niet vinden. Deze is mogelijk verplaatst, verwijderd of bestaat niet.",
-      "goHome": "Terug naar home",
-      "browseCategories": "Categorieën bekijken",
-      "helpText": "Als u denkt dat dit een fout is, neem dan contact op met ons ondersteuningsteam."
+      "heading": "Seite nicht gefunden",
+      "description": "Entschuldigung, wir konnten die gesuchte Seite nicht finden. Sie wurde möglicherweise verschoben, gelöscht oder existiert nicht.",
+      "goHome": "Zurück zur Startseite",
+      "browseCategories": "Kategorien durchsuchen",
+      "helpText": "Wenn Sie glauben, dass dies ein Fehler ist, kontaktieren Sie bitte unser Support-Team."
     }
   },
   "search": {
-    "placeholder": "Zoeken naar producten...",
-    "noResults": "Geen producten gevonden",
-    "searchFor": "Zoeken naar producten",
-    "suggestions": "Suggesties:",
-    "all": "Alles",
-    "products": "Producten",
-    "categories": "Categorieën",
-    "searching": "Zoeken...",
-    "noResultsFound": "Geen resultaten gevonden",
-    "tryOtherKeywords": "Probeer andere zoektermen of ontdek onze categorieën",
-    "viewAllCategories": "Alle categorieën bekijken",
+    "placeholder": "Nach Produkten suchen...",
+    "noResults": "Keine Produkte gefunden",
+    "searchFor": "Nach Produkten suchen",
+    "suggestions": "Vorschläge:",
+    "all": "Alle",
+    "products": "Produkte",
+    "categories": "Kategorien",
+    "searching": "Suchen...",
+    "noResultsFound": "Keine Ergebnisse gefunden",
+    "tryOtherKeywords": "Versuchen Sie andere Suchbegriffe oder entdecken Sie unsere Kategorien",
+    "viewAllCategories": "Alle Kategorien anzeigen",
     "loading": "Laden..."
   },
   "comparison": {
-    "title": "Beoordelingen, tests: de beste {categoryName}",
-    "compareProducts": "Producten vergelijken",
-    "specifications": "Specificaties",
-    "price": "Prijs",
-    "rating": "Beoordeling",
-    "availability": "Beschikbaarheid",
-    "description": "Vergelijking van de {count} beste {categoryName} gebaseerd op specificaties en klantbeoordelingen. Klik op een regel om het product te bekijken. Prijzen kunnen variëren.",
-    "clickToView": "Klik op een regel om het product te bekijken",
-    "pricesMayVary": "Prijzen kunnen variëren",
-    "productsFallback": "producten"
+    "title": "Bewertungen, Tests: die besten {categoryName}",
+    "compareProducts": "Produkte vergleichen",
+    "specifications": "Spezifikationen",
+    "price": "Preis",
+    "rating": "Bewertung",
+    "availability": "Verfügbarkeit",
+    "description": "Vergleich der {count} besten {categoryName} basierend auf Spezifikationen und Kundenbewertungen. Klicken Sie auf eine Zeile, um das Produkt anzuzeigen. Preise können variieren.",
+    "clickToView": "Klicken Sie auf eine Zeile, um das Produkt anzuzeigen",
+    "pricesMayVary": "Preise können variieren",
+    "productsFallback": "Produkte"
   },
   "header": {
     "premium": "PREMIUM",
-    "partner": "Amazon partner",
-    "madeInGermany": "Gemaakt in Europa",
-    "verified": "Geverifieerd",
+    "partner": "Amazon Partner",
+    "madeInGermany": "Hergestellt in Europa",
+    "verified": "Verifiziert",
     "rating": "4,9/5",
     "search": {
-      "placeholder": "Zoeken naar producten..."
+      "placeholder": "Nach Produkten suchen..."
     },
-    "support": "Ondersteuning",
+    "support": "Support",
     "cart": {
-      "title": "Mijn winkelwagen"
+      "title": "Mein Warenkorb"
     }
   },
   "social": {
-    "shareProduct": "Dit product delen",
-    "followUs": "Volg ons",
-    "customerReviews": "Amazon klantbeoordelingen"
+    "shareProduct": "Dieses Produkt teilen",
+    "followUs": "Folgen Sie uns",
+    "customerReviews": "Amazon Kundenbewertungen"
   },
   "urgency": {
-    "orderInNext": "Bestel in de komende",
-    "hours": "Uren",
+    "orderInNext": "Bestellen Sie in den nächsten",
+    "hours": "Stunden",
     "minutes": "Minuten",
-    "toReceiveBy": "om te ontvangen voor",
-    "popularChoice": "Populaire keuze",
+    "toReceiveBy": "um zu erhalten bis",
+    "popularChoice": "Beliebte Wahl",
     "bestSeller": "Bestseller",
-    "almostSoldOut": "Bijna uitverkocht",
-    "amazonPrime": "Amazon Prime levering beschikbaar",
-    "freeShipping": "Gratis levering",
-    "cartDiscount": "-30% als u het binnen 5 minuten aan uw winkelwagen toevoegt!"
+    "almostSoldOut": "Fast ausverkauft",
+    "amazonPrime": "Amazon Prime Lieferung verfügbar",
+    "freeShipping": "Kostenloser Versand",
+    "cartDiscount": "-30% wenn Sie es innerhalb von 5 Minuten zu Ihrem Warenkorb hinzufügen!"
   },
   "amazon": {
-    "buyOnAmazon": "Kopen op Amazon",
-    "buyNow": "Nu kopen",
-    "viewOnAmazon": "Bekijken op Amazon",
-    "priceOnAmazon": "Prijs op Amazon",
-    "onAmazon": "op Amazon",
-    "affiliateNotice": "Als Amazon partner verdienen wij aan in aanmerking komende aankopen.",
-    "redirecting": "Doorverwijzen naar Amazon...",
-    "openInNewTab": "Openen in nieuw tabblad",
-    "viaAmazon": "via Amazon",
+    "buyOnAmazon": "Bei Amazon kaufen",
+    "buyNow": "Jetzt kaufen",
+    "viewOnAmazon": "Bei Amazon anzeigen",
+    "priceOnAmazon": "Preis bei Amazon",
+    "onAmazon": "bei Amazon",
+    "affiliateNotice": "Als Amazon-Partner verdienen wir an qualifizierten Käufen.",
+    "redirecting": "Weiterleitung zu Amazon...",
+    "openInNewTab": "In neuem Tab öffnen",
+    "viaAmazon": "über Amazon",
     "amazonLogo": "/Amazon_icon.svg"
   },
   "banner": {
-    "discount": "Korting",
-    "clientReviews": "Klantbeoordelingen",
-    "ordersDelivered": "Bestellingen geleverd",
-    "amazonPartenaire": "Amazon partner",
-    "madeInGermany": "Gemaakt in Duitsland",
-    "qualityAssured": "Gegarandeerde kwaliteit",
-    "fastDelivery": "Snelle levering",
-    "securePayment": "Veilige betaling",
-    "customerSupport": "Klantenservice 24/7",
-    "freeReturns": "Gratis retourneren",
-    "emergencyDiscount": "-30% op alle producten",
-    "timeLeft": "Resterende tijd",
-    "hours": "Uur",
+    "discount": "Rabatt",
+    "clientReviews": "Kundenbewertungen",
+    "ordersDelivered": "Bestellungen geliefert",
+    "amazonPartenaire": "Amazon Partner",
+    "madeInGermany": "Hergestellt in Deutschland",
+    "qualityAssured": "Geprüfte Qualität",
+    "fastDelivery": "Schnelle Lieferung",
+    "securePayment": "Sichere Zahlung",
+    "customerSupport": "Kundenservice 24/7",
+    "freeReturns": "Kostenlose Rücksendung",
+    "emergencyDiscount": "-30% auf alle Produkte",
+    "timeLeft": "Verbleibende Zeit",
+    "hours": "Stunde",
     "minutes": "Min",
-    "seconds": "Sec",
-    "discountAllProducts": "-30% op alle producten"
+    "seconds": "Sek",
+    "discountAllProducts": "-30% auf alle Produkte"
   },
   "support": {
-    "title": "Klantenservice",
-    "subtitle": "Wij zijn er om u te helpen met al uw vragen",
+    "title": "Kundenservice",
+    "subtitle": "Wir sind da, um Ihnen bei all Ihren Fragen zu helfen",
     "faq": {
-      "title": "Veelgestelde vragen",
+      "title": "Häufig gestellte Fragen",
       "deliveryTime": {
-        "question": "Hoe lang duurt de levering?",
-        "answer": "De leveringstijd hangt af van uw locatie. Voor Nederland duurt standaard levering 2-3 werkdagen. Voor andere Europese landen is de levertijd 3-5 werkdagen. Bestellingen worden binnen 24 uur (werkdagen) verwerkt en u ontvangt een bevestigingsmail met het trackingnummer."
+        "question": "Wie lange dauert die Lieferung?",
+        "answer": "Die Lieferzeit hängt von Ihrem Standort ab. Für Deutschland beträgt die Standardlieferung 2-3 Werktage. Für andere europäische Länder beträgt die Lieferzeit 3-5 Werktage. Bestellungen werden innerhalb von 24 Stunden (Werktage) bearbeitet und Sie erhalten eine Bestätigungs-E-Mail mit der Sendungsnummer."
       },
       "returns": {
-        "question": "Wat is het retourbeleid?",
-        "answer": "Wij bieden een tevredenheidsgarantie van 30 dagen. U kunt uw producten in de originele verpakking retourneren als u niet volledig tevreden bent. Retourkosten zijn voor uw rekening, tenzij er sprake is van een fabricagefout. De terugbetaling wordt binnen 5-7 werkdagen na ontvangst van het product verwerkt."
+        "question": "Wie ist die Rückgaberichtlinie?",
+        "answer": "Wir bieten eine Zufriedenheitsgarantie von 30 Tagen. Sie können Ihre Produkte in der Originalverpackung zurücksenden, wenn Sie nicht vollständig zufrieden sind. Die Rücksendekosten gehen zu Ihren Lasten, es sei denn, es liegt ein Herstellungsfehler vor. Die Rückerstattung wird innerhalb von 5-7 Werktagen nach Erhalt des Produkts bearbeitet."
       },
       "warranty": {
-        "question": "Welke garantie hebben de producten?",
-        "answer": "Al onze producten hebben een fabrieksgarantie van 2 jaar die fabricagefouten en technische problemen dekt die niet door de gebruiker zijn veroorzaakt. Deze garantie vult uw wettelijke consumentenrechten aan. Bewaar uw factuur en neem contact op met onze klantenservice om de garantie in te dienen."
+        "question": "Welche Garantie haben die Produkte?",
+        "answer": "Alle unsere Produkte haben eine Herstellergarantie von 2 Jahren, die Herstellungsfehler und technische Probleme abdeckt, die nicht vom Benutzer verursacht wurden. Diese Garantie ergänzt Ihre gesetzlichen Verbraucherrechte. Bewahren Sie Ihre Rechnung auf und kontaktieren Sie unseren Kundenservice, um die Garantie geltend zu machen."
       },
       "payment": {
-        "question": "Welke betaalmethoden accepteert u?",
-        "answer": "Wij accepteren alle gangbare credit- en debetkaarten (Visa, Mastercard, American Express), PayPal, bankoverschrijving en betaling bij levering. Alle betalingen worden veilig verwerkt via Amazon en garanderen maximale veiligheid voor uw transacties."
+        "question": "Welche Zahlungsmethoden akzeptieren Sie?",
+        "answer": "Wir akzeptieren alle gängigen Kredit- und Debitkarten (Visa, Mastercard, American Express), PayPal, Banküberweisung und Zahlung bei Lieferung. Alle Zahlungen werden sicher über Amazon verarbeitet und garantieren maximale Sicherheit für Ihre Transaktionen."
       },
       "tracking": {
-        "question": "Hoe kan ik mijn bestelling volgen?",
-        "answer": "Zodra uw bestelling is verwerkt, ontvangt u een bevestigingsmail met het trackingnummer. U kunt uw pakket direct volgen op de Amazon website of met het trackingnummer op de website van de vervoerder. U kunt ook contact opnemen met onze klantenservice voor updates."
+        "question": "Wie kann ich meine Bestellung verfolgen?",
+        "answer": "Sobald Ihre Bestellung bearbeitet wurde, erhalten Sie eine Bestätigungs-E-Mail mit der Sendungsnummer. Sie können Ihr Paket direkt auf der Amazon-Website verfolgen oder mit der Sendungsnummer auf der Website des Transportunternehmens. Sie können auch unseren Kundenservice für Updates kontaktieren."
       }
     },
     "contact": {
-      "title": "Neem contact met ons op",
-      "subjectLabel": "Onderwerp",
-      "subjectPlaceholder": "Selecteer een onderwerp",
-      "emailLabel": "Uw e-mail",
-      "emailPlaceholder": "uw@email.nl",
-      "messageLabel": "Bericht",
-      "messagePlaceholder": "Beschrijf uw vraag hier...",
-      "sendWhatsApp": "Versturen via WhatsApp",
-      "whatsappResponse": "Wij reageren snel via WhatsApp",
+      "title": "Kontaktieren Sie uns",
+      "subjectLabel": "Betreff",
+      "subjectPlaceholder": "Wählen Sie ein Thema",
+      "emailLabel": "Ihre E-Mail",
+      "messageLabel": "Nachricht",
+      "messagePlaceholder": "Beschreiben Sie hier Ihre Frage...",
+      "sendWhatsApp": "Über WhatsApp senden",
+      "whatsappResponse": "Wir antworten schnell über WhatsApp",
       "subjects": {
-        "order": "Vraag over een bestelling",
-        "refund": "Verzoek om terugbetaling",
-        "exchange": "Product omwisselen",
-        "quality": "Kwaliteitsprobleem",
-        "delivery": "Vraag over levering",
-        "other": "Anders"
+        "order": "Frage zu einer Bestellung",
+        "refund": "Rückerstattungsanfrage",
+        "exchange": "Produkt umtauschen",
+        "quality": "Qualitätsproblem",
+        "delivery": "Frage zur Lieferung",
+        "other": "Sonstiges"
       }
     }
   },
   "cart": {
-    "title": "Mijn winkelwagen",
-    "addToCart": "Toevoegen aan winkelwagen",
-    "yourCart": "Uw winkelwagen",
-    "cartEmpty": "Uw winkelwagen is leeg",
-    "continueShopping": "Verder winkelen",
-    "removeItem": "Verwijderen",
-    "updateQuantity": "Hoeveelheid aanpassen",
-    "subtotal": "Subtotaal",
-    "shipping": "Verzending",
-    "total": "Totaal",
-    "proceedToCheckout": "Naar de kassa",
+    "title": "Mein Warenkorb",
+    "addToCart": "In den Warenkorb",
+    "yourCart": "Ihr Warenkorb",
+    "cartEmpty": "Ihr Warenkorb ist leer",
+    "continueShopping": "Weiter einkaufen",
+    "removeItem": "Entfernen",
+    "updateQuantity": "Menge anpassen",
+    "subtotal": "Zwischensumme",
+    "shipping": "Versand",
+    "total": "Gesamt",
+    "proceedToCheckout": "Zur Kasse",
     "empty": {
-      "title": "Uw winkelwagen is leeg",
-      "description": "Voeg producten toe aan uw winkelwagen om door te gaan",
-      "button": "Terug naar de winkel"
+      "title": "Ihr Warenkorb ist leer",
+      "description": "Fügen Sie Produkte zu Ihrem Warenkorb hinzu, um fortzufahren",
+      "button": "Zurück zum Shop"
     },
-    "removeFromCart": "Verwijderen uit winkelwagen",
-    "quantity": "Hoeveelheid",
-    "price": "Prijs",
-    "added": "Toegevoegd aan winkelwagen",
-    "removed": "Verwijderd uit winkelwagen",
-    "updated": "Winkelwagen bijgewerkt",
-    "checkout": "Afrekenen",
-    "discountCode": "Kortingscode",
-    "applyDiscount": "Toepassen",
-    "discountApplied": "Code {code} toegepast",
-    "invalidDiscount": "Ongeldige kortingscode",
-    "discountError": "Er is een fout opgetreden",
-    "reduction": "Korting",
-    "freeShipping": "Gratis",
+    "removeFromCart": "Aus Warenkorb entfernen",
+    "quantity": "Menge",
+    "price": "Preis",
+    "added": "Zum Warenkorb hinzugefügt",
+    "removed": "Aus Warenkorb entfernt",
+    "updated": "Warenkorb aktualisiert",
+    "checkout": "Zur Kasse",
+    "discountCode": "Rabattcode",
+    "applyDiscount": "Anwenden",
+    "discountApplied": "Code {code} angewendet",
+    "invalidDiscount": "Ungültiger Rabattcode",
+    "discountError": "Ein Fehler ist aufgetreten",
+    "reduction": "Rabatt",
+    "freeShipping": "Kostenlos",
     "crossedOutShipping": "€5,99",
     "orderCommand": "Bestellen",
-    "totalEstimated": "Geschat totaal",
-    "amazonNotice": "Eindprijs en verzendkosten op Amazon",
-    "buyOnAmazon": "Kopen",
-    "buyNow": "Nu kopen",
-    "viewFullSelection": "Mijn volledige winkelwagen bekijken",
-    "pageTitle": "Uw winkelwagen",
-    "pageSubtitle": "Uw geselecteerde producten - Direct kopen op Amazon",
-    "summary": "Samenvatting",
-    "items": "Artikelen",
-    "clearCart": "Winkelwagen legen",
-    "amazonPartenaire": "Kopen op Amazon",
-    "amazonPartenaireText": "Als Amazon partner verdienen wij aan in aanmerking komende aankopen.",
+    "totalEstimated": "Geschätzte Gesamtsumme",
+    "amazonNotice": "Endpreis und Versandkosten bei Amazon",
+    "buyOnAmazon": "Kaufen",
+    "buyNow": "Jetzt kaufen",
+    "viewFullSelection": "Meinen vollständigen Warenkorb anzeigen",
+    "pageTitle": "Ihr Warenkorb",
+    "pageSubtitle": "Ihre ausgewählten Produkte - Direkt bei Amazon kaufen",
+    "summary": "Zusammenfassung",
+    "items": "Artikel",
+    "clearCart": "Warenkorb leeren",
+    "amazonPartenaire": "Bei Amazon kaufen",
+    "amazonPartenaireText": "Als Amazon-Partner verdienen wir an qualifizierten Käufen.",
     "trustSignals": {
-      "freeShipping": "Gratis levering",
-      "securePayment": "Veilige betaling",
-      "freeReturns": "Gratis retourneren"
+      "freeShipping": "Kostenloser Versand",
+      "securePayment": "Sichere Zahlung",
+      "freeReturns": "Kostenlose Rücksendung"
     },
     "amazonButton": {
-      "buyNow": "Nu kopen",
-      "buyOnAmazon": "Kopen op Amazon",
-      "viaAmazon": "via Amazon",
+      "buyNow": "Jetzt kaufen",
+      "buyOnAmazon": "Bei Amazon kaufen",
+      "viaAmazon": "über Amazon",
       "amazonLogo": "/Amazon_icon.svg"
     }
   },
   "checkout": {
     "empty": {
-      "title": "Uw winkelwagen is leeg",
-      "description": "Voeg producten toe aan uw winkelwagen voordat u afrekent",
-      "button": "Onze producten ontdekken"
+      "title": "Ihr Warenkorb ist leer",
+      "description": "Fügen Sie Produkte zu Ihrem Warenkorb hinzu, bevor Sie zur Kasse gehen",
+      "button": "Unsere Produkte entdecken"
     },
-    "backToCart": "Terug naar winkelwagen",
-    "pageTitle": "Aankoop afronden",
-    "pageSubtitle": "U wordt doorverwezen naar Amazon om uw aankoop af te ronden",
+    "backToCart": "Zurück zum Warenkorb",
+    "pageTitle": "Kauf abschließen",
+    "pageSubtitle": "Sie werden zu Amazon weitergeleitet, um Ihren Kauf abzuschließen",
     "securePurchase": {
-      "title": "Veilige aankoop op Amazon",
-      "subtitle": "Geniet van de veiligheid en garanties van Amazon"
+      "title": "Sicherer Kauf bei Amazon",
+      "subtitle": "Genießen Sie die Sicherheit und Garantien von Amazon"
     },
     "benefits": {
-      "securePayment": "100% veilige betaling",
-      "fastShipping": "Snelle levering met Amazon Prime",
-      "allPayments": "Alle betaalmethoden geaccepteerd"
+      "securePayment": "100% sichere Zahlung",
+      "fastShipping": "Schnelle Lieferung mit Amazon Prime",
+      "allPayments": "Alle Zahlungsmethoden akzeptiert"
     },
     "amazonGuarantee": {
       "title": "Amazon A-Z Garantie",
-      "description": "Uw aankopen zijn beschermd door de Amazon A-Z Garantie. Gratis retourneren en volledige terugbetaling bij problemen."
+      "description": "Ihre Käufe sind durch die Amazon A-Z Garantie geschützt. Kostenlose Rücksendung und vollständige Rückerstattung bei Problemen."
     },
     "partnerInfo": {
-      "title": "Partnerinformatie",
-      "description": "Als Amazon partner verdienen wij aan in aanmerking komende aankopen. Dit heeft geen invloed op de prijs die u betaalt."
+      "title": "Partnerinformationen",
+      "description": "Als Amazon-Partner verdienen wir an qualifizierten Käufen. Dies hat keinen Einfluss auf den Preis, den Sie zahlen."
     },
     "orderSummary": {
-      "title": "Samenvatting van uw winkelwagen",
-      "quantity": "Hoeveelheid",
-      "subtotal": "Subtotaal",
-      "shipping": "Verzendkosten",
-      "shippingNote": "Berekend op Amazon",
-      "totalEstimated": "Geschat totaal",
-      "finalPrice": "Eindprijs op Amazon"
+      "title": "Zusammenfassung Ihres Warenkorbs",
+      "quantity": "Menge",
+      "subtotal": "Zwischensumme",
+      "shipping": "Versandkosten",
+      "shippingNote": "Berechnet bei Amazon",
+      "totalEstimated": "Geschätzte Gesamtsumme",
+      "finalPrice": "Endpreis bei Amazon"
     },
     "buttons": {
-      "continueToAmazon": "Doorgaan naar Amazon",
-      "modifySelection": "Winkelwagen aanpassen"
+      "continueToAmazon": "Weiter zu Amazon",
+      "modifySelection": "Warenkorb anpassen"
     }
   },
   "floatingButtons": {
-    "videoTooltip": "Video bekijken",
-    "cartTooltip": "Winkelwagen",
-    "cartAriaLabel": "Winkelwagen tonen",
-    "closeVideoAriaLabel": "Video sluiten"
+    "videoTooltip": "Video ansehen",
+    "cartTooltip": "Warenkorb",
+    "cartAriaLabel": "Warenkorb anzeigen",
+    "closeVideoAriaLabel": "Video schließen"
   },
   "exitIntent": {
-    "title": "Wacht! Ga niet leeghandig weg",
-    "subtitle": "U heeft {count} artikel{plural} in uw winkelwagen",
+    "title": "Warten Sie! Gehen Sie nicht leer aus",
+    "subtitle": "Sie haben {count} Artikel{plural} in Ihrem Warenkorb",
     "specialOffer": {
-      "title": "LIMITEELE SPECIALE AANBIEDING",
-      "discount": "35% KORTING",
-      "saveAmount": "Bespaar {amount} op uw bestelling",
-      "currentPrice": "Huidige prijs",
-      "newPrice": "Nieuwe prijs",
-      "expiresIn": "Deze aanbieding verloopt over:"
+      "title": "LIMITIERTES SPECIALANGEBOT",
+      "discount": "35% RABATT",
+      "saveAmount": "Sparen Sie {amount} bei Ihrer Bestellung",
+      "currentPrice": "Aktueller Preis",
+      "newPrice": "Neuer Preis",
+      "expiresIn": "Dieses Angebot läuft ab in:"
     },
     "cartPreview": {
-      "title": "Uw geselecteerde artikelen",
-      "quantity": "Hoeveelheid",
-      "moreItems": "+{count} artikel{plural} extra"
+      "title": "Ihre ausgewählten Artikel",
+      "quantity": "Menge",
+      "moreItems": "+{count} Artikel{plural} zusätzlich"
     },
     "trustSignals": {
-      "shipping": "Levering",
-      "free": "Gratis",
-      "returns": "Retourneren",
-      "days": "30 dagen",
+      "shipping": "Lieferung",
+      "free": "Kostenlos",
+      "returns": "Rücksendung",
+      "days": "30 Tage",
       "warranty": "Garantie",
-      "years": "2 jaar"
+      "years": "2 Jahre"
     },
     "buttons": {
-      "takeOffer": "Profiteer van de aanbieding",
-      "continueShopping": "Verder winkelen"
+      "takeOffer": "Angebot nutzen",
+      "continueShopping": "Weiter einkaufen"
     },
-    "footer": "De kortingscode wordt automatisch toegepast bij het afrekenen"
+    "footer": "Der Rabattcode wird automatisch beim Checkout angewendet"
   },
   "trustSignals": {
-    "freeShipping": "Gratis levering",
-    "freeReturns": "Gratis retourneren binnen 30 dagen",
-    "warranty": "Uitgebreide bescherming inbegrepen",
-    "expertSupport": "Expert ondersteuning",
-    "customerSupport": "Klantenservice 7 dagen per week via chat en telefoon"
+    "freeShipping": "Kostenloser Versand",
+    "freeReturns": "Kostenlose Rücksendung innerhalb von 30 Tagen",
+    "warranty": "Umfassender Schutz inklusive",
+    "expertSupport": "Experten-Support",
+    "customerSupport": "Kundenservice 7 Tage die Woche per Chat und Telefon"
   },
   "promotions": {
-    "freeShipping": "Gratis levering",
-    "amazonPartenaire": "Amazon partner",
-    "trustBanner": "Amazon partner • 10 uur • 30% korting • 4,6/5 klantbeoordelingen • 2000+ bestellingen geleverd",
-    "amazonVerified": "Geverifieerd door Amazon",
-    "secureCheckout": "Veilige kassa",
-    "fastDelivery": "Snelle levering"
+    "freeShipping": "Kostenloser Versand",
+    "amazonPartenaire": "Amazon Partner",
+    "trustBanner": "Amazon Partner • 10 Stunden • 30% Rabatt • 4,6/5 Kundenbewertungen • 2000+ Bestellungen geliefert",
+    "amazonVerified": "Von Amazon verifiziert",
+    "secureCheckout": "Sichere Kasse",
+    "fastDelivery": "Schnelle Lieferung"
   },
   "internalLinks": {
-    "title": "Ontdek ook",
-    "footer": "Ontdek onze andere categorieën om precies te vinden wat u nodig heeft"
+    "title": "Auch entdecken",
+    "footer": "Entdecken Sie unsere anderen Kategorien, um genau das zu finden, was Sie brauchen"
   },
   "buyingGuide": {
-    "label": "Aankoopgids",
-    "lead": "Onze expert adviezen om het model te selecteren dat bij uw behoeften past.",
-    "footer": "Expert adviezen om de juiste keuze te maken"
+    "label": "Kaufratgeber",
+    "lead": "Unsere Expertenratschläge zur Auswahl des Modells, das Ihren Bedürfnissen entspricht.",
+    "footer": "Expertenratschläge für die richtige Wahl"
   },
   "productTestLinks": {
-    "title": "Ontdek onze verschillende tests",
-    "showAll": "Toon alle {count} producten",
-    "showLess": "Toon minder",
-    "footer": "Ontdek onze gedetailleerde tests en volledige beoordelingen over deze producten"
+    "title": "Entdecken Sie unsere verschiedenen Tests",
+    "showAll": "Alle {count} Produkte anzeigen",
+    "showLess": "Weniger anzeigen",
+    "footer": "Entdecken Sie unsere detaillierten Tests und vollständigen Bewertungen zu diesen Produkten"
   },
   "subcategoryCards": {
-    "title": "Subcategorieën ontdekken",
-    "loading": "Subcategorieën laden...",
-    "noSubcategories": "Geen subcategorieën beschikbaar"
+    "title": "Unterkategorien entdecken",
+    "loading": "Unterkategorien werden geladen...",
+    "noSubcategories": "Keine Unterkategorien verfügbar"
   },
   "subcategoryComparison": {
-    "quickSummary": "Snelle samenvatting",
-    "option": "Optie",
-    "cons": "Zwakke punten",
-    "bestFor": "Ideaal voor",
-    "decisionTips": "Tips om te beslissen"
+    "quickSummary": "Kurze Zusammenfassung",
+    "option": "Option",
+    "cons": "Nachteile",
+    "bestFor": "Ideal für",
+    "decisionTips": "Tipps zur Entscheidung"
   },
   "categoryPage": {
     "notFound": {
-      "title": "Categorie niet gevonden",
-      "description": "De gezochte categorie bestaat niet."
+      "title": "Kategorie nicht gefunden",
+      "description": "Die gesuchte Kategorie existiert nicht."
     },
-    "exploreCategories": "Verken categorieën {categoryName}",
-    "faq": "Veelgestelde vragen",
+    "exploreCategories": "Kategorien {categoryName} erkunden",
+    "faq": "Häufig gestellte Fragen",
     "priceRange": {
       "min": "Min",
       "max": "Max"
     },
     "comparisonTable": {
-      "title": "Beoordelingen, tests: de beste {categoryName}"
+      "title": "Bewertungen, Tests: die besten {categoryName}"
     },
     "stickyButton": {
-      "text": "Bekijk op Amazon, exclusieve prijzen!",
-      "subtext": "Beperkte aanbiedingen real-time bijgewerkt op Amazon."
+      "text": "Bei Amazon ansehen, exklusive Preise!",
+      "subtext": "Begrenzte Angebote in Echtzeit bei Amazon aktualisiert."
     },
-    "expertAnswer": "Expert antwoord {index}",
-    "countdownRemaining": "resterend"
+    "expertAnswer": "Expertenantwort {index}",
+    "countdownRemaining": "verbleibend"
   },
   "productCard": {
-    "viewButton": "Bekijken"
+    "viewButton": "Anzeigen"
   },
   "topProducts": {
     "ctas": [
-      "Profiteer nu van de korting!",
-      "Profiteer van de beperkte aanbieding",
-      "Bekijk de verlaagde prijs op Amazon",
-      "Kopen met de promotie",
-      "Krijg de beste aanbieding",
-      "Bestel voor het einde van de timer",
-      "Ontdek de exclusieve aanbieding"
+      "Nutzen Sie jetzt den Rabatt!",
+      "Nutzen Sie das begrenzte Angebot",
+      "Sehen Sie den reduzierten Preis bei Amazon",
+      "Mit der Aktion kaufen",
+      "Erhalten Sie das beste Angebot",
+      "Bestellen Sie vor Ablauf des Timers",
+      "Entdecken Sie das exklusive Angebot"
     ],
-    "mobileCta": "Bekijk de promotie!",
+    "mobileCta": "Aktion ansehen!",
     "amazonIconSvg": "<svg className=\"w-5 h-5\" viewBox=\"2.167 .438 251.038 259.969\" xmlns=\"http://www.w3.org/2000/svg\"><g fill=\"none\" fillRule=\"evenodd\"><path d=\"m221.503 210.324c-105.235 50.083-170.545 8.18-212.352-17.271-2.587-1.604-6.984.375-3.169 4.757 13.928 16.888 59.573 57.593 119.153 57.593 59.621 0 95.09-32.532 99.527-38.207 4.407-5.627 1.294-8.731-3.16-6.872zm29.555-16.322c-2.826-3.68-17.184-4.366-26.22-3.256-9.05 1.078-22.634 6.609-21.453 9.93.606 1.244 1.843.686 8.06.127 6.234-.622 23.698-2.826 27.337 1.931 3.656 4.79-5.57 27.608-7.255 31.288-1.628 3.68.622 4.629 3.68 2.178 3.016-2.45 8.476-8.795 12.14-17.774 3.639-9.028 5.858-21.622 3.71-24.424z\" fill=\"#FFFFFF\" fillRule=\"nonzero\"/><path d=\"m150.744 108.13c0 13.141.332 24.1-6.31 35.77-5.361 9.489-13.853 15.324-23.341 15.324-12.952 0-20.495-9.868-20.495-24.432 0-28.75 25.76-33.968 50.146-33.968zm34.015 82.216c-2.23 1.992-5.456 2.135-7.97.806-11.196-9.298-13.189-13.615-19.356-22.487-18.502 18.882-31.596 24.527-55.601 24.527-28.37 0-50.478-17.506-50.478-52.565 0-27.373 14.85-46.018 35.96-55.126 18.313-8.066 43.884-9.489 63.43-11.718v-4.365c0-8.018.616-17.506-4.08-24.432-4.128-6.215-12.003-8.777-18.93-8.777-12.856 0-24.337 6.594-27.136 20.257-.57 3.037-2.799 6.026-5.835 6.168l-32.735-3.51c-2.751-.618-5.787-2.847-5.028-7.07 7.543-39.66 43.36-51.616 75.43-51.616 16.415 0 37.858 4.365 50.81 16.795 16.415 15.323 14.849 35.77 14.849 58.02v52.565c0 15.798 6.547 22.724 12.714 31.264 2.182 3.036 2.657 6.69-.095 8.966-6.879 5.74-19.119 16.415-25.855 22.393l-.095-.095\" fill=\"#FFFFFF\"/></g></svg>"
   },
   "footer": {
-    "affiliateDisclaimer": "Deze website bevat affiliate links. Wij kunnen een commissie ontvangen wanneer u een aankoop doet via onze links, zonder extra kosten voor u. Dit helpt ons de website gratis te houden en u waardevolle beoordelingen en vergelijkingen te bieden.",
+    "affiliateDisclaimer": "Diese Website enthält Affiliate-Links. Wir können eine Provision erhalten, wenn Sie einen Kauf über unsere Links tätigen, ohne zusätzliche Kosten für Sie. Dies hilft uns, die Website kostenlos zu halten und Ihnen wertvolle Bewertungen und Vergleiche zu bieten.",
     "legal": {
-      "mentionsLegales": "Juridische informatie",
-      "politiqueConfidentialite": "Privacybeleid",
-      "cgu": "Algemene voorwaarden",
-      "cookies": "Cookiebeleid",
-      "contact": "Contact",
-      "allRightsReserved": "Alle rechten voorbehouden",
+      "mentionsLegales": "Rechtliche Informationen",
+      "politiqueConfidentialite": "Datenschutzerklärung",
+      "cgu": "Allgemeine Geschäftsbedingungen",
+      "cookies": "Cookie-Richtlinie",
+      "contact": "Kontakt",
+      "allRightsReserved": "Alle Rechte vorbehalten",
       "routes": {
         "mentionsLegales": "legal",
         "politiqueConfidentialite": "privacy",
@@ -579,380 +578,373 @@
     }
   },
   "terms": {
-    "title": "Algemene voorwaarden",
-    "subtitle": "Gebruiksvoorwaarden van onze diensten",
-    "lastUpdated": "Laatst bijgewerkt:",
-    "lastUpdatedDate": "12 september 2025",
-    "introduction": "Welkom op onze website. Deze algemene voorwaarden regelen het gebruik van onze website en diensten.",
-    "acceptance": "Door toegang te krijgen tot en gebruik te maken van onze website, accepteert u deze voorwaarden volledig.",
+    "title": "Allgemeine Geschäftsbedingungen",
+    "subtitle": "Nutzungsbedingungen unserer Dienste",
+    "lastUpdated": "Zuletzt aktualisiert:",
+    "lastUpdatedDate": "12. September 2025",
+    "introduction": "Willkommen auf unserer Website. Diese Allgemeinen Geschäftsbedingungen regeln die Nutzung unserer Website und Dienste.",
+    "acceptance": "Durch den Zugriff auf und die Nutzung unserer Website akzeptieren Sie diese Bedingungen vollständig.",
     "general": {
-      "title": "Algemene bepalingen",
-      "content1": "Deze algemene voorwaarden regelen het gebruik van onze website en de diensten die wij aanbieden. Door gebruik te maken van onze diensten, gaat u akkoord met alle hier vermelde bepalingen.",
-      "content2": "Wij behouden ons het recht voor om deze voorwaarden op elk moment te wijzigen. Wijzigingen treden onmiddellijk in werking na publicatie op onze website."
+      "title": "Allgemeine Bestimmungen",
+      "content1": "Diese Allgemeinen Geschäftsbedingungen regeln die Nutzung unserer Website und der von uns angebotenen Dienste. Durch die Nutzung unserer Dienste stimmen Sie allen hier aufgeführten Bestimmungen zu.",
+      "content2": "Wir behalten uns das Recht vor, diese Bedingungen jederzeit zu ändern. Änderungen treten sofort nach Veröffentlichung auf unserer Website in Kraft."
     },
     "orders": {
-      "title": "Bestellingen en aankopen",
-      "process": "Alle bestellingen worden verwerkt via Amazon. Door op 'Kopen op Amazon' te klikken, wordt u doorverwezen naar de Amazon website om uw aankoop af te ronden.",
-      "confirmation": "De orderbevestiging wordt direct verzonden via Amazon. U ontvangt een bevestigingsmail van Amazon met de details van uw aankoop.",
-      "payment": "Alle betalingen worden veilig verwerkt via Amazon. Wij accepteren alle betaalmethoden die beschikbaar zijn op Amazon."
+      "title": "Bestellungen und Käufe",
+      "process": "Alle Bestellungen werden über Amazon abgewickelt. Durch Klicken auf 'Bei Amazon kaufen' werden Sie zur Amazon-Website weitergeleitet, um Ihren Kauf abzuschließen.",
+      "confirmation": "Die Bestellbestätigung wird direkt über Amazon versendet. Sie erhalten eine Bestätigungs-E-Mail von Amazon mit den Details Ihres Kaufs.",
+      "payment": "Alle Zahlungen werden sicher über Amazon verarbeitet. Wir akzeptieren alle Zahlungsmethoden, die bei Amazon verfügbar sind."
     },
     "prices": {
-      "title": "Prijzen en betalingen",
-      "currency": "Alle prijzen zijn in euro's (€) en inclusief de van toepassing zijnde BTW. Prijzen kunnen variëren afhankelijk van beschikbaarheid en Amazon aanbiedingen."
+      "title": "Preise und Zahlungen",
+      "currency": "Alle Preise sind in Euro (€) und enthalten die geltende Mehrwertsteuer. Preise können je nach Verfügbarkeit und Amazon-Angeboten variieren."
     },
     "services": {
-      "title": "Onze diensten",
-      "description": "Wij bieden informatie over hoogwaardige producten en maken aankopen via Amazon mogelijk."
+      "title": "Unsere Dienste",
+      "description": "Wir bieten Informationen über hochwertige Produkte und ermöglichen Käufe über Amazon."
     },
     "userObligations": {
-      "title": "Verplichtingen van de gebruiker",
-      "description": "Gebruikers moeten waarheidsgetrouwe informatie verstrekken en onze diensten verantwoord gebruiken."
+      "title": "Verpflichtungen des Benutzers",
+      "description": "Benutzer müssen wahrheitsgemäße Informationen bereitstellen und unsere Dienste verantwortungsvoll nutzen."
     },
     "liability": {
-      "title": "Aansprakelijkheidsbeperking",
-      "description": "Wij zijn niet verantwoordelijk voor producten die via Amazon worden gekocht. Raadpleeg de voorwaarden van Amazon voor meer informatie."
+      "title": "Haftungsbeschränkung",
+      "description": "Wir sind nicht verantwortlich für Produkte, die über Amazon gekauft werden. Bitte konsultieren Sie die Bedingungen von Amazon für weitere Informationen."
     },
     "modifications": {
-      "title": "Wijzigingen",
-      "description": "Wij behouden ons het recht voor om deze voorwaarden op elk moment te wijzigen."
+      "title": "Änderungen",
+      "description": "Wir behalten uns das Recht vor, diese Bedingungen jederzeit zu ändern."
     }
   },
   "privacy": {
-    "title": "Privacybeleid",
-    "subtitle": "Hoe wij uw persoonlijke gegevens beschermen en gebruiken",
-    "lastUpdated": "Laatst bijgewerkt:",
-    "lastUpdatedDate": "12 september 2025",
+    "title": "Datenschutzerklärung",
+    "subtitle": "Wie wir Ihre persönlichen Daten schützen und verwenden",
+    "lastUpdated": "Zuletzt aktualisiert:",
+    "lastUpdatedDate": "12. September 2025",
     "introduction": {
-      "title": "Placeholder Title",
-      "content1": "Placeholder content1",
-      "content2": "Placeholder content2"
+      "title": "Platzhalter Titel",
+      "content1": "Platzhalter Inhalt1",
+      "content2": "Platzhalter Inhalt2"
     },
     "dataCollection": {
-      "intro": "Placeholder intro",
-      "personalInfo": "Placeholder personalInfo",
-      "contactInfo": "Placeholder contactInfo",
-      "paymentInfo": "Placeholder paymentInfo",
-      "navigationInfo": "Placeholder navigationInfo"
+      "intro": "Platzhalter Einleitung",
+      "personalInfo": "Platzhalter persönliche Informationen",
+      "contactInfo": "Platzhalter Kontaktinformationen",
+      "paymentInfo": "Platzhalter Zahlungsinformationen",
+      "navigationInfo": "Platzhalter Navigationsinformationen"
     },
     "dataUsage": {
-      "intro": "Placeholder intro",
-      "orderProcessing": "Placeholder orderProcessing",
-      "customerService": "Placeholder customerService",
-      "marketing": "Placeholder marketing",
-      "improvements": "Placeholder improvements"
+      "intro": "Platzhalter Einleitung",
+      "orderProcessing": "Platzhalter Bestellabwicklung",
+      "customerService": "Platzhalter Kundenservice",
+      "marketing": "Platzhalter Marketing",
+      "improvements": "Platzhalter Verbesserungen"
     },
     "dataProtection": {
-      "content1": "Placeholder content1",
-      "content2": "Placeholder content2"
+      "content1": "Platzhalter Inhalt1",
+      "content2": "Platzhalter Inhalt2"
     },
     "userRights": {
-      "title": "Placeholder Title",
-      "intro": "Placeholder intro",
-      "access": "Placeholder access",
-      "rectification": "Placeholder rectification",
-      "deletion": "Placeholder deletion",
-      "portability": "Placeholder portability",
-      "opposition": "Placeholder opposition"
+      "title": "Platzhalter Titel",
+      "intro": "Platzhalter Einleitung",
+      "access": "Platzhalter Zugriff",
+      "rectification": "Platzhalter Berichtigung",
+      "deletion": "Platzhalter Löschung",
+      "portability": "Platzhalter Portabilität",
+      "opposition": "Platzhalter Widerspruch"
     },
     "cookies": {
-      "content1": "Placeholder content1",
-      "content2": "Placeholder content2"
+      "content1": "Platzhalter Inhalt1",
+      "content2": "Platzhalter Inhalt2"
     },
     "contact": {
-      "title": "Placeholder Title",
-      "content": "Placeholder content",
-      "email": "Placeholder email",
-      "address": "Placeholder address",
-      "responseTime": "Placeholder responseTime"
+      "title": "Platzhalter Titel",
+      "content": "Platzhalter Inhalt",
+      "email": "Platzhalter E-Mail",
+      "address": "Platzhalter Adresse",
+      "responseTime": "Platzhalter Antwortzeit"
     }
   },
   "legal": {
     "mentionsLegales": {
-      "title": "Juridische informatie",
-      "description": "Juridische informatie van de website {domainName}",
+      "title": "Rechtliche Informationen",
+      "description": "Rechtliche Informationen der Website {domainName}",
       "editeur": {
-        "title": "Uitgever van de website",
-        "content": "Deze website wordt uitgegeven door {companyName}, gevestigd in Nederland. KVK nummer: 12345678, BTW nummer: NL123456789B01. Uitgever: de algemeen directeur van {companyName}."
+        "title": "Herausgeber der Website",
+        "content": "Diese Website wird von {companyName} mit Sitz in Deutschland herausgegeben. Handelsregisternummer: 12345678, USt-IdNr.: DE123456789. Herausgeber: der Geschäftsführer von {companyName}."
       },
       "hebergeur": {
         "title": "Hosting",
-        "content": "De website wordt gehost door Vercel Inc., 340 S Lemon Ave #4133, Walnut, CA 91789, Verenigde Staten. Voor vragen over hosting kunt u rechtstreeks contact opnemen met Vercel."
+        "content": "Die Website wird von Vercel Inc., 340 S Lemon Ave #4133, Walnut, CA 91789, Vereinigte Staaten gehostet. Bei Fragen zum Hosting können Sie sich direkt an Vercel wenden."
       },
       "responsable": {
-        "title": "Verantwoordelijke voor publicatie",
-        "content": "De verantwoordelijke voor publicatie is de algemeen directeur van {companyName}, bereikbaar via info@{domainName} of per telefoon op +31 20 123 4567."
+        "title": "Verantwortlich für die Veröffentlichung",
+        "content": "Der Verantwortliche für die Veröffentlichung ist der Geschäftsführer von {companyName}, erreichbar unter info@{domainName} oder telefonisch unter +49 30 123 4567."
       },
       "propriete": {
-        "title": "Intellectueel eigendom",
-        "content": "Deze website valt onder de Nederlandse en internationale wetgeving met betrekking tot auteursrecht en intellectueel eigendom. Alle rechten van reproductie voorbehouden, inclusief voor downloadbare documenten en iconografische en fotografische weergaven. Volledige of gedeeltelijke reproductie van deze website op elektronisch medium is ten strengste verboden, behalve met uitdrukkelijke toestemming van de uitgever."
+        "title": "Geistiges Eigentum",
+        "content": "Diese Website unterliegt dem deutschen und internationalen Recht bezüglich Urheberrecht und geistigem Eigentum. Alle Vervielfältigungsrechte vorbehalten, einschließlich für herunterladbare Dokumente und ikonografische und fotografische Darstellungen. Die vollständige oder teilweise Vervielfältigung dieser Website auf elektronischem Medium ist strengstens untersagt, außer mit ausdrücklicher Genehmigung des Herausgebers."
       },
       "liens": {
         "title": "Hyperlinks",
-        "content": "Deze website kan links bevatten naar andere websites. Wij zijn niet verantwoordelijk voor de inhoud van deze externe sites en kunnen niet aansprakelijk worden gesteld voor schade voortvloeiend uit het gebruik ervan."
+        "content": "Diese Website kann Links zu anderen Websites enthalten. Wir sind nicht verantwortlich für den Inhalt dieser externen Websites und können nicht für Schäden haftbar gemacht werden, die aus deren Nutzung entstehen."
       },
       "contact": {
-        "title": "Contact",
-        "content": "Voor vragen over deze juridische informatie kunt u contact met ons opnemen via info@{domainName} of per post naar {companyName}, Postbus 123, 1012 AB Amsterdam."
+        "title": "Kontakt",
+        "content": "Bei Fragen zu diesen rechtlichen Informationen können Sie uns unter info@{domainName} oder per Post an {companyName}, Postfach 123, 10115 Berlin kontaktieren."
       }
     },
     "politiqueConfidentialite": {
-      "title": "Privacybeleid",
-      "description": "Privacybeleid van de website {domainName}",
+      "title": "Datenschutzerklärung",
+      "description": "Datenschutzerklärung der Website {domainName}",
       "introduction": {
-        "title": "Inleiding",
-        "content": "Dit privacybeleid beschrijft hoe {companyName} uw persoonlijke gegevens verzamelt, gebruikt en beschermt wanneer u onze website {domainName} bezoekt."
+        "title": "Einführung",
+        "content": "Diese Datenschutzerklärung beschreibt, wie {companyName} Ihre persönlichen Daten sammelt, verwendet und schützt, wenn Sie unsere Website {domainName} besuchen."
       },
       "collecte": {
-        "title": "Gegevensverzameling",
-        "content": "Wij verzamelen gegevens die u ons direct verstrekt (naam, e-mailadres) evenals gegevens die automatisch worden verzameld tijdens uw navigatie (IP-adres, cookies, bezochte pagina's). Deze informatie wordt verzameld in overeenstemming met de AVG."
+        "title": "Datenerfassung",
+        "content": "Wir erfassen Daten, die Sie uns direkt zur Verfügung stellen (Name, E-Mail-Adresse) sowie Daten, die automatisch während Ihrer Navigation erfasst werden (IP-Adresse, Cookies, besuchte Seiten). Diese Informationen werden in Übereinstimmung mit der DSGVO erfasst."
       },
       "utilisation": {
-        "title": "Gebruik van gegevens",
-        "content": "Uw persoonlijke gegevens worden gebruikt voor: het verbeteren van onze website, het verlenen van onze diensten, het verzenden van marketingcommunicatie (met uw toestemming) en het naleven van onze wettelijke verplichtingen."
+        "title": "Nutzung der Daten",
+        "content": "Ihre persönlichen Daten werden verwendet für: die Verbesserung unserer Website, die Bereitstellung unserer Dienste, das Versenden von Marketingkommunikation (mit Ihrer Zustimmung) und die Einhaltung unserer gesetzlichen Verpflichtungen."
       },
       "cookies": {
         "title": "Cookies",
-        "content": "Onze website gebruikt cookies om uw browse-ervaring te verbeteren. U kunt uw cookievoorkeuren beheren via onze toestemmingsbanner of de instellingen van uw browser."
+        "content": "Unsere Website verwendet Cookies, um Ihr Browsing-Erlebnis zu verbessern. Sie können Ihre Cookie-Einstellungen über unser Einwilligungsbanner oder die Einstellungen Ihres Browsers verwalten."
       },
       "droits": {
-        "title": "Uw rechten",
-        "content": "In overeenstemming met de AVG heeft u de volgende rechten: toegang tot uw gegevens, rectificatie, verwijdering, beperking van verwerking, gegevensportabiliteit en bezwaar tegen verwerking. Om deze rechten uit te oefenen, neem contact met ons op via info@{domainName}."
+        "title": "Ihre Rechte",
+        "content": "In Übereinstimmung mit der DSGVO haben Sie folgende Rechte: Zugang zu Ihren Daten, Berichtigung, Löschung, Einschränkung der Verarbeitung, Datenportabilität und Widerspruch gegen die Verarbeitung. Um diese Rechte auszuüben, kontaktieren Sie uns unter info@{domainName}."
       },
       "contact": {
-        "title": "Contact",
-        "content": "Voor vragen over dit privacybeleid kunt u contact opnemen met onze functionaris voor gegevensbescherming via info@{domainName} of per post naar {companyName}, Postbus 123, 1012 AB Amsterdam."
+        "title": "Kontakt",
+        "content": "Bei Fragen zu dieser Datenschutzerklärung können Sie sich an unseren Datenschutzbeauftragten unter info@{domainName} oder per Post an {companyName}, Postfach 123, 10115 Berlin wenden."
       }
     },
     "cgu": {
-      "title": "Algemene voorwaarden",
-      "description": "Algemene voorwaarden van de website {domainName}",
+      "title": "Allgemeine Geschäftsbedingungen",
+      "description": "Allgemeine Geschäftsbedingungen der Website {domainName}",
       "objet": {
-        "title": "Doel",
-        "content": "Deze algemene voorwaarden regelen het gebruik van de website {domainName} uitgegeven door {companyName}. Het gebruik van de website impliceert volledige aanvaarding van deze algemene voorwaarden."
+        "title": "Zweck",
+        "content": "Diese Allgemeinen Geschäftsbedingungen regeln die Nutzung der Website {domainName}, die von {companyName} herausgegeben wird. Die Nutzung der Website impliziert die vollständige Annahme dieser Allgemeinen Geschäftsbedingungen."
       },
       "acceptation": {
-        "title": "Aanvaarding van voorwaarden",
-        "content": "Toegang tot en gebruik van de website zijn onderworpen aan deze algemene voorwaarden. Door toegang te krijgen tot de website, erkent u deze voorwaarden te hebben gelezen en gaat u akkoord met naleving ervan."
+        "title": "Annahme der Bedingungen",
+        "content": "Der Zugriff auf und die Nutzung der Website unterliegen diesen Allgemeinen Geschäftsbedingungen. Durch den Zugriff auf die Website erkennen Sie an, diese Bedingungen gelesen zu haben und stimmen deren Einhaltung zu."
       },
       "services": {
-        "title": "Aangeboden diensten",
-        "content": "De website {domainName} biedt informatie, beoordelingen en vergelijkingen over producten. Deze informatie wordt verstrekt voor informatieve doeleinden en vormt geen persoonlijk advies."
+        "title": "Angebotene Dienste",
+        "content": "Die Website {domainName} bietet Informationen, Bewertungen und Vergleiche über Produkte. Diese Informationen werden zu Informationszwecken bereitgestellt und stellen keine persönliche Beratung dar."
       },
       "responsabilite": {
-        "title": "Aansprakelijkheid",
-        "content": "De gebruiker is uitsluitend verantwoordelijk voor het gebruik dat hij maakt van de informatie van de website. {companyName} kan niet aansprakelijk worden gesteld voor directe of indirecte schade voortvloeiend uit het gebruik van de website."
+        "title": "Haftung",
+        "content": "Der Benutzer ist ausschließlich verantwortlich für die Nutzung der Informationen der Website. {companyName} kann nicht für direkte oder indirekte Schäden haftbar gemacht werden, die aus der Nutzung der Website entstehen."
       },
       "modification": {
-        "title": "Wijziging van algemene voorwaarden",
-        "content": "Wij behouden ons het recht voor om deze algemene voorwaarden op elk moment te wijzigen. Wijzigingen treden in werking zodra zij op de website worden gepubliceerd. Het is uw verantwoordelijkheid om deze voorwaarden regelmatig te raadplegen."
+        "title": "Änderung der Allgemeinen Geschäftsbedingungen",
+        "content": "Wir behalten uns das Recht vor, diese Allgemeinen Geschäftsbedingungen jederzeit zu ändern. Änderungen treten in Kraft, sobald sie auf der Website veröffentlicht werden. Es ist Ihre Verantwortung, diese Bedingungen regelmäßig zu konsultieren."
       }
     },
     "cookies": {
-      "title": "Cookiebeleid",
-      "description": "Cookiebeleid van de website {domainName}",
+      "title": "Cookie-Richtlinie",
+      "description": "Cookie-Richtlinie der Website {domainName}",
       "definition": {
-        "title": "Wat is een cookie?",
-        "content": "Een cookie is een klein tekstbestand dat op uw computer, tablet of smartphone wordt geplaatst wanneer u een website bezoekt. Het stelt de website in staat om uw acties en voorkeuren gedurende een bepaalde periode te onthouden."
+        "title": "Was ist ein Cookie?",
+        "content": "Ein Cookie ist eine kleine Textdatei, die auf Ihrem Computer, Tablet oder Smartphone platziert wird, wenn Sie eine Website besuchen. Es ermöglicht der Website, Ihre Aktionen und Präferenzen über einen bestimmten Zeitraum zu speichern."
       },
       "types": {
-        "title": "Soorten cookies die wij gebruiken",
-        "content": "Onze website gebruikt verschillende soorten cookies: technische cookies (nodig voor werking), analytische cookies (Google Analytics), voorkeurs cookies (onthouden van uw keuzes) en social media cookies (deelknoppen)."
+        "title": "Arten von Cookies, die wir verwenden",
+        "content": "Unsere Website verwendet verschiedene Arten von Cookies: technische Cookies (für die Funktionalität erforderlich), analytische Cookies (Google Analytics), Präferenz-Cookies (Speicherung Ihrer Auswahl) und Social-Media-Cookies (Teilen-Buttons)."
       },
       "utilisation": {
-        "title": "Gebruik van cookies",
-        "content": "Wij gebruiken cookies om uw browse-ervaring te verbeteren, het websiteverkeer te analyseren, content te personaliseren en de effectiviteit van onze advertentiecampagnes te meten."
+        "title": "Nutzung von Cookies",
+        "content": "Wir verwenden Cookies, um Ihr Browsing-Erlebnis zu verbessern, den Website-Verkehr zu analysieren, Inhalte zu personalisieren und die Effektivität unserer Werbekampagnen zu messen."
       },
       "gestion": {
-        "title": "Beheer van uw voorkeuren",
-        "content": "U kunt cookies accepteren of weigeren via onze toestemmingsbanner. U kunt ook uw browser configureren om cookies te blokkeren, maar dit kan de werking van de website beïnvloeden."
+        "title": "Verwaltung Ihrer Präferenzen",
+        "content": "Sie können Cookies über unser Einwilligungsbanner akzeptieren oder ablehnen. Sie können auch Ihren Browser so konfigurieren, dass Cookies blockiert werden, dies kann jedoch die Funktionalität der Website beeinträchtigen."
       },
       "contact": {
-        "title": "Contact",
-        "content": "Voor vragen over ons gebruik van cookies kunt u contact met ons opnemen via info@{domainName} of ons privacybeleid raadplegen."
+        "title": "Kontakt",
+        "content": "Bei Fragen zu unserer Cookie-Nutzung können Sie uns unter info@{domainName} kontaktieren oder unsere Datenschutzerklärung konsultieren."
       }
     },
     "contact": {
-      "title": "Contact",
-      "description": "Contactpagina van de website {domainName}",
+      "title": "Kontakt",
+      "description": "Kontaktseite der Website {domainName}",
       "information": {
-        "title": "Algemene informatie",
-        "content": "Heeft u een vraag over onze producten of heeft u hulp nodig? Ons team staat voor u klaar. Neem gerust contact met ons op voor informatie of ondersteuning."
+        "title": "Allgemeine Informationen",
+        "content": "Haben Sie eine Frage zu unseren Produkten oder benötigen Sie Hilfe? Unser Team steht Ihnen zur Verfügung. Kontaktieren Sie uns gerne für Informationen oder Unterstützung."
       },
       "contact": {
-        "title": "Neem contact met ons op",
-        "content": "E-mail: info@{domainName}\nTelefoon: +31 20 123 4567\nAdres: {companyName}, Postbus 123, 1012 AB Amsterdam\n\nWij reageren zo spoedig mogelijk op uw bericht."
+        "title": "Kontaktieren Sie uns",
+        "content": "E-Mail: info@{domainName}\nTelefon: +49 30 123 4567\nAdresse: {companyName}, Postfach 123, 10115 Berlin\n\nWir antworten so schnell wie möglich auf Ihre Nachricht."
       },
       "horaires": {
-        "title": "Openingstijden",
-        "content": "Onze klantenservice is beschikbaar van maandag tot vrijdag van 09:00 tot 18:00. Buiten deze uren kunt u een bericht achterlaten en wij reageren zo spoedig mogelijk."
+        "title": "Öffnungszeiten",
+        "content": "Unser Kundenservice ist von Montag bis Freitag von 09:00 bis 18:00 Uhr verfügbar. Außerhalb dieser Zeiten können Sie eine Nachricht hinterlassen und wir antworten so schnell wie möglich."
       },
       "reponse": {
-        "title": "Reactietijd",
-        "content": "Wij streven ernaar om e-mailverzoeken binnen 24 uur te beantwoorden en postverzoeken binnen 48 uur."
+        "title": "Antwortzeit",
+        "content": "Wir bemühen uns, E-Mail-Anfragen innerhalb von 24 Stunden und Postanfragen innerhalb von 48 Stunden zu beantworten."
       }
     }
   },
   "cookies": {
-    "title": "Cookiebeleid",
-    "subtitle": "Informatie over het gebruik van cookies op onze website",
-    "lastUpdated": "Laatst bijgewerkt:",
-    "lastUpdatedDate": "12 september 2025",
-    "introduction": "Deze website gebruikt cookies om uw browse-ervaring te verbeteren.",
+    "title": "Cookie-Richtlinie",
+    "subtitle": "Informationen über die Verwendung von Cookies auf unserer Website",
+    "lastUpdated": "Zuletzt aktualisiert:",
+    "lastUpdatedDate": "12. September 2025",
+    "introduction": "Diese Website verwendet Cookies, um Ihr Browsing-Erlebnis zu verbessern.",
     "whatAreCookies": {
-      "title": "Wat is een cookie?",
-      "description": "Cookies zijn kleine tekstbestanden die op uw apparaat worden opgeslagen wanneer u onze website bezoekt."
+      "title": "Was ist ein Cookie?",
+      "description": "Cookies sind kleine Textdateien, die auf Ihrem Gerät gespeichert werden, wenn Sie unsere Website besuchen."
     },
     "typesOfCookies": {
-      "title": "Soorten cookies die wij gebruiken",
-      "essential": "Essentiële cookies: Noodzakelijk voor basisfuncties van de website",
-      "analytics": "Analytische cookies: Helpen ons te begrijpen hoe u onze website gebruikt",
-      "marketing": "Marketing cookies: Om u relevante content te tonen"
+      "title": "Arten von Cookies, die wir verwenden",
+      "essential": "Notwendige Cookies: Erforderlich für grundlegende Funktionen der Website",
+      "analytics": "Analytische Cookies: Helfen uns zu verstehen, wie Sie unsere Website nutzen",
+      "marketing": "Marketing-Cookies: Um Ihnen relevante Inhalte anzuzeigen"
     },
     "managingCookies": {
-      "title": "Beheer van cookies",
-      "description": "U kunt cookies beheren en verwijderen via de instellingen van uw browser."
+      "title": "Verwaltung von Cookies",
+      "description": "Sie können Cookies über die Einstellungen Ihres Browsers verwalten und löschen."
     }
   },
   "returns": {
-    "title": "Retourbeleid",
-    "subtitle": "Informatie over retourneren en terugbetalingen",
-    "lastUpdated": "Laatst bijgewerkt:",
-    "lastUpdatedDate": "12 september 2025",
-    "introduction": "Wij begrijpen dat u soms een product moet retourneren. Hier is hoe ons retourproces werkt.",
+    "title": "Rückgaberichtlinie",
+    "subtitle": "Informationen über Rücksendungen und Rückerstattungen",
+    "lastUpdated": "Zuletzt aktualisiert:",
+    "lastUpdatedDate": "12. September 2025",
+    "introduction": "Wir verstehen, dass Sie manchmal ein Produkt zurücksenden müssen. So funktioniert unser Rückgabeprozess.",
     "returnPeriod": {
-      "title": "Retourperiode",
-      "description": "U heeft 30 dagen vanaf de leveringsdatum om een product te retourneren."
+      "title": "Rückgabefrist",
+      "description": "Sie haben 30 Tage ab dem Lieferdatum, um ein Produkt zurückzusenden."
     },
     "returnConditions": {
-      "title": "Retourvoorwaarden",
-      "description": "Het product moet in de oorspronkelijke staat zijn, met alle accessoires en de originele verpakking."
+      "title": "Rückgabebedingungen",
+      "description": "Das Produkt muss im Originalzustand sein, mit allen Zubehörteilen und der Originalverpackung."
     },
     "returnProcess": {
-      "title": "Retourproces",
-      "description": "Neem contact op met onze klantenservice om het retourproces te starten."
+      "title": "Rückgabeprozess",
+      "description": "Kontaktieren Sie unseren Kundenservice, um den Rückgabeprozess zu starten."
     },
     "refunds": {
-      "title": "Terugbetalingen",
-      "description": "Terugbetalingen worden verwerkt na ontvangst en verificatie van het geretourneerde product."
+      "title": "Rückerstattungen",
+      "description": "Rückerstattungen werden nach Erhalt und Überprüfung des zurückgesendeten Produkts bearbeitet."
     }
   },
   "shipping": {
-    "title": "Leveringsinformatie",
-    "subtitle": "Details over levering en verzending",
-    "lastUpdated": "Laatst bijgewerkt:",
-    "lastUpdatedDate": "12 september 2025",
-    "introduction": "Belangrijke informatie over onze leverings- en verzenddiensten.",
+    "title": "Versandinformationen",
+    "subtitle": "Details zu Lieferung und Versand",
+    "lastUpdated": "Zuletzt aktualisiert:",
+    "lastUpdatedDate": "12. September 2025",
+    "introduction": "Wichtige Informationen zu unseren Liefer- und Versanddiensten.",
     "shippingMethods": {
-      "title": "Verzendmethoden",
-      "description": "Alle producten worden verzonden via Amazon met standaard of Prime verzending."
+      "title": "Versandmethoden",
+      "description": "Alle Produkte werden über Amazon mit Standard- oder Prime-Versand versendet."
     },
     "deliveryTimes": {
-      "title": "Levertijden",
-      "description": "Levertijden variëren afhankelijk van de locatie, meestal tussen 1 en 3 werkdagen."
+      "title": "Lieferzeiten",
+      "description": "Die Lieferzeiten variieren je nach Standort, normalerweise zwischen 1 und 3 Werktagen."
     },
     "shippingCosts": {
-      "title": "Verzendkosten",
-      "description": "Verzendkosten worden automatisch berekend op Amazon afhankelijk van uw locatie."
+      "title": "Versandkosten",
+      "description": "Die Versandkosten werden automatisch bei Amazon basierend auf Ihrem Standort berechnet."
     },
     "tracking": {
-      "title": "Verzending volgen",
-      "description": "U ontvangt een trackingnummer om de status van uw pakket te volgen."
+      "title": "Sendung verfolgen",
+      "description": "Sie erhalten eine Sendungsnummer, um den Status Ihres Pakets zu verfolgen."
     }
   },
   "warranty": {
     "title": "Garantie",
-    "subtitle": "Informatie over productgaranties",
-    "lastUpdated": "Laatst bijgewerkt:",
-    "lastUpdatedDate": "12 september 2025",
-    "introduction": "Al onze producten bevatten de fabrieksgarantie en aanvullende bescherming.",
+    "subtitle": "Informationen zu Produktgarantien",
+    "lastUpdated": "Zuletzt aktualisiert:",
+    "lastUpdatedDate": "12. September 2025",
+    "introduction": "Alle unsere Produkte enthalten die Herstellergarantie und zusätzlichen Schutz.",
     "manufacturerWarranty": {
-      "title": "Fabrieksgarantie",
-      "description": "Alle producten hebben de standaard fabrieksgarantie, meestal 2 jaar."
+      "title": "Herstellergarantie",
+      "description": "Alle Produkte haben die Standard-Herstellergarantie, normalerweise 2 Jahre."
     },
     "amazonProtection": {
       "title": "Amazon A-Z Garantie",
-      "description": "Alle producten zijn beschermd door de Amazon A-Z Garantie."
+      "description": "Alle Produkte sind durch die Amazon A-Z Garantie geschützt."
     },
     "warrantyCoverage": {
-      "title": "Garantiedekking",
-      "description": "De garantie dekt fabricagefouten en technische storingen die niet door de gebruiker zijn veroorzaakt."
+      "title": "Garantieabdeckung",
+      "description": "Die Garantie deckt Herstellungsfehler und technische Störungen ab, die nicht vom Benutzer verursacht wurden."
     },
     "warrantyClaims": {
-      "title": "Garantieclaims",
-      "description": "Voor garantieclaims neemt u rechtstreeks contact op met Amazon of de fabrikant."
+      "title": "Garantieansprüche",
+      "description": "Für Garantieansprüche kontaktieren Sie bitte direkt Amazon oder den Hersteller."
     }
   },
   "about": {
-    "title": "Over ons",
-    "subtitle": "Meer informatie over ons bedrijf",
-    "lastUpdated": "Laatst bijgewerkt:",
-    "lastUpdatedDate": "12 september 2025",
-    "introduction": "Wij zijn gespecialiseerd in hoogwaardige producten voor liefhebbers en professionals.",
+    "title": "Über uns",
+    "subtitle": "Mehr Informationen über unser Unternehmen",
+    "lastUpdated": "Zuletzt aktualisiert:",
+    "lastUpdatedDate": "12. September 2025",
+    "introduction": "Wir sind spezialisiert auf hochwertige Produkte für Enthusiasten und Profis.",
     "mission": {
-      "title": "Onze missie",
-      "description": "Toegang bieden tot hoogwaardige producten, geavanceerde technologieën en expert ondersteuning voor liefhebbers en professionals."
+      "title": "Unsere Mission",
+      "description": "Zugang zu hochwertigen Produkten, modernsten Technologien und Experten-Support für Enthusiasten und Profis bieten."
     },
     "values": {
-      "title": "Onze waarden",
-      "description": "Eenvoud, kwaliteit, persoonlijke ondersteuning en vertrouwen zijn de pijlers van onze service."
+      "title": "Unsere Werte",
+      "description": "Einfachheit, Qualität, persönlicher Support und Vertrauen sind die Säulen unseres Service."
     },
     "team": {
-      "title": "Ons team",
-      "description": "Wij hebben product- en klantenservice experts, gespecialiseerd voor liefhebbers en professionals."
+      "title": "Unser Team",
+      "description": "Wir haben Produkt- und Kundenservice-Experten, spezialisiert auf Enthusiasten und Profis."
     },
     "trustSignals": {
-      "amazonPartner": "Officiële Amazon partner",
-      "securePayment": "100% veilige betaling",
-      "fastDelivery": "Snelle levering",
-      "customerSupport": "Klantenservice 24/7"
+      "amazonPartner": "Offizieller Amazon Partner",
+      "securePayment": "100% sichere Zahlung",
+      "fastDelivery": "Schnelle Lieferung",
+      "customerSupport": "Kundenservice 24/7"
     },
-    "trustSignalsTitle": "Waarom Ons Vertrouwen?",
-    "trustSignalsSubtitle": "Uw vertrouwen is ons meest waardevolle bezit",
+    "trustSignalsTitle": "Warum uns vertrauen?",
+    "trustSignalsSubtitle": "Ihr Vertrauen ist unser wertvollstes Gut",
     "contact": {
-      "title": "Neem contact met ons op",
-      "subtitle": "Wij zijn er om u te helpen met al uw vragen",
-      "email": "E-mail",
-      "phone": "Telefoon",
-      "responseTime": "Reactietijd",
-      "button": "Neem Contact Op"
+      "title": "Kontaktieren Sie uns",
+      "subtitle": "Wir sind da, um Ihnen bei all Ihren Fragen zu helfen",
+      "email": "E-Mail",
+      "phone": "Telefon",
+      "responseTime": "Antwortzeit",
+      "button": "Kontakt aufnehmen"
     },
-    "contactTitle": "Neem contact met ons op",
-    "contactSubtitle": "Wij zijn er om u te helpen met al uw vragen"
+    "contactTitle": "Kontaktieren Sie uns",
+    "contactSubtitle": "Wir sind da, um Ihnen bei all Ihren Fragen zu helfen"
   },
   "contact": {
-    "title": "Contact",
-    "subtitle": "Neem contact met ons op",
-    "lastUpdated": "Laatst bijgewerkt:",
-    "lastUpdatedDate": "12 september 2025",
-    "introduction": "Wij zijn er om u te helpen met al uw vragen.",
-    "methods": {
-      "title": "Contactmethoden",
-      "phone": "Telefoon: +31 20 123 4567",
-      "email": "E-mail: info@boormachine-kopen.nl",
-      "whatsapp": "WhatsApp: +31 6 12 34 56 78",
-      "hours": "Service uren: Maandag tot vrijdag, 9:00 - 18:00"
-    },
+    "title": "Kontakt",
+    "subtitle": "Kontaktieren Sie uns",
+    "lastUpdated": "Zuletzt aktualisiert:",
+    "lastUpdatedDate": "12. September 2025",
+    "introduction": "Wir sind da, um Ihnen bei all Ihren Fragen zu helfen.",
     "responseTime": {
-      "title": "Reactietijd",
-      "description": "Wij beantwoorden alle vragen binnen 24 uur."
+      "title": "Antwortzeit",
+      "description": "Wir beantworten alle Anfragen innerhalb von 24 Stunden."
     }
   },
   "features": {
     "expertReviews": {
       "enabled": true,
-      "message": "Expert beoordelingen en gedetailleerde tests"
+      "message": "Expertenbewertungen und detaillierte Tests"
     },
     "priceComparison": {
       "enabled": true,
-      "message": "Realtime prijsvergelijking"
+      "message": "Echtzeit-Preisvergleich"
     },
     "buyingGuides": {
       "enabled": true,
-      "message": "Gedetailleerde aankoopadviezen"
+      "message": "Detaillierte Kaufberatung"
     }
   },
   "author": {
-    "publishedOn": "Gepubliceerd op",
-    "updatedOn": "Bijgewerkt op"
+    "publishedOn": "Veröffentlicht am",
+    "updatedOn": "Aktualisiert am"
   }
 }

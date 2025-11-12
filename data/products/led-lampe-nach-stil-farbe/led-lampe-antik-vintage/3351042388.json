@@ -1,0 +1,43 @@
+{
+  "productId": "3351042388",
+  "name": "Eine Geschichte des Römischen Reiches in 21 Frauen",
+  "slug": "eine-geschichte-des-romischen-reiches-in-21-frauen",
+  "description": "",
+  "shortDescription": "Eine Geschichte des Römischen Reiches in 21 Frauen",
+  "price": "28,00",
+  "compareAtPrice": 32,
+  "images": [
+    "https://m.media-amazon.com/images/I/91foGPXwWHL._SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/511h6hVsqvL.jpg"
+  ],
+  "videos": [],
+  "category": "Antike & Vintage LED Lampe",
+  "tags": [
+    "eine",
+    "antike & vintage led lampe"
+  ],
+  "amazonUrl": "https://amazon.de/dp/3351042388/?tag=clickclickh0b-21",
+  "amazonASIN": "3351042388",
+  "affiliateId": "clickclickh0b-21",
+  "originalAmazonTitle": "Eine Geschichte des Römischen Reiches in 21 Frauen",
+  "amazonPrice": "28,00€",
+  "amazonRating": 4.2,
+  "amazonReviewCount": 54,
+  "brand": "Eine",
+  "seo": {
+    "title": "",
+    "description": "",
+    "keywords": []
+  },
+  "reviews": {
+    "averageRating": 4.2,
+    "totalReviews": 54,
+    "breakdown": {
+      "5": 60,
+      "4": 25,
+      "3": 10,
+      "2": 3,
+      "1": 2
+    }
+  }
+}

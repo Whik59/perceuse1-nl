@@ -1,539 +1,533 @@
 {
-  "generatedAt": "2025-11-12T13:56:43.095Z",
+  "generatedAt": "2025-11-12T15:12:10.756Z",
   "daily": {
-    "categories": 5,
+    "categories": 7,
     "products": 50
   },
-  "startDate": "2025-11-13T13:56:42.919Z",
+  "startDate": "2025-11-03T08:00:00.000Z",
   "intervalMinutes": 0,
   "items": [
     {
       "type": "category",
-      "slug": "op-type",
+      "slug": "led-lampe-nach-typ",
       "filePath": "data\\categories.json",
-      "publishAt": "2025-11-13T13:56:42.919Z"
+      "publishAt": "2025-11-03T08:00:00.000Z"
     },
     {
       "type": "category",
-      "slug": "op-type/fpv-drones",
+      "slug": "led-lampe-nach-typ/led-lampe-deckenleuchten",
       "filePath": "data\\categories.json",
-      "publishAt": "2025-11-13T13:56:42.919Z"
+      "publishAt": "2025-11-03T08:00:00.000Z"
     },
     {
       "type": "category",
-      "slug": "op-type/camera-drones",
+      "slug": "led-lampe-nach-typ/led-lampe-wandleuchten",
       "filePath": "data\\categories.json",
-      "publishAt": "2025-11-13T13:56:42.919Z"
+      "publishAt": "2025-11-03T08:00:00.000Z"
     },
     {
       "type": "category",
-      "slug": "op-type/racing-drones",
+      "slug": "led-lampe-nach-typ/led-lampe-stehlampen",
       "filePath": "data\\categories.json",
-      "publishAt": "2025-11-13T13:56:42.919Z"
+      "publishAt": "2025-11-03T08:00:00.000Z"
     },
     {
       "type": "category",
-      "slug": "op-type/speelgoed-drones",
+      "slug": "led-lampe-nach-typ/led-lampe-tischlampen",
       "filePath": "data\\categories.json",
-      "publishAt": "2025-11-13T13:56:42.919Z"
+      "publishAt": "2025-11-03T08:00:00.000Z"
     },
     {
       "type": "category",
-      "slug": "op-type/beginners-drones",
+      "slug": "led-lampe-nach-typ/led-lampe-einbaustrahler",
       "filePath": "data\\categories.json",
-      "publishAt": "2025-11-14T13:56:42.000Z"
+      "publishAt": "2025-11-03T08:00:00.000Z"
     },
     {
       "type": "category",
-      "slug": "op-type/professionele-drones",
+      "slug": "led-lampe-nach-typ/led-lampe-klemmlampen",
       "filePath": "data\\categories.json",
-      "publishAt": "2025-11-14T13:56:42.000Z"
+      "publishAt": "2025-11-03T08:00:00.000Z"
     },
     {
       "type": "category",
-      "slug": "op-type/mini-drones",
+      "slug": "led-lampe-nach-typ/led-lampe-lichterketten",
       "filePath": "data\\categories.json",
-      "publishAt": "2025-11-14T13:56:42.000Z"
+      "publishAt": "2025-11-04T08:00:00.000Z"
     },
     {
       "type": "category",
-      "slug": "op-type/gps-drones",
+      "slug": "led-lampe-nach-typ/led-lampe-leuchtmittel",
       "filePath": "data\\categories.json",
-      "publishAt": "2025-11-14T13:56:42.000Z"
+      "publishAt": "2025-11-04T08:00:00.000Z"
     },
     {
       "type": "category",
-      "slug": "op-type/quadcopter-drones",
+      "slug": "led-lampe-nach-typ/led-lampe-taschenlampen",
       "filePath": "data\\categories.json",
-      "publishAt": "2025-11-14T13:56:42.000Z"
+      "publishAt": "2025-11-04T08:00:00.000Z"
     },
     {
       "type": "category",
-      "slug": "op-type/diy-bouwpakket-drones",
+      "slug": "led-lampe-nach-leistung",
       "filePath": "data\\categories.json",
-      "publishAt": "2025-11-15T13:56:42.000Z"
+      "publishAt": "2025-11-04T08:00:00.000Z"
     },
     {
       "type": "category",
-      "slug": "op-grootte",
+      "slug": "led-lampe-nach-leistung/led-lampe-akzentbeleuchtung",
       "filePath": "data\\categories.json",
-      "publishAt": "2025-11-15T13:56:42.000Z"
+      "publishAt": "2025-11-04T08:00:00.000Z"
     },
     {
       "type": "category",
-      "slug": "op-grootte/nano-drones",
+      "slug": "led-lampe-nach-leistung/led-lampe-raumbeleuchtung",
       "filePath": "data\\categories.json",
-      "publishAt": "2025-11-15T13:56:42.000Z"
+      "publishAt": "2025-11-04T08:00:00.000Z"
     },
     {
       "type": "category",
-      "slug": "op-grootte/micro-drones",
+      "slug": "led-lampe-nach-leistung/led-lampe-arbeitsplatzbeleuchtung",
       "filePath": "data\\categories.json",
-      "publishAt": "2025-11-15T13:56:42.000Z"
+      "publishAt": "2025-11-04T08:00:00.000Z"
     },
     {
       "type": "category",
-      "slug": "op-grootte/mini-drones-formaat",
+      "slug": "led-lampe-nach-leistung/led-lampe-sehr-hell",
       "filePath": "data\\categories.json",
-      "publishAt": "2025-11-15T13:56:42.000Z"
+      "publishAt": "2025-11-05T08:00:00.000Z"
     },
     {
       "type": "category",
-      "slug": "op-grootte/middelgrote-drones",
+      "slug": "led-lampe-nach-material",
       "filePath": "data\\categories.json",
-      "publishAt": "2025-11-16T13:56:42.000Z"
+      "publishAt": "2025-11-05T08:00:00.000Z"
     },
     {
       "type": "category",
-      "slug": "op-grootte/grote-drones",
+      "slug": "led-lampe-nach-material/led-lampe-metall",
       "filePath": "data\\categories.json",
-      "publishAt": "2025-11-16T13:56:42.000Z"
+      "publishAt": "2025-11-05T08:00:00.000Z"
     },
     {
       "type": "category",
-      "slug": "op-functionaliteit",
+      "slug": "led-lampe-nach-material/led-lampe-kunststoff",
       "filePath": "data\\categories.json",
-      "publishAt": "2025-11-16T13:56:42.000Z"
+      "publishAt": "2025-11-05T08:00:00.000Z"
     },
     {
       "type": "category",
-      "slug": "op-functionaliteit/drones-met-4k-camera",
+      "slug": "led-lampe-nach-material/led-lampe-holz",
       "filePath": "data\\categories.json",
-      "publishAt": "2025-11-16T13:56:42.000Z"
+      "publishAt": "2025-11-05T08:00:00.000Z"
     },
     {
       "type": "category",
-      "slug": "op-functionaliteit/opvouwbare-drones",
+      "slug": "led-lampe-nach-material/led-lampe-glas",
       "filePath": "data\\categories.json",
-      "publishAt": "2025-11-16T13:56:42.000Z"
+      "publishAt": "2025-11-05T08:00:00.000Z"
     },
     {
       "type": "category",
-      "slug": "op-functionaliteit/drones-met-hindernisdetectie",
+      "slug": "led-lampe-nach-material/led-lampe-stoff",
       "filePath": "data\\categories.json",
-      "publishAt": "2025-11-17T13:56:42.000Z"
+      "publishAt": "2025-11-05T08:00:00.000Z"
     },
     {
       "type": "category",
-      "slug": "op-functionaliteit/drones-met-borstelloze-motoren",
+      "slug": "led-lampe-nach-preis",
       "filePath": "data\\categories.json",
-      "publishAt": "2025-11-17T13:56:42.000Z"
+      "publishAt": "2025-11-06T08:00:00.000Z"
     },
     {
       "type": "category",
-      "slug": "op-functionaliteit/drones-met-wifi",
+      "slug": "led-lampe-nach-preis/led-lampe-unter-20",
       "filePath": "data\\categories.json",
-      "publishAt": "2025-11-17T13:56:42.000Z"
+      "publishAt": "2025-11-06T08:00:00.000Z"
     },
     {
       "type": "category",
-      "slug": "op-functionaliteit/drones-met-led-verlichting",
+      "slug": "led-lampe-nach-preis/led-lampe-20-50",
       "filePath": "data\\categories.json",
-      "publishAt": "2025-11-17T13:56:42.000Z"
+      "publishAt": "2025-11-06T08:00:00.000Z"
     },
     {
       "type": "category",
-      "slug": "op-functionaliteit/drones-met-automatische-terugkeer",
+      "slug": "led-lampe-nach-preis/led-lampe-50-100",
       "filePath": "data\\categories.json",
-      "publishAt": "2025-11-17T13:56:42.000Z"
+      "publishAt": "2025-11-06T08:00:00.000Z"
     },
     {
       "type": "category",
-      "slug": "op-functionaliteit/drones-met-follow-me-functie",
+      "slug": "led-lampe-nach-preis/led-lampe-100-200",
       "filePath": "data\\categories.json",
-      "publishAt": "2025-11-18T13:56:42.000Z"
+      "publishAt": "2025-11-06T08:00:00.000Z"
     },
     {
       "type": "category",
-      "slug": "op-functionaliteit/drones-met-lange-vliegtijd",
+      "slug": "led-lampe-nach-preis/led-lampe-200-500",
       "filePath": "data\\categories.json",
-      "publishAt": "2025-11-18T13:56:42.000Z"
+      "publishAt": "2025-11-06T08:00:00.000Z"
     },
     {
       "type": "category",
-      "slug": "op-prijs",
+      "slug": "led-lampe-nach-preis/led-lampe-ueber-500",
       "filePath": "data\\categories.json",
-      "publishAt": "2025-11-18T13:56:42.000Z"
+      "publishAt": "2025-11-06T08:00:00.000Z"
     },
     {
       "type": "category",
-      "slug": "op-prijs/drone-onder-de-50",
+      "slug": "led-lampe-nach-funktionen",
       "filePath": "data\\categories.json",
-      "publishAt": "2025-11-18T13:56:42.000Z"
+      "publishAt": "2025-11-07T08:00:00.000Z"
     },
     {
       "type": "category",
-      "slug": "op-prijs/drone-tussen-50-en-100",
+      "slug": "led-lampe-nach-funktionen/led-lampe-dimmbar",
       "filePath": "data\\categories.json",
-      "publishAt": "2025-11-18T13:56:42.000Z"
+      "publishAt": "2025-11-07T08:00:00.000Z"
     },
     {
       "type": "category",
-      "slug": "op-prijs/drone-tussen-100-en-250",
+      "slug": "led-lampe-nach-funktionen/led-lampe-akku",
       "filePath": "data\\categories.json",
-      "publishAt": "2025-11-19T13:56:42.000Z"
+      "publishAt": "2025-11-07T08:00:00.000Z"
     },
     {
       "type": "category",
-      "slug": "op-prijs/drone-tussen-250-en-500",
+      "slug": "led-lampe-nach-funktionen/led-lampe-bewegungsmelder",
       "filePath": "data\\categories.json",
-      "publishAt": "2025-11-19T13:56:42.000Z"
+      "publishAt": "2025-11-07T08:00:00.000Z"
     },
     {
       "type": "category",
-      "slug": "op-prijs/drone-tussen-500-en-1000",
+      "slug": "led-lampe-nach-funktionen/led-lampe-smart-home",
       "filePath": "data\\categories.json",
-      "publishAt": "2025-11-19T13:56:42.000Z"
+      "publishAt": "2025-11-07T08:00:00.000Z"
     },
     {
       "type": "category",
-      "slug": "op-prijs/drone-tussen-1000-en-2000",
+      "slug": "led-lampe-nach-funktionen/led-lampe-fernbedienung",
       "filePath": "data\\categories.json",
-      "publishAt": "2025-11-19T13:56:42.000Z"
+      "publishAt": "2025-11-07T08:00:00.000Z"
     },
     {
       "type": "category",
-      "slug": "op-prijs/drone-boven-de-2000",
+      "slug": "led-lampe-nach-funktionen/led-lampe-farbwechsel",
       "filePath": "data\\categories.json",
-      "publishAt": "2025-11-19T13:56:42.000Z"
+      "publishAt": "2025-11-07T08:00:00.000Z"
     },
     {
       "type": "category",
-      "slug": "op-merk",
+      "slug": "led-lampe-nach-funktionen/led-lampe-biegsam",
       "filePath": "data\\categories.json",
-      "publishAt": "2025-11-20T13:56:42.000Z"
+      "publishAt": "2025-11-08T08:00:00.000Z"
     },
     {
       "type": "category",
-      "slug": "op-merk/dji-drones",
+      "slug": "led-lampe-nach-funktionen/led-lampe-batteriebetrieben",
       "filePath": "data\\categories.json",
-      "publishAt": "2025-11-20T13:56:42.000Z"
+      "publishAt": "2025-11-08T08:00:00.000Z"
     },
     {
       "type": "category",
-      "slug": "op-merk/potensic-drones",
+      "slug": "led-lampe-nach-marke",
       "filePath": "data\\categories.json",
-      "publishAt": "2025-11-20T13:56:42.000Z"
+      "publishAt": "2025-11-08T08:00:00.000Z"
     },
     {
       "type": "category",
-      "slug": "op-merk/xiaomi-drones",
+      "slug": "led-lampe-nach-marke/led-lampe-philips",
       "filePath": "data\\categories.json",
-      "publishAt": "2025-11-20T13:56:42.000Z"
+      "publishAt": "2025-11-08T08:00:00.000Z"
     },
     {
       "type": "category",
-      "slug": "op-merk/parrot-drones",
+      "slug": "led-lampe-nach-marke/led-lampe-brennenstuhl",
       "filePath": "data\\categories.json",
-      "publishAt": "2025-11-20T13:56:42.000Z"
+      "publishAt": "2025-11-08T08:00:00.000Z"
     },
     {
       "type": "category",
-      "slug": "op-merk/fimi-drones",
+      "slug": "led-lampe-nach-marke/led-lampe-briloner",
       "filePath": "data\\categories.json",
-      "publishAt": "2025-11-21T13:56:42.000Z"
+      "publishAt": "2025-11-08T08:00:00.000Z"
     },
     {
       "type": "category",
-      "slug": "op-gebruik",
+      "slug": "led-lampe-nach-marke/led-lampe-bosch",
       "filePath": "data\\categories.json",
-      "publishAt": "2025-11-21T13:56:42.000Z"
+      "publishAt": "2025-11-08T08:00:00.000Z"
     },
     {
       "type": "category",
-      "slug": "op-gebruik/drones-voor-kinderen",
+      "slug": "led-lampe-nach-stil-farbe",
       "filePath": "data\\categories.json",
-      "publishAt": "2025-11-21T13:56:42.000Z"
+      "publishAt": "2025-11-09T08:00:00.000Z"
     },
     {
       "type": "category",
-      "slug": "op-gebruik/drones-voor-binnenshuis",
+      "slug": "led-lampe-nach-stil-farbe/led-lampe-modern",
       "filePath": "data\\categories.json",
-      "publishAt": "2025-11-21T13:56:42.000Z"
+      "publishAt": "2025-11-09T08:00:00.000Z"
     },
     {
       "type": "category",
-      "slug": "op-gebruik/drones-voor-fotografie",
+      "slug": "led-lampe-nach-stil-farbe/led-lampe-antik-vintage",
       "filePath": "data\\categories.json",
-      "publishAt": "2025-11-21T13:56:42.000Z"
+      "publishAt": "2025-11-09T08:00:00.000Z"
     },
     {
       "type": "category",
-      "slug": "op-gebruik/drones-voor-videografie",
+      "slug": "led-lampe-nach-stil-farbe/led-lampe-industrial",
       "filePath": "data\\categories.json",
-      "publishAt": "2025-11-22T13:56:42.000Z"
+      "publishAt": "2025-11-09T08:00:00.000Z"
     },
     {
       "type": "category",
-      "slug": "op-gebruik/drones-voor-vissen",
+      "slug": "led-lampe-nach-stil-farbe/led-lampe-boho",
       "filePath": "data\\categories.json",
-      "publishAt": "2025-11-22T13:56:42.000Z"
+      "publishAt": "2025-11-09T08:00:00.000Z"
     },
     {
       "type": "category",
-      "slug": "op-gebruik/drones-voor-inspectie",
+      "slug": "led-lampe-nach-stil-farbe/led-lampe-schwarz",
       "filePath": "data\\categories.json",
-      "publishAt": "2025-11-22T13:56:42.000Z"
+      "publishAt": "2025-11-09T08:00:00.000Z"
     },
     {
       "type": "category",
-      "slug": "onderdelen-en-accessoires",
+      "slug": "led-lampe-nach-stil-farbe/led-lampe-weiss",
       "filePath": "data\\categories.json",
-      "publishAt": "2025-11-22T13:56:42.000Z"
+      "publishAt": "2025-11-09T08:00:00.000Z"
     },
     {
       "type": "category",
-      "slug": "onderdelen-en-accessoires/accus-en-batterijen-voor-drone",
+      "slug": "led-lampe-nach-stil-farbe/led-lampe-chrom-silber",
       "filePath": "data\\categories.json",
-      "publishAt": "2025-11-22T13:56:42.000Z"
+      "publishAt": "2025-11-10T08:00:00.000Z"
     },
     {
       "type": "category",
-      "slug": "onderdelen-en-accessoires/propellers-en-beschermers-voor-drone",
+      "slug": "led-lampe-nach-stil-farbe/led-lampe-bunt",
       "filePath": "data\\categories.json",
-      "publishAt": "2025-11-23T13:56:42.000Z"
+      "publishAt": "2025-11-10T08:00:00.000Z"
     },
     {
       "type": "category",
-      "slug": "onderdelen-en-accessoires/tassen-en-koffers-voor-drone",
+      "slug": "led-lampe-nach-verwendung",
       "filePath": "data\\categories.json",
-      "publishAt": "2025-11-23T13:56:42.000Z"
+      "publishAt": "2025-11-10T08:00:00.000Z"
     },
     {
       "type": "category",
-      "slug": "onderdelen-en-accessoires/controllers-en-afstandsbedieningen-voor-drone",
+      "slug": "led-lampe-nach-verwendung/led-lampe-aussen",
       "filePath": "data\\categories.json",
-      "publishAt": "2025-11-23T13:56:42.000Z"
+      "publishAt": "2025-11-10T08:00:00.000Z"
     },
     {
       "type": "category",
-      "slug": "onderdelen-en-accessoires/landingspads-voor-drone",
+      "slug": "led-lampe-nach-verwendung/led-lampe-badezimmer",
       "filePath": "data\\categories.json",
-      "publishAt": "2025-11-23T13:56:42.000Z"
+      "publishAt": "2025-11-10T08:00:00.000Z"
     },
     {
       "type": "category",
-      "slug": "onderdelen-en-accessoires/fpv-brillen-en-goggles-voor-drone",
+      "slug": "led-lampe-nach-verwendung/led-lampe-wohnzimmer",
       "filePath": "data\\categories.json",
-      "publishAt": "2025-11-23T13:56:42.000Z"
+      "publishAt": "2025-11-10T08:00:00.000Z"
     },
     {
       "type": "category",
-      "slug": "onderdelen-en-accessoires/camerafilters-voor-drone",
+      "slug": "led-lampe-nach-verwendung/led-lampe-schlafzimmer",
       "filePath": "data\\categories.json",
-      "publishAt": "2025-11-24T13:56:42.000Z"
+      "publishAt": "2025-11-10T08:00:00.000Z"
     },
     {
       "type": "category",
-      "slug": "onderdelen-en-accessoires/frames-voor-drone",
+      "slug": "led-lampe-nach-verwendung/led-lampe-kueche",
       "filePath": "data\\categories.json",
-      "publishAt": "2025-11-24T13:56:42.000Z"
+      "publishAt": "2025-11-11T08:00:00.000Z"
     },
     {
       "type": "category",
-      "slug": "onderdelen-en-accessoires/gimbals-voor-drone",
+      "slug": "led-lampe-nach-verwendung/led-lampe-arbeitszimmer",
       "filePath": "data\\categories.json",
-      "publishAt": "2025-11-24T13:56:42.000Z"
+      "publishAt": "2025-11-11T08:00:00.000Z"
     },
     {
       "type": "category",
-      "slug": "onderdelen-en-accessoires/motoren-en-escs-voor-drone",
+      "slug": "led-lampe-nach-verwendung/led-lampe-kinderzimmer",
       "filePath": "data\\categories.json",
-      "publishAt": "2025-11-24T13:56:42.000Z"
+      "publishAt": "2025-11-11T08:00:00.000Z"
     },
     {
       "type": "category",
-      "slug": "onderdelen-en-accessoires/antennes-voor-drone",
+      "slug": "led-lampe-nach-verwendung/led-lampe-camping",
       "filePath": "data\\categories.json",
-      "publishAt": "2025-11-24T13:56:42.000Z"
+      "publishAt": "2025-11-11T08:00:00.000Z"
     },
     {
       "type": "category",
-      "slug": "onderdelen-en-accessoires/opladers-voor-drone",
+      "slug": "led-lampe-nach-verwendung/led-lampe-baustelle",
       "filePath": "data\\categories.json",
-      "publishAt": "2025-11-25T13:56:42.000Z"
+      "publishAt": "2025-11-11T08:00:00.000Z"
     },
     {
       "type": "category",
-      "slug": "onderdelen-en-accessoires/airdrop-systemen-voor-drone",
+      "slug": "led-lampe-nach-verwendung/led-lampe-pflanzen",
       "filePath": "data\\categories.json",
-      "publishAt": "2025-11-25T13:56:42.000Z"
+      "publishAt": "2025-11-11T08:00:00.000Z"
     },
     {
       "type": "category",
-      "slug": "op-materiaal",
+      "slug": "led-lampe-teile-zubehoer",
       "filePath": "data\\categories.json",
-      "publishAt": "2025-11-25T13:56:42.000Z"
+      "publishAt": "2025-11-11T08:00:00.000Z"
     },
     {
       "type": "category",
-      "slug": "op-materiaal/carbon-fiber-drones",
+      "slug": "led-lampe-teile-zubehoer/led-lampe-adapter-netzteile",
       "filePath": "data\\categories.json",
-      "publishAt": "2025-11-25T13:56:42.000Z"
+      "publishAt": "2025-11-12T08:00:00.000Z"
     },
     {
       "type": "category",
-      "slug": "op-materiaal/kunststof-drones",
+      "slug": "led-lampe-teile-zubehoer/led-lampe-abdeckungen",
       "filePath": "data\\categories.json",
-      "publishAt": "2025-11-25T13:56:42.000Z"
+      "publishAt": "2025-11-12T08:00:00.000Z"
     },
     {
       "type": "category",
-      "slug": "op-materiaal/aluminium-drones",
+      "slug": "led-lampe-teile-zubehoer/led-lampe-montagematerial",
       "filePath": "data\\categories.json",
-      "publishAt": "2025-11-26T13:56:42.000Z"
+      "publishAt": "2025-11-12T08:00:00.000Z"
     },
     {
       "type": "category",
-      "slug": "op-stijl",
+      "slug": "led-lampe-teile-zubehoer/led-lampe-ersatz-akkus",
       "filePath": "data\\categories.json",
-      "publishAt": "2025-11-26T13:56:42.000Z"
+      "publishAt": "2025-11-12T08:00:00.000Z"
     },
     {
       "type": "category",
-      "slug": "op-stijl/oranje-drones",
+      "slug": "led-lampe-teile-zubehoer/led-lampe-fernbedienungen",
       "filePath": "data\\categories.json",
-      "publishAt": "2025-11-26T13:56:42.000Z"
+      "publishAt": "2025-11-12T08:00:00.000Z"
     },
     {
       "type": "category",
-      "slug": "op-stijl/zwarte-drones",
+      "slug": "led-lampe-teile-zubehoer/led-lampe-bewegungssensoren",
       "filePath": "data\\categories.json",
-      "publishAt": "2025-11-26T13:56:42.000Z"
-    },
-    {
-      "type": "category",
-      "slug": "op-stijl/witte-drones",
-      "filePath": "data\\categories.json",
-      "publishAt": "2025-11-26T13:56:42.000Z"
+      "publishAt": "2025-11-12T08:00:00.000Z"
     },
     {
       "type": "product",
-      "slug": "k-f-concept-camera-sling-bag-dslr-test-beoordeling",
-      "filePath": "data\\products\\op-grootte\\middelgrote-drones\\b0djp81cjr.json",
-      "publishAt": "2025-11-26T13:56:42.000Z"
+      "slug": "premium-smart-device-zubehorset-varianten-test-bewertung",
+      "filePath": "data\\products\\led-lampe-nach-funktionen\\led-lampe-bewegungsmelder\\b0bpx1zzxj.json",
+      "publishAt": "2025-11-12T08:00:00.000Z"
     },
     {
       "type": "product",
-      "slug": "loolinn-mini-drone-kinderen-anti-bots-360-flip-test-beoordel",
-      "filePath": "data\\products\\op-grootte\\mini-drones-formaat\\b08g8l1zwv.json",
-      "publishAt": "2025-11-26T13:56:42.000Z"
+      "slug": "24w-led-doppelkopf-schreibtischlampe-dimmbar-klemmbar-test-b",
+      "filePath": "data\\products\\led-lampe-nach-leistung\\led-lampe-arbeitsplatzbeleuchtung\\b0c2zb4b51.json",
+      "publishAt": "2025-11-12T08:00:00.000Z"
     },
     {
       "type": "product",
-      "slug": "dji-care-refresh-mavic-air-vip-test-beoordeling",
-      "filePath": "data\\products\\op-grootte\\nano-drones\\b07r78l2n1.json",
-      "publishAt": "2025-11-26T13:56:42.000Z"
+      "slug": "100x25cm-led-deckenpanel-dimmbar-28w-fernbedienung-test-bewe",
+      "filePath": "data\\products\\led-lampe-nach-leistung\\led-lampe-sehr-hell\\b08gfmmwms.json",
+      "publishAt": "2025-11-12T08:00:00.000Z"
     },
     {
       "type": "product",
-      "slug": "dji-rc-n3-remote-controller-test-beoordeling",
-      "filePath": "data\\products\\op-merk\\dji-drones\\b07ftjm482.json",
-      "publishAt": "2025-11-26T13:56:42.000Z"
+      "slug": "bosch-dhl555bl-serie-lufterbaustein-led-53cm-test-bewertung",
+      "filePath": "data\\products\\led-lampe-nach-marke\\led-lampe-bosch\\b07jb95tc5.json",
+      "publishAt": "2025-11-12T08:00:00.000Z"
     },
     {
       "type": "product",
-      "slug": "parrot-minidrones-power-pack-zwart-wit-test-beoordeling",
-      "filePath": "data\\products\\op-merk\\parrot-drones\\b07b8mp7qj.json",
-      "publishAt": "2025-11-26T13:56:42.000Z"
+      "slug": "brennenstuhl-led-handleuchte-1000-akku-ip54-test-bewertung",
+      "filePath": "data\\products\\led-lampe-nach-marke\\led-lampe-brennenstuhl\\b07w3mh86t.json",
+      "publishAt": "2025-11-12T08:00:00.000Z"
     },
     {
       "type": "product",
-      "slug": "parrot-anafi-drone-hdr-camera-donkergrijs-test-beoordeling",
-      "filePath": "data\\products\\op-prijs\\drone-tussen-250-en-500\\b07d5r2jkl.json",
-      "publishAt": "2025-11-26T13:56:42.000Z"
+      "slug": "300w-mars-hydro-e3000-led-grow-test-bewertung",
+      "filePath": "data\\products\\led-lampe-nach-preis\\led-lampe-100-200\\b0bvplknyc.json",
+      "publishAt": "2025-11-12T08:00:00.000Z"
     },
     {
       "type": "product",
-      "slug": "dji-afstandsbediening-fhd-scherm-accu-test-beoordeling",
-      "filePath": "data\\products\\op-prijs\\drone-tussen-250-en-500\\b09zp3gzsn.json",
-      "publishAt": "2025-11-26T13:56:42.000Z"
+      "slug": "100cm-zmh-led-deckenleuchte-schwarz-dimmbar-test-bewertung",
+      "filePath": "data\\products\\led-lampe-nach-preis\\led-lampe-100-200\\b0fj8hwsfv.json",
+      "publishAt": "2025-11-12T08:00:00.000Z"
     },
     {
       "type": "product",
-      "slug": "dji-avata-fpv-drone-video-propellerbescherming-test-beoordel",
-      "filePath": "data\\products\\op-prijs\\drone-tussen-250-en-500\\b0b21j2r92.json",
-      "publishAt": "2025-11-26T13:56:42.000Z"
+      "slug": "100cm-zmh-led-deckenleuchte-dimmbar-90w-test-bewertung",
+      "filePath": "data\\products\\led-lampe-nach-preis\\led-lampe-100-200\\b0fj8jdmgb.json",
+      "publishAt": "2025-11-12T08:00:00.000Z"
     },
     {
       "type": "product",
-      "slug": "mosiso-camera-rugzak-hardshell-15-16-inch-test-beoordeling",
-      "filePath": "data\\products\\op-prijs\\drone-tussen-50-en-100\\b08c792xxh.json",
-      "publishAt": "2025-11-26T13:56:42.000Z"
+      "slug": "steinel-aussenleuchte-silber-bewegungsmelder-test-bewertung",
+      "filePath": "data\\products\\led-lampe-nach-preis\\led-lampe-20-50\\b0065hlr5y.json",
+      "publishAt": "2025-11-12T08:00:00.000Z"
     },
     {
       "type": "product",
-      "slug": "adrium-lissabon-luchtfoto-alucomposiet-80x50-test-beoordelin",
-      "filePath": "data\\products\\op-prijs\\drone-tussen-50-en-100\\b0bgybt925.json",
-      "publishAt": "2025-11-26T13:56:42.000Z"
+      "slug": "beurer-tageslichtlampe-10-000-lux-led-test-bewertung",
+      "filePath": "data\\products\\led-lampe-nach-preis\\led-lampe-20-50\\b00moiwoak.json",
+      "publishAt": "2025-11-12T08:00:00.000Z"
     },
     {
       "type": "product",
-      "slug": "alucomposiet-afbeelding-oeschinesee-drone-herfst-80x60-test-",
-      "filePath": "data\\products\\op-prijs\\drone-tussen-50-en-100\\b0bj9pjpmn.json",
-      "publishAt": "2025-11-26T13:56:42.000Z"
+      "slug": "45x45cm-led-panel-deckenleuchte-rgb-dimmbar-test-bewertung",
+      "filePath": "data\\products\\led-lampe-nach-preis\\led-lampe-50-100\\b0cm6kb1yg.json",
+      "publishAt": "2025-11-12T08:00:00.000Z"
     },
     {
       "type": "product",
-      "slug": "innovatieve-tech-ervaring-december-exclusief-test-beoordelin",
-      "filePath": "data\\products\\op-stijl\\witte-drones\\b08gc3wd5h.json",
-      "publishAt": "2025-11-26T13:56:42.000Z"
+      "slug": "730w-spider-farmer-se7000-led-grow-test-bewertung",
+      "filePath": "data\\products\\led-lampe-nach-preis\\led-lampe-ueber-500\\b08s6txmh4.json",
+      "publishAt": "2025-11-12T08:00:00.000Z"
     },
     {
       "type": "product",
-      "slug": "intelligente-tech-bestseller-module-test-beoordeling",
-      "filePath": "data\\products\\op-stijl\\zwarte-drones\\b076qdsych.json",
-      "publishAt": "2025-11-26T13:56:42.000Z"
+      "slug": "40cm-led-deckenleuchte-dimmbar-fernbedienung-36w-test-bewert",
+      "filePath": "data\\products\\led-lampe-nach-stil-farbe\\led-lampe-modern\\b0dhs1kyby.json",
+      "publishAt": "2025-11-12T08:00:00.000Z"
     },
     {
       "type": "product",
-      "slug": "slimme-robotstofzuiger-lidar-app-bediening-test-beoordeling",
-      "filePath": "data\\products\\op-type\\beginners-drones\\b0d78f52l6.json",
-      "publishAt": "2025-11-26T13:56:42.000Z"
+      "slug": "led-einbaustrahler-6er-set-warmweiss-bad-test-bewertung",
+      "filePath": "data\\products\\led-lampe-nach-typ\\led-lampe-einbaustrahler\\b08ppklzqw.json",
+      "publishAt": "2025-11-12T08:00:00.000Z"
     },
     {
       "type": "product",
-      "slug": "dji-neo-fly-more-combo-mini-test-beoordeling",
-      "filePath": "data\\products\\op-type\\camera-drones\\b07ftryvt5.json",
-      "publishAt": "2025-11-26T13:56:42.000Z"
+      "slug": "ml6-ledlenser-led-laterne-750lm-powerbank-test-bewertung",
+      "filePath": "data\\products\\led-lampe-nach-verwendung\\led-lampe-camping\\b07fd2vpj3.json",
+      "publishAt": "2025-11-12T08:00:00.000Z"
     },
     {
       "type": "product",
-      "slug": "pro-dji-mini-dji-mini-drone-test-beoordeling",
-      "filePath": "data\\products\\op-type\\racing-drones\\b0cff1sj3p.json",
-      "publishAt": "2025-11-26T13:56:42.000Z"
+      "slug": "ml6-ledlenser-warm-led-laterne-750lm-test-bewertung",
+      "filePath": "data\\products\\led-lampe-nach-verwendung\\led-lampe-camping\\b07y3xg9lm.json",
+      "publishAt": "2025-11-12T08:00:00.000Z"
     },
     {
       "type": "product",
-      "slug": "pro-dji-mini-rc-n2-hdr-drone-test-beoordeling",
-      "filePath": "data\\products\\op-type\\racing-drones\\b0cff38hmj.json",
-      "publishAt": "2025-11-26T13:56:42.000Z"
+      "slug": "premium-versand-service-spanien-schnell-sicher-test-bewertun",
+      "filePath": "data\\products\\led-lampe-teile-zubehoer\\led-lampe-adapter-netzteile\\b076yrswgw.json",
+      "publishAt": "2025-11-12T08:00:00.000Z"
     },
     {
       "type": "product",
-      "slug": "loolinn-mini-drone-kinderen-goedgekeurd-test-beoordeling",
-      "filePath": "data\\products\\op-type\\speelgoed-drones\\b08x2wbt59.json",
-      "publishAt": "2025-11-26T13:56:42.000Z"
+      "slug": "80cm-lange-villa-wandleuchte-schwarz-ip65-test-bewertung",
+      "filePath": "data\\products\\led-lampe-teile-zubehoer\\led-lampe-montagematerial\\b09c36g3sq.json",
+      "publishAt": "2025-11-12T08:00:00.000Z"
     }
   ]
 }

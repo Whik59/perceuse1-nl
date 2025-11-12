@@ -1,0 +1,43 @@
+{
+  "productId": "B0BNJKG4K1",
+  "name": "Der Gallische Krieg",
+  "slug": "der-gallische-krieg",
+  "description": "",
+  "shortDescription": "Der Gallische Krieg",
+  "price": "0,99",
+  "compareAtPrice": 1,
+  "images": [
+    "https://m.media-amazon.com/images/I/91dXhKAGVjL._SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/51WdPjiMnFL.jpg"
+  ],
+  "videos": [],
+  "category": "Antike & Vintage LED Lampe",
+  "tags": [
+    "der",
+    "antike & vintage led lampe"
+  ],
+  "amazonUrl": "https://amazon.de/dp/B0BNJKG4K1/?tag=clickclickh0b-21",
+  "amazonASIN": "B0BNJKG4K1",
+  "affiliateId": "clickclickh0b-21",
+  "originalAmazonTitle": "Der Gallische Krieg",
+  "amazonPrice": "0,99€",
+  "amazonRating": 4.6,
+  "amazonReviewCount": 373,
+  "brand": "Der",
+  "seo": {
+    "title": "",
+    "description": "",
+    "keywords": []
+  },
+  "reviews": {
+    "averageRating": 4.6,
+    "totalReviews": 373,
+    "breakdown": {
+      "5": 60,
+      "4": 25,
+      "3": 10,
+      "2": 3,
+      "1": 2
+    }
+  }
+}

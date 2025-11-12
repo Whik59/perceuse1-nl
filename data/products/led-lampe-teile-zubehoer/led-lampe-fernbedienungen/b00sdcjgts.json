@@ -1,0 +1,46 @@
+{
+  "productId": "B00SDCJGTS",
+  "name": "Duni LED - Set, Multicolour",
+  "slug": "duni-led-set-multicolour",
+  "description": "Markenware von Duni | Farbe: mehrfarbig",
+  "shortDescription": "Duni LED - Set, Multicolour",
+  "price": "96,97",
+  "compareAtPrice": 111,
+  "images": [
+    "https://m.media-amazon.com/images/I/51-mXdRbVJL._AC_SL1000_.jpg",
+    "https://m.media-amazon.com/images/I/61QYZY+65aL._AC_SL1000_.jpg",
+    "https://m.media-amazon.com/images/I/61jjAboYNoL._AC_SL1000_.jpg",
+    "https://m.media-amazon.com/images/I/41DBdeirQKL._AC_.jpg",
+    "https://m.media-amazon.com/images/I/51ViC-+3nBL._AC_.jpg"
+  ],
+  "videos": [],
+  "category": "Ersatz-Fernbedienungen für LED Lampe",
+  "tags": [
+    "marke: duni",
+    "ersatz-fernbedienungen für led lampe"
+  ],
+  "amazonUrl": "https://amazon.de/dp/B00SDCJGTS/?tag=clickclickh0b-21",
+  "amazonASIN": "B00SDCJGTS",
+  "affiliateId": "clickclickh0b-21",
+  "originalAmazonTitle": "Duni LED - Set, Multicolour",
+  "amazonPrice": "96,97€",
+  "amazonRating": 4.6,
+  "amazonReviewCount": 1,
+  "brand": "Marke: Duni",
+  "seo": {
+    "title": "",
+    "description": "",
+    "keywords": []
+  },
+  "reviews": {
+    "averageRating": 4.6,
+    "totalReviews": 1,
+    "breakdown": {
+      "5": 60,
+      "4": 25,
+      "3": 10,
+      "2": 3,
+      "1": 2
+    }
+  }
+}

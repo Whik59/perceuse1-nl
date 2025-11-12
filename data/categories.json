@@ -1,608 +1,596 @@
 [
   {
-    "slug": "op-type",
-    "name": "Op Type",
-    "categoryNameCanonical": "Op Type",
-    "description": "Vind drones gesorteerd op hun specifieke type en ontwerp, van race- tot cameramodellen.",
+    "slug": "led-lampe-nach-typ",
+    "name": "Nach Typ",
+    "categoryNameCanonical": "Nach Typ",
+    "description": "Finden Sie die perfekte LED Lampe basierend auf ihrer Bauform und ihrem Hauptverwendungszweck, von Deckenleuchten bis hin zu speziellen Arbeitslampen.",
     "subcategories": [
       {
-        "slug": "fpv-drones",
-        "name": "FPV Drones",
-        "categoryNameCanonical": "FPV Drones",
-        "description": "Ervaar het vliegen vanuit een first-person perspectief met onze FPV (First Person View) drones.",
+        "slug": "led-lampe-deckenleuchten",
+        "name": "LED Deckenleuchten",
+        "categoryNameCanonical": "LED Deckenleuchten",
+        "description": "LED Lampen für die Deckenmontage, ideal für die allgemeine Raumausleuchtung.",
         "publish": false,
-        "publishAt": "2025-11-13T13:56:42.919Z"
+        "publishAt": "2025-11-03T08:00:00.000Z"
       },
       {
-        "slug": "camera-drones",
-        "name": "Camera Drones",
-        "categoryNameCanonical": "Camera Drones",
-        "description": "Leg adembenemende luchtbeelden vast met drones die zijn uitgerust met hoogwaardige camera's.",
+        "slug": "led-lampe-wandleuchten",
+        "name": "LED Wandleuchten",
+        "categoryNameCanonical": "LED Wandleuchten",
+        "description": "LED Lampen zur Montage an der Wand für Akzentbeleuchtung oder als zusätzliche Lichtquelle.",
         "publish": false,
-        "publishAt": "2025-11-13T13:56:42.919Z"
+        "publishAt": "2025-11-03T08:00:00.000Z"
       },
       {
-        "slug": "racing-drones",
-        "name": "Racing Drones",
-        "categoryNameCanonical": "Racing Drones",
-        "description": "Speciaal ontworpen voor snelheid en wendbaarheid, ideaal voor drone-races.",
+        "slug": "led-lampe-stehlampen",
+        "name": "LED Stehlampen",
+        "categoryNameCanonical": "LED Stehlampen",
+        "description": "Freistehende LED Lampen, die flexibel im Raum platziert werden können.",
         "publish": false,
-        "publishAt": "2025-11-13T13:56:42.919Z"
+        "publishAt": "2025-11-03T08:00:00.000Z"
       },
       {
-        "slug": "speelgoed-drones",
-        "name": "Speelgoed Drones",
-        "categoryNameCanonical": "Speelgoed Drones",
-        "description": "Leuke en eenvoudig te besturen drones, perfect voor kinderen en beginners.",
+        "slug": "led-lampe-tischlampen",
+        "name": "LED Tischlampen",
+        "categoryNameCanonical": "LED Tischlampen",
+        "description": "Kompakte LED Lampen für Schreibtische, Nachttische oder Beistelltische.",
         "publish": false,
-        "publishAt": "2025-11-13T13:56:42.919Z"
+        "publishAt": "2025-11-03T08:00:00.000Z"
       },
       {
-        "slug": "beginners-drones",
-        "name": "Beginners Drones",
-        "categoryNameCanonical": "Beginners Drones",
-        "description": "Gebruiksvriendelijke drones met stabiele vliegeigenschappen, ideaal voor de eerste vliegervaring.",
+        "slug": "led-lampe-einbaustrahler",
+        "name": "LED Einbaustrahler",
+        "categoryNameCanonical": "LED Einbaustrahler",
+        "description": "Diskrete LED Lampen zum Einbau in Decken, Wände oder Böden.",
         "publish": false,
-        "publishAt": "2025-11-14T13:56:42.000Z"
+        "publishAt": "2025-11-03T08:00:00.000Z"
       },
       {
-        "slug": "professionele-drones",
-        "name": "Professionele Drones",
-        "categoryNameCanonical": "Professionele Drones",
-        "description": "Geavanceerde drones met superieure camera's en functies voor professioneel gebruik.",
+        "slug": "led-lampe-klemmlampen",
+        "name": "LED Klemmlampen",
+        "categoryNameCanonical": "LED Klemmlampen",
+        "description": "Flexible LED Lampen, die an Tischen, Regalen oder Bettgestellen befestigt werden können.",
         "publish": false,
-        "publishAt": "2025-11-14T13:56:42.000Z"
+        "publishAt": "2025-11-03T08:00:00.000Z"
       },
       {
-        "slug": "mini-drones",
-        "name": "Mini Drones",
-        "categoryNameCanonical": "Mini Drones",
-        "description": "Compacte en draagbare drones die gemakkelijk overal mee naartoe te nemen zijn.",
+        "slug": "led-lampe-lichterketten",
+        "name": "LED Lichterketten",
+        "categoryNameCanonical": "LED Lichterketten",
+        "description": "Dekorative LED Lampen in Kettenform für stimmungsvolle Beleuchtung im Innen- und Außenbereich.",
         "publish": false,
-        "publishAt": "2025-11-14T13:56:42.000Z"
+        "publishAt": "2025-11-04T08:00:00.000Z"
       },
       {
-        "slug": "gps-drones",
-        "name": "GPS Drones",
-        "categoryNameCanonical": "GPS Drones",
-        "description": "Drones met GPS voor nauwkeurige positionering, stabiele vlucht en 'return to home'-functies.",
+        "slug": "led-lampe-leuchtmittel",
+        "name": "LED Leuchtmittel & Birnen",
+        "categoryNameCanonical": "LED Leuchtmittel & Birnen",
+        "description": "Einzelne LED Birnen zum Austausch in bestehenden Lampenfassungen.",
         "publish": false,
-        "publishAt": "2025-11-14T13:56:42.000Z"
+        "publishAt": "2025-11-04T08:00:00.000Z"
       },
       {
-        "slug": "quadcopter-drones",
-        "name": "Quadcopter Drones",
-        "categoryNameCanonical": "Quadcopter Drones",
-        "description": "Populaire drones met vier propellers die een uitstekende balans en stabiliteit bieden.",
+        "slug": "led-lampe-taschenlampen",
+        "name": "LED Taschenlampen & Stirnlampen",
+        "categoryNameCanonical": "LED Taschenlampen & Stirnlampen",
+        "description": "Tragbare und mobile LED Lampen für unterwegs, Camping oder Notfälle.",
         "publish": false,
-        "publishAt": "2025-11-14T13:56:42.000Z"
-      },
-      {
-        "slug": "diy-bouwpakket-drones",
-        "name": "DIY Bouwpakket Drones",
-        "categoryNameCanonical": "DIY Bouwpakket Drones",
-        "description": "Kits en bouwpakketten om je eigen drone te bouwen en aan te passen.",
-        "publish": false,
-        "publishAt": "2025-11-15T13:56:42.000Z"
+        "publishAt": "2025-11-04T08:00:00.000Z"
       }
     ],
     "publish": false,
-    "publishAt": "2025-11-13T13:56:42.919Z"
+    "publishAt": "2025-11-03T08:00:00.000Z"
   },
   {
-    "slug": "op-grootte",
-    "name": "Op Grootte",
-    "categoryNameCanonical": "Op Grootte",
-    "description": "Kies de perfecte drone op basis van grootte, van nano-drones voor binnen tot grote drones voor buiten.",
+    "slug": "led-lampe-nach-leistung",
+    "name": "Nach Leistung & Helligkeit",
+    "categoryNameCanonical": "Nach Leistung & Helligkeit",
+    "description": "Wählen Sie Ihre LED Lampe nach der gewünschten Helligkeit und Leistung, gemessen in Lumen oder Watt, für verschiedene Beleuchtungsanforderungen.",
     "subcategories": [
       {
-        "slug": "nano-drones",
-        "name": "Nano Drones",
-        "categoryNameCanonical": "Nano Drones",
-        "description": "De kleinste drones, perfect om binnenshuis mee te vliegen en te oefenen.",
+        "slug": "led-lampe-akzentbeleuchtung",
+        "name": "LED Lampe für Akzentbeleuchtung (Unter 400 Lumen)",
+        "categoryNameCanonical": "LED Lampe für Akzentbeleuchtung (Unter 400 Lumen)",
+        "description": "LED Lampen mit geringer Helligkeit für dekorative Zwecke und Stimmungslicht.",
         "publish": false,
-        "publishAt": "2025-11-15T13:56:42.000Z"
+        "publishAt": "2025-11-04T08:00:00.000Z"
       },
       {
-        "slug": "micro-drones",
-        "name": "Micro Drones",
-        "categoryNameCanonical": "Micro Drones",
-        "description": "Kleine en lichte drones, geschikt voor zowel binnen- als buitengebruik bij weinig wind.",
+        "slug": "led-lampe-raumbeleuchtung",
+        "name": "LED Lampe für allgemeine Raumbeleuchtung (400-800 Lumen)",
+        "categoryNameCanonical": "LED Lampe für allgemeine Raumbeleuchtung (400-800 Lumen)",
+        "description": "LED Lampen mit mittlerer Helligkeit, ideal zur Grundbeleuchtung von Wohnräumen.",
         "publish": false,
-        "publishAt": "2025-11-15T13:56:42.000Z"
+        "publishAt": "2025-11-04T08:00:00.000Z"
       },
       {
-        "slug": "mini-drones-formaat",
-        "name": "Mini Drones (Formaat)",
-        "categoryNameCanonical": "Mini Drones (Formaat)",
-        "description": "Compacte drones die een goede balans bieden tussen draagbaarheid en prestaties.",
+        "slug": "led-lampe-arbeitsplatzbeleuchtung",
+        "name": "LED Lampe für Arbeitsplatzbeleuchtung (800-1500 Lumen)",
+        "categoryNameCanonical": "LED Lampe für Arbeitsplatzbeleuchtung (800-1500 Lumen)",
+        "description": "Helle LED Lampen für konzentriertes Arbeiten in Küche, Büro oder Werkstatt.",
         "publish": false,
-        "publishAt": "2025-11-15T13:56:42.000Z"
+        "publishAt": "2025-11-04T08:00:00.000Z"
       },
       {
-        "slug": "middelgrote-drones",
-        "name": "Middelgrote Drones",
-        "categoryNameCanonical": "Middelgrote Drones",
-        "description": "Standaardformaat drones die vaak worden gebruikt voor hobbyfotografie en recreatief vliegen.",
+        "slug": "led-lampe-sehr-hell",
+        "name": "LED Lampe mit hoher Lichtleistung (Über 1500 Lumen)",
+        "categoryNameCanonical": "LED Lampe mit hoher Lichtleistung (Über 1500 Lumen)",
+        "description": "Sehr helle LED Lampen zur Ausleuchtung großer Bereiche wie Garagen, Außenbereiche oder Baustellen.",
         "publish": false,
-        "publishAt": "2025-11-16T13:56:42.000Z"
-      },
-      {
-        "slug": "grote-drones",
-        "name": "Grote Drones",
-        "categoryNameCanonical": "Grote Drones",
-        "description": "Grotere drones met meer kracht en stabiliteit, vaak gebruikt voor professionele toepassingen.",
-        "publish": false,
-        "publishAt": "2025-11-16T13:56:42.000Z"
+        "publishAt": "2025-11-05T08:00:00.000Z"
       }
     ],
     "publish": false,
-    "publishAt": "2025-11-15T13:56:42.000Z"
+    "publishAt": "2025-11-04T08:00:00.000Z"
   },
   {
-    "slug": "op-functionaliteit",
-    "name": "Op Functionaliteit",
-    "categoryNameCanonical": "Op Functionaliteit",
-    "description": "Filter drones op basis van belangrijke kenmerken en technologieën.",
+    "slug": "led-lampe-nach-material",
+    "name": "Nach Material",
+    "categoryNameCanonical": "Nach Material",
+    "description": "Entdecken Sie LED Lampen aus verschiedenen Materialien, die zu Ihrem Einrichtungsstil passen.",
     "subcategories": [
       {
-        "slug": "drones-met-4k-camera",
-        "name": "Drones met 4K Camera",
-        "categoryNameCanonical": "Drones met 4K Camera",
-        "description": "Maak ultra-hoge resolutie video's en foto's met een drone voorzien van een 4K camera.",
+        "slug": "led-lampe-metall",
+        "name": "LED Lampe aus Metall",
+        "categoryNameCanonical": "LED Lampe aus Metall",
+        "description": "Robuste und moderne LED Lampen aus Materialien wie Aluminium, Stahl oder Chrom.",
         "publish": false,
-        "publishAt": "2025-11-16T13:56:42.000Z"
+        "publishAt": "2025-11-05T08:00:00.000Z"
       },
       {
-        "slug": "opvouwbare-drones",
-        "name": "Opvouwbare Drones",
-        "categoryNameCanonical": "Opvouwbare Drones",
-        "description": "Drones met een opvouwbaar ontwerp voor maximale draagbaarheid en gemak.",
+        "slug": "led-lampe-kunststoff",
+        "name": "LED Lampe aus Kunststoff",
+        "categoryNameCanonical": "LED Lampe aus Kunststoff",
+        "description": "Leichte und vielseitige LED Lampen in verschiedenen Farben und Formen.",
         "publish": false,
-        "publishAt": "2025-11-16T13:56:42.000Z"
+        "publishAt": "2025-11-05T08:00:00.000Z"
       },
       {
-        "slug": "drones-met-hindernisdetectie",
-        "name": "Drones met Hindernisdetectie",
-        "categoryNameCanonical": "Drones met Hindernisdetectie",
-        "description": "Vlieg veiliger met drones die zijn uitgerust met sensoren om obstakels te vermijden.",
+        "slug": "led-lampe-holz",
+        "name": "LED Lampe aus Holz",
+        "categoryNameCanonical": "LED Lampe aus Holz",
+        "description": "LED Lampen mit Holzelementen für eine warme und natürliche Atmosphäre.",
         "publish": false,
-        "publishAt": "2025-11-17T13:56:42.000Z"
+        "publishAt": "2025-11-05T08:00:00.000Z"
       },
       {
-        "slug": "drones-met-borstelloze-motoren",
-        "name": "Drones met Borstelloze Motoren",
-        "categoryNameCanonical": "Drones met Borstelloze Motoren",
-        "description": "Drones met efficiënte en duurzame borstelloze motoren voor betere prestaties en een langere levensduur.",
+        "slug": "led-lampe-glas",
+        "name": "LED Lampe aus Glas",
+        "categoryNameCanonical": "LED Lampe aus Glas",
+        "description": "Elegante LED Lampen mit Schirmen oder Details aus klarem, mattem oder farbigem Glas.",
         "publish": false,
-        "publishAt": "2025-11-17T13:56:42.000Z"
+        "publishAt": "2025-11-05T08:00:00.000Z"
       },
       {
-        "slug": "drones-met-wifi",
-        "name": "Drones met Wifi",
-        "categoryNameCanonical": "Drones met Wifi",
-        "description": "Verbind je drone via wifi met je smartphone voor live beelden en bediening.",
+        "slug": "led-lampe-stoff",
+        "name": "LED Lampe mit Stoffschirm",
+        "categoryNameCanonical": "LED Lampe mit Stoffschirm",
+        "description": "Klassische LED Lampen mit Stoffschirmen für ein weiches und diffuses Licht.",
         "publish": false,
-        "publishAt": "2025-11-17T13:56:42.000Z"
-      },
-      {
-        "slug": "drones-met-led-verlichting",
-        "name": "Drones met LED Verlichting",
-        "categoryNameCanonical": "Drones met LED Verlichting",
-        "description": "Drones met LED-lampjes voor een betere zichtbaarheid en spectaculaire nachtvluchten.",
-        "publish": false,
-        "publishAt": "2025-11-17T13:56:42.000Z"
-      },
-      {
-        "slug": "drones-met-automatische-terugkeer",
-        "name": "Drones met Automatische Terugkeer",
-        "categoryNameCanonical": "Drones met Automatische Terugkeer",
-        "description": "Drones met een 'Return to Home' (RTH) functie die automatisch terugkeren naar het startpunt.",
-        "publish": false,
-        "publishAt": "2025-11-17T13:56:42.000Z"
-      },
-      {
-        "slug": "drones-met-follow-me-functie",
-        "name": "Drones met 'Follow Me' Functie",
-        "categoryNameCanonical": "Drones met 'Follow Me' Functie",
-        "description": "Laat de drone jou automatisch volgen en filmen tijdens je activiteiten.",
-        "publish": false,
-        "publishAt": "2025-11-18T13:56:42.000Z"
-      },
-      {
-        "slug": "drones-met-lange-vliegtijd",
-        "name": "Drones met Lange Vliegtijd",
-        "categoryNameCanonical": "Drones met Lange Vliegtijd",
-        "description": "Geniet langer van je vlucht met drones die een verlengde batterijduur hebben.",
-        "publish": false,
-        "publishAt": "2025-11-18T13:56:42.000Z"
+        "publishAt": "2025-11-05T08:00:00.000Z"
       }
     ],
     "publish": false,
-    "publishAt": "2025-11-16T13:56:42.000Z"
+    "publishAt": "2025-11-05T08:00:00.000Z"
   },
   {
-    "slug": "op-prijs",
-    "name": "Op Prijs",
-    "categoryNameCanonical": "Op Prijs",
-    "description": "Vind de beste drone binnen jouw budget, van betaalbare instapmodellen tot high-end professionele drones.",
+    "slug": "led-lampe-nach-preis",
+    "name": "Nach Preis",
+    "categoryNameCanonical": "Nach Preis",
+    "description": "Filtern Sie LED Lampen nach Ihrem Budget. Finden Sie die passende Beleuchtung in jeder Preisklasse.",
     "subcategories": [
       {
-        "slug": "drone-onder-de-50",
-        "name": "Drone onder de 50€",
-        "categoryNameCanonical": "Drone onder de 50€",
-        "description": "Ontdek de meest betaalbare drones, ideaal voor beginners en kinderen, voor minder dan 50 euro.",
+        "slug": "led-lampe-unter-20",
+        "name": "LED Lampe unter 20€",
+        "categoryNameCanonical": "LED Lampe unter 20€",
+        "description": "Preisgünstige LED Lampen und Leuchtmittel für den schnellen Einsatz.",
         "priceRange": {
           "lowPrice": 0,
+          "highPrice": 2000
+        },
+        "publish": false,
+        "publishAt": "2025-11-06T08:00:00.000Z"
+      },
+      {
+        "slug": "led-lampe-20-50",
+        "name": "LED Lampe 20€-50€",
+        "categoryNameCanonical": "LED Lampe 20€-50€",
+        "description": "LED Lampen im mittleren Preissegment mit gutem Preis-Leistungs-Verhältnis.",
+        "priceRange": {
+          "lowPrice": 2000,
           "highPrice": 5000
         },
         "publish": false,
-        "publishAt": "2025-11-18T13:56:42.000Z"
+        "publishAt": "2025-11-06T08:00:00.000Z"
       },
       {
-        "slug": "drone-tussen-50-en-100",
-        "name": "Drone tussen 50€ en 100€",
-        "categoryNameCanonical": "Drone tussen 50€ en 100€",
-        "description": "Vind een uitstekende selectie hobbydrones met meer functies in de prijsklasse van 50 tot 100 euro.",
+        "slug": "led-lampe-50-100",
+        "name": "LED Lampe 50€-100€",
+        "categoryNameCanonical": "LED Lampe 50€-100€",
+        "description": "Hochwertige LED Lampen mit erweiterten Funktionen oder aus besseren Materialien.",
         "priceRange": {
           "lowPrice": 5000,
           "highPrice": 10000
         },
         "publish": false,
-        "publishAt": "2025-11-18T13:56:42.000Z"
+        "publishAt": "2025-11-06T08:00:00.000Z"
       },
       {
-        "slug": "drone-tussen-100-en-250",
-        "name": "Drone tussen 100€ en 250€",
-        "categoryNameCanonical": "Drone tussen 100€ en 250€",
-        "description": "Drones met betere camera's en GPS-functies, geprijsd tussen 100 en 250 euro.",
+        "slug": "led-lampe-100-200",
+        "name": "LED Lampe 100€-200€",
+        "categoryNameCanonical": "LED Lampe 100€-200€",
+        "description": "Designer LED Lampen und Modelle von bekannten Marken.",
         "priceRange": {
           "lowPrice": 10000,
-          "highPrice": 25000
+          "highPrice": 20000
         },
         "publish": false,
-        "publishAt": "2025-11-19T13:56:42.000Z"
+        "publishAt": "2025-11-06T08:00:00.000Z"
       },
       {
-        "slug": "drone-tussen-250-en-500",
-        "name": "Drone tussen 250€ en 500€",
-        "categoryNameCanonical": "Drone tussen 250€ en 500€",
-        "description": "Semi-professionele drones met geavanceerde functies voor serieuze hobbyisten, tussen 250 en 500 euro.",
+        "slug": "led-lampe-200-500",
+        "name": "LED Lampe 200€-500€",
+        "categoryNameCanonical": "LED Lampe 200€-500€",
+        "description": "Premium LED Lampen und Beleuchtungssysteme für gehobene Ansprüche.",
         "priceRange": {
-          "lowPrice": 25000,
+          "lowPrice": 20000,
           "highPrice": 50000
         },
         "publish": false,
-        "publishAt": "2025-11-19T13:56:42.000Z"
+        "publishAt": "2025-11-06T08:00:00.000Z"
       },
       {
-        "slug": "drone-tussen-500-en-1000",
-        "name": "Drone tussen 500€ en 1000€",
-        "categoryNameCanonical": "Drone tussen 500€ en 1000€",
-        "description": "Hoogwaardige drones van topmerken met uitstekende camera's en prestaties, tussen 500 en 1000 euro.",
+        "slug": "led-lampe-ueber-500",
+        "name": "LED Lampe über 500€",
+        "categoryNameCanonical": "LED Lampe über 500€",
+        "description": "Exklusive High-End LED Beleuchtungslösungen und große Leuchten.",
         "priceRange": {
           "lowPrice": 50000,
-          "highPrice": 100000
-        },
-        "publish": false,
-        "publishAt": "2025-11-19T13:56:42.000Z"
-      },
-      {
-        "slug": "drone-tussen-1000-en-2000",
-        "name": "Drone tussen 1000€ en 2000€",
-        "categoryNameCanonical": "Drone tussen 1000€ en 2000€",
-        "description": "Professionele drones voor cinematografie en commercieel gebruik, van 1000 tot 2000 euro.",
-        "priceRange": {
-          "lowPrice": 100000,
-          "highPrice": 200000
-        },
-        "publish": false,
-        "publishAt": "2025-11-19T13:56:42.000Z"
-      },
-      {
-        "slug": "drone-boven-de-2000",
-        "name": "Drone boven de 2000€",
-        "categoryNameCanonical": "Drone boven de 2000€",
-        "description": "De absolute topmodellen voor gespecialiseerde professionele toepassingen, met een prijs boven de 2000 euro.",
-        "priceRange": {
-          "lowPrice": 200000,
           "highPrice": null
         },
         "publish": false,
-        "publishAt": "2025-11-19T13:56:42.000Z"
+        "publishAt": "2025-11-06T08:00:00.000Z"
       }
     ],
     "publish": false,
-    "publishAt": "2025-11-18T13:56:42.000Z"
+    "publishAt": "2025-11-06T08:00:00.000Z"
   },
   {
-    "slug": "op-merk",
-    "name": "Op Merk",
-    "categoryNameCanonical": "Op Merk",
-    "description": "Shop drones van de meest populaire en betrouwbare merken in de industrie.",
+    "slug": "led-lampe-nach-funktionen",
+    "name": "Nach Funktionen",
+    "categoryNameCanonical": "Nach Funktionen",
+    "description": "Wählen Sie LED Lampen mit spezifischen technischen Merkmalen für mehr Komfort und Funktionalität.",
     "subcategories": [
       {
-        "slug": "dji-drones",
-        "name": "DJI Drones",
-        "categoryNameCanonical": "DJI Drones",
-        "description": "Ontdek de toonaangevende drones van DJI, bekend om hun innovatie en kwaliteit, zoals de Mavic, Mini en Avata series.",
+        "slug": "led-lampe-dimmbar",
+        "name": "Dimmbare LED Lampe",
+        "categoryNameCanonical": "Dimmbare LED Lampe",
+        "description": "LED Lampen, deren Helligkeit stufenlos oder in Stufen reguliert werden kann.",
         "publish": false,
-        "publishAt": "2025-11-20T13:56:42.000Z"
+        "publishAt": "2025-11-07T08:00:00.000Z"
       },
       {
-        "slug": "potensic-drones",
-        "name": "Potensic Drones",
-        "categoryNameCanonical": "Potensic Drones",
-        "description": "Bekijk het assortiment van Potensic, die betaalbare en gebruiksvriendelijke drones voor beginners en hobbyisten aanbiedt.",
+        "slug": "led-lampe-akku",
+        "name": "LED Lampe mit Akku",
+        "categoryNameCanonical": "LED Lampe mit Akku",
+        "description": "Kabellose, wiederaufladbare LED Lampen für den flexiblen Einsatz ohne Steckdose.",
         "publish": false,
-        "publishAt": "2025-11-20T13:56:42.000Z"
+        "publishAt": "2025-11-07T08:00:00.000Z"
       },
       {
-        "slug": "xiaomi-drones",
-        "name": "Xiaomi Drones",
-        "categoryNameCanonical": "Xiaomi Drones",
-        "description": "Vind de technologisch geavanceerde en stijlvolle drones van Xiaomi, zoals de FIMI-serie.",
+        "slug": "led-lampe-bewegungsmelder",
+        "name": "LED Lampe mit Bewegungsmelder",
+        "categoryNameCanonical": "LED Lampe mit Bewegungsmelder",
+        "description": "LED Lampen, die sich bei Bewegung automatisch einschalten, ideal für Flure, Außenbereiche oder als Nachtlicht.",
         "publish": false,
-        "publishAt": "2025-11-20T13:56:42.000Z"
+        "publishAt": "2025-11-07T08:00:00.000Z"
       },
       {
-        "slug": "parrot-drones",
-        "name": "Parrot Drones",
-        "categoryNameCanonical": "Parrot Drones",
-        "description": "Ontdek de innovatieve en compacte drones van Parrot, ideaal voor zowel plezier als professioneel gebruik.",
+        "slug": "led-lampe-smart-home",
+        "name": "Smart Home LED Lampe (Alexa & App)",
+        "categoryNameCanonical": "Smart Home LED Lampe (Alexa & App)",
+        "description": "Intelligente LED Lampen, die per App oder Sprachbefehl (z.B. mit Alexa) gesteuert werden können.",
         "publish": false,
-        "publishAt": "2025-11-20T13:56:42.000Z"
+        "publishAt": "2025-11-07T08:00:00.000Z"
       },
       {
-        "slug": "fimi-drones",
-        "name": "Fimi Drones",
-        "categoryNameCanonical": "Fimi Drones",
-        "description": "Ontdek de hoogwaardige en betaalbare cameradrone-oplossingen van Fimi, onderdeel van het Xiaomi-ecosysteem.",
+        "slug": "led-lampe-fernbedienung",
+        "name": "LED Lampe mit Fernbedienung",
+        "categoryNameCanonical": "LED Lampe mit Fernbedienung",
+        "description": "Bequem steuerbare LED Lampen mit einer mitgelieferten Fernbedienung.",
         "publish": false,
-        "publishAt": "2025-11-21T13:56:42.000Z"
+        "publishAt": "2025-11-07T08:00:00.000Z"
+      },
+      {
+        "slug": "led-lampe-farbwechsel",
+        "name": "LED Lampe mit Farbwechsel (RGB)",
+        "categoryNameCanonical": "LED Lampe mit Farbwechsel (RGB)",
+        "description": "LED Lampen, die in verschiedenen Farben leuchten können, für eine individuelle Atmosphäre.",
+        "publish": false,
+        "publishAt": "2025-11-07T08:00:00.000Z"
+      },
+      {
+        "slug": "led-lampe-biegsam",
+        "name": "Flexible & biegsame LED Lampe",
+        "categoryNameCanonical": "Flexible & biegsame LED Lampe",
+        "description": "LED Lampen mit flexiblem Arm oder Gehäuse zur präzisen Ausrichtung des Lichts.",
+        "publish": false,
+        "publishAt": "2025-11-08T08:00:00.000Z"
+      },
+      {
+        "slug": "led-lampe-batteriebetrieben",
+        "name": "Batteriebetriebene LED Lampe",
+        "categoryNameCanonical": "Batteriebetriebene LED Lampe",
+        "description": "Mobile LED Lampen, die mit Standardbatterien betrieben werden.",
+        "publish": false,
+        "publishAt": "2025-11-08T08:00:00.000Z"
       }
     ],
     "publish": false,
-    "publishAt": "2025-11-20T13:56:42.000Z"
+    "publishAt": "2025-11-07T08:00:00.000Z"
   },
   {
-    "slug": "op-gebruik",
-    "name": "Op Gebruik",
-    "categoryNameCanonical": "Op Gebruik",
-    "description": "Vind de juiste drone voor jouw specifieke activiteit of doel.",
+    "slug": "led-lampe-nach-marke",
+    "name": "Nach Marke",
+    "categoryNameCanonical": "Nach Marke",
+    "description": "Kaufen Sie LED Lampen von führenden und vertrauenswürdigen Herstellern.",
     "subcategories": [
       {
-        "slug": "drones-voor-kinderen",
-        "name": "Drones voor Kinderen",
-        "categoryNameCanonical": "Drones voor Kinderen",
-        "description": "Veilige, duurzame en makkelijk te besturen drones, perfect voor jonge piloten.",
+        "slug": "led-lampe-philips",
+        "name": "Philips LED Lampe",
+        "categoryNameCanonical": "Philips LED Lampe",
+        "description": "Entdecken Sie innovative und hochwertige LED Beleuchtungslösungen von Philips, einschließlich der beliebten Hue-Serie.",
         "publish": false,
-        "publishAt": "2025-11-21T13:56:42.000Z"
+        "publishAt": "2025-11-08T08:00:00.000Z"
       },
       {
-        "slug": "drones-voor-binnenshuis",
-        "name": "Drones voor Binnenshuis",
-        "categoryNameCanonical": "Drones voor Binnenshuis",
-        "description": "Kleine en lichte drones met propellerbeschermers, ideaal om veilig binnen te vliegen.",
+        "slug": "led-lampe-brennenstuhl",
+        "name": "Brennenstuhl LED Lampe",
+        "categoryNameCanonical": "Brennenstuhl LED Lampe",
+        "description": "Robuste LED Lampen und Strahler von Brennenstuhl, ideal für Baustellen, Werkstätten und den Außenbereich.",
         "publish": false,
-        "publishAt": "2025-11-21T13:56:42.000Z"
+        "publishAt": "2025-11-08T08:00:00.000Z"
       },
       {
-        "slug": "drones-voor-fotografie",
-        "name": "Drones voor Fotografie",
-        "categoryNameCanonical": "Drones voor Fotografie",
-        "description": "Drones met hoge-resolutie camera's en gimbals voor het maken van professionele luchtfoto's.",
+        "slug": "led-lampe-briloner",
+        "name": "Briloner LED Lampe",
+        "categoryNameCanonical": "Briloner LED Lampe",
+        "description": "Moderne und stilvolle LED Wohnraumleuchten von Briloner zu attraktiven Preisen.",
         "publish": false,
-        "publishAt": "2025-11-21T13:56:42.000Z"
+        "publishAt": "2025-11-08T08:00:00.000Z"
       },
       {
-        "slug": "drones-voor-videografie",
-        "name": "Drones voor Videografie",
-        "categoryNameCanonical": "Drones voor Videografie",
-        "description": "Maak vloeiende, cinematische video's vanuit de lucht met drones die 4K-opnames en geavanceerde vliegmodi ondersteunen.",
+        "slug": "led-lampe-bosch",
+        "name": "Bosch LED Lampe",
+        "categoryNameCanonical": "Bosch LED Lampe",
+        "description": "Leistungsstarke LED Arbeitsleuchten von Bosch Professional für Handwerker und anspruchsvolle Heimwerker.",
         "publish": false,
-        "publishAt": "2025-11-22T13:56:42.000Z"
-      },
-      {
-        "slug": "drones-voor-vissen",
-        "name": "Drones voor Vissen",
-        "categoryNameCanonical": "Drones voor Vissen",
-        "description": "Gespecialiseerde drones die kunnen helpen bij het scouten van vislocaties en het uitwerpen van aas.",
-        "publish": false,
-        "publishAt": "2025-11-22T13:56:42.000Z"
-      },
-      {
-        "slug": "drones-voor-inspectie",
-        "name": "Drones voor Inspectie",
-        "categoryNameCanonical": "Drones voor Inspectie",
-        "description": "Robuuste drones voor professionele inspecties van daken, gebouwen en infrastructuur.",
-        "publish": false,
-        "publishAt": "2025-11-22T13:56:42.000Z"
+        "publishAt": "2025-11-08T08:00:00.000Z"
       }
     ],
     "publish": false,
-    "publishAt": "2025-11-21T13:56:42.000Z"
+    "publishAt": "2025-11-08T08:00:00.000Z"
   },
   {
-    "slug": "onderdelen-en-accessoires",
-    "name": "Onderdelen en Accessoires",
-    "categoryNameCanonical": "Onderdelen en Accessoires",
-    "description": "Alles wat je nodig hebt om je drone te repareren, upgraden of personaliseren.",
+    "slug": "led-lampe-nach-stil-farbe",
+    "name": "Nach Stil & Farbe",
+    "categoryNameCanonical": "Nach Stil & Farbe",
+    "description": "Finden Sie die LED Lampe, die perfekt zu Ihrem persönlichen Stil und Farbschema passt.",
     "subcategories": [
       {
-        "slug": "accus-en-batterijen-voor-drone",
-        "name": "Accu's en Batterijen voor drone",
-        "categoryNameCanonical": "Accu's en Batterijen voor drone",
-        "description": "Extra en vervangende accu's en batterijen om je vliegtijd te verlengen.",
+        "slug": "led-lampe-modern",
+        "name": "Moderne LED Lampe",
+        "categoryNameCanonical": "Moderne LED Lampe",
+        "description": "LED Lampen mit klaren Linien und minimalistischem Design.",
         "publish": false,
-        "publishAt": "2025-11-22T13:56:42.000Z"
+        "publishAt": "2025-11-09T08:00:00.000Z"
       },
       {
-        "slug": "propellers-en-beschermers-voor-drone",
-        "name": "Propellers en Beschermers voor drone",
-        "categoryNameCanonical": "Propellers en Beschermers voor drone",
-        "description": "Reservepropellers en beschermkappen om je drone te beschermen en in de lucht te houden.",
+        "slug": "led-lampe-antik-vintage",
+        "name": "Antike & Vintage LED Lampe",
+        "categoryNameCanonical": "Antike & Vintage LED Lampe",
+        "description": "LED Lampen im Retro-Look, oft mit Filament-Leuchtmitteln und nostalgischem Charme.",
         "publish": false,
-        "publishAt": "2025-11-23T13:56:42.000Z"
+        "publishAt": "2025-11-09T08:00:00.000Z"
       },
       {
-        "slug": "tassen-en-koffers-voor-drone",
-        "name": "Tassen en Koffers voor drone",
-        "categoryNameCanonical": "Tassen en Koffers voor drone",
-        "description": "Beschermende tassen, rugzakken en hardcases voor het veilig vervoeren van je drone en accessoires.",
+        "slug": "led-lampe-industrial",
+        "name": "Industrial LED Lampe",
+        "categoryNameCanonical": "Industrial LED Lampe",
+        "description": "LED Lampen im industriellen Stil, oft aus Metall in Schwarz, Grau oder Kupfer.",
         "publish": false,
-        "publishAt": "2025-11-23T13:56:42.000Z"
+        "publishAt": "2025-11-09T08:00:00.000Z"
       },
       {
-        "slug": "controllers-en-afstandsbedieningen-voor-drone",
-        "name": "Controllers en Afstandsbedieningen voor drone",
-        "categoryNameCanonical": "Controllers en Afstandsbedieningen voor drone",
-        "description": "Vervangende of geüpgradede controllers voor een betere controle en groter bereik.",
+        "slug": "led-lampe-boho",
+        "name": "Boho LED Lampe",
+        "categoryNameCanonical": "Boho LED Lampe",
+        "description": "LED Lampen aus natürlichen Materialien wie Rattan, Holz oder Stoff für eine gemütliche Atmosphäre.",
         "publish": false,
-        "publishAt": "2025-11-23T13:56:42.000Z"
+        "publishAt": "2025-11-09T08:00:00.000Z"
       },
       {
-        "slug": "landingspads-voor-drone",
-        "name": "Landingspads voor drone",
-        "categoryNameCanonical": "Landingspads voor drone",
-        "description": "Draagbare landingsplatforms om je drone te beschermen tijdens het opstijgen en landen.",
+        "slug": "led-lampe-schwarz",
+        "name": "Schwarze LED Lampe",
+        "categoryNameCanonical": "Schwarze LED Lampe",
+        "description": "Elegante und zeitlose LED Lampen in der Farbe Schwarz.",
         "publish": false,
-        "publishAt": "2025-11-23T13:56:42.000Z"
+        "publishAt": "2025-11-09T08:00:00.000Z"
       },
       {
-        "slug": "fpv-brillen-en-goggles-voor-drone",
-        "name": "FPV Brillen en Goggles voor drone",
-        "categoryNameCanonical": "FPV Brillen en Goggles voor drone",
-        "description": "Dompel jezelf onder in de vlucht met FPV-brillen voor een real-time first-person view.",
+        "slug": "led-lampe-weiss",
+        "name": "Weiße LED Lampe",
+        "categoryNameCanonical": "Weiße LED Lampe",
+        "description": "Dezente und helle LED Lampen in der Farbe Weiß.",
         "publish": false,
-        "publishAt": "2025-11-23T13:56:42.000Z"
+        "publishAt": "2025-11-09T08:00:00.000Z"
       },
       {
-        "slug": "camerafilters-voor-drone",
-        "name": "Camerafilters voor drone",
-        "categoryNameCanonical": "Camerafilters voor drone",
-        "description": "ND-, CPL- en UV-filters om de beeldkwaliteit van je dronecamera te verbeteren.",
+        "slug": "led-lampe-chrom-silber",
+        "name": "Chrom & Silberne LED Lampe",
+        "categoryNameCanonical": "Chrom & Silberne LED Lampe",
+        "description": "Glänzende LED Lampen in Chrom- oder Silberoptik für einen modernen Look.",
         "publish": false,
-        "publishAt": "2025-11-24T13:56:42.000Z"
+        "publishAt": "2025-11-10T08:00:00.000Z"
       },
       {
-        "slug": "frames-voor-drone",
-        "name": "Frames voor drone",
-        "categoryNameCanonical": "Frames voor drone",
-        "description": "Vervangende en upgrade frames, vaak van carbon fiber, voor race- en freestyle-drones.",
+        "slug": "led-lampe-bunt",
+        "name": "Bunte LED Lampe",
+        "categoryNameCanonical": "Bunte LED Lampe",
+        "description": "Auffällige LED Lampen in verschiedenen Farben oder mit mehrfarbigen Elementen.",
         "publish": false,
-        "publishAt": "2025-11-24T13:56:42.000Z"
-      },
-      {
-        "slug": "gimbals-voor-drone",
-        "name": "Gimbals voor drone",
-        "categoryNameCanonical": "Gimbals voor drone",
-        "description": "Mechanische stabilisatoren om schokvrije en vloeiende videobeelden te garanderen.",
-        "publish": false,
-        "publishAt": "2025-11-24T13:56:42.000Z"
-      },
-      {
-        "slug": "motoren-en-escs-voor-drone",
-        "name": "Motoren en ESCs voor drone",
-        "categoryNameCanonical": "Motoren en ESCs voor drone",
-        "description": "Krachtige motoren en Electronic Speed Controllers voor reparatie of prestatie-upgrades.",
-        "publish": false,
-        "publishAt": "2025-11-24T13:56:42.000Z"
-      },
-      {
-        "slug": "antennes-voor-drone",
-        "name": "Antennes voor drone",
-        "categoryNameCanonical": "Antennes voor drone",
-        "description": "Upgrade-antennes voor je drone of controller om het video- en besturingsbereik te vergroten.",
-        "publish": false,
-        "publishAt": "2025-11-24T13:56:42.000Z"
-      },
-      {
-        "slug": "opladers-voor-drone",
-        "name": "Opladers voor drone",
-        "categoryNameCanonical": "Opladers voor drone",
-        "description": "Oplaadstations en kabels om meerdere batterijen tegelijkertijd efficiënt op te laden.",
-        "publish": false,
-        "publishAt": "2025-11-25T13:56:42.000Z"
-      },
-      {
-        "slug": "airdrop-systemen-voor-drone",
-        "name": "Airdrop Systemen voor drone",
-        "categoryNameCanonical": "Airdrop Systemen voor drone",
-        "description": "Accessoires om kleine voorwerpen met je drone te vervoeren en op afstand te laten vallen.",
-        "publish": false,
-        "publishAt": "2025-11-25T13:56:42.000Z"
+        "publishAt": "2025-11-10T08:00:00.000Z"
       }
     ],
     "publish": false,
-    "publishAt": "2025-11-22T13:56:42.000Z"
+    "publishAt": "2025-11-09T08:00:00.000Z"
   },
   {
-    "slug": "op-materiaal",
-    "name": "Op Materiaal",
-    "categoryNameCanonical": "Op Materiaal",
-    "description": "Kies een drone op basis van het materiaal van de frame en behuizing.",
+    "slug": "led-lampe-nach-verwendung",
+    "name": "Nach Verwendung",
+    "categoryNameCanonical": "Nach Verwendung",
+    "description": "Suchen Sie gezielt nach LED Lampen, die für einen bestimmten Raum oder eine spezielle Anwendung optimiert sind.",
     "subcategories": [
       {
-        "slug": "carbon-fiber-drones",
-        "name": "Carbon Fiber Drones",
-        "categoryNameCanonical": "Carbon Fiber Drones",
-        "description": "Lichtgewicht en extreem duurzame drones, ideaal voor racen en freestyle vliegen.",
+        "slug": "led-lampe-aussen",
+        "name": "LED Lampe für Außen & Garten",
+        "categoryNameCanonical": "LED Lampe für Außen & Garten",
+        "description": "Wetterfeste LED Lampen für Balkon, Terrasse, Garten oder den Eingangsbereich.",
         "publish": false,
-        "publishAt": "2025-11-25T13:56:42.000Z"
+        "publishAt": "2025-11-10T08:00:00.000Z"
       },
       {
-        "slug": "kunststof-drones",
-        "name": "Kunststof Drones",
-        "categoryNameCanonical": "Kunststof Drones",
-        "description": "Veelvoorkomende en betaalbare drones gemaakt van duurzame kunststoffen zoals ABS.",
+        "slug": "led-lampe-badezimmer",
+        "name": "LED Lampe für Badezimmer",
+        "categoryNameCanonical": "LED Lampe für Badezimmer",
+        "description": "Feuchtraumgeeignete LED Lampen mit entsprechender IP-Schutzart für das Bad.",
         "publish": false,
-        "publishAt": "2025-11-25T13:56:42.000Z"
+        "publishAt": "2025-11-10T08:00:00.000Z"
       },
       {
-        "slug": "aluminium-drones",
-        "name": "Aluminium Drones",
-        "categoryNameCanonical": "Aluminium Drones",
-        "description": "Drones met onderdelen van aluminiumlegering voor extra stevigheid en warmteafvoer.",
+        "slug": "led-lampe-wohnzimmer",
+        "name": "LED Lampe für Wohnzimmer",
+        "categoryNameCanonical": "LED Lampe für Wohnzimmer",
+        "description": "Stimmungsvolle und funktionale LED Lampen für den zentralen Wohnbereich.",
         "publish": false,
-        "publishAt": "2025-11-26T13:56:42.000Z"
+        "publishAt": "2025-11-10T08:00:00.000Z"
+      },
+      {
+        "slug": "led-lampe-schlafzimmer",
+        "name": "LED Lampe für Schlafzimmer",
+        "categoryNameCanonical": "LED Lampe für Schlafzimmer",
+        "description": "LED Lampen mit warmem, dimmbarem Licht für eine entspannte Atmosphäre im Schlafzimmer.",
+        "publish": false,
+        "publishAt": "2025-11-10T08:00:00.000Z"
+      },
+      {
+        "slug": "led-lampe-kueche",
+        "name": "LED Lampe für Küche",
+        "categoryNameCanonical": "LED Lampe für Küche",
+        "description": "Helle und praktische LED Lampen zur Ausleuchtung von Arbeitsplatten und Essbereichen.",
+        "publish": false,
+        "publishAt": "2025-11-11T08:00:00.000Z"
+      },
+      {
+        "slug": "led-lampe-arbeitszimmer",
+        "name": "LED Lampe für Arbeitszimmer & Büro",
+        "categoryNameCanonical": "LED Lampe für Arbeitszimmer & Büro",
+        "description": "Funktionale LED Schreibtischlampen und Deckenleuchten für konzentriertes Arbeiten.",
+        "publish": false,
+        "publishAt": "2025-11-11T08:00:00.000Z"
+      },
+      {
+        "slug": "led-lampe-kinderzimmer",
+        "name": "LED Lampe für Kinderzimmer",
+        "categoryNameCanonical": "LED Lampe für Kinderzimmer",
+        "description": "Sichere und verspielte LED Lampen, oft mit kinderfreundlichen Motiven und als Nachtlicht.",
+        "publish": false,
+        "publishAt": "2025-11-11T08:00:00.000Z"
+      },
+      {
+        "slug": "led-lampe-camping",
+        "name": "LED Lampe für Camping & Wohnmobil",
+        "categoryNameCanonical": "LED Lampe für Camping & Wohnmobil",
+        "description": "Tragbare, robuste und batterie- oder akkubetriebene LED Lampen für den mobilen Einsatz.",
+        "publish": false,
+        "publishAt": "2025-11-11T08:00:00.000Z"
+      },
+      {
+        "slug": "led-lampe-baustelle",
+        "name": "LED Lampe für Baustelle & Werkstatt",
+        "categoryNameCanonical": "LED Lampe für Baustelle & Werkstatt",
+        "description": "Besonders robuste und helle LED Strahler für den professionellen Einsatz.",
+        "publish": false,
+        "publishAt": "2025-11-11T08:00:00.000Z"
+      },
+      {
+        "slug": "led-lampe-pflanzen",
+        "name": "LED Lampe für Pflanzenzucht",
+        "categoryNameCanonical": "LED Lampe für Pflanzenzucht",
+        "description": "Spezielle LED Lampen mit einem für das Pflanzenwachstum optimierten Lichtspektrum.",
+        "publish": false,
+        "publishAt": "2025-11-11T08:00:00.000Z"
       }
     ],
     "publish": false,
-    "publishAt": "2025-11-25T13:56:42.000Z"
+    "publishAt": "2025-11-10T08:00:00.000Z"
   },
   {
-    "slug": "op-stijl",
-    "name": "Op Stijl",
-    "categoryNameCanonical": "Op Stijl",
-    "description": "Vind een drone die past bij jouw persoonlijke stijl met verschillende kleuropties.",
+    "slug": "led-lampe-teile-zubehoer",
+    "name": "Teile und Zubehör",
+    "categoryNameCanonical": "Teile und Zubehör",
+    "description": "Finden Sie Ersatzteile und praktisches Zubehör zur Erweiterung und Wartung Ihrer LED Lampen.",
     "subcategories": [
       {
-        "slug": "oranje-drones",
-        "name": "Oranje Drones",
-        "categoryNameCanonical": "Oranje Drones",
-        "description": "Opvallende oranje drones voor een uitstekende zichtbaarheid in de lucht.",
+        "slug": "led-lampe-adapter-netzteile",
+        "name": "Adapter & Netzteile für LED Lampe",
+        "categoryNameCanonical": "Adapter & Netzteile für LED Lampe",
+        "description": "Ersatz-Netzteile, USB-Adapter und Stromkabel für Ihre LED Lampen.",
         "publish": false,
-        "publishAt": "2025-11-26T13:56:42.000Z"
+        "publishAt": "2025-11-12T08:00:00.000Z"
       },
       {
-        "slug": "zwarte-drones",
-        "name": "Zwarte Drones",
-        "categoryNameCanonical": "Zwarte Drones",
-        "description": "Strakke en stijlvolle drones met een klassieke zwarte afwerking.",
+        "slug": "led-lampe-abdeckungen",
+        "name": "Abdeckungen & Schirme für LED Lampe",
+        "categoryNameCanonical": "Abdeckungen & Schirme für LED Lampe",
+        "description": "Ersatzschirme, Diffusoren und Abdeckungen zur Anpassung des Lichts Ihrer LED Lampe.",
         "publish": false,
-        "publishAt": "2025-11-26T13:56:42.000Z"
+        "publishAt": "2025-11-12T08:00:00.000Z"
       },
       {
-        "slug": "witte-drones",
-        "name": "Witte Drones",
-        "categoryNameCanonical": "Witte Drones",
-        "description": "Moderne en populaire drones in een heldere witte kleur.",
+        "slug": "led-lampe-montagematerial",
+        "name": "Montagematerial für LED Lampe",
+        "categoryNameCanonical": "Montagematerial für LED Lampe",
+        "description": "Halterungen, Klemmen und Befestigungssets für die sichere Montage Ihrer LED Lampen.",
         "publish": false,
-        "publishAt": "2025-11-26T13:56:42.000Z"
+        "publishAt": "2025-11-12T08:00:00.000Z"
+      },
+      {
+        "slug": "led-lampe-ersatz-akkus",
+        "name": "Ersatz-Akkus & Batterien für LED Lampe",
+        "categoryNameCanonical": "Ersatz-Akkus & Batterien für LED Lampe",
+        "description": "Zusätzliche oder Ersatzakkus und passende Batterien für Ihre kabellosen LED Lampen.",
+        "publish": false,
+        "publishAt": "2025-11-12T08:00:00.000Z"
+      },
+      {
+        "slug": "led-lampe-fernbedienungen",
+        "name": "Ersatz-Fernbedienungen für LED Lampe",
+        "categoryNameCanonical": "Ersatz-Fernbedienungen für LED Lampe",
+        "description": "Zusätzliche oder Ersatz-Fernbedienungen zur Steuerung Ihrer LED Lampen.",
+        "publish": false,
+        "publishAt": "2025-11-12T08:00:00.000Z"
+      },
+      {
+        "slug": "led-lampe-bewegungssensoren",
+        "name": "Bewegungssensoren für LED Lampe",
+        "categoryNameCanonical": "Bewegungssensoren für LED Lampe",
+        "description": "Externe Bewegungs- und Dämmerungssensoren zum Nachrüsten Ihrer LED Beleuchtung.",
+        "publish": false,
+        "publishAt": "2025-11-12T08:00:00.000Z"
       }
     ],
     "publish": false,
-    "publishAt": "2025-11-26T13:56:42.000Z"
+    "publishAt": "2025-11-11T08:00:00.000Z"
   }
 ]

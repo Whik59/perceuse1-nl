@@ -1,0 +1,42 @@
+{
+  "productId": "B00N7B5NOW",
+  "name": "The Legend of Hercules [dt./OV]",
+  "slug": "the-legend-of-hercules-dtov",
+  "description": "",
+  "shortDescription": "The Legend of Hercules [dt./OV]",
+  "price": "3,99",
+  "compareAtPrice": 4,
+  "images": [
+    "https://m.media-amazon.com/images/I/91n2aVTSzAL._AC_UY218_.jpg"
+  ],
+  "videos": [],
+  "category": "Antike & Vintage LED Lampe",
+  "tags": [
+    "the",
+    "antike & vintage led lampe"
+  ],
+  "amazonUrl": "https://amazon.de/dp/B00N7B5NOW/?tag=clickclickh0b-21",
+  "amazonASIN": "B00N7B5NOW",
+  "affiliateId": "clickclickh0b-21",
+  "originalAmazonTitle": "The Legend of Hercules [dt./OV]",
+  "amazonPrice": "3,99€",
+  "amazonRating": 3.8,
+  "amazonReviewCount": 47,
+  "brand": "The",
+  "seo": {
+    "title": "",
+    "description": "",
+    "keywords": []
+  },
+  "reviews": {
+    "averageRating": 3.8,
+    "totalReviews": 47,
+    "breakdown": {
+      "5": 60,
+      "4": 25,
+      "3": 10,
+      "2": 3,
+      "1": 2
+    }
+  }
+}

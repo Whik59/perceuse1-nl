@@ -1,0 +1,42 @@
+{
+  "productId": "B09T2G4C15",
+  "name": "Tatort Antike",
+  "slug": "tatort-antike",
+  "description": "",
+  "shortDescription": "Tatort Antike",
+  "price": "0,00",
+  "compareAtPrice": 0,
+  "images": [
+    "https://m.media-amazon.com/images/I/71LM4E2p7RL._AC_UY218_.jpg"
+  ],
+  "videos": [],
+  "category": "Antike & Vintage LED Lampe",
+  "tags": [
+    "tatort",
+    "antike & vintage led lampe"
+  ],
+  "amazonUrl": "https://amazon.de/dp/B09T2G4C15/?tag=clickclickh0b-21",
+  "amazonASIN": "B09T2G4C15",
+  "affiliateId": "clickclickh0b-21",
+  "originalAmazonTitle": "Tatort Antike",
+  "amazonPrice": "0,00€",
+  "amazonRating": 0,
+  "amazonReviewCount": 0,
+  "brand": "Tatort",
+  "seo": {
+    "title": "",
+    "description": "",
+    "keywords": []
+  },
+  "reviews": {
+    "averageRating": 0,
+    "totalReviews": 0,
+    "breakdown": {
+      "5": 60,
+      "4": 25,
+      "3": 10,
+      "2": 3,
+      "1": 2
+    }
+  }
+}

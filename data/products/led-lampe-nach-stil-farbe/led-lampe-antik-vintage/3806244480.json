@@ -1,0 +1,46 @@
+{
+  "productId": "3806244480",
+  "name": "Antike global: Die Welt von 1000 v. Chr. bis 300 n. Chr.",
+  "slug": "antike-global-die-welt-von-1000-v-chr-bis-300-n-ch",
+  "description": "",
+  "shortDescription": "Antike global: Die Welt von 1000 v. Chr. bis 300 n. Chr.",
+  "price": "22,00",
+  "compareAtPrice": 25,
+  "images": [
+    "https://m.media-amazon.com/images/I/71o5ZGPQWgL._SL1144_.jpg",
+    "https://m.media-amazon.com/images/I/515dZ-Y3djL._SL1000_.jpg",
+    "https://m.media-amazon.com/images/I/51LLuWEt4PL.jpg",
+    "https://m.media-amazon.com/images/I/617+NMFp9mL.jpg",
+    "https://m.media-amazon.com/images/I/419mT--m5UL.jpg"
+  ],
+  "videos": [],
+  "category": "Antike & Vintage LED Lampe",
+  "tags": [
+    "antike",
+    "antike & vintage led lampe"
+  ],
+  "amazonUrl": "https://amazon.de/dp/3806244480/?tag=clickclickh0b-21",
+  "amazonASIN": "3806244480",
+  "affiliateId": "clickclickh0b-21",
+  "originalAmazonTitle": "Antike global: Die Welt von 1000 v. Chr. bis 300 n. Chr.",
+  "amazonPrice": "22,00€",
+  "amazonRating": 4.4,
+  "amazonReviewCount": 33,
+  "brand": "Antike",
+  "seo": {
+    "title": "",
+    "description": "",
+    "keywords": []
+  },
+  "reviews": {
+    "averageRating": 4.4,
+    "totalReviews": 33,
+    "breakdown": {
+      "5": 60,
+      "4": 25,
+      "3": 10,
+      "2": 3,
+      "1": 2
+    }
+  }
+}
