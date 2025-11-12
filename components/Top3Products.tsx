@@ -16,6 +16,7 @@ interface Top3Product {
   review: string;
   pros?: string[];
   cons?: string[];
+  reviewCount?: number;
 }
 
 interface Top3ProductsProps {
@@ -225,7 +226,7 @@ const Top3Products: React.FC<Top3ProductsProps> = ({ title, products }) => {
                     className="self-start inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg border border-orange-200 bg-white text-orange-600 text-xs font-semibold hover:bg-orange-50 transition-colors"
                     aria-expanded={openIndex === index}
                   >
-                    {openIndex === index ? 'Masquer les détails' : 'Voir les détails'}
+                    {openIndex === index ? getString('product.hideDetails') : getString('product.showDetails')}
                     {openIndex === index ? (
                       <ChevronUp className="w-4 h-4" />
                     ) : (
@@ -262,13 +263,21 @@ const Top3Products: React.FC<Top3ProductsProps> = ({ title, products }) => {
                         </span>
                       </div>
                       <span className="text-xs text-gray-500">
-                        {product.pros?.length || 0} avis positifs vérifiés
+                        {product.reviewCount 
+                          ? getString('product.verifiedPositiveReviews', { count: product.reviewCount.toLocaleString() })
+                          : getString('product.verifiedPositiveReviews', { count: (product.pros?.length || 0).toString() })}
                       </span>
                     </div>
 
-                    <p className="text-xs sm:text-sm text-gray-700 leading-relaxed line-clamp-3">
-                      {product.review}
-                    </p>
+                    {openIndex !== index ? (
+                      <p className="text-xs sm:text-sm text-gray-700 leading-relaxed line-clamp-3">
+                        {product.review}
+                      </p>
+                    ) : (
+                      <p className="text-xs sm:text-sm text-gray-700 leading-relaxed">
+                        {product.review}
+                      </p>
+                    )}
 
                     <div className="flex flex-wrap items-center gap-2">
                       <CountdownTimer productIndex={index} />
@@ -291,9 +300,9 @@ const Top3Products: React.FC<Top3ProductsProps> = ({ title, products }) => {
                   <div className="mt-3 space-y-3">
                     <div>
                       <h4 className="text-sm font-semibold text-gray-900 mb-1.5">
-                        Avis expert
+                        {getString('product.expertReview')}
                       </h4>
-                      <p className="text-sm text-gray-700 leading-relaxed">
+                      <p className="text-sm text-gray-700 leading-relaxed whitespace-pre-line">
                         {product.review}
                       </p>
                     </div>
@@ -303,7 +312,7 @@ const Top3Products: React.FC<Top3ProductsProps> = ({ title, products }) => {
                         {product.pros && product.pros.length > 0 && (
                           <div className="rounded-xl border border-emerald-100 bg-emerald-50/70 p-2.5">
                             <h5 className="text-xs font-bold uppercase text-emerald-700 tracking-wide mb-2">
-                              Points forts
+                              {getString('product.pros')}
                             </h5>
                             <ul className="space-y-1 text-xs text-emerald-700">
                               {product.pros.map((pro, idx) => (
@@ -319,7 +328,7 @@ const Top3Products: React.FC<Top3ProductsProps> = ({ title, products }) => {
                         {product.cons && product.cons.length > 0 && (
                           <div className="rounded-xl border border-red-100 bg-red-50/70 p-2.5">
                             <h5 className="text-xs font-bold uppercase text-red-700 tracking-wide mb-2">
-                              Points faibles
+                              {getString('product.cons')}
                             </h5>
                             <ul className="space-y-1 text-xs text-red-700">
                               {product.cons.map((con, idx) => (

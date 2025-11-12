@@ -1,0 +1,46 @@
+{
+  "productId": "B0B6CMJC4M",
+  "name": "Makita Accu-boormachine DDF485RAJ",
+  "slug": "makita-accu-boormachine-ddf485raj",
+  "description": "",
+  "shortDescription": "Makita Accu-boormachine DDF485RAJ",
+  "price": "266,13",
+  "compareAtPrice": 306,
+  "images": [
+    "https://m.media-amazon.com/images/I/51PwvkEkXQL._AC_SL1080_.jpg",
+    "https://m.media-amazon.com/images/I/51TkiWPztAL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/616DRxfbeSL._AC_SL1080_.jpg",
+    "https://m.media-amazon.com/images/I/61qR0tO-VyL._AC_SL1080_.jpg",
+    "https://m.media-amazon.com/images/I/71+tAA6cbEL._AC_SL1080_.jpg"
+  ],
+  "videos": [],
+  "category": "Makita Boormachine",
+  "tags": [
+    "merk: makita",
+    "makita boormachine"
+  ],
+  "amazonUrl": "https://amazon.nl/dp/B0B6CMJC4M/?tag=clickclickh0a-21",
+  "amazonASIN": "B0B6CMJC4M",
+  "affiliateId": "clickclickh0a-21",
+  "originalAmazonTitle": "Makita Accu-boormachine DDF485RAJ",
+  "amazonPrice": "266,13€",
+  "amazonRating": 0,
+  "amazonReviewCount": 42,
+  "brand": "Merk: Makita",
+  "seo": {
+    "title": "",
+    "description": "",
+    "keywords": []
+  },
+  "reviews": {
+    "averageRating": 0,
+    "totalReviews": 42,
+    "breakdown": {
+      "5": 60,
+      "4": 25,
+      "3": 10,
+      "2": 3,
+      "1": 2
+    }
+  }
+}

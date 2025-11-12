@@ -1,0 +1,46 @@
+{
+  "productId": "B0CVWXW3BS",
+  "name": "26 nov - 1 dec",
+  "slug": "26-nov-1-dec",
+  "description": "",
+  "shortDescription": "26 nov - 1 dec",
+  "price": "89,99",
+  "compareAtPrice": 103,
+  "images": [
+    "https://m.media-amazon.com/images/I/51N2n03BgwL._SL1001_.jpg",
+    "https://m.media-amazon.com/images/I/61xfw0OYJyL._SL1001_.jpg",
+    "https://m.media-amazon.com/images/I/61pj4lYEFEL._SL1001_.jpg",
+    "https://m.media-amazon.com/images/I/51YWWFOfcOL._SL1001_.jpg",
+    "https://m.media-amazon.com/images/I/61zuwbrHNdL._SL1001_.jpg"
+  ],
+  "videos": [],
+  "category": "Boorkoppen & Sleutels voor boormachine",
+  "tags": [
+    "merk: qanyegn",
+    "boorkoppen & sleutels voor boormachine"
+  ],
+  "amazonUrl": "https://amazon.nl/dp/B0CVWXW3BS/?tag=clickclickh0a-21",
+  "amazonASIN": "B0CVWXW3BS",
+  "affiliateId": "clickclickh0a-21",
+  "originalAmazonTitle": "26 nov - 1 dec",
+  "amazonPrice": "89,99€",
+  "amazonRating": 0,
+  "amazonReviewCount": 0,
+  "brand": "Merk: QANYEGN",
+  "seo": {
+    "title": "",
+    "description": "",
+    "keywords": []
+  },
+  "reviews": {
+    "averageRating": 0,
+    "totalReviews": 0,
+    "breakdown": {
+      "5": 60,
+      "4": 25,
+      "3": 10,
+      "2": 3,
+      "1": 2
+    }
+  }
+}

@@ -12,6 +12,7 @@ import Reviews from '../../../../components/Reviews';
 import { Product, Category, ProductVariation } from '../../../../lib/types';
 import { getAmazonUrlWithAffiliateTag } from '../../../../lib/cart';
 import { formatCurrency, getString, generateProductRating, generateProductReviewSnippet, slugToReadableTitle } from '../../../../lib/utils';
+import { siteConfig } from '../../../../lib/config';
 import { getProductContent, ProductContent } from '../../../../lib/getProductContent';
 import { MDXRemote } from 'next-mdx-remote';
 import Author from '../../../../components/Author';
@@ -217,9 +218,9 @@ const ProductDetailPage: React.FC = () => {
         }
         const productData = await response.json();
         
-        // Additional client-side check: Verify product has > 800 reviews and reviewAnalysis
+        // Additional client-side check: Verify product has > minReviews reviews and reviewAnalysis
         const reviewCount = productData.amazonReviewCount || productData.reviews?.totalReviews || 0;
-        if (reviewCount <= 800 || !productData.reviewAnalysis) {
+        if (reviewCount <= siteConfig.products.minReviews || !productData.reviewAnalysis) {
           // Product doesn't meet requirements - redirect to 404
           window.location.href = '/404';
           return;
@@ -1023,12 +1024,12 @@ const ProductDetailPage: React.FC = () => {
                 <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative">
                   {/* Mobile Layout */}
                   <div className="lg:hidden space-y-1">
-                    {/* Top Image - Mobile */}
+                    {/* Top Image - Mobile - Hero 1 */}
                     <div className="bg-white p-1 flex items-center justify-center overflow-hidden">
                       <div className="w-full h-[300px] overflow-hidden">
                         <Image
-                          src="/hero2.png"
-                          alt="Professional Massagegeräte 2"
+                          src="/hero1.png"
+                          alt={getString('product.altTexts.professionalTools')}
                           width={700}
                           height={525}
                           className="w-full h-full object-cover object-center"
@@ -1049,11 +1050,11 @@ const ProductDetailPage: React.FC = () => {
                       </div>
                     </div>
 
-                    {/* Bottom Image - Mobile - Hidden */}
-                    <div className="hidden bg-white p-1 flex items-center justify-center overflow-hidden">
+                    {/* Bottom Image - Mobile - Hero 2 */}
+                    <div className="bg-white p-1 flex items-center justify-center overflow-hidden">
                       <div className="w-full h-[300px] overflow-hidden">
                         <Image
-                          src="/hero5.png"
+                          src="/hero2.png"
                           alt={getString('product.altTexts.professionalTools')}
                           width={700}
                           height={525}
@@ -1068,13 +1069,13 @@ const ProductDetailPage: React.FC = () => {
 
                   {/* Desktop Layout */}
                   <div className="hidden lg:block">
-                    {/* Background Images */}
+                    {/* Background Images - Hero 1 and Hero 2 */}
                     <div className="absolute inset-0 grid grid-cols-1 lg:grid-cols-3 gap-0 items-stretch z-0">
-                      {/* Left Background Image */}
+                      {/* Left Background Image - Hero 1 */}
                       <div className="bg-white p-2 lg:p-4 flex items-center justify-center">
                         <Image
-                          src="/hero2.png"
-                          alt="Professional Massagegeräte 2"
+                          src="/hero1.png"
+                          alt={getString('product.altTexts.professionalTools')}
                           width={1000}
                           height={750}
                           className="w-auto h-auto max-w-full"
@@ -1086,10 +1087,10 @@ const ProductDetailPage: React.FC = () => {
                       {/* Center Background */}
                       <div className="bg-transparent"></div>
                       
-                      {/* Right Background Image */}
+                      {/* Right Background Image - Hero 2 */}
                       <div className="bg-white p-2 lg:p-4 flex items-center justify-center">
                         <Image
-                          src="/hero5.png"
+                          src="/hero2.png"
                           alt={getString('product.altTexts.professionalTools')}
                           width={1000}
                           height={750}

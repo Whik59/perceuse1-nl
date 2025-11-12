@@ -11,6 +11,31 @@ import os
 import shutil
 from pathlib import Path
 
+# Load environment variables from .env file (if it exists)
+def load_env_file():
+    """Load .env file manually without requiring python-dotenv"""
+    env_path = Path('.env')
+    if not env_path.exists():
+        # Try parent directory
+        env_path = Path('..') / '.env'
+    
+    if env_path.exists():
+        try:
+            with open(env_path, 'r') as f:
+                for line in f:
+                    line = line.strip()
+                    if line and not line.startswith('#') and '=' in line:
+                        key, value = line.split('=', 1)
+                        key = key.strip()
+                        value = value.strip().strip('"').strip("'")
+                        # Only set if not already in environment
+                        if key not in os.environ:
+                            os.environ[key] = value
+        except Exception:
+            pass  # Silently fail if .env can't be read
+
+load_env_file()
+
 def run_command(command, description):
     """Run a command and handle errors"""
     print(f"\n🚀 {description}")
@@ -43,6 +68,10 @@ def main():
                        help='Product enhancement mode (default: ultra-fast)')
     parser.add_argument('--product-workers', type=int, default=50,
                        help='Number of concurrent workers for product enhancement (default: 50)')
+    # Get default from environment variable or use 800
+    default_min_reviews = int(os.getenv('MIN_PRODUCT_REVIEWS', '800'))
+    parser.add_argument('--min-reviews', type=int, default=default_min_reviews,
+                       help=f'Minimum number of reviews required for product enhancement (default: {default_min_reviews} from env or 800)')
     
     # Publishing schedule parameters
     parser.add_argument('--start-date', type=str, help='Start date for publishing in ISO format (e.g., "2025-11-01T08:00:00Z")')
@@ -52,6 +81,9 @@ def main():
     parser.add_argument('--english-keyword', type=str, help='English keyword for hero/logo generation (prevents AI misinterpretation, e.g., "sofa" instead of "canapé")')
     
     args = parser.parse_args()
+    
+    # Use environment variable if set, otherwise use command-line argument
+    min_reviews = int(os.getenv('MIN_PRODUCT_REVIEWS', str(args.min_reviews)))
     
     # Determine market based on country
     market_map = {
@@ -197,7 +229,7 @@ def main():
     # Step 6: AI Product Enhancement
     if not args.skip_products and not args.skip_product_enhancement:
         total_steps += 1
-        command = f'python scripts/ai-product-enhancer.py --language {args.language} --mode {args.product_mode} --workers {args.product_workers}'
+        command = f'python scripts/ai-product-enhancer.py --language {args.language} --mode {args.product_mode} --workers {args.product_workers} --min-reviews {min_reviews}'
         if run_command(command, "Step 6: AI Product Enhancement"):
             success_count += 1
         else:

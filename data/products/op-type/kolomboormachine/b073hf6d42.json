@@ -1,0 +1,46 @@
+{
+  "productId": "B073HF6D42",
+  "name": "Ryobi 5133002855 RDP102L",
+  "slug": "ryobi-5133002855-rdp102l",
+  "description": "",
+  "shortDescription": "Ryobi 5133002855 RDP102L",
+  "price": "252,73",
+  "compareAtPrice": 290,
+  "images": [
+    "https://m.media-amazon.com/images/I/71TplMeCE-L._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/8182Fxe6J-L._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/81xYOZDjJAL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/51VIsoOJn-L._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/41Rl75xtDAL._AC_.jpg"
+  ],
+  "videos": [],
+  "category": "Kolomboormachines",
+  "tags": [
+    "merk: ryobi",
+    "kolomboormachines"
+  ],
+  "amazonUrl": "https://amazon.nl/dp/B073HF6D42/?tag=clickclickh0a-21",
+  "amazonASIN": "B073HF6D42",
+  "affiliateId": "clickclickh0a-21",
+  "originalAmazonTitle": "Ryobi 5133002855 RDP102L",
+  "amazonPrice": "252,73€",
+  "amazonRating": 4.0,
+  "amazonReviewCount": 144,
+  "brand": "Merk: RYOBI",
+  "seo": {
+    "title": "",
+    "description": "",
+    "keywords": []
+  },
+  "reviews": {
+    "averageRating": 4.0,
+    "totalReviews": 144,
+    "breakdown": {
+      "5": 60,
+      "4": 25,
+      "3": 10,
+      "2": 3,
+      "1": 2
+    }
+  }
+}

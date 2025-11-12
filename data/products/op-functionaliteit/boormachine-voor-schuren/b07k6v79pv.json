@@ -1,0 +1,42 @@
+{
+  "productId": "B07K6V79PV",
+  "name": "Bestseller",
+  "slug": "bestseller",
+  "description": "S&R Veelzijdige draadborstelset: Ideaal voor boren en accuschroevendraaiers met een ronde schacht van 6 mm, geschikt voor oppervlaktebehandeling van hout, metaal, staal en legeringen. | Robuuste kwaliteit: Staaldraadborstels van messing voor intensief gebruik bij het ontroesten, verwijderen van vuil en schuren van diverse oppervlakken. | Complete 7-delige set: Bevat schijfborstels (38, 50, 75, 100 mm), bekerborstel (75 mm), buisborstel en borstel (25 mm) voor veelzijdig gebruik. | Perfect voor precisiewerk: Golvende draadstructuur voor efficiënt polijsten en reinigen van pijpen, hoeken en moeilijk bereikbare plekken. | Betrouwbaar en duurzaam: Ontwikkeld voor langdurige prestaties bij het ontroesten, polijsten, en voorbereiden van oppervlakken voor verdere behandeling.",
+  "shortDescription": "Bestseller",
+  "price": "15,49",
+  "compareAtPrice": 17,
+  "images": [
+    "https://m.media-amazon.com/images/I/91VjNLQJ-HL._AC_SX148_SY213_QL70_.jpg"
+  ],
+  "videos": [],
+  "category": "Boormachine voor Schuren",
+  "tags": [
+    "merk: s&r",
+    "boormachine voor schuren"
+  ],
+  "amazonUrl": "https://amazon.nl/dp/B07K6V79PV/?tag=clickclickh0a-21",
+  "amazonASIN": "B07K6V79PV",
+  "affiliateId": "clickclickh0a-21",
+  "originalAmazonTitle": "Bestseller",
+  "amazonPrice": "15,49€",
+  "amazonRating": 4.4,
+  "amazonReviewCount": 8000,
+  "brand": "Merk: S&R",
+  "seo": {
+    "title": "",
+    "description": "",
+    "keywords": []
+  },
+  "reviews": {
+    "averageRating": 4.4,
+    "totalReviews": 8000,
+    "breakdown": {
+      "5": 60,
+      "4": 25,
+      "3": 10,
+      "2": 3,
+      "1": 2
+    }
+  }
+}

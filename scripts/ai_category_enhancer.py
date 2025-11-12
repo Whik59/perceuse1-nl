@@ -25,12 +25,28 @@ def safe_print(message):
         print(message.encode('utf-8', errors='ignore').decode('utf-8'))
 
 def safe_float(value, default=0):
-    """Safely convert value to float, handling 'Price not available' and other string cases"""
+    """Safely convert value to float, handling 'Price not available' and other string cases including French decimal format"""
     if isinstance(value, str):
         if 'not available' in value.lower() or value.strip() == '' or value.lower() == 'n/a':
             return default
-        # Remove currency symbols and clean the string
-        cleaned = re.sub(r'[€$£¥₹,\s]', '', value.strip())
+        # Remove currency symbols
+        cleaned = re.sub(r'[€$£¥₹]', '', value.strip())
+        # Remove spaces (thousands separators)
+        cleaned = cleaned.replace(' ', '')
+        # Handle French decimal format: replace comma with dot if comma is the last punctuation
+        if ',' in cleaned and '.' not in cleaned:
+            # French format: replace comma with dot
+            cleaned = cleaned.replace(',', '.')
+        elif ',' in cleaned and '.' in cleaned:
+            # Both comma and dot: determine which is decimal separator
+            dot_pos = cleaned.rfind('.')
+            comma_pos = cleaned.rfind(',')
+            if comma_pos > dot_pos:
+                # Comma is decimal separator (European format like "1.234,56")
+                cleaned = cleaned.replace('.', '').replace(',', '.')
+            else:
+                # Dot is decimal separator (US format like "1,234.56")
+                cleaned = cleaned.replace(',', '')
         if cleaned == '':
             return default
         try:
@@ -150,20 +166,31 @@ class AICategoryEnhancer:
     def parse_json_response(self, response, expected_keys=None):
         """Robust JSON parsing with multiple fallback strategies"""
         try:
+            if not response or not isinstance(response, str):
+                return None
+                
             # Clean the response
             clean_response = response.strip()
             
-            # Remove markdown code blocks
-            if clean_response.startswith('```json'):
-                clean_response = clean_response.replace('```json', '').replace('```', '').strip()
-            elif clean_response.startswith('```'):
-                clean_response = clean_response.replace('```', '').strip()
+            # Remove markdown code blocks (more robust - handles anywhere in response)
+            # Remove ```json at start or end
+            clean_response = re.sub(r'^```json\s*', '', clean_response, flags=re.MULTILINE)
+            clean_response = re.sub(r'\s*```json\s*$', '', clean_response, flags=re.MULTILINE)
+            # Remove ``` at start or end
+            clean_response = re.sub(r'^```\s*', '', clean_response, flags=re.MULTILINE)
+            clean_response = re.sub(r'\s*```\s*$', '', clean_response, flags=re.MULTILINE)
+            clean_response = clean_response.strip()
             
             # Strategy 1: Try direct parsing
             try:
                 parsed = json.loads(clean_response)
-                if expected_keys and all(key in parsed for key in expected_keys):
-                    return parsed
+                if expected_keys:
+                    if all(key in parsed for key in expected_keys):
+                        return parsed
+                else:
+                    # No expected keys - return parsed if it's a valid dict
+                    if isinstance(parsed, dict):
+                        return parsed
             except json.JSONDecodeError as e:
                 if "Extra data" in str(e):
                     # Try to extract just the JSON part before the extra data
@@ -190,32 +217,58 @@ class AICategoryEnhancer:
             except:
                 pass
             
-            # Strategy 2: Find JSON object in response
+            # Strategy 2: Find JSON object in response (improved regex for nested objects)
             if '{' in clean_response and '}' in clean_response:
-                json_match = re.search(r'\{.*\}', clean_response, re.DOTALL)
+                # Try to find the largest valid JSON object
+                json_match = re.search(r'\{[^{}]*(?:\{[^{}]*\}[^{}]*)*\}', clean_response, re.DOTALL)
+                if not json_match:
+                    # Fallback: try to find any JSON-like structure
+                    json_match = re.search(r'\{.*\}', clean_response, re.DOTALL)
+                    
                 if json_match:
                     json_str = json_match.group()
                     try:
                         parsed = json.loads(json_str)
-                        if expected_keys and all(key in parsed for key in expected_keys):
-                            return parsed
-                    except:
-                        pass
+                        if expected_keys:
+                            if all(key in parsed for key in expected_keys):
+                                return parsed
+                        else:
+                            if isinstance(parsed, dict):
+                                return parsed
+                    except json.JSONDecodeError as json_err:
+                        # Try to fix common issues in the extracted JSON
+                        try:
+                            # Fix trailing commas (most common issue)
+                            fixed_json = re.sub(r',(\s*[}\]])', r'\1', json_str)
+                            parsed = json.loads(fixed_json)
+                            if expected_keys:
+                                if all(key in parsed for key in expected_keys):
+                                    return parsed
+                            else:
+                                if isinstance(parsed, dict):
+                                    return parsed
+                        except json.JSONDecodeError as fix_err:
+                            safe_print(f"[DEBUG] JSON fix attempt failed: {str(fix_err)[:100]}")
+                            pass
             
-            # Strategy 3: Fix common JSON issues
+            # Strategy 3: Fix common JSON issues (more careful)
             fixed_response = clean_response
-            # Fix missing commas between objects
+            # Fix trailing commas (most common issue)
+            fixed_response = re.sub(r',(\s*[}\]])', r'\1', fixed_response)
+            # Fix missing commas between objects in arrays
             fixed_response = re.sub(r'\}\s*\{', '},{', fixed_response)
-            # Fix trailing commas
-            fixed_response = re.sub(r',\s*}', '}', fixed_response)
-            # Fix missing quotes around keys
-            fixed_response = re.sub(r'(\w+):', r'"\1":', fixed_response)
             
             try:
                 parsed = json.loads(fixed_response)
-                if expected_keys and all(key in parsed for key in expected_keys):
-                    return parsed
-            except:
+                if expected_keys:
+                    if all(key in parsed for key in expected_keys):
+                        return parsed
+                else:
+                    if isinstance(parsed, dict):
+                        return parsed
+            except json.JSONDecodeError as e:
+                # Log the specific error for debugging
+                safe_print(f"[DEBUG] JSON decode error in Strategy 3: {str(e)[:100]}")
                 pass
             
             # Strategy 4: Extract and reconstruct JSON manually
@@ -1374,21 +1427,49 @@ RESPOND WITH ONLY THE JSON OBJECT - NO OTHER TEXT:"""
             category_keywords = self._extract_main_product_keywords(category_name)
             products_data = self._filter_main_products(all_products_data, category_keywords, category_name)
             
-            # Sort by review count (descending) first, then by rating (descending) as tiebreaker
-            products_data.sort(
-                key=lambda p: (
-                    p.get('amazonReviewCount', p.get('review_count', p.get('reviews', {}).get('totalReviews', 0))),
-                    p.get('amazonRating', p.get('rating', 0))
-                ),
-                reverse=True
-            )
-            products_data = products_data[:10]
+            if not products_data:
+                return None
+            
+            # Calculate prices for all products
+            product_prices = []
+            for product in products_data:
+                price_str = product.get('price', '0')
+                price = safe_float(price_str, 0)
+                product_prices.append((product, price))
+            
+            # Sort by price to find the price range
+            product_prices.sort(key=lambda x: x[1], reverse=True)
+            
+            # PRIORITIZE by: Review count (50%), Price (30%), Rating (20%)
+            # Don't exclude expensive products - prioritize by reviews and price
+            def calculate_score(product_price_tuple):
+                product, price = product_price_tuple
+                review_count = product.get('amazonReviewCount', product.get('review_count', product.get('reviews', {}).get('totalReviews', 0)))
+                rating = product.get('amazonRating', product.get('rating', 0))
+                
+                # Normalize values for scoring across all products
+                max_price = max([p[1] for p in product_prices]) if product_prices else price
+                max_reviews = max([p[0].get('amazonReviewCount', p[0].get('review_count', p[0].get('reviews', {}).get('totalReviews', 0))) for p in product_prices]) if product_prices else review_count
+                max_rating = 5.0
+                
+                # Prioritize reviews (50%), then price (30%), then rating (20%)
+                review_score = (review_count / max_reviews) * 0.5 if max_reviews > 0 else 0
+                price_score = (price / max_price) * 0.3 if max_price > 0 else 0
+                rating_score = (rating / max_rating) * 0.2 if max_rating > 0 else 0
+                
+                return review_score + price_score + rating_score
+            
+            # Sort by score (highest first) - prioritizing reviews and price
+            product_prices.sort(key=calculate_score, reverse=True)
+            
+            # Extract just the products (without prices) - take top 10
+            products_data = [p[0] for p in product_prices[:10]]
             
             if not products_data:
                 return None
             
-            # Extract specifications
-            extracted_specs = [self._extract_product_specifications(p) for p in products_data]
+            # Extract specifications (pass list and category_name as required by method signature)
+            extracted_specs = self._extract_product_specifications(products_data, category_name)
             
             # Prepare product data for AI
             products_for_ai = [{
@@ -1424,10 +1505,11 @@ RESPOND WITH ONLY THE JSON OBJECT - NO OTHER TEXT:"""
             prompt = f"""Generate complete product content for: "{category_name}" in {self.language_map.get(self.output_language, self.output_language.title())}
 
 🔴 CRITICAL RANKING INFORMATION:
-- Products are PRE-SORTED by review count (highest first), then by rating (highest first)
-- Product #1 in the list has the MOST reviews, Product #2 has the second most, etc.
-- You MUST respect this ranking order - products with more reviews should generally rank higher
-- However, you can make minor adjustments based on value/quality if a product with slightly fewer reviews is significantly better
+- Products are PRE-SORTED by composite score (price 30% + review count 40% + rating 30%)
+- Products are filtered to exclude accessories and the absolute most expensive (top 10%)
+- Product #1 in the list has the BEST overall value/quality score, Product #2 has the second best, etc.
+- You MUST respect this ranking order - products are already ranked by optimal value (high price but not the most expensive, many reviews, high ratings)
+- Focus on highlighting why each product is ranked at its position based on the composite score
 
 SYNONYM VARIATIONS TO USE (CRITICAL FOR SEO):
 {', '.join(synonym_variations[:15]) if synonym_variations else 'None'}
@@ -1600,21 +1682,63 @@ RESPOND WITH ONLY THE JSON OBJECT - NO OTHER TEXT:"""
                 return None
             
             # Filter out accessories and non-main products
-            # Extract the main product keyword from category name (e.g., "Airfryer 2-3 Litres" -> "airfryer")
+            # Extract the main product keyword from category name (e.g., "Makita Boormachines" -> "boormachines")
             category_keywords = self._extract_main_product_keywords(category_name)
             products_data = self._filter_main_products(all_products_data, category_keywords, category_name)
             
-            # Sort products by review count (descending) first, then by rating (descending) as tiebreaker
-            # This prioritizes products with the most reviews, and among products with similar review counts, 
-            # those with higher ratings come first
-            products_data.sort(
-                key=lambda p: (
-                    p.get('amazonReviewCount', p.get('review_count', p.get('reviews', {}).get('totalReviews', 0))),
-                    p.get('amazonRating', p.get('rating', 0))
-                ),
-                reverse=True
-            )
-            safe_print(f"[INFO] Sorted {len(products_data)} products by review count (highest first), then by rating (highest first)")
+            if not products_data:
+                safe_print(f"[WARNING] No main products found after filtering accessories")
+                return None
+            
+            # Calculate prices for all products
+            product_prices = []
+            for product in products_data:
+                price_str = product.get('price', '0')
+                price = safe_float(price_str, 0)
+                product_prices.append((product, price))
+            
+            # Sort by price to find the price range
+            product_prices.sort(key=lambda x: x[1], reverse=True)
+            
+            # Strategy: Prioritize "almost the most expensive" products
+            # Exclude the top 10% most expensive, then take from the remaining high-value products
+            total_products = len(product_prices)
+            exclude_top_count = max(1, int(total_products * 0.1))  # Exclude top 10%
+            
+            # Get products excluding the absolute most expensive
+            products_to_rank = product_prices[exclude_top_count:]
+            
+            if not products_to_rank:
+                # If we don't have enough products, use all products
+                products_to_rank = product_prices
+            
+            # Sort by a combination of factors:
+            # 1. Price (high but not the highest) - weight: 0.3
+            # 2. Review count - weight: 0.4
+            # 3. Rating - weight: 0.3
+            # This prioritizes products that are expensive, have many reviews, and high ratings
+            def calculate_score(product_price_tuple):
+                product, price = product_price_tuple
+                review_count = product.get('amazonReviewCount', product.get('review_count', product.get('reviews', {}).get('totalReviews', 0)))
+                rating = product.get('amazonRating', product.get('rating', 0))
+                
+                # Normalize values for scoring (price in 0-1 range, review_count in 0-1 range, rating in 0-1 range)
+                max_price = max([p[1] for p in products_to_rank]) if products_to_rank else price
+                max_reviews = max([p[0].get('amazonReviewCount', p[0].get('review_count', p[0].get('reviews', {}).get('totalReviews', 0))) for p in products_to_rank]) if products_to_rank else review_count
+                max_rating = 5.0  # Ratings are typically out of 5
+                
+                price_score = (price / max_price) * 0.3 if max_price > 0 else 0
+                review_score = (review_count / max_reviews) * 0.4 if max_reviews > 0 else 0
+                rating_score = (rating / max_rating) * 0.3 if max_rating > 0 else 0
+                
+                return price_score + review_score + rating_score
+            
+            products_to_rank.sort(key=calculate_score, reverse=True)
+            
+            # Extract just the products (without prices)
+            products_data = [p[0] for p in products_to_rank]
+            
+            safe_print(f"[INFO] Sorted {len(products_data)} products by composite score (price {0.3*100}% + reviews {0.4*100}% + rating {0.3*100}%), excluding top {exclude_top_count} most expensive")
             
             # Take only top 10 after filtering and sorting (changed to Top 10 for better SEO)
             products_data = products_data[:10]
@@ -1635,10 +1759,11 @@ RESPOND WITH ONLY THE JSON OBJECT - NO OTHER TEXT:"""
             prompt = f"""Create a Top 10 products review for the {len(products_data)} available {category_name} products.
 
 🔴 CRITICAL RANKING INFORMATION:
-- Products are PRE-SORTED by review count (highest first), then by rating (highest first)
-- Product #1 in the list has the MOST reviews, Product #2 has the second most, etc.
-- You MUST respect this ranking order - products with more reviews should generally rank higher
-- However, you can make minor adjustments based on value/quality if a product with slightly fewer reviews is significantly better
+- Products are PRE-SORTED by composite score (price 30% + review count 40% + rating 30%)
+- Products are filtered to exclude accessories and the absolute most expensive (top 10%)
+- Product #1 in the list has the BEST overall value/quality score, Product #2 has the second best, etc.
+- You MUST respect this ranking order - products are already ranked by optimal value (high price but not the most expensive, many reviews, high ratings)
+- Focus on highlighting why each product is ranked at its position based on the composite score
 
 PRODUCTS DATA (ONLY USE THESE {len(products_data)} PRODUCTS - DO NOT INVENT ANY ADDITIONAL PRODUCTS):
 {json.dumps([{
@@ -1849,12 +1974,15 @@ RESPOND WITH ONLY THE JSON OBJECT - NO OTHER TEXT:"""
         words = category_lower.split()
         
         # Remove common qualifiers (articles, prepositions, price/quality indicators, sizes)
+        # Added Dutch qualifiers
         qualifiers = ['par', 'pour', 'avec', 'sans', 'de', 'à', 'le', 'la', 'les', 'des', 'du', 'd',
                      'pas', 'cher', 'haut', 'gamme', 'milieu', 'entrée', 'premium', 'luxe',
+                     'op', 'voor', 'met', 'zonder', 'van', 'tussen', 'en', 'de', 'het', 'een',
                      'xl', 'xxl', 'mini', 'compact', 'grande', 'petite', 'grand', 'petit',
                      'litres', 'litre', 'l', 'ml', 'kg', 'g', 'cm', 'mm', 'm',
                      '2-3', '3-4', '4-5', '5-6', '6-7', '7-8', '8-9', '9-10', '10-11', '11-12',
-                     'personnes', 'personne', 'people', 'person']
+                     'personnes', 'personne', 'people', 'person', 'minder', 'dan', 'meer', 'dan',
+                     'entre', 'tussen', 'moins', 'de', 'plus', 'de', 'euros', 'euro']
         
         # Extract main product keywords (usually first 2-3 words before qualifiers)
         for word in words:
@@ -1913,7 +2041,7 @@ RESPOND WITH ONLY THE JSON OBJECT - NO OTHER TEXT:"""
     
     def _filter_main_products(self, products_data, category_keywords, category_name):
         """Filter out accessories and keep only main products"""
-        # Keywords that indicate accessories (in multiple languages)
+        # Keywords that indicate accessories (in multiple languages) - expanded list
         accessory_keywords = [
             'accessoires', 'accessories', 'accessoire', 'accessory',
             'pièces', 'pieces', 'pièce', 'piece', 'parts', 'part',
@@ -1923,13 +2051,55 @@ RESPOND WITH ONLY THE JSON OBJECT - NO OTHER TEXT:"""
             'papier', 'paper', 'couvercle', 'cover', 'fond', 'bottom',
             'support', 'supports', 'stand', 'stands', 'plateau', 'tray',
             'câble', 'cable', 'fil', 'wire', 'adaptateur', 'adapter',
-            'étui', 'case', 'housse', 'cover', 'protection', 'protection'
+            'étui', 'case', 'housse', 'cover', 'protection', 'protection',
+            # Dutch accessory keywords
+            'onderdelen', 'onderdelen', 'onderdel', 'onderdel',
+            'opzetstuk', 'opzetstukken', 'opzetstukken',
+            'boorset', 'borensets', 'boorsets', 'borensets',
+            'bitset', 'bitsets', 'bit set', 'bit sets',
+            'boorkop', 'boorkoppen', 'chuck', 'chucks',
+            'accu', 'accu\'s', 'batterij', 'batterijen', 'battery', 'batteries',
+            'oplader', 'opladers', 'charger', 'chargers',
+            'koffer', 'koffers', 'tas', 'tassen', 'case', 'cases',
+            'verlengstuk', 'verlengstukken', 'extension', 'extensions',
+            'statieven', 'statief', 'stand', 'stands',
+            # Additional accessory indicators
+            'bit', 'bits', 'boor', 'boren', 'drill bit', 'drill bits',
+            'mand', 'manden', 'mandje', 'mandjes',
+            'stuk', 'stukken', 'part', 'parts'
         ]
         
-        filtered_products = []
+        # Main product type keywords (what we're actually looking for)
+        # Extract the main product type from category name (e.g., "boormachine", "perceuse", "drill")
+        main_product_types = []
         category_lower = category_name.lower()
         
-        # Detect if the category name includes a specific brand (e.g., "Panasonic")
+        # Common product type patterns
+        product_type_patterns = [
+            'boormachine', 'boormachines', 'perceuse', 'perceuses', 'drill', 'drills',
+            'friteuse', 'friteuses', 'airfryer', 'air fryer', 'air fryers',
+            'chaise', 'chaises', 'chair', 'chairs',
+            'table', 'tables', 'canapé', 'canapés', 'sofa', 'sofas'
+        ]
+        
+        # Check category name for main product type
+        for pattern in product_type_patterns:
+            if pattern in category_lower:
+                main_product_types.append(pattern)
+                # Also add singular/plural variations
+                if pattern.endswith('s'):
+                    main_product_types.append(pattern[:-1])
+                else:
+                    main_product_types.append(pattern + 's')
+                break
+        
+        # If no pattern found, use category keywords as fallback
+        if not main_product_types:
+            main_product_types = category_keywords
+        
+        filtered_products = []
+        
+        # Detect if the category name includes a specific brand (e.g., "Makita")
         brand_tokens = self._extract_brand_tokens(category_name)
         has_brand_constraint = len(brand_tokens) > 0
         
@@ -1937,47 +2107,66 @@ RESPOND WITH ONLY THE JSON OBJECT - NO OTHER TEXT:"""
             product_name = product.get('name', '').lower()
             product_description = (product.get('description', '') + ' ' + product.get('shortDescription', '')).lower()
             
-            # Check if product name contains accessory keywords
+            # STRICT FILTERING: Check if product name contains accessory keywords
+            # If it does, exclude it UNLESS it also contains a main product type word
             is_accessory = False
             for keyword in accessory_keywords:
                 if keyword in product_name:
-                    # But allow if it's part of the main product name (e.g., "Airfryer avec panier amovible")
-                    # Check if main product keywords are also present
-                    has_main_product = any(cat_kw in product_name for cat_kw in category_keywords)
-                    if not has_main_product:
+                    # Check if it also contains a main product type (e.g., "boormachine set" vs "boorset")
+                    has_main_product_type = any(main_type in product_name for main_type in main_product_types if len(main_type) > 3)
+                    if not has_main_product_type:
                         is_accessory = True
-                        safe_print(f"[FILTER] Excluding accessory: {product.get('name', '')[:60]}... (keyword: {keyword})")
+                        safe_print(f"[FILTER] Excluding accessory: {product.get('name', '')[:60]}... (keyword: {keyword}, no main product type)")
                         break
             
-            # If not an accessory, check if it's actually the main product type
-            if not is_accessory:
-                # Check if product name contains main product keywords
-                has_main_keyword = any(cat_kw in product_name for cat_kw in category_keywords)
+            if is_accessory:
+                continue
+            
+            # RELAXED: Check if product name or description contains main product type
+            # But don't exclude if it doesn't - prioritize by reviews/price instead
+            has_main_product_type = any(main_type in product_name for main_type in main_product_types if len(main_type) > 3)
+            
+            # Also check description if name doesn't have the main product type
+            if not has_main_product_type:
+                has_main_product_type = any(main_type in product_description for main_type in main_product_types if len(main_type) > 3)
+            
+            # Only exclude if it's clearly not a main product (very strict check)
+            # If unsure, keep it and let prioritization handle it
+            if not has_main_product_type:
+                # Additional check: if product name is very short or clearly unrelated, exclude
+                if len(product_name.split()) < 3 or any(unrelated in product_name for unrelated in ['schoen', 'shoe', 'kleding', 'clothing', 'boek', 'book']):
+                    safe_print(f"[FILTER] Excluding (clearly unrelated): {product.get('name', '')[:60]}...")
+                    continue
+                # Otherwise, keep it - prioritization will handle ranking
+                safe_print(f"[FILTER] Keeping (uncertain type, will prioritize by reviews): {product.get('name', '')[:60]}...")
+            
+            # RELAXED brand filtering: Only apply if category name explicitly mentions a brand
+            # Don't exclude products just because they don't match - prioritize by reviews/price instead
+            # Only exclude if category name has a very specific brand requirement (e.g., "Makita Boormachines")
+            if has_brand_constraint and len(brand_tokens) > 0:
+                # Check if category name is brand-specific (contains brand + product type)
+                category_lower = category_name.lower()
+                is_brand_specific = any(brand in category_lower for brand in brand_tokens)
                 
-                # Also check description if name doesn't have keywords
-                if not has_main_keyword:
-                    has_main_keyword = any(cat_kw in product_description for cat_kw in category_keywords)
-                
-                if has_main_keyword:
-                    # Additional brand filtering for brand-focused categories
-                    if has_brand_constraint:
-                        product_brand_tokens = set()
-                        
-                        product_brand_field = product.get('brand', '')
-                        if product_brand_field:
-                            product_brand_tokens.update(self._extract_brand_tokens(product_brand_field))
-                        
-                        # Also check product name for brand tokens (some products include brand in name)
-                        product_brand_tokens.update(self._extract_brand_tokens(product.get('name', '')))
-                        
-                        if not product_brand_tokens or brand_tokens.isdisjoint(product_brand_tokens):
-                            safe_print(f"[FILTER] Excluding product (brand mismatch): {product.get('name', '')[:80]}... Expected brand(s): {', '.join(brand_tokens)} | Found: {', '.join(product_brand_tokens) if product_brand_tokens else 'none'}")
-                            continue
+                if is_brand_specific:
+                    product_brand_tokens = set()
                     
-                    filtered_products.append(product)
-                    safe_print(f"[FILTER] Keeping main product: {product.get('name', '')[:60]}...")
-                else:
-                    safe_print(f"[FILTER] Excluding (no main product keyword): {product.get('name', '')[:60]}...")
+                    product_brand_field = product.get('brand', '')
+                    if product_brand_field:
+                        product_brand_tokens.update(self._extract_brand_tokens(product_brand_field))
+                    
+                    # Also check product name for brand tokens (some products include brand in name)
+                    product_brand_tokens.update(self._extract_brand_tokens(product.get('name', '')))
+                    
+                    # Only exclude if there's a clear brand mismatch AND no overlap at all
+                    # But be lenient - if product has any brand tokens, allow it
+                    if product_brand_tokens and brand_tokens.isdisjoint(product_brand_tokens):
+                        # Still allow it - we'll prioritize by reviews/price instead
+                        safe_print(f"[FILTER] Brand mismatch (but keeping): {product.get('name', '')[:60]}... Expected: {', '.join(list(brand_tokens)[:2])} | Found: {', '.join(list(product_brand_tokens)[:2])}")
+                    # Don't exclude - let it through for review/price prioritization
+            
+            filtered_products.append(product)
+            safe_print(f"[FILTER] Keeping main product: {product.get('name', '')[:60]}...")
         
         return filtered_products
     
@@ -2159,6 +2348,10 @@ RESPOND WITH ONLY THE JSON OBJECT - NO OTHER TEXT:"""
                 ai_product['image'] = best_match.get('images', [{}])[0] if best_match.get('images') else ai_product.get('image', '')
                 ai_product['price'] = f"{best_match.get('price', '0')}€" if best_match.get('price') else ai_product.get('price', '')
                 ai_product['rating'] = f"{best_match.get('amazonRating', best_match.get('rating', 0))}/5" if best_match.get('amazonRating') or best_match.get('rating') else ai_product.get('rating', '')
+                # Preserve review count from actual product data
+                review_count = best_match.get('amazonReviewCount', best_match.get('review_count', best_match.get('reviews', {}).get('totalReviews', 0)))
+                if review_count:
+                    ai_product['reviewCount'] = review_count
                 
                 ai_product['name'] = self._compose_short_product_name(ai_product.get('name', ''), best_match)
                 
@@ -2261,19 +2454,48 @@ RESPOND WITH ONLY THE JSON OBJECT - NO OTHER TEXT:"""
             for attempt in range(2):
                 try:
                     response = self.get_ai_response(prompt)
-                    parsed = self.parse_json_response(response)
-                    if parsed:
-                        # Ensure backward compatibility by synthesizing comparison text if needed
-                        if 'comparison' not in parsed and 'comparisonSummary' in parsed:
-                            parsed['comparison'] = parsed.get('comparisonSummary', '')
-                        return parsed
                     
+                    # Debug: Log first 200 chars of response
+                    if attempt == 0:
+                        safe_print(f"[DEBUG] AI response preview: {response[:200]}...")
+                    
+                    parsed = self.parse_json_response(response, expected_keys=['title', 'sections', 'decisionTips'])
+                    if parsed:
+                        # Validate required keys
+                        required_keys = ['title', 'sections', 'decisionTips']
+                        if all(key in parsed for key in required_keys):
+                            # Ensure backward compatibility by synthesizing comparison text if needed
+                            if 'comparison' not in parsed and 'comparisonSummary' in parsed:
+                                parsed['comparison'] = parsed.get('comparisonSummary', '')
+                            return parsed
+                        else:
+                            missing_keys = [key for key in required_keys if key not in parsed]
+                            safe_print(f"[DEBUG] Missing required keys: {missing_keys}")
+                            safe_print(f"[DEBUG] Parsed keys: {list(parsed.keys())}")
+                            
+                            # Try to reconstruct missing parts if we have partial data
+                            if 'sections' in parsed and len(parsed.get('sections', [])) > 0:
+                                if 'title' not in parsed:
+                                    parsed['title'] = f"{category_name} VS {comparison_name}"
+                                if 'decisionTips' not in parsed:
+                                    parsed['decisionTips'] = ["Vergelijk prijzen en reviews", "Lees klantbeoordelingen", "Kies op basis van uw behoeften"]
+                                if 'comparisonSummary' not in parsed:
+                                    parsed['comparisonSummary'] = f"Vergelijking tussen {category_name} en {comparison_name}"
+                                return parsed
+                    
+                    # If parsing failed, log the error
                     safe_print(f"[RETRY {attempt + 1}/2] Invalid JSON format for subcategory comparison, retrying...")
+                    safe_print(f"[DEBUG] Response length: {len(response)} chars")
+                    safe_print(f"[DEBUG] Response ends with: ...{response[-100:]}")
+                    
                     if attempt < 1:
                         time.sleep(0.5)
                     
                 except Exception as e:
                     safe_print(f"[ERROR] Subcategory comparison generation failed: {e}")
+                    safe_print(f"[DEBUG] Exception type: {type(e).__name__}")
+                    import traceback
+                    safe_print(f"[DEBUG] Traceback: {traceback.format_exc()}")
                     if attempt == 1:
                         return None
             

@@ -5,6 +5,7 @@ import Link from 'next/link';
 import Image from 'next/image';
 import { ArrowRight, TestTube, ChevronDown, ChevronUp } from 'lucide-react';
 import { Product } from '../lib/types';
+import { getString } from '../lib/utils';
 
 interface ProductTestLinksProps {
   products: Product[];
@@ -14,10 +15,12 @@ interface ProductTestLinksProps {
 
 const ProductTestLinks: React.FC<ProductTestLinksProps> = ({ 
   products, 
-  title = "Retrouver nos différents tests",
+  title,
   maxProducts = 6
 }) => {
   const [showAll, setShowAll] = useState(false);
+  const defaultTitle = getString('productTestLinks.title');
+  const displayTitle = title || defaultTitle;
 
   // Filter, sort by review count, and prepare products
   const { sortedProducts, displayedProducts, hasMore } = useMemo(() => {
@@ -54,10 +57,10 @@ const ProductTestLinks: React.FC<ProductTestLinksProps> = ({
           <div className="flex items-center space-x-3">
             <TestTube className="w-6 h-6 text-orange-600" />
             <h2 className="text-2xl font-bold text-slate-900">
-              {title}
+              {displayTitle}
             </h2>
             <span className="text-sm text-gray-500 font-normal">
-              ({sortedProducts.length} {sortedProducts.length === 1 ? 'produit' : 'produits'})
+              ({sortedProducts.length} {sortedProducts.length === 1 ? getString('product.product') : getString('product.productPlural')})
             </span>
           </div>
         </div>
@@ -81,20 +84,20 @@ const ProductTestLinks: React.FC<ProductTestLinksProps> = ({
                 className="group flex items-start gap-4 p-4 bg-white rounded-lg border border-gray-200 hover:border-orange-400 hover:shadow-lg transition-all duration-200"
               >
                 {/* Product Image */}
-                <div className="flex-shrink-0 w-20 h-20 relative rounded-md overflow-hidden bg-gray-100">
+                <div className="flex-shrink-0 w-16 h-16 relative rounded-md overflow-hidden bg-white border border-gray-200">
                   {productImage && productImage !== '/placeholder-product.jpg' ? (
                     <Image
                       src={productImage}
                       alt={productName}
-                      width={80}
-                      height={80}
-                      className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-200"
+                      width={64}
+                      height={64}
+                      className="w-full h-full object-contain group-hover:scale-105 transition-transform duration-200"
                       loading="lazy"
                       unoptimized={productImage.startsWith('http')}
                     />
                   ) : (
                     <div className="w-full h-full flex items-center justify-center bg-gray-100">
-                      <TestTube className="w-8 h-8 text-gray-400" />
+                      <TestTube className="w-6 h-6 text-gray-400" />
                     </div>
                   )}
                 </div>
@@ -107,7 +110,7 @@ const ProductTestLinks: React.FC<ProductTestLinksProps> = ({
                   {product.amazonReviewCount && product.amazonReviewCount > 0 && (
                     <p className="text-sm text-gray-500 flex items-center gap-1">
                       <span className="font-medium">{product.amazonReviewCount.toLocaleString()}</span>
-                      <span>avis</span>
+                      <span>{getString('product.review')}</span>
                     </p>
                   )}
                 </div>
@@ -129,12 +132,12 @@ const ProductTestLinks: React.FC<ProductTestLinksProps> = ({
               {showAll ? (
                 <>
                   <ChevronUp className="w-5 h-5" />
-                  Afficher moins
+                  {getString('productTestLinks.showLess')}
                 </>
               ) : (
                 <>
                   <ChevronDown className="w-5 h-5" />
-                  Afficher tous les {sortedProducts.length} produits
+                  {getString('productTestLinks.showAll', { count: sortedProducts.length.toString() })}
                 </>
               )}
             </button>
@@ -144,7 +147,7 @@ const ProductTestLinks: React.FC<ProductTestLinksProps> = ({
         {/* Footer Note */}
         <div className="mt-8 pt-6 border-t border-gray-200">
           <p className="text-sm text-gray-500 text-center">
-            Découvrez nos tests détaillés et avis complets sur ces produits
+            {getString('productTestLinks.footer')}
           </p>
         </div>
       </div>

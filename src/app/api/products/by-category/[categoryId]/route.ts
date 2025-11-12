@@ -2,6 +2,7 @@ import { NextRequest, NextResponse } from 'next/server';
 import fs from 'fs';
 import path from 'path';
 import { memoryCache, CACHE_KEYS } from '../../../../../../lib/cache';
+import { siteConfig } from '../../../../../../lib/config';
 import { parseEuropeanPrice } from '../../../../../../lib/utils';
 
 export const runtime = 'nodejs';
@@ -111,12 +112,12 @@ export async function GET(
             continue; // Skip unpublished products
           }
           
-          // Filter: Only show products with more than 800 reviews (same as AI enhancer)
+          // Filter: Only show products with more than minReviews reviews (same as AI enhancer)
           // Note: This filter applies to the product list API, but top3Products in categoryContent
           // are displayed separately and come from the AI-generated category content
           const reviewCount = parseInt(String(productData.amazonReviewCount || productData.reviews?.totalReviews || 0));
-          if (reviewCount <= 800) {
-            continue; // Skip products with ≤ 800 reviews
+          if (reviewCount <= siteConfig.products.minReviews) {
+            continue; // Skip products with ≤ minReviews reviews
           }
           
           // Note: We don't filter by reviewAnalysis here because this API is used for category product lists

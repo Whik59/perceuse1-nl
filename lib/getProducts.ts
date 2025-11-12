@@ -3,6 +3,7 @@ import path from 'path';
 import { Product } from './types';
 import { memoryCache, CACHE_KEYS } from './cache';
 import { parseEuropeanPrice } from './utils';
+import { siteConfig } from './config';
 
 const productsDirectory = path.join(process.cwd(), 'data/products');
 
@@ -62,10 +63,10 @@ export const getProducts = (includeUnpublished = false): Product[] => {
             const fileContents = fs.readFileSync(fullPath, 'utf8');
             const productData = JSON.parse(fileContents);
 
-            // Filter: Only include products with more than 800 reviews (same as AI enhancer)
+            // Filter: Only include products with more than minReviews reviews (same as AI enhancer)
             const reviewCount = parseInt(String(productData.amazonReviewCount || productData.reviews?.totalReviews || 0));
-            if (reviewCount <= 800) {
-              continue; // Skip products with ≤ 800 reviews
+            if (reviewCount <= siteConfig.products.minReviews) {
+              continue; // Skip products with ≤ minReviews reviews
             }
             
             // Filter: Only include products with reviewAnalysis (AI-generated reviews)
@@ -130,11 +131,11 @@ export const getProductBySlug = (slug: string, includeUnpublished = false, inclu
             const fileContents = fs.readFileSync(filePath, 'utf8');
             const productData = JSON.parse(fileContents);
             
-            // Filter: Only return products with more than 800 reviews (same as AI enhancer)
+            // Filter: Only return products with more than minReviews reviews (same as AI enhancer)
             // This filter applies regardless of includeUnpublished status
             const reviewCount = parseInt(String(productData.amazonReviewCount || productData.reviews?.totalReviews || 0));
-            if (!includeLowReviewProducts && reviewCount <= 800) {
-              return null; // Skip products with ≤ 800 reviews (only allow if explicitly requested)
+            if (!includeLowReviewProducts && reviewCount <= siteConfig.products.minReviews) {
+              return null; // Skip products with ≤ minReviews reviews (only allow if explicitly requested)
             }
             
             // Filter: Only return products with reviewAnalysis (AI-generated reviews)
@@ -188,11 +189,11 @@ export const getProductBySlug = (slug: string, includeUnpublished = false, inclu
             // Check if this is the product we're looking for
             const productSlug = productData.slug || entry.name.replace('.json', '');
             if (productSlug === slug) {
-              // Filter: Only return products with more than 800 reviews (same as AI enhancer)
+              // Filter: Only return products with more than minReviews reviews (same as AI enhancer)
               // This filter applies regardless of includeUnpublished status
               const reviewCount = parseInt(String(productData.amazonReviewCount || productData.reviews?.totalReviews || 0));
-              if (!includeLowReviewProducts && reviewCount <= 800) {
-                return null; // Skip products with ≤ 800 reviews (only allow if explicitly requested)
+              if (!includeLowReviewProducts && reviewCount <= siteConfig.products.minReviews) {
+                return null; // Skip products with ≤ minReviews reviews (only allow if explicitly requested)
               }
               
               // Filter: Only return products with reviewAnalysis (AI-generated reviews)

@@ -1,2483 +1,743 @@
 {
-  "generatedAt": "2025-11-11T18:56:56.686Z",
+  "generatedAt": "2025-11-12T00:12:08.771Z",
   "daily": {
     "categories": 5,
-    "products": 5
+    "products": 50
   },
   "startDate": "2025-11-09T08:00:00.000Z",
   "intervalMinutes": 0,
   "items": [
     {
       "type": "category",
-      "slug": "par-type",
+      "slug": "op-type",
       "filePath": "data\\categories.json",
       "publishAt": "2025-11-09T08:00:00.000Z"
     },
     {
       "type": "category",
-      "slug": "par-type/perceuse-visseuse",
+      "slug": "op-type/accuboormachine",
       "filePath": "data\\categories.json",
       "publishAt": "2025-11-09T08:00:00.000Z"
     },
     {
       "type": "category",
-      "slug": "par-type/perceuse-a-percussion",
+      "slug": "op-type/klopboormachine",
       "filePath": "data\\categories.json",
       "publishAt": "2025-11-09T08:00:00.000Z"
     },
     {
       "type": "category",
-      "slug": "par-type/perceuse-a-choc",
+      "slug": "op-type/boorhamer",
       "filePath": "data\\categories.json",
       "publishAt": "2025-11-09T08:00:00.000Z"
     },
     {
       "type": "category",
-      "slug": "par-type/perceuse-a-colonne",
+      "slug": "op-type/schroefboormachine",
       "filePath": "data\\categories.json",
       "publishAt": "2025-11-09T08:00:00.000Z"
     },
     {
       "type": "category",
-      "slug": "par-type/perceuse-d-angle",
+      "slug": "op-type/slagboormachine",
       "filePath": "data\\categories.json",
       "publishAt": "2025-11-10T08:00:00.000Z"
     },
     {
       "type": "category",
-      "slug": "par-type/perceuse-burineur",
+      "slug": "op-type/kolomboormachine",
       "filePath": "data\\categories.json",
       "publishAt": "2025-11-10T08:00:00.000Z"
     },
     {
       "type": "category",
-      "slug": "par-type/mini-perceuse",
+      "slug": "op-type/mini-boormachine",
       "filePath": "data\\categories.json",
       "publishAt": "2025-11-10T08:00:00.000Z"
     },
     {
       "type": "category",
-      "slug": "par-type/perceuse-carotteuse",
+      "slug": "op-type/boormachine-sets",
       "filePath": "data\\categories.json",
       "publishAt": "2025-11-10T08:00:00.000Z"
     },
     {
       "type": "category",
-      "slug": "par-type/perceuse-fraiseuse",
+      "slug": "op-vermogen",
       "filePath": "data\\categories.json",
       "publishAt": "2025-11-10T08:00:00.000Z"
     },
     {
       "type": "category",
-      "slug": "par-type/chignole-manuelle",
+      "slug": "op-vermogen/boormachine-18v",
       "filePath": "data\\categories.json",
       "publishAt": "2025-11-11T08:00:00.000Z"
     },
     {
       "type": "category",
-      "slug": "par-puissance",
+      "slug": "op-vermogen/boormachine-20v",
       "filePath": "data\\categories.json",
       "publishAt": "2025-11-11T08:00:00.000Z"
     },
     {
       "type": "category",
-      "slug": "par-puissance/perceuse-12v",
+      "slug": "op-vermogen/boormachine-21v",
       "filePath": "data\\categories.json",
       "publishAt": "2025-11-11T08:00:00.000Z"
     },
     {
       "type": "category",
-      "slug": "par-puissance/perceuse-18v",
+      "slug": "op-vermogen/boormachine-1000w",
       "filePath": "data\\categories.json",
       "publishAt": "2025-11-11T08:00:00.000Z"
     },
     {
       "type": "category",
-      "slug": "par-puissance/perceuse-20v",
+      "slug": "op-vermogen/boormachine-compact",
       "filePath": "data\\categories.json",
       "publishAt": "2025-11-11T08:00:00.000Z"
     },
     {
       "type": "category",
-      "slug": "par-puissance/perceuse-36v",
+      "slug": "op-vermogen/boormachine-lichtgewicht",
       "filePath": "data\\categories.json",
       "publishAt": "2025-11-12T08:00:00.000Z"
     },
     {
       "type": "category",
-      "slug": "par-puissance/perceuse-brushless",
+      "slug": "op-gebruik",
       "filePath": "data\\categories.json",
       "publishAt": "2025-11-12T08:00:00.000Z"
     },
     {
       "type": "category",
-      "slug": "par-puissance/perceuse-electrique-filaire",
+      "slug": "op-gebruik/boormachine-professioneel",
       "filePath": "data\\categories.json",
       "publishAt": "2025-11-12T08:00:00.000Z"
     },
     {
       "type": "category",
-      "slug": "par-puissance/perceuse-pneumatique",
+      "slug": "op-gebruik/boormachine-doe-het-zelf",
       "filePath": "data\\categories.json",
       "publishAt": "2025-11-12T08:00:00.000Z"
     },
     {
       "type": "category",
-      "slug": "par-materiau",
+      "slug": "op-gebruik/boormachine-voor-beton",
       "filePath": "data\\categories.json",
       "publishAt": "2025-11-12T08:00:00.000Z"
     },
     {
       "type": "category",
-      "slug": "par-materiau/perceuse-pour-beton",
+      "slug": "op-gebruik/boormachine-voor-hout",
       "filePath": "data\\categories.json",
       "publishAt": "2025-11-13T08:00:00.000Z"
     },
     {
       "type": "category",
-      "slug": "par-materiau/perceuse-pour-acier",
+      "slug": "op-gebruik/boormachine-voor-metaal",
       "filePath": "data\\categories.json",
       "publishAt": "2025-11-13T08:00:00.000Z"
     },
     {
       "type": "category",
-      "slug": "par-materiau/perceuse-pour-bois",
+      "slug": "op-gebruik/boormachine-voor-badkamer",
       "filePath": "data\\categories.json",
       "publishAt": "2025-11-13T08:00:00.000Z"
     },
     {
       "type": "category",
-      "slug": "par-materiau/perceuse-pour-carrelage",
+      "slug": "op-gebruik/boormachine-voor-modelbouw",
       "filePath": "data\\categories.json",
       "publishAt": "2025-11-13T08:00:00.000Z"
     },
     {
       "type": "category",
-      "slug": "par-materiau/perceuse-pour-brique",
+      "slug": "op-gebruik/speelgoed-boormachine",
       "filePath": "data\\categories.json",
       "publishAt": "2025-11-13T08:00:00.000Z"
     },
     {
       "type": "category",
-      "slug": "par-materiau/perceuse-pour-verre",
+      "slug": "op-functionaliteit",
       "filePath": "data\\categories.json",
       "publishAt": "2025-11-14T08:00:00.000Z"
     },
     {
       "type": "category",
-      "slug": "par-materiau/perceuse-pour-plastique",
+      "slug": "op-functionaliteit/boormachine-draadloos",
       "filePath": "data\\categories.json",
       "publishAt": "2025-11-14T08:00:00.000Z"
     },
     {
       "type": "category",
-      "slug": "par-prix",
+      "slug": "op-functionaliteit/boormachine-bedraad",
       "filePath": "data\\categories.json",
       "publishAt": "2025-11-14T08:00:00.000Z"
     },
     {
       "type": "category",
-      "slug": "par-prix/perceuse-moins-de-50-euros",
+      "slug": "op-functionaliteit/boormachine-sds",
       "filePath": "data\\categories.json",
       "publishAt": "2025-11-14T08:00:00.000Z"
     },
     {
       "type": "category",
-      "slug": "par-prix/perceuse-entre-50-et-100-euros",
+      "slug": "op-functionaliteit/boormachine-voor-polijsten",
       "filePath": "data\\categories.json",
       "publishAt": "2025-11-14T08:00:00.000Z"
     },
     {
       "type": "category",
-      "slug": "par-prix/perceuse-entre-100-et-200-euros",
+      "slug": "op-functionaliteit/boormachine-voor-schuren",
       "filePath": "data\\categories.json",
       "publishAt": "2025-11-15T08:00:00.000Z"
     },
     {
       "type": "category",
-      "slug": "par-prix/perceuse-entre-200-et-350-euros",
+      "slug": "op-functionaliteit/boormachine-mixer",
       "filePath": "data\\categories.json",
       "publishAt": "2025-11-15T08:00:00.000Z"
     },
     {
       "type": "category",
-      "slug": "par-prix/perceuse-entre-350-et-500-euros",
+      "slug": "op-functionaliteit/boormachine-met-stofafzuiging",
       "filePath": "data\\categories.json",
       "publishAt": "2025-11-15T08:00:00.000Z"
     },
     {
       "type": "category",
-      "slug": "par-prix/perceuse-plus-de-500-euros",
+      "slug": "op-merk",
       "filePath": "data\\categories.json",
       "publishAt": "2025-11-15T08:00:00.000Z"
     },
     {
       "type": "category",
-      "slug": "par-fonctionnalite",
+      "slug": "op-merk/makita-boormachine",
       "filePath": "data\\categories.json",
       "publishAt": "2025-11-15T08:00:00.000Z"
     },
     {
       "type": "category",
-      "slug": "par-fonctionnalite/perceuse-sans-fil",
+      "slug": "op-merk/bosch-boormachine",
       "filePath": "data\\categories.json",
       "publishAt": "2025-11-16T08:00:00.000Z"
     },
     {
       "type": "category",
-      "slug": "par-fonctionnalite/perceuse-avec-batterie",
+      "slug": "op-merk/dewalt-boormachine",
       "filePath": "data\\categories.json",
       "publishAt": "2025-11-16T08:00:00.000Z"
     },
     {
       "type": "category",
-      "slug": "par-fonctionnalite/perceuse-filaire",
+      "slug": "op-merk/milwaukee-boormachine",
       "filePath": "data\\categories.json",
       "publishAt": "2025-11-16T08:00:00.000Z"
     },
     {
       "type": "category",
-      "slug": "par-fonctionnalite/perceuse-avec-aspirateur",
+      "slug": "op-merk/ryobi-boormachine",
       "filePath": "data\\categories.json",
       "publishAt": "2025-11-16T08:00:00.000Z"
     },
     {
       "type": "category",
-      "slug": "par-fonctionnalite/perceuse-ergonomique",
+      "slug": "op-merk/lg-boormachine",
       "filePath": "data\\categories.json",
       "publishAt": "2025-11-16T08:00:00.000Z"
     },
     {
       "type": "category",
-      "slug": "par-fonctionnalite/perceuse-avec-lumiere-led",
+      "slug": "op-merk/einhell-boormachine",
       "filePath": "data\\categories.json",
       "publishAt": "2025-11-17T08:00:00.000Z"
     },
     {
       "type": "category",
-      "slug": "par-fonctionnalite/perceuse-avec-mandrin-auto-serrant",
+      "slug": "op-merk/metabo-boormachine",
       "filePath": "data\\categories.json",
       "publishAt": "2025-11-17T08:00:00.000Z"
     },
     {
       "type": "category",
-      "slug": "par-fonctionnalite/perceuse-a-couple-reglable",
+      "slug": "op-prijs",
       "filePath": "data\\categories.json",
       "publishAt": "2025-11-17T08:00:00.000Z"
     },
     {
       "type": "category",
-      "slug": "par-marque",
+      "slug": "op-prijs/boormachine-onder-50",
       "filePath": "data\\categories.json",
       "publishAt": "2025-11-17T08:00:00.000Z"
     },
     {
       "type": "category",
-      "slug": "par-marque/perceuse-bosch",
+      "slug": "op-prijs/boormachine-50-100",
       "filePath": "data\\categories.json",
       "publishAt": "2025-11-17T08:00:00.000Z"
     },
     {
       "type": "category",
-      "slug": "par-marque/perceuse-makita",
+      "slug": "op-prijs/boormachine-100-150",
       "filePath": "data\\categories.json",
       "publishAt": "2025-11-18T08:00:00.000Z"
     },
     {
       "type": "category",
-      "slug": "par-marque/perceuse-dewalt",
+      "slug": "op-prijs/boormachine-150-250",
       "filePath": "data\\categories.json",
       "publishAt": "2025-11-18T08:00:00.000Z"
     },
     {
       "type": "category",
-      "slug": "par-marque/perceuse-ryobi",
+      "slug": "op-prijs/boormachine-250-500",
       "filePath": "data\\categories.json",
       "publishAt": "2025-11-18T08:00:00.000Z"
     },
     {
       "type": "category",
-      "slug": "par-marque/perceuse-milwaukee",
+      "slug": "op-prijs/boormachine-boven-500",
       "filePath": "data\\categories.json",
       "publishAt": "2025-11-18T08:00:00.000Z"
     },
     {
       "type": "category",
-      "slug": "par-marque/perceuse-hitachi",
+      "slug": "onderdelen-en-accessoires",
       "filePath": "data\\categories.json",
       "publishAt": "2025-11-18T08:00:00.000Z"
     },
     {
       "type": "category",
-      "slug": "par-marque/perceuse-einhell",
+      "slug": "onderdelen-en-accessoires/accu-voor-boormachine",
       "filePath": "data\\categories.json",
       "publishAt": "2025-11-19T08:00:00.000Z"
     },
     {
       "type": "category",
-      "slug": "par-marque/perceuse-black-decker",
+      "slug": "onderdelen-en-accessoires/bits-voor-boormachine",
       "filePath": "data\\categories.json",
       "publishAt": "2025-11-19T08:00:00.000Z"
     },
     {
       "type": "category",
-      "slug": "par-marque/perceuse-festool",
+      "slug": "onderdelen-en-accessoires/boorkop-voor-boormachine",
       "filePath": "data\\categories.json",
       "publishAt": "2025-11-19T08:00:00.000Z"
     },
     {
       "type": "category",
-      "slug": "par-marque/perceuse-facom",
+      "slug": "onderdelen-en-accessoires/borstels-voor-boormachine",
       "filePath": "data\\categories.json",
       "publishAt": "2025-11-19T08:00:00.000Z"
     },
     {
       "type": "category",
-      "slug": "par-marque/perceuse-aeg",
+      "slug": "onderdelen-en-accessoires/doppenset-voor-boormachine",
       "filePath": "data\\categories.json",
       "publishAt": "2025-11-19T08:00:00.000Z"
     },
     {
       "type": "category",
-      "slug": "par-style",
+      "slug": "onderdelen-en-accessoires/koffer-voor-boormachine",
       "filePath": "data\\categories.json",
       "publishAt": "2025-11-20T08:00:00.000Z"
     },
     {
       "type": "category",
-      "slug": "par-style/perceuse-or",
+      "slug": "onderdelen-en-accessoires/houder-voor-boormachine",
       "filePath": "data\\categories.json",
       "publishAt": "2025-11-20T08:00:00.000Z"
     },
     {
       "type": "category",
-      "slug": "par-style/perceuse-bleue",
+      "slug": "onderdelen-en-accessoires/opzetstuk-voor-boormachine",
       "filePath": "data\\categories.json",
       "publishAt": "2025-11-20T08:00:00.000Z"
     },
     {
       "type": "category",
-      "slug": "par-style/perceuse-noire",
+      "slug": "onderdelen-en-accessoires/stofafzuiging-voor-boormachine",
       "filePath": "data\\categories.json",
       "publishAt": "2025-11-20T08:00:00.000Z"
     },
     {
       "type": "category",
-      "slug": "par-style/perceuse-blanche",
+      "slug": "onderdelen-en-accessoires/schuuraccessoires-voor-boormachine",
       "filePath": "data\\categories.json",
       "publishAt": "2025-11-20T08:00:00.000Z"
     },
     {
       "type": "category",
-      "slug": "par-usage",
+      "slug": "onderdelen-en-accessoires/standaard-voor-boormachine",
       "filePath": "data\\categories.json",
       "publishAt": "2025-11-21T08:00:00.000Z"
     },
     {
       "type": "category",
-      "slug": "par-usage/perceuse-de-bricolage",
+      "slug": "onderdelen-en-accessoires/handgreep-voor-boormachine",
       "filePath": "data\\categories.json",
       "publishAt": "2025-11-21T08:00:00.000Z"
     },
     {
-      "type": "category",
-      "slug": "par-usage/perceuse-professionnelle",
-      "filePath": "data\\categories.json",
+      "type": "product",
+      "slug": "dewalt-accu-5-0ah-18v-li-ion-dcb184-test-beoordeling",
+      "filePath": "data\\products\\onderdelen-en-accessoires\\accu-voor-boormachine\\b00l8t5vjw.json",
       "publishAt": "2025-11-21T08:00:00.000Z"
     },
     {
-      "type": "category",
-      "slug": "par-usage/perceuse-de-chantier",
-      "filePath": "data\\categories.json",
+      "type": "product",
+      "slug": "sony-np-fz100-z-serie-oplaadbare-batterij-zwart-test-beoorde",
+      "filePath": "data\\products\\onderdelen-en-accessoires\\accu-voor-boormachine\\b071nhtqmj.json",
       "publishAt": "2025-11-21T08:00:00.000Z"
     },
     {
-      "type": "category",
-      "slug": "par-usage/perceuse-pour-artisanat",
-      "filePath": "data\\categories.json",
+      "type": "product",
+      "slug": "bosch-procore18v-4-0ah-accu-18v-professioneel-test-beoordeli",
+      "filePath": "data\\products\\onderdelen-en-accessoires\\accu-voor-boormachine\\b07fyzffww.json",
       "publishAt": "2025-11-21T08:00:00.000Z"
     },
     {
-      "type": "category",
-      "slug": "par-usage/perceuse-pour-electronique",
-      "filePath": "data\\categories.json",
+      "type": "product",
+      "slug": "bosch-18v-starter-set-4-0ah-accu-snellader-test-beoordeling",
+      "filePath": "data\\products\\onderdelen-en-accessoires\\accu-voor-boormachine\\b07rcxy4f4.json",
+      "publishAt": "2025-11-21T08:00:00.000Z"
+    },
+    {
+      "type": "product",
+      "slug": "l4100-speed-max-autoaccu-100ah-850a-test-beoordeling",
+      "filePath": "data\\products\\onderdelen-en-accessoires\\accu-voor-boormachine\\b096bn9fzp.json",
+      "publishAt": "2025-11-21T08:00:00.000Z"
+    },
+    {
+      "type": "product",
+      "slug": "tijdelijk-niet-voorraad-test-beoordeling",
+      "filePath": "data\\products\\onderdelen-en-accessoires\\accu-voor-boormachine\\b09f3qmnw6.json",
+      "publishAt": "2025-11-21T08:00:00.000Z"
+    },
+    {
+      "type": "product",
+      "slug": "bosch-34-delig-1-4-ratel-krachtdoppenset-test-beoordeling",
+      "filePath": "data\\products\\onderdelen-en-accessoires\\doppenset-voor-boormachine\\b0c3cn13nj.json",
+      "publishAt": "2025-11-21T08:00:00.000Z"
+    },
+    {
+      "type": "product",
+      "slug": "66cm-harde-reiskoffer-zwart-84l-cijferslot-test-beoordeling",
+      "filePath": "data\\products\\onderdelen-en-accessoires\\koffer-voor-boormachine\\b0csd3k8zn.json",
+      "publishAt": "2025-11-21T08:00:00.000Z"
+    },
+    {
+      "type": "product",
+      "slug": "mounting-dream-vloerstandaard-satelliet-luidspreker-stuks-te",
+      "filePath": "data\\products\\onderdelen-en-accessoires\\standaard-voor-boormachine\\b0bn3z88t7.json",
+      "publishAt": "2025-11-21T08:00:00.000Z"
+    },
+    {
+      "type": "product",
+      "slug": "2100w-imaycc-mortelmixer-betonmixer-snelheden-m14-test-beoor",
+      "filePath": "data\\products\\op-functionaliteit\\boormachine-mixer\\b0dzh72tlk.json",
+      "publishAt": "2025-11-21T08:00:00.000Z"
+    },
+    {
+      "type": "product",
+      "slug": "storeyourboard-boormachinehouder-muurbevestiging-boormachine",
+      "filePath": "data\\products\\op-functionaliteit\\boormachine-voor-schuren\\b08qbkbg93.json",
+      "publishAt": "2025-11-21T08:00:00.000Z"
+    },
+    {
+      "type": "product",
+      "slug": "dekopro-20v-draadloze-boormachine-set-groen-test-beoordeling",
+      "filePath": "data\\products\\op-gebruik\\boormachine-doe-het-zelf\\b0d89y8qvs.json",
+      "publishAt": "2025-11-21T08:00:00.000Z"
+    },
+    {
+      "type": "product",
+      "slug": "5-12mm-fischer-quattric-hamerboren-set-7st-test-beoordeling",
+      "filePath": "data\\products\\op-gebruik\\boormachine-voor-beton\\b0816hx2fb.json",
+      "publishAt": "2025-11-21T08:00:00.000Z"
+    },
+    {
+      "type": "product",
+      "slug": "7-delig-presch-sds-plus-boren-gewapend-beton-test-beoordelin",
+      "filePath": "data\\products\\op-gebruik\\boormachine-voor-beton\\b09129fb76.json",
+      "publishAt": "2025-11-21T08:00:00.000Z"
+    },
+    {
+      "type": "product",
+      "slug": "kinderplay-kp2646-kinderwerkbank-boormachine-helm-test-beoor",
+      "filePath": "data\\products\\op-gebruik\\speelgoed-boormachine\\b07w4kxy1v.json",
+      "publishAt": "2025-11-21T08:00:00.000Z"
+    },
+    {
+      "type": "product",
+      "slug": "smoby-black-decker-werkbank-bricolo-center-acc-test-beoordel",
+      "filePath": "data\\products\\op-gebruik\\speelgoed-boormachine\\b0b2pk6qfn.json",
+      "publishAt": "2025-11-21T08:00:00.000Z"
+    },
+    {
+      "type": "product",
+      "slug": "bosch-advanceddrill-accuschroevendraaier-groen-test-beoordel",
+      "filePath": "data\\products\\op-merk\\bosch-boormachine\\b07hhq135t.json",
+      "publishAt": "2025-11-21T08:00:00.000Z"
+    },
+    {
+      "type": "product",
+      "slug": "bosch-gdx-18v-210-accuslagmoeraanzetter-210-test-beoordeling",
+      "filePath": "data\\products\\op-merk\\bosch-boormachine\\b09ptlhs46.json",
+      "publishAt": "2025-11-21T08:00:00.000Z"
+    },
+    {
+      "type": "product",
+      "slug": "bosch-universalhammer-18v-accuboorhamer-sds-plus-test-beoord",
+      "filePath": "data\\products\\op-merk\\bosch-boormachine\\b0bbrmsf5k.json",
+      "publishAt": "2025-11-21T08:00:00.000Z"
+    },
+    {
+      "type": "product",
+      "slug": "dewalt-18v-brushless-compacte-slagschroevendraaier-test-beoo",
+      "filePath": "data\\products\\op-merk\\dewalt-boormachine\\b0b1dkzcf5.json",
+      "publishAt": "2025-11-21T08:00:00.000Z"
+    },
+    {
+      "type": "product",
+      "slug": "einhell-klopboormachine-tc-id-720-1-kit-test-beoordeling",
+      "filePath": "data\\products\\op-merk\\einhell-boormachine\\b07l9qhm6y.json",
+      "publishAt": "2025-11-21T08:00:00.000Z"
+    },
+    {
+      "type": "product",
+      "slug": "einhell-te-cd-18-50-li-i-accu-slagboorschroever-test-beoorde",
+      "filePath": "data\\products\\op-merk\\einhell-boormachine\\b084k15lgy.json",
+      "publishAt": "2025-11-21T08:00:00.000Z"
+    },
+    {
+      "type": "product",
+      "slug": "einhell-accu-klopboormachine-te-id-power-x-change-test-beoor",
+      "filePath": "data\\products\\op-merk\\einhell-boormachine\\b08ntkcbyf.json",
+      "publishAt": "2025-11-21T08:00:00.000Z"
+    },
+    {
+      "type": "product",
+      "slug": "bosch-professional-12v-systeem-accuboormachine-gsr-test-beoo",
+      "filePath": "data\\products\\op-merk\\lg-boormachine\\b0bs9rhjw1.json",
+      "publishAt": "2025-11-21T08:00:00.000Z"
+    },
+    {
+      "type": "product",
+      "slug": "makita-dhr241z-18v-accu-boorhamer-basic-test-beoordeling",
+      "filePath": "data\\products\\op-merk\\makita-boormachine\\b00kppxf70.json",
+      "publishAt": "2025-11-21T08:00:00.000Z"
+    },
+    {
+      "type": "product",
+      "slug": "makita-dhp482z-accu-slagboormachine-18v-body-test-beoordelin",
+      "filePath": "data\\products\\op-merk\\makita-boormachine\\b01c85ksvu.json",
+      "publishAt": "2025-11-21T08:00:00.000Z"
+    },
+    {
+      "type": "product",
+      "slug": "m12-milwaukee-fid2-x-12v-borstelloze-impact-test-beoordeling",
+      "filePath": "data\\products\\op-merk\\milwaukee-boormachine\\b0bdf8ncjf.json",
+      "publishAt": "2025-11-21T08:00:00.000Z"
+    },
+    {
+      "type": "product",
+      "slug": "bosch-gsb-12v-35-accuschroefklopboormachine-test-beoordeling",
+      "filePath": "data\\products\\op-prijs\\boormachine-100-150\\b08gkyw5ks.json",
+      "publishAt": "2025-11-21T08:00:00.000Z"
+    },
+    {
+      "type": "product",
+      "slug": "bosch-gsb-18v-45-klopboormachine-l-boxx-test-beoordeling",
+      "filePath": "data\\products\\op-prijs\\boormachine-100-150\\b0bc953nk5.json",
+      "publishAt": "2025-11-21T08:00:00.000Z"
+    },
+    {
+      "type": "product",
+      "slug": "bosch-pro-gsb-12v-35-accuschroefklopboormachine-test-beoorde",
+      "filePath": "data\\products\\op-prijs\\boormachine-150-250\\b08gkxqhzd.json",
+      "publishAt": "2025-11-21T08:00:00.000Z"
+    },
+    {
+      "type": "product",
+      "slug": "bosch-gdx-18v-210-accu-slagmoeraanzetter-procore-test-beoord",
+      "filePath": "data\\products\\op-prijs\\boormachine-250-500\\b09ptqw1pk.json",
+      "publishAt": "2025-11-21T08:00:00.000Z"
+    },
+    {
+      "type": "product",
+      "slug": "bosch-gds-18v-1050-biturbo-slagmoeraanzetter-test-beoordelin",
+      "filePath": "data\\products\\op-prijs\\boormachine-boven-500\\b08qzcjgsm.json",
+      "publishAt": "2025-11-21T08:00:00.000Z"
+    },
+    {
+      "type": "product",
+      "slug": "bosch-easydrill-18v-40-accuboormachine-2-0ah-koffer-test-beo",
+      "filePath": "data\\products\\op-type\\accuboormachine\\b09plldcg4.json",
+      "publishAt": "2025-11-21T08:00:00.000Z"
+    },
+    {
+      "type": "product",
+      "slug": "bosch-gsb-18v-45-klopboorschroevendraaier-2x2ah-test-beoorde",
+      "filePath": "data\\products\\op-type\\accuboormachine\\b0bc963c58.json",
+      "publishAt": "2025-11-21T08:00:00.000Z"
+    },
+    {
+      "type": "product",
+      "slug": "bosch-easyimpact-18v-38-accuboorhamer-set-test-beoordeling",
+      "filePath": "data\\products\\op-type\\accuboormachine\\b0bws4dtns.json",
+      "publishAt": "2025-11-21T08:00:00.000Z"
+    },
+    {
+      "type": "product",
+      "slug": "bosch-600w-pbh-2500-sre-boorhamer-test-beoordeling",
+      "filePath": "data\\products\\op-type\\boorhamer\\b0087ottb2.json",
+      "publishAt": "2025-11-21T08:00:00.000Z"
+    },
+    {
+      "type": "product",
+      "slug": "26mm-makita-hr2631ft13-combihamer-sds-plus-koffer-test-beoor",
+      "filePath": "data\\products\\op-type\\boorhamer\\b019mza43g.json",
+      "publishAt": "2025-11-21T08:00:00.000Z"
+    },
+    {
+      "type": "product",
+      "slug": "bosch-gbh-2-28-boorhamer-sds-wisselhouder-test-beoordeling",
+      "filePath": "data\\products\\op-type\\boorhamer\\b01lya4ms1.json",
+      "publishAt": "2025-11-21T08:00:00.000Z"
+    },
+    {
+      "type": "product",
+      "slug": "bosch-830w-gbh-2-26-boorhamer-sds-test-beoordeling",
+      "filePath": "data\\products\\op-type\\boorhamer\\b01m07y8ir.json",
+      "publishAt": "2025-11-21T08:00:00.000Z"
+    },
+    {
+      "type": "product",
+      "slug": "bosch-800w-universalimpact-800-klopboormachine-test-beoordel",
+      "filePath": "data\\products\\op-type\\boorhamer\\b06xr5fvw3.json",
+      "publishAt": "2025-11-21T08:00:00.000Z"
+    },
+    {
+      "type": "product",
+      "slug": "1250w-einhell-boorhamer-te-rh-kit-sds-plus-test-beoordeling",
+      "filePath": "data\\products\\op-type\\boorhamer\\b08c7wf3t3.json",
+      "publishAt": "2025-11-21T08:00:00.000Z"
+    },
+    {
+      "type": "product",
+      "slug": "58-delige-hi-spec-roze-18v-boormachine-set-test-beoordeling",
+      "filePath": "data\\products\\op-type\\boormachine-sets\\b08brg2c3d.json",
+      "publishAt": "2025-11-21T08:00:00.000Z"
+    },
+    {
+      "type": "product",
+      "slug": "deko-roze-gereedschapskoffer-boorschroevendraaier-test-beoor",
+      "filePath": "data\\products\\op-type\\boormachine-sets\\b0bvqvvtmf.json",
+      "publishAt": "2025-11-21T08:00:00.000Z"
+    },
+    {
+      "type": "product",
+      "slug": "bosch-241-delig-easyimpact-18v-40-accuboorhamer-test-beoorde",
+      "filePath": "data\\products\\op-type\\boormachine-sets\\b0bwnqw8mb.json",
+      "publishAt": "2025-11-21T08:00:00.000Z"
+    },
+    {
+      "type": "product",
+      "slug": "1010w-einhell-tc-id-1000-klopboormachine-rood-test-beoordeli",
+      "filePath": "data\\products\\op-type\\klopboormachine\\b00ht94xf8.json",
+      "publishAt": "2025-11-21T08:00:00.000Z"
+    },
+    {
+      "type": "product",
+      "slug": "720w-einhell-klopboormachine-tc-id-720-1-test-beoordeling",
+      "filePath": "data\\products\\op-type\\klopboormachine\\b0853sgr4v.json",
+      "publishAt": "2025-11-21T08:00:00.000Z"
+    },
+    {
+      "type": "product",
+      "slug": "smartclean-x10-robotstofzuiger-dweilstation-test-beoordeling",
+      "filePath": "data\\products\\op-type\\klopboormachine\\b09ckjd1ng.json",
+      "publishAt": "2025-11-21T08:00:00.000Z"
+    },
+    {
+      "type": "product",
+      "slug": "scheppach-elektrische-takkenversnipperaar-5906810901-test-be",
+      "filePath": "data\\products\\op-type\\kolomboormachine\\b07sc717lp.json",
+      "publishAt": "2025-11-21T08:00:00.000Z"
+    },
+    {
+      "type": "product",
+      "slug": "bosch-39-dlg-gsr-12v-15-accuboormachine-set-test-beoordeling",
+      "filePath": "data\\products\\op-type\\schroefboormachine\\b00mqizwum.json",
+      "publishAt": "2025-11-21T08:00:00.000Z"
+    },
+    {
+      "type": "product",
+      "slug": "bosch-gsb-18v-110-accuklopboormachine-amazon-test-beoordelin",
+      "filePath": "data\\products\\op-type\\schroefboormachine\\b07dfrwfcr.json",
+      "publishAt": "2025-11-21T08:00:00.000Z"
+    },
+    {
+      "type": "product",
+      "slug": "bosch-ixo-gen-accuschroevendraaier-set-test-beoordeling",
+      "filePath": "data\\products\\op-type\\schroefboormachine\\b0bqyw8lz4.json",
       "publishAt": "2025-11-22T08:00:00.000Z"
     },
     {
-      "type": "category",
-      "slug": "par-usage/perceuse-pour-charpente",
-      "filePath": "data\\categories.json",
+      "type": "product",
+      "slug": "bosch-uneo-maxx-accuboorhamer-18v-zonder-test-beoordeling",
+      "filePath": "data\\products\\op-type\\slagboormachine\\b01n6xj7m1.json",
       "publishAt": "2025-11-22T08:00:00.000Z"
     },
     {
-      "type": "category",
-      "slug": "par-usage/perceuse-pour-carrosserie",
-      "filePath": "data\\categories.json",
+      "type": "product",
+      "slug": "bosch-pro-gsb-18v-28-accu-slagboorschroevendraaier-test-beoo",
+      "filePath": "data\\products\\op-type\\slagboormachine\\b082xq7yrt.json",
       "publishAt": "2025-11-22T08:00:00.000Z"
     },
     {
-      "type": "category",
-      "slug": "par-usage/perceuse-pour-debutant",
-      "filePath": "data\\categories.json",
+      "type": "product",
+      "slug": "black-decker-beh200-qs-compact-klopboormachine-test-beoordel",
+      "filePath": "data\\products\\op-vermogen\\boormachine-1000w\\b07mjhbckx.json",
       "publishAt": "2025-11-22T08:00:00.000Z"
     },
     {
-      "type": "category",
-      "slug": "pieces-et-accessoires",
-      "filePath": "data\\categories.json",
+      "type": "product",
+      "slug": "800w-dongcheng-boorhamer-sds-plus-4-in-1-test-beoordeling",
+      "filePath": "data\\products\\op-vermogen\\boormachine-1000w\\b0b27l7j16.json",
       "publishAt": "2025-11-22T08:00:00.000Z"
     },
     {
-      "type": "category",
-      "slug": "pieces-et-accessoires/batteries-pour-perceuse",
-      "filePath": "data\\categories.json",
-      "publishAt": "2025-11-23T08:00:00.000Z"
-    },
-    {
-      "type": "category",
-      "slug": "pieces-et-accessoires/chargeurs-pour-perceuse",
-      "filePath": "data\\categories.json",
-      "publishAt": "2025-11-23T08:00:00.000Z"
-    },
-    {
-      "type": "category",
-      "slug": "pieces-et-accessoires/embouts-de-vissage-pour-perceuse",
-      "filePath": "data\\categories.json",
-      "publishAt": "2025-11-23T08:00:00.000Z"
-    },
-    {
-      "type": "category",
-      "slug": "pieces-et-accessoires/mandrins-pour-perceuse",
-      "filePath": "data\\categories.json",
-      "publishAt": "2025-11-23T08:00:00.000Z"
-    },
-    {
-      "type": "category",
-      "slug": "pieces-et-accessoires/brosses-pour-perceuse",
-      "filePath": "data\\categories.json",
-      "publishAt": "2025-11-23T08:00:00.000Z"
-    },
-    {
-      "type": "category",
-      "slug": "pieces-et-accessoires/coffrets-et-mallettes-pour-perceuse",
-      "filePath": "data\\categories.json",
-      "publishAt": "2025-11-24T08:00:00.000Z"
-    },
-    {
-      "type": "category",
-      "slug": "pieces-et-accessoires/supports-pour-perceuse",
-      "filePath": "data\\categories.json",
-      "publishAt": "2025-11-24T08:00:00.000Z"
-    },
-    {
-      "type": "category",
-      "slug": "pieces-et-accessoires/flexibles-pour-perceuse",
-      "filePath": "data\\categories.json",
-      "publishAt": "2025-11-24T08:00:00.000Z"
-    },
-    {
-      "type": "category",
-      "slug": "pieces-et-accessoires/scies-cloche-pour-perceuse",
-      "filePath": "data\\categories.json",
-      "publishAt": "2025-11-24T08:00:00.000Z"
-    },
-    {
-      "type": "product",
-      "slug": "worx-wx318-perceuse-percussion-810w-13mm-test-avis",
-      "filePath": "data\\products\\par-fonctionnalite\\perceuse-a-couple-reglable\\b01a5vql9m.json",
-      "publishAt": "2025-11-24T08:00:00.000Z"
-    },
-    {
-      "type": "product",
-      "slug": "bosch-perceuse-visseuse-sans-fil-easydrill-test-avis",
-      "filePath": "data\\products\\par-fonctionnalite\\perceuse-a-couple-reglable\\b08gq8d8qd.json",
-      "publishAt": "2025-11-24T08:00:00.000Z"
-    },
-    {
-      "type": "product",
-      "slug": "bosch-easydrill-1200-perceuse-visseuse-sans-test-avis",
-      "filePath": "data\\products\\par-fonctionnalite\\perceuse-a-couple-reglable\\b08gq8lgtv.json",
-      "publishAt": "2025-11-24T08:00:00.000Z"
-    },
-    {
-      "type": "product",
-      "slug": "einhell-tp-cd-18-70-li-i-bl-solo-test-avis",
-      "filePath": "data\\products\\par-fonctionnalite\\perceuse-a-couple-reglable\\b0dg2l6tkn.json",
-      "publishAt": "2025-11-24T08:00:00.000Z"
-    },
-    {
-      "type": "product",
-      "slug": "bosch-pro-gsr-12v-35-flexiclick-pack-test-avis",
-      "filePath": "data\\products\\par-fonctionnalite\\perceuse-avec-batterie\\b07rcjpbnl.json",
-      "publishAt": "2025-11-24T08:00:00.000Z"
-    },
-    {
-      "type": "product",
-      "slug": "40nm-perceuse-sans-fil-teeno-21v-test-avis",
-      "filePath": "data\\products\\par-fonctionnalite\\perceuse-avec-batterie\\b07zmxqm55.json",
-      "publishAt": "2025-11-25T08:00:00.000Z"
-    },
-    {
-      "type": "product",
-      "slug": "bosch-pro-perceuse-visseuse-gsb-18v-28-test-avis",
-      "filePath": "data\\products\\par-fonctionnalite\\perceuse-avec-batterie\\b082xq7yrt.json",
-      "publishAt": "2025-11-25T08:00:00.000Z"
-    },
-    {
-      "type": "product",
-      "slug": "42nm-teeno-21v-perceuse-visseuse-sans-test-avis",
-      "filePath": "data\\products\\par-fonctionnalite\\perceuse-avec-batterie\\b082yz6fln.json",
-      "publishAt": "2025-11-25T08:00:00.000Z"
-    },
-    {
-      "type": "product",
-      "slug": "45n-m-hychika-perceuse-visseuse-16-8v-accessoires-test-avis",
-      "filePath": "data\\products\\par-fonctionnalite\\perceuse-avec-batterie\\b08p47w7ll.json",
-      "publishAt": "2025-11-25T08:00:00.000Z"
-    },
-    {
-      "type": "product",
-      "slug": "worx-50nm-perceuse-visseuse-percussion-20v-wx370-9-test-avis",
-      "filePath": "data\\products\\par-fonctionnalite\\perceuse-avec-batterie\\b0b18rtfjd.json",
-      "publishAt": "2025-11-25T08:00:00.000Z"
-    },
-    {
-      "type": "product",
-      "slug": "perceuse-visseuse-dekopro-20v-sans-fil-bleue-test-avis",
-      "filePath": "data\\products\\par-fonctionnalite\\perceuse-avec-batterie\\b0d8b8fb1x.json",
-      "publishAt": "2025-11-26T08:00:00.000Z"
-    },
-    {
-      "type": "product",
-      "slug": "worx-wx255-visseuse-devisseuse-barillet-auto-led-test-avis",
-      "filePath": "data\\products\\par-fonctionnalite\\perceuse-avec-lumiere-led\\b01a5vqaac.json",
-      "publishAt": "2025-11-26T08:00:00.000Z"
-    },
-    {
-      "type": "product",
-      "slug": "oxyled-lampe-detecteur-mouvement-interieur-sans-test-avis",
-      "filePath": "data\\products\\par-fonctionnalite\\perceuse-avec-lumiere-led\\b0783bp7bl.json",
-      "publishAt": "2025-11-26T08:00:00.000Z"
-    },
-    {
-      "type": "product",
-      "slug": "pup-voiture-enfant-rouge-kit-construction-test-avis",
-      "filePath": "data\\products\\par-fonctionnalite\\perceuse-avec-lumiere-led\\b07k1lxr3g.json",
-      "publishAt": "2025-11-26T08:00:00.000Z"
-    },
-    {
-      "type": "product",
-      "slug": "pulituo-perceuse-percussion-sans-fil-kit-test-avis",
-      "filePath": "data\\products\\par-fonctionnalite\\perceuse-avec-lumiere-led\\b08xk68n96.json",
-      "publishAt": "2025-11-26T08:00:00.000Z"
-    },
-    {
-      "type": "product",
-      "slug": "worx-wx102-perceuse-visseuse-sans-fil-test-avis",
-      "filePath": "data\\products\\par-fonctionnalite\\perceuse-avec-lumiere-led\\b09gksf1s6.json",
-      "publishAt": "2025-11-27T08:00:00.000Z"
-    },
-    {
-      "type": "product",
-      "slug": "worx-wx100-perceuse-visseuse-20v-30nm-10mm-test-avis",
-      "filePath": "data\\products\\par-fonctionnalite\\perceuse-avec-lumiere-led\\b09ys18k82.json",
-      "publishAt": "2025-11-27T08:00:00.000Z"
-    },
-    {
-      "type": "product",
-      "slug": "worx-wx100-9-perceuse-visseuse-sans-fil-20v-test-avis",
-      "filePath": "data\\products\\par-fonctionnalite\\perceuse-avec-lumiere-led\\b09ys1tppy.json",
-      "publishAt": "2025-11-27T08:00:00.000Z"
-    },
-    {
-      "type": "product",
-      "slug": "dekopro-perceuse-visseuse-sans-fil-acc-test-avis",
-      "filePath": "data\\products\\par-fonctionnalite\\perceuse-avec-lumiere-led\\b0dcmsjlyj.json",
-      "publishAt": "2025-11-27T08:00:00.000Z"
-    },
-    {
-      "type": "product",
-      "slug": "hardell-outil-rotatif-3-7v-led-vitesses-test-avis",
-      "filePath": "data\\products\\par-fonctionnalite\\perceuse-avec-lumiere-led\\b0dnp4b75d.json",
-      "publishAt": "2025-11-27T08:00:00.000Z"
-    },
-    {
-      "type": "product",
-      "slug": "13mm-mandrin-auto-serrant-rapide-sds-test-avis",
-      "filePath": "data\\products\\par-fonctionnalite\\perceuse-avec-mandrin-auto-serrant\\b076hl1dy5.json",
-      "publishAt": "2025-11-28T08:00:00.000Z"
-    },
-    {
-      "type": "product",
-      "slug": "einhell-perceuse-visseuse-percussion-te-cd-18-2-test-avis",
-      "filePath": "data\\products\\par-fonctionnalite\\perceuse-avec-mandrin-auto-serrant\\b09nnwtvjg.json",
-      "publishAt": "2025-11-28T08:00:00.000Z"
-    },
-    {
-      "type": "product",
-      "slug": "einhell-visseuse-percussion-tc-id-1000-kit-test-avis",
-      "filePath": "data\\products\\par-fonctionnalite\\perceuse-avec-mandrin-auto-serrant\\b0bjdrhp4d.json",
-      "publishAt": "2025-11-28T08:00:00.000Z"
-    },
-    {
-      "type": "product",
-      "slug": "bosch-easyimpact-18v-40-perceuse-percussion-test-avis",
-      "filePath": "data\\products\\par-fonctionnalite\\perceuse-avec-mandrin-auto-serrant\\b0bwnqw8mb.json",
-      "publishAt": "2025-11-28T08:00:00.000Z"
-    },
-    {
-      "type": "product",
-      "slug": "bdcdd12-qw-black-decker-perceuse-visseuse-10-8v-compact-test",
-      "filePath": "data\\products\\par-fonctionnalite\\perceuse-ergonomique\\b016xlyjx8.json",
-      "publishAt": "2025-11-28T08:00:00.000Z"
-    },
-    {
-      "type": "product",
-      "slug": "einhell-marteau-perforateur-te-hd-solo-18v-test-avis",
-      "filePath": "data\\products\\par-fonctionnalite\\perceuse-ergonomique\\b01a9gm1si.json",
-      "publishAt": "2025-11-29T08:00:00.000Z"
-    },
-    {
-      "type": "product",
-      "slug": "einhell-tc-cd-18-2-perceuse-visseuse-18v-test-avis",
-      "filePath": "data\\products\\par-fonctionnalite\\perceuse-ergonomique\\b01ab2kvqo.json",
-      "publishAt": "2025-11-29T08:00:00.000Z"
-    },
-    {
-      "type": "product",
-      "slug": "ryobi-visseuse-chocs-18v-modes-r18id3-0-test-avis",
-      "filePath": "data\\products\\par-fonctionnalite\\perceuse-ergonomique\\b01fdg7sdm.json",
-      "publishAt": "2025-11-29T08:00:00.000Z"
-    },
-    {
-      "type": "product",
-      "slug": "bdcdd12bafc-qw-black-decker-perceuse-visseuse-12v-coffret-te",
-      "filePath": "data\\products\\par-fonctionnalite\\perceuse-ergonomique\\b01kfnks1m.json",
-      "publishAt": "2025-11-29T08:00:00.000Z"
-    },
-    {
-      "type": "product",
-      "slug": "1-5-13mm-s-r-mandrin-auto-serrant-sds-plus-universel-test-av",
-      "filePath": "data\\products\\par-fonctionnalite\\perceuse-ergonomique\\b0759fd8gs.json",
-      "publishAt": "2025-11-29T08:00:00.000Z"
-    },
-    {
-      "type": "product",
-      "slug": "bosch-home-garden-visseuse-pushdrive-kit-test-avis",
-      "filePath": "data\\products\\par-fonctionnalite\\perceuse-ergonomique\\b0bqytql5h.json",
-      "publishAt": "2025-11-30T08:00:00.000Z"
-    },
-    {
-      "type": "product",
-      "slug": "einhell-perceuse-visseuse-18v-power-x-change-test-avis",
-      "filePath": "data\\products\\par-fonctionnalite\\perceuse-ergonomique\\b0d5hd28yb.json",
-      "publishAt": "2025-11-30T08:00:00.000Z"
-    },
-    {
-      "type": "product",
-      "slug": "680w-perceuse-percussion-makita-hp1640-test-avis",
-      "filePath": "data\\products\\par-fonctionnalite\\perceuse-filaire\\b002qb1adw.json",
-      "publishAt": "2025-11-30T08:00:00.000Z"
-    },
-    {
-      "type": "product",
-      "slug": "pro-3-5nm-flintronic-visseuse-sans-fil-test-avis",
-      "filePath": "data\\products\\par-fonctionnalite\\perceuse-filaire\\b0drs69m4p.json",
-      "publishAt": "2025-11-30T08:00:00.000Z"
-    },
-    {
-      "type": "product",
-      "slug": "bosch-perceuse-sans-fil-psr-select-test-avis",
-      "filePath": "data\\products\\par-fonctionnalite\\perceuse-sans-fil\\b07jgmvp2d.json",
-      "publishAt": "2025-11-30T08:00:00.000Z"
-    },
-    {
-      "type": "product",
-      "slug": "hi-spec-visseuse-sans-fil-3-6v-bleue-test-avis",
-      "filePath": "data\\products\\par-fonctionnalite\\perceuse-sans-fil\\b07vptq4qt.json",
-      "publishAt": "2025-12-01T08:00:00.000Z"
-    },
-    {
-      "type": "product",
-      "slug": "bosch-ixo-generation-visseuse-sans-fil-test-avis",
-      "filePath": "data\\products\\par-fonctionnalite\\perceuse-sans-fil\\b0937h6mcg.json",
-      "publishAt": "2025-12-01T08:00:00.000Z"
-    },
-    {
-      "type": "product",
-      "slug": "perceuse-visseuse-percussion-sans-fil-21v-test-avis",
-      "filePath": "data\\products\\par-fonctionnalite\\perceuse-sans-fil\\b0cbc5mktw.json",
-      "publishAt": "2025-12-01T08:00:00.000Z"
-    },
-    {
-      "type": "product",
-      "slug": "42nm-perceuse-visseuse-sans-fil-21v-test-avis",
-      "filePath": "data\\products\\par-fonctionnalite\\perceuse-sans-fil\\b0cz33q21c.json",
-      "publishAt": "2025-12-01T08:00:00.000Z"
-    },
-    {
-      "type": "product",
-      "slug": "bl1518-xj-black-decker-batterie-18v-1-5ah-test-avis",
-      "filePath": "data\\products\\par-marque\\perceuse-black-decker\\b0052ws79w.json",
-      "publishAt": "2025-12-01T08:00:00.000Z"
-    },
-    {
-      "type": "product",
-      "slug": "bl2018-xj-batterie-black-decker-18v-2-0ah-li-ion-test-avis",
-      "filePath": "data\\products\\par-marque\\perceuse-black-decker\\b00hvz7p82.json",
-      "publishAt": "2025-12-02T08:00:00.000Z"
-    },
-    {
-      "type": "product",
-      "slug": "bdcdc18kb-qw-black-decker-perceuse-visseuse-18v-test-avis",
-      "filePath": "data\\products\\par-marque\\perceuse-black-decker\\b01cnojc04.json",
-      "publishAt": "2025-12-02T08:00:00.000Z"
-    },
-    {
-      "type": "product",
-      "slug": "bdchd18kb-qw-black-decker-marteau-perforateur-18v-test-avis",
-      "filePath": "data\\products\\par-marque\\perceuse-black-decker\\b01d9wa442.json",
-      "publishAt": "2025-12-02T08:00:00.000Z"
-    },
-    {
-      "type": "product",
-      "slug": "bosch-x-line-100pc-forets-titane-tournevis-test-avis",
-      "filePath": "data\\products\\par-marque\\perceuse-bosch\\b000p4krtu.json",
-      "publishAt": "2025-12-02T08:00:00.000Z"
-    },
-    {
-      "type": "product",
-      "slug": "bosch-professional-perforateur-gbh-3-28-dfr-test-avis",
-      "filePath": "data\\products\\par-marque\\perceuse-bosch\\b002ikdxh2.json",
-      "publishAt": "2025-12-02T08:00:00.000Z"
-    },
-    {
-      "type": "product",
-      "slug": "bosch-pro-perforateur-gbh-18v-26-sds-test-avis",
-      "filePath": "data\\products\\par-marque\\perceuse-bosch\\b01mz12t44.json",
-      "publishAt": "2025-12-03T08:00:00.000Z"
-    },
-    {
-      "type": "product",
-      "slug": "bosch-universalchain-tronconneuse-sans-fil-test-avis",
-      "filePath": "data\\products\\par-marque\\perceuse-bosch\\b077tft1p4.json",
-      "publishAt": "2025-12-03T08:00:00.000Z"
-    },
-    {
-      "type": "product",
-      "slug": "bosch-pro-63nm-gsb-18v-28-percussion-test-avis",
-      "filePath": "data\\products\\par-marque\\perceuse-bosch\\b07fx3n1wg.json",
-      "publishAt": "2025-12-03T08:00:00.000Z"
-    },
-    {
-      "type": "product",
-      "slug": "bosch-kit-embouts-tournevis-pieces-extra-test-avis",
-      "filePath": "data\\products\\par-marque\\perceuse-bosch\\b07pc5wfly.json",
-      "publishAt": "2025-12-03T08:00:00.000Z"
-    },
-    {
-      "type": "product",
-      "slug": "bosch-pro-gsr-12v-35-perceuse-visseuse-12v-test-avis",
-      "filePath": "data\\products\\par-marque\\perceuse-bosch\\b07qz46kbw.json",
-      "publishAt": "2025-12-03T08:00:00.000Z"
-    },
-    {
-      "type": "product",
-      "slug": "bosch-professional-18v-system-perforateur-sans-fil-test-avis",
-      "filePath": "data\\products\\par-marque\\perceuse-bosch\\b07rcjdkbf.json",
-      "publishAt": "2025-12-04T08:00:00.000Z"
-    },
-    {
-      "type": "product",
-      "slug": "bosch-880w-gbh-2-28-perforateur-sds-test-avis",
-      "filePath": "data\\products\\par-marque\\perceuse-bosch\\b07wgq8pyc.json",
-      "publishAt": "2025-12-04T08:00:00.000Z"
-    },
-    {
-      "type": "product",
-      "slug": "bosch-pro-lot-forets-metal-hss-test-avis",
-      "filePath": "data\\products\\par-marque\\perceuse-bosch\\b083dp1v3m.json",
-      "publishAt": "2025-12-04T08:00:00.000Z"
-    },
-    {
-      "type": "product",
-      "slug": "bosch-pro-gsb-12v-35-perceuse-visseuse-percussion-test-avis",
-      "filePath": "data\\products\\par-marque\\perceuse-bosch\\b08gkyw5ks.json",
-      "publishAt": "2025-12-04T08:00:00.000Z"
-    },
-    {
-      "type": "product",
-      "slug": "bosch-universalimpact-18v-60-sans-fil-test-avis",
-      "filePath": "data\\products\\par-marque\\perceuse-bosch\\b09mtp3433.json",
-      "publishAt": "2025-12-04T08:00:00.000Z"
-    },
-    {
-      "type": "product",
-      "slug": "bosch-ixo-visseuse-compacte-3-6v-2-0ah-test-avis",
-      "filePath": "data\\products\\par-marque\\perceuse-bosch\\b0bch4rr13.json",
-      "publishAt": "2025-12-05T08:00:00.000Z"
-    },
-    {
-      "type": "product",
-      "slug": "bosch-gsr-12v-35-flexiclick-amazon-exclusive-test-avis",
-      "filePath": "data\\products\\par-marque\\perceuse-bosch\\b0bs9rhjw1.json",
-      "publishAt": "2025-12-05T08:00:00.000Z"
-    },
-    {
-      "type": "product",
-      "slug": "50mm-dewalt-dt7912-qz-embouts-vissage-pz2-test-avis",
-      "filePath": "data\\products\\par-marque\\perceuse-dewalt\\b0042xm482.json",
-      "publishAt": "2025-12-05T08:00:00.000Z"
-    },
-    {
-      "type": "product",
-      "slug": "dewalt-visseuse-plaques-platre-brushless-18v-test-avis",
-      "filePath": "data\\products\\par-marque\\perceuse-dewalt\\b00wb1p7qs.json",
-      "publishAt": "2025-12-05T08:00:00.000Z"
-    },
-    {
-      "type": "product",
-      "slug": "dewalt-jeu-embouts-percage-vissage-100p-test-avis",
-      "filePath": "data\\products\\par-marque\\perceuse-dewalt\\b012dg4zu4.json",
-      "publishAt": "2025-12-05T08:00:00.000Z"
-    },
-    {
-      "type": "product",
-      "slug": "dewalt-coffret-100-pieces-percage-vissage-test-avis",
-      "filePath": "data\\products\\par-marque\\perceuse-dewalt\\b01l31kagi.json",
-      "publishAt": "2025-12-06T08:00:00.000Z"
-    },
-    {
-      "type": "product",
-      "slug": "dcd778s2t-qw-dewalt-perceuse-percussion-18v-test-avis",
-      "filePath": "data\\products\\par-marque\\perceuse-dewalt\\b071w9dh4s.json",
-      "publishAt": "2025-12-06T08:00:00.000Z"
-    },
-    {
-      "type": "product",
-      "slug": "dewalt-coffret-embouts-vissage-flextorq-test-avis",
-      "filePath": "data\\products\\par-marque\\perceuse-dewalt\\b07rg5v4wg.json",
-      "publishAt": "2025-12-06T08:00:00.000Z"
-    },
-    {
-      "type": "product",
-      "slug": "dewalt-dt70728-qz-coffret-forets-percage-precis-test-avis",
-      "filePath": "data\\products\\par-marque\\perceuse-dewalt\\b07yyty61c.json",
-      "publishAt": "2025-12-06T08:00:00.000Z"
-    },
-    {
-      "type": "product",
-      "slug": "dewalt-dcd794b-perceuse-visseuse-compact-20v-max-test-avis",
-      "filePath": "data\\products\\par-marque\\perceuse-dewalt\\b0by1qmh24.json",
-      "publishAt": "2025-12-06T08:00:00.000Z"
-    },
-    {
-      "type": "product",
-      "slug": "einhell-visseuse-sans-fil-te-sd-3-6-test-avis",
-      "filePath": "data\\products\\par-marque\\perceuse-einhell\\b00hnlqzxa.json",
-      "publishAt": "2025-12-07T08:00:00.000Z"
-    },
-    {
-      "type": "product",
-      "slug": "einhell-e-box-s35-rangement-transport-test-avis",
-      "filePath": "data\\products\\par-marque\\perceuse-einhell\\b077yzxr1x.json",
-      "publishAt": "2025-12-07T08:00:00.000Z"
-    },
-    {
-      "type": "product",
-      "slug": "350w-einhell-perceuse-colonne-tc-bd-350-test-avis",
-      "filePath": "data\\products\\par-marque\\perceuse-einhell\\b07b4w51t6.json",
-      "publishAt": "2025-12-07T08:00:00.000Z"
-    },
-    {
-      "type": "product",
-      "slug": "48nm-einhell-perceuse-visseuse-percussion-18v-test-avis",
-      "filePath": "data\\products\\par-marque\\perceuse-einhell\\b07l6z3hqy.json",
-      "publishAt": "2025-12-07T08:00:00.000Z"
-    },
-    {
-      "type": "product",
-      "slug": "einhell-visseuse-placo-te-dy-li-solo-power-test-avis",
-      "filePath": "data\\products\\par-marque\\perceuse-einhell\\b07l6z451s.json",
-      "publishAt": "2025-12-07T08:00:00.000Z"
-    },
-    {
-      "type": "product",
-      "slug": "einhell-twinpack-power-x-change-4-0-li-ion-test-avis",
-      "filePath": "data\\products\\par-marque\\perceuse-einhell\\b07nj727hw.json",
-      "publishAt": "2025-12-08T08:00:00.000Z"
-    },
-    {
-      "type": "product",
-      "slug": "1600w-einhell-marteau-piqueur-tc-dh-43j-test-avis",
-      "filePath": "data\\products\\par-marque\\perceuse-einhell\\b07p15ntff.json",
-      "publishAt": "2025-12-08T08:00:00.000Z"
-    },
-    {
-      "type": "product",
-      "slug": "einhell-te-cd-18-50-li-i-solo-percussion-test-avis",
-      "filePath": "data\\products\\par-marque\\perceuse-einhell\\b084k15lgy.json",
-      "publishAt": "2025-12-08T08:00:00.000Z"
-    },
-    {
-      "type": "product",
-      "slug": "einhell-batterie-2-5-power-x-change-18v-test-avis",
-      "filePath": "data\\products\\par-marque\\perceuse-einhell\\b0873mwc6q.json",
-      "publishAt": "2025-12-08T08:00:00.000Z"
-    },
-    {
-      "type": "product",
-      "slug": "einhell-perceuse-percussion-18v-te-id-li-i-test-avis",
-      "filePath": "data\\products\\par-marque\\perceuse-einhell\\b08ntkcbyf.json",
-      "publishAt": "2025-12-08T08:00:00.000Z"
-    },
-    {
-      "type": "product",
-      "slug": "boulonneuse-sans-fil-einhell-impaxxo-18-450-test-avis",
-      "filePath": "data\\products\\par-marque\\perceuse-einhell\\b09vpv3nzd.json",
-      "publishAt": "2025-12-09T08:00:00.000Z"
-    },
-    {
-      "type": "product",
-      "slug": "einhell-tp-cd-18-60-li-i-bl-solo-perc-test-avis",
-      "filePath": "data\\products\\par-marque\\perceuse-einhell\\b09xfr6n12.json",
-      "publishAt": "2025-12-09T08:00:00.000Z"
-    },
-    {
-      "type": "product",
-      "slug": "einhell-m-case-set-embouts-visseuse-perceuse-test-avis",
-      "filePath": "data\\products\\par-marque\\perceuse-einhell\\b0cb16hlpz.json",
-      "publishAt": "2025-12-09T08:00:00.000Z"
-    },
-    {
-      "type": "product",
-      "slug": "einhell-power-x-change-plus-18v-li-ion-test-avis",
-      "filePath": "data\\products\\par-marque\\perceuse-einhell\\b0ct3p2jml.json",
-      "publishAt": "2025-12-09T08:00:00.000Z"
-    },
-    {
-      "type": "product",
-      "slug": "facom-coffret-serrage-vissage-nano-38p-test-avis",
-      "filePath": "data\\products\\par-marque\\perceuse-facom\\b00m2idyba.json",
-      "publishAt": "2025-12-09T08:00:00.000Z"
-    },
-    {
-      "type": "product",
-      "slug": "tools-917-0795-caisse-outillage-ultimate-195-test-avis",
-      "filePath": "data\\products\\par-marque\\perceuse-facom\\b06y11x4cm.json",
-      "publishAt": "2025-12-10T08:00:00.000Z"
-    },
-    {
-      "type": "product",
-      "slug": "atw-j10pb-facom-protwist-jeu-tournevis-pieces-test-avis",
-      "filePath": "data\\products\\par-marque\\perceuse-facom\\b07pbzqmsw.json",
-      "publishAt": "2025-12-10T08:00:00.000Z"
-    },
-    {
-      "type": "product",
-      "slug": "festool-rail-guidage-1400-2-precision-coupe-test-avis",
-      "filePath": "data\\products\\par-marque\\perceuse-festool\\b001495rze.json",
-      "publishAt": "2025-12-10T08:00:00.000Z"
-    },
-    {
-      "type": "product",
-      "slug": "pro-60nm-hychika-perceuse-visseuse-percussion-test-avis",
-      "filePath": "data\\products\\par-marque\\perceuse-hitachi\\b088k58dxp.json",
-      "publishAt": "2025-12-10T08:00:00.000Z"
-    },
-    {
-      "type": "product",
-      "slug": "13mm-perceuse-percussion-18v-lxt-dhp453z-test-avis",
-      "filePath": "data\\products\\par-marque\\perceuse-makita\\b005r2rkek.json",
-      "publishAt": "2025-12-10T08:00:00.000Z"
-    },
-    {
-      "type": "product",
-      "slug": "makita-dhr242z-marteau-perforateur-sans-fil-test-avis",
-      "filePath": "data\\products\\par-marque\\perceuse-makita\\b00giibae8.json",
-      "publishAt": "2025-12-11T08:00:00.000Z"
-    },
-    {
-      "type": "product",
-      "slug": "makita-b-53811-kit-accessoires-multicolores-100-test-avis",
-      "filePath": "data\\products\\par-marque\\perceuse-makita\\b071z6c71h.json",
-      "publishAt": "2025-12-11T08:00:00.000Z"
-    },
-    {
-      "type": "product",
-      "slug": "makita-ddf485z-visseuse-perceuse-18v-lxt-test-avis",
-      "filePath": "data\\products\\par-marque\\perceuse-makita\\b07jf84gc6.json",
-      "publishAt": "2025-12-11T08:00:00.000Z"
-    },
-    {
-      "type": "product",
-      "slug": "coffret-meches-perceuse-visseuse-212p-makita-test-avis",
-      "filePath": "data\\products\\par-marque\\perceuse-makita\\b08vwwj7mg.json",
-      "publishAt": "2025-12-11T08:00:00.000Z"
-    },
-    {
-      "type": "product",
-      "slug": "m12-milwaukee-visseuse-installation-2505-22-kit-test-avis",
-      "filePath": "data\\products\\par-marque\\perceuse-milwaukee\\b07ykw2z6k.json",
-      "publishAt": "2025-12-11T08:00:00.000Z"
-    },
-    {
-      "type": "product",
-      "slug": "milwaukee-2953-20-visseuse-percussion-18v-brushless-test-avi",
-      "filePath": "data\\products\\par-marque\\perceuse-milwaukee\\b0bb8h1nkx.json",
-      "publishAt": "2025-12-12T08:00:00.000Z"
-    },
-    {
-      "type": "product",
-      "slug": "rrs1801m-ryobi-scie-sabre-18v-one-test-avis",
-      "filePath": "data\\products\\par-marque\\perceuse-ryobi\\b007fqb5ry.json",
-      "publishAt": "2025-12-12T08:00:00.000Z"
-    },
-    {
-      "type": "product",
-      "slug": "115mm-ryobi-meuleuse-angle-sans-fil-test-avis",
-      "filePath": "data\\products\\par-marque\\perceuse-ryobi\\b00b8afjyi.json",
-      "publishAt": "2025-12-12T08:00:00.000Z"
-    },
-    {
-      "type": "product",
-      "slug": "ryobi-gonfleur-sans-fil-18v-one-test-avis",
-      "filePath": "data\\products\\par-marque\\perceuse-ryobi\\b07fnwttx3.json",
-      "publishAt": "2025-12-12T08:00:00.000Z"
-    },
-    {
-      "type": "product",
-      "slug": "housse-intelligente-design-protectrice-test-avis",
-      "filePath": "data\\products\\par-marque\\perceuse-ryobi\\b084yy9115.json",
-      "publishAt": "2025-12-12T08:00:00.000Z"
-    },
-    {
-      "type": "product",
-      "slug": "ryobi-tronconneuse-sans-fil-18v-one-test-avis",
-      "filePath": "data\\products\\par-marque\\perceuse-ryobi\\b09sdk1yw2.json",
-      "publishAt": "2025-12-13T08:00:00.000Z"
-    },
-    {
-      "type": "product",
-      "slug": "ryobi-mini-outil-sans-fil-18v-one-test-avis",
-      "filePath": "data\\products\\par-marque\\perceuse-ryobi\\b0bl8gzd2v.json",
-      "publishAt": "2025-12-13T08:00:00.000Z"
-    },
-    {
-      "type": "product",
-      "slug": "20mm-wolfcraft-brosse-cylindrique-acier-55mm-test-avis",
-      "filePath": "data\\products\\par-materiau\\perceuse-pour-acier\\b0001p1936.json",
-      "publishAt": "2025-12-13T08:00:00.000Z"
-    },
-    {
-      "type": "product",
-      "slug": "19mm-wolfcraft-fraisoirs-tranchant-12-acier-test-avis",
-      "filePath": "data\\products\\par-materiau\\perceuse-pour-acier\\b001w7d246.json",
-      "publishAt": "2025-12-13T08:00:00.000Z"
-    },
-    {
-      "type": "product",
-      "slug": "bosch-pro-forets-hss-co-inox-acier-test-avis",
-      "filePath": "data\\products\\par-materiau\\perceuse-pour-acier\\b0031kljhy.json",
-      "publishAt": "2025-12-13T08:00:00.000Z"
-    },
-    {
-      "type": "product",
-      "slug": "bosch-jeu-forets-metal-hss-cobalt-probox-test-avis",
-      "filePath": "data\\products\\par-materiau\\perceuse-pour-acier\\b00axxtjy2.json",
-      "publishAt": "2025-12-14T08:00:00.000Z"
-    },
-    {
-      "type": "product",
-      "slug": "bosch-50x12mm-brosse-circulaire-ondulee-test-avis",
-      "filePath": "data\\products\\par-materiau\\perceuse-pour-acier\\b00bhby0oi.json",
-      "publishAt": "2025-12-14T08:00:00.000Z"
-    },
-    {
-      "type": "product",
-      "slug": "pro-m35-s-r-coffret-scies-cloches-test-avis",
-      "filePath": "data\\products\\par-materiau\\perceuse-pour-acier\\b0759j7pnm.json",
-      "publishAt": "2025-12-14T08:00:00.000Z"
-    },
-    {
-      "type": "product",
-      "slug": "bosch-pro-forets-hss-pointteq-metal-test-avis",
-      "filePath": "data\\products\\par-materiau\\perceuse-pour-acier\\b0761k1kcy.json",
-      "publishAt": "2025-12-14T08:00:00.000Z"
-    },
-    {
-      "type": "product",
-      "slug": "bosch-10mm-foret-professional-hss-pointteq-test-avis",
-      "filePath": "data\\products\\par-materiau\\perceuse-pour-acier\\b078w4sxcp.json",
-      "publishAt": "2025-12-14T08:00:00.000Z"
-    },
-    {
-      "type": "product",
-      "slug": "bosch-pro-19mm-foret-hss-pointteq-test-avis",
-      "filePath": "data\\products\\par-materiau\\perceuse-pour-acier\\b078w576p6.json",
-      "publishAt": "2025-12-15T08:00:00.000Z"
-    },
-    {
-      "type": "product",
-      "slug": "bosch-forets-hexagonaux-pointteq-metaux-pcs-test-avis",
-      "filePath": "data\\products\\par-materiau\\perceuse-pour-acier\\b083hyqc2r.json",
-      "publishAt": "2025-12-15T08:00:00.000Z"
-    },
-    {
-      "type": "product",
-      "slug": "bosch-4mm-professional-forets-hss-metal-test-avis",
-      "filePath": "data\\products\\par-materiau\\perceuse-pour-acier\\b084kcfy6x.json",
-      "publishAt": "2025-12-15T08:00:00.000Z"
-    },
-    {
-      "type": "product",
-      "slug": "40mm-workpro-tarieres-jardin-spirale-80-test-avis",
-      "filePath": "data\\products\\par-materiau\\perceuse-pour-acier\\b089yk1qnq.json",
-      "publishAt": "2025-12-15T08:00:00.000Z"
-    },
-    {
-      "type": "product",
-      "slug": "6mm-asnomy-fraise-bout-hss-cannelures-test-avis",
-      "filePath": "data\\products\\par-materiau\\perceuse-pour-acier\\b0cr5s9fqz.json",
-      "publishAt": "2025-12-15T08:00:00.000Z"
-    },
-    {
-      "type": "product",
-      "slug": "bosch-cyl-3-professional-foret-beton-16x400mm-test-avis",
-      "filePath": "data\\products\\par-materiau\\perceuse-pour-beton\\b001413ite.json",
-      "publishAt": "2025-12-16T08:00:00.000Z"
-    },
-    {
-      "type": "product",
-      "slug": "bosch-pro-gsb-21-2-rct-perceuse-test-avis",
-      "filePath": "data\\products\\par-materiau\\perceuse-pour-beton\\b002l4104i.json",
-      "publishAt": "2025-12-16T08:00:00.000Z"
-    },
-    {
-      "type": "product",
-      "slug": "bosch-plus-5-jeu-forets-sds-robust-test-avis",
-      "filePath": "data\\products\\par-materiau\\perceuse-pour-beton\\b003twonwc.json",
-      "publishAt": "2025-12-16T08:00:00.000Z"
-    },
-    {
-      "type": "product",
-      "slug": "bosch-pro-cyl-3-jeu-forets-beton-test-avis",
-      "filePath": "data\\products\\par-materiau\\perceuse-pour-beton\\b008hrffje.json",
-      "publishAt": "2025-12-16T08:00:00.000Z"
-    },
-    {
-      "type": "product",
-      "slug": "bosch-uneo-maxx-perceuse-sans-fil-test-avis",
-      "filePath": "data\\products\\par-materiau\\perceuse-pour-beton\\b01mrz3a1o.json",
-      "publishAt": "2025-12-16T08:00:00.000Z"
-    },
-    {
-      "type": "product",
-      "slug": "s-r-forets-sds-plus-taillants-beton-arme-test-avis",
-      "filePath": "data\\products\\par-materiau\\perceuse-pour-beton\\b074qn1tkl.json",
-      "publishAt": "2025-12-17T08:00:00.000Z"
-    },
-    {
-      "type": "product",
-      "slug": "10mm-fischer-d-sdx-545697-foret-beton-test-avis",
-      "filePath": "data\\products\\par-materiau\\perceuse-pour-beton\\b07jyhy6k3.json",
-      "publishAt": "2025-12-17T08:00:00.000Z"
-    },
-    {
-      "type": "product",
-      "slug": "pro-30-40-50mm-foret-sds-beton-ciment-test-avis",
-      "filePath": "data\\products\\par-materiau\\perceuse-pour-beton\\b07wgy4ndl.json",
-      "publishAt": "2025-12-17T08:00:00.000Z"
-    },
-    {
-      "type": "product",
-      "slug": "bosch-6-8mm-coffret-forets-hex-9-hardceramic-test-avis",
-      "filePath": "data\\products\\par-materiau\\perceuse-pour-beton\\b083hcnvlg.json",
-      "publishAt": "2025-12-17T08:00:00.000Z"
-    },
-    {
-      "type": "product",
-      "slug": "6-5mm-foret-beton-sds-plus-260mm-test-avis",
-      "filePath": "data\\products\\par-materiau\\perceuse-pour-beton\\b08l6n3cb3.json",
-      "publishAt": "2025-12-17T08:00:00.000Z"
-    },
-    {
-      "type": "product",
-      "slug": "160mm-flintronic-forets-sds-plus-9pcs-test-avis",
-      "filePath": "data\\products\\par-materiau\\perceuse-pour-beton\\b09jwptnv2.json",
-      "publishAt": "2025-12-18T08:00:00.000Z"
-    },
-    {
-      "type": "product",
-      "slug": "pro-15-60mm-jeu-meches-bois-carbure-test-avis",
-      "filePath": "data\\products\\par-materiau\\perceuse-pour-bois\\b076lqjd3k.json",
-      "publishAt": "2025-12-18T08:00:00.000Z"
-    },
-    {
-      "type": "product",
-      "slug": "10-35mm-flintronic-meches-forstner-bois-6pcs-test-avis",
-      "filePath": "data\\products\\par-materiau\\perceuse-pour-bois\\b07vwrmrh7.json",
-      "publishAt": "2025-12-18T08:00:00.000Z"
-    },
-    {
-      "type": "product",
-      "slug": "awutzut-roue-abrasive-20pcs-grain-disque-test-avis",
-      "filePath": "data\\products\\par-materiau\\perceuse-pour-bois\\b09yr2q9p3.json",
-      "publishAt": "2025-12-18T08:00:00.000Z"
-    },
-    {
-      "type": "product",
-      "slug": "disques-coupe-hss-outil-rotatif-mini-test-avis",
-      "filePath": "data\\products\\par-materiau\\perceuse-pour-bois\\b09yrk83tr.json",
-      "publishAt": "2025-12-18T08:00:00.000Z"
-    },
-    {
-      "type": "product",
-      "slug": "m42-scie-cloche-bimetal-hss-150mm-test-avis",
-      "filePath": "data\\products\\par-materiau\\perceuse-pour-bois\\b0b1m47w6z.json",
-      "publishAt": "2025-12-19T08:00:00.000Z"
-    },
-    {
-      "type": "product",
-      "slug": "8mm-s-r-brosses-metalliques-perceuse-degraissage-test-avis",
-      "filePath": "data\\products\\par-materiau\\perceuse-pour-bois\\b0cfm86p8c.json",
-      "publishAt": "2025-12-19T08:00:00.000Z"
-    },
-    {
-      "type": "product",
-      "slug": "meche-ciment-faithfull-percage-precis-beton-test-avis",
-      "filePath": "data\\products\\par-materiau\\perceuse-pour-brique\\b0001iwsr4.json",
-      "publishAt": "2025-12-19T08:00:00.000Z"
-    },
-    {
-      "type": "product",
-      "slug": "wolfcraft-brosse-soucoupe-acier-2106000-test-avis",
-      "filePath": "data\\products\\par-materiau\\perceuse-pour-brique\\b0001p190e.json",
-      "publishAt": "2025-12-19T08:00:00.000Z"
-    },
-    {
-      "type": "product",
-      "slug": "bosch-cyl-1-forets-beton-7pc-3-8mm-test-avis",
-      "filePath": "data\\products\\par-materiau\\perceuse-pour-brique\\b008hrferw.json",
-      "publishAt": "2025-12-19T08:00:00.000Z"
-    },
-    {
-      "type": "product",
-      "slug": "bosch-cyl-3-professional-forets-beton-7pcs-test-avis",
-      "filePath": "data\\products\\par-materiau\\perceuse-pour-brique\\b008hrffv2.json",
-      "publishAt": "2025-12-20T08:00:00.000Z"
-    },
-    {
-      "type": "product",
-      "slug": "premium-13cm-brosse-perceuse-nettoyage-dure-test-avis",
-      "filePath": "data\\products\\par-materiau\\perceuse-pour-brique\\b07v3sxg1w.json",
-      "publishAt": "2025-12-20T08:00:00.000Z"
-    },
-    {
-      "type": "product",
-      "slug": "bosch-coffret-forets-expert-hex-9-multi-test-avis",
-      "filePath": "data\\products\\par-materiau\\perceuse-pour-brique\\b09417bcx3.json",
-      "publishAt": "2025-12-20T08:00:00.000Z"
-    },
-    {
-      "type": "product",
-      "slug": "bosch-80mm-trepan-expert-tough-material-test-avis",
-      "filePath": "data\\products\\par-materiau\\perceuse-pour-brique\\b09417xf2t.json",
-      "publishAt": "2025-12-20T08:00:00.000Z"
-    },
-    {
-      "type": "product",
-      "slug": "bosch-8-5mm-adaptateurs-expert-power-change-test-avis",
-      "filePath": "data\\products\\par-materiau\\perceuse-pour-brique\\b0941813tt.json",
-      "publishAt": "2025-12-20T08:00:00.000Z"
-    },
-    {
-      "type": "product",
-      "slug": "bosch-scie-trepan-expert-tough-material-test-avis",
-      "filePath": "data\\products\\par-materiau\\perceuse-pour-brique\\b094185jvh.json",
-      "publishAt": "2025-12-21T08:00:00.000Z"
-    },
-    {
-      "type": "product",
-      "slug": "bosch-scie-trepan-expert-tough-127-test-avis",
-      "filePath": "data\\products\\par-materiau\\perceuse-pour-brique\\b094189my1.json",
-      "publishAt": "2025-12-21T08:00:00.000Z"
-    },
-    {
-      "type": "product",
-      "slug": "chevilles-autoperceuses-metal-placoplatre-vis-20-test-avis",
-      "filePath": "data\\products\\par-materiau\\perceuse-pour-brique\\b094j12scp.json",
-      "publishAt": "2025-12-21T08:00:00.000Z"
-    },
-    {
-      "type": "product",
-      "slug": "10x350mm-aerzetix-c49355-foret-sds-plus-test-avis",
-      "filePath": "data\\products\\par-materiau\\perceuse-pour-brique\\b095yf7vv1.json",
-      "publishAt": "2025-12-21T08:00:00.000Z"
-    },
-    {
-      "type": "product",
-      "slug": "bosch-x-line-forets-tournevis-titane-bois-test-avis",
-      "filePath": "data\\products\\par-materiau\\perceuse-pour-carrelage\\b000p4kr5e.json",
-      "publishAt": "2025-12-21T08:00:00.000Z"
-    },
-    {
-      "type": "product",
-      "slug": "bosch-cyl-9-softceramic-foret-carrelage-tendre-test-avis",
-      "filePath": "data\\products\\par-materiau\\perceuse-pour-carrelage\\b0053pvzmy.json",
-      "publishAt": "2025-12-22T08:00:00.000Z"
-    },
-    {
-      "type": "product",
-      "slug": "bosch-cyl-9-professional-forets-carrelage-softceramic-test-a",
-      "filePath": "data\\products\\par-materiau\\perceuse-pour-carrelage\\b00754i1z0.json",
-      "publishAt": "2025-12-22T08:00:00.000Z"
-    },
-    {
-      "type": "product",
-      "slug": "flintronic-forets-carbure-tungstene-diamant-multi-materiaux-",
-      "filePath": "data\\products\\par-materiau\\perceuse-pour-carrelage\\b07vwrnhyc.json",
-      "publishAt": "2025-12-22T08:00:00.000Z"
-    },
-    {
-      "type": "product",
-      "slug": "bosch-6mm-foret-expert-hex-9-hard-test-avis",
-      "filePath": "data\\products\\par-materiau\\perceuse-pour-carrelage\\b083dmmk64.json",
-      "publishAt": "2025-12-22T08:00:00.000Z"
-    },
-    {
-      "type": "product",
-      "slug": "bosch-8mm-forets-expert-hex-9-hard-test-avis",
-      "filePath": "data\\products\\par-materiau\\perceuse-pour-carrelage\\b083dpbf4d.json",
-      "publishAt": "2025-12-22T08:00:00.000Z"
-    },
-    {
-      "type": "product",
-      "slug": "bosch-12mm-foret-expert-hex-9-ceramique-test-avis",
-      "filePath": "data\\products\\par-materiau\\perceuse-pour-carrelage\\b083hd1lph.json",
-      "publishAt": "2025-12-23T08:00:00.000Z"
-    },
-    {
-      "type": "product",
-      "slug": "bosch-8mm-foret-expert-hex-9-hard-test-avis",
-      "filePath": "data\\products\\par-materiau\\perceuse-pour-carrelage\\b083hd1x2b.json",
-      "publishAt": "2025-12-23T08:00:00.000Z"
-    },
-    {
-      "type": "product",
-      "slug": "brosse-nettoyage-perceuse-pcs-multifonction-blanc-test-avis",
-      "filePath": "data\\products\\par-materiau\\perceuse-pour-carrelage\\b08twhs6hy.json",
-      "publishAt": "2025-12-23T08:00:00.000Z"
-    },
-    {
-      "type": "product",
-      "slug": "holikme-brosse-perceuse-nettoyage-pieces-test-avis",
-      "filePath": "data\\products\\par-materiau\\perceuse-pour-carrelage\\b092cyf117.json",
-      "publishAt": "2025-12-23T08:00:00.000Z"
-    },
-    {
-      "type": "product",
-      "slug": "8mm-forets-diamant-brschnitt-m14-percage-test-avis",
-      "filePath": "data\\products\\par-materiau\\perceuse-pour-carrelage\\b09k7ffs6n.json",
-      "publishAt": "2025-12-23T08:00:00.000Z"
-    },
-    {
-      "type": "product",
-      "slug": "s-r-jeu-burins-sds-plus-beton-carrellage-test-avis",
-      "filePath": "data\\products\\par-materiau\\perceuse-pour-carrelage\\b09mkfk1fs.json",
-      "publishAt": "2025-12-24T08:00:00.000Z"
-    },
-    {
-      "type": "product",
-      "slug": "flintronic-scie-cloche-diamant-verre-carrelage-test-avis",
-      "filePath": "data\\products\\par-materiau\\perceuse-pour-carrelage\\b09xbdp2fy.json",
-      "publishAt": "2025-12-24T08:00:00.000Z"
-    },
-    {
-      "type": "product",
-      "slug": "lytool-meches-carrelage-verre-ceramique-tige-test-avis",
-      "filePath": "data\\products\\par-materiau\\perceuse-pour-carrelage\\b0bdlflkgl.json",
-      "publishAt": "2025-12-24T08:00:00.000Z"
-    },
-    {
-      "type": "product",
-      "slug": "yihata-kit-brosses-nettoyage-perceuse-pieces-test-avis",
-      "filePath": "data\\products\\par-materiau\\perceuse-pour-carrelage\\b0c61qtqsp.json",
-      "publishAt": "2025-12-24T08:00:00.000Z"
-    },
-    {
-      "type": "product",
-      "slug": "gardena-pompe-perceuse-electrique-stable-eau-test-avis",
-      "filePath": "data\\products\\par-materiau\\perceuse-pour-plastique\\b0001e3si6.json",
-      "publishAt": "2025-12-24T08:00:00.000Z"
-    },
-    {
-      "type": "product",
-      "slug": "wolfcraft-2207000-pompe-eau-perceuse-3000-test-avis",
-      "filePath": "data\\products\\par-materiau\\perceuse-pour-plastique\\b0001p197m.json",
-      "publishAt": "2025-12-25T08:00:00.000Z"
-    },
-    {
-      "type": "product",
-      "slug": "bosch-2x24x49mm-forets-hss-pointteq-metal-test-avis",
-      "filePath": "data\\products\\par-materiau\\perceuse-pour-plastique\\b078w4rwjm.json",
-      "publishAt": "2025-12-25T08:00:00.000Z"
-    },
-    {
-      "type": "product",
-      "slug": "4-32mm-rovtop-3pcs-foret-etage-hss-test-avis",
-      "filePath": "data\\products\\par-materiau\\perceuse-pour-plastique\\b07nwbwyw1.json",
-      "publishAt": "2025-12-25T08:00:00.000Z"
-    },
-    {
-      "type": "product",
-      "slug": "10-35mm-flintronic-meches-forstner-bois-12pcs-test-avis",
-      "filePath": "data\\products\\par-materiau\\perceuse-pour-plastique\\b07xxq7216.json",
-      "publishAt": "2025-12-25T08:00:00.000Z"
-    },
-    {
-      "type": "product",
-      "slug": "bosch-7-15mm-expert-power-change-plus-test-avis",
-      "filePath": "data\\products\\par-materiau\\perceuse-pour-plastique\\b09417w8w8.json",
-      "publishAt": "2025-12-25T08:00:00.000Z"
-    },
-    {
-      "type": "product",
-      "slug": "forets-etages-coniques-titane-hss-acier-test-avis",
-      "filePath": "data\\products\\par-materiau\\perceuse-pour-plastique\\b0953hfs8p.json",
-      "publishAt": "2025-12-26T08:00:00.000Z"
-    },
-    {
-      "type": "product",
-      "slug": "m35-gunpla-jeu-forets-cobalt-hss-test-avis",
-      "filePath": "data\\products\\par-materiau\\perceuse-pour-plastique\\b09mvks8w8.json",
-      "publishAt": "2025-12-26T08:00:00.000Z"
-    },
-    {
-      "type": "product",
-      "slug": "2-5mm-gunpla-forets-cobalt-m35-hss-test-avis",
-      "filePath": "data\\products\\par-materiau\\perceuse-pour-plastique\\b09mvl4f9g.json",
-      "publishAt": "2025-12-26T08:00:00.000Z"
-    },
-    {
-      "type": "product",
-      "slug": "1mm-gunpla-forets-cobalt-m35-hss-test-avis",
-      "filePath": "data\\products\\par-materiau\\perceuse-pour-plastique\\b09mvlhyf8.json",
-      "publishAt": "2025-12-26T08:00:00.000Z"
-    },
-    {
-      "type": "product",
-      "slug": "mini-disques-scie-hss-dremel-coupe-bois-test-avis",
-      "filePath": "data\\products\\par-materiau\\perceuse-pour-plastique\\b0blsm8y6y.json",
-      "publishAt": "2025-12-26T08:00:00.000Z"
-    },
-    {
-      "type": "product",
-      "slug": "dremel-682-kit-gravure-verre-accessoires-test-avis",
-      "filePath": "data\\products\\par-materiau\\perceuse-pour-verre\\b07ns85r1q.json",
-      "publishAt": "2025-12-27T08:00:00.000Z"
-    },
-    {
-      "type": "product",
-      "slug": "13cm-brosse-perceuse-nettoyage-anti-rayures-extra-souple-tes",
-      "filePath": "data\\products\\par-materiau\\perceuse-pour-verre\\b07v6whk3k.json",
-      "publishAt": "2025-12-27T08:00:00.000Z"
-    },
-    {
-      "type": "product",
-      "slug": "50mm-kongming-130-disques-abrasifs-kit-test-avis",
-      "filePath": "data\\products\\par-materiau\\perceuse-pour-verre\\b07z7t8gh5.json",
-      "publishAt": "2025-12-27T08:00:00.000Z"
-    },
-    {
-      "type": "product",
-      "slug": "hpmaison-forets-carbure-tungstene-multi-materiaux-7pcs-test-",
-      "filePath": "data\\products\\par-materiau\\perceuse-pour-verre\\b08f4s9mnz.json",
-      "publishAt": "2025-12-27T08:00:00.000Z"
-    },
-    {
-      "type": "product",
-      "slug": "kit-mini-disques-coupe-precision-universelle-test-avis",
-      "filePath": "data\\products\\par-materiau\\perceuse-pour-verre\\b08xk1yz9p.json",
-      "publishAt": "2025-12-27T08:00:00.000Z"
-    },
-    {
-      "type": "product",
-      "slug": "50mm-kongming-100-disques-abrasifs-kit-test-avis",
-      "filePath": "data\\products\\par-materiau\\perceuse-pour-verre\\b0987j1lgs.json",
-      "publishAt": "2025-12-28T08:00:00.000Z"
-    },
-    {
-      "type": "product",
-      "slug": "worx-wx106-outil-rotatif-sans-fil-test-avis",
-      "filePath": "data\\products\\par-materiau\\perceuse-pour-verre\\b09g95jl5k.json",
-      "publishAt": "2025-12-28T08:00:00.000Z"
-    },
-    {
-      "type": "product",
-      "slug": "werkfix-brosses-douces-nettoyage-perceuse-visseuse-test-avis",
-      "filePath": "data\\products\\par-materiau\\perceuse-pour-verre\\b09gg9j1tt.json",
-      "publishAt": "2025-12-28T08:00:00.000Z"
-    },
-    {
-      "type": "product",
-      "slug": "flintronic-36pcs-mini-disques-coupe-diamant-test-avis",
-      "filePath": "data\\products\\par-materiau\\perceuse-pour-verre\\b0b39cd7pl.json",
-      "publishAt": "2025-12-28T08:00:00.000Z"
-    },
-    {
-      "type": "product",
-      "slug": "perceuse-percussion-makita-18v-dhp458z-test-avis",
-      "filePath": "data\\products\\par-prix\\perceuse-entre-100-et-200-euros\\b00hw2sqp0.json",
-      "publishAt": "2025-12-28T08:00:00.000Z"
-    },
-    {
-      "type": "product",
-      "slug": "bosch-uneo-perforateur-sans-fil-12v-test-avis",
-      "filePath": "data\\products\\par-prix\\perceuse-entre-100-et-200-euros\\b01mym6zbv.json",
-      "publishAt": "2025-12-29T08:00:00.000Z"
-    },
-    {
-      "type": "product",
-      "slug": "bosch-pro-gsb-18v-28-perceuse-percussion-test-avis",
-      "filePath": "data\\products\\par-prix\\perceuse-entre-100-et-200-euros\\b078hptkxd.json",
-      "publishAt": "2025-12-29T08:00:00.000Z"
-    },
-    {
-      "type": "product",
-      "slug": "perceuse-percussion-18v-lxt-makita-dhp485z-test-avis",
-      "filePath": "data\\products\\par-prix\\perceuse-entre-100-et-200-euros\\b07kwn1zwf.json",
-      "publishAt": "2025-12-29T08:00:00.000Z"
-    },
-    {
-      "type": "product",
-      "slug": "bosch-pro-scies-cloches-multi-material-test-avis",
-      "filePath": "data\\products\\par-prix\\perceuse-entre-100-et-200-euros\\b083dmh49d.json",
-      "publishAt": "2025-12-29T08:00:00.000Z"
-    },
-    {
-      "type": "product",
-      "slug": "bosch-pro-55nm-perceuse-visseuse-gsb-18v-21-test-avis",
-      "filePath": "data\\products\\par-prix\\perceuse-entre-100-et-200-euros\\b083qmktkq.json",
-      "publishAt": "2025-12-29T08:00:00.000Z"
-    },
-    {
-      "type": "product",
-      "slug": "50nm-einhell-te-cd-18-50-li-i-18v-test-avis",
-      "filePath": "data\\products\\par-prix\\perceuse-entre-100-et-200-euros\\b084jzy2hx.json",
-      "publishAt": "2025-12-30T08:00:00.000Z"
-    },
-    {
-      "type": "product",
-      "slug": "bosch-universalimpact-18v-60-perceuse-visseuse-percussion-te",
-      "filePath": "data\\products\\par-prix\\perceuse-entre-100-et-200-euros\\b09mtn5m3x.json",
-      "publishAt": "2025-12-30T08:00:00.000Z"
-    },
-    {
-      "type": "product",
-      "slug": "einhell-tp-cd-18-80-li-i-bl-solo-perceuse-test-avis",
-      "filePath": "data\\products\\par-prix\\perceuse-entre-100-et-200-euros\\b0ckx6gcmb.json",
-      "publishAt": "2025-12-30T08:00:00.000Z"
-    },
-    {
-      "type": "product",
-      "slug": "einhell-tp-cd-18-60-power-x-change-perceuse-test-avis",
-      "filePath": "data\\products\\par-prix\\perceuse-entre-100-et-200-euros\\b0dhhbh4kg.json",
-      "publishAt": "2025-12-30T08:00:00.000Z"
-    },
-    {
-      "type": "product",
-      "slug": "800w-perforateur-makita-hr2631ft13-sds-plus-test-avis",
-      "filePath": "data\\products\\par-prix\\perceuse-entre-200-et-350-euros\\b019mza43g.json",
-      "publishAt": "2025-12-30T08:00:00.000Z"
-    },
-    {
-      "type": "product",
-      "slug": "perceuse-percussion-makita-dhp485rtj-18v-lxt-test-avis",
-      "filePath": "data\\products\\par-prix\\perceuse-entre-200-et-350-euros\\b07kwngnnv.json",
-      "publishAt": "2025-12-31T08:00:00.000Z"
-    },
-    {
-      "type": "product",
-      "slug": "bosch-pro-gsb-18v-45-perceuse-visseuse-test-avis",
-      "filePath": "data\\products\\par-prix\\perceuse-entre-200-et-350-euros\\b0bc96xwr2.json",
-      "publishAt": "2025-12-31T08:00:00.000Z"
-    },
-    {
-      "type": "product",
-      "slug": "dlx2145tj-makita-combopack-perceuse-visseuse-choc-test-avis",
-      "filePath": "data\\products\\par-prix\\perceuse-entre-350-et-500-euros\\b01hhse8e6.json",
-      "publishAt": "2025-12-31T08:00:00.000Z"
-    },
-    {
-      "type": "product",
-      "slug": "robot-connecte-aspirateur-ultime-amazon-test-avis",
-      "filePath": "data\\products\\par-prix\\perceuse-entre-350-et-500-euros\\b07dfrwfcr.json",
-      "publishAt": "2025-12-31T08:00:00.000Z"
-    },
-    {
-      "type": "product",
-      "slug": "bosch-gsb-18v-110-perceuse-visseuse-percussion-procore18v-te",
-      "filePath": "data\\products\\par-prix\\perceuse-entre-350-et-500-euros\\b083mzct9x.json",
-      "publishAt": "2025-12-31T08:00:00.000Z"
-    },
-    {
-      "type": "product",
-      "slug": "perceuse-visseuse-einhell-tp-cd-18-50-solo-test-avis",
-      "filePath": "data\\products\\par-prix\\perceuse-entre-50-et-100-euros\\b0873n7p7y.json",
-      "publishAt": "2026-01-01T08:00:00.000Z"
-    },
-    {
-      "type": "product",
-      "slug": "bosch-6eme-ixo-generation-visseuse-rechargeable-test-avis",
-      "filePath": "data\\products\\par-prix\\perceuse-entre-50-et-100-euros\\b08jtpsbrx.json",
-      "publishAt": "2026-01-01T08:00:00.000Z"
-    },
-    {
-      "type": "product",
-      "slug": "80mm-kwb-einhell-etau-perceuse-colonne-test-avis",
-      "filePath": "data\\products\\par-prix\\perceuse-entre-50-et-100-euros\\b08lgzwfzs.json",
-      "publishAt": "2026-01-01T08:00:00.000Z"
-    },
-    {
-      "type": "product",
-      "slug": "deko-caisse-outil-rose-perceuse-sans-test-avis",
-      "filePath": "data\\products\\par-prix\\perceuse-entre-50-et-100-euros\\b0bvqvvtmf.json",
-      "publishAt": "2026-01-01T08:00:00.000Z"
-    },
-    {
-      "type": "product",
-      "slug": "bosch-perceuse-sans-fil-easyimpact-18v-38-test-avis",
-      "filePath": "data\\products\\par-prix\\perceuse-entre-50-et-100-euros\\b0bws4dtns.json",
-      "publishAt": "2026-01-01T08:00:00.000Z"
-    },
-    {
-      "type": "product",
-      "slug": "13mm-einhell-professional-perceuse-visseuse-sans-test-avis",
-      "filePath": "data\\products\\par-prix\\perceuse-entre-50-et-100-euros\\b0cmq4lpsy.json",
-      "publishAt": "2026-01-02T08:00:00.000Z"
-    },
-    {
-      "type": "product",
-      "slug": "42nm-perceuse-visseuse-percussion-21v-2-0ah-test-avis",
-      "filePath": "data\\products\\par-prix\\perceuse-entre-50-et-100-euros\\b0d9n9mprp.json",
-      "publishAt": "2026-01-02T08:00:00.000Z"
-    },
-    {
-      "type": "product",
-      "slug": "bosch-theo-klein-8567-visseuse-electronique-test-avis",
-      "filePath": "data\\products\\par-prix\\perceuse-moins-de-50-euros\\b00tkxc3s0.json",
-      "publishAt": "2026-01-02T08:00:00.000Z"
-    },
-    {
-      "type": "product",
-      "slug": "hychika-perceuse-visseuse-percussion-18v-sans-test-avis",
-      "filePath": "data\\products\\par-prix\\perceuse-moins-de-50-euros\\b088jxz55t.json",
-      "publishAt": "2026-01-02T08:00:00.000Z"
-    },
-    {
-      "type": "product",
-      "slug": "bosch-pro-perforateur-gbh-5-40-dce-test-avis",
-      "filePath": "data\\products\\par-prix\\perceuse-plus-de-500-euros\\b001nbmyxg.json",
-      "publishAt": "2026-01-02T08:00:00.000Z"
-    },
-    {
-      "type": "product",
-      "slug": "bosch-pro-gsr-12v-15-perceuse-visseuse-kit-test-avis",
-      "filePath": "data\\products\\par-puissance\\perceuse-12v\\b00mqizwum.json",
-      "publishAt": "2026-01-03T08:00:00.000Z"
-    },
-    {
-      "type": "product",
-      "slug": "einhell-visseuse-sans-fil-th-cd-12-2-test-avis",
-      "filePath": "data\\products\\par-puissance\\perceuse-12v\\b00sy3sj12.json",
-      "publishAt": "2026-01-03T08:00:00.000Z"
-    },
-    {
-      "type": "product",
-      "slug": "bosch-pro-gsr-12v-15-flexiclick-visseuse-test-avis",
-      "filePath": "data\\products\\par-puissance\\perceuse-12v\\b01n4f9yrd.json",
-      "publishAt": "2026-01-03T08:00:00.000Z"
-    },
-    {
-      "type": "product",
-      "slug": "bosch-gsr-12v-15-flexiclick-perceuse-visseuse-test-avis",
-      "filePath": "data\\products\\par-puissance\\perceuse-12v\\b01ncx7zvo.json",
-      "publishAt": "2026-01-03T08:00:00.000Z"
-    },
-    {
-      "type": "product",
-      "slug": "makita-df333dsae-perceuse-visseuse-12v-cxt-test-avis",
-      "filePath": "data\\products\\par-puissance\\perceuse-12v\\b07mm56g1w.json",
-      "publishAt": "2026-01-03T08:00:00.000Z"
-    },
-    {
-      "type": "product",
-      "slug": "bosch-pro-gsr-12v-35-flexiclick-test-avis",
-      "filePath": "data\\products\\par-puissance\\perceuse-12v\\b07rcjnljv.json",
-      "publishAt": "2026-01-04T08:00:00.000Z"
-    },
-    {
-      "type": "product",
-      "slug": "bosch-pro-perceuse-visseuse-gsr-12v-35-flexiclick-test-avis",
-      "filePath": "data\\products\\par-puissance\\perceuse-12v\\b07rcjrpj8.json",
-      "publishAt": "2026-01-04T08:00:00.000Z"
-    },
-    {
-      "type": "product",
-      "slug": "bosch-easydrill-1200-batterie-2-0-edition-test-avis",
-      "filePath": "data\\products\\par-puissance\\perceuse-12v\\b08cvt3qkl.json",
-      "publishAt": "2026-01-04T08:00:00.000Z"
-    },
-    {
-      "type": "product",
-      "slug": "dewalt-perceuse-visseuse-percussion-brushless-18v-test-avis",
-      "filePath": "data\\products\\par-puissance\\perceuse-18v\\b01bu0gh5u.json",
-      "publishAt": "2026-01-04T08:00:00.000Z"
-    },
-    {
-      "type": "product",
-      "slug": "perceuse-visseuse-percussion-makita-dhp482z-18v-test-avis",
-      "filePath": "data\\products\\par-puissance\\perceuse-18v\\b01c85ksvu.json",
-      "publishAt": "2026-01-04T08:00:00.000Z"
-    },
-    {
-      "type": "product",
-      "slug": "bdchd18k-qw-black-decker-perforateur-18v-test-avis",
-      "filePath": "data\\products\\par-puissance\\perceuse-18v\\b01d9wa43i.json",
-      "publishAt": "2026-01-05T08:00:00.000Z"
-    },
-    {
-      "type": "product",
-      "slug": "perceuse-visseuse-dewalt-dcd796p1-18v-brushless-test-avis",
-      "filePath": "data\\products\\par-puissance\\perceuse-18v\\b072pyzwl1.json",
-      "publishAt": "2026-01-05T08:00:00.000Z"
-    },
-    {
-      "type": "product",
-      "slug": "bosch-gsb-18v-55-perceuse-visseuse-percussion-18v-test-avis",
-      "filePath": "data\\products\\par-puissance\\perceuse-18v\\b07xbrkx5y.json",
-      "publishAt": "2026-01-05T08:00:00.000Z"
-    },
-    {
-      "type": "product",
-      "slug": "bosch-gsb-18v-110-perceuse-visseuse-percussion-110-test-avis",
-      "filePath": "data\\products\\par-puissance\\perceuse-18v\\b083qm7plt.json",
-      "publishAt": "2026-01-05T08:00:00.000Z"
-    },
-    {
-      "type": "product",
-      "slug": "worx-wx354-9-perceuse-percussion-20v-brushless-test-avis",
-      "filePath": "data\\products\\par-puissance\\perceuse-20v\\b07yl3n7s6.json",
-      "publishAt": "2026-01-05T08:00:00.000Z"
-    },
-    {
-      "type": "product",
-      "slug": "worx-wx352-perceuse-percussion-20v-brushless-test-avis",
-      "filePath": "data\\products\\par-puissance\\perceuse-20v\\b08hsgq7p6.json",
-      "publishAt": "2026-01-06T08:00:00.000Z"
-    },
-    {
-      "type": "product",
-      "slug": "worx-wx108-9-perceuse-visseuse-20v-40nm-13mm-test-avis",
-      "filePath": "data\\products\\par-puissance\\perceuse-20v\\b0b2th4sl3.json",
-      "publishAt": "2026-01-06T08:00:00.000Z"
-    },
-    {
-      "type": "product",
-      "slug": "dekopro-20v-perceuse-visseuse-sans-fil-test-avis",
-      "filePath": "data\\products\\par-puissance\\perceuse-20v\\b0ffsbrqzc.json",
-      "publishAt": "2026-01-06T08:00:00.000Z"
-    },
-    {
-      "type": "product",
-      "slug": "black-decker-perceuse-visseuse-sans-fil-coffret-test-avis",
-      "filePath": "data\\products\\par-puissance\\perceuse-36v\\b01cnoj9r0.json",
-      "publishAt": "2026-01-06T08:00:00.000Z"
-    },
-    {
-      "type": "product",
-      "slug": "bosch-uneo-maxx-perceuse-sans-fil-test-avis",
-      "filePath": "data\\products\\par-puissance\\perceuse-36v\\b01myev937.json",
-      "publishAt": "2026-01-06T08:00:00.000Z"
-    },
-    {
-      "type": "product",
-      "slug": "bl188kb-qw-black-decker-marteau-perforateur-sans-fil-test-av",
-      "filePath": "data\\products\\par-puissance\\perceuse-36v\\b01n5t6sl4.json",
-      "publishAt": "2026-01-07T08:00:00.000Z"
-    },
-    {
-      "type": "product",
-      "slug": "einhell-perceuse-visseuse-percussion-te-cd-18-2-test-avis",
-      "filePath": "data\\products\\par-puissance\\perceuse-36v\\b0b754r426.json",
-      "publishAt": "2026-01-07T08:00:00.000Z"
-    },
-    {
-      "type": "product",
-      "slug": "bosch-perceuse-percussion-universalimpact-730-test-avis",
-      "filePath": "data\\products\\par-puissance\\perceuse-36v\\b0cbtz7f57.json",
-      "publishAt": "2026-01-07T08:00:00.000Z"
-    },
-    {
-      "type": "product",
-      "slug": "dewalt-perceuse-visseuse-percussion-brushless-18v-test-avis",
-      "filePath": "data\\products\\par-puissance\\perceuse-brushless\\b09khw3mf8.json",
-      "publishAt": "2026-01-07T08:00:00.000Z"
-    },
-    {
-      "type": "product",
-      "slug": "perceuse-visseuse-sans-fil-einhell-tp-cd-test-avis",
-      "filePath": "data\\products\\par-puissance\\perceuse-brushless\\b09x5v2q1b.json",
-      "publishAt": "2026-01-07T08:00:00.000Z"
-    },
-    {
-      "type": "product",
-      "slug": "perceuse-visseuse-sans-fil-brushless-21v-test-avis",
-      "filePath": "data\\products\\par-puissance\\perceuse-brushless\\b0d2w2g7nf.json",
-      "publishAt": "2026-01-08T08:00:00.000Z"
-    },
-    {
-      "type": "product",
-      "slug": "einhell-tp-cd-18-120-li-i-perceuse-visseuse-test-avis",
-      "filePath": "data\\products\\par-puissance\\perceuse-brushless\\b0d46qms2t.json",
-      "publishAt": "2026-01-08T08:00:00.000Z"
-    },
-    {
-      "type": "product",
-      "slug": "50nm-ginour-perceuse-visseuse-percussion-brushless-test-avis",
-      "filePath": "data\\products\\par-puissance\\perceuse-brushless\\b0dhk57w3m.json",
-      "publishAt": "2026-01-08T08:00:00.000Z"
-    },
-    {
-      "type": "product",
-      "slug": "tools-515-4730f-perceuse-visseuse-brushless-18v-test-avis",
-      "filePath": "data\\products\\par-puissance\\perceuse-brushless\\b0dvzfxq83.json",
-      "publishAt": "2026-01-08T08:00:00.000Z"
-    },
-    {
-      "type": "product",
-      "slug": "45n-m-visseuse-perceuse-brushless-21v-percussion-test-avis",
-      "filePath": "data\\products\\par-puissance\\perceuse-brushless\\b0fcsbs17w.json",
-      "publishAt": "2026-01-08T08:00:00.000Z"
-    },
-    {
-      "type": "product",
-      "slug": "710w-perceuse-percussion-teeno-2800-tr-min-test-avis",
-      "filePath": "data\\products\\par-puissance\\perceuse-electrique-filaire\\b07brltr64.json",
-      "publishAt": "2026-01-09T08:00:00.000Z"
-    },
-    {
-      "type": "product",
-      "slug": "300w-herzo-perceuse-visseuse-double-vitesse-test-avis",
-      "filePath": "data\\products\\par-puissance\\perceuse-electrique-filaire\\b07gsht5yz.json",
-      "publishAt": "2026-01-09T08:00:00.000Z"
-    },
-    {
-      "type": "product",
-      "slug": "850w-black-decker-beh850-qs-perceuse-percussion-test-avis",
-      "filePath": "data\\products\\par-puissance\\perceuse-electrique-filaire\\b07kglc5hq.json",
-      "publishAt": "2026-01-09T08:00:00.000Z"
-    },
-    {
-      "type": "product",
-      "slug": "710w-black-decker-marteau-perforateur-beh710sa32-qs-test-avi",
-      "filePath": "data\\products\\par-puissance\\perceuse-electrique-filaire\\b07kyqh55y.json",
-      "publishAt": "2026-01-09T08:00:00.000Z"
-    },
-    {
-      "type": "product",
-      "slug": "bosch-universalimpact-800-forets-titane-x-line-test-avis",
-      "filePath": "data\\products\\par-puissance\\perceuse-electrique-filaire\\b07tvnbzy1.json",
-      "publishAt": "2026-01-09T08:00:00.000Z"
-    },
-    {
-      "type": "product",
-      "slug": "bosch-easyimpact-18v-40-perceuse-visseuse-kit-173-test-avis",
-      "filePath": "data\\products\\par-puissance\\perceuse-electrique-filaire\\b0b76xx557.json",
-      "publishAt": "2026-01-10T08:00:00.000Z"
-    },
-    {
-      "type": "product",
-      "slug": "einhell-marteau-burineur-pneumatique-tc-pc-kit-test-avis",
-      "filePath": "data\\products\\par-puissance\\perceuse-pneumatique\\b07tfxb4c7.json",
-      "publishAt": "2026-01-10T08:00:00.000Z"
-    },
-    {
-      "type": "product",
-      "slug": "deko-caisse-outils-perceuse-visseuse-sans-test-avis",
-      "filePath": "data\\products\\par-style\\perceuse-bleue\\b0cjtr599t.json",
-      "publishAt": "2026-01-10T08:00:00.000Z"
-    },
-    {
-      "type": "product",
-      "slug": "bosch-mandrin-automatique-1-5-13-1-2-20-test-avis",
-      "filePath": "data\\products\\par-style\\perceuse-noire\\b000r5i7o4.json",
-      "publishAt": "2026-01-10T08:00:00.000Z"
-    },
-    {
-      "type": "product",
-      "slug": "dremel-3000-outil-multi-usage-accessoires-adaptateur-test-av",
-      "filePath": "data\\products\\par-type\\mini-perceuse\\b014uxzhgy.json",
-      "publishAt": "2026-01-10T08:00:00.000Z"
-    },
-    {
-      "type": "product",
-      "slug": "175w-dremel-4250-outil-rotatif-multifonction-test-avis",
-      "filePath": "data\\products\\par-type\\mini-perceuse\\b092zdvnbn.json",
-      "publishAt": "2026-01-11T08:00:00.000Z"
-    },
-    {
-      "type": "product",
-      "slug": "dremel-stylo-2050-outil-rotatif-multifonction-test-avis",
-      "filePath": "data\\products\\par-type\\mini-perceuse\\b0bz5qtp8s.json",
-      "publishAt": "2026-01-11T08:00:00.000Z"
-    },
-    {
-      "type": "product",
-      "slug": "r18iw3-0-boulonneuse-ryobi-18v-one-400nm-test-avis",
-      "filePath": "data\\products\\par-type\\perceuse-a-choc\\b0177ci5j6.json",
-      "publishAt": "2026-01-11T08:00:00.000Z"
-    },
-    {
-      "type": "product",
-      "slug": "165nm-visseuse-chocs-makita-18v-li-ion-test-avis",
-      "filePath": "data\\products\\par-type\\perceuse-a-choc\\b01861lga2.json",
-      "publishAt": "2026-01-11T08:00:00.000Z"
-    },
-    {
-      "type": "product",
-      "slug": "pro-cle-chocs-electrique-190-compacte-test-avis",
-      "filePath": "data\\products\\par-type\\perceuse-a-choc\\b01ejbjy66.json",
-      "publishAt": "2026-01-11T08:00:00.000Z"
-    },
-    {
-      "type": "product",
-      "slug": "einhell-professional-visseuse-chocs-sans-fil-test-avis",
-      "filePath": "data\\products\\par-type\\perceuse-a-choc\\b071hnjq3d.json",
-      "publishAt": "2026-01-12T08:00:00.000Z"
-    },
-    {
-      "type": "product",
-      "slug": "einhell-visseuse-chocs-sans-fil-te-ci-test-avis",
-      "filePath": "data\\products\\par-type\\perceuse-a-choc\\b076bczh84.json",
-      "publishAt": "2026-01-12T08:00:00.000Z"
-    },
-    {
-      "type": "product",
-      "slug": "200nm-ryobi-visseuse-chocs-18v-one-test-avis",
-      "filePath": "data\\products\\par-type\\perceuse-a-choc\\b084xwqc4w.json",
-      "publishAt": "2026-01-12T08:00:00.000Z"
-    },
-    {
-      "type": "product",
-      "slug": "320nm-teeno-cle-chocs-brushless-sans-test-avis",
-      "filePath": "data\\products\\par-type\\perceuse-a-choc\\b08lq8lqkz.json",
-      "publishAt": "2026-01-12T08:00:00.000Z"
-    },
-    {
-      "type": "product",
-      "slug": "worx-wx272-9-cle-chocs-sans-fil-test-avis",
-      "filePath": "data\\products\\par-type\\perceuse-a-choc\\b09gw62zjn.json",
-      "publishAt": "2026-01-12T08:00:00.000Z"
-    },
-    {
-      "type": "product",
-      "slug": "dewalt-visseuse-chocs-18v-brushless-dcf850n-test-avis",
-      "filePath": "data\\products\\par-type\\perceuse-a-choc\\b0b1dkzcf5.json",
-      "publishAt": "2026-01-13T08:00:00.000Z"
-    },
-    {
-      "type": "product",
-      "slug": "700n-m-cle-chocs-sans-fil-brushless-test-avis",
-      "filePath": "data\\products\\par-type\\perceuse-a-choc\\b0cnpx4xsy.json",
-      "publishAt": "2026-01-13T08:00:00.000Z"
-    },
-    {
-      "type": "product",
-      "slug": "protmex-cle-chocs-sans-fil-brushless-test-avis",
-      "filePath": "data\\products\\par-type\\perceuse-a-choc\\b0d2kww5dq.json",
-      "publishAt": "2026-01-13T08:00:00.000Z"
-    },
-    {
-      "type": "product",
-      "slug": "einhell-tp-ci-18-220-visseuse-chocs-18v-test-avis",
-      "filePath": "data\\products\\par-type\\perceuse-a-choc\\b0dblb8l1p.json",
-      "publishAt": "2026-01-13T08:00:00.000Z"
-    },
-    {
-      "type": "product",
-      "slug": "support-vertical-dremel-220-precision-test-avis",
-      "filePath": "data\\products\\par-type\\perceuse-a-colonne\\b0012rqg94.json",
-      "publishAt": "2026-01-13T08:00:00.000Z"
-    },
-    {
-      "type": "product",
-      "slug": "wolfcraft-5027000-support-percage-butee-profondeur-test-avis",
-      "filePath": "data\\products\\par-type\\perceuse-a-colonne\\b003twvbea.json",
-      "publishAt": "2026-01-14T08:00:00.000Z"
-    },
-    {
-      "type": "product",
-      "slug": "bosch-710w-pbd-perceuse-colonne-precision-test-avis",
-      "filePath": "data\\products\\par-type\\perceuse-a-colonne\\b005oqek9w.json",
-      "publishAt": "2026-01-14T08:00:00.000Z"
-    },
-    {
-      "type": "product",
-      "slug": "dp16sl-scheppach-perceuse-etabli-500w-etau-test-avis",
-      "filePath": "data\\products\\par-type\\perceuse-a-colonne\\b0126j1bz0.json",
-      "publishAt": "2026-01-14T08:00:00.000Z"
-    },
-    {
-      "type": "product",
-      "slug": "rdp102l-ryobi-perceuse-colonne-390w-laser-test-avis",
-      "filePath": "data\\products\\par-type\\perceuse-a-colonne\\b073hf6d42.json",
-      "publishAt": "2026-01-14T08:00:00.000Z"
-    },
-    {
-      "type": "product",
-      "slug": "dp16vls-scheppach-perceuse-colonne-etabli-etau-test-avis",
-      "filePath": "data\\products\\par-type\\perceuse-a-colonne\\b07sc717lp.json",
-      "publishAt": "2026-01-14T08:00:00.000Z"
-    },
-    {
-      "type": "product",
-      "slug": "bosch-600w-gsb-perceuse-percussion-13mm-test-avis",
-      "filePath": "data\\products\\par-type\\perceuse-a-percussion\\b000ebn174.json",
-      "publishAt": "2026-01-15T08:00:00.000Z"
-    },
-    {
-      "type": "product",
-      "slug": "bosch-pro-gsb-perceuse-percussion-test-avis",
-      "filePath": "data\\products\\par-type\\perceuse-a-percussion\\b001pmios2.json",
-      "publishAt": "2026-01-15T08:00:00.000Z"
-    },
-    {
-      "type": "product",
-      "slug": "1010w-einhell-perceuse-percussion-th-id-1000-test-avis",
-      "filePath": "data\\products\\par-type\\perceuse-a-percussion\\b00ht94xf8.json",
-      "publishAt": "2026-01-15T08:00:00.000Z"
-    },
-    {
-      "type": "product",
-      "slug": "710w-perceuse-percussion-makita-hp1631kx3-kit-test-avis",
-      "filePath": "data\\products\\par-type\\perceuse-a-percussion\\b01gtmiikq.json",
-      "publishAt": "2026-01-15T08:00:00.000Z"
-    },
-    {
-      "type": "product",
-      "slug": "60nm-einhell-tp-cd-li-i-18v-percussion-test-avis",
-      "filePath": "data\\products\\par-type\\perceuse-a-percussion\\b01n6y6g16.json",
-      "publishAt": "2026-01-15T08:00:00.000Z"
-    },
-    {
-      "type": "product",
-      "slug": "bosch-900w-advancedimpact-900-perceuse-filaire-test-avis",
-      "filePath": "data\\products\\par-type\\perceuse-a-percussion\\b06xr3djrz.json",
-      "publishAt": "2026-01-16T08:00:00.000Z"
-    },
-    {
-      "type": "product",
-      "slug": "bosch-universalimpact-800-perceuse-percussion-test-avis",
-      "filePath": "data\\products\\par-type\\perceuse-a-percussion\\b06xr5fvw3.json",
-      "publishAt": "2026-01-16T08:00:00.000Z"
-    },
-    {
-      "type": "product",
-      "slug": "bosch-1100w-professional-perceuse-gsb-24-2-test-avis",
-      "filePath": "data\\products\\par-type\\perceuse-a-percussion\\b07cywkznd.json",
-      "publishAt": "2026-01-16T08:00:00.000Z"
-    },
-    {
-      "type": "product",
-      "slug": "bosch-pro-gsb-18v-21-perceuse-visseuse-test-avis",
-      "filePath": "data\\products\\par-type\\perceuse-a-percussion\\b07fwtkxjm.json",
-      "publishAt": "2026-01-16T08:00:00.000Z"
-    },
-    {
-      "type": "product",
-      "slug": "710w-black-decker-perceuse-percussion-filaire-beh710k-test-a",
-      "filePath": "data\\products\\par-type\\perceuse-a-percussion\\b07gz4bwz2.json",
-      "publishAt": "2026-01-16T08:00:00.000Z"
-    },
-    {
-      "type": "product",
-      "slug": "850w-perceuse-percussion-black-decker-beh850k-qs-test-avis",
-      "filePath": "data\\products\\par-type\\perceuse-a-percussion\\b07kgl5ds9.json",
-      "publishAt": "2026-01-17T08:00:00.000Z"
-    },
-    {
-      "type": "product",
-      "slug": "850w-black-decker-marteau-perforateur-mandrin-sans-test-avis",
-      "filePath": "data\\products\\par-type\\perceuse-a-percussion\\b07n17jk8p.json",
-      "publishAt": "2026-01-17T08:00:00.000Z"
-    },
-    {
-      "type": "product",
-      "slug": "720w-einhell-perceuse-percussion-tc-id-720-1-test-avis",
-      "filePath": "data\\products\\par-type\\perceuse-a-percussion\\b0853sgr4v.json",
-      "publishAt": "2026-01-17T08:00:00.000Z"
-    },
-    {
-      "type": "product",
-      "slug": "bosch-professionnel-perforateur-gbh-2-21-sds-test-avis",
-      "filePath": "data\\products\\par-type\\perceuse-a-percussion\\b08xwn9h9n.json",
-      "publishAt": "2026-01-17T08:00:00.000Z"
-    },
-    {
-      "type": "product",
-      "slug": "1500w-eneacro-marteau-perforateur-sds-plus-anti-vibration-te",
-      "filePath": "data\\products\\par-type\\perceuse-a-percussion\\b08zdgzk6n.json",
-      "publishAt": "2026-01-17T08:00:00.000Z"
-    },
-    {
-      "type": "product",
-      "slug": "bosch-perceuse-percussion-sans-fil-universalimpact-test-avis",
-      "filePath": "data\\products\\par-type\\perceuse-a-percussion\\b09877wfm6.json",
-      "publishAt": "2026-01-18T08:00:00.000Z"
-    },
-    {
-      "type": "product",
-      "slug": "bosch-630w-easyimpact-630-perceuse-percussion-test-avis",
-      "filePath": "data\\products\\par-type\\perceuse-a-percussion\\b098jxs6hc.json",
-      "publishAt": "2026-01-18T08:00:00.000Z"
-    },
-    {
-      "type": "product",
-      "slug": "worx-800w-perceuse-percussion-filaire-wx328-test-avis",
-      "filePath": "data\\products\\par-type\\perceuse-a-percussion\\b0btdtzlg3.json",
-      "publishAt": "2026-01-18T08:00:00.000Z"
-    },
-    {
-      "type": "product",
-      "slug": "45nm-perceuse-visseuse-sans-fil-21v-test-avis",
-      "filePath": "data\\products\\par-type\\perceuse-a-percussion\\b0c6dzln5p.json",
-      "publishAt": "2026-01-18T08:00:00.000Z"
-    },
-    {
-      "type": "product",
-      "slug": "780w-perforateur-burineur-sds-plus-makita-hr2470-test-avis",
-      "filePath": "data\\products\\par-type\\perceuse-burineur\\b001349soq.json",
-      "publishAt": "2026-01-18T08:00:00.000Z"
-    },
-    {
-      "type": "product",
-      "slug": "bosch-perforateur-universal-pbh-2500-sre-test-avis",
-      "filePath": "data\\products\\par-type\\perceuse-burineur\\b0087ottb2.json",
-      "publishAt": "2026-01-19T08:00:00.000Z"
-    },
-    {
-      "type": "product",
-      "slug": "perforateur-burineur-sds-plus-18v-lxt-makita-test-avis",
-      "filePath": "data\\products\\par-type\\perceuse-burineur\\b00gr0b31c.json",
-      "publishAt": "2026-01-19T08:00:00.000Z"
-    },
-    {
-      "type": "product",
-      "slug": "perforateur-burineur-sds-18v-makita-dhr243z-test-avis",
-      "filePath": "data\\products\\par-type\\perceuse-burineur\\b00hod3ajy.json",
-      "publishAt": "2026-01-19T08:00:00.000Z"
-    },
-    {
-      "type": "product",
-      "slug": "einhell-marteau-perforateur-th-rh-1600-sds-test-avis",
-      "filePath": "data\\products\\par-type\\perceuse-burineur\\b00iyeexuc.json",
-      "publishAt": "2026-01-19T08:00:00.000Z"
-    },
-    {
-      "type": "product",
-      "slug": "einhell-marteau-perforateur-tc-rh-900-sds-test-avis",
-      "filePath": "data\\products\\par-type\\perceuse-burineur\\b00iyeey0q.json",
-      "publishAt": "2026-01-19T08:00:00.000Z"
-    },
-    {
-      "type": "product",
-      "slug": "ryobi-perforateur-sds-18v-one-r18sds-0-test-avis",
-      "filePath": "data\\products\\par-type\\perceuse-burineur\\b00veu9jzc.json",
-      "publishAt": "2026-01-20T08:00:00.000Z"
-    },
-    {
-      "type": "product",
-      "slug": "24mm-dewalt-perforateur-sds-plus-brushless-18v-test-avis",
-      "filePath": "data\\products\\par-type\\perceuse-burineur\\b00wb1pldm.json",
-      "publishAt": "2026-01-20T08:00:00.000Z"
-    },
-    {
-      "type": "product",
-      "slug": "bosch-professional-perforateur-gbh-2-28-test-avis",
-      "filePath": "data\\products\\par-type\\perceuse-burineur\\b01lya4ms1.json",
-      "publishAt": "2026-01-20T08:00:00.000Z"
-    },
-    {
-      "type": "product",
-      "slug": "bosch-pro-830w-perforateur-gbh-2-26-test-avis",
-      "filePath": "data\\products\\par-type\\perceuse-burineur\\b01m07y8ir.json",
-      "publishAt": "2026-01-20T08:00:00.000Z"
-    },
-    {
-      "type": "product",
-      "slug": "perforateur-sds-plus-makita-dhr171z-18v-lxt-test-avis",
-      "filePath": "data\\products\\par-type\\perceuse-burineur\\b0759bcvk9.json",
-      "publishAt": "2026-01-20T08:00:00.000Z"
-    },
-    {
-      "type": "product",
-      "slug": "einhell-marteau-perforateur-te-rh-kit-sds-plus-test-avis",
-      "filePath": "data\\products\\par-type\\perceuse-burineur\\b08c7wf3t3.json",
-      "publishAt": "2026-01-21T08:00:00.000Z"
-    },
-    {
-      "type": "product",
-      "slug": "bosch-professional-perforateur-gbh-2-21-sds-test-avis",
-      "filePath": "data\\products\\par-type\\perceuse-burineur\\b08x6svrrc.json",
-      "publishAt": "2026-01-21T08:00:00.000Z"
-    },
-    {
-      "type": "product",
-      "slug": "einhell-marteau-perforateur-tc-rh-620-kit-test-avis",
-      "filePath": "data\\products\\par-type\\perceuse-burineur\\b09nny1zf6.json",
-      "publishAt": "2026-01-21T08:00:00.000Z"
-    },
-    {
-      "type": "product",
-      "slug": "102mm-wiltec-foret-diamant-carotteuse-sec-test-avis",
-      "filePath": "data\\products\\par-type\\perceuse-carotteuse\\b07mmvlt88.json",
-      "publishAt": "2026-01-21T08:00:00.000Z"
-    },
-    {
-      "type": "product",
-      "slug": "dewalt-adaptateur-angle-droit-flextorq-test-avis",
-      "filePath": "data\\products\\par-type\\perceuse-d-angle\\b08k9c5mcd.json",
-      "publishAt": "2026-01-21T08:00:00.000Z"
-    },
-    {
-      "type": "product",
-      "slug": "bosch-pro-perceuse-visseuse-gsr-12v-15-amazon-test-avis",
-      "filePath": "data\\products\\par-type\\perceuse-visseuse\\b015wgdx6e.json",
-      "publishAt": "2026-01-22T08:00:00.000Z"
-    },
-    {
-      "type": "product",
-      "slug": "makita-ddf482z-perceuse-visseuse-18v-test-avis",
-      "filePath": "data\\products\\par-type\\perceuse-visseuse\\b01bpymnhw.json",
-      "publishAt": "2026-01-22T08:00:00.000Z"
-    },
-    {
-      "type": "product",
-      "slug": "perceuse-visseuse-makita-ddf482rfj-18v-lxt-test-avis",
-      "filePath": "data\\products\\par-type\\perceuse-visseuse\\b01i5aaivw.json",
-      "publishAt": "2026-01-22T08:00:00.000Z"
-    },
-    {
-      "type": "product",
-      "slug": "bdcdc18bafc-qw-black-decker-perceuse-visseuse-sans-fil-18v-t",
-      "filePath": "data\\products\\par-type\\perceuse-visseuse\\b01n1njizq.json",
-      "publishAt": "2026-01-22T08:00:00.000Z"
-    },
-    {
-      "type": "product",
-      "slug": "37nm-black-decker-perceuse-visseuse-18v-bcd001c1-test-avis",
-      "filePath": "data\\products\\par-type\\perceuse-visseuse\\b07n8yllg7.json",
-      "publishAt": "2026-01-22T08:00:00.000Z"
-    },
-    {
-      "type": "product",
-      "slug": "makita-hp333dsax1-perceuse-visseuse-percussion-12v-test-avis",
-      "filePath": "data\\products\\par-type\\perceuse-visseuse\\b07rb6cqvs.json",
-      "publishAt": "2026-01-23T08:00:00.000Z"
-    },
-    {
-      "type": "product",
-      "slug": "bosch-universaldrill-18v-perceuse-visseuse-batteries-test-av",
-      "filePath": "data\\products\\par-type\\perceuse-visseuse\\b08lp6mb7h.json",
-      "publishAt": "2026-01-23T08:00:00.000Z"
-    },
-    {
-      "type": "product",
-      "slug": "bosch-perceuse-percussion-electrique-easyimpact-600-test-avi",
-      "filePath": "data\\products\\par-type\\perceuse-visseuse\\b092znhv8k.json",
-      "publishAt": "2026-01-23T08:00:00.000Z"
-    },
-    {
-      "type": "product",
-      "slug": "40nm-einhell-perceuse-visseuse-te-cd-18-40-test-avis",
-      "filePath": "data\\products\\par-type\\perceuse-visseuse\\b0987w5vk6.json",
-      "publishAt": "2026-01-23T08:00:00.000Z"
-    },
-    {
-      "type": "product",
-      "slug": "bosch-universalimpact-18v-60-perceuse-percussion-test-avis",
-      "filePath": "data\\products\\par-type\\perceuse-visseuse\\b09mtpgvbh.json",
-      "publishAt": "2026-01-23T08:00:00.000Z"
-    },
-    {
-      "type": "product",
-      "slug": "bosch-perceuse-visseuse-easyimpact-18v-40-test-avis",
-      "filePath": "data\\products\\par-type\\perceuse-visseuse\\b09plkvrt6.json",
-      "publishAt": "2026-01-24T08:00:00.000Z"
-    },
-    {
-      "type": "product",
-      "slug": "bosch-easydrill-18v-40-perceuse-visseuse-2x2ah-test-avis",
-      "filePath": "data\\products\\par-type\\perceuse-visseuse\\b09pllhs2p.json",
-      "publishAt": "2026-01-24T08:00:00.000Z"
-    },
-    {
-      "type": "product",
-      "slug": "perceuse-percussion-makita-dhp482rfx9-18v-lxt-test-avis",
-      "filePath": "data\\products\\par-type\\perceuse-visseuse\\b09s7yqv7k.json",
-      "publishAt": "2026-01-24T08:00:00.000Z"
-    },
-    {
-      "type": "product",
-      "slug": "42nm-perceuse-visseuse-sans-fil-20v-test-avis",
-      "filePath": "data\\products\\par-type\\perceuse-visseuse\\b0b62snm2q.json",
-      "publishAt": "2026-01-24T08:00:00.000Z"
-    },
-    {
-      "type": "product",
-      "slug": "45nm-perceuse-visseuse-sans-fil-21v-test-avis",
-      "filePath": "data\\products\\par-type\\perceuse-visseuse\\b0cftk2sqd.json",
-      "publishAt": "2026-01-24T08:00:00.000Z"
-    },
-    {
-      "type": "product",
-      "slug": "dekopro-perceuse-visseuse-20v-rose-kit-test-avis",
-      "filePath": "data\\products\\par-type\\perceuse-visseuse\\b0ffsblh4d.json",
-      "publishAt": "2026-01-25T08:00:00.000Z"
-    },
-    {
-      "type": "product",
-      "slug": "deko-mallette-outils-complete-perceuse-visseuse-test-avis",
-      "filePath": "data\\products\\par-usage\\perceuse-de-bricolage\\b0d5xgrdpy.json",
-      "publishAt": "2026-01-25T08:00:00.000Z"
-    },
-    {
-      "type": "product",
-      "slug": "bosch-gsr-12v-35-perceuse-visseuse-flexiclick-test-avis",
-      "filePath": "data\\products\\par-usage\\perceuse-pour-charpente\\b0bs9t2xy1.json",
-      "publishAt": "2026-01-25T08:00:00.000Z"
-    },
-    {
-      "type": "product",
-      "slug": "bosch-advancedimpact-perceuse-visseuse-percussion-test-avis",
-      "filePath": "data\\products\\par-usage\\perceuse-pour-debutant\\b08gq7tmcn.json",
-      "publishAt": "2026-01-25T08:00:00.000Z"
-    },
-    {
-      "type": "product",
-      "slug": "tarieres-syitcun-lot-visseuse-plantation-jardin-test-avis",
-      "filePath": "data\\products\\par-usage\\perceuse-pour-debutant\\b0cmgnm1lf.json",
-      "publishAt": "2026-01-25T08:00:00.000Z"
-    },
-    {
-      "type": "product",
-      "slug": "worx-wx177-switchdriver-2-0-20v-brushless-test-avis",
-      "filePath": "data\\products\\par-usage\\perceuse-pour-electronique\\b09vlw6r3d.json",
-      "publishAt": "2026-01-26T08:00:00.000Z"
-    },
-    {
-      "type": "product",
-      "slug": "bosch-professional-tournevis-sans-fil-test-avis",
-      "filePath": "data\\products\\par-usage\\perceuse-pour-electronique\\b0d6rk261x.json",
-      "publishAt": "2026-01-26T08:00:00.000Z"
-    },
-    {
-      "type": "product",
-      "slug": "1250w-einhell-marteau-perforateur-te-rh-sds-plus-test-avis",
-      "filePath": "data\\products\\par-usage\\perceuse-professionnelle\\b00lhx6pki.json",
-      "publishAt": "2026-01-26T08:00:00.000Z"
-    },
-    {
-      "type": "product",
-      "slug": "bl1815n-batterie-makita-18v-li-ion-1-5ah-test-avis",
-      "filePath": "data\\products\\pieces-et-accessoires\\batteries-pour-perceuse\\b00ev0d9c6.json",
-      "publishAt": "2026-01-26T08:00:00.000Z"
-    },
-    {
-      "type": "product",
-      "slug": "bosch-chargeur-professional-18v-gba-2-0-test-avis",
-      "filePath": "data\\products\\pieces-et-accessoires\\batteries-pour-perceuse\\b00famadxw.json",
-      "publishAt": "2026-01-26T08:00:00.000Z"
-    },
-    {
-      "type": "product",
-      "slug": "bosch-pro-batterie-gba-18v-5-0ah-test-avis",
-      "filePath": "data\\products\\pieces-et-accessoires\\batteries-pour-perceuse\\b00iki352e.json",
-      "publishAt": "2026-01-27T08:00:00.000Z"
-    },
-    {
-      "type": "product",
-      "slug": "ryobi-batterie-18v-2-5ah-outil-one-test-avis",
-      "filePath": "data\\products\\pieces-et-accessoires\\batteries-pour-perceuse\\b00ndfx6pk.json",
-      "publishAt": "2026-01-27T08:00:00.000Z"
-    },
-    {
-      "type": "product",
-      "slug": "bdc1a15-qw-black-decker-chargeur-batterie-18v-test-avis",
-      "filePath": "data\\products\\pieces-et-accessoires\\chargeurs-pour-perceuse\\b01cim0j1w.json",
-      "publishAt": "2026-01-27T08:00:00.000Z"
-    },
-    {
-      "type": "product",
-      "slug": "worx-kit-batterie-chargeur-rapide-20v-test-avis",
-      "filePath": "data\\products\\pieces-et-accessoires\\chargeurs-pour-perceuse\\b01n6qkdyx.json",
-      "publishAt": "2026-01-27T08:00:00.000Z"
-    },
-    {
-      "type": "product",
-      "slug": "bosch-perceuse-visseuse-percussion-sans-fil-18v-40-test-avis",
-      "filePath": "data\\products\\pieces-et-accessoires\\chargeurs-pour-perceuse\\b0bckswjgj.json",
-      "publishAt": "2026-01-27T08:00:00.000Z"
-    },
-    {
-      "type": "product",
-      "slug": "bosch-fraises-carbure-pcs-bois-1-4-test-avis",
-      "filePath": "data\\products\\pieces-et-accessoires\\coffrets-et-mallettes-pour-perceuse\\b000p4is9g.json",
-      "publishAt": "2026-01-28T08:00:00.000Z"
-    },
-    {
-      "type": "product",
-      "slug": "tools-917-0779-coffret-douilles-cliquet-179-test-avis",
-      "filePath": "data\\products\\pieces-et-accessoires\\coffrets-et-mallettes-pour-perceuse\\b00degw6d6.json",
-      "publishAt": "2026-01-28T08:00:00.000Z"
-    },
-    {
-      "type": "product",
-      "slug": "metabo-set-perceuse-visseuse-18v-2x2ah-test-avis",
-      "filePath": "data\\products\\pieces-et-accessoires\\coffrets-et-mallettes-pour-perceuse\\b016zuw06a.json",
-      "publishAt": "2026-01-28T08:00:00.000Z"
-    },
-    {
       "type": "product",
-      "slug": "pro-meister-chariot-outils-156-pieces-test-avis",
-      "filePath": "data\\products\\pieces-et-accessoires\\coffrets-et-mallettes-pour-perceuse\\b01n6lb4v4.json",
-      "publishAt": "2026-01-28T08:00:00.000Z"
+      "slug": "dcd791d2-qw-dewalt-accu-boormachine-18v-test-beoordeling",
+      "filePath": "data\\products\\op-vermogen\\boormachine-18v\\b01bu0gexk.json",
+      "publishAt": "2025-11-22T08:00:00.000Z"
     },
     {
       "type": "product",
-      "slug": "workpro-kit-outils-maison-160-pieces-test-avis",
-      "filePath": "data\\products\\pieces-et-accessoires\\coffrets-et-mallettes-pour-perceuse\\b07nvd92lq.json",
-      "publishAt": "2026-01-28T08:00:00.000Z"
+      "slug": "metabo-accu-klopboormachine-test-beoordeling",
+      "filePath": "data\\products\\op-vermogen\\boormachine-18v\\b075sjh963.json",
+      "publishAt": "2025-11-22T08:00:00.000Z"
     },
     {
       "type": "product",
-      "slug": "tresko-boite-outils-949-chrome-vanadium-test-avis",
-      "filePath": "data\\products\\pieces-et-accessoires\\coffrets-et-mallettes-pour-perceuse\\b07ylvsxdt.json",
-      "publishAt": "2026-01-29T08:00:00.000Z"
+      "slug": "bosch-gsr-18v-21-accu-boormachine-set-test-beoordeling",
+      "filePath": "data\\products\\op-vermogen\\boormachine-18v\\b087d5vpvr.json",
+      "publishAt": "2025-11-22T08:00:00.000Z"
     },
     {
       "type": "product",
-      "slug": "sundpey-mallette-outils-257-pieces-complete-test-avis",
-      "filePath": "data\\products\\pieces-et-accessoires\\coffrets-et-mallettes-pour-perceuse\\b09p2z2chg.json",
-      "publishAt": "2026-01-29T08:00:00.000Z"
+      "slug": "hychika-18v-accuboormachine-2-0-accu-set-test-beoordeling",
+      "filePath": "data\\products\\op-vermogen\\boormachine-18v\\b088jxz55t.json",
+      "publishAt": "2025-11-22T08:00:00.000Z"
     },
     {
       "type": "product",
-      "slug": "deko-caisse-outil-perceuse-visseuse-multifonction-test-avis",
-      "filePath": "data\\products\\pieces-et-accessoires\\coffrets-et-mallettes-pour-perceuse\\b0bqb4mkd5.json",
-      "publishAt": "2026-01-29T08:00:00.000Z"
+      "slug": "bosch-gsb-12v-35-accuschroefklopboormachine-l-boxx-test-beoo",
+      "filePath": "data\\products\\op-vermogen\\boormachine-compact\\b08gkxtzwg.json",
+      "publishAt": "2025-11-22T08:00:00.000Z"
     }
   ]
 }

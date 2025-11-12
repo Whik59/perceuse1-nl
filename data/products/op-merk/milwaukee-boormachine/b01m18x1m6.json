@@ -1,0 +1,43 @@
+{
+  "productId": "B01M18X1M6",
+  "name": "Milwaukee - Boorhamer SDS-Plus FUEL 12 V Li-Ion 6.0 Ah 1.1 J met HD Box - M12 CH-602X",
+  "slug": "milwaukee-boorhamer-sds-plus-fuel-12-v-li-ion-60-a",
+  "description": "Milwaukee - Boorhamer SDS-Plus FUEL 12 V Li-Ion 6.0 Ah 1.1 J met HD Box - M12 CH-602X | Innovatieve prestaties",
+  "shortDescription": "Milwaukee - Boorhamer SDS-Plus FUEL 12 V Li-Ion 6.0 Ah 1.1 J met HD Box - M12 CH-602X",
+  "price": "391,52",
+  "compareAtPrice": 450,
+  "images": [
+    "https://m.media-amazon.com/images/I/41AH8AvLD-L._AC_SL1000_.jpg",
+    "https://m.media-amazon.com/images/I/31VjM0VMtRL._AC_.jpg"
+  ],
+  "videos": [],
+  "category": "Milwaukee Boormachine",
+  "tags": [
+    "merk: milwaukee",
+    "milwaukee boormachine"
+  ],
+  "amazonUrl": "https://amazon.nl/dp/B01M18X1M6/?tag=clickclickh0a-21",
+  "amazonASIN": "B01M18X1M6",
+  "affiliateId": "clickclickh0a-21",
+  "originalAmazonTitle": "Milwaukee - Boorhamer SDS-Plus FUEL 12 V Li-Ion 6.0 Ah 1.1 J met HD Box - M12 CH-602X",
+  "amazonPrice": "391,52€",
+  "amazonRating": 5.0,
+  "amazonReviewCount": 1,
+  "brand": "Merk: Milwaukee",
+  "seo": {
+    "title": "",
+    "description": "",
+    "keywords": []
+  },
+  "reviews": {
+    "averageRating": 5.0,
+    "totalReviews": 1,
+    "breakdown": {
+      "5": 60,
+      "4": 25,
+      "3": 10,
+      "2": 3,
+      "1": 2
+    }
+  }
+}

@@ -3,6 +3,7 @@
 import React, { useEffect, useMemo, useState } from 'react';
 import { ChevronDown, ChevronUp, Sparkles } from 'lucide-react';
 import { useSmartLinking } from '../lib/useSmartLinking';
+import { getString } from '../lib/utils';
 
 interface CategoryContentAccordionProps {
   html: string;
@@ -186,7 +187,7 @@ const CategoryContentAccordion: React.FC<CategoryContentAccordionProps> = ({
                     </h3>
                     {!isOpen && (
                       <span className="text-xs font-medium text-orange-600 mt-1 group-hover:underline">
-                        Cliquez pour afficher le contenu
+                        {getString('categories.clickToShowContent')}
                       </span>
                     )}
                   </div>

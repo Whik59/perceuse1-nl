@@ -15,7 +15,7 @@ interface CacheOptions {
 
 // Default TTL values (in milliseconds)
 const DEFAULT_TTL = {
-  categories: 24 * 60 * 60 * 1000, // 24 hours
+  categories: 1 * 60 * 60 * 1000, // 1 hour (reduced from 24 hours to prevent stale cache)
   products: 2 * 60 * 60 * 1000, // 2 hours
   categoryProducts: 1 * 60 * 60 * 1000, // 1 hour
   search: 30 * 60 * 1000, // 30 minutes
@@ -45,6 +45,19 @@ export function useDataCache<T>(options: CacheOptions) {
         return null;
       }
 
+      // For categories, check if there's a version mismatch
+      if (cacheKey.startsWith('categories')) {
+        const versionKey = 'categories_version';
+        const storedVersion = localStorage.getItem(versionKey);
+        const currentVersion = localStorage.getItem('categories_api_version');
+        
+        // If versions don't match, invalidate cache
+        if (currentVersion && storedVersion !== currentVersion) {
+          localStorage.removeItem(cacheKey);
+          return null;
+        }
+      }
+
       return cacheItem.data;
     } catch (error) {
       console.error('Error reading cache:', error);
@@ -61,6 +74,13 @@ export function useDataCache<T>(options: CacheOptions) {
         ttl: customTtl || ttl,
       };
       localStorage.setItem(cacheKey, JSON.stringify(cacheItem));
+      
+      // For categories, store the version
+      if (cacheKey.startsWith('categories')) {
+        const versionKey = 'categories_version';
+        const currentVersion = localStorage.getItem('categories_api_version') || Date.now().toString();
+        localStorage.setItem(versionKey, currentVersion);
+      }
     } catch (error) {
       console.error('Error setting cache:', error);
     }

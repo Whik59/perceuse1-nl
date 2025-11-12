@@ -1,0 +1,42 @@
+{
+  "productId": "B01MSMXVPC",
+  "name": "Black+Decker BDCHD18S32-QW klopboormachine",
+  "slug": "blackdecker-bdchd18s32-qw-klopboormachine",
+  "description": "Extreme compactheid en lichtheid: Motor Ultra Compact | Licht en krachtig | Modern design en verleidelijk",
+  "shortDescription": "Black+Decker BDCHD18S32-QW klopboormachine",
+  "price": "104,81",
+  "compareAtPrice": 120,
+  "images": [
+    "https://m.media-amazon.com/images/I/51nmpcAcBsL._AC_UL320_.jpg"
+  ],
+  "videos": [],
+  "category": "Boormachines voor Thuisgebruik (Doe-het-zelf)",
+  "tags": [
+    "merk: black+decker",
+    "boormachines voor thuisgebruik (doe-het-zelf)"
+  ],
+  "amazonUrl": "https://amazon.nl/dp/B01MSMXVPC/?tag=clickclickh0a-21",
+  "amazonASIN": "B01MSMXVPC",
+  "affiliateId": "clickclickh0a-21",
+  "originalAmazonTitle": "Black+Decker BDCHD18S32-QW klopboormachine",
+  "amazonPrice": "104,81€",
+  "amazonRating": 4.2,
+  "amazonReviewCount": 55,
+  "brand": "Merk: BLACK+DECKER",
+  "seo": {
+    "title": "",
+    "description": "",
+    "keywords": []
+  },
+  "reviews": {
+    "averageRating": 4.2,
+    "totalReviews": 55,
+    "breakdown": {
+      "5": 60,
+      "4": 25,
+      "3": 10,
+      "2": 3,
+      "1": 2
+    }
+  }
+}

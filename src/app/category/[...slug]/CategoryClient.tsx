@@ -511,7 +511,7 @@ const CategoryClient: React.FC<CategoryClientProps> = ({ category, categories, p
                         >
                           <div>
                             <p className="text-xs uppercase tracking-wide text-emerald-500 font-semibold">
-                              {`Réponse experte ${index + 1}`}
+                              {getString('categoryPage.expertAnswer', { index: (index + 1).toString() })}
                             </p>
                             <h3 className="text-base sm:text-lg font-semibold text-slate-900 leading-snug">
                               {faq.question}

@@ -89,7 +89,7 @@ const BuyingGuide: React.FC<BuyingGuideProps> = ({ title, sections }) => {
                     </h3>
                     {!isOpen && (
                       <span className="text-xs font-medium text-orange-600 mt-1 group-hover:underline">
-                        Cliquez pour afficher le conseil
+                        {getString('categories.clickToShowAdvice')}
                       </span>
                     )}
                   </div>

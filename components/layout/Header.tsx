@@ -111,7 +111,7 @@ const MobileRotatingBanner: React.FC = () => {
     {
       icon: <Tag className="w-4 h-4 text-yellow-400" />,
       content: (
-        <span className="text-sm font-bold text-white">-30% sur tous les produits</span>
+        <span className="text-sm font-bold text-white">{getString('banner.discountAllProducts')}</span>
       )
     },
     {
@@ -181,7 +181,7 @@ const Header: React.FC<HeaderProps> = ({
   const [subcategoryProducts, setSubcategoryProducts] = useState<Record<number, Product | null>>({});
 
   // Use cached categories data
-  const { data: cachedCategories, fetchData: fetchCategories } = useCategories();
+  const { data: cachedCategories, fetchData: fetchCategories, invalidateCache } = useCategories();
   // Treat empty array as "not provided" - use cached or fetch
   const categories = (propCategories && propCategories.length > 0) ? propCategories : (cachedCategories || []);
 
@@ -191,10 +191,41 @@ const Header: React.FC<HeaderProps> = ({
       fetchCategories(async () => {
         const response = await fetch('/api/categories');
         if (!response.ok) throw new Error('Failed to fetch categories');
+        
+        // Store the version from response header for cache invalidation
+        const version = response.headers.get('X-Categories-Version');
+        if (version) {
+          localStorage.setItem('categories_api_version', version);
+        }
+        
         return response.json();
       });
+    } else if (cachedCategories && (!propCategories || propCategories.length === 0)) {
+      // Check if we need to refresh the cache by checking version
+      fetch('/api/categories', { method: 'HEAD' })
+        .then(response => {
+          const newVersion = response.headers.get('X-Categories-Version');
+          const storedVersion = localStorage.getItem('categories_api_version');
+          
+          // If versions don't match, invalidate and refetch
+          if (newVersion && storedVersion && newVersion !== storedVersion) {
+            invalidateCache();
+            fetchCategories(async () => {
+              const fullResponse = await fetch('/api/categories');
+              if (!fullResponse.ok) throw new Error('Failed to fetch categories');
+              const version = fullResponse.headers.get('X-Categories-Version');
+              if (version) {
+                localStorage.setItem('categories_api_version', version);
+              }
+              return fullResponse.json();
+            });
+          }
+        })
+        .catch(() => {
+          // Silently fail version check, don't break the app
+        });
     }
-  }, [cachedCategories, propCategories, fetchCategories]);
+  }, [cachedCategories, propCategories, fetchCategories, invalidateCache]);
 
   // Enhanced dropdown hover handlers with delay
   const handleDropdownEnter = (categoryId: number) => {
@@ -755,7 +786,7 @@ const Header: React.FC<HeaderProps> = ({
                                 href={`/category/${category.slug}`}
                                 className="flex items-center justify-between text-sm font-medium text-gray-700 hover:text-gray-900 transition-colors"
                               >
-                                <span>{getString('categoriesPage.viewAll') || 'Voir toutes les sous-catégories'}</span>
+                                <span>{getString('categories.viewAllSubcategories')}</span>
                                 <svg className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" strokeWidth={2}>
                                   <path strokeLinecap="round" strokeLinejoin="round" d="M9 5l7 7-7 7" />
                                 </svg>

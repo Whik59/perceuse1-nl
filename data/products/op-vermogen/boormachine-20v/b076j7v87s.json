@@ -1,0 +1,45 @@
+{
+  "productId": "B076J7V87S",
+  "name": "accu-slagboorschroevendraaier 20v",
+  "slug": "accu-slagboorschroevendraaier-20v",
+  "description": "Accu 20 V/2 Ah lithium-ion slagmoersleutel",
+  "shortDescription": "accu-slagboorschroevendraaier 20v",
+  "price": "119,00",
+  "compareAtPrice": 136,
+  "images": [
+    "https://m.media-amazon.com/images/I/51r6ufi9u0L._AC_SL1024_.jpg",
+    "https://m.media-amazon.com/images/I/61U4hG8J5HL._AC_SL1024_.jpg",
+    "https://m.media-amazon.com/images/I/41iPfUMvaxL._AC_.jpg",
+    "https://m.media-amazon.com/images/I/41CFoORxYpL._AC_.jpg"
+  ],
+  "videos": [],
+  "category": "Boormachine 20V",
+  "tags": [
+    "merk: parkside",
+    "boormachine 20v"
+  ],
+  "amazonUrl": "https://amazon.nl/dp/B076J7V87S/?tag=clickclickh0a-21",
+  "amazonASIN": "B076J7V87S",
+  "affiliateId": "clickclickh0a-21",
+  "originalAmazonTitle": "accu-slagboorschroevendraaier 20v",
+  "amazonPrice": "119,00€",
+  "amazonRating": 0,
+  "amazonReviewCount": 42,
+  "brand": "Merk: Parkside",
+  "seo": {
+    "title": "",
+    "description": "",
+    "keywords": []
+  },
+  "reviews": {
+    "averageRating": 0,
+    "totalReviews": 42,
+    "breakdown": {
+      "5": 60,
+      "4": 25,
+      "3": 10,
+      "2": 3,
+      "1": 2
+    }
+  }
+}

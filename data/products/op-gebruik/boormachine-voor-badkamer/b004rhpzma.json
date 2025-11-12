@@ -1,0 +1,46 @@
+{
+  "productId": "B004RHPZMA",
+  "name": "Proxxon BV 2000 20002 Boormachine",
+  "slug": "proxxon-bv-2000-20002-boormachine",
+  "description": "Originele PROXXON kwaliteit | Duurzaam en robuust",
+  "shortDescription": "Proxxon BV 2000 20002 Boormachine",
+  "price": "185,77",
+  "compareAtPrice": 213,
+  "images": [
+    "https://m.media-amazon.com/images/I/61KjWXI-klL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/616L1EIce2L._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/71pPXAxpQIL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/31Q-kSstQ7L._AC_.jpg",
+    "https://m.media-amazon.com/images/I/31+E2yo7CML._AC_.jpg"
+  ],
+  "videos": [],
+  "category": "Boormachine voor Badkamer & Tegels",
+  "tags": [
+    "merk: proxxon",
+    "boormachine voor badkamer & tegels"
+  ],
+  "amazonUrl": "https://amazon.nl/dp/B004RHPZMA/?tag=clickclickh0a-21",
+  "amazonASIN": "B004RHPZMA",
+  "affiliateId": "clickclickh0a-21",
+  "originalAmazonTitle": "Proxxon BV 2000 20002 Boormachine",
+  "amazonPrice": "185,77€",
+  "amazonRating": 4.0,
+  "amazonReviewCount": 4,
+  "brand": "Merk: PROXXON",
+  "seo": {
+    "title": "",
+    "description": "",
+    "keywords": []
+  },
+  "reviews": {
+    "averageRating": 4.0,
+    "totalReviews": 4,
+    "breakdown": {
+      "5": 60,
+      "4": 25,
+      "3": 10,
+      "2": 3,
+      "1": 2
+    }
+  }
+}

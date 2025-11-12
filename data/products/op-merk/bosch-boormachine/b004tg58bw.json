@@ -1,0 +1,42 @@
+{
+  "productId": "B004TG58BW",
+  "name": "Bosch Professional handgreep voor klopboormachines, geschikt voor GSB, 2602025190",
+  "slug": "bosch-professional-handgreep-voor-klopboormachines",
+  "description": "Compatibel met klopboormachines.",
+  "shortDescription": "Bosch Professional handgreep voor klopboormachines, geschikt voor GSB, 2602025190",
+  "price": "12,18",
+  "compareAtPrice": 14,
+  "images": [
+    "https://m.media-amazon.com/images/I/51HrINhd85L._AC_UL320_.jpg"
+  ],
+  "videos": [],
+  "category": "Bosch Boormachine",
+  "tags": [
+    "merk: bosch",
+    "bosch boormachine"
+  ],
+  "amazonUrl": "https://amazon.nl/dp/B004TG58BW/?tag=clickclickh0a-21",
+  "amazonASIN": "B004TG58BW",
+  "affiliateId": "clickclickh0a-21",
+  "originalAmazonTitle": "Bosch Professional handgreep voor klopboormachines, geschikt voor GSB, 2602025190",
+  "amazonPrice": "12,18€",
+  "amazonRating": 4.2,
+  "amazonReviewCount": 48,
+  "brand": "Merk: Bosch",
+  "seo": {
+    "title": "",
+    "description": "",
+    "keywords": []
+  },
+  "reviews": {
+    "averageRating": 4.2,
+    "totalReviews": 48,
+    "breakdown": {
+      "5": 60,
+      "4": 25,
+      "3": 10,
+      "2": 3,
+      "1": 2
+    }
+  }
+}

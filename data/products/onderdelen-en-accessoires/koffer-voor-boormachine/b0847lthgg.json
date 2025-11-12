@@ -1,0 +1,46 @@
+{
+  "productId": "B0847LTHGG",
+  "name": "+ 31 andere kleuren/patronen",
+  "slug": "31-andere-kleurenpatronen",
+  "description": "",
+  "shortDescription": "+ 31 andere kleuren/patronen",
+  "price": "125,94",
+  "compareAtPrice": 144,
+  "images": [
+    "https://m.media-amazon.com/images/I/61pScJNWbgL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/71KMAa14NkL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/71utmqKLlHL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/71ZK+6verOL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/71kJX7AAZSL._AC_SL1500_.jpg"
+  ],
+  "videos": [],
+  "category": "Koffers & Tassen voor boormachine",
+  "tags": [
+    "merk: hauptstadtkoffer",
+    "koffers & tassen voor boormachine"
+  ],
+  "amazonUrl": "https://amazon.nl/dp/B0847LTHGG/?tag=clickclickh0a-21",
+  "amazonASIN": "B0847LTHGG",
+  "affiliateId": "clickclickh0a-21",
+  "originalAmazonTitle": "+ 31 andere kleuren/patronen",
+  "amazonPrice": "125,94€",
+  "amazonRating": 4.3,
+  "amazonReviewCount": 6,
+  "brand": "Merk: Hauptstadtkoffer",
+  "seo": {
+    "title": "",
+    "description": "",
+    "keywords": []
+  },
+  "reviews": {
+    "averageRating": 4.3,
+    "totalReviews": 6,
+    "breakdown": {
+      "5": 60,
+      "4": 25,
+      "3": 10,
+      "2": 3,
+      "1": 2
+    }
+  }
+}

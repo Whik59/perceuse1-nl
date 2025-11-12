@@ -1,0 +1,44 @@
+{
+  "productId": "B097C6KFS8",
+  "name": "BE 650 (600741850) Taladro",
+  "slug": "be-650-600741850-taladro",
+  "description": "Electrónica Vario (V) para trabajar con revoluciones adecuadas al material | Kleine, handige boormachine | Vario (V)-elektronica voor het werken met materiaalgeschikte toerentallen | Spindel met binnenzeskant voor schroefbits om te werken zonder boorhouder | Handgreep met antislip softgrip-oppervlak",
+  "shortDescription": "BE 650 (600741850) Taladro",
+  "price": "87,32",
+  "compareAtPrice": 100,
+  "images": [
+    "https://m.media-amazon.com/images/I/51Ba1y2THwL._AC_SL1000_.jpg",
+    "https://m.media-amazon.com/images/I/41h5eGqFCEL._AC_.jpg",
+    "https://m.media-amazon.com/images/I/31nSi3Ypa8L._AC_.jpg"
+  ],
+  "videos": [],
+  "category": "Metabo Boormachine",
+  "tags": [
+    "merk: metabo",
+    "metabo boormachine"
+  ],
+  "amazonUrl": "https://amazon.nl/dp/B097C6KFS8/?tag=clickclickh0a-21",
+  "amazonASIN": "B097C6KFS8",
+  "affiliateId": "clickclickh0a-21",
+  "originalAmazonTitle": "BE 650 (600741850) Taladro",
+  "amazonPrice": "87,32€",
+  "amazonRating": 3.8,
+  "amazonReviewCount": 13,
+  "brand": "Merk: metabo",
+  "seo": {
+    "title": "",
+    "description": "",
+    "keywords": []
+  },
+  "reviews": {
+    "averageRating": 3.8,
+    "totalReviews": 13,
+    "breakdown": {
+      "5": 60,
+      "4": 25,
+      "3": 10,
+      "2": 3,
+      "1": 2
+    }
+  }
+}

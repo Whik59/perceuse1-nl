@@ -1,0 +1,42 @@
+{
+  "productId": "B0FDGPNXPK",
+  "name": "20 - 26 nov",
+  "slug": "20-26-nov",
+  "description": "",
+  "shortDescription": "20 - 26 nov",
+  "price": "9,99",
+  "compareAtPrice": 11,
+  "images": [
+    "https://m.media-amazon.com/images/I/61wOYaqka4L._AC_UL320_.jpg"
+  ],
+  "videos": [],
+  "category": "Extra Handgrepen voor boormachine",
+  "tags": [
+    "merk: générique",
+    "extra handgrepen voor boormachine"
+  ],
+  "amazonUrl": "https://amazon.nl/dp/B0FDGPNXPK/?tag=clickclickh0a-21",
+  "amazonASIN": "B0FDGPNXPK",
+  "affiliateId": "clickclickh0a-21",
+  "originalAmazonTitle": "20 - 26 nov",
+  "amazonPrice": "9,99€",
+  "amazonRating": 0,
+  "amazonReviewCount": 0,
+  "brand": "Merk: Générique",
+  "seo": {
+    "title": "",
+    "description": "",
+    "keywords": []
+  },
+  "reviews": {
+    "averageRating": 0,
+    "totalReviews": 0,
+    "breakdown": {
+      "5": 60,
+      "4": 25,
+      "3": 10,
+      "2": 3,
+      "1": 2
+    }
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "productId": "B000UQC1MO",
+  "name": "Draper 56361 710W slagboormachine, blauw",
+  "slug": "draper-56361-710w-slagboormachine-blauw",
+  "description": "Roteren/hamer selector | Wordt geleverd met een 13mm sleutelloze boorkop | Boorcapaciteit hout - 25 mm | Boorcapaciteit staal - 13mm | Boorcapaciteit baksteen - 13 mm",
+  "shortDescription": "Draper 56361 710W slagboormachine, blauw",
+  "price": "49,77",
+  "compareAtPrice": 57,
+  "images": [
+    "https://m.media-amazon.com/images/I/514IN+pz+OL._AC_SL1280_.jpg",
+    "https://m.media-amazon.com/images/I/61nLaBC8i2L._AC_SL1280_.jpg",
+    "https://m.media-amazon.com/images/I/31Vcak9ZBvL._AC_.jpg",
+    "https://m.media-amazon.com/images/I/41zZNuKJCeL._AC_.jpg"
+  ],
+  "videos": [],
+  "category": "Slagboormachines",
+  "tags": [
+    "merk: draper",
+    "slagboormachines"
+  ],
+  "amazonUrl": "https://amazon.nl/dp/B000UQC1MO/?tag=clickclickh0a-21",
+  "amazonASIN": "B000UQC1MO",
+  "affiliateId": "clickclickh0a-21",
+  "originalAmazonTitle": "Draper 56361 710W slagboormachine, blauw",
+  "amazonPrice": "49,77€",
+  "amazonRating": 3.5,
+  "amazonReviewCount": 5,
+  "brand": "Merk: Draper",
+  "seo": {
+    "title": "",
+    "description": "",
+    "keywords": []
+  },
+  "reviews": {
+    "averageRating": 3.5,
+    "totalReviews": 5,
+    "breakdown": {
+      "5": 60,
+      "4": 25,
+      "3": 10,
+      "2": 3,
+      "1": 2
+    }
+  }
+}

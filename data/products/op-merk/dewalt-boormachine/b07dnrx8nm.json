@@ -1,0 +1,46 @@
+{
+  "productId": "B07DNRX8NM",
+  "name": "Dewalt Gereedschap",
+  "slug": "dewalt-gereedschap",
+  "description": "Gewicht verpakking: 2792 kg | Afmetingen verpakking: 7 | 9 cm (l x h x b)",
+  "shortDescription": "Dewalt Gereedschap",
+  "price": "72,86",
+  "compareAtPrice": 83,
+  "images": [
+    "https://m.media-amazon.com/images/I/61BdrAIrGgL._AC_SL1000_.jpg",
+    "https://m.media-amazon.com/images/I/61kX9nAN-UL._AC_SL1000_.jpg",
+    "https://m.media-amazon.com/images/I/61kLtIYgdAL._AC_SL1000_.jpg",
+    "https://m.media-amazon.com/images/I/51dZRs7IGLL._AC_.jpg",
+    "https://m.media-amazon.com/images/I/51ubNlGUlOL._AC_.jpg"
+  ],
+  "videos": [],
+  "category": "DeWalt Boormachine",
+  "tags": [
+    "merk: dewalt",
+    "dewalt boormachine"
+  ],
+  "amazonUrl": "https://amazon.nl/dp/B07DNRX8NM/?tag=clickclickh0a-21",
+  "amazonASIN": "B07DNRX8NM",
+  "affiliateId": "clickclickh0a-21",
+  "originalAmazonTitle": "Dewalt Gereedschap",
+  "amazonPrice": "72,86€",
+  "amazonRating": 4.6,
+  "amazonReviewCount": 4,
+  "brand": "Merk: DEWALT",
+  "seo": {
+    "title": "",
+    "description": "",
+    "keywords": []
+  },
+  "reviews": {
+    "averageRating": 4.6,
+    "totalReviews": 4,
+    "breakdown": {
+      "5": 60,
+      "4": 25,
+      "3": 10,
+      "2": 3,
+      "1": 2
+    }
+  }
+}

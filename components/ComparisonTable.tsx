@@ -275,7 +275,7 @@ const ComparisonTable: React.FC<ComparisonTableProps> = ({ title, columns, produ
         <p className="text-sm text-orange-700 text-center">
           {getString('comparison.description', { 
             count: limitedProducts.length.toString(),
-            categoryName: categoryName || 'produits'
+            categoryName: categoryName || getString('comparison.productsFallback')
           })}
         </p>
       </div>

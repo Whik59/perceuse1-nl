@@ -1,0 +1,46 @@
+{
+  "productId": "B01L31KAGI",
+  "name": "DeWalt DT71563, QZ combinatieboorset, 100 delen",
+  "slug": "dewalt-dt71563-qz-combinatieboorset-100-delen",
+  "description": "",
+  "shortDescription": "DeWalt DT71563, QZ combinatieboorset, 100 delen",
+  "price": "28,97",
+  "compareAtPrice": 33,
+  "images": [
+    "https://m.media-amazon.com/images/I/71UwXKGvGDL._SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/71K0G1Oa10L._SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/71O-GkpGZOL._SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/41GKKwvOT5L._SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/41iP3UElIEL._SL1500_.jpg"
+  ],
+  "videos": [],
+  "category": "Boorbits & Bitsets voor boormachine",
+  "tags": [
+    "merk: dewalt",
+    "boorbits & bitsets voor boormachine"
+  ],
+  "amazonUrl": "https://amazon.nl/dp/B01L31KAGI/?tag=clickclickh0a-21",
+  "amazonASIN": "B01L31KAGI",
+  "affiliateId": "clickclickh0a-21",
+  "originalAmazonTitle": "DeWalt DT71563, QZ combinatieboorset, 100 delen",
+  "amazonPrice": "28,97€",
+  "amazonRating": 4.6,
+  "amazonReviewCount": 9,
+  "brand": "Merk: DEWALT",
+  "seo": {
+    "title": "",
+    "description": "",
+    "keywords": []
+  },
+  "reviews": {
+    "averageRating": 4.6,
+    "totalReviews": 9,
+    "breakdown": {
+      "5": 60,
+      "4": 25,
+      "3": 10,
+      "2": 3,
+      "1": 2
+    }
+  }
+}

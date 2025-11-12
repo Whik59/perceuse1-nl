@@ -1,0 +1,45 @@
+{
+  "productId": "B00CEF8JXE",
+  "name": "Bosch 603344421 0603344421 boorhamer PBH 2500 RE",
+  "slug": "bosch-603344421-0603344421-boorhamer-pbh-2500-re",
+  "description": "Krachtig gereedschap. | Hoogwaardige en robuuste afwerking.",
+  "shortDescription": "Bosch 603344421 0603344421 boorhamer PBH 2500 RE",
+  "price": "111,56",
+  "compareAtPrice": 128,
+  "images": [
+    "https://m.media-amazon.com/images/I/61qozmTlmrL._AC_SL1000_.jpg",
+    "https://m.media-amazon.com/images/I/81USn4QIxkL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/5121v98hfdL._AC_.jpg",
+    "https://m.media-amazon.com/images/I/61KKFjxSDhL._AC_.jpg"
+  ],
+  "videos": [],
+  "category": "Boorhamers",
+  "tags": [
+    "merk: bosch",
+    "boorhamers"
+  ],
+  "amazonUrl": "https://amazon.nl/dp/B00CEF8JXE/?tag=clickclickh0a-21",
+  "amazonASIN": "B00CEF8JXE",
+  "affiliateId": "clickclickh0a-21",
+  "originalAmazonTitle": "Bosch 603344421 0603344421 boorhamer PBH 2500 RE",
+  "amazonPrice": "111,56€",
+  "amazonRating": 3.4,
+  "amazonReviewCount": 6,
+  "brand": "Merk: Bosch",
+  "seo": {
+    "title": "",
+    "description": "",
+    "keywords": []
+  },
+  "reviews": {
+    "averageRating": 3.4,
+    "totalReviews": 6,
+    "breakdown": {
+      "5": 60,
+      "4": 25,
+      "3": 10,
+      "2": 3,
+      "1": 2
+    }
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "productId": "B01GJGURS8",
+  "name": "Milwaukee 4932430480 PHDE72, 1 W",
+  "slug": "milwaukee-4932430480-phde72-1-w",
+  "description": "Afzuigadapter PHDE72 | tot 72 mm boordiameter",
+  "shortDescription": "Milwaukee 4932430480 PHDE72, 1 W",
+  "price": "40,36",
+  "compareAtPrice": 46,
+  "images": [
+    "https://m.media-amazon.com/images/I/51tW0Xj2laL._AC_SL1000_.jpg",
+    "https://m.media-amazon.com/images/I/31K4lsdVqiL._AC_.jpg"
+  ],
+  "videos": [],
+  "category": "Milwaukee Boormachine",
+  "tags": [
+    "merk: milwaukee",
+    "milwaukee boormachine"
+  ],
+  "amazonUrl": "https://amazon.nl/dp/B01GJGURS8/?tag=clickclickh0a-21",
+  "amazonASIN": "B01GJGURS8",
+  "affiliateId": "clickclickh0a-21",
+  "originalAmazonTitle": "Milwaukee 4932430480 PHDE72, 1 W",
+  "amazonPrice": "40,36€",
+  "amazonRating": 4.2,
+  "amazonReviewCount": 11,
+  "brand": "Merk: Milwaukee",
+  "seo": {
+    "title": "",
+    "description": "",
+    "keywords": []
+  },
+  "reviews": {
+    "averageRating": 4.2,
+    "totalReviews": 11,
+    "breakdown": {
+      "5": 60,
+      "4": 25,
+      "3": 10,
+      "2": 3,
+      "1": 2
+    }
+  }
+}

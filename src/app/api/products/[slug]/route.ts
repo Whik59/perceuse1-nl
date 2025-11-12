@@ -3,6 +3,7 @@ import fs from 'fs';
 import path from 'path';
 import { getProductBySlug } from '../../../../../lib/getProducts';
 import { memoryCache, CACHE_KEYS } from '../../../../../lib/cache';
+import { siteConfig } from '../../../../../lib/config';
 
 // Use Edge Runtime for better performance (lower CPU usage)
 export const runtime = 'nodejs'; // Keep nodejs for file system access
@@ -16,7 +17,7 @@ export async function GET(
     const slug = resolvedParams.slug;
 
     // Use getProductBySlug which handles recursive directory scanning and caching
-    // Don't include low review products - only show products with > 800 reviews
+    // Don't include low review products - only show products with > minReviews reviews
     const product = getProductBySlug(slug, false, false);
     
     if (!product) {
@@ -25,7 +26,7 @@ export async function GET(
     
     // Additional filter: Check review count and reviewAnalysis
     const reviewCount = product.amazonReviewCount || product.reviews?.totalReviews || 0;
-    if (reviewCount <= 800) {
+    if (reviewCount <= siteConfig.products.minReviews) {
       return NextResponse.json({ error: 'Product not found' }, { status: 404 });
     }
     

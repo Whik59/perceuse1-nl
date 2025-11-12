@@ -273,7 +273,7 @@ const CategoryPage: React.FC = () => {
                       src="/hero2.png"
                       alt={`${category?.name || getString('categoryPage.imageAlt.guide')} visuel`}
                       fill
-                      className="object-cover"
+                      className="object-contain"
                       style={{ objectPosition: 'center 50%' }}
                       sizes="(max-width: 768px) 100vw, 768px"
                       priority={false}
@@ -284,7 +284,7 @@ const CategoryPage: React.FC = () => {
                       src="/hero3.png"
                       alt={`${category?.name || getString('categoryPage.imageAlt.guide')} visuel`}
                       fill
-                      className="object-cover"
+                      className="object-contain"
                       style={{ objectPosition: 'center 50%' }}
                       sizes="50vw"
                       priority={false}
@@ -336,7 +336,7 @@ const CategoryPage: React.FC = () => {
                         >
                           <div>
                             <p className="text-xs uppercase tracking-wide text-emerald-500 font-semibold">
-                              {`Réponse experte ${index + 1}`}
+                              {getString('categoryPage.expertAnswer', { index: (index + 1).toString() })}
                             </p>
                             <h3 className="text-base sm:text-lg font-semibold text-slate-900 leading-snug">
                               {faq.question}
@@ -413,7 +413,6 @@ const CategoryPage: React.FC = () => {
       {categoryProducts.length > 0 && (
         <ProductTestLinks 
           products={categoryProducts}
-          title="Retrouver nos différents tests"
           maxProducts={6}
         />
       )}
@@ -462,7 +461,7 @@ const CategoryPage: React.FC = () => {
                           {getString('categoryPage.stickyButton.text')}
                         </p>
                         <p className="text-xs text-slate-600 sm:text-sm">
-                          Des offres limitées mises à jour en temps réel sur Amazon.
+                          {getString('categoryPage.stickyButton.subtext')}
                         </p>
                       </div>
                       <div className="flex items-center gap-3 text-sm text-orange-700">
@@ -473,7 +472,7 @@ const CategoryPage: React.FC = () => {
                           <Clock className="w-4 h-4" />
                           {countdownMinutes.toString().padStart(2, '0')}:{countdownSeconds
                             .toString()
-                            .padStart(2, '0')} restantes
+                            .padStart(2, '0')} {getString('categoryPage.countdownRemaining')}
                         </span>
                       </div>
                     </div>

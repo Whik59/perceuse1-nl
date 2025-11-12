@@ -63,7 +63,7 @@ const HomeClient: React.FC<HomeClientProps> = ({ categories }) => {
                     <Star key={i} className="w-3 h-3 fill-orange-500 text-orange-500" />
                   ))}
                 </div>
-                <span className="text-xs font-semibold text-orange-700">Sélection d'experts</span>
+                <span className="text-xs font-semibold text-orange-700">{getString('hero.expertise.expertSelection')}</span>
               </div>
 
               {/* Main Headline */}
@@ -97,11 +97,11 @@ const HomeClient: React.FC<HomeClientProps> = ({ categories }) => {
               <div className="flex items-center gap-6 pt-2 text-sm text-gray-600">
                 <div className="flex items-center gap-1.5">
                   <Shield className="w-4 h-4 text-orange-500" />
-                  <span className="font-medium">Avis vérifiés</span>
+                  <span className="font-medium">{getString('hero.expertise.verifiedReviews')}</span>
                 </div>
                 <div className="flex items-center gap-1.5">
                   <Award className="w-4 h-4 text-orange-500" />
-                  <span className="font-medium">Experts certifiés</span>
+                  <span className="font-medium">{getString('hero.expertise.certifiedExperts')}</span>
                 </div>
               </div>
             </div>

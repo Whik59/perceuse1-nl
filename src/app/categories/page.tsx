@@ -144,7 +144,7 @@ const CategoriesPage = async () => {
             <div className="rounded-xl border border-orange-200 bg-orange-100 p-2 text-orange-600">
               <Grid className="h-5 w-5" />
             </div>
-            <h2 className="text-2xl font-bold text-slate-900">Catégories disponibles</h2>
+            <h2 className="text-2xl font-bold text-slate-900">{getString('categories.availableCategories')}</h2>
           </div>
 
           <div className="grid gap-6 md:grid-cols-2">
@@ -163,7 +163,7 @@ const CategoriesPage = async () => {
                     <p className="text-sm leading-relaxed text-slate-600">{category.description}</p>
                   </div>
                   <span className="rounded-full bg-orange-50 px-3 py-1 text-xs font-semibold text-orange-600">
-                    {category.children.length} sous-catégories
+                    {getString('categories.subcategoriesCount', { count: category.children.length.toString() })}
                   </span>
                 </div>
 

@@ -292,6 +292,26 @@ class AICategoryGenerator:
                 '2000_5000': '{keyword} entre 2000€ et 5000€',
                 'over_5000': '{keyword} plus de 5000€',
             },
+            'dutch': {
+                'under_50': '{keyword} onder de 50€',
+                '50_100': '{keyword} tussen 50€ en 100€',
+                '100_150': '{keyword} tussen 100€ en 150€',
+                '150_200': '{keyword} tussen 150€ en 200€',
+                '200_300': '{keyword} tussen 200€ en 300€',
+                '300_500': '{keyword} tussen 300€ en 500€',
+                '500_1000': '{keyword} tussen 500€ en 1000€',
+                'over_1000': '{keyword} boven de 1000€',
+                '100_200': '{keyword} tussen 100€ en 200€',
+                '200_500': '{keyword} tussen 200€ en 500€',
+                '1000_2000': '{keyword} tussen 1000€ en 2000€',
+                'over_2000': '{keyword} boven de 2000€',
+                '150_250': '{keyword} tussen 150€ en 250€',
+                '250_500': '{keyword} tussen 250€ en 500€',
+                'under_100': '{keyword} onder de 100€',
+                '100_250': '{keyword} tussen 100€ en 250€',
+                '2000_5000': '{keyword} tussen 2000€ en 5000€',
+                'over_5000': '{keyword} boven de 5000€',
+            },
             'english': {
                 'under_50': '{keyword} under $50',
                 '50_100': '{keyword} $50-$100',
@@ -332,6 +352,66 @@ class AICategoryGenerator:
                 '2000_5000': '{keyword} 2000€-5000€',
                 'over_5000': '{keyword} über 5000€',
             },
+            'italian': {
+                'under_50': '{keyword} sotto i 50€',
+                '50_100': '{keyword} tra 50€ e 100€',
+                '100_150': '{keyword} tra 100€ e 150€',
+                '150_200': '{keyword} tra 150€ e 200€',
+                '200_300': '{keyword} tra 200€ e 300€',
+                '300_500': '{keyword} tra 300€ e 500€',
+                '500_1000': '{keyword} tra 500€ e 1000€',
+                'over_1000': '{keyword} oltre 1000€',
+                '100_200': '{keyword} tra 100€ e 200€',
+                '200_500': '{keyword} tra 200€ e 500€',
+                '1000_2000': '{keyword} tra 1000€ e 2000€',
+                'over_2000': '{keyword} oltre 2000€',
+                '150_250': '{keyword} tra 150€ e 250€',
+                '250_500': '{keyword} tra 250€ e 500€',
+                'under_100': '{keyword} sotto i 100€',
+                '100_250': '{keyword} tra 100€ e 250€',
+                '2000_5000': '{keyword} tra 2000€ e 5000€',
+                'over_5000': '{keyword} oltre 5000€',
+            },
+            'spanish': {
+                'under_50': '{keyword} menos de 50€',
+                '50_100': '{keyword} entre 50€ y 100€',
+                '100_150': '{keyword} entre 100€ y 150€',
+                '150_200': '{keyword} entre 150€ y 200€',
+                '200_300': '{keyword} entre 200€ y 300€',
+                '300_500': '{keyword} entre 300€ y 500€',
+                '500_1000': '{keyword} entre 500€ y 1000€',
+                'over_1000': '{keyword} más de 1000€',
+                '100_200': '{keyword} entre 100€ y 200€',
+                '200_500': '{keyword} entre 200€ y 500€',
+                '1000_2000': '{keyword} entre 1000€ y 2000€',
+                'over_2000': '{keyword} más de 2000€',
+                '150_250': '{keyword} entre 150€ y 250€',
+                '250_500': '{keyword} entre 250€ y 500€',
+                'under_100': '{keyword} menos de 100€',
+                '100_250': '{keyword} entre 100€ y 250€',
+                '2000_5000': '{keyword} entre 2000€ y 5000€',
+                'over_5000': '{keyword} más de 5000€',
+            },
+            'polish': {
+                'under_50': '{keyword} poniżej 50€',
+                '50_100': '{keyword} 50€-100€',
+                '100_150': '{keyword} 100€-150€',
+                '150_200': '{keyword} 150€-200€',
+                '200_300': '{keyword} 200€-300€',
+                '300_500': '{keyword} 300€-500€',
+                '500_1000': '{keyword} 500€-1000€',
+                'over_1000': '{keyword} powyżej 1000€',
+                '100_200': '{keyword} 100€-200€',
+                '200_500': '{keyword} 200€-500€',
+                '1000_2000': '{keyword} 1000€-2000€',
+                'over_2000': '{keyword} powyżej 2000€',
+                '150_250': '{keyword} 150€-250€',
+                '250_500': '{keyword} 250€-500€',
+                'under_100': '{keyword} poniżej 100€',
+                '100_250': '{keyword} 100€-250€',
+                '2000_5000': '{keyword} 2000€-5000€',
+                'over_5000': '{keyword} powyżej 5000€',
+            },
         }
         
         # Get templates for current language (default to French)
@@ -364,16 +444,24 @@ class AICategoryGenerator:
         
         # Pattern matching for price ranges
         # French: "moins de X€", "entre X€ et Y€", "plus de X€"
+        # Dutch: "onder de X€", "tussen X€ en Y€", "boven de X€"
         # English: "under $X", "X-$Y", "over $X"
         # German: "unter X€", "X€-Y€", "über X€"
+        # Italian: "sotto i X€", "tra X€ e Y€", "oltre X€"
+        # Spanish: "menos de X€", "entre X€ y Y€", "más de X€"
+        # Polish: "poniżej X€", "X€-Y€", "powyżej X€"
         
         price_range = None
         
-        # Pattern 1: "moins de X€" or "under $X" or "unter X€" (under X)
+        # Pattern 1: "moins de X€" or "onder de X€" or "under $X" or "unter X€" or "sotto i X€" or "menos de X€" or "poniżej X€" (under X)
         under_patterns = [
-            r'moins\s+de\s+(\d+)',  # French: moins de 50€
-            r'under\s+\$?(\d+)',     # English: under $50
-            r'unter\s+(\d+)',        # German: unter 50€
+            r'moins\s+de\s+(\d+)',     # French: moins de 50€
+            r'onder\s+de\s+(\d+)',     # Dutch: onder de 50€
+            r'under\s+\$?(\d+)',       # English: under $50
+            r'unter\s+(\d+)',          # German: unter 50€
+            r'sotto\s+i\s+(\d+)',      # Italian: sotto i 50€
+            r'menos\s+de\s+(\d+)',     # Spanish: menos de 50€
+            r'poniżej\s+(\d+)',        # Polish: poniżej 50€
         ]
         for pattern in under_patterns:
             match = re.search(pattern, name_clean)
@@ -382,12 +470,15 @@ class AICategoryGenerator:
                 price_range = {'lowPrice': 0, 'highPrice': max_price}
                 break
         
-        # Pattern 2: "entre X€ et Y€" or "X-$Y" or "X€-Y€" (between X and Y)
+        # Pattern 2: "entre X€ et Y€" or "tussen X€ en Y€" or "X-$Y" or "X€-Y€" or "tra X€ e Y€" or "entre X€ y Y€" (between X and Y)
         if not price_range:
             between_patterns = [
-                r'entre\s+(\d+)\s*€\s+et\s+(\d+)',  # French: entre 100€ et 200€
-                r'(\d+)\s*-\s*\$?(\d+)',            # English: 100-$200
-                r'(\d+)\s*€\s*-\s*(\d+)',           # German/French: 100€-200€
+                r'entre\s+(\d+)\s*€\s+et\s+(\d+)',    # French: entre 100€ et 200€
+                r'tussen\s+(\d+)\s*€\s+en\s+(\d+)',   # Dutch: tussen 100€ en 200€
+                r'(\d+)\s*-\s*\$?(\d+)',              # English: 100-$200
+                r'(\d+)\s*€\s*-\s*(\d+)',             # German/Polish: 100€-200€
+                r'tra\s+(\d+)\s*€\s+e\s+(\d+)',       # Italian: tra 100€ e 200€
+                r'entre\s+(\d+)\s*€\s+y\s+(\d+)',     # Spanish: entre 100€ y 200€
             ]
             for pattern in between_patterns:
                 match = re.search(pattern, name_clean)
@@ -397,12 +488,16 @@ class AICategoryGenerator:
                     price_range = {'lowPrice': low_price, 'highPrice': high_price}
                     break
         
-        # Pattern 3: "plus de X€" or "over $X" or "über X€" (over X)
+        # Pattern 3: "plus de X€" or "boven de X€" or "over $X" or "über X€" or "oltre X€" or "más de X€" or "powyżej X€" (over X)
         if not price_range:
             over_patterns = [
-                r'plus\s+de\s+(\d+)',  # French: plus de 1000€
-                r'over\s+\$?(\d+)',     # English: over $1000
-                r'über\s+(\d+)',        # German: über 1000€
+                r'plus\s+de\s+(\d+)',      # French: plus de 1000€
+                r'boven\s+de\s+(\d+)',     # Dutch: boven de 1000€
+                r'over\s+\$?(\d+)',        # English: over $1000
+                r'über\s+(\d+)',           # German: über 1000€
+                r'oltre\s+(\d+)',          # Italian: oltre 1000€
+                r'más\s+de\s+(\d+)',       # Spanish: más de 1000€
+                r'powyżej\s+(\d+)',        # Polish: powyżej 1000€
             ]
             for pattern in over_patterns:
                 match = re.search(pattern, name_clean)
@@ -486,7 +581,8 @@ class AICategoryGenerator:
         """Create SEO-friendly slug from text"""
         slug = text.lower()
         
-        # Handle accented characters
+        # Handle accented characters and special characters by language
+        # Common accented characters
         slug = re.sub(r'[áàäâãāăą]', 'a', slug)
         slug = re.sub(r'[éèëêēĕėę]', 'e', slug)
         slug = re.sub(r'[íìïîīĭį]', 'i', slug)
@@ -496,6 +592,13 @@ class AICategoryGenerator:
         slug = re.sub(r'[ñńņň]', 'n', slug)
         slug = re.sub(r'[çćĉċč]', 'c', slug)
         slug = re.sub(r'[ß]', 'ss', slug)
+        
+        # Polish characters
+        slug = re.sub(r'[ł]', 'l', slug)  # ł → l
+        slug = re.sub(r'[żź]', 'z', slug)  # ż, ź → z
+        slug = re.sub(r'[ś]', 's', slug)  # ś → s
+        slug = re.sub(r'[ć]', 'c', slug)  # ć → c (already handled above, but explicit)
+        slug = re.sub(r'[ń]', 'n', slug)  # ń → n (already handled above, but explicit)
         
         # Remove special characters and replace spaces with hyphens
         slug = re.sub(r'[^a-z0-9\s-]', '', slug)
@@ -990,22 +1093,36 @@ Type 4: {category_names['price']} - CRITICAL: This category MUST ALWAYS be creat
 MANDATORY REQUIREMENTS:
 1. Create MINIMUM 5 price range subcategories (required - can create up to 8)
 2. Use SPECIFIC PRICE RANGES only - NO generic terms like "pas cher", "économique", "premium", "luxe"
-3. Format: "{keyword} moins de X€", "{keyword} entre X€ et Y€", "{keyword} plus de X€"
+3. Format: Use language-specific format:
+   - French: "{keyword} moins de X€", "{keyword} entre X€ et Y€", "{keyword} plus de X€"
+   - Dutch: "{keyword} onder de X€", "{keyword} tussen X€ en Y€", "{keyword} boven de X€"
+   - English: "{keyword} under $X", "{keyword} $X-$Y", "{keyword} over $X"
+   - German: "{keyword} unter X€", "{keyword} X€-Y€", "{keyword} über X€"
+   - Italian: "{keyword} sotto i X€", "{keyword} tra X€ e Y€", "{keyword} oltre X€"
+   - Spanish: "{keyword} menos de X€", "{keyword} entre X€ y Y€", "{keyword} más de X€"
+   - Polish: "{keyword} poniżej X€", "{keyword} X€-Y€", "{keyword} powyżej X€"
 4. Adjust ranges based on "{keyword}" typical prices:
-   * Low-price products (drones, small electronics): moins de 50€, 50-100€, 100-200€, 200-500€, 500-1000€, 1000-2000€, plus de 2000€
-   * Mid-price products (appliances, furniture): moins de 50€, 50-100€, 100-150€, 150-250€, 250-500€, 500-1000€, plus de 1000€
-   * High-price products (premium): moins de 100€, 100-250€, 250-500€, 500-1000€, 1000-2000€, 2000-5000€, plus de 5000€
+   - Low-price products (drones, small electronics): Under 50€, 50-100€, 100-200€, 200-500€, 500-1000€, 1000-2000€, Over 2000€
+   - Mid-price products (appliances, furniture): Under 50€, 50-100€, 100-150€, 150-250€, 250-500€, 500-1000€, Over 1000€
+   - High-price products (premium): Under 100€, 100-250€, 250-500€, 500-1000€, 1000-2000€, 2000-5000€, Over 5000€
 5. ALL subcategories MUST include "{keyword}" in the name
 6. Cover the full price spectrum from budget to premium
-7. Translate format to {language_name} but keep SPECIFIC PRICE RANGES
+7. Use {language_name} language for price range format:
+   - Dutch: "onder/tussen/boven"
+   - French: "moins/entre/plus"
+   - English: "under/-/over"
+   - German: "unter/-/über"
+   - Italian: "sotto/tra/oltre"
+   - Spanish: "menos/entre/más"
+   - Polish: "poniżej/-/powyżej"
 
-EXAMPLES (French):
-- "{keyword} moins de 50€"
-- "{keyword} entre 50€ et 100€"
-- "{keyword} entre 100€ et 200€"
-- "{keyword} entre 200€ et 500€"
-- "{keyword} entre 500€ et 1000€"
-- "{keyword} plus de 1000€"
+EXAMPLES ({language_name}):
+- "{keyword} [language-specific: onder de/moins de/under] 50€"
+- "{keyword} [language-specific: tussen/en/entre/et] 50€ [and connector] 100€"
+- "{keyword} [language-specific: tussen/en/entre/et] 100€ [and connector] 200€"
+- "{keyword} [language-specific: tussen/en/entre/et] 200€ [and connector] 500€"
+- "{keyword} [language-specific: tussen/en/entre/et] 500€ [and connector] 1000€"
+- "{keyword} [language-specific: boven de/plus de/over] 1000€"
 
 This category is MANDATORY and MUST have at least 5 subcategories with specific price ranges.
 Type 5: {category_names['features']} (e.g., with accessories, smart connected, digital, automatic - adapt to product type)
@@ -1076,25 +1193,34 @@ EXAMPLES OF GOOD MAIN CATEGORIES (adapt to your product type "{keyword}"):
 - "{category_names['price']}" → MANDATORY: This category MUST ALWAYS be created with AT LEAST 5 price range subcategories using SPECIFIC PRICE RANGES.
   CRITICAL REQUIREMENTS:
   1. Create MINIMUM 5 price range subcategories (can create up to 8 for better coverage)
-  2. Use SPECIFIC PRICE RANGES in the format: "{keyword} moins de X€", "{keyword} entre X€ et Y€", "{keyword} plus de X€"
+  2. Use SPECIFIC PRICE RANGES in {language_name} format:
+     - French: "{keyword} moins de X€", "{keyword} entre X€ et Y€", "{keyword} plus de X€"
+     - Dutch: "{keyword} onder de X€", "{keyword} tussen X€ en Y€", "{keyword} boven de X€"
+     - English: "{keyword} under $X", "{keyword} $X-$Y", "{keyword} over $X"
+     - German: "{keyword} unter X€", "{keyword} X€-Y€", "{keyword} über X€"
+     - Italian: "{keyword} sotto i X€", "{keyword} tra X€ e Y€", "{keyword} oltre X€"
+     - Spanish: "{keyword} menos de X€", "{keyword} entre X€ y Y€", "{keyword} más de X€"
+     - Polish: "{keyword} poniżej X€", "{keyword} X€-Y€", "{keyword} powyżej X€"
   3. Adjust price ranges based on typical "{keyword}" product prices:
-     * For low-price products (drones, small electronics): moins de 50€, 50-100€, 100-200€, 200-500€, 500-1000€, 1000-2000€, plus de 2000€
-     * For mid-price products (appliances, furniture): moins de 50€, 50-100€, 100-150€, 150-250€, 250-500€, 500-1000€, plus de 1000€
-     * For high-price products (premium electronics): moins de 100€, 100-250€, 250-500€, 500-1000€, 1000-2000€, 2000-5000€, plus de 5000€
-  4. ALL price subcategories MUST include the product keyword "{keyword}" and use SPECIFIC PRICE RANGES
+     - For low-price products (drones, small electronics): Under 50€, 50-100€, 100-200€, 200-500€, 500-1000€, 1000-2000€, Over 2000€
+     - For mid-price products (appliances, furniture): Under 50€, 50-100€, 100-150€, 150-250€, 250-500€, 500-1000€, Over 1000€
+     - For high-price products (premium electronics): Under 100€, 100-250€, 250-500€, 500-1000€, 1000-2000€, 2000-5000€, Over 5000€
+  4. ALL price subcategories MUST include the product keyword "{keyword}" and use SPECIFIC PRICE RANGES in {language_name}
   5. DO NOT use generic terms like "pas cher", "économique", "premium", "luxe" - ONLY use specific price ranges
   6. Create ranges that cover the full price spectrum from budget to premium for "{keyword}" products
   7. Ensure at least 5 subcategories are created (minimum requirement)
+  8. Use {language_name} language connectors: "en" (Dutch), "et" (French), "and" (English), "-" (German/Polish), "e" (Italian), "y" (Spanish)
   
-  EXAMPLE FORMAT (French):
-  * "{keyword} moins de 50€"
-  * "{keyword} entre 50€ et 100€"
-  * "{keyword} entre 100€ et 200€"
-  * "{keyword} entre 200€ et 500€"
-  * "{keyword} entre 500€ et 1000€"
-  * "{keyword} plus de 1000€"
+  EXAMPLE FORMATS:
+  * French: "{keyword} moins de 50€", "{keyword} entre 50€ et 100€", "{keyword} plus de 1000€"
+  * Dutch: "{keyword} onder de 50€", "{keyword} tussen 50€ en 100€", "{keyword} boven de 1000€"
+  * English: "{keyword} under $50", "{keyword} $50-$100", "{keyword} over $1000"
+  * German: "{keyword} unter 50€", "{keyword} 50€-100€", "{keyword} über 1000€"
+  * Italian: "{keyword} sotto i 50€", "{keyword} tra 50€ e 100€", "{keyword} oltre 1000€"
+  * Spanish: "{keyword} menos de 50€", "{keyword} entre 50€ y 100€", "{keyword} más de 1000€"
+  * Polish: "{keyword} poniżej 50€", "{keyword} 50€-100€", "{keyword} powyżej 1000€"
   
-  Translate the format to {language_name} but keep the SPECIFIC PRICE RANGES format.
+  Use the appropriate format for {language_name} language.
 - "{category_names['features']}" → subcategories: features from extracted features and category keywords
 - "{category_names['brands']}" → 🔴 CRITICAL: ALL brands from the BRANDS FOUND list above (sorted by frequency - first ones are most important)
   * This is the HIGHEST PRIORITY category - do not miss any brands

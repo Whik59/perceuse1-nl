@@ -1,0 +1,43 @@
+{
+  "productId": "B09HR6RF75",
+  "name": "Metabo BE 650 boormachine",
+  "slug": "metabo-be-650-boormachine",
+  "description": "· Maximale Boordiameter: 13 mm, 30 mm",
+  "shortDescription": "Metabo BE 650 boormachine",
+  "price": "99,21",
+  "compareAtPrice": 114,
+  "images": [
+    "https://m.media-amazon.com/images/I/51PM0XtYNdL._AC_SL1000_.jpg",
+    "https://m.media-amazon.com/images/I/41fD9pJ8UUL._AC_.jpg"
+  ],
+  "videos": [],
+  "category": "Metabo Boormachine",
+  "tags": [
+    "merk: metabo",
+    "metabo boormachine"
+  ],
+  "amazonUrl": "https://amazon.nl/dp/B09HR6RF75/?tag=clickclickh0a-21",
+  "amazonASIN": "B09HR6RF75",
+  "affiliateId": "clickclickh0a-21",
+  "originalAmazonTitle": "Metabo BE 650 boormachine",
+  "amazonPrice": "99,21€",
+  "amazonRating": 4.5,
+  "amazonReviewCount": 6,
+  "brand": "Merk: metabo",
+  "seo": {
+    "title": "",
+    "description": "",
+    "keywords": []
+  },
+  "reviews": {
+    "averageRating": 4.5,
+    "totalReviews": 6,
+    "breakdown": {
+      "5": 60,
+      "4": 25,
+      "3": 10,
+      "2": 3,
+      "1": 2
+    }
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "productId": "B09HR59H2Z",
+  "name": "Metabo SBE 650 klopboormachine 650 W",
+  "slug": "metabo-sbe-650-klopboormachine-650-w",
+  "description": "Aantal slagen max. 44800 tpm | Maximale Boordiameter (staal/zachthout) 13/30 mm",
+  "shortDescription": "Metabo SBE 650 klopboormachine 650 W",
+  "price": "59,91",
+  "compareAtPrice": 68,
+  "images": [
+    "https://m.media-amazon.com/images/I/615ZCKCI-ML._AC_SL1000_.jpg",
+    "https://m.media-amazon.com/images/I/41ICbawVJ0L._AC_.jpg"
+  ],
+  "videos": [],
+  "category": "Metabo Boormachine",
+  "tags": [
+    "merk: metabo",
+    "metabo boormachine"
+  ],
+  "amazonUrl": "https://amazon.nl/dp/B09HR59H2Z/?tag=clickclickh0a-21",
+  "amazonASIN": "B09HR59H2Z",
+  "affiliateId": "clickclickh0a-21",
+  "originalAmazonTitle": "Metabo SBE 650 klopboormachine 650 W",
+  "amazonPrice": "59,91€",
+  "amazonRating": 4.6,
+  "amazonReviewCount": 9,
+  "brand": "Merk: metabo",
+  "seo": {
+    "title": "",
+    "description": "",
+    "keywords": []
+  },
+  "reviews": {
+    "averageRating": 4.6,
+    "totalReviews": 9,
+    "breakdown": {
+      "5": 60,
+      "4": 25,
+      "3": 10,
+      "2": 3,
+      "1": 2
+    }
+  }
+}

@@ -3,6 +3,7 @@ import { getProductBySlug, getProducts } from '../../../../lib/getProducts';
 import { getCategories } from '../../../../lib/getCategories';
 import { generateProductSEO } from '../../../../lib/seo';
 import { getLocalizedSiteConfig } from '../../../../lib/utils';
+import { siteConfig } from '../../../../lib/config';
 import type { Metadata } from 'next';
 import ProductClient from './ProductClient';
 
@@ -17,24 +18,34 @@ export async function generateMetadata({ params }: ProductPageProps): Promise<Me
   const product = getProductBySlug(params.slug);
   
   // getProductBySlug now filters by publish status
-  if (!product || product.publish === false || (product.publishAt && new Date(product.publishAt) > new Date())) {
+  if (!product) {
     return {
       title: 'Produit non trouvé',
       description: 'Le produit demandé n\'a pas été trouvé.',
     };
   }
   
-  // Filter: Only show products with more than 800 reviews AND reviewAnalysis
+  // If publish is explicitly false, only show if publishAt makes it published
+  if (product.publish === false) {
+    if (!product.publishAt || new Date(product.publishAt) > new Date()) {
+      return {
+        title: 'Produit non trouvé',
+        description: 'Le produit demandé n\'a pas été trouvé.',
+      };
+    }
+  }
+  
+  // Filter: Only show products with more than minReviews reviews AND reviewAnalysis
   const reviewCount = product.amazonReviewCount || product.reviews?.totalReviews || 0;
-  if (reviewCount <= 800 || !product.reviewAnalysis) {
+  if (reviewCount <= siteConfig.products.minReviews || !product.reviewAnalysis) {
     return {
       title: 'Produit non trouvé',
       description: 'Le produit demandé n\'a pas été trouvé.',
     };
   }
 
-  const siteConfig = getLocalizedSiteConfig();
-  const seoData = generateProductSEO(product, siteConfig);
+  const localizedSiteConfig = getLocalizedSiteConfig();
+  const seoData = generateProductSEO(product, localizedSiteConfig);
   
   return {
     title: seoData.title,
@@ -44,7 +55,7 @@ export async function generateMetadata({ params }: ProductPageProps): Promise<Me
       title: seoData.title,
       description: seoData.description,
       url: seoData.canonical,
-      siteName: siteConfig.site.name,
+      siteName: localizedSiteConfig.site.name,
       images: [
         {
           url: seoData.ogImage || product.imagePaths[0],
@@ -87,14 +98,23 @@ const ProductPage = async ({ params }: ProductPageProps) => {
   const product = getProductBySlug(params.slug);
   
   // getProductBySlug now filters by publish status, but we double-check here
-  if (!product || product.publish === false || (product.publishAt && new Date(product.publishAt) > new Date())) {
+  // If publish is explicitly true, show it regardless of publishAt
+  // If publish is false, check if publishAt makes it published
+  if (!product) {
     notFound();
   }
   
-  // Filter: Only show products with more than 800 reviews AND reviewAnalysis (AI-generated reviews)
+  if (product.publish === false) {
+    // If publish is false, only show if publishAt is set and in the past
+    if (!product.publishAt || new Date(product.publishAt) > new Date()) {
+      notFound();
+    }
+  }
+  
+  // Filter: Only show products with more than minReviews reviews AND reviewAnalysis (AI-generated reviews)
   const reviewCount = product.amazonReviewCount || product.reviews?.totalReviews || 0;
-  if (reviewCount <= 800) {
-    notFound(); // Product has ≤ 800 reviews - don't show page
+  if (reviewCount <= siteConfig.products.minReviews) {
+    notFound(); // Product has ≤ minReviews reviews - don't show page
   }
   
   // Also check if reviewAnalysis exists (product was enhanced by AI)

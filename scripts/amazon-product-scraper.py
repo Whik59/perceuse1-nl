@@ -526,17 +526,40 @@ class AmazonScraper:
                 # Create subcategories if they exist
                 if 'subcategories' in main_category and main_category['subcategories']:
                     for subcat in main_category['subcategories']:
-                        # For price categories (par-prix), use only the base keyword (e.g., "perceuse") instead of full category name
-                        # Extract base keyword from subcategory name (first word before price info)
-                        is_price_category = main_category.get('slug', '').lower() == 'par-prix' and 'priceRange' in subcat
+                        # For price categories (par-prix, op-prijs, etc.), use only the base keyword instead of full category name
+                        # Check if this is a price category by checking the main category slug and if subcategory has priceRange
+                        # Price category slugs in different languages:
+                        # These slugs are generated from category names using create_slug() which:
+                        # - Converts to lowercase
+                        # - Normalizes accents (á→a, é→e, etc.)
+                        # - Removes special characters (ł, ę, etc. are removed or normalized)
+                        # - Replaces spaces with hyphens
+                        # - French: "Par Prix" → "par-prix"
+                        # - Dutch: "Op Prijs" → "op-prijs"
+                        # - English: "By Price" → "by-price"
+                        # - German: "Nach Preis" → "nach-preis"
+                        # - Spanish: "Por Precio" → "por-precio"
+                        # - Italian: "Per Prezzo" → "per-prezzo"
+                        # - Polish: "Według Ceny" → "wedlug-ceny" (ł→l, ę→e)
+                        main_slug = main_category.get('slug', '').lower()
+                        price_category_slugs = [
+                            'par-prix',      # French: "Par Prix"
+                            'op-prijs',      # Dutch: "Op Prijs"
+                            'by-price',      # English: "By Price"
+                            'nach-preis',    # German: "Nach Preis"
+                            'por-precio',    # Spanish: "Por Precio"
+                            'per-prezzo',    # Italian: "Per Prezzo"
+                            'wedlug-ceny'    # Polish: "Według Ceny" (ł→l, ę→e)
+                        ]
+                        is_price_category = main_slug in price_category_slugs and 'priceRange' in subcat
                         
                         if is_price_category:
                             # Use the base keyword from configuration (loaded from keyword_structure.json or common.json)
-                            # Capitalize first letter to match subcategory name format
-                            base_keyword = self.base_keyword.capitalize()
-                            # Use just the base keyword for price categories (price filter will be applied separately)
+                            # Use lowercase base keyword for search (Amazon searches are case-insensitive but lowercase is standard)
+                            base_keyword = self.base_keyword.lower()
+                            # Use just the base keyword for price categories (price filter will be applied separately via URL params)
                             target_keywords = [base_keyword, f"{base_keyword} amazon"]
-                            safe_print(f"[PRICE] Using base keyword '{base_keyword}' for price category '{subcat['name']}' (price filter will be applied)")
+                            safe_print(f"[PRICE] Using base keyword '{base_keyword}' for price category '{subcat['name']}' (price filter will be applied via URL params)")
                         else:
                             # For non-price categories, use the full category name
                             target_keywords = [subcat['name'], f"{subcat['name']} amazon", f"{main_category['name']} {subcat['name']}"]
@@ -604,16 +627,28 @@ class AmazonScraper:
             low_price_cents = price_range.get('lowPrice', 0)
             high_price_cents = price_range.get('highPrice')
             
-            # Amazon price filter format: low-price and high-price in euros (not cents)
-            # Format: &low-price=50&high-price=100 (for 50€ to 100€)
-            # Convert cents to euros (divide by 100)
-            low_price_euros = low_price_cents / 100
+            # Amazon price filter format varies by market:
+            # - Some markets use: &low-price=50&high-price=100 (in euros)
+            # - Some markets use: &rh=p_36:5000- (in cents, minimum only)
+            # - Some markets use: &rh=p_36:5000-10000 (in cents, range)
+            # 
+            # For Amazon.nl, we use the rh=p_36 format (price filter in cents)
+            # Format: &rh=p_36:15000-25000 (for 150€ to 250€)
+            # For minimum only: &rh=p_36:15000- (for 150€ and above)
+            
             if high_price_cents:
-                high_price_euros = high_price_cents / 100
-                search_url += f"&low-price={int(low_price_euros)}&high-price={int(high_price_euros)}"
+                # Price range: use rh=p_36 format with both min and max in cents
+                # Format: &rh=p_36:15000-25000 (URL encoded as p_36%3A15000-25000)
+                price_filter = f"p_36:{int(low_price_cents)}-{int(high_price_cents)}"
+                search_url += f"&rh={price_filter}"
             else:
-                # No upper limit: only low-price (minimum price)
-                search_url += f"&low-price={int(low_price_euros)}"
+                # Minimum only: use rh=p_36 format with only min in cents
+                # Format: &rh=p_36:15000- (URL encoded as p_36%3A15000-)
+                price_filter = f"p_36:{int(low_price_cents)}-"
+                search_url += f"&rh={price_filter}"
+            
+            safe_print(f"[PRICE FILTER] Using Amazon price filter: {low_price_cents/100}€ - {high_price_cents/100 if high_price_cents else '∞'}€")
+            safe_print(f"[PRICE FILTER] URL param: rh={price_filter}")
         
         safe_print(f"\n{'='*80}")
         safe_print(f"[SEARCH URL] Page {page}:")
@@ -1908,39 +1943,78 @@ class AmazonScraper:
             price_range = category.get('priceRange')
             if price_range:
                 try:
-                    # Get product price (convert to cents for comparison)
-                    product_price_str = product.get('price', '0').replace('€', '').replace(',', '.').replace(' ', '').strip()
+                    # Get product price and parse it correctly (handle European format: "79,99" or "79.99" or "79,99€")
+                    product_price_raw = product.get('price', '0')
+                    if not product_price_raw:
+                        product_price_raw = '0'
                     
-                    # If price is 0 or not available, trust Amazon's price filter and allow it
-                    # (Amazon already filtered by price, so unavailable prices are likely within range)
-                    if not product_price_str or product_price_str == '0' or not product_price_str.replace('.', '').isdigit():
-                        safe_print(f"[INFO] Product {asin} has no price shown, but came from price-filtered search - allowing (Amazon already filtered)")
-                        # Continue - trust Amazon's price filter
+                    # Clean and parse price: remove currency symbols, spaces, handle both comma and dot as decimal separator
+                    product_price_str = str(product_price_raw).replace('€', '').replace('$', '').replace('£', '').replace(' ', '').strip()
+                    
+                    # Handle European decimal format (comma as decimal separator)
+                    # Replace comma with dot for parsing, but be careful: "1.234,56" vs "1,234.56"
+                    # Simple approach: if there's a comma and it's not the thousands separator, replace with dot
+                    if ',' in product_price_str and '.' not in product_price_str:
+                        # European format: "79,99" -> "79.99"
+                        product_price_str = product_price_str.replace(',', '.')
+                    elif ',' in product_price_str and '.' in product_price_str:
+                        # Mixed format: determine which is decimal separator
+                        # If comma comes after dot, comma is decimal: "1.234,56" -> "1234.56"
+                        # If dot comes after comma, dot is decimal: "1,234.56" -> "1234.56"
+                        comma_pos = product_price_str.rfind(',')
+                        dot_pos = product_price_str.rfind('.')
+                        if comma_pos > dot_pos:
+                            # Comma is decimal separator: "1.234,56"
+                            product_price_str = product_price_str.replace('.', '').replace(',', '.')
+                        else:
+                            # Dot is decimal separator: "1,234.56"
+                            product_price_str = product_price_str.replace(',', '')
+                    
+                    # If price is 0 or not available, REJECT it for price categories
+                    # (We need a valid price to verify it matches the range)
+                    if not product_price_str or product_price_str == '0':
+                        safe_print(f"[SKIP] Product {asin} has no price or price is 0, rejecting for price category '{category.get('name')}'")
+                        return None
+                    
+                    # Try to parse the price
+                    try:
+                        product_price_float = float(product_price_str)
+                    except ValueError:
+                        safe_print(f"[SKIP] Product {asin} has invalid price format '{product_price_raw}', rejecting for price category '{category.get('name')}'")
+                        return None
+                    
+                    # Convert to cents for comparison
+                    product_price_cents = int(product_price_float * 100)
+                    low_price_cents = price_range.get('lowPrice', 0)
+                    high_price_cents = price_range.get('highPrice')
+                    
+                    # STRICT validation: product MUST be within price range (no tolerance for price categories)
+                    # Amazon's price filter is not always reliable, so we enforce strict validation
+                    price_valid = True
+                    
+                    # Check minimum price (strict: must be >= low_price_cents)
+                    if product_price_cents < low_price_cents:
+                        price_valid = False
+                        safe_print(f"[PRICE CHECK] Product {asin} price {product_price_float}€ is BELOW minimum {low_price_cents/100}€")
+                    
+                    # Check maximum price (strict: must be <= high_price_cents if specified)
+                    if high_price_cents and product_price_cents > high_price_cents:
+                        price_valid = False
+                        safe_print(f"[PRICE CHECK] Product {asin} price {product_price_float}€ is ABOVE maximum {high_price_cents/100}€")
+                    
+                    if not price_valid:
+                        product_price_euros = product_price_float
+                        low_price_euros = low_price_cents / 100
+                        high_price_euros = high_price_cents / 100 if high_price_cents else '∞'
+                        safe_print(f"[SKIP] Product {asin} price {product_price_euros}€ doesn't match category range {low_price_euros}€-{high_price_euros}€ for '{category.get('name')}'")
+                        return None
                     else:
-                        product_price_cents = int(float(product_price_str) * 100)
-                        low_price_cents = price_range.get('lowPrice', 0)
-                        high_price_cents = price_range.get('highPrice')
+                        safe_print(f"[PRICE CHECK] Product {asin} price {product_price_float}€ is within range {low_price_cents/100}€-{high_price_cents/100 if high_price_cents else '∞'}€ - ACCEPTED")
                         
-                        # Check if product price matches the category price range
-                        # Allow small tolerance (2%) for Amazon's price filter inaccuracy
-                        tolerance_cents = int(low_price_cents * 0.02) if low_price_cents > 0 else 0
-                        
-                        price_valid = True
-                        # Allow products slightly under threshold (within 2% tolerance)
-                        if product_price_cents < (low_price_cents - tolerance_cents):
-                            price_valid = False
-                        if high_price_cents and product_price_cents > high_price_cents:
-                            price_valid = False
-                        
-                        if not price_valid:
-                            product_price_euros = product_price_cents / 100
-                            low_price_euros = low_price_cents / 100
-                            high_price_euros = high_price_cents / 100 if high_price_cents else '∞'
-                            safe_print(f"[SKIP] Product price {product_price_euros}€ doesn't match category range {low_price_euros}€-{high_price_euros}€ for '{category.get('name')}'")
-                            return None
                 except Exception as e:
-                    safe_print(f"[WARNING] Could not validate price for product {asin}: {e}")
-                    # Continue anyway if price validation fails - trust Amazon's filter
+                    safe_print(f"[ERROR] Could not validate price for product {asin}: {e}")
+                    safe_print(f"[SKIP] Rejecting product {asin} due to price validation error")
+                    return None
             
             # Convert to site format
             site_product = self.convert_to_site_format(product, category)

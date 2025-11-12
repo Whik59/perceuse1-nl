@@ -34,6 +34,11 @@ export const siteConfig = {
     freeShippingThreshold: parseInt(process.env.FREE_SHIPPING_THRESHOLD || '50'),
     returnPeriod: parseInt(process.env.RETURN_PERIOD_DAYS || '30'),
     warrantyPeriod: process.env.WARRANTY_PERIOD || '2 jaar'
+  },
+  
+  // Product filtering
+  products: {
+    minReviews: parseInt(process.env.MIN_PRODUCT_REVIEWS || '800')
   }
 };
 

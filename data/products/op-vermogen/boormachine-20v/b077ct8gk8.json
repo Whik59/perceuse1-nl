@@ -1,0 +1,46 @@
+{
+  "productId": "B077CT8GK8",
+  "name": "accu-schroefboormachine 20 V snellader",
+  "slug": "accu-schroefboormachine-20-v-snellader",
+  "description": "Vrijstaande boormachine, 20 V lithium-ionbatterij, snellader, transportkoffer.",
+  "shortDescription": "accu-schroefboormachine 20 V snellader",
+  "price": "63,32",
+  "compareAtPrice": 72,
+  "images": [
+    "https://m.media-amazon.com/images/I/61AEofvnbEL._AC_SL1024_.jpg",
+    "https://m.media-amazon.com/images/I/71AGS6PWgPL._AC_SL1024_.jpg",
+    "https://m.media-amazon.com/images/I/41o7Zty5CmL._AC_.jpg",
+    "https://m.media-amazon.com/images/I/512JArMD+-L._AC_.jpg",
+    "https://m.media-amazon.com/images/I/41dSmkiBGtL._AC_.jpg"
+  ],
+  "videos": [],
+  "category": "Boormachine 20V",
+  "tags": [
+    "merk: parkside",
+    "boormachine 20v"
+  ],
+  "amazonUrl": "https://amazon.nl/dp/B077CT8GK8/?tag=clickclickh0a-21",
+  "amazonASIN": "B077CT8GK8",
+  "affiliateId": "clickclickh0a-21",
+  "originalAmazonTitle": "accu-schroefboormachine 20 V snellader",
+  "amazonPrice": "63,32€",
+  "amazonRating": 0,
+  "amazonReviewCount": 47,
+  "brand": "Merk: Parkside",
+  "seo": {
+    "title": "",
+    "description": "",
+    "keywords": []
+  },
+  "reviews": {
+    "averageRating": 0,
+    "totalReviews": 47,
+    "breakdown": {
+      "5": 60,
+      "4": 25,
+      "3": 10,
+      "2": 3,
+      "1": 2
+    }
+  }
+}
