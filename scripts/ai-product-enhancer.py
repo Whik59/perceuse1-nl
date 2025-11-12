@@ -155,8 +155,14 @@ class AIProductEnhancer:
         self.request_delay = 0.1  # Minimal delay for speed
         self.print_lock = Lock()  # Thread-safe printing
         
-        # Content cache for AI responses
+        # Content cache for AI responses (improved with MD5 hashing)
         self.content_cache = {}
+        self._api_response_cache = {}  # MD5-based cache for exact prompt matching
+        
+        # Options for cost optimization
+        self.skip_existing = False  # Skip products that already have enhanced flag
+        self.max_retries = 3  # Maximum retry attempts (default: 3, can reduce to save costs)
+        self.skip_optional_features = False  # Skip optional features like customer reviews, quick reviews
         
     def determine_enhancement_tier(self, product_data):
         """Determine enhancement quality tier based on product value"""
@@ -280,14 +286,31 @@ Respond ONLY with JSON array.
         if len(self.content_cache) < 1000:  # Limit cache size
             self.content_cache[cache_key] = content
     
-    async def get_ai_response_async(self, prompt, session_id="", max_retries=3, cache_key=None):
+    async def get_ai_response_async(self, prompt, session_id="", max_retries=None, cache_key=None, context=None):
         """
         OPTIMIZED Async AI response with caching and streaming - NO FALLBACKS
+        With improved MD5-based caching for exact prompt matching
         """
-        # Check cache first
+        # Use instance max_retries if not provided
+        if max_retries is None:
+            max_retries = self.max_retries
+        
+        # Create MD5 cache key from prompt + context for exact matching
+        import hashlib
+        md5_cache_key = hashlib.md5(f"{prompt}{context or ''}".encode()).hexdigest()
+        
+        # Check MD5 cache first (more reliable than custom cache_key)
+        if md5_cache_key in self._api_response_cache:
+            thread_safe_print(f"[CACHE] Using cached response for {session_id}", self.print_lock)
+            return self._api_response_cache[md5_cache_key]
+        
+        # Check legacy cache if cache_key provided
         if cache_key and cache_key in self.content_cache:
             thread_safe_print(f"[CACHE] Using cached content for {session_id}", self.print_lock)
-            return self.content_cache[cache_key]
+            result = self.content_cache[cache_key]
+            # Also store in MD5 cache
+            self._api_response_cache[md5_cache_key] = result
+            return result
         
         try:
             import google.generativeai as genai
@@ -332,7 +355,8 @@ Respond ONLY with JSON array.
                 thread_safe_print(f"[AI] Response received for {session_id} ({chunk_count} chunks)", self.print_lock)
                 result = full_response.strip()
                 
-                # Cache the result
+                # Cache the result in both caches
+                self._api_response_cache[md5_cache_key] = result
                 if cache_key:
                     self.cache_content(cache_key, result)
                 
@@ -346,11 +370,11 @@ Respond ONLY with JSON array.
             thread_safe_print(f"[ERROR] Stopping script due to AI failure!", self.print_lock)
             raise Exception(f"AI request failed: {str(e)}")
     
-    def get_ai_response(self, prompt, max_retries=3):
+    def get_ai_response(self, prompt, max_retries=None, context=None):
         """
         Synchronous wrapper for backward compatibility
         """
-        return asyncio.run(self.get_ai_response_async(prompt, "sync"))
+        return asyncio.run(self.get_ai_response_async(prompt, "sync", max_retries=max_retries, context=context))
     
     # REMOVED: get_fallback_response method - we only use AI, no fallbacks
     
@@ -1031,8 +1055,15 @@ Respond with ONLY the review text in {language_name}:"""
             enhanced_description = self.enhance_description(original_description, features, price_str, enhanced_name)
             enhanced_specs = self.enhance_specifications(specifications, enhanced_name)
             faq = self.generate_faq(enhanced_name, features, price_str)
-            review_analysis = self.generate_product_review(enhanced_name, features, price_str, enhanced_specs)
-            quick_review = self.generate_quick_review(enhanced_name, features, price_str)
+            
+            # Optional features (can be skipped to save API calls)
+            review_analysis = None
+            quick_review = None
+            if not self.skip_optional_features:
+                review_analysis = self.generate_product_review(enhanced_name, features, price_str, enhanced_specs)
+                quick_review = self.generate_quick_review(enhanced_name, features, price_str)
+            else:
+                safe_print(f"[SKIP] Skipping optional features (reviewAnalysis, quickReview) for cost optimization")
             
             # Generate optimized short description
             short_desc = self.create_short_description(enhanced_name, features, price_str)
@@ -1044,13 +1075,17 @@ Respond with ONLY the review text in {language_name}:"""
                 'description': enhanced_description,
                 'specifications': enhanced_specs,
                 'faq': faq,
-                'reviewAnalysis': review_analysis,
-                'quickReview': quick_review,
                 'shortDescription': short_desc,
                 'enhancedAt': datetime.now().isoformat(),
                 'originalName': original_name,
                 'enhanced': True
             })
+            
+            # Add optional features only if generated
+            if review_analysis:
+                product['reviewAnalysis'] = review_analysis
+            if quick_review:
+                product['quickReview'] = quick_review
             
             # Enhance SEO data
             product['seo'] = self.enhance_seo_data(product)
@@ -1095,8 +1130,8 @@ Respond with ONLY the review text in {language_name}:"""
                 with open(file_path, 'r', encoding='utf-8') as f:
                     product = json.load(f)
                     
-                    # Skip if already enhanced
-                    if product.get('enhanced', False):
+                    # Skip if already enhanced (respect skip_existing flag)
+                    if self.skip_existing and product.get('enhanced', False):
                         skipped_enhanced += 1
                         continue
                     
@@ -1486,7 +1521,7 @@ Return JSON:
 
     def enhance_product_individual_calls(self, original_name, features, price, specifications):
         """Retry individual AI calls with exponential backoff"""
-        max_retries = 3
+        max_retries = self.max_retries
         base_delay = 2
         
         for attempt in range(max_retries):
@@ -1496,28 +1531,36 @@ Return JSON:
                 # Generate FAQ
                 faq_data = self.generate_faq_fast(original_name, features, price)
                 
-                # Generate Review Analysis
-                review_data = self.generate_review_fast(original_name, features, price, specifications)
-                
-                # Generate Quick Review
-                quick_review = self.generate_quick_review_fast(original_name, features, price)
+                # Generate Review Analysis (optional)
+                review_data = None
+                quick_review = None
+                if not self.skip_optional_features:
+                    review_data = self.generate_review_fast(original_name, features, price, specifications)
+                    quick_review = self.generate_quick_review_fast(original_name, features, price)
                 
                 # Generate short description
                 short_desc = self.create_short_description_fast(original_name, features, price)
                 
-                # Generate Customer Reviews
-                customer_reviews = self.generate_customer_reviews_fast(original_name, features, price, specifications)
+                # Generate Customer Reviews (optional)
+                customer_reviews = []
+                if not self.skip_optional_features:
+                    customer_reviews = self.generate_customer_reviews_fast(original_name, features, price, specifications)
                 
-                return {
+                result = {
                     'name': original_name,
                     'description': f"<div><h2>{original_name}</h2><p>Découvrez ce produit exceptionnel qui combine qualité et innovation pour répondre à vos besoins. Conçu avec des matériaux de première qualité et une attention particulière aux détails, il offre des performances optimales et une durabilité remarquable. Parfait pour une utilisation quotidienne, ce produit s'intègre parfaitement dans votre mode de vie moderne.</p></div>",
                     'specifications': specifications,
                     'faq': faq_data,
-                    'reviewAnalysis': review_data,
-                    'customerReviews': customer_reviews,
-                    'quickReview': quick_review,
                     'shortDescription': short_desc
                 }
+                
+                # Add optional features only if not skipped
+                if not self.skip_optional_features:
+                    result['reviewAnalysis'] = review_data
+                    result['quickReview'] = quick_review
+                    result['customerReviews'] = customer_reviews
+                
+                return result
                 
             except Exception as e:
                 safe_print(f"[RETRY] Attempt {attempt + 1} failed: {str(e)[:100]}")
@@ -1605,13 +1648,18 @@ Return JSON:
             customer_reviews = enhanced_data.get('customerReviews', [])
             short_desc = enhanced_data['shortDescription']
             
-            # If no review in batch data, generate it separately
-            if not review_analysis:
+            # If no review in batch data, generate it separately (if not skipping optional features)
+            if not review_analysis and not self.skip_optional_features:
                 review_analysis = self.generate_review_fast(enhanced_name, features, price, enhanced_specs)
             
-            # If no customer reviews in batch data, generate them separately
-            if not customer_reviews:
+            # If no customer reviews in batch data, generate them separately (if not skipping optional features)
+            if not customer_reviews and not self.skip_optional_features:
                 customer_reviews = self.generate_customer_reviews_fast(enhanced_name, features, price, enhanced_specs)
+            
+            # Generate quick review if not skipping optional features
+            quick_review = None
+            if not self.skip_optional_features:
+                quick_review = self.generate_quick_review_fast(enhanced_name, features, price)
             
             # Create SEO-optimized slug
             enhanced_slug = self.create_seo_slug_fast(enhanced_name)
@@ -1623,13 +1671,19 @@ Return JSON:
                 'description': enhanced_description,
                 'specifications': enhanced_specs,
                 'faq': faq,
-                'reviewAnalysis': review_analysis,
-                'customerReviews': customer_reviews,
                 'shortDescription': short_desc,
                 'enhancedAt': datetime.now().isoformat(),
                 'originalName': original_name,
                 'enhanced': True
             })
+            
+            # Add optional features only if generated
+            if review_analysis:
+                product['reviewAnalysis'] = review_analysis
+            if customer_reviews:
+                product['customerReviews'] = customer_reviews
+            if quick_review:
+                product['quickReview'] = quick_review
             
             # Enhance SEO data - Use simple keywords instead of AI generation
             seo_keywords = [enhanced_name.lower(), product.get('category', '').lower(), product.get('brand', '').lower()]
@@ -2189,8 +2243,16 @@ Respond ONLY with description:"""
         
         return self.get_ai_response_fast(prompt)
 
-    def get_ai_response_fast(self, prompt):
+    def get_ai_response_fast(self, prompt, context=None):
         """Fast AI response using Google Gemini 2.5 Flash with fallbacks for robustness"""
+        # Check MD5 cache first
+        import hashlib
+        md5_cache_key = hashlib.md5(f"{prompt}{context or ''}".encode()).hexdigest()
+        
+        if md5_cache_key in self._api_response_cache:
+            safe_print(f"[CACHE] Using cached response")
+            return self._api_response_cache[md5_cache_key]
+        
         start_time = time.time()
         try:
             import google.generativeai as genai
@@ -2230,7 +2292,10 @@ Respond ONLY with description:"""
                 if candidate.content and candidate.content.parts:
                     text_content = candidate.content.parts[0].text
                     if text_content and text_content.strip():
-                        return text_content.strip()
+                        result = text_content.strip()
+                        # Cache the result
+                        self._api_response_cache[md5_cache_key] = result
+                        return result
                     else:
                         safe_print(f"[WARNING] Empty text content in AI response, using fallback")
                         return self._get_fallback_response(prompt)
@@ -2279,6 +2344,12 @@ def main():
     default_min_reviews = int(os.getenv('MIN_PRODUCT_REVIEWS', '800'))
     parser.add_argument('--min-reviews', type=int, default=default_min_reviews,
                         help=f'Minimum number of reviews required for product enhancement (default: {default_min_reviews} from env or 800)')
+    parser.add_argument('--skip-existing', action='store_true',
+                        help='Skip products that already have enhanced flag (cost optimization)')
+    parser.add_argument('--skip-optional-features', action='store_true',
+                        help='Skip optional features (reviewAnalysis, quickReview, customerReviews) to reduce API calls (cost optimization)')
+    parser.add_argument('--max-retries', type=int, default=3,
+                        help='Maximum retry attempts for API calls (default: 3, reduce to 1-2 to save costs)')
     
     args = parser.parse_args()
     
@@ -2293,6 +2364,18 @@ def main():
     safe_print("=" * 60)
     
     enhancer = AIProductEnhancer(output_language=args.language, min_reviews=min_reviews)
+    
+    # Apply cost optimization settings
+    enhancer.skip_existing = args.skip_existing
+    enhancer.skip_optional_features = args.skip_optional_features
+    enhancer.max_retries = args.max_retries
+    
+    if args.skip_existing:
+        safe_print("💰 Cost optimization: Skipping already enhanced products")
+    if args.skip_optional_features:
+        safe_print("💰 Cost optimization: Skipping optional features (reviewAnalysis, quickReview, customerReviews)")
+    if args.max_retries < 3:
+        safe_print(f"💰 Cost optimization: Reduced retries to {args.max_retries}")
     enhancer.max_concurrent_requests = args.workers
     
     if args.mode == 'ultra-fast':

@@ -1,0 +1,43 @@
+{
+  "productId": "B0G1YFML3L",
+  "name": "ROS and Aerial Robotics: From Simulation to Real-World Flight (English Edition)",
+  "slug": "ros-and-aerial-robotics-from-simulation-to-real-wo",
+  "description": "",
+  "shortDescription": "ROS and Aerial Robotics: From Simulation to Real-World Flight (English Edition)",
+  "price": "2,69",
+  "compareAtPrice": 3,
+  "images": [
+    "https://m.media-amazon.com/images/I/71fuzqMmYoL._SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/4155dWfZBRL.jpg"
+  ],
+  "videos": [],
+  "category": "GPS Drones",
+  "tags": [
+    "ros",
+    "gps drones"
+  ],
+  "amazonUrl": "https://amazon.nl/dp/B0G1YFML3L/?tag=clickclickh0a-21",
+  "amazonASIN": "B0G1YFML3L",
+  "affiliateId": "clickclickh0a-21",
+  "originalAmazonTitle": "ROS and Aerial Robotics: From Simulation to Real-World Flight (English Edition)",
+  "amazonPrice": "2,69€",
+  "amazonRating": 0,
+  "amazonReviewCount": 0,
+  "brand": "ROS",
+  "seo": {
+    "title": "",
+    "description": "",
+    "keywords": []
+  },
+  "reviews": {
+    "averageRating": 0,
+    "totalReviews": 0,
+    "breakdown": {
+      "5": 60,
+      "4": 25,
+      "3": 10,
+      "2": 3,
+      "1": 2
+    }
+  }
+}

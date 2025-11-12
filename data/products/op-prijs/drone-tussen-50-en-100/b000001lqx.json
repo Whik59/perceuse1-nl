@@ -1,0 +1,43 @@
+{
+  "productId": "B000001LQX",
+  "name": "Various - The Drones And The Chanters Volume 2",
+  "slug": "various-the-drones-and-the-chanters-volume-2",
+  "description": "",
+  "shortDescription": "Various - The Drones And The Chanters Volume 2",
+  "price": "88,00",
+  "compareAtPrice": 101,
+  "images": [
+    "https://m.media-amazon.com/images/I/71PDQ2XJJ7L._AC_SL1200_.jpg",
+    "https://m.media-amazon.com/images/I/515Lks2tpZL._AC_.jpg"
+  ],
+  "videos": [],
+  "category": "Drone tussen 50€ en 100€",
+  "tags": [
+    "various",
+    "drone tussen 50€ en 100€"
+  ],
+  "amazonUrl": "https://amazon.nl/dp/B000001LQX/?tag=clickclickh0a-21",
+  "amazonASIN": "B000001LQX",
+  "affiliateId": "clickclickh0a-21",
+  "originalAmazonTitle": "Various - The Drones And The Chanters Volume 2",
+  "amazonPrice": "88,00€",
+  "amazonRating": 5.0,
+  "amazonReviewCount": 2,
+  "brand": "Various",
+  "seo": {
+    "title": "",
+    "description": "",
+    "keywords": []
+  },
+  "reviews": {
+    "averageRating": 5.0,
+    "totalReviews": 2,
+    "breakdown": {
+      "5": 60,
+      "4": 25,
+      "3": 10,
+      "2": 3,
+      "1": 2
+    }
+  }
+}

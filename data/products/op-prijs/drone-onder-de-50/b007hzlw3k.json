@@ -1,0 +1,42 @@
+{
+  "productId": "B007HZLW3K",
+  "name": "Parrot AR.Drone 2.0 - outdoor hoes (kleurloos)",
+  "slug": "parrot-ardrone-20-outdoor-hoes-kleurloos",
+  "description": "",
+  "shortDescription": "Parrot AR.Drone 2.0 - outdoor hoes (kleurloos)",
+  "price": "18,00",
+  "compareAtPrice": 20,
+  "images": [
+    "https://m.media-amazon.com/images/I/61PNekat-6L._AC_UL320_.jpg"
+  ],
+  "videos": [],
+  "category": "Drone onder de 50€",
+  "tags": [
+    "merk: parrot",
+    "drone onder de 50€"
+  ],
+  "amazonUrl": "https://amazon.nl/dp/B007HZLW3K/?tag=clickclickh0a-21",
+  "amazonASIN": "B007HZLW3K",
+  "affiliateId": "clickclickh0a-21",
+  "originalAmazonTitle": "Parrot AR.Drone 2.0 - outdoor hoes (kleurloos)",
+  "amazonPrice": "18,00€",
+  "amazonRating": 4.2,
+  "amazonReviewCount": 24,
+  "brand": "Merk: Parrot",
+  "seo": {
+    "title": "",
+    "description": "",
+    "keywords": []
+  },
+  "reviews": {
+    "averageRating": 4.2,
+    "totalReviews": 24,
+    "breakdown": {
+      "5": 60,
+      "4": 25,
+      "3": 10,
+      "2": 3,
+      "1": 2
+    }
+  }
+}

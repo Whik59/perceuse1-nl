@@ -1,0 +1,43 @@
+{
+  "productId": "B0876XYV7D",
+  "name": "DJI Mavic Air 2 Drone, Grijs",
+  "slug": "dji-mavic-air-2-drone-grijs",
+  "description": "Obstakelvermijding",
+  "shortDescription": "DJI Mavic Air 2 Drone, Grijs",
+  "price": "599,00",
+  "compareAtPrice": 688,
+  "images": [
+    "https://m.media-amazon.com/images/I/51eae+6sQoL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/31MDkbFQGRL._AC_.jpg"
+  ],
+  "videos": [],
+  "category": "DJI Drones",
+  "tags": [
+    "de dji store openen",
+    "dji drones"
+  ],
+  "amazonUrl": "https://amazon.nl/dp/B0876XYV7D/?tag=clickclickh0a-21",
+  "amazonASIN": "B0876XYV7D",
+  "affiliateId": "clickclickh0a-21",
+  "originalAmazonTitle": "DJI Mavic Air 2 Drone, Grijs",
+  "amazonPrice": "599,00€",
+  "amazonRating": 4.4,
+  "amazonReviewCount": 176,
+  "brand": "De DJI Store openen",
+  "seo": {
+    "title": "",
+    "description": "",
+    "keywords": []
+  },
+  "reviews": {
+    "averageRating": 4.4,
+    "totalReviews": 176,
+    "breakdown": {
+      "5": 60,
+      "4": 25,
+      "3": 10,
+      "2": 3,
+      "1": 2
+    }
+  }
+}

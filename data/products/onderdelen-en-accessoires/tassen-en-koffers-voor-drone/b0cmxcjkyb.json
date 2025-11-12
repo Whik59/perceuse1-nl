@@ -1,0 +1,46 @@
+{
+  "productId": "B0CMXCJKYB",
+  "name": "MM410 cases",
+  "slug": "mm410-cases",
+  "description": "",
+  "shortDescription": "MM410 cases",
+  "price": "69,99",
+  "compareAtPrice": 80,
+  "images": [
+    "https://m.media-amazon.com/images/I/81GqzIx6-4L._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/71i5V7QNkEL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/711N91pTzRL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/81nQYlHsjLL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/71ahSsVXGtL._AC_SL1500_.jpg"
+  ],
+  "videos": [],
+  "category": "Tassen en Koffers voor drone",
+  "tags": [
+    "merk: lykus",
+    "tassen en koffers voor drone"
+  ],
+  "amazonUrl": "https://amazon.nl/dp/B0CMXCJKYB/?tag=clickclickh0a-21",
+  "amazonASIN": "B0CMXCJKYB",
+  "affiliateId": "clickclickh0a-21",
+  "originalAmazonTitle": "MM410 cases",
+  "amazonPrice": "69,99€",
+  "amazonRating": 4.8,
+  "amazonReviewCount": 1,
+  "brand": "Merk: Lykus",
+  "seo": {
+    "title": "",
+    "description": "",
+    "keywords": []
+  },
+  "reviews": {
+    "averageRating": 4.8,
+    "totalReviews": 1,
+    "breakdown": {
+      "5": 60,
+      "4": 25,
+      "3": 10,
+      "2": 3,
+      "1": 2
+    }
+  }
+}

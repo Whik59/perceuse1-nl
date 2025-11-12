@@ -1,0 +1,43 @@
+{
+  "productId": "B08SKQD59Y",
+  "name": "MAKING 3D MODELS WITH DJI DRONES (English Edition)",
+  "slug": "making-3d-models-with-dji-drones-english-edition",
+  "description": "",
+  "shortDescription": "MAKING 3D MODELS WITH DJI DRONES (English Edition)",
+  "price": "1,79",
+  "compareAtPrice": 2,
+  "images": [
+    "https://m.media-amazon.com/images/I/81nx4DxSATL._SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/51GkzdHcMtL.jpg"
+  ],
+  "videos": [],
+  "category": "DJI Drones",
+  "tags": [
+    "making",
+    "dji drones"
+  ],
+  "amazonUrl": "https://amazon.nl/dp/B08SKQD59Y/?tag=clickclickh0a-21",
+  "amazonASIN": "B08SKQD59Y",
+  "affiliateId": "clickclickh0a-21",
+  "originalAmazonTitle": "MAKING 3D MODELS WITH DJI DRONES (English Edition)",
+  "amazonPrice": "1,79€",
+  "amazonRating": 5.0,
+  "amazonReviewCount": 2,
+  "brand": "MAKING",
+  "seo": {
+    "title": "",
+    "description": "",
+    "keywords": []
+  },
+  "reviews": {
+    "averageRating": 5.0,
+    "totalReviews": 2,
+    "breakdown": {
+      "5": 60,
+      "4": 25,
+      "3": 10,
+      "2": 3,
+      "1": 2
+    }
+  }
+}

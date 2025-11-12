@@ -4,7 +4,9 @@
   "private": true,
   "scripts": {
     "dev": "next dev",
-    "build": "next build",
+    "export-data": "node scripts/export-static-data.js",
+    "build": "npm run export-data && next build",
+    "build:static": "npm run export-data && next build",
     "start": "next start",
     "lint": "next lint"
   },

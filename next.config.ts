@@ -1,6 +1,10 @@
 import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
+  // Enable static export for hosting on Cloudflare Pages / GitHub Pages
+  // Uncomment the line below when ready to deploy as static site:
+  // output: 'export',
+  
   /* config options here */
   images: {
     unoptimized: true, // Disable image optimization to avoid quota issues

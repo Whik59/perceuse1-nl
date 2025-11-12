@@ -1,0 +1,43 @@
+{
+  "productId": "B08QTNM7N8",
+  "name": "Micro-Drone (French Edition)",
+  "slug": "micro-drone-french-edition",
+  "description": "",
+  "shortDescription": "Micro-Drone (French Edition)",
+  "price": "6,08",
+  "compareAtPrice": 6,
+  "images": [
+    "https://m.media-amazon.com/images/I/618FazcFTkL._SL1362_.jpg",
+    "https://m.media-amazon.com/images/I/41yRtr4belL.jpg"
+  ],
+  "videos": [],
+  "category": "Micro Drones",
+  "tags": [
+    "micro-drone",
+    "micro drones"
+  ],
+  "amazonUrl": "https://amazon.nl/dp/B08QTNM7N8/?tag=clickclickh0a-21",
+  "amazonASIN": "B08QTNM7N8",
+  "affiliateId": "clickclickh0a-21",
+  "originalAmazonTitle": "Micro-Drone (French Edition)",
+  "amazonPrice": "6,08€",
+  "amazonRating": 0,
+  "amazonReviewCount": 45,
+  "brand": "Micro-Drone",
+  "seo": {
+    "title": "",
+    "description": "",
+    "keywords": []
+  },
+  "reviews": {
+    "averageRating": 0,
+    "totalReviews": 45,
+    "breakdown": {
+      "5": 60,
+      "4": 25,
+      "3": 10,
+      "2": 3,
+      "1": 2
+    }
+  }
+}

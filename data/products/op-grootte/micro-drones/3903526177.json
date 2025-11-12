@@ -1,0 +1,42 @@
+{
+  "productId": "3903526177",
+  "name": "Defense Against Drones: Defending Against Threats From The Air - Combatting Scout and Attack Drones (5)",
+  "slug": "defense-against-drones-defending-against-threats-f",
+  "description": "",
+  "shortDescription": "Defense Against Drones: Defending Against Threats From The Air - Combatting Scout and Attack Drones ",
+  "price": "16,99",
+  "compareAtPrice": 19,
+  "images": [
+    "https://m.media-amazon.com/images/I/61bUl7W2lAL._AC_UL320_.jpg"
+  ],
+  "videos": [],
+  "category": "Micro Drones",
+  "tags": [
+    "defense",
+    "micro drones"
+  ],
+  "amazonUrl": "https://amazon.nl/dp/3903526177/?tag=clickclickh0a-21",
+  "amazonASIN": "3903526177",
+  "affiliateId": "clickclickh0a-21",
+  "originalAmazonTitle": "Defense Against Drones: Defending Against Threats From The Air - Combatting Scout and Attack Drones (5)",
+  "amazonPrice": "16,99€",
+  "amazonRating": 4.7,
+  "amazonReviewCount": 5,
+  "brand": "Defense",
+  "seo": {
+    "title": "",
+    "description": "",
+    "keywords": []
+  },
+  "reviews": {
+    "averageRating": 4.7,
+    "totalReviews": 5,
+    "breakdown": {
+      "5": 60,
+      "4": 25,
+      "3": 10,
+      "2": 3,
+      "1": 2
+    }
+  }
+}

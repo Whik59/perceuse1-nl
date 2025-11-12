@@ -1,0 +1,44 @@
+{
+  "productId": "B0F9GR682N",
+  "name": "Drones (The Ultimate Guide): How they work, learning to fly, how to fly, building your own drone, buying a drone, how to shoot photos",
+  "slug": "drones-the-ultimate-guide-how-they-work-learning-t",
+  "description": "",
+  "shortDescription": "Drones (The Ultimate Guide): How they work, learning to fly, how to fly, building your own drone, bu",
+  "price": "18,99",
+  "compareAtPrice": 21,
+  "images": [
+    "https://m.media-amazon.com/images/I/511jWvBLxYL._SL1491_.jpg",
+    "https://m.media-amazon.com/images/I/317iLcwdCdL.jpg",
+    "https://m.media-amazon.com/images/I/31lD34-l7wL.jpg"
+  ],
+  "videos": [],
+  "category": "Drones voor Videografie",
+  "tags": [
+    "drones",
+    "drones voor videografie"
+  ],
+  "amazonUrl": "https://amazon.nl/dp/B0F9GR682N/?tag=clickclickh0a-21",
+  "amazonASIN": "B0F9GR682N",
+  "affiliateId": "clickclickh0a-21",
+  "originalAmazonTitle": "Drones (The Ultimate Guide): How they work, learning to fly, how to fly, building your own drone, buying a drone, how to shoot photos",
+  "amazonPrice": "18,99€",
+  "amazonRating": 3.9,
+  "amazonReviewCount": 188,
+  "brand": "Drones",
+  "seo": {
+    "title": "",
+    "description": "",
+    "keywords": []
+  },
+  "reviews": {
+    "averageRating": 3.9,
+    "totalReviews": 188,
+    "breakdown": {
+      "5": 60,
+      "4": 25,
+      "3": 10,
+      "2": 3,
+      "1": 2
+    }
+  }
+}

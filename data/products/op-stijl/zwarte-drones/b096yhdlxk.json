@@ -1,0 +1,46 @@
+{
+  "productId": "B096YHDLXK",
+  "name": "+ 6 andere kleuren/patronen",
+  "slug": "6-andere-kleurenpatronen",
+  "description": "",
+  "shortDescription": "+ 6 andere kleuren/patronen",
+  "price": "29,99",
+  "compareAtPrice": 34,
+  "images": [
+    "https://m.media-amazon.com/images/I/71H8tX1BdWL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/81XEWdowSZL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/91nLBAZe-sL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/71sBtM9hwsL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/713ASilnAvL._AC_SL1500_.jpg"
+  ],
+  "videos": [],
+  "category": "Zwarte Drones",
+  "tags": [
+    "merk: amazon essentials",
+    "zwarte drones"
+  ],
+  "amazonUrl": "https://amazon.nl/dp/B096YHDLXK/?tag=clickclickh0a-21",
+  "amazonASIN": "B096YHDLXK",
+  "affiliateId": "clickclickh0a-21",
+  "originalAmazonTitle": "+ 6 andere kleuren/patronen",
+  "amazonPrice": "29,99€",
+  "amazonRating": 4.3,
+  "amazonReviewCount": 1,
+  "brand": "Merk: Amazon Essentials",
+  "seo": {
+    "title": "",
+    "description": "",
+    "keywords": []
+  },
+  "reviews": {
+    "averageRating": 4.3,
+    "totalReviews": 1,
+    "breakdown": {
+      "5": 60,
+      "4": 25,
+      "3": 10,
+      "2": 3,
+      "1": 2
+    }
+  }
+}

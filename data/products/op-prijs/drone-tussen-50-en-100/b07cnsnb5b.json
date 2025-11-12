@@ -1,0 +1,45 @@
+{
+  "productId": "B07CNSNB5B",
+  "name": "€ 79,00€79,00",
+  "slug": "79007900",
+  "description": "",
+  "shortDescription": "€ 79,00€79,00",
+  "price": "79,00",
+  "compareAtPrice": 90,
+  "images": [
+    "https://m.media-amazon.com/images/I/71lDkRB8niL._AC_SL1433_.jpg",
+    "https://m.media-amazon.com/images/I/81Rl-jaMm-L._AC_SL1155_.jpg",
+    "https://m.media-amazon.com/images/I/51csfz50X+L._AC_.jpg",
+    "https://m.media-amazon.com/images/I/51O8WMbSdiL._AC_.jpg"
+  ],
+  "videos": [],
+  "category": "Drone tussen 50€ en 100€",
+  "tags": [
+    "€",
+    "drone tussen 50€ en 100€"
+  ],
+  "amazonUrl": "https://amazon.nl/dp/B07CNSNB5B/?tag=clickclickh0a-21",
+  "amazonASIN": "B07CNSNB5B",
+  "affiliateId": "clickclickh0a-21",
+  "originalAmazonTitle": "€ 79,00€79,00",
+  "amazonPrice": "79,00€",
+  "amazonRating": 4.0,
+  "amazonReviewCount": 116,
+  "brand": "€",
+  "seo": {
+    "title": "",
+    "description": "",
+    "keywords": []
+  },
+  "reviews": {
+    "averageRating": 4.0,
+    "totalReviews": 116,
+    "breakdown": {
+      "5": 60,
+      "4": 25,
+      "3": 10,
+      "2": 3,
+      "1": 2
+    }
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "productId": "B09N6PRPVH",
+  "name": "Nano and the chrono drone (English Edition)",
+  "slug": "nano-and-the-chrono-drone-english-edition",
+  "description": "",
+  "shortDescription": "Nano and the chrono drone (English Edition)",
+  "price": "2,64",
+  "compareAtPrice": 3,
+  "images": [
+    "https://m.media-amazon.com/images/I/81avMvnNsIL._SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/41JsLPs7eUL.jpg"
+  ],
+  "videos": [],
+  "category": "Nano Drones",
+  "tags": [
+    "nano",
+    "nano drones"
+  ],
+  "amazonUrl": "https://amazon.nl/dp/B09N6PRPVH/?tag=clickclickh0a-21",
+  "amazonASIN": "B09N6PRPVH",
+  "affiliateId": "clickclickh0a-21",
+  "originalAmazonTitle": "Nano and the chrono drone (English Edition)",
+  "amazonPrice": "2,64€",
+  "amazonRating": 5.0,
+  "amazonReviewCount": 1,
+  "brand": "Nano",
+  "seo": {
+    "title": "",
+    "description": "",
+    "keywords": []
+  },
+  "reviews": {
+    "averageRating": 5.0,
+    "totalReviews": 1,
+    "breakdown": {
+      "5": 60,
+      "4": 25,
+      "3": 10,
+      "2": 3,
+      "1": 2
+    }
+  }
+}

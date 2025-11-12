@@ -1,0 +1,43 @@
+{
+  "productId": "B07TPYXPCZ",
+  "name": "Hope Drone - Void Lustre",
+  "slug": "hope-drone-void-lustre",
+  "description": "",
+  "shortDescription": "Hope Drone - Void Lustre",
+  "price": "19,49",
+  "compareAtPrice": 22,
+  "images": [
+    "https://m.media-amazon.com/images/I/81zMMLPqA9L._AC_SL1200_.jpg",
+    "https://m.media-amazon.com/images/I/510C1MxvFBL._AC_.jpg"
+  ],
+  "videos": [],
+  "category": "Drone onder de 50€",
+  "tags": [
+    "hope",
+    "drone onder de 50€"
+  ],
+  "amazonUrl": "https://amazon.nl/dp/B07TPYXPCZ/?tag=clickclickh0a-21",
+  "amazonASIN": "B07TPYXPCZ",
+  "affiliateId": "clickclickh0a-21",
+  "originalAmazonTitle": "Hope Drone - Void Lustre",
+  "amazonPrice": "19,49€",
+  "amazonRating": 5.0,
+  "amazonReviewCount": 2,
+  "brand": "Hope",
+  "seo": {
+    "title": "",
+    "description": "",
+    "keywords": []
+  },
+  "reviews": {
+    "averageRating": 5.0,
+    "totalReviews": 2,
+    "breakdown": {
+      "5": 60,
+      "4": 25,
+      "3": 10,
+      "2": 3,
+      "1": 2
+    }
+  }
+}

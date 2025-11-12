@@ -1,0 +1,46 @@
+{
+  "productId": "B0DPX8TSSY",
+  "name": "Xiaomi Redmi Watch 5 Silver Gray",
+  "slug": "xiaomi-redmi-watch-5-silver-gray",
+  "description": "Xiaomi Redmi Watch 5 Silver Gray",
+  "shortDescription": "Xiaomi Redmi Watch 5 Silver Gray",
+  "price": "82,18",
+  "compareAtPrice": 94,
+  "images": [
+    "https://m.media-amazon.com/images/I/61yElm035rL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/71Av+VgoHpL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/71lZ2lZCT1L._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/611PpsTmTIL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/61Z7l3DAcbL._AC_SL1500_.jpg"
+  ],
+  "videos": [],
+  "category": "Xiaomi Drones",
+  "tags": [
+    "merk: xiaomi",
+    "xiaomi drones"
+  ],
+  "amazonUrl": "https://amazon.nl/dp/B0DPX8TSSY/?tag=clickclickh0a-21",
+  "amazonASIN": "B0DPX8TSSY",
+  "affiliateId": "clickclickh0a-21",
+  "originalAmazonTitle": "Xiaomi Redmi Watch 5 Silver Gray",
+  "amazonPrice": "82,18€",
+  "amazonRating": 4.5,
+  "amazonReviewCount": 562,
+  "brand": "Merk: XIAOMI",
+  "seo": {
+    "title": "",
+    "description": "",
+    "keywords": []
+  },
+  "reviews": {
+    "averageRating": 4.5,
+    "totalReviews": 562,
+    "breakdown": {
+      "5": 60,
+      "4": 25,
+      "3": 10,
+      "2": 3,
+      "1": 2
+    }
+  }
+}

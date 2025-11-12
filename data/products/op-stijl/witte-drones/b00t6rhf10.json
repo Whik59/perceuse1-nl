@@ -1,0 +1,42 @@
+{
+  "productId": "B00T6RHF10",
+  "name": "Drones",
+  "slug": "drones",
+  "description": "",
+  "shortDescription": "Drones",
+  "price": "11,18",
+  "compareAtPrice": 12,
+  "images": [
+    "https://m.media-amazon.com/images/I/61faHEqXL2S._AC_UL320_.jpg"
+  ],
+  "videos": [],
+  "category": "Witte Drones",
+  "tags": [
+    "drones",
+    "witte drones"
+  ],
+  "amazonUrl": "https://amazon.nl/dp/B00T6RHF10/?tag=clickclickh0a-21",
+  "amazonASIN": "B00T6RHF10",
+  "affiliateId": "clickclickh0a-21",
+  "originalAmazonTitle": "Drones",
+  "amazonPrice": "11,18€",
+  "amazonRating": 4.1,
+  "amazonReviewCount": 28,
+  "brand": "Drones",
+  "seo": {
+    "title": "",
+    "description": "",
+    "keywords": []
+  },
+  "reviews": {
+    "averageRating": 4.1,
+    "totalReviews": 28,
+    "breakdown": {
+      "5": 60,
+      "4": 25,
+      "3": 10,
+      "2": 3,
+      "1": 2
+    }
+  }
+}

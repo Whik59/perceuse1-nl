@@ -1,0 +1,43 @@
+{
+  "productId": "238395148X",
+  "name": "Réglementation du pilotage de drones",
+  "slug": "reglementation-du-pilotage-de-drones",
+  "description": "",
+  "shortDescription": "Réglementation du pilotage de drones",
+  "price": "15,00",
+  "compareAtPrice": 17,
+  "images": [
+    "https://m.media-amazon.com/images/I/51hQS0K+87L.jpg",
+    "https://m.media-amazon.com/images/I/51K3VE07+IL.jpg"
+  ],
+  "videos": [],
+  "category": "Grote Drones",
+  "tags": [
+    "réglementation",
+    "grote drones"
+  ],
+  "amazonUrl": "https://amazon.nl/dp/238395148X/?tag=clickclickh0a-21",
+  "amazonASIN": "238395148X",
+  "affiliateId": "clickclickh0a-21",
+  "originalAmazonTitle": "Réglementation du pilotage de drones",
+  "amazonPrice": "15,00€",
+  "amazonRating": 5.0,
+  "amazonReviewCount": 1,
+  "brand": "Réglementation",
+  "seo": {
+    "title": "",
+    "description": "",
+    "keywords": []
+  },
+  "reviews": {
+    "averageRating": 5.0,
+    "totalReviews": 1,
+    "breakdown": {
+      "5": 60,
+      "4": 25,
+      "3": 10,
+      "2": 3,
+      "1": 2
+    }
+  }
+}

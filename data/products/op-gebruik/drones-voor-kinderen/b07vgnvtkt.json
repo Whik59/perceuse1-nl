@@ -1,0 +1,43 @@
+{
+  "productId": "B07VGNVTKT",
+  "name": "Juf Braaksel en het meesterbrein: Deel 2",
+  "slug": "juf-braaksel-en-het-meesterbrein-deel-2",
+  "description": "",
+  "shortDescription": "Juf Braaksel en het meesterbrein: Deel 2",
+  "price": "9,99",
+  "compareAtPrice": 11,
+  "images": [
+    "https://m.media-amazon.com/images/I/81SO9rexP8L._SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/51oQoU85LQL.jpg"
+  ],
+  "videos": [],
+  "category": "Drones voor Kinderen",
+  "tags": [
+    "juf",
+    "drones voor kinderen"
+  ],
+  "amazonUrl": "https://amazon.nl/dp/B07VGNVTKT/?tag=clickclickh0a-21",
+  "amazonASIN": "B07VGNVTKT",
+  "affiliateId": "clickclickh0a-21",
+  "originalAmazonTitle": "Juf Braaksel en het meesterbrein: Deel 2",
+  "amazonPrice": "9,99€",
+  "amazonRating": 4.5,
+  "amazonReviewCount": 30,
+  "brand": "Juf",
+  "seo": {
+    "title": "",
+    "description": "",
+    "keywords": []
+  },
+  "reviews": {
+    "averageRating": 4.5,
+    "totalReviews": 30,
+    "breakdown": {
+      "5": 60,
+      "4": 25,
+      "3": 10,
+      "2": 3,
+      "1": 2
+    }
+  }
+}

@@ -1,743 +1,539 @@
 {
-  "generatedAt": "2025-11-12T00:12:08.771Z",
+  "generatedAt": "2025-11-12T13:56:43.095Z",
   "daily": {
     "categories": 5,
     "products": 50
   },
-  "startDate": "2025-11-09T08:00:00.000Z",
+  "startDate": "2025-11-13T13:56:42.919Z",
   "intervalMinutes": 0,
   "items": [
     {
       "type": "category",
       "slug": "op-type",
       "filePath": "data\\categories.json",
-      "publishAt": "2025-11-09T08:00:00.000Z"
+      "publishAt": "2025-11-13T13:56:42.919Z"
     },
     {
       "type": "category",
-      "slug": "op-type/accuboormachine",
+      "slug": "op-type/fpv-drones",
       "filePath": "data\\categories.json",
-      "publishAt": "2025-11-09T08:00:00.000Z"
+      "publishAt": "2025-11-13T13:56:42.919Z"
     },
     {
       "type": "category",
-      "slug": "op-type/klopboormachine",
+      "slug": "op-type/camera-drones",
       "filePath": "data\\categories.json",
-      "publishAt": "2025-11-09T08:00:00.000Z"
+      "publishAt": "2025-11-13T13:56:42.919Z"
     },
     {
       "type": "category",
-      "slug": "op-type/boorhamer",
+      "slug": "op-type/racing-drones",
       "filePath": "data\\categories.json",
-      "publishAt": "2025-11-09T08:00:00.000Z"
+      "publishAt": "2025-11-13T13:56:42.919Z"
     },
     {
       "type": "category",
-      "slug": "op-type/schroefboormachine",
+      "slug": "op-type/speelgoed-drones",
       "filePath": "data\\categories.json",
-      "publishAt": "2025-11-09T08:00:00.000Z"
+      "publishAt": "2025-11-13T13:56:42.919Z"
     },
     {
       "type": "category",
-      "slug": "op-type/slagboormachine",
+      "slug": "op-type/beginners-drones",
       "filePath": "data\\categories.json",
-      "publishAt": "2025-11-10T08:00:00.000Z"
+      "publishAt": "2025-11-14T13:56:42.000Z"
     },
     {
       "type": "category",
-      "slug": "op-type/kolomboormachine",
+      "slug": "op-type/professionele-drones",
       "filePath": "data\\categories.json",
-      "publishAt": "2025-11-10T08:00:00.000Z"
+      "publishAt": "2025-11-14T13:56:42.000Z"
     },
     {
       "type": "category",
-      "slug": "op-type/mini-boormachine",
+      "slug": "op-type/mini-drones",
       "filePath": "data\\categories.json",
-      "publishAt": "2025-11-10T08:00:00.000Z"
+      "publishAt": "2025-11-14T13:56:42.000Z"
     },
     {
       "type": "category",
-      "slug": "op-type/boormachine-sets",
+      "slug": "op-type/gps-drones",
       "filePath": "data\\categories.json",
-      "publishAt": "2025-11-10T08:00:00.000Z"
+      "publishAt": "2025-11-14T13:56:42.000Z"
     },
     {
       "type": "category",
-      "slug": "op-vermogen",
+      "slug": "op-type/quadcopter-drones",
       "filePath": "data\\categories.json",
-      "publishAt": "2025-11-10T08:00:00.000Z"
+      "publishAt": "2025-11-14T13:56:42.000Z"
     },
     {
       "type": "category",
-      "slug": "op-vermogen/boormachine-18v",
+      "slug": "op-type/diy-bouwpakket-drones",
       "filePath": "data\\categories.json",
-      "publishAt": "2025-11-11T08:00:00.000Z"
+      "publishAt": "2025-11-15T13:56:42.000Z"
     },
     {
       "type": "category",
-      "slug": "op-vermogen/boormachine-20v",
+      "slug": "op-grootte",
       "filePath": "data\\categories.json",
-      "publishAt": "2025-11-11T08:00:00.000Z"
+      "publishAt": "2025-11-15T13:56:42.000Z"
     },
     {
       "type": "category",
-      "slug": "op-vermogen/boormachine-21v",
+      "slug": "op-grootte/nano-drones",
       "filePath": "data\\categories.json",
-      "publishAt": "2025-11-11T08:00:00.000Z"
+      "publishAt": "2025-11-15T13:56:42.000Z"
     },
     {
       "type": "category",
-      "slug": "op-vermogen/boormachine-1000w",
+      "slug": "op-grootte/micro-drones",
       "filePath": "data\\categories.json",
-      "publishAt": "2025-11-11T08:00:00.000Z"
+      "publishAt": "2025-11-15T13:56:42.000Z"
     },
     {
       "type": "category",
-      "slug": "op-vermogen/boormachine-compact",
+      "slug": "op-grootte/mini-drones-formaat",
       "filePath": "data\\categories.json",
-      "publishAt": "2025-11-11T08:00:00.000Z"
+      "publishAt": "2025-11-15T13:56:42.000Z"
     },
     {
       "type": "category",
-      "slug": "op-vermogen/boormachine-lichtgewicht",
+      "slug": "op-grootte/middelgrote-drones",
       "filePath": "data\\categories.json",
-      "publishAt": "2025-11-12T08:00:00.000Z"
+      "publishAt": "2025-11-16T13:56:42.000Z"
     },
     {
       "type": "category",
-      "slug": "op-gebruik",
+      "slug": "op-grootte/grote-drones",
       "filePath": "data\\categories.json",
-      "publishAt": "2025-11-12T08:00:00.000Z"
-    },
-    {
-      "type": "category",
-      "slug": "op-gebruik/boormachine-professioneel",
-      "filePath": "data\\categories.json",
-      "publishAt": "2025-11-12T08:00:00.000Z"
-    },
-    {
-      "type": "category",
-      "slug": "op-gebruik/boormachine-doe-het-zelf",
-      "filePath": "data\\categories.json",
-      "publishAt": "2025-11-12T08:00:00.000Z"
-    },
-    {
-      "type": "category",
-      "slug": "op-gebruik/boormachine-voor-beton",
-      "filePath": "data\\categories.json",
-      "publishAt": "2025-11-12T08:00:00.000Z"
-    },
-    {
-      "type": "category",
-      "slug": "op-gebruik/boormachine-voor-hout",
-      "filePath": "data\\categories.json",
-      "publishAt": "2025-11-13T08:00:00.000Z"
-    },
-    {
-      "type": "category",
-      "slug": "op-gebruik/boormachine-voor-metaal",
-      "filePath": "data\\categories.json",
-      "publishAt": "2025-11-13T08:00:00.000Z"
-    },
-    {
-      "type": "category",
-      "slug": "op-gebruik/boormachine-voor-badkamer",
-      "filePath": "data\\categories.json",
-      "publishAt": "2025-11-13T08:00:00.000Z"
-    },
-    {
-      "type": "category",
-      "slug": "op-gebruik/boormachine-voor-modelbouw",
-      "filePath": "data\\categories.json",
-      "publishAt": "2025-11-13T08:00:00.000Z"
-    },
-    {
-      "type": "category",
-      "slug": "op-gebruik/speelgoed-boormachine",
-      "filePath": "data\\categories.json",
-      "publishAt": "2025-11-13T08:00:00.000Z"
+      "publishAt": "2025-11-16T13:56:42.000Z"
     },
     {
       "type": "category",
       "slug": "op-functionaliteit",
       "filePath": "data\\categories.json",
-      "publishAt": "2025-11-14T08:00:00.000Z"
+      "publishAt": "2025-11-16T13:56:42.000Z"
     },
     {
       "type": "category",
-      "slug": "op-functionaliteit/boormachine-draadloos",
+      "slug": "op-functionaliteit/drones-met-4k-camera",
       "filePath": "data\\categories.json",
-      "publishAt": "2025-11-14T08:00:00.000Z"
+      "publishAt": "2025-11-16T13:56:42.000Z"
     },
     {
       "type": "category",
-      "slug": "op-functionaliteit/boormachine-bedraad",
+      "slug": "op-functionaliteit/opvouwbare-drones",
       "filePath": "data\\categories.json",
-      "publishAt": "2025-11-14T08:00:00.000Z"
+      "publishAt": "2025-11-16T13:56:42.000Z"
     },
     {
       "type": "category",
-      "slug": "op-functionaliteit/boormachine-sds",
+      "slug": "op-functionaliteit/drones-met-hindernisdetectie",
       "filePath": "data\\categories.json",
-      "publishAt": "2025-11-14T08:00:00.000Z"
+      "publishAt": "2025-11-17T13:56:42.000Z"
     },
     {
       "type": "category",
-      "slug": "op-functionaliteit/boormachine-voor-polijsten",
+      "slug": "op-functionaliteit/drones-met-borstelloze-motoren",
       "filePath": "data\\categories.json",
-      "publishAt": "2025-11-14T08:00:00.000Z"
+      "publishAt": "2025-11-17T13:56:42.000Z"
     },
     {
       "type": "category",
-      "slug": "op-functionaliteit/boormachine-voor-schuren",
+      "slug": "op-functionaliteit/drones-met-wifi",
       "filePath": "data\\categories.json",
-      "publishAt": "2025-11-15T08:00:00.000Z"
+      "publishAt": "2025-11-17T13:56:42.000Z"
     },
     {
       "type": "category",
-      "slug": "op-functionaliteit/boormachine-mixer",
+      "slug": "op-functionaliteit/drones-met-led-verlichting",
       "filePath": "data\\categories.json",
-      "publishAt": "2025-11-15T08:00:00.000Z"
+      "publishAt": "2025-11-17T13:56:42.000Z"
     },
     {
       "type": "category",
-      "slug": "op-functionaliteit/boormachine-met-stofafzuiging",
+      "slug": "op-functionaliteit/drones-met-automatische-terugkeer",
       "filePath": "data\\categories.json",
-      "publishAt": "2025-11-15T08:00:00.000Z"
+      "publishAt": "2025-11-17T13:56:42.000Z"
     },
     {
       "type": "category",
-      "slug": "op-merk",
+      "slug": "op-functionaliteit/drones-met-follow-me-functie",
       "filePath": "data\\categories.json",
-      "publishAt": "2025-11-15T08:00:00.000Z"
+      "publishAt": "2025-11-18T13:56:42.000Z"
     },
     {
       "type": "category",
-      "slug": "op-merk/makita-boormachine",
+      "slug": "op-functionaliteit/drones-met-lange-vliegtijd",
       "filePath": "data\\categories.json",
-      "publishAt": "2025-11-15T08:00:00.000Z"
-    },
-    {
-      "type": "category",
-      "slug": "op-merk/bosch-boormachine",
-      "filePath": "data\\categories.json",
-      "publishAt": "2025-11-16T08:00:00.000Z"
-    },
-    {
-      "type": "category",
-      "slug": "op-merk/dewalt-boormachine",
-      "filePath": "data\\categories.json",
-      "publishAt": "2025-11-16T08:00:00.000Z"
-    },
-    {
-      "type": "category",
-      "slug": "op-merk/milwaukee-boormachine",
-      "filePath": "data\\categories.json",
-      "publishAt": "2025-11-16T08:00:00.000Z"
-    },
-    {
-      "type": "category",
-      "slug": "op-merk/ryobi-boormachine",
-      "filePath": "data\\categories.json",
-      "publishAt": "2025-11-16T08:00:00.000Z"
-    },
-    {
-      "type": "category",
-      "slug": "op-merk/lg-boormachine",
-      "filePath": "data\\categories.json",
-      "publishAt": "2025-11-16T08:00:00.000Z"
-    },
-    {
-      "type": "category",
-      "slug": "op-merk/einhell-boormachine",
-      "filePath": "data\\categories.json",
-      "publishAt": "2025-11-17T08:00:00.000Z"
-    },
-    {
-      "type": "category",
-      "slug": "op-merk/metabo-boormachine",
-      "filePath": "data\\categories.json",
-      "publishAt": "2025-11-17T08:00:00.000Z"
+      "publishAt": "2025-11-18T13:56:42.000Z"
     },
     {
       "type": "category",
       "slug": "op-prijs",
       "filePath": "data\\categories.json",
-      "publishAt": "2025-11-17T08:00:00.000Z"
+      "publishAt": "2025-11-18T13:56:42.000Z"
     },
     {
       "type": "category",
-      "slug": "op-prijs/boormachine-onder-50",
+      "slug": "op-prijs/drone-onder-de-50",
       "filePath": "data\\categories.json",
-      "publishAt": "2025-11-17T08:00:00.000Z"
+      "publishAt": "2025-11-18T13:56:42.000Z"
     },
     {
       "type": "category",
-      "slug": "op-prijs/boormachine-50-100",
+      "slug": "op-prijs/drone-tussen-50-en-100",
       "filePath": "data\\categories.json",
-      "publishAt": "2025-11-17T08:00:00.000Z"
+      "publishAt": "2025-11-18T13:56:42.000Z"
     },
     {
       "type": "category",
-      "slug": "op-prijs/boormachine-100-150",
+      "slug": "op-prijs/drone-tussen-100-en-250",
       "filePath": "data\\categories.json",
-      "publishAt": "2025-11-18T08:00:00.000Z"
+      "publishAt": "2025-11-19T13:56:42.000Z"
     },
     {
       "type": "category",
-      "slug": "op-prijs/boormachine-150-250",
+      "slug": "op-prijs/drone-tussen-250-en-500",
       "filePath": "data\\categories.json",
-      "publishAt": "2025-11-18T08:00:00.000Z"
+      "publishAt": "2025-11-19T13:56:42.000Z"
     },
     {
       "type": "category",
-      "slug": "op-prijs/boormachine-250-500",
+      "slug": "op-prijs/drone-tussen-500-en-1000",
       "filePath": "data\\categories.json",
-      "publishAt": "2025-11-18T08:00:00.000Z"
+      "publishAt": "2025-11-19T13:56:42.000Z"
     },
     {
       "type": "category",
-      "slug": "op-prijs/boormachine-boven-500",
+      "slug": "op-prijs/drone-tussen-1000-en-2000",
       "filePath": "data\\categories.json",
-      "publishAt": "2025-11-18T08:00:00.000Z"
+      "publishAt": "2025-11-19T13:56:42.000Z"
+    },
+    {
+      "type": "category",
+      "slug": "op-prijs/drone-boven-de-2000",
+      "filePath": "data\\categories.json",
+      "publishAt": "2025-11-19T13:56:42.000Z"
+    },
+    {
+      "type": "category",
+      "slug": "op-merk",
+      "filePath": "data\\categories.json",
+      "publishAt": "2025-11-20T13:56:42.000Z"
+    },
+    {
+      "type": "category",
+      "slug": "op-merk/dji-drones",
+      "filePath": "data\\categories.json",
+      "publishAt": "2025-11-20T13:56:42.000Z"
+    },
+    {
+      "type": "category",
+      "slug": "op-merk/potensic-drones",
+      "filePath": "data\\categories.json",
+      "publishAt": "2025-11-20T13:56:42.000Z"
+    },
+    {
+      "type": "category",
+      "slug": "op-merk/xiaomi-drones",
+      "filePath": "data\\categories.json",
+      "publishAt": "2025-11-20T13:56:42.000Z"
+    },
+    {
+      "type": "category",
+      "slug": "op-merk/parrot-drones",
+      "filePath": "data\\categories.json",
+      "publishAt": "2025-11-20T13:56:42.000Z"
+    },
+    {
+      "type": "category",
+      "slug": "op-merk/fimi-drones",
+      "filePath": "data\\categories.json",
+      "publishAt": "2025-11-21T13:56:42.000Z"
+    },
+    {
+      "type": "category",
+      "slug": "op-gebruik",
+      "filePath": "data\\categories.json",
+      "publishAt": "2025-11-21T13:56:42.000Z"
+    },
+    {
+      "type": "category",
+      "slug": "op-gebruik/drones-voor-kinderen",
+      "filePath": "data\\categories.json",
+      "publishAt": "2025-11-21T13:56:42.000Z"
+    },
+    {
+      "type": "category",
+      "slug": "op-gebruik/drones-voor-binnenshuis",
+      "filePath": "data\\categories.json",
+      "publishAt": "2025-11-21T13:56:42.000Z"
+    },
+    {
+      "type": "category",
+      "slug": "op-gebruik/drones-voor-fotografie",
+      "filePath": "data\\categories.json",
+      "publishAt": "2025-11-21T13:56:42.000Z"
+    },
+    {
+      "type": "category",
+      "slug": "op-gebruik/drones-voor-videografie",
+      "filePath": "data\\categories.json",
+      "publishAt": "2025-11-22T13:56:42.000Z"
+    },
+    {
+      "type": "category",
+      "slug": "op-gebruik/drones-voor-vissen",
+      "filePath": "data\\categories.json",
+      "publishAt": "2025-11-22T13:56:42.000Z"
+    },
+    {
+      "type": "category",
+      "slug": "op-gebruik/drones-voor-inspectie",
+      "filePath": "data\\categories.json",
+      "publishAt": "2025-11-22T13:56:42.000Z"
     },
     {
       "type": "category",
       "slug": "onderdelen-en-accessoires",
       "filePath": "data\\categories.json",
-      "publishAt": "2025-11-18T08:00:00.000Z"
+      "publishAt": "2025-11-22T13:56:42.000Z"
     },
     {
       "type": "category",
-      "slug": "onderdelen-en-accessoires/accu-voor-boormachine",
+      "slug": "onderdelen-en-accessoires/accus-en-batterijen-voor-drone",
       "filePath": "data\\categories.json",
-      "publishAt": "2025-11-19T08:00:00.000Z"
+      "publishAt": "2025-11-22T13:56:42.000Z"
     },
     {
       "type": "category",
-      "slug": "onderdelen-en-accessoires/bits-voor-boormachine",
+      "slug": "onderdelen-en-accessoires/propellers-en-beschermers-voor-drone",
       "filePath": "data\\categories.json",
-      "publishAt": "2025-11-19T08:00:00.000Z"
+      "publishAt": "2025-11-23T13:56:42.000Z"
     },
     {
       "type": "category",
-      "slug": "onderdelen-en-accessoires/boorkop-voor-boormachine",
+      "slug": "onderdelen-en-accessoires/tassen-en-koffers-voor-drone",
       "filePath": "data\\categories.json",
-      "publishAt": "2025-11-19T08:00:00.000Z"
+      "publishAt": "2025-11-23T13:56:42.000Z"
     },
     {
       "type": "category",
-      "slug": "onderdelen-en-accessoires/borstels-voor-boormachine",
+      "slug": "onderdelen-en-accessoires/controllers-en-afstandsbedieningen-voor-drone",
       "filePath": "data\\categories.json",
-      "publishAt": "2025-11-19T08:00:00.000Z"
+      "publishAt": "2025-11-23T13:56:42.000Z"
     },
     {
       "type": "category",
-      "slug": "onderdelen-en-accessoires/doppenset-voor-boormachine",
+      "slug": "onderdelen-en-accessoires/landingspads-voor-drone",
       "filePath": "data\\categories.json",
-      "publishAt": "2025-11-19T08:00:00.000Z"
+      "publishAt": "2025-11-23T13:56:42.000Z"
     },
     {
       "type": "category",
-      "slug": "onderdelen-en-accessoires/koffer-voor-boormachine",
+      "slug": "onderdelen-en-accessoires/fpv-brillen-en-goggles-voor-drone",
       "filePath": "data\\categories.json",
-      "publishAt": "2025-11-20T08:00:00.000Z"
+      "publishAt": "2025-11-23T13:56:42.000Z"
     },
     {
       "type": "category",
-      "slug": "onderdelen-en-accessoires/houder-voor-boormachine",
+      "slug": "onderdelen-en-accessoires/camerafilters-voor-drone",
       "filePath": "data\\categories.json",
-      "publishAt": "2025-11-20T08:00:00.000Z"
+      "publishAt": "2025-11-24T13:56:42.000Z"
     },
     {
       "type": "category",
-      "slug": "onderdelen-en-accessoires/opzetstuk-voor-boormachine",
+      "slug": "onderdelen-en-accessoires/frames-voor-drone",
       "filePath": "data\\categories.json",
-      "publishAt": "2025-11-20T08:00:00.000Z"
+      "publishAt": "2025-11-24T13:56:42.000Z"
     },
     {
       "type": "category",
-      "slug": "onderdelen-en-accessoires/stofafzuiging-voor-boormachine",
+      "slug": "onderdelen-en-accessoires/gimbals-voor-drone",
       "filePath": "data\\categories.json",
-      "publishAt": "2025-11-20T08:00:00.000Z"
+      "publishAt": "2025-11-24T13:56:42.000Z"
     },
     {
       "type": "category",
-      "slug": "onderdelen-en-accessoires/schuuraccessoires-voor-boormachine",
+      "slug": "onderdelen-en-accessoires/motoren-en-escs-voor-drone",
       "filePath": "data\\categories.json",
-      "publishAt": "2025-11-20T08:00:00.000Z"
+      "publishAt": "2025-11-24T13:56:42.000Z"
     },
     {
       "type": "category",
-      "slug": "onderdelen-en-accessoires/standaard-voor-boormachine",
+      "slug": "onderdelen-en-accessoires/antennes-voor-drone",
       "filePath": "data\\categories.json",
-      "publishAt": "2025-11-21T08:00:00.000Z"
+      "publishAt": "2025-11-24T13:56:42.000Z"
     },
     {
       "type": "category",
-      "slug": "onderdelen-en-accessoires/handgreep-voor-boormachine",
+      "slug": "onderdelen-en-accessoires/opladers-voor-drone",
       "filePath": "data\\categories.json",
-      "publishAt": "2025-11-21T08:00:00.000Z"
+      "publishAt": "2025-11-25T13:56:42.000Z"
+    },
+    {
+      "type": "category",
+      "slug": "onderdelen-en-accessoires/airdrop-systemen-voor-drone",
+      "filePath": "data\\categories.json",
+      "publishAt": "2025-11-25T13:56:42.000Z"
+    },
+    {
+      "type": "category",
+      "slug": "op-materiaal",
+      "filePath": "data\\categories.json",
+      "publishAt": "2025-11-25T13:56:42.000Z"
+    },
+    {
+      "type": "category",
+      "slug": "op-materiaal/carbon-fiber-drones",
+      "filePath": "data\\categories.json",
+      "publishAt": "2025-11-25T13:56:42.000Z"
+    },
+    {
+      "type": "category",
+      "slug": "op-materiaal/kunststof-drones",
+      "filePath": "data\\categories.json",
+      "publishAt": "2025-11-25T13:56:42.000Z"
+    },
+    {
+      "type": "category",
+      "slug": "op-materiaal/aluminium-drones",
+      "filePath": "data\\categories.json",
+      "publishAt": "2025-11-26T13:56:42.000Z"
+    },
+    {
+      "type": "category",
+      "slug": "op-stijl",
+      "filePath": "data\\categories.json",
+      "publishAt": "2025-11-26T13:56:42.000Z"
+    },
+    {
+      "type": "category",
+      "slug": "op-stijl/oranje-drones",
+      "filePath": "data\\categories.json",
+      "publishAt": "2025-11-26T13:56:42.000Z"
+    },
+    {
+      "type": "category",
+      "slug": "op-stijl/zwarte-drones",
+      "filePath": "data\\categories.json",
+      "publishAt": "2025-11-26T13:56:42.000Z"
+    },
+    {
+      "type": "category",
+      "slug": "op-stijl/witte-drones",
+      "filePath": "data\\categories.json",
+      "publishAt": "2025-11-26T13:56:42.000Z"
     },
     {
       "type": "product",
-      "slug": "dewalt-accu-5-0ah-18v-li-ion-dcb184-test-beoordeling",
-      "filePath": "data\\products\\onderdelen-en-accessoires\\accu-voor-boormachine\\b00l8t5vjw.json",
-      "publishAt": "2025-11-21T08:00:00.000Z"
+      "slug": "k-f-concept-camera-sling-bag-dslr-test-beoordeling",
+      "filePath": "data\\products\\op-grootte\\middelgrote-drones\\b0djp81cjr.json",
+      "publishAt": "2025-11-26T13:56:42.000Z"
     },
     {
       "type": "product",
-      "slug": "sony-np-fz100-z-serie-oplaadbare-batterij-zwart-test-beoorde",
-      "filePath": "data\\products\\onderdelen-en-accessoires\\accu-voor-boormachine\\b071nhtqmj.json",
-      "publishAt": "2025-11-21T08:00:00.000Z"
+      "slug": "loolinn-mini-drone-kinderen-anti-bots-360-flip-test-beoordel",
+      "filePath": "data\\products\\op-grootte\\mini-drones-formaat\\b08g8l1zwv.json",
+      "publishAt": "2025-11-26T13:56:42.000Z"
     },
     {
       "type": "product",
-      "slug": "bosch-procore18v-4-0ah-accu-18v-professioneel-test-beoordeli",
-      "filePath": "data\\products\\onderdelen-en-accessoires\\accu-voor-boormachine\\b07fyzffww.json",
-      "publishAt": "2025-11-21T08:00:00.000Z"
+      "slug": "dji-care-refresh-mavic-air-vip-test-beoordeling",
+      "filePath": "data\\products\\op-grootte\\nano-drones\\b07r78l2n1.json",
+      "publishAt": "2025-11-26T13:56:42.000Z"
     },
     {
       "type": "product",
-      "slug": "bosch-18v-starter-set-4-0ah-accu-snellader-test-beoordeling",
-      "filePath": "data\\products\\onderdelen-en-accessoires\\accu-voor-boormachine\\b07rcxy4f4.json",
-      "publishAt": "2025-11-21T08:00:00.000Z"
+      "slug": "dji-rc-n3-remote-controller-test-beoordeling",
+      "filePath": "data\\products\\op-merk\\dji-drones\\b07ftjm482.json",
+      "publishAt": "2025-11-26T13:56:42.000Z"
     },
     {
       "type": "product",
-      "slug": "l4100-speed-max-autoaccu-100ah-850a-test-beoordeling",
-      "filePath": "data\\products\\onderdelen-en-accessoires\\accu-voor-boormachine\\b096bn9fzp.json",
-      "publishAt": "2025-11-21T08:00:00.000Z"
+      "slug": "parrot-minidrones-power-pack-zwart-wit-test-beoordeling",
+      "filePath": "data\\products\\op-merk\\parrot-drones\\b07b8mp7qj.json",
+      "publishAt": "2025-11-26T13:56:42.000Z"
     },
     {
       "type": "product",
-      "slug": "tijdelijk-niet-voorraad-test-beoordeling",
-      "filePath": "data\\products\\onderdelen-en-accessoires\\accu-voor-boormachine\\b09f3qmnw6.json",
-      "publishAt": "2025-11-21T08:00:00.000Z"
+      "slug": "parrot-anafi-drone-hdr-camera-donkergrijs-test-beoordeling",
+      "filePath": "data\\products\\op-prijs\\drone-tussen-250-en-500\\b07d5r2jkl.json",
+      "publishAt": "2025-11-26T13:56:42.000Z"
     },
     {
       "type": "product",
-      "slug": "bosch-34-delig-1-4-ratel-krachtdoppenset-test-beoordeling",
-      "filePath": "data\\products\\onderdelen-en-accessoires\\doppenset-voor-boormachine\\b0c3cn13nj.json",
-      "publishAt": "2025-11-21T08:00:00.000Z"
+      "slug": "dji-afstandsbediening-fhd-scherm-accu-test-beoordeling",
+      "filePath": "data\\products\\op-prijs\\drone-tussen-250-en-500\\b09zp3gzsn.json",
+      "publishAt": "2025-11-26T13:56:42.000Z"
     },
     {
       "type": "product",
-      "slug": "66cm-harde-reiskoffer-zwart-84l-cijferslot-test-beoordeling",
-      "filePath": "data\\products\\onderdelen-en-accessoires\\koffer-voor-boormachine\\b0csd3k8zn.json",
-      "publishAt": "2025-11-21T08:00:00.000Z"
+      "slug": "dji-avata-fpv-drone-video-propellerbescherming-test-beoordel",
+      "filePath": "data\\products\\op-prijs\\drone-tussen-250-en-500\\b0b21j2r92.json",
+      "publishAt": "2025-11-26T13:56:42.000Z"
     },
     {
       "type": "product",
-      "slug": "mounting-dream-vloerstandaard-satelliet-luidspreker-stuks-te",
-      "filePath": "data\\products\\onderdelen-en-accessoires\\standaard-voor-boormachine\\b0bn3z88t7.json",
-      "publishAt": "2025-11-21T08:00:00.000Z"
+      "slug": "mosiso-camera-rugzak-hardshell-15-16-inch-test-beoordeling",
+      "filePath": "data\\products\\op-prijs\\drone-tussen-50-en-100\\b08c792xxh.json",
+      "publishAt": "2025-11-26T13:56:42.000Z"
     },
     {
       "type": "product",
-      "slug": "2100w-imaycc-mortelmixer-betonmixer-snelheden-m14-test-beoor",
-      "filePath": "data\\products\\op-functionaliteit\\boormachine-mixer\\b0dzh72tlk.json",
-      "publishAt": "2025-11-21T08:00:00.000Z"
+      "slug": "adrium-lissabon-luchtfoto-alucomposiet-80x50-test-beoordelin",
+      "filePath": "data\\products\\op-prijs\\drone-tussen-50-en-100\\b0bgybt925.json",
+      "publishAt": "2025-11-26T13:56:42.000Z"
     },
     {
       "type": "product",
-      "slug": "storeyourboard-boormachinehouder-muurbevestiging-boormachine",
-      "filePath": "data\\products\\op-functionaliteit\\boormachine-voor-schuren\\b08qbkbg93.json",
-      "publishAt": "2025-11-21T08:00:00.000Z"
+      "slug": "alucomposiet-afbeelding-oeschinesee-drone-herfst-80x60-test-",
+      "filePath": "data\\products\\op-prijs\\drone-tussen-50-en-100\\b0bj9pjpmn.json",
+      "publishAt": "2025-11-26T13:56:42.000Z"
     },
     {
       "type": "product",
-      "slug": "dekopro-20v-draadloze-boormachine-set-groen-test-beoordeling",
-      "filePath": "data\\products\\op-gebruik\\boormachine-doe-het-zelf\\b0d89y8qvs.json",
-      "publishAt": "2025-11-21T08:00:00.000Z"
+      "slug": "innovatieve-tech-ervaring-december-exclusief-test-beoordelin",
+      "filePath": "data\\products\\op-stijl\\witte-drones\\b08gc3wd5h.json",
+      "publishAt": "2025-11-26T13:56:42.000Z"
     },
     {
       "type": "product",
-      "slug": "5-12mm-fischer-quattric-hamerboren-set-7st-test-beoordeling",
-      "filePath": "data\\products\\op-gebruik\\boormachine-voor-beton\\b0816hx2fb.json",
-      "publishAt": "2025-11-21T08:00:00.000Z"
+      "slug": "intelligente-tech-bestseller-module-test-beoordeling",
+      "filePath": "data\\products\\op-stijl\\zwarte-drones\\b076qdsych.json",
+      "publishAt": "2025-11-26T13:56:42.000Z"
     },
     {
       "type": "product",
-      "slug": "7-delig-presch-sds-plus-boren-gewapend-beton-test-beoordelin",
-      "filePath": "data\\products\\op-gebruik\\boormachine-voor-beton\\b09129fb76.json",
-      "publishAt": "2025-11-21T08:00:00.000Z"
+      "slug": "slimme-robotstofzuiger-lidar-app-bediening-test-beoordeling",
+      "filePath": "data\\products\\op-type\\beginners-drones\\b0d78f52l6.json",
+      "publishAt": "2025-11-26T13:56:42.000Z"
     },
     {
       "type": "product",
-      "slug": "kinderplay-kp2646-kinderwerkbank-boormachine-helm-test-beoor",
-      "filePath": "data\\products\\op-gebruik\\speelgoed-boormachine\\b07w4kxy1v.json",
-      "publishAt": "2025-11-21T08:00:00.000Z"
+      "slug": "dji-neo-fly-more-combo-mini-test-beoordeling",
+      "filePath": "data\\products\\op-type\\camera-drones\\b07ftryvt5.json",
+      "publishAt": "2025-11-26T13:56:42.000Z"
     },
     {
       "type": "product",
-      "slug": "smoby-black-decker-werkbank-bricolo-center-acc-test-beoordel",
-      "filePath": "data\\products\\op-gebruik\\speelgoed-boormachine\\b0b2pk6qfn.json",
-      "publishAt": "2025-11-21T08:00:00.000Z"
+      "slug": "pro-dji-mini-dji-mini-drone-test-beoordeling",
+      "filePath": "data\\products\\op-type\\racing-drones\\b0cff1sj3p.json",
+      "publishAt": "2025-11-26T13:56:42.000Z"
     },
     {
       "type": "product",
-      "slug": "bosch-advanceddrill-accuschroevendraaier-groen-test-beoordel",
-      "filePath": "data\\products\\op-merk\\bosch-boormachine\\b07hhq135t.json",
-      "publishAt": "2025-11-21T08:00:00.000Z"
+      "slug": "pro-dji-mini-rc-n2-hdr-drone-test-beoordeling",
+      "filePath": "data\\products\\op-type\\racing-drones\\b0cff38hmj.json",
+      "publishAt": "2025-11-26T13:56:42.000Z"
     },
     {
       "type": "product",
-      "slug": "bosch-gdx-18v-210-accuslagmoeraanzetter-210-test-beoordeling",
-      "filePath": "data\\products\\op-merk\\bosch-boormachine\\b09ptlhs46.json",
-      "publishAt": "2025-11-21T08:00:00.000Z"
-    },
-    {
-      "type": "product",
-      "slug": "bosch-universalhammer-18v-accuboorhamer-sds-plus-test-beoord",
-      "filePath": "data\\products\\op-merk\\bosch-boormachine\\b0bbrmsf5k.json",
-      "publishAt": "2025-11-21T08:00:00.000Z"
-    },
-    {
-      "type": "product",
-      "slug": "dewalt-18v-brushless-compacte-slagschroevendraaier-test-beoo",
-      "filePath": "data\\products\\op-merk\\dewalt-boormachine\\b0b1dkzcf5.json",
-      "publishAt": "2025-11-21T08:00:00.000Z"
-    },
-    {
-      "type": "product",
-      "slug": "einhell-klopboormachine-tc-id-720-1-kit-test-beoordeling",
-      "filePath": "data\\products\\op-merk\\einhell-boormachine\\b07l9qhm6y.json",
-      "publishAt": "2025-11-21T08:00:00.000Z"
-    },
-    {
-      "type": "product",
-      "slug": "einhell-te-cd-18-50-li-i-accu-slagboorschroever-test-beoorde",
-      "filePath": "data\\products\\op-merk\\einhell-boormachine\\b084k15lgy.json",
-      "publishAt": "2025-11-21T08:00:00.000Z"
-    },
-    {
-      "type": "product",
-      "slug": "einhell-accu-klopboormachine-te-id-power-x-change-test-beoor",
-      "filePath": "data\\products\\op-merk\\einhell-boormachine\\b08ntkcbyf.json",
-      "publishAt": "2025-11-21T08:00:00.000Z"
-    },
-    {
-      "type": "product",
-      "slug": "bosch-professional-12v-systeem-accuboormachine-gsr-test-beoo",
-      "filePath": "data\\products\\op-merk\\lg-boormachine\\b0bs9rhjw1.json",
-      "publishAt": "2025-11-21T08:00:00.000Z"
-    },
-    {
-      "type": "product",
-      "slug": "makita-dhr241z-18v-accu-boorhamer-basic-test-beoordeling",
-      "filePath": "data\\products\\op-merk\\makita-boormachine\\b00kppxf70.json",
-      "publishAt": "2025-11-21T08:00:00.000Z"
-    },
-    {
-      "type": "product",
-      "slug": "makita-dhp482z-accu-slagboormachine-18v-body-test-beoordelin",
-      "filePath": "data\\products\\op-merk\\makita-boormachine\\b01c85ksvu.json",
-      "publishAt": "2025-11-21T08:00:00.000Z"
-    },
-    {
-      "type": "product",
-      "slug": "m12-milwaukee-fid2-x-12v-borstelloze-impact-test-beoordeling",
-      "filePath": "data\\products\\op-merk\\milwaukee-boormachine\\b0bdf8ncjf.json",
-      "publishAt": "2025-11-21T08:00:00.000Z"
-    },
-    {
-      "type": "product",
-      "slug": "bosch-gsb-12v-35-accuschroefklopboormachine-test-beoordeling",
-      "filePath": "data\\products\\op-prijs\\boormachine-100-150\\b08gkyw5ks.json",
-      "publishAt": "2025-11-21T08:00:00.000Z"
-    },
-    {
-      "type": "product",
-      "slug": "bosch-gsb-18v-45-klopboormachine-l-boxx-test-beoordeling",
-      "filePath": "data\\products\\op-prijs\\boormachine-100-150\\b0bc953nk5.json",
-      "publishAt": "2025-11-21T08:00:00.000Z"
-    },
-    {
-      "type": "product",
-      "slug": "bosch-pro-gsb-12v-35-accuschroefklopboormachine-test-beoorde",
-      "filePath": "data\\products\\op-prijs\\boormachine-150-250\\b08gkxqhzd.json",
-      "publishAt": "2025-11-21T08:00:00.000Z"
-    },
-    {
-      "type": "product",
-      "slug": "bosch-gdx-18v-210-accu-slagmoeraanzetter-procore-test-beoord",
-      "filePath": "data\\products\\op-prijs\\boormachine-250-500\\b09ptqw1pk.json",
-      "publishAt": "2025-11-21T08:00:00.000Z"
-    },
-    {
-      "type": "product",
-      "slug": "bosch-gds-18v-1050-biturbo-slagmoeraanzetter-test-beoordelin",
-      "filePath": "data\\products\\op-prijs\\boormachine-boven-500\\b08qzcjgsm.json",
-      "publishAt": "2025-11-21T08:00:00.000Z"
-    },
-    {
-      "type": "product",
-      "slug": "bosch-easydrill-18v-40-accuboormachine-2-0ah-koffer-test-beo",
-      "filePath": "data\\products\\op-type\\accuboormachine\\b09plldcg4.json",
-      "publishAt": "2025-11-21T08:00:00.000Z"
-    },
-    {
-      "type": "product",
-      "slug": "bosch-gsb-18v-45-klopboorschroevendraaier-2x2ah-test-beoorde",
-      "filePath": "data\\products\\op-type\\accuboormachine\\b0bc963c58.json",
-      "publishAt": "2025-11-21T08:00:00.000Z"
-    },
-    {
-      "type": "product",
-      "slug": "bosch-easyimpact-18v-38-accuboorhamer-set-test-beoordeling",
-      "filePath": "data\\products\\op-type\\accuboormachine\\b0bws4dtns.json",
-      "publishAt": "2025-11-21T08:00:00.000Z"
-    },
-    {
-      "type": "product",
-      "slug": "bosch-600w-pbh-2500-sre-boorhamer-test-beoordeling",
-      "filePath": "data\\products\\op-type\\boorhamer\\b0087ottb2.json",
-      "publishAt": "2025-11-21T08:00:00.000Z"
-    },
-    {
-      "type": "product",
-      "slug": "26mm-makita-hr2631ft13-combihamer-sds-plus-koffer-test-beoor",
-      "filePath": "data\\products\\op-type\\boorhamer\\b019mza43g.json",
-      "publishAt": "2025-11-21T08:00:00.000Z"
-    },
-    {
-      "type": "product",
-      "slug": "bosch-gbh-2-28-boorhamer-sds-wisselhouder-test-beoordeling",
-      "filePath": "data\\products\\op-type\\boorhamer\\b01lya4ms1.json",
-      "publishAt": "2025-11-21T08:00:00.000Z"
-    },
-    {
-      "type": "product",
-      "slug": "bosch-830w-gbh-2-26-boorhamer-sds-test-beoordeling",
-      "filePath": "data\\products\\op-type\\boorhamer\\b01m07y8ir.json",
-      "publishAt": "2025-11-21T08:00:00.000Z"
-    },
-    {
-      "type": "product",
-      "slug": "bosch-800w-universalimpact-800-klopboormachine-test-beoordel",
-      "filePath": "data\\products\\op-type\\boorhamer\\b06xr5fvw3.json",
-      "publishAt": "2025-11-21T08:00:00.000Z"
-    },
-    {
-      "type": "product",
-      "slug": "1250w-einhell-boorhamer-te-rh-kit-sds-plus-test-beoordeling",
-      "filePath": "data\\products\\op-type\\boorhamer\\b08c7wf3t3.json",
-      "publishAt": "2025-11-21T08:00:00.000Z"
-    },
-    {
-      "type": "product",
-      "slug": "58-delige-hi-spec-roze-18v-boormachine-set-test-beoordeling",
-      "filePath": "data\\products\\op-type\\boormachine-sets\\b08brg2c3d.json",
-      "publishAt": "2025-11-21T08:00:00.000Z"
-    },
-    {
-      "type": "product",
-      "slug": "deko-roze-gereedschapskoffer-boorschroevendraaier-test-beoor",
-      "filePath": "data\\products\\op-type\\boormachine-sets\\b0bvqvvtmf.json",
-      "publishAt": "2025-11-21T08:00:00.000Z"
-    },
-    {
-      "type": "product",
-      "slug": "bosch-241-delig-easyimpact-18v-40-accuboorhamer-test-beoorde",
-      "filePath": "data\\products\\op-type\\boormachine-sets\\b0bwnqw8mb.json",
-      "publishAt": "2025-11-21T08:00:00.000Z"
-    },
-    {
-      "type": "product",
-      "slug": "1010w-einhell-tc-id-1000-klopboormachine-rood-test-beoordeli",
-      "filePath": "data\\products\\op-type\\klopboormachine\\b00ht94xf8.json",
-      "publishAt": "2025-11-21T08:00:00.000Z"
-    },
-    {
-      "type": "product",
-      "slug": "720w-einhell-klopboormachine-tc-id-720-1-test-beoordeling",
-      "filePath": "data\\products\\op-type\\klopboormachine\\b0853sgr4v.json",
-      "publishAt": "2025-11-21T08:00:00.000Z"
-    },
-    {
-      "type": "product",
-      "slug": "smartclean-x10-robotstofzuiger-dweilstation-test-beoordeling",
-      "filePath": "data\\products\\op-type\\klopboormachine\\b09ckjd1ng.json",
-      "publishAt": "2025-11-21T08:00:00.000Z"
-    },
-    {
-      "type": "product",
-      "slug": "scheppach-elektrische-takkenversnipperaar-5906810901-test-be",
-      "filePath": "data\\products\\op-type\\kolomboormachine\\b07sc717lp.json",
-      "publishAt": "2025-11-21T08:00:00.000Z"
-    },
-    {
-      "type": "product",
-      "slug": "bosch-39-dlg-gsr-12v-15-accuboormachine-set-test-beoordeling",
-      "filePath": "data\\products\\op-type\\schroefboormachine\\b00mqizwum.json",
-      "publishAt": "2025-11-21T08:00:00.000Z"
-    },
-    {
-      "type": "product",
-      "slug": "bosch-gsb-18v-110-accuklopboormachine-amazon-test-beoordelin",
-      "filePath": "data\\products\\op-type\\schroefboormachine\\b07dfrwfcr.json",
-      "publishAt": "2025-11-21T08:00:00.000Z"
-    },
-    {
-      "type": "product",
-      "slug": "bosch-ixo-gen-accuschroevendraaier-set-test-beoordeling",
-      "filePath": "data\\products\\op-type\\schroefboormachine\\b0bqyw8lz4.json",
-      "publishAt": "2025-11-22T08:00:00.000Z"
-    },
-    {
-      "type": "product",
-      "slug": "bosch-uneo-maxx-accuboorhamer-18v-zonder-test-beoordeling",
-      "filePath": "data\\products\\op-type\\slagboormachine\\b01n6xj7m1.json",
-      "publishAt": "2025-11-22T08:00:00.000Z"
-    },
-    {
-      "type": "product",
-      "slug": "bosch-pro-gsb-18v-28-accu-slagboorschroevendraaier-test-beoo",
-      "filePath": "data\\products\\op-type\\slagboormachine\\b082xq7yrt.json",
-      "publishAt": "2025-11-22T08:00:00.000Z"
-    },
-    {
-      "type": "product",
-      "slug": "black-decker-beh200-qs-compact-klopboormachine-test-beoordel",
-      "filePath": "data\\products\\op-vermogen\\boormachine-1000w\\b07mjhbckx.json",
-      "publishAt": "2025-11-22T08:00:00.000Z"
-    },
-    {
-      "type": "product",
-      "slug": "800w-dongcheng-boorhamer-sds-plus-4-in-1-test-beoordeling",
-      "filePath": "data\\products\\op-vermogen\\boormachine-1000w\\b0b27l7j16.json",
-      "publishAt": "2025-11-22T08:00:00.000Z"
-    },
-    {
-      "type": "product",
-      "slug": "dcd791d2-qw-dewalt-accu-boormachine-18v-test-beoordeling",
-      "filePath": "data\\products\\op-vermogen\\boormachine-18v\\b01bu0gexk.json",
-      "publishAt": "2025-11-22T08:00:00.000Z"
-    },
-    {
-      "type": "product",
-      "slug": "metabo-accu-klopboormachine-test-beoordeling",
-      "filePath": "data\\products\\op-vermogen\\boormachine-18v\\b075sjh963.json",
-      "publishAt": "2025-11-22T08:00:00.000Z"
-    },
-    {
-      "type": "product",
-      "slug": "bosch-gsr-18v-21-accu-boormachine-set-test-beoordeling",
-      "filePath": "data\\products\\op-vermogen\\boormachine-18v\\b087d5vpvr.json",
-      "publishAt": "2025-11-22T08:00:00.000Z"
-    },
-    {
-      "type": "product",
-      "slug": "hychika-18v-accuboormachine-2-0-accu-set-test-beoordeling",
-      "filePath": "data\\products\\op-vermogen\\boormachine-18v\\b088jxz55t.json",
-      "publishAt": "2025-11-22T08:00:00.000Z"
-    },
-    {
-      "type": "product",
-      "slug": "bosch-gsb-12v-35-accuschroefklopboormachine-l-boxx-test-beoo",
-      "filePath": "data\\products\\op-vermogen\\boormachine-compact\\b08gkxtzwg.json",
-      "publishAt": "2025-11-22T08:00:00.000Z"
+      "slug": "loolinn-mini-drone-kinderen-goedgekeurd-test-beoordeling",
+      "filePath": "data\\products\\op-type\\speelgoed-drones\\b08x2wbt59.json",
+      "publishAt": "2025-11-26T13:56:42.000Z"
     }
   ]
 }

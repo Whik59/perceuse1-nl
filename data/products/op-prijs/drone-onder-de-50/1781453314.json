@@ -1,0 +1,43 @@
+{
+  "productId": "1781453314",
+  "name": "Masters of Drone Photography",
+  "slug": "masters-of-drone-photography",
+  "description": "",
+  "shortDescription": "Masters of Drone Photography",
+  "price": "26,47",
+  "compareAtPrice": 30,
+  "images": [
+    "https://m.media-amazon.com/images/I/918i8PypIaL._SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/61tucVGrwGL.jpg"
+  ],
+  "videos": [],
+  "category": "Drone onder de 50€",
+  "tags": [
+    "masters",
+    "drone onder de 50€"
+  ],
+  "amazonUrl": "https://amazon.nl/dp/1781453314/?tag=clickclickh0a-21",
+  "amazonASIN": "1781453314",
+  "affiliateId": "clickclickh0a-21",
+  "originalAmazonTitle": "Masters of Drone Photography",
+  "amazonPrice": "26,47€",
+  "amazonRating": 4.5,
+  "amazonReviewCount": 27,
+  "brand": "Masters",
+  "seo": {
+    "title": "",
+    "description": "",
+    "keywords": []
+  },
+  "reviews": {
+    "averageRating": 4.5,
+    "totalReviews": 27,
+    "breakdown": {
+      "5": 60,
+      "4": 25,
+      "3": 10,
+      "2": 3,
+      "1": 2
+    }
+  }
+}

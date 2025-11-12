@@ -115,6 +115,14 @@ class AICategoryEnhancer:
         
         # Cache for product lookup (slug -> amazonUrl)
         self._product_lookup_cache = None
+        
+        # API response cache to avoid duplicate calls
+        self._api_response_cache = {}
+        
+        # Options for cost optimization
+        self.skip_existing = False  # Skip categories that already have files
+        self.skip_subcategory_comparisons = False  # Skip subcategory comparisons
+        self.max_retries = 2  # Maximum retry attempts (reduced from 3)
 
         # SEO configuration
         self.max_product_name_words = 10
@@ -296,10 +304,24 @@ class AICategoryEnhancer:
             safe_print(f"[ERROR] JSON parsing failed: {e}")
             return None
     
-    def get_ai_response(self, prompt, max_retries=1):
+    def get_ai_response(self, prompt, max_retries=None, context=None):
         """
         Get AI response using Google Gemini 2.5 Flash - MEGA-FAST MODE
+        With response caching to avoid duplicate API calls
         """
+        # Use instance max_retries if not provided
+        if max_retries is None:
+            max_retries = self.max_retries
+        
+        # Create cache key from prompt + context
+        import hashlib
+        cache_key = hashlib.md5(f"{prompt}{context or ''}".encode()).hexdigest()
+        
+        # Check cache first
+        if cache_key in self._api_response_cache:
+            safe_print(f"[CACHE] Using cached response for {context or 'request'}")
+            return self._api_response_cache[cache_key]
+        
         try:
             import google.generativeai as genai
             
@@ -324,7 +346,10 @@ class AICategoryEnhancer:
             response = model.generate_content(full_prompt)
             
             if response and response.text:
-                return response.text.strip()
+                result = response.text.strip()
+                # Cache the response
+                self._api_response_cache[cache_key] = result
+                return result
             else:
                 return self.get_fallback_response(prompt)
                 
@@ -1087,15 +1112,20 @@ Respond ONLY with the HTML:"""
                 if buying_guide:
                     enhanced_category['buyingGuide'] = buying_guide
             
-            # Generate subcategory comparison (e.g., Ninja vs Moulinex)
+            # Get parent_category_id for use in links and comparisons
             parent_category_id = category.get('parentCategoryId')
-            safe_print(f"[DEBUG] Generating subcategoryComparison for {category_name} (parent: {parent_category_id})")
-            subcategory_comparison = self.generate_subcategory_comparison(category_name, category_id, parent_category_id)
-            if subcategory_comparison:
-                enhanced_category['subcategoryComparison'] = subcategory_comparison
-                safe_print(f"[SUCCESS] Generated subcategoryComparison for {category_name}")
+            
+            # Generate subcategory comparison (e.g., Ninja vs Moulinex) - OPTIONAL (can be skipped to save API calls)
+            if not self.skip_subcategory_comparisons:
+                safe_print(f"[DEBUG] Generating subcategoryComparison for {category_name} (parent: {parent_category_id})")
+                subcategory_comparison = self.generate_subcategory_comparison(category_name, category_id, parent_category_id)
+                if subcategory_comparison:
+                    enhanced_category['subcategoryComparison'] = subcategory_comparison
+                    safe_print(f"[SUCCESS] Generated subcategoryComparison for {category_name}")
+                else:
+                    safe_print(f"[INFO] No subcategoryComparison generated for {category_name} (no suitable sibling subcategories)")
             else:
-                safe_print(f"[INFO] No subcategoryComparison generated for {category_name} (no suitable sibling subcategories)")
+                safe_print(f"[SKIP] Skipping subcategoryComparison for {category_name} (cost optimization enabled)")
             
             # Generate internal links to sibling subcategories
             internal_links = self.generate_internal_links(category_name, category_id, parent_category_id)
@@ -1254,8 +1284,8 @@ STRICT JSON FORMAT:
 
 RESPOND WITH ONLY THE JSON OBJECT - NO OTHER TEXT:"""
         
-        # Retry up to 2 times (reduced from 3 to save calls)
-        for attempt in range(2):
+        # Retry up to max_retries times
+        for attempt in range(self.max_retries):
             try:
                 response = self.get_ai_response(prompt)
                 
@@ -1319,13 +1349,13 @@ RESPOND WITH ONLY THE JSON OBJECT - NO OTHER TEXT:"""
                         'content': data.get('content', f"<div><h2>{category_name}</h2><p>Quality products</p></div>")
                     }
                 
-                safe_print(f"[RETRY {attempt + 1}/2] Invalid JSON format for batch AI, retrying...")
-                if attempt < 1:
+                safe_print(f"[RETRY {attempt + 1}/{self.max_retries}] Invalid JSON format for batch AI, retrying...")
+                if attempt < self.max_retries - 1:
                     time.sleep(0.5)
                 
             except Exception as e:
-                safe_print(f"[RETRY {attempt + 1}/2] Batch AI parsing failed: {e}")
-                if attempt < 1:
+                safe_print(f"[RETRY {attempt + 1}/{self.max_retries}] Batch AI parsing failed: {e}")
+                if attempt < self.max_retries - 1:
                     time.sleep(0.5)
         
         # Fallback to individual calls if batch fails
@@ -1610,8 +1640,8 @@ CRITICAL: Return ONLY valid JSON object - no markdown, no explanations. All thre
 
 RESPOND WITH ONLY THE JSON OBJECT - NO OTHER TEXT:"""
             
-            # Retry up to 2 times
-            for attempt in range(2):
+            # Retry up to max_retries times
+            for attempt in range(self.max_retries):
                 try:
                     response = self.get_ai_response(prompt)
                     
@@ -1625,13 +1655,13 @@ RESPOND WITH ONLY THE JSON OBJECT - NO OTHER TEXT:"""
                             )
                         return parsed
                     
-                    safe_print(f"[RETRY {attempt + 1}/2] Invalid JSON format for products content batch, retrying...")
-                    if attempt < 1:
+                    safe_print(f"[RETRY {attempt + 1}/{self.max_retries}] Invalid JSON format for products content batch, retrying...")
+                    if attempt < self.max_retries - 1:
                         time.sleep(0.5)
                     
                 except Exception as e:
                     safe_print(f"[ERROR] Products content batch generation failed: {e}")
-                    if attempt == 1:
+                    if attempt == self.max_retries - 1:
                         return None
             
         except Exception as e:
@@ -1935,8 +1965,8 @@ CRITICAL: Each review must be EXACTLY ONE SENTENCE, highlighting unique features
 
 RESPOND WITH ONLY THE JSON OBJECT - NO OTHER TEXT:"""
             
-            # Retry up to 2 times to get valid JSON (reduced from 3 to save API calls)
-            for attempt in range(2):
+            # Retry up to max_retries times to get valid JSON
+            for attempt in range(self.max_retries):
                 try:
                     response = self.get_ai_response(prompt)
                     
@@ -1947,13 +1977,13 @@ RESPOND WITH ONLY THE JSON OBJECT - NO OTHER TEXT:"""
                         parsed = self._match_top3_with_product_data(parsed, products_data)
                         return parsed
                     
-                    safe_print(f"[RETRY {attempt + 1}/2] Invalid JSON format for top 10 products, retrying...")
-                    if attempt < 1:
+                    safe_print(f"[RETRY {attempt + 1}/{self.max_retries}] Invalid JSON format for top 10 products, retrying...")
+                    if attempt < self.max_retries - 1:
                         time.sleep(0.5)
                     
                 except Exception as e:
                     safe_print(f"[ERROR] Top 10 products generation failed for {category_name}: {e}")
-                    if attempt == 1:  # Last attempt
+                    if attempt == self.max_retries - 1:  # Last attempt
                         return None
             
         except Exception as e:
@@ -2136,7 +2166,7 @@ RESPOND WITH ONLY THE JSON OBJECT - NO OTHER TEXT:"""
                 # Additional check: if product name is very short or clearly unrelated, exclude
                 if len(product_name.split()) < 3 or any(unrelated in product_name for unrelated in ['schoen', 'shoe', 'kleding', 'clothing', 'boek', 'book']):
                     safe_print(f"[FILTER] Excluding (clearly unrelated): {product.get('name', '')[:60]}...")
-                    continue
+                continue
                 # Otherwise, keep it - prioritization will handle ranking
                 safe_print(f"[FILTER] Keeping (uncertain type, will prioritize by reviews): {product.get('name', '')[:60]}...")
             
@@ -2450,8 +2480,8 @@ STRICT JSON FORMAT:
 
 RESPOND WITH ONLY THE JSON OBJECT - NO OTHER TEXT:"""
             
-            # Retry up to 2 times
-            for attempt in range(2):
+            # Retry up to max_retries times
+            for attempt in range(self.max_retries):
                 try:
                     response = self.get_ai_response(prompt)
                     
@@ -2484,11 +2514,11 @@ RESPOND WITH ONLY THE JSON OBJECT - NO OTHER TEXT:"""
                                 return parsed
                     
                     # If parsing failed, log the error
-                    safe_print(f"[RETRY {attempt + 1}/2] Invalid JSON format for subcategory comparison, retrying...")
+                    safe_print(f"[RETRY {attempt + 1}/{self.max_retries}] Invalid JSON format for subcategory comparison, retrying...")
                     safe_print(f"[DEBUG] Response length: {len(response)} chars")
                     safe_print(f"[DEBUG] Response ends with: ...{response[-100:]}")
                     
-                    if attempt < 1:
+                    if attempt < self.max_retries - 1:
                         time.sleep(0.5)
                     
                 except Exception as e:
@@ -2496,7 +2526,7 @@ RESPOND WITH ONLY THE JSON OBJECT - NO OTHER TEXT:"""
                     safe_print(f"[DEBUG] Exception type: {type(e).__name__}")
                     import traceback
                     safe_print(f"[DEBUG] Traceback: {traceback.format_exc()}")
-                    if attempt == 1:
+                    if attempt == self.max_retries - 1:
                         return None
             
         except Exception as e:
@@ -2687,8 +2717,8 @@ STRICT JSON FORMAT REQUIRED:
 
 RESPOND WITH ONLY THE JSON OBJECT - NO OTHER TEXT:"""
         
-        # Retry up to 2 times to get valid JSON (reduced from 3 to save API calls)
-        for attempt in range(2):
+        # Retry up to max_retries times to get valid JSON
+        for attempt in range(self.max_retries):
             try:
                 response = self.get_ai_response(prompt)
                 
@@ -2697,13 +2727,13 @@ RESPOND WITH ONLY THE JSON OBJECT - NO OTHER TEXT:"""
                 if parsed:
                     return parsed
                 
-                safe_print(f"[RETRY {attempt + 1}/2] Invalid JSON format for buying guide, retrying...")
-                if attempt < 1:
+                safe_print(f"[RETRY {attempt + 1}/{self.max_retries}] Invalid JSON format for buying guide, retrying...")
+                if attempt < self.max_retries - 1:
                     time.sleep(0.5)
                 
             except Exception as e:
                 safe_print(f"[ERROR] Buying guide generation failed for {category_name}: {e}")
-                if attempt == 1:  # Last attempt
+                if attempt == self.max_retries - 1:  # Last attempt
                     return None
         
         return None
@@ -2953,6 +2983,15 @@ RESPOND WITH ONLY THE JSON OBJECT - NO OTHER TEXT:"""
                     category_name = category.get('categoryNameCanonical', 'Unknown')
                     category_level = category.get('level', 0)
                     
+                    # Check if file already exists and skip_existing is enabled
+                    if self.skip_existing:
+                        filename = f"{category_id}.json"
+                        filepath = os.path.join(self.categories_dir, filename)
+                        if os.path.exists(filepath):
+                            safe_print(f"[SKIP] Category {category_name} (ID: {category_id}) already exists, skipping...")
+                            enhanced_count += 1
+                            continue
+                    
                     safe_print(f"[PROCESSING] Enhancing: {category_name} (ID: {category_id}, Level: {category_level})")
                     
                     # Generate comprehensive enhancement (includes top3Products, buying guide, etc. for subcategories)
@@ -3017,10 +3056,21 @@ def main():
                        help='Update existing category files to add Amazon URLs to comparison tables')
     parser.add_argument('--category-ids', type=str,
                        help='Comma-separated list of category IDs to enhance (e.g., "2,4,6")')
+    parser.add_argument('--skip-existing', action='store_true',
+                       help='Skip categories that already have generated files (cost optimization)')
+    parser.add_argument('--skip-subcategory-comparisons', action='store_true',
+                       help='Skip subcategory comparisons to reduce API calls (cost optimization)')
+    parser.add_argument('--max-retries', type=int, default=2,
+                       help='Maximum retry attempts for API calls (default: 2, reduce to 1 to save costs)')
     
     args = parser.parse_args()
     
     enhancer = AICategoryEnhancer(output_language=args.language, market=args.market)
+    
+    # Apply cost optimization settings
+    enhancer.skip_existing = args.skip_existing
+    enhancer.skip_subcategory_comparisons = args.skip_subcategory_comparisons
+    enhancer.max_retries = args.max_retries
     
     # Display market info
     safe_print(f"🌍 Language: {args.language.title()}")

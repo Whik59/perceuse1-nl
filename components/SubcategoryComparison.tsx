@@ -166,14 +166,14 @@ const SubcategoryComparison: React.FC<SubcategoryComparisonProps> = ({
             {/* Primary Image */}
             {primaryVisual?.imageUrl && (
               <div className="relative flex-1 max-w-xs h-48 sm:h-56 rounded-[32px] overflow-hidden shadow-2xl ring-4 ring-blue-50 bg-white">
-                <Image
+              <Image
                   src={primaryVisual.imageUrl}
                   alt={primaryVisual.name || "Comparaison"}
-                  fill
+                fill
                   className="object-contain"
                   sizes="(max-width: 640px) 50vw, 320px"
-                  priority={false}
-                />
+                priority={false}
+              />
               </div>
             )}
             

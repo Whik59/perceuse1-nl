@@ -64,6 +64,7 @@ def main():
     parser.add_argument('--skip-products', action='store_true', help='Skip product scraping step')
     parser.add_argument('--skip-product-enhancement', action='store_true', help='Skip product enhancement step')
     parser.add_argument('--skip-categories', action='store_true', help='Skip category enhancement step')
+    parser.add_argument('--skip-data-clear', action='store_true', help='Skip clearing data folder at start (use when continuing after product enhancement)')
     parser.add_argument('--product-mode', default='ultra-fast', choices=['ultra-fast', 'fast', 'standard'],
                        help='Product enhancement mode (default: ultra-fast)')
     parser.add_argument('--product-workers', type=int, default=50,
@@ -109,26 +110,29 @@ def main():
         os.chdir('..')
         print("📁 Changed to project root directory")
     
-    # Clear data folder before starting
-    data_path = 'data'
-    if os.path.exists(data_path):
-        print("🗑️  Clearing data folder...")
-        try:
-            # Remove all contents but keep the directory structure
-            for item in os.listdir(data_path):
-                item_path = os.path.join(data_path, item)
-                if os.path.isdir(item_path):
-                    shutil.rmtree(item_path)
-                    print(f"  ✅ Removed directory: {item}/")
-                else:
-                    os.remove(item_path)
-                    print(f"  ✅ Removed file: {item}")
-            print("✅ Data folder cleared successfully")
-        except Exception as e:
-            print(f"⚠️  Warning: Could not fully clear data folder: {e}")
-            print("   Continuing anyway...")
+    # Clear data folder before starting (unless skipped)
+    if not args.skip_data_clear:
+        data_path = 'data'
+        if os.path.exists(data_path):
+            print("🗑️  Clearing data folder...")
+            try:
+                # Remove all contents but keep the directory structure
+                for item in os.listdir(data_path):
+                    item_path = os.path.join(data_path, item)
+                    if os.path.isdir(item_path):
+                        shutil.rmtree(item_path)
+                        print(f"  ✅ Removed directory: {item}/")
+                    else:
+                        os.remove(item_path)
+                        print(f"  ✅ Removed file: {item}")
+                print("✅ Data folder cleared successfully")
+            except Exception as e:
+                print(f"⚠️  Warning: Could not fully clear data folder: {e}")
+                print("   Continuing anyway...")
+        else:
+            print("📁 Data folder does not exist, will be created")
     else:
-        print("📁 Data folder does not exist, will be created")
+        print("⏭️  Skipping data folder clearing (preserving existing data)")
     
     # Ensure data directory exists
     if not os.path.exists('data'):

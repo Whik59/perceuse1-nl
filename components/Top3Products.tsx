@@ -270,9 +270,9 @@ const Top3Products: React.FC<Top3ProductsProps> = ({ title, products }) => {
                     </div>
 
                     {openIndex !== index ? (
-                      <p className="text-xs sm:text-sm text-gray-700 leading-relaxed line-clamp-3">
-                        {product.review}
-                      </p>
+                    <p className="text-xs sm:text-sm text-gray-700 leading-relaxed line-clamp-3">
+                      {product.review}
+                    </p>
                     ) : (
                       <p className="text-xs sm:text-sm text-gray-700 leading-relaxed">
                         {product.review}

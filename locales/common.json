@@ -1,98 +1,98 @@
 {
   "categories": {
-    "title": "Boormachine categorieën",
+    "title": "Drone categorieën",
     "hero": {
-      "title": "Vind de perfecte boormachine voor uw behoeften",
-      "subtitle": "Vergelijkingen, gedetailleerde fiches en top 10 per budget om de beste boormachine te kiezen."
+      "title": "Vind de perfecte drone voor uw behoeften",
+      "subtitle": "Vergelijkingen, gedetailleerde fiches en top 10 per budget om de beste drone te kiezen."
     },
-    "subtitle": "Ontdek onze gespecialiseerde boormachine gidsen",
-    "helpDescription": "Onze boormachine experts helpen u het juiste model te vinden voor uw behoeften: doe-het-zelf, renovatie, professioneel werk of intensief gebruik."
+    "subtitle": "Ontdek onze gespecialiseerde drone gidsen",
+    "helpDescription": "Onze drone experts helpen u het juiste model te vinden voor uw behoeften: hobby, fotografie, professioneel werk of racing."
   },
-  "siteName": "Boormachine Kopen Nederland",
-  "companyName": "Boormachine Kopen BV",
-  "domainName": "boormachine-kopen.nl",
-  "defaultProductCategory": "boormachines",
+  "siteName": "Drone Kopen Nederland",
+  "companyName": "Drone Kopen BV",
+  "domainName": "drone-kopen.nl",
+  "defaultProductCategory": "drones",
   "navigation": {
     "about": "Over ons"
   },
-  "products": "Boormachines",
-  "productNotFound": "Boormachine niet gevonden",
+  "products": "Drones",
+  "productNotFound": "Drone niet gevonden",
   "support": {
     "title": "Klantenservice",
-    "subtitle": "Wij beantwoorden al uw vragen over boormachines, accessoires en Amazon levering.",
+    "subtitle": "Wij beantwoorden al uw vragen over drones, accessoires en Amazon levering.",
     "faq": {
       "title": "Veelgestelde vragen",
       "categoryTitle": "Veelgestelde vragen",
-      "subtitle": "Vind snel antwoorden op uw vragen over boormachines, vermogen, autonomie, accessoires en boren technieken.",
+      "subtitle": "Vind snel antwoorden op uw vragen over drones, vliegtijd, camera, bereik en accessoires.",
       "contactCta": "Kunt u geen antwoord op uw vraag vinden?",
       "contactTeam": "Neem contact op met ons team",
       "sendEmail": "Stuur een e-mail",
       "questions": [
         {
           "id": "1",
-          "question": "Wat is de gemiddelde autonomie van een accuboormachine?",
-          "answer": "De autonomie varieert per model en batterij: instapmodellen bieden 30 tot 60 minuten continu gebruik, terwijl professionele modellen 2 tot 4 uur kunnen bereiken. De autonomie hangt af van de batterijcapaciteit (Ah), de gebruikintensiteit en het type materiaal dat wordt geboord (hout, metaal, beton)."
+          "question": "Wat is de gemiddelde vliegtijd van een drone?",
+          "answer": "De vliegtijd varieert per model en batterij: instapmodellen bieden 10 tot 20 minuten vliegtijd, terwijl professionele modellen 30 tot 45 minuten kunnen bereiken. De vliegtijd hangt af van de batterijcapaciteit (mAh), de vliegmodus (sport, normale, cinematische) en externe factoren zoals wind en temperatuur."
         },
         {
           "id": "2",
-          "question": "Heb ik een verzekering nodig om een boormachine te gebruiken?",
-          "answer": "Voor persoonlijk gebruik dekt uw woonverzekering doorgaans schade veroorzaakt door uw gereedschap. Voor professioneel gebruik wordt een beroepsaansprakelijkheidsverzekering aanbevolen. Controleer de voorwaarden van uw verzekeringscontract om de dekking van elektrisch gereedschap te bevestigen."
+          "question": "Heb ik een vergunning nodig om een drone te vliegen?",
+          "answer": "Voor recreatief gebruik in Nederland heeft u geen vergunning nodig voor drones onder 250g. Voor zwaardere drones of commercieel gebruik heeft u een dronebewijs (A1/A3 of A2) nodig van de RDW. Controleer altijd de lokale regelgeving en vlieg alleen in toegestane zones."
         },
         {
           "id": "3",
-          "question": "Hoe werkt Amazon Prime levering voor boormachines?",
-          "answer": "De meeste van onze aanbevelingen komen in aanmerking voor Prime. Afhankelijk van uw regio wordt de levering binnen 24 tot 48 uur gedaan, met real-time tracking en gratis retour binnen 30 dagen als het product niet geschikt is. Boormachines worden geleverd in een veilige verpakking om het apparaat te beschermen."
+          "question": "Hoe werkt Amazon Prime levering voor drones?",
+          "answer": "De meeste van onze aanbevelingen komen in aanmerking voor Prime. Afhankelijk van uw regio wordt de levering binnen 24 tot 48 uur gedaan, met real-time tracking en gratis retour binnen 30 dagen als het product niet geschikt is. Drones worden geleverd in een veilige verpakking om het apparaat te beschermen."
         },
         {
           "id": "4",
-          "question": "Kan ik een boormachine retourneren als ik niet tevreden ben?",
-          "answer": "Ja, Amazon en partnermerken bieden een retourrecht van 30 dagen. Bewaar de verpakking en alle accessoires (batterijen, oplader, boren), controleer of de boormachine niet beschadigd is en volg de specifieke procedure in uw klantaccount."
+          "question": "Kan ik een drone retourneren als ik niet tevreden ben?",
+          "answer": "Ja, Amazon en partnermerken bieden een retourrecht van 30 dagen. Bewaar de verpakking en alle accessoires (batterijen, oplader, propellers), controleer of de drone niet beschadigd is en volg de specifieke procedure in uw klantaccount."
         },
         {
           "id": "5",
-          "question": "Welke boormachine kiezen om te beginnen?",
-          "answer": "Om te beginnen, kies een compacte en lichte accuboormachine met veiligheidsfuncties (instelbare koppeling, geïntegreerde LED, ergonomische handgreep). Modellen met lithiumbatterij en snellader zijn ideaal om te leren terwijl u uw eerste werkzaamheden uitvoert. Aanbevolen budget: €50 tot €150."
+          "question": "Welke drone kiezen om te beginnen?",
+          "answer": "Om te beginnen, kies een compacte en lichte drone met veiligheidsfuncties (GPS, automatische landing, obstakeldetectie, beginner modus). Modellen met 4K camera en stabilisatie zijn ideaal om te leren terwijl u mooie beelden maakt. Aanbevolen budget: €100 tot €300."
         },
         {
           "id": "6",
-          "question": "Welke accessoires zijn essentieel bij een boormachine?",
-          "answer": "De onmisbare accessoires zijn: extra batterijen, snellader, gevarieerd boorset (hout, metaal, beton), schroefbits, opbergdoos en eventueel een boorstandaard. Voor geavanceerd gebruik voegt u gespecialiseerde boren, een boorgids, schroefaccessoires en onderhoudsgereedschap toe."
+          "question": "Welke accessoires zijn essentieel bij een drone?",
+          "answer": "De onmisbare accessoires zijn: extra batterijen, snellader, propeller set, opbergtas, microSD kaart en eventueel een propeller guard. Voor geavanceerd gebruik voegt u ND filters, landing pads, signal boosters en onderhoudsgereedschap toe."
         },
         {
           "id": "7",
-          "question": "Is een boormachine gemakkelijk te gebruiken voor een beginner?",
-          "answer": "Ja, moderne boormachines zijn uitgerust met elektronische controlesystemen, instelbare koppelingen om te voorkomen dat u te hard aandraait, LED's om de werkzone te verlichten en ergonomische handgrepen. Begin met zachte materialen (hout, gipsplaat), volg de handleiding en oefen geleidelijk. De meeste modellen zijn intuïtief na een paar gebruik."
+          "question": "Is een drone gemakkelijk te gebruiken voor een beginner?",
+          "answer": "Ja, moderne drones zijn uitgerust met GPS, automatische stabilisatie, obstakeldetectie, return-to-home functie en beginner modi. Begin met eenvoudige vluchten op open terrein, volg de handleiding en oefen geleidelijk. De meeste modellen zijn intuïtief na een paar vluchten."
         },
         {
           "id": "8",
-          "question": "Welke voorzorgsmaatregelen moet ik nemen om veilig een boormachine te gebruiken?",
-          "answer": "Draag altijd een veiligheidsbril, handschoenen en een masker als u stoffige materialen boort. Controleer op afwezigheid van elektriciteitskabels of leidingen voordat u boort. Gebruik de juiste boor voor elk materiaal, houd de boormachine stevig vast en vermijd losse kleding. Voor werk op hoogte gebruikt u een stabiele trap. Raadpleeg de handleiding voor de specificaties van uw model."
+          "question": "Welke voorzorgsmaatregelen moet ik nemen om veilig een drone te vliegen?",
+          "answer": "Controleer altijd de lokale regelgeving, vlieg alleen in toegestane zones, respecteer de privacy van anderen, houd minimaal 50 meter afstand van mensen en gebouwen, vlieg niet boven 120 meter, vermijd vliegvelden en controleer de weersomstandigheden. Zorg ervoor dat uw drone is geregistreerd indien vereist."
         }
       ]
     }
   },
   "product": {
-    "alsoLikeSubtitle": "Andere boormachines die u mogelijk interesseren",
-    "ourShop": "boormachine-kopen.nl",
+    "alsoLikeSubtitle": "Andere drones die u mogelijk interesseren",
+    "ourShop": "drone-kopen.nl",
     "whyChoose": {
       "subtitle": "Ontdek de belangrijkste functies en technische voordelen van dit model"
     },
     "altTexts": {
-      "ourShop": "Onze boormachine winkel",
-      "professionalTools": "Premium boormachines",
-      "professionalTools2": "Accessoires voor boormachine"
+      "ourShop": "Onze drone winkel",
+      "professionalTools": "Premium drones",
+      "professionalTools2": "Accessoires voor drone"
     }
   },
   "topProducts": {
     "hero": {
       "title": "Beoordelingen, tests: de beste {categoryName}",
-      "description": "Expert vergelijking, gedetailleerde beoordelingen en geverifieerde beste aanbiedingen om de perfecte boormachine te kiezen."
+      "description": "Expert vergelijking, gedetailleerde beoordelingen en geverifieerde beste aanbiedingen om de perfecte drone te kiezen."
     }
   },
   "hero": {
     "expertise": {
-      "title": "Perfecte boormachines!",
-      "subtitle": "Optimale kracht, gegarandeerde precisie en expert selectie voor elk budget en gebruik.",
+      "title": "Perfecte drones!",
+      "subtitle": "Optimale prestaties, gegarandeerde kwaliteit en expert selectie voor elk budget en gebruik.",
       "cta": "Ontdek de beste aanbiedingen",
       "expertSelection": "Expert selectie",
       "verifiedReviews": "Geverifieerde beoordelingen",
@@ -107,53 +107,53 @@
     },
     "features": {
       "quality": {
-        "title": "Professioneel vermogen",
-        "description": "Hoge prestaties motoren en geavanceerde controlesystemen voor nauwkeurige en efficiënte boringen op alle materialen."
+        "title": "Professionele camera",
+        "description": "4K video, geavanceerde stabilisatie en hoogwaardige sensoren voor kristalheldere beelden en vloeiende opnames."
       },
       "design": {
-        "title": "Verlengde autonomie",
-        "description": "Lithiumbatterijen met hoge capaciteit en energie-optimalisatietechnologieën voor langere werksessies."
+        "title": "Lange vliegtijd",
+        "description": "Krachtige batterijen met hoge capaciteit en energie-optimalisatietechnologieën voor langere vluchtsessies."
       },
       "innovation": {
         "title": "Geavanceerde technologie",
-        "description": "Brushless motoren, elektronische controle, geïntegreerde LED's en veiligheidssystemen voor optimale prestaties."
+        "description": "GPS navigatie, obstakeldetectie, automatische landing, return-to-home en intelligente vliegmodi voor optimale prestaties."
       },
       "support": {
         "title": "Expert ondersteuning",
-        "description": "Praktische gidsen, technisch advies en persoonlijke assistentie om optimaal te profiteren van uw boormachine."
+        "description": "Praktische gidsen, technisch advies en persoonlijke assistentie om optimaal te profiteren van uw drone."
       }
     }
   },
   "homepage": {
     "hero": {
       "featured": {
-        "title": "Perfecte boormachines!",
-        "subtitle": "Probeer onze vergelijkingen om de perfecte boormachine te vinden: gegarandeerd vermogen, optimale precisie, concurrerende prijzen.",
-        "loading": "Uw selectie boormachines wordt geladen..."
+        "title": "Perfecte drones!",
+        "subtitle": "Probeer onze vergelijkingen om de perfecte drone te vinden: gegarandeerde prestaties, optimale camera, concurrerende prijzen.",
+        "loading": "Uw selectie drones wordt geladen..."
       }
     },
     "intro": {
-      "eyebrow": "Boormachine gids 2025",
-      "title": "Vergelijkingen, tests en advies om de perfecte boormachine te kiezen",
-      "description": "Ons expertteam analyseert elke boormachine alsof we voor eigen gebruik kopen: vermogen, koppel, autonomie, ergonomie en klantbeoordelingen. U verlaat met een duidelijke selectie, nuttig advies en praktische gidsen voor uw werkzaamheden in alle veiligheid.",
+      "eyebrow": "Drone gids 2025",
+      "title": "Vergelijkingen, tests en advies om de perfecte drone te kiezen",
+      "description": "Ons expertteam analyseert elke drone alsof we voor eigen gebruik kopen: camera kwaliteit, vliegtijd, bereik, stabilisatie en klantbeoordelingen. U verlaat met een duidelijke selectie, nuttig advies en praktische gidsen voor uw vluchten in alle veiligheid.",
       "bullets": [
         {
           "title": "Neutrale vergelijkingen",
-          "description": "Top 10 rangschikkingen per budget, gebruik (doe-het-zelf, renovatie, professioneel), vermogen en premium functies."
+          "description": "Top 10 rangschikkingen per budget, gebruik (hobby, fotografie, professioneel), camera en premium functies."
         },
         {
           "title": "Tests in echte omstandigheden",
-          "description": "Metingen van vermogen, koppel, echte autonomie, ergonomie en weerstand tegen intensief gebruik op verschillende materialen."
+          "description": "Metingen van camera kwaliteit, vliegtijd, echt bereik, stabilisatie en weerstand tegen verschillende weersomstandigheden."
         },
         {
           "title": "Praktische gidsen",
-          "description": "Aankoopchecklists, technische gidsen, gebruiksadvies en tips om uw werkzaamheden vanaf het eerste gebruik uit te voeren."
+          "description": "Aankoopchecklists, technische gidsen, vliegadvies en tips om uw eerste vluchten vanaf het eerste gebruik uit te voeren."
         }
       ]
     },
     "authority": {
-      "title": "Waarom onze boormachine beoordelingen gezaghebbend zijn",
-      "description": "Wij dekken de volledige Nederlandse boormachine markt, van instapmodellen tot premium professionele boormachines.",
+      "title": "Waarom onze drone beoordelingen gezaghebbend zijn",
+      "description": "Wij dekken de volledige Nederlandse drone markt, van instapmodellen tot premium professionele drones.",
       "stats": [
         {
           "value": "+150",
@@ -161,7 +161,7 @@
         },
         {
           "value": "48 u",
-          "label": "Tests per apparaat (vermogen, koppel, autonomie, ergonomie)"
+          "label": "Tests per apparaat (camera, vliegtijd, bereik, stabilisatie)"
         },
         {
           "value": "4,9/5",
@@ -171,153 +171,153 @@
       "bullets": [
         "Transparante methodologie: gewogen criteria, verificatie van Amazon beoordelingen en tests in echte omstandigheden.",
         "Dagelijkse monitoring van Amazon, Bol.com en specialist aanbiedingen om u op de hoogte te stellen van echte goede deals.",
-        "Exclusieve gidsen over boren technieken, gebruiksadvies en beste praktijken om veilig te werken."
+        "Exclusieve gidsen over vliegtechnieken, gebruiksadvies en beste praktijken om veilig te vliegen."
       ]
     },
     "faqPreview": {
-      "title": "Veelgestelde vragen over boormachines",
+      "title": "Veelgestelde vragen over drones",
       "subtitle": "Krijg voor u investeert duidelijke en bruikbare antwoorden.",
       "questions": [
         {
-          "question": "Hoe kies ik een boormachine die past bij mijn niveau?",
-          "answer": "Identificeer uw gebruik (doe-het-zelf, renovatie, professioneel), uw budget en uw ervaring. Wij raden accuboormachines aan met instelbare koppeling en LED voor beginners, en krachtigere modellen met hamerfunctie voor ervaren gebruikers."
+          "question": "Hoe kies ik een drone die past bij mijn niveau?",
+          "answer": "Identificeer uw gebruik (hobby, fotografie, professioneel), uw budget en uw ervaring. Wij raden drones aan met GPS en automatische stabilisatie voor beginners, en krachtigere modellen met geavanceerde camera functies voor ervaren gebruikers."
         },
         {
-          "question": "Wat is het verschil tussen een instapmodel en een professionele boormachine?",
-          "answer": "Instapmodellen zijn toegankelijker, lichter en geschikt voor occasioneel doe-het-zelf werk. Professionele boormachines bieden betere autonomie, superieur vermogen, betere weerstand tegen intensief gebruik en geavanceerde functies (brushless motor, elektronische controle, krachtige hamerfunctie)."
+          "question": "Wat is het verschil tussen een instapmodel en een professionele drone?",
+          "answer": "Instapmodellen zijn toegankelijker, lichter en geschikt voor occasioneel hobby gebruik. Professionele drones bieden betere vliegtijd, superieure camera kwaliteit, betere stabilisatie en geavanceerde functies (4K/8K video, RAW fotografie, intelligente vliegmodi)."
         },
         {
-          "question": "Is een opleiding nodig om een boormachine te gebruiken?",
-          "answer": "Nee, geen officiële opleiding is vereist voor persoonlijk gebruik. Het wordt echter sterk aanbevolen om de handleiding te lezen, de veiligheidsinstructies te volgen en te beginnen met eenvoudige werkzaamheden. Voor professioneel gebruik kan een opleiding in elektrisch gereedschap nuttig zijn."
+          "question": "Is een opleiding nodig om een drone te vliegen?",
+          "answer": "Nee, geen officiële opleiding is vereist voor recreatief gebruik. Het wordt echter sterk aanbevolen om de handleiding te lezen, de veiligheidsinstructies te volgen en te beginnen met eenvoudige vluchten. Voor commercieel gebruik is een dronebewijs (A1/A3 of A2) vereist."
         },
         {
-          "question": "Welke accessoires kopen om mijn boormachine aan te vullen?",
-          "answer": "Extra batterijen, snellader, gevarieerd boorset (hout, metaal, beton), schroefbits, opbergdoos en boorstandaard zijn essentieel. Voor geavanceerd gebruik voegt u gespecialiseerde boren, een boorgids, schroefaccessoires en onderhoudsgereedschap toe."
+          "question": "Welke accessoires kopen om mijn drone aan te vullen?",
+          "answer": "Extra batterijen, snellader, propeller set, opbergtas, microSD kaart en propeller guard zijn essentieel. Voor geavanceerd gebruik voegt u ND filters, landing pads, signal boosters en onderhoudsgereedschap toe."
         },
         {
-          "question": "Hoe onderhoud ik een boormachine om de levensduur te verlengen?",
-          "answer": "Reinig de boormachine regelmatig na elk gebruik, controleer de batterijverbindingen, smeer bewegende delen indien nodig, bewaar de boormachine op een droge plaats en beschermd tegen stof, en laad de batterijen regelmatig op, zelfs als ze niet worden gebruikt. Vervang versleten boren onmiddellijk."
+          "question": "Hoe onderhoud ik een drone om de levensduur te verlengen?",
+          "answer": "Reinig de drone regelmatig na elke vlucht, controleer de propellers op schade, controleer de batterijverbindingen, bewaar de drone op een droge plaats en beschermd tegen stof, en laad de batterijen regelmatig op, zelfs als ze niet worden gebruikt. Vervang beschadigde propellers onmiddellijk."
         },
         {
-          "question": "Welke toepassingen zijn mogelijk met een boormachine?",
-          "answer": "Boren in hout, metaal, beton, gipsplaat, schroeven en losschroeven, meubelmontage, renovatiewerkzaamheden, planken installatie, loodgieters- en elektriciteitswerk, en nog veel meer. Moderne boormachines bieden uitzonderlijke veelzijdigheid afhankelijk van het gekozen model."
+          "question": "Welke toepassingen zijn mogelijk met een drone?",
+          "answer": "Luchtfotografie, videografie, landmeting, inspectie, surveillance, racing, en nog veel meer. Moderne drones bieden uitzonderlijke veelzijdigheid afhankelijk van het gekozen model en accessoires."
         },
         {
-          "question": "Verbruikt een boormachine veel energie?",
-          "answer": "Het verbruik hangt af van het model en het gebruik. Lithiumbatterijen bieden goede autonomie (30 minuten tot 4 uur afhankelijk van het model en de intensiteit). Plan extra batterijen voor langere werksessies. Snelladers maken opladen mogelijk in 30 minuten tot 2 uur afhankelijk van het model."
+          "question": "Verbruikt een drone veel energie?",
+          "answer": "Het verbruik hangt af van het model en het gebruik. Lithiumbatterijen bieden goede vliegtijd (10 minuten tot 45 minuten afhankelijk van het model en de vliegmodus). Plan extra batterijen voor langere vluchtsessies. Snelladers maken opladen mogelijk in 30 minuten tot 2 uur afhankelijk van het model."
         }
       ]
     },
     "ctaBanner": {
-      "title": "Klaar om de perfecte boormachine te vinden?",
+      "title": "Klaar om de perfecte drone te vinden?",
       "subtitle": "Toegang tot onze vergelijkingen per budget, gebruik en functies, wekelijks bijgewerkt.",
-      "button": "Bekijk de boormachine vergelijkingen"
+      "button": "Bekijk de drone vergelijkingen"
     },
     "whyChoose": {
-      "subtitle": "Waarom ons vertrouwen om uw boormachine te kiezen",
+      "subtitle": "Waarom ons vertrouwen om uw drone te kiezen",
       "advantage1": {
         "title": "Geteste selectie",
-        "description": "Elke boormachine wordt beoordeeld op vermogen, koppel, autonomie en gebruiksgemak."
+        "description": "Elke drone wordt beoordeeld op camera kwaliteit, vliegtijd, bereik en gebruiksgemak."
       },
       "advantage3": {
         "title": "Expert ondersteuning",
-        "description": "Technische gidsen, gebruiksadvies en tips om optimaal te profiteren van uw boormachine in alle veiligheid."
+        "description": "Technische gidsen, vliegadvies en tips om optimaal te profiteren van uw drone in alle veiligheid."
       },
-      "cta": "Sluit u aan bij meer dan 20.000 tevreden doe-het-zelvers"
+      "cta": "Sluit u aan bij meer dan 20.000 tevreden drone enthousiastelingen"
     }
   },
   "categoriesPage": {
     "hero": {
-      "eyebrow": "Verken de boormachine werelden",
-      "title": "Al onze boormachine categorieën vergeleken en bijgewerkt",
-      "description": "Vind in één oogopslag onze gidsen per gebruik, budget, autonomie of functies. Elke categorie verwijst naar een gedetailleerde vergelijking, praktische tests en aangepaste gidsen om optimaal te profiteren van uw boormachine vanaf het eerste gebruik.",
+      "eyebrow": "Verken de drone werelden",
+      "title": "Al onze drone categorieën vergeleken en bijgewerkt",
+      "description": "Vind in één oogopslag onze gidsen per gebruik, budget, vliegtijd of functies. Elke categorie verwijst naar een gedetailleerde vergelijking, praktische tests en aangepaste gidsen om optimaal te profiteren van uw drone vanaf het eerste gebruik.",
       "highlights": [
         {
           "title": "Vergelijkingen per behoefte",
-          "description": "Rangschikkingen gewijd aan beginners, doe-het-zelvers, professionals of kleine budgetten."
+          "description": "Rangschikkingen gewijd aan beginners, hobbyisten, professionals of kleine budgetten."
         },
         {
           "title": "Tests in het veld",
-          "description": "Vermogen, koppel, echte autonomie, ergonomie en weerstand tegen intensief gebruik gemeten in echte omstandigheden."
+          "description": "Camera kwaliteit, vliegtijd, echt bereik, stabilisatie en weerstand tegen verschillende weersomstandigheden gemeten in echte omstandigheden."
         },
         {
           "title": "Geassocieerde gidsen",
-          "description": "Selectie van gebruiksklare gidsen voor elke categorie: technieken, gebruiksadvies, onderhoud."
+          "description": "Selectie van gebruiksklare gidsen voor elke categorie: technieken, vliegadvies, onderhoud."
         }
       ]
     },
     "interlinks": {
-      "title": "Meest geraadpleegde boormachine gidsen"
+      "title": "Meest geraadpleegde drone gidsen"
     },
     "viewAll": "Bekijk alle subcategorieën",
     "overview": {
-      "title": "Kies de juiste boormachine categorie",
-      "description": "Onze categorieën zijn ontworpen om te voldoen aan een specifieke behoefte: doe-het-zelf, renovatie, professioneel gebruik of beperkt budget. Klik op de categorie die bij u past om toegang te krijgen tot de Top 10, tests en geverifieerde Amazon aanbiedingen.",
+      "title": "Kies de juiste drone categorie",
+      "description": "Onze categorieën zijn ontworpen om te voldoen aan een specifieke behoefte: hobby, fotografie, professioneel gebruik of beperkt budget. Klik op de categorie die bij u past om toegang te krijgen tot de Top 10, tests en geverifieerde Amazon aanbiedingen.",
       "bullets": [
-        "Gebruik: van instapmodellen om te beginnen tot professionele boormachines voor intensief gebruik.",
-        "Functies: brushless motoren, elektronische controle, geïntegreerde LED's, hamerfunctie of compacte modellen.",
-        "Budget: van goedkope boormachine onder €100 tot premium modellen boven €2000 voor professioneel gebruik."
+        "Gebruik: van instapmodellen om te beginnen tot professionele drones voor intensief gebruik.",
+        "Functies: 4K camera, GPS navigatie, obstakeldetectie, automatische landing of compacte modellen.",
+        "Budget: van goedkope drone onder €100 tot premium modellen boven €2000 voor professioneel gebruik."
       ]
     },
     "faqSection": {
-      "title": "FAQ boormachine categorieën",
+      "title": "FAQ drone categorieën",
       "subtitle": "Onze expert antwoorden om het model te vinden dat bij uw behoeften past."
     },
     "metadata": {
-      "title": "Boormachine categorieën - Vergelijkingen per gebruik, budget en functies",
-      "description": "Bekijk al onze boormachine categorieën: beginners, doe-het-zelf, professioneel, compact en premium modellen. Toegang tot tests, beoordelingen en beste Amazon aanbiedingen.",
+      "title": "Drone categorieën - Vergelijkingen per gebruik, budget en functies",
+      "description": "Bekijk al onze drone categorieën: beginners, hobby, professioneel, compact en premium modellen. Toegang tot tests, beoordelingen en beste Amazon aanbiedingen.",
       "keywords": [
-        "boormachine categorieën",
-        "boormachine vergelijking per gebruik",
-        "boormachine doe-het-zelf",
-        "beste boormachine beginner",
-        "goedkope boormachine",
-        "boormachine tests 2025"
+        "drone categorieën",
+        "drone vergelijking per gebruik",
+        "drone hobby",
+        "beste drone beginner",
+        "goedkope drone",
+        "drone tests 2025"
       ]
     },
     "faq": [
       {
-        "question": "Welke boormachine categorie kiezen om te beginnen?",
-        "answer": "Kies voor de categorie beginners boormachines: ze zijn stabiel, gemakkelijk te gebruiken, uitgerust met veiligheidsfuncties (instelbare koppeling, LED, ergonomische handgreep) en vaak betaalbaar. Wij vermelden modellen met lithiumbatterij, perfect om te leren terwijl u uw eerste werkzaamheden uitvoert."
+        "question": "Welke drone categorie kiezen om te beginnen?",
+        "answer": "Kies voor de categorie beginners drones: ze zijn stabiel, gemakkelijk te gebruiken, uitgerust met veiligheidsfuncties (GPS, automatische landing, obstakeldetectie) en vaak betaalbaar. Wij vermelden modellen met 4K camera en stabilisatie, perfect om te leren terwijl u mooie beelden maakt."
       },
       {
-        "question": "Welke boormachine prioriteren voor professioneel gebruik?",
-        "answer": "Raadpleeg onze categorie \"professionele boormachines\": u vindt daar apparaten met hoog vermogen, brushless motoren, geavanceerde elektronische controle, krachtige hamerfunctie en robuuste constructie voor intensief gebruik en professionele toepassingen."
+        "question": "Welke drone prioriteren voor professioneel gebruik?",
+        "answer": "Raadpleeg onze categorie \"professionele drones\": u vindt daar apparaten met hoge camera kwaliteit, lange vliegtijd, geavanceerde GPS navigatie, krachtige stabilisatie en robuuste constructie voor intensief gebruik en professionele toepassingen."
       },
       {
-        "question": "Bestaan er boormachines die geschikt zijn voor zwaar werk?",
-        "answer": "Ja, onze gidsen \"professionele boormachines\" groeperen modellen die bestand zijn tegen zware omstandigheden: robuuste constructie, superieur vermogen, betere weerstand tegen intensief gebruik en geavanceerde functies. Ze zijn geschikt voor bouw, renovatie en professioneel gebruik."
+        "question": "Bestaan er drones die geschikt zijn voor zwaar werk?",
+        "answer": "Ja, onze gidsen \"professionele drones\" groeperen modellen die bestand zijn tegen zware omstandigheden: robuuste constructie, superieure camera kwaliteit, betere weerstand tegen wind en geavanceerde functies. Ze zijn geschikt voor landmeting, inspectie en professioneel gebruik."
       },
       {
-        "question": "Hoe identificeer ik de juiste categorie als ik vooral doe-het-zelf werk wil doen?",
-        "answer": "Ga naar onze doe-het-zelf boormachines: ze bieden goede prestaties, gebruiksgemak, instelbare koppeling, LED verlichting en compacte afmetingen voor thuisgebruik en occasionele projecten."
+        "question": "Hoe identificeer ik de juiste categorie als ik vooral hobby gebruik wil doen?",
+        "answer": "Ga naar onze hobby drones: ze bieden goede prestaties, gebruiksgemak, GPS navigatie, automatische stabilisatie en compacte afmetingen voor thuisgebruik en occasionele projecten."
       }
     ]
   },
   "categoryPage": {
     "imageAlt": {
-      "category": "Boormachine categorie",
-      "guide": "Boormachine aankoopgids"
+      "category": "Drone categorie",
+      "guide": "Drone aankoopgids"
     },
     "hero": {
       "title": "Beoordelingen, tests: de beste {categoryName}",
-      "subtitle": "Expert vergelijking, gedetailleerde beoordelingen en geverifieerde beste aanbiedingen om de perfecte boormachine te kiezen."
+      "subtitle": "Expert vergelijking, gedetailleerde beoordelingen en geverifieerde beste aanbiedingen om de perfecte drone te kiezen."
     }
   },
   "metadata": {
-    "title": "Boormachine kopen - Vergelijking van de beste boormachines 2025",
-    "description": "Ontdek de beste boormachines 2025: tests, beoordelingen, gidsen en Amazon aanbiedingen. Vergelijk prestaties, vermogen, autonomie en prijzen om de perfecte boormachine te vinden."
+    "title": "Drone kopen - Vergelijking van de beste drones 2025",
+    "description": "Ontdek de beste drones 2025: tests, beoordelingen, gidsen en Amazon aanbiedingen. Vergelijk prestaties, camera kwaliteit, vliegtijd en prijzen om de perfecte drone te vinden."
   },
   "about": {
     "hero": {
       "title": "Over ons",
-      "subtitle": "Uw vertrouwde partner om een krachtige en geschikte boormachine te kiezen",
+      "subtitle": "Uw vertrouwde partner om een krachtige en geschikte drone te kiezen",
       "expertise": "Expert selectie",
       "trusted": "Vertrouwd door duizenden",
       "customers": "Tevreden klanten"
     },
-    "introduction": "Wij zijn gepassioneerd door boormachines en gereedschap. Al meer dan acht jaar testen wij de beste boormachines op de markt om u te helpen het model te vinden dat bij uw behoeften past: doe-het-zelf, renovatie of professioneel gebruik.\n\nOnze vergelijkingen dekken alle reeksen: instap boormachines om te leren, modellen met hoge prestaties voor professioneel werk, apparaten voor intensief gebruik en compacte opties voor thuisgebruik. Wij werken nauw samen met Amazon om actuele prijzen, betrouwbare voorraden en snelle levering te garanderen.",
-    "mission": "Onze missie is om toegang tot boormachines te democratiseren, door u te begeleiden naar het model dat past bij uw budget, uw niveau en uw doelen. Wij plaatsen transparantie, onafhankelijkheid en persoonlijk advies in het hart van elke aanbeveling.",
+    "introduction": "Wij zijn gepassioneerd door drones en luchtfotografie. Al meer dan acht jaar testen wij de beste drones op de markt om u te helpen het model te vinden dat bij uw behoeften past: hobby, fotografie of professioneel gebruik.\n\nOnze vergelijkingen dekken alle reeksen: instap drones om te leren, modellen met hoge prestaties voor professioneel werk, apparaten voor intensief gebruik en compacte opties voor thuisgebruik. Wij werken nauw samen met Amazon om actuele prijzen, betrouwbare voorraden en snelle levering te garanderen.",
+    "mission": "Onze missie is om toegang tot drones te democratiseren, door u te begeleiden naar het model dat past bij uw budget, uw niveau en uw doelen. Wij plaatsen transparantie, onafhankelijkheid en persoonlijk advies in het hart van elke aanbeveling.",
     "missionTitle": "Onze Missie",
     "contactInfo": {
       "emailLabel": "E-mail",
@@ -326,21 +326,21 @@
       "responseTimeValue": "Binnen 24 uur"
     },
     "whyChooseUs": {
-      "quality": "Alleen geteste, beoordeelde en goedgekeurde boormachines door onze experts",
-      "expertise": "Jarenlange ervaring in vergelijkende tests en gebruikstechnieken",
+      "quality": "Alleen geteste, beoordeelde en goedgekeurde drones door onze experts",
+      "expertise": "Jarenlange ervaring in vergelijkende tests en vliegtechnieken",
       "customerService": "Reactieve klantenservice om u te begeleiden voor en na aankoop",
       "amazonPartnership": "Amazon partner voor concurrerende prijzen en betrouwbare service",
       "localSupport": "Adviseurs gevestigd in Nederland, beschikbaar in het Nederlands",
       "trust": "Actieve gemeenschap van enthousiastelingen die feedback en technieken delen"
     },
     "whyChooseUsTitle": "Waarom Ons Kiezen?",
-    "whyChooseUsSubtitle": "Ontdek wat onze boormachine aanbevelingen uniek maakt",
-    "expertise": "Ons team voert praktische tests uit en vergelijkt boormachines op prestaties, vermogen, koppel, autonomie, ergonomie en gebruiksgemak. Wij analyseren klantfeedback, meten echte autonomie en creëren duidelijke vergelijkingstabellen om u tijd te besparen.\n\nWij blijven op de hoogte van innovaties: brushless motoren, geavanceerde elektronische controle, geïntegreerde LED's, hamerfunctie of weerstand tegen intensief gebruik. Met onze gidsen werkt u veilig, boort u efficiënt en benut u uw boormachine optimaal.",
+    "whyChooseUsSubtitle": "Ontdek wat onze drone aanbevelingen uniek maakt",
+    "expertise": "Ons team voert praktische tests uit en vergelijkt drones op prestaties, camera kwaliteit, vliegtijd, bereik, stabilisatie en gebruiksgemak. Wij analyseren klantfeedback, meten echte vliegtijd en creëren duidelijke vergelijkingstabellen om u tijd te besparen.\n\nWij blijven op de hoogte van innovaties: 4K/8K video, geavanceerde GPS navigatie, obstakeldetectie, automatische landing, return-to-home of weerstand tegen verschillende weersomstandigheden. Met onze gidsen vliegt u veilig, maakt u efficiënt beelden en benut u uw drone optimaal.",
     "expertiseTitle": "Onze Expertise",
     "values": {
       "quality": {
         "title": "Kwaliteit",
-        "description": "Wij bevelen betrouwbare, robuuste en gemakkelijk te gebruiken boormachines aan, gevalideerd door uitgebreide tests in echte omstandigheden."
+        "description": "Wij bevelen betrouwbare, robuuste en gemakkelijk te gebruiken drones aan, gevalideerd door uitgebreide tests in echte omstandigheden."
       },
       "trust": {
         "title": "Vertrouwen",
@@ -348,45 +348,45 @@
       },
       "customerFirst": {
         "title": "Klant eerst",
-        "description": "Stap-voor-stap gidsen, gebruikstips en persoonlijke assistentie om veilig te werken."
+        "description": "Stap-voor-stap gidsen, vliegadvies en persoonlijke assistentie om veilig te vliegen."
       },
       "innovation": {
         "title": "Innovatie",
-        "description": "Opvolging van nieuwe boormachine technologieën: brushless motoren, geavanceerde elektronische controle, geïntegreerde LED's, hamerfunctie, exclusieve accessoires."
+        "description": "Opvolging van nieuwe drone technologieën: 4K/8K video, geavanceerde GPS navigatie, obstakeldetectie, automatische landing, return-to-home, exclusieve accessoires."
       }
     },
     "valuesTitle": "Onze Waarden",
-    "valuesSubtitle": "De principes die onze boormachine vergelijkingen begeleiden"
+    "valuesSubtitle": "De principes die onze drone vergelijkingen begeleiden"
   },
   "siteConfig": {
     "language": "nl",
     "locale": "nl-NL",
     "site": {
-      "name": "Boormachine Kopen",
-      "description": "Kies de perfecte boormachine: vergelijkingen, tests, gidsen en accessoires voor uw doe-het-zelf en renovatiewerkzaamheden.",
-      "url": "https://boormachine-kopen.nl",
+      "name": "Drone Kopen",
+      "description": "Kies de perfecte drone: vergelijkingen, tests, gidsen en accessoires voor uw hobby en professionele projecten.",
+      "url": "https://drone-kopen.nl",
       "logo": "/logo.png",
       "favicon": "/favicon.ico"
     },
     "seo": {
-      "defaultTitle": "Boormachines - Vergelijkingen en gidsen om een boormachine te kopen",
-      "titleTemplate": "%s | Boormachine Kopen",
-      "defaultDescription": "Vergelijk de beste boormachines, ontdek onze tests, beoordelingen en exclusieve gidsen om de boormachine te kiezen die bij uw behoeften past.",
+      "defaultTitle": "Drones - Vergelijkingen en gidsen om een drone te kopen",
+      "titleTemplate": "%s | Drone Kopen",
+      "defaultDescription": "Vergelijk de beste drones, ontdek onze tests, beoordelingen en exclusieve gidsen om de drone te kiezen die bij uw behoeften past.",
       "keywords": [
-        "Boormachine",
-        "Boormachine kopen",
-        "Goedkope boormachine",
-        "Beste boormachine 2025",
-        "Boormachine beginner",
-        "Accuboormachine",
-        "Boormachine met hamerfunctie",
-        "Boormachine accessoires",
-        "Boormachine vergelijking"
+        "Drone",
+        "Drone kopen",
+        "Goedkope drone",
+        "Beste drone 2025",
+        "Drone beginner",
+        "4K drone",
+        "Drone met camera",
+        "Drone accessoires",
+        "Drone vergelijking"
       ],
-      "ogImage": "/og-image-boormachine.jpg"
+      "ogImage": "/og-image-drone.jpg"
     },
     "business": {
-      "email": "contact@boormachine-kopen.nl",
+      "email": "contact@drone-kopen.nl",
       "phone": "+31 20 123 4567",
       "address": "Keizersgracht 123, 1015 CJ Amsterdam, Nederland",
       "socialMedia": {
@@ -396,16 +396,16 @@
       }
     },
     "affiliate": {
-      "amazonTag": "boormachine-kopen-21",
+      "amazonTag": "drone-kopen-21",
       "disclaimer": "Als Amazon partner verdienen wij aan in aanmerking komende verkopen."
     }
   },
   "author": {
     "id": "author",
     "name": "Jan van der Berg",
-    "title": "Boormachine Expert",
-    "bio": "Gepassioneerd door boormachines en gereedschap sinds meer dan 12 jaar, test ik boormachines van alle merken – Bosch, DeWalt, Makita, Milwaukee of Metabo. Ik test elk model met tientallen gebruikssessies om hun vermogen, koppel, autonomie en gebruiksgemak te evalueren. Via {domainName} deel ik mijn oprechte feedback, mijn gebruiksadvies en mijn technieken om u te helpen de boormachine te kiezen die bij uw behoeften past en veilig te werken.",
-    "expertise": "Boormachines, Gereedschap, Doe-het-zelf, Renovatie, Professioneel gereedschap, Accessoires, Gebruikstechnieken",
+    "title": "Drone Expert",
+    "bio": "Gepassioneerd door drones en luchtfotografie sinds meer dan 12 jaar, test ik drones van alle merken – DJI, Parrot, Autel, Skydio of Fimi. Ik test elk model met tientallen vluchtsessies om hun camera kwaliteit, vliegtijd, bereik en gebruiksgemak te evalueren. Via {domainName} deel ik mijn oprechte feedback, mijn vliegadvies en mijn technieken om u te helpen de drone te kiezen die bij uw behoeften past en veilig te vliegen.",
+    "expertise": "Drones, Luchtfotografie, Videografie, Hobby, Professioneel gebruik, Accessoires, Vliegtechnieken",
     "experience": "12+ jaar ervaring",
     "image": "author.png"
   }

@@ -1,0 +1,44 @@
+{
+  "productId": "B0CH2NPD13",
+  "name": "DRONE PHOTOGRAPHY: A Beginners Guide To Aerial Imaging, Next Level Videography/Photography",
+  "slug": "drone-photography-a-beginners-guide-to-aerial-imag",
+  "description": "",
+  "shortDescription": "DRONE PHOTOGRAPHY: A Beginners Guide To Aerial Imaging, Next Level Videography/Photography",
+  "price": "10,85",
+  "compareAtPrice": 12,
+  "images": [
+    "https://m.media-amazon.com/images/I/61iuKXc9OLL._SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/41rCoUelPOL.jpg",
+    "https://m.media-amazon.com/images/I/31xdHCe4BxL.jpg"
+  ],
+  "videos": [],
+  "category": "Drones voor Videografie",
+  "tags": [
+    "drone",
+    "drones voor videografie"
+  ],
+  "amazonUrl": "https://amazon.nl/dp/B0CH2NPD13/?tag=clickclickh0a-21",
+  "amazonASIN": "B0CH2NPD13",
+  "affiliateId": "clickclickh0a-21",
+  "originalAmazonTitle": "DRONE PHOTOGRAPHY: A Beginners Guide To Aerial Imaging, Next Level Videography/Photography",
+  "amazonPrice": "10,85€",
+  "amazonRating": 4.4,
+  "amazonReviewCount": 4,
+  "brand": "DRONE",
+  "seo": {
+    "title": "",
+    "description": "",
+    "keywords": []
+  },
+  "reviews": {
+    "averageRating": 4.4,
+    "totalReviews": 4,
+    "breakdown": {
+      "5": 60,
+      "4": 25,
+      "3": 10,
+      "2": 3,
+      "1": 2
+    }
+  }
+}

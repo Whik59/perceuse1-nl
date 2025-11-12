@@ -1,0 +1,46 @@
+{
+  "productId": "B0F1KBMK36",
+  "name": "Vliegtuig Drones voor Kinderen",
+  "slug": "vliegtuig-drones-voor-kinderen",
+  "description": "Vliegtuig Drones voor Kinderen",
+  "shortDescription": "Vliegtuig Drones voor Kinderen",
+  "price": "47,70",
+  "compareAtPrice": 54,
+  "images": [
+    "https://m.media-amazon.com/images/I/81gDcxqu8JL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/8110FJJjsrL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/81RSVzc8YgL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/81sQXWQ3y7L._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/71wf3ZY65UL._AC_SL1500_.jpg"
+  ],
+  "videos": [],
+  "category": "Drones voor Vissen",
+  "tags": [
+    "merk: kukufun",
+    "drones voor vissen"
+  ],
+  "amazonUrl": "https://amazon.nl/dp/B0F1KBMK36/?tag=clickclickh0a-21",
+  "amazonASIN": "B0F1KBMK36",
+  "affiliateId": "clickclickh0a-21",
+  "originalAmazonTitle": "Vliegtuig Drones voor Kinderen",
+  "amazonPrice": "47,70€",
+  "amazonRating": 3.2,
+  "amazonReviewCount": 11,
+  "brand": "Merk: KukuFun",
+  "seo": {
+    "title": "",
+    "description": "",
+    "keywords": []
+  },
+  "reviews": {
+    "averageRating": 3.2,
+    "totalReviews": 11,
+    "breakdown": {
+      "5": 60,
+      "4": 25,
+      "3": 10,
+      "2": 3,
+      "1": 2
+    }
+  }
+}

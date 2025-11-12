@@ -3,534 +3,606 @@
     "slug": "op-type",
     "name": "Op Type",
     "categoryNameCanonical": "Op Type",
-    "description": "Vind de perfecte boormachine op basis van het specifieke type, van krachtige boorhamers voor zwaar werk tot veelzijdige accuboormachines voor alledaagse klussen.",
+    "description": "Vind drones gesorteerd op hun specifieke type en ontwerp, van race- tot cameramodellen.",
     "subcategories": [
       {
-        "slug": "accuboormachine",
-        "name": "Accuboormachines",
-        "categoryNameCanonical": "Accuboormachines",
-        "description": "Draadloze boormachines op accu voor maximale bewegingsvrijheid. Ideaal voor de meeste schroef- en boorklussen in en rond het huis.",
+        "slug": "fpv-drones",
+        "name": "FPV Drones",
+        "categoryNameCanonical": "FPV Drones",
+        "description": "Ervaar het vliegen vanuit een first-person perspectief met onze FPV (First Person View) drones.",
         "publish": false,
-        "publishAt": "2025-11-09T08:00:00.000Z"
+        "publishAt": "2025-11-13T13:56:42.919Z"
       },
       {
-        "slug": "klopboormachine",
-        "name": "Klopboormachines",
-        "categoryNameCanonical": "Klopboormachines",
-        "description": "Veelzijdige boormachines met een klopfunctie voor het boren in hardere materialen zoals steen en metselwerk.",
+        "slug": "camera-drones",
+        "name": "Camera Drones",
+        "categoryNameCanonical": "Camera Drones",
+        "description": "Leg adembenemende luchtbeelden vast met drones die zijn uitgerust met hoogwaardige camera's.",
         "publish": false,
-        "publishAt": "2025-11-09T08:00:00.000Z"
+        "publishAt": "2025-11-13T13:56:42.919Z"
       },
       {
-        "slug": "boorhamer",
-        "name": "Boorhamers",
-        "categoryNameCanonical": "Boorhamers",
-        "description": "Krachtige boormachines voor het zwaarste werk, zoals boren en beitelen in beton en gewapend beton.",
+        "slug": "racing-drones",
+        "name": "Racing Drones",
+        "categoryNameCanonical": "Racing Drones",
+        "description": "Speciaal ontworpen voor snelheid en wendbaarheid, ideaal voor drone-races.",
         "publish": false,
-        "publishAt": "2025-11-09T08:00:00.000Z"
+        "publishAt": "2025-11-13T13:56:42.919Z"
       },
       {
-        "slug": "schroefboormachine",
-        "name": "Schroefboormachines",
-        "categoryNameCanonical": "Schroefboormachines",
-        "description": "Geoptimaliseerd voor schroefwerkzaamheden, vaak compact en met instelbaar koppel voor precieze resultaten.",
+        "slug": "speelgoed-drones",
+        "name": "Speelgoed Drones",
+        "categoryNameCanonical": "Speelgoed Drones",
+        "description": "Leuke en eenvoudig te besturen drones, perfect voor kinderen en beginners.",
         "publish": false,
-        "publishAt": "2025-11-09T08:00:00.000Z"
+        "publishAt": "2025-11-13T13:56:42.919Z"
       },
       {
-        "slug": "slagboormachine",
-        "name": "Slagboormachines",
-        "categoryNameCanonical": "Slagboormachines",
-        "description": "Boormachines met een slagmechanisme voor extra kracht bij het boren in harde materialen.",
+        "slug": "beginners-drones",
+        "name": "Beginners Drones",
+        "categoryNameCanonical": "Beginners Drones",
+        "description": "Gebruiksvriendelijke drones met stabiele vliegeigenschappen, ideaal voor de eerste vliegervaring.",
         "publish": false,
-        "publishAt": "2025-11-10T08:00:00.000Z"
+        "publishAt": "2025-11-14T13:56:42.000Z"
       },
       {
-        "slug": "kolomboormachine",
-        "name": "Kolomboormachines",
-        "categoryNameCanonical": "Kolomboormachines",
-        "description": "Stationaire boormachines voor zeer precieze boorgaten, ideaal voor werkplaatsen en modelbouw.",
+        "slug": "professionele-drones",
+        "name": "Professionele Drones",
+        "categoryNameCanonical": "Professionele Drones",
+        "description": "Geavanceerde drones met superieure camera's en functies voor professioneel gebruik.",
         "publish": false,
-        "publishAt": "2025-11-10T08:00:00.000Z"
+        "publishAt": "2025-11-14T13:56:42.000Z"
       },
       {
-        "slug": "mini-boormachine",
-        "name": "Mini Boormachines",
-        "categoryNameCanonical": "Mini Boormachines",
-        "description": "Kleine en lichte boormachines voor fijn en gedetailleerd werk, zoals modelbouw en sieraden maken.",
+        "slug": "mini-drones",
+        "name": "Mini Drones",
+        "categoryNameCanonical": "Mini Drones",
+        "description": "Compacte en draagbare drones die gemakkelijk overal mee naartoe te nemen zijn.",
         "publish": false,
-        "publishAt": "2025-11-10T08:00:00.000Z"
+        "publishAt": "2025-11-14T13:56:42.000Z"
       },
       {
-        "slug": "boormachine-sets",
-        "name": "Boormachine Sets",
-        "categoryNameCanonical": "Boormachine Sets",
-        "description": "Complete sets inclusief boormachine, accu's, oplader, bits en een koffer voor een vliegende start.",
+        "slug": "gps-drones",
+        "name": "GPS Drones",
+        "categoryNameCanonical": "GPS Drones",
+        "description": "Drones met GPS voor nauwkeurige positionering, stabiele vlucht en 'return to home'-functies.",
         "publish": false,
-        "publishAt": "2025-11-10T08:00:00.000Z"
+        "publishAt": "2025-11-14T13:56:42.000Z"
+      },
+      {
+        "slug": "quadcopter-drones",
+        "name": "Quadcopter Drones",
+        "categoryNameCanonical": "Quadcopter Drones",
+        "description": "Populaire drones met vier propellers die een uitstekende balans en stabiliteit bieden.",
+        "publish": false,
+        "publishAt": "2025-11-14T13:56:42.000Z"
+      },
+      {
+        "slug": "diy-bouwpakket-drones",
+        "name": "DIY Bouwpakket Drones",
+        "categoryNameCanonical": "DIY Bouwpakket Drones",
+        "description": "Kits en bouwpakketten om je eigen drone te bouwen en aan te passen.",
+        "publish": false,
+        "publishAt": "2025-11-15T13:56:42.000Z"
       }
     ],
     "publish": false,
-    "publishAt": "2025-11-09T08:00:00.000Z"
+    "publishAt": "2025-11-13T13:56:42.919Z"
   },
   {
-    "slug": "op-vermogen",
-    "name": "Op Vermogen",
-    "categoryNameCanonical": "Op Vermogen",
-    "description": "Kies uw boormachine op basis van vermogen (Watt) voor machines met snoer of spanning (Volt) voor accumachines, afgestemd op de zwaarte van uw klus.",
+    "slug": "op-grootte",
+    "name": "Op Grootte",
+    "categoryNameCanonical": "Op Grootte",
+    "description": "Kies de perfecte drone op basis van grootte, van nano-drones voor binnen tot grote drones voor buiten.",
     "subcategories": [
       {
-        "slug": "boormachine-18v",
-        "name": "Boormachine 18V",
-        "categoryNameCanonical": "Boormachine 18V",
-        "description": "De industriestandaard voor accuboormachines, een perfecte balans tussen kracht en gewicht voor de meeste klussen.",
+        "slug": "nano-drones",
+        "name": "Nano Drones",
+        "categoryNameCanonical": "Nano Drones",
+        "description": "De kleinste drones, perfect om binnenshuis mee te vliegen en te oefenen.",
         "publish": false,
-        "publishAt": "2025-11-11T08:00:00.000Z"
+        "publishAt": "2025-11-15T13:56:42.000Z"
       },
       {
-        "slug": "boormachine-20v",
-        "name": "Boormachine 20V",
-        "categoryNameCanonical": "Boormachine 20V",
-        "description": "Krachtige 20V accuboormachines voor veeleisende doe-het-zelvers en professionals.",
+        "slug": "micro-drones",
+        "name": "Micro Drones",
+        "categoryNameCanonical": "Micro Drones",
+        "description": "Kleine en lichte drones, geschikt voor zowel binnen- als buitengebruik bij weinig wind.",
         "publish": false,
-        "publishAt": "2025-11-11T08:00:00.000Z"
+        "publishAt": "2025-11-15T13:56:42.000Z"
       },
       {
-        "slug": "boormachine-21v",
-        "name": "Boormachine 21V",
-        "categoryNameCanonical": "Boormachine 21V",
-        "description": "Boormachines met een 21V accu voor extra vermogen en een langere werktijd.",
+        "slug": "mini-drones-formaat",
+        "name": "Mini Drones (Formaat)",
+        "categoryNameCanonical": "Mini Drones (Formaat)",
+        "description": "Compacte drones die een goede balans bieden tussen draagbaarheid en prestaties.",
         "publish": false,
-        "publishAt": "2025-11-11T08:00:00.000Z"
+        "publishAt": "2025-11-15T13:56:42.000Z"
       },
       {
-        "slug": "boormachine-1000w",
-        "name": "Boormachine 1000W en meer",
-        "categoryNameCanonical": "Boormachine 1000W en meer",
-        "description": "Boormachines op netstroom met een hoog vermogen van 1000 Watt of meer voor de zwaarste boortaken.",
+        "slug": "middelgrote-drones",
+        "name": "Middelgrote Drones",
+        "categoryNameCanonical": "Middelgrote Drones",
+        "description": "Standaardformaat drones die vaak worden gebruikt voor hobbyfotografie en recreatief vliegen.",
         "publish": false,
-        "publishAt": "2025-11-11T08:00:00.000Z"
+        "publishAt": "2025-11-16T13:56:42.000Z"
       },
       {
-        "slug": "boormachine-compact",
-        "name": "Compacte Boormachines",
-        "categoryNameCanonical": "Compacte Boormachines",
-        "description": "Lichtgewicht en compacte modellen, ideaal voor werken in krappe ruimtes of boven het hoofd.",
+        "slug": "grote-drones",
+        "name": "Grote Drones",
+        "categoryNameCanonical": "Grote Drones",
+        "description": "Grotere drones met meer kracht en stabiliteit, vaak gebruikt voor professionele toepassingen.",
         "publish": false,
-        "publishAt": "2025-11-11T08:00:00.000Z"
-      },
-      {
-        "slug": "boormachine-lichtgewicht",
-        "name": "Lichtgewicht Boormachines",
-        "categoryNameCanonical": "Lichtgewicht Boormachines",
-        "description": "Ergonomische en lichte boormachines die vermoeidheid verminderen bij langdurig gebruik.",
-        "publish": false,
-        "publishAt": "2025-11-12T08:00:00.000Z"
+        "publishAt": "2025-11-16T13:56:42.000Z"
       }
     ],
     "publish": false,
-    "publishAt": "2025-11-10T08:00:00.000Z"
-  },
-  {
-    "slug": "op-gebruik",
-    "name": "Op Gebruik",
-    "categoryNameCanonical": "Op Gebruik",
-    "description": "Filter boormachines op basis van de specifieke toepassing, van professioneel bouwgebruik tot hobbyprojecten en klussen in huis.",
-    "subcategories": [
-      {
-        "slug": "boormachine-professioneel",
-        "name": "Professionele Boormachines",
-        "categoryNameCanonical": "Professionele Boormachines",
-        "description": "Robuuste en duurzame boormachines ontworpen voor dagelijks intensief gebruik op de bouwplaats.",
-        "publish": false,
-        "publishAt": "2025-11-12T08:00:00.000Z"
-      },
-      {
-        "slug": "boormachine-doe-het-zelf",
-        "name": "Boormachines voor Thuisgebruik (Doe-het-zelf)",
-        "categoryNameCanonical": "Boormachines voor Thuisgebruik (Doe-het-zelf)",
-        "description": "Betrouwbare en gebruiksvriendelijke boormachines voor alle gangbare klussen in en om het huis.",
-        "publish": false,
-        "publishAt": "2025-11-12T08:00:00.000Z"
-      },
-      {
-        "slug": "boormachine-voor-beton",
-        "name": "Boormachine voor Beton",
-        "categoryNameCanonical": "Boormachine voor Beton",
-        "description": "Krachtige boorhamers en klopboormachines speciaal geschikt voor het boren in hard beton.",
-        "publish": false,
-        "publishAt": "2025-11-12T08:00:00.000Z"
-      },
-      {
-        "slug": "boormachine-voor-hout",
-        "name": "Boormachine voor Hout",
-        "categoryNameCanonical": "Boormachine voor Hout",
-        "description": "Boormachines met hoge snelheid en precisie, perfect voor alle soorten houtbewerking.",
-        "publish": false,
-        "publishAt": "2025-11-13T08:00:00.000Z"
-      },
-      {
-        "slug": "boormachine-voor-metaal",
-        "name": "Boormachine voor Metaal & Staal",
-        "categoryNameCanonical": "Boormachine voor Metaal & Staal",
-        "description": "Boormachines met een hoog koppel en variabele snelheidsregeling voor het nauwkeurig boren in metaal.",
-        "publish": false,
-        "publishAt": "2025-11-13T08:00:00.000Z"
-      },
-      {
-        "slug": "boormachine-voor-badkamer",
-        "name": "Boormachine voor Badkamer & Tegels",
-        "categoryNameCanonical": "Boormachine voor Badkamer & Tegels",
-        "description": "Specifieke boormachines en instellingen voor het veilig en zonder barsten boren in tegels.",
-        "publish": false,
-        "publishAt": "2025-11-13T08:00:00.000Z"
-      },
-      {
-        "slug": "boormachine-voor-modelbouw",
-        "name": "Boormachine voor Modelbouw & Sieraden",
-        "categoryNameCanonical": "Boormachine voor Modelbouw & Sieraden",
-        "description": "Mini-boormachines en precisiegereedschap voor zeer fijn en gedetailleerd werk.",
-        "publish": false,
-        "publishAt": "2025-11-13T08:00:00.000Z"
-      },
-      {
-        "slug": "speelgoed-boormachine",
-        "name": "Speelgoedboormachines voor Kinderen",
-        "categoryNameCanonical": "Speelgoedboormachines voor Kinderen",
-        "description": "Veilige en leuke speelgoedboormachines die kinderen laten kennismaken met gereedschap.",
-        "publish": false,
-        "publishAt": "2025-11-13T08:00:00.000Z"
-      }
-    ],
-    "publish": false,
-    "publishAt": "2025-11-12T08:00:00.000Z"
+    "publishAt": "2025-11-15T13:56:42.000Z"
   },
   {
     "slug": "op-functionaliteit",
     "name": "Op Functionaliteit",
     "categoryNameCanonical": "Op Functionaliteit",
-    "description": "Selecteer een boormachine op basis van specifieke functies zoals de stroombron, boorkop type, of extra mogelijkheden zoals polijsten of mixen.",
+    "description": "Filter drones op basis van belangrijke kenmerken en technologieën.",
     "subcategories": [
       {
-        "slug": "boormachine-draadloos",
-        "name": "Boormachine Draadloos (op Accu)",
-        "categoryNameCanonical": "Boormachine Draadloos (op Accu)",
-        "description": "Geniet van volledige vrijheid zonder snoeren met een krachtige accuboormachine.",
+        "slug": "drones-met-4k-camera",
+        "name": "Drones met 4K Camera",
+        "categoryNameCanonical": "Drones met 4K Camera",
+        "description": "Maak ultra-hoge resolutie video's en foto's met een drone voorzien van een 4K camera.",
         "publish": false,
-        "publishAt": "2025-11-14T08:00:00.000Z"
+        "publishAt": "2025-11-16T13:56:42.000Z"
       },
       {
-        "slug": "boormachine-bedraad",
-        "name": "Boormachine Bedraad (op Netstroom)",
-        "categoryNameCanonical": "Boormachine Bedraad (op Netstroom)",
-        "description": "Boormachines met een snoer voor constant, ononderbroken vermogen voor langdurige en zware klussen.",
+        "slug": "opvouwbare-drones",
+        "name": "Opvouwbare Drones",
+        "categoryNameCanonical": "Opvouwbare Drones",
+        "description": "Drones met een opvouwbaar ontwerp voor maximale draagbaarheid en gemak.",
         "publish": false,
-        "publishAt": "2025-11-14T08:00:00.000Z"
+        "publishAt": "2025-11-16T13:56:42.000Z"
       },
       {
-        "slug": "boormachine-sds",
-        "name": "Boormachine met SDS-boorkop",
-        "categoryNameCanonical": "Boormachine met SDS-boorkop",
-        "description": "Boorhamers met een SDS-systeem voor snelle, gereedschapsloze en veilige boorwissels.",
+        "slug": "drones-met-hindernisdetectie",
+        "name": "Drones met Hindernisdetectie",
+        "categoryNameCanonical": "Drones met Hindernisdetectie",
+        "description": "Vlieg veiliger met drones die zijn uitgerust met sensoren om obstakels te vermijden.",
         "publish": false,
-        "publishAt": "2025-11-14T08:00:00.000Z"
+        "publishAt": "2025-11-17T13:56:42.000Z"
       },
       {
-        "slug": "boormachine-voor-polijsten",
-        "name": "Boormachine voor Polijsten",
-        "categoryNameCanonical": "Boormachine voor Polijsten",
-        "description": "Boormachines met variabele snelheid en accessoires voor het polijsten van auto's, boten en andere oppervlakken.",
+        "slug": "drones-met-borstelloze-motoren",
+        "name": "Drones met Borstelloze Motoren",
+        "categoryNameCanonical": "Drones met Borstelloze Motoren",
+        "description": "Drones met efficiënte en duurzame borstelloze motoren voor betere prestaties en een langere levensduur.",
         "publish": false,
-        "publishAt": "2025-11-14T08:00:00.000Z"
+        "publishAt": "2025-11-17T13:56:42.000Z"
       },
       {
-        "slug": "boormachine-voor-schuren",
-        "name": "Boormachine voor Schuren",
-        "categoryNameCanonical": "Boormachine voor Schuren",
-        "description": "Gebruik uw boormachine met speciale schuuropzetstukken voor kleine schuurklussen.",
+        "slug": "drones-met-wifi",
+        "name": "Drones met Wifi",
+        "categoryNameCanonical": "Drones met Wifi",
+        "description": "Verbind je drone via wifi met je smartphone voor live beelden en bediening.",
         "publish": false,
-        "publishAt": "2025-11-15T08:00:00.000Z"
+        "publishAt": "2025-11-17T13:56:42.000Z"
       },
       {
-        "slug": "boormachine-mixer",
-        "name": "Boormachine als Mixer",
-        "categoryNameCanonical": "Boormachine als Mixer",
-        "description": "Krachtige boormachines met laag toerental, geschikt voor het mixen van verf, cement of lijm.",
+        "slug": "drones-met-led-verlichting",
+        "name": "Drones met LED Verlichting",
+        "categoryNameCanonical": "Drones met LED Verlichting",
+        "description": "Drones met LED-lampjes voor een betere zichtbaarheid en spectaculaire nachtvluchten.",
         "publish": false,
-        "publishAt": "2025-11-15T08:00:00.000Z"
+        "publishAt": "2025-11-17T13:56:42.000Z"
       },
       {
-        "slug": "boormachine-met-stofafzuiging",
-        "name": "Boormachine met Stofafzuiging",
-        "categoryNameCanonical": "Boormachine met Stofafzuiging",
-        "description": "Modellen met een geïntegreerde of aan te sluiten stofafzuiging voor een schone en gezonde werkomgeving.",
+        "slug": "drones-met-automatische-terugkeer",
+        "name": "Drones met Automatische Terugkeer",
+        "categoryNameCanonical": "Drones met Automatische Terugkeer",
+        "description": "Drones met een 'Return to Home' (RTH) functie die automatisch terugkeren naar het startpunt.",
         "publish": false,
-        "publishAt": "2025-11-15T08:00:00.000Z"
+        "publishAt": "2025-11-17T13:56:42.000Z"
+      },
+      {
+        "slug": "drones-met-follow-me-functie",
+        "name": "Drones met 'Follow Me' Functie",
+        "categoryNameCanonical": "Drones met 'Follow Me' Functie",
+        "description": "Laat de drone jou automatisch volgen en filmen tijdens je activiteiten.",
+        "publish": false,
+        "publishAt": "2025-11-18T13:56:42.000Z"
+      },
+      {
+        "slug": "drones-met-lange-vliegtijd",
+        "name": "Drones met Lange Vliegtijd",
+        "categoryNameCanonical": "Drones met Lange Vliegtijd",
+        "description": "Geniet langer van je vlucht met drones die een verlengde batterijduur hebben.",
+        "publish": false,
+        "publishAt": "2025-11-18T13:56:42.000Z"
       }
     ],
     "publish": false,
-    "publishAt": "2025-11-14T08:00:00.000Z"
-  },
-  {
-    "slug": "op-merk",
-    "name": "Op Merk",
-    "categoryNameCanonical": "Op Merk",
-    "description": "Vind uw favoriete boormachine van topmerken. Kies uit de meest gezochte en betrouwbare fabrikanten in de markt.",
-    "subcategories": [
-      {
-        "slug": "makita-boormachine",
-        "name": "Makita Boormachine",
-        "categoryNameCanonical": "Makita Boormachine",
-        "description": "Ontdek het brede assortiment professionele en duurzame boormachines van Makita.",
-        "publish": false,
-        "publishAt": "2025-11-15T08:00:00.000Z"
-      },
-      {
-        "slug": "bosch-boormachine",
-        "name": "Bosch Boormachine",
-        "categoryNameCanonical": "Bosch Boormachine",
-        "description": "Kies voor de betrouwbaarheid en innovatie van Bosch, zowel voor de professional (Blauw) als de doe-het-zelver (Groen).",
-        "publish": false,
-        "publishAt": "2025-11-16T08:00:00.000Z"
-      },
-      {
-        "slug": "dewalt-boormachine",
-        "name": "DeWalt Boormachine",
-        "categoryNameCanonical": "DeWalt Boormachine",
-        "description": "Gegarandeerd sterk. Vind de robuuste en krachtige boormachines van DeWalt voor de zwaarste omstandigheden.",
-        "publish": false,
-        "publishAt": "2025-11-16T08:00:00.000Z"
-      },
-      {
-        "slug": "milwaukee-boormachine",
-        "name": "Milwaukee Boormachine",
-        "categoryNameCanonical": "Milwaukee Boormachine",
-        "description": "Ontdek de heavy-duty boormachines van Milwaukee, ontworpen voor de veeleisende professional.",
-        "publish": false,
-        "publishAt": "2025-11-16T08:00:00.000Z"
-      },
-      {
-        "slug": "ryobi-boormachine",
-        "name": "Ryobi Boormachine",
-        "categoryNameCanonical": "Ryobi Boormachine",
-        "description": "Innovatief gereedschap voor thuis en in de tuin, bekend van het ONE+ accusysteem.",
-        "publish": false,
-        "publishAt": "2025-11-16T08:00:00.000Z"
-      },
-      {
-        "slug": "lg-boormachine",
-        "name": "LG Boormachine",
-        "categoryNameCanonical": "LG Boormachine",
-        "description": "Bekijk het aanbod boormachines van LG.",
-        "publish": false,
-        "publishAt": "2025-11-16T08:00:00.000Z"
-      },
-      {
-        "slug": "einhell-boormachine",
-        "name": "Einhell Boormachine",
-        "categoryNameCanonical": "Einhell Boormachine",
-        "description": "Betaalbare en betrouwbare boormachines voor de enthousiaste doe-het-zelver.",
-        "publish": false,
-        "publishAt": "2025-11-17T08:00:00.000Z"
-      },
-      {
-        "slug": "metabo-boormachine",
-        "name": "Metabo Boormachine",
-        "categoryNameCanonical": "Metabo Boormachine",
-        "description": "Professioneel elektrisch gereedschap van Duitse kwaliteit en betrouwbaarheid.",
-        "publish": false,
-        "publishAt": "2025-11-17T08:00:00.000Z"
-      }
-    ],
-    "publish": false,
-    "publishAt": "2025-11-15T08:00:00.000Z"
+    "publishAt": "2025-11-16T13:56:42.000Z"
   },
   {
     "slug": "op-prijs",
     "name": "Op Prijs",
     "categoryNameCanonical": "Op Prijs",
-    "description": "Vind de beste boormachine binnen uw budget. Filter eenvoudig op prijsklasse, van voordelige modellen tot professionele high-end machines.",
+    "description": "Vind de beste drone binnen jouw budget, van betaalbare instapmodellen tot high-end professionele drones.",
     "subcategories": [
       {
-        "slug": "boormachine-onder-50",
-        "name": "Boormachine onder de 50€",
-        "categoryNameCanonical": "Boormachine onder de 50€",
-        "description": "Voordelige boormachines, ideaal voor incidenteel gebruik en lichte klussen.",
+        "slug": "drone-onder-de-50",
+        "name": "Drone onder de 50€",
+        "categoryNameCanonical": "Drone onder de 50€",
+        "description": "Ontdek de meest betaalbare drones, ideaal voor beginners en kinderen, voor minder dan 50 euro.",
         "priceRange": {
           "lowPrice": 0,
           "highPrice": 5000
         },
         "publish": false,
-        "publishAt": "2025-11-17T08:00:00.000Z"
+        "publishAt": "2025-11-18T13:56:42.000Z"
       },
       {
-        "slug": "boormachine-50-100",
-        "name": "Boormachine tussen 50€ en 100€",
-        "categoryNameCanonical": "Boormachine tussen 50€ en 100€",
-        "description": "Goede kwaliteit boormachines voor de regelmatige doe-het-zelver.",
+        "slug": "drone-tussen-50-en-100",
+        "name": "Drone tussen 50€ en 100€",
+        "categoryNameCanonical": "Drone tussen 50€ en 100€",
+        "description": "Vind een uitstekende selectie hobbydrones met meer functies in de prijsklasse van 50 tot 100 euro.",
         "priceRange": {
           "lowPrice": 5000,
           "highPrice": 10000
         },
         "publish": false,
-        "publishAt": "2025-11-17T08:00:00.000Z"
+        "publishAt": "2025-11-18T13:56:42.000Z"
       },
       {
-        "slug": "boormachine-100-150",
-        "name": "Boormachine tussen 100€ en 150€",
-        "categoryNameCanonical": "Boormachine tussen 100€ en 150€",
-        "description": "Uitstekende prijs-kwaliteitverhouding met meer functies en vermogen.",
+        "slug": "drone-tussen-100-en-250",
+        "name": "Drone tussen 100€ en 250€",
+        "categoryNameCanonical": "Drone tussen 100€ en 250€",
+        "description": "Drones met betere camera's en GPS-functies, geprijsd tussen 100 en 250 euro.",
         "priceRange": {
           "lowPrice": 10000,
-          "highPrice": 15000
-        },
-        "publish": false,
-        "publishAt": "2025-11-18T08:00:00.000Z"
-      },
-      {
-        "slug": "boormachine-150-250",
-        "name": "Boormachine tussen 150€ en 250€",
-        "categoryNameCanonical": "Boormachine tussen 150€ en 250€",
-        "description": "Semiprofessionele en A-merk boormachines voor de serieuze klusser.",
-        "priceRange": {
-          "lowPrice": 15000,
           "highPrice": 25000
         },
         "publish": false,
-        "publishAt": "2025-11-18T08:00:00.000Z"
+        "publishAt": "2025-11-19T13:56:42.000Z"
       },
       {
-        "slug": "boormachine-250-500",
-        "name": "Boormachine tussen 250€ en 500€",
-        "categoryNameCanonical": "Boormachine tussen 250€ en 500€",
-        "description": "Professionele boormachines voor intensief gebruik en zware toepassingen.",
+        "slug": "drone-tussen-250-en-500",
+        "name": "Drone tussen 250€ en 500€",
+        "categoryNameCanonical": "Drone tussen 250€ en 500€",
+        "description": "Semi-professionele drones met geavanceerde functies voor serieuze hobbyisten, tussen 250 en 500 euro.",
         "priceRange": {
           "lowPrice": 25000,
           "highPrice": 50000
         },
         "publish": false,
-        "publishAt": "2025-11-18T08:00:00.000Z"
+        "publishAt": "2025-11-19T13:56:42.000Z"
       },
       {
-        "slug": "boormachine-boven-500",
-        "name": "Boormachine boven de 500€",
-        "categoryNameCanonical": "Boormachine boven de 500€",
-        "description": "High-end boormachines en gespecialiseerde systemen voor de meest veeleisende professionals.",
+        "slug": "drone-tussen-500-en-1000",
+        "name": "Drone tussen 500€ en 1000€",
+        "categoryNameCanonical": "Drone tussen 500€ en 1000€",
+        "description": "Hoogwaardige drones van topmerken met uitstekende camera's en prestaties, tussen 500 en 1000 euro.",
         "priceRange": {
           "lowPrice": 50000,
+          "highPrice": 100000
+        },
+        "publish": false,
+        "publishAt": "2025-11-19T13:56:42.000Z"
+      },
+      {
+        "slug": "drone-tussen-1000-en-2000",
+        "name": "Drone tussen 1000€ en 2000€",
+        "categoryNameCanonical": "Drone tussen 1000€ en 2000€",
+        "description": "Professionele drones voor cinematografie en commercieel gebruik, van 1000 tot 2000 euro.",
+        "priceRange": {
+          "lowPrice": 100000,
+          "highPrice": 200000
+        },
+        "publish": false,
+        "publishAt": "2025-11-19T13:56:42.000Z"
+      },
+      {
+        "slug": "drone-boven-de-2000",
+        "name": "Drone boven de 2000€",
+        "categoryNameCanonical": "Drone boven de 2000€",
+        "description": "De absolute topmodellen voor gespecialiseerde professionele toepassingen, met een prijs boven de 2000 euro.",
+        "priceRange": {
+          "lowPrice": 200000,
           "highPrice": null
         },
         "publish": false,
-        "publishAt": "2025-11-18T08:00:00.000Z"
+        "publishAt": "2025-11-19T13:56:42.000Z"
       }
     ],
     "publish": false,
-    "publishAt": "2025-11-17T08:00:00.000Z"
+    "publishAt": "2025-11-18T13:56:42.000Z"
+  },
+  {
+    "slug": "op-merk",
+    "name": "Op Merk",
+    "categoryNameCanonical": "Op Merk",
+    "description": "Shop drones van de meest populaire en betrouwbare merken in de industrie.",
+    "subcategories": [
+      {
+        "slug": "dji-drones",
+        "name": "DJI Drones",
+        "categoryNameCanonical": "DJI Drones",
+        "description": "Ontdek de toonaangevende drones van DJI, bekend om hun innovatie en kwaliteit, zoals de Mavic, Mini en Avata series.",
+        "publish": false,
+        "publishAt": "2025-11-20T13:56:42.000Z"
+      },
+      {
+        "slug": "potensic-drones",
+        "name": "Potensic Drones",
+        "categoryNameCanonical": "Potensic Drones",
+        "description": "Bekijk het assortiment van Potensic, die betaalbare en gebruiksvriendelijke drones voor beginners en hobbyisten aanbiedt.",
+        "publish": false,
+        "publishAt": "2025-11-20T13:56:42.000Z"
+      },
+      {
+        "slug": "xiaomi-drones",
+        "name": "Xiaomi Drones",
+        "categoryNameCanonical": "Xiaomi Drones",
+        "description": "Vind de technologisch geavanceerde en stijlvolle drones van Xiaomi, zoals de FIMI-serie.",
+        "publish": false,
+        "publishAt": "2025-11-20T13:56:42.000Z"
+      },
+      {
+        "slug": "parrot-drones",
+        "name": "Parrot Drones",
+        "categoryNameCanonical": "Parrot Drones",
+        "description": "Ontdek de innovatieve en compacte drones van Parrot, ideaal voor zowel plezier als professioneel gebruik.",
+        "publish": false,
+        "publishAt": "2025-11-20T13:56:42.000Z"
+      },
+      {
+        "slug": "fimi-drones",
+        "name": "Fimi Drones",
+        "categoryNameCanonical": "Fimi Drones",
+        "description": "Ontdek de hoogwaardige en betaalbare cameradrone-oplossingen van Fimi, onderdeel van het Xiaomi-ecosysteem.",
+        "publish": false,
+        "publishAt": "2025-11-21T13:56:42.000Z"
+      }
+    ],
+    "publish": false,
+    "publishAt": "2025-11-20T13:56:42.000Z"
+  },
+  {
+    "slug": "op-gebruik",
+    "name": "Op Gebruik",
+    "categoryNameCanonical": "Op Gebruik",
+    "description": "Vind de juiste drone voor jouw specifieke activiteit of doel.",
+    "subcategories": [
+      {
+        "slug": "drones-voor-kinderen",
+        "name": "Drones voor Kinderen",
+        "categoryNameCanonical": "Drones voor Kinderen",
+        "description": "Veilige, duurzame en makkelijk te besturen drones, perfect voor jonge piloten.",
+        "publish": false,
+        "publishAt": "2025-11-21T13:56:42.000Z"
+      },
+      {
+        "slug": "drones-voor-binnenshuis",
+        "name": "Drones voor Binnenshuis",
+        "categoryNameCanonical": "Drones voor Binnenshuis",
+        "description": "Kleine en lichte drones met propellerbeschermers, ideaal om veilig binnen te vliegen.",
+        "publish": false,
+        "publishAt": "2025-11-21T13:56:42.000Z"
+      },
+      {
+        "slug": "drones-voor-fotografie",
+        "name": "Drones voor Fotografie",
+        "categoryNameCanonical": "Drones voor Fotografie",
+        "description": "Drones met hoge-resolutie camera's en gimbals voor het maken van professionele luchtfoto's.",
+        "publish": false,
+        "publishAt": "2025-11-21T13:56:42.000Z"
+      },
+      {
+        "slug": "drones-voor-videografie",
+        "name": "Drones voor Videografie",
+        "categoryNameCanonical": "Drones voor Videografie",
+        "description": "Maak vloeiende, cinematische video's vanuit de lucht met drones die 4K-opnames en geavanceerde vliegmodi ondersteunen.",
+        "publish": false,
+        "publishAt": "2025-11-22T13:56:42.000Z"
+      },
+      {
+        "slug": "drones-voor-vissen",
+        "name": "Drones voor Vissen",
+        "categoryNameCanonical": "Drones voor Vissen",
+        "description": "Gespecialiseerde drones die kunnen helpen bij het scouten van vislocaties en het uitwerpen van aas.",
+        "publish": false,
+        "publishAt": "2025-11-22T13:56:42.000Z"
+      },
+      {
+        "slug": "drones-voor-inspectie",
+        "name": "Drones voor Inspectie",
+        "categoryNameCanonical": "Drones voor Inspectie",
+        "description": "Robuuste drones voor professionele inspecties van daken, gebouwen en infrastructuur.",
+        "publish": false,
+        "publishAt": "2025-11-22T13:56:42.000Z"
+      }
+    ],
+    "publish": false,
+    "publishAt": "2025-11-21T13:56:42.000Z"
   },
   {
     "slug": "onderdelen-en-accessoires",
     "name": "Onderdelen en Accessoires",
     "categoryNameCanonical": "Onderdelen en Accessoires",
-    "description": "Haal alles uit uw boormachine met de juiste onderdelen en accessoires. Van borensets en accu's tot koffers en opzetstukken.",
+    "description": "Alles wat je nodig hebt om je drone te repareren, upgraden of personaliseren.",
     "subcategories": [
       {
-        "slug": "accu-voor-boormachine",
-        "name": "Accu's & Opladers voor boormachine",
-        "categoryNameCanonical": "Accu's & Opladers voor boormachine",
-        "description": "Vind reserve- of vervangingsaccu's en snelladers om altijd door te kunnen werken.",
+        "slug": "accus-en-batterijen-voor-drone",
+        "name": "Accu's en Batterijen voor drone",
+        "categoryNameCanonical": "Accu's en Batterijen voor drone",
+        "description": "Extra en vervangende accu's en batterijen om je vliegtijd te verlengen.",
         "publish": false,
-        "publishAt": "2025-11-19T08:00:00.000Z"
+        "publishAt": "2025-11-22T13:56:42.000Z"
       },
       {
-        "slug": "bits-voor-boormachine",
-        "name": "Boorbits & Bitsets voor boormachine",
-        "categoryNameCanonical": "Boorbits & Bitsets voor boormachine",
-        "description": "Complete sets met boren en schroefbits voor hout, metaal, steen en andere materialen.",
+        "slug": "propellers-en-beschermers-voor-drone",
+        "name": "Propellers en Beschermers voor drone",
+        "categoryNameCanonical": "Propellers en Beschermers voor drone",
+        "description": "Reservepropellers en beschermkappen om je drone te beschermen en in de lucht te houden.",
         "publish": false,
-        "publishAt": "2025-11-19T08:00:00.000Z"
+        "publishAt": "2025-11-23T13:56:42.000Z"
       },
       {
-        "slug": "boorkop-voor-boormachine",
-        "name": "Boorkoppen & Sleutels voor boormachine",
-        "categoryNameCanonical": "Boorkoppen & Sleutels voor boormachine",
-        "description": "Vervangende boorkoppen, zowel snelspan als met sleutel, voor uw boormachine.",
+        "slug": "tassen-en-koffers-voor-drone",
+        "name": "Tassen en Koffers voor drone",
+        "categoryNameCanonical": "Tassen en Koffers voor drone",
+        "description": "Beschermende tassen, rugzakken en hardcases voor het veilig vervoeren van je drone en accessoires.",
         "publish": false,
-        "publishAt": "2025-11-19T08:00:00.000Z"
+        "publishAt": "2025-11-23T13:56:42.000Z"
       },
       {
-        "slug": "borstels-voor-boormachine",
-        "name": "Borstels & Poetsborstels voor boormachine",
-        "categoryNameCanonical": "Borstels & Poetsborstels voor boormachine",
-        "description": "Opzetborstels voor het reinigen, ontroesten of polijsten van diverse oppervlakken.",
+        "slug": "controllers-en-afstandsbedieningen-voor-drone",
+        "name": "Controllers en Afstandsbedieningen voor drone",
+        "categoryNameCanonical": "Controllers en Afstandsbedieningen voor drone",
+        "description": "Vervangende of geüpgradede controllers voor een betere controle en groter bereik.",
         "publish": false,
-        "publishAt": "2025-11-19T08:00:00.000Z"
+        "publishAt": "2025-11-23T13:56:42.000Z"
       },
       {
-        "slug": "doppenset-voor-boormachine",
-        "name": "Doppensets voor boormachine",
-        "categoryNameCanonical": "Doppensets voor boormachine",
-        "description": "Adapters en doppensets om uw boormachine te gebruiken voor het vast- en losdraaien van bouten en moeren.",
+        "slug": "landingspads-voor-drone",
+        "name": "Landingspads voor drone",
+        "categoryNameCanonical": "Landingspads voor drone",
+        "description": "Draagbare landingsplatforms om je drone te beschermen tijdens het opstijgen en landen.",
         "publish": false,
-        "publishAt": "2025-11-19T08:00:00.000Z"
+        "publishAt": "2025-11-23T13:56:42.000Z"
       },
       {
-        "slug": "koffer-voor-boormachine",
-        "name": "Koffers & Tassen voor boormachine",
-        "categoryNameCanonical": "Koffers & Tassen voor boormachine",
-        "description": "Stevige koffers, tassen en organizers om uw boormachine en accessoires veilig op te bergen en te vervoeren.",
+        "slug": "fpv-brillen-en-goggles-voor-drone",
+        "name": "FPV Brillen en Goggles voor drone",
+        "categoryNameCanonical": "FPV Brillen en Goggles voor drone",
+        "description": "Dompel jezelf onder in de vlucht met FPV-brillen voor een real-time first-person view.",
         "publish": false,
-        "publishAt": "2025-11-20T08:00:00.000Z"
+        "publishAt": "2025-11-23T13:56:42.000Z"
       },
       {
-        "slug": "houder-voor-boormachine",
-        "name": "Ophangsystemen & Houders voor boormachine",
-        "categoryNameCanonical": "Ophangsystemen & Houders voor boormachine",
-        "description": "Muurbeugels, holsters en ophangsystemen om uw boormachine netjes op te bergen en binnen handbereik te houden.",
+        "slug": "camerafilters-voor-drone",
+        "name": "Camerafilters voor drone",
+        "categoryNameCanonical": "Camerafilters voor drone",
+        "description": "ND-, CPL- en UV-filters om de beeldkwaliteit van je dronecamera te verbeteren.",
         "publish": false,
-        "publishAt": "2025-11-20T08:00:00.000Z"
+        "publishAt": "2025-11-24T13:56:42.000Z"
       },
       {
-        "slug": "opzetstuk-voor-boormachine",
-        "name": "Speciale Opzetstukken voor boormachine",
-        "categoryNameCanonical": "Speciale Opzetstukken voor boormachine",
-        "description": "Ontdek diverse opzetstukken zoals pompen, scharen, lieren en verlengstukken.",
+        "slug": "frames-voor-drone",
+        "name": "Frames voor drone",
+        "categoryNameCanonical": "Frames voor drone",
+        "description": "Vervangende en upgrade frames, vaak van carbon fiber, voor race- en freestyle-drones.",
         "publish": false,
-        "publishAt": "2025-11-20T08:00:00.000Z"
+        "publishAt": "2025-11-24T13:56:42.000Z"
       },
       {
-        "slug": "stofafzuiging-voor-boormachine",
-        "name": "Stofafzuiging voor boormachine",
-        "categoryNameCanonical": "Stofafzuiging voor boormachine",
-        "description": "Accessoires om stof direct bij de bron op te vangen voor een schonere werkplek.",
+        "slug": "gimbals-voor-drone",
+        "name": "Gimbals voor drone",
+        "categoryNameCanonical": "Gimbals voor drone",
+        "description": "Mechanische stabilisatoren om schokvrije en vloeiende videobeelden te garanderen.",
         "publish": false,
-        "publishAt": "2025-11-20T08:00:00.000Z"
+        "publishAt": "2025-11-24T13:56:42.000Z"
       },
       {
-        "slug": "schuuraccessoires-voor-boormachine",
-        "name": "Schuuraccessoires voor boormachine",
-        "categoryNameCanonical": "Schuuraccessoires voor boormachine",
-        "description": "Schuurschijven, schuursponzen en steunpads om uw boormachine om te toveren tot een compacte schuurmachine.",
+        "slug": "motoren-en-escs-voor-drone",
+        "name": "Motoren en ESCs voor drone",
+        "categoryNameCanonical": "Motoren en ESCs voor drone",
+        "description": "Krachtige motoren en Electronic Speed Controllers voor reparatie of prestatie-upgrades.",
         "publish": false,
-        "publishAt": "2025-11-20T08:00:00.000Z"
+        "publishAt": "2025-11-24T13:56:42.000Z"
       },
       {
-        "slug": "standaard-voor-boormachine",
-        "name": "Standaards & Geleiders voor boormachine",
-        "categoryNameCanonical": "Standaards & Geleiders voor boormachine",
-        "description": "Boorstandaards en geleiders voor het perfect haaks en stabiel boren.",
+        "slug": "antennes-voor-drone",
+        "name": "Antennes voor drone",
+        "categoryNameCanonical": "Antennes voor drone",
+        "description": "Upgrade-antennes voor je drone of controller om het video- en besturingsbereik te vergroten.",
         "publish": false,
-        "publishAt": "2025-11-21T08:00:00.000Z"
+        "publishAt": "2025-11-24T13:56:42.000Z"
       },
       {
-        "slug": "handgreep-voor-boormachine",
-        "name": "Extra Handgrepen voor boormachine",
-        "categoryNameCanonical": "Extra Handgrepen voor boormachine",
-        "description": "Zijhandgrepen voor extra controle en stabiliteit bij zware boorklussen.",
+        "slug": "opladers-voor-drone",
+        "name": "Opladers voor drone",
+        "categoryNameCanonical": "Opladers voor drone",
+        "description": "Oplaadstations en kabels om meerdere batterijen tegelijkertijd efficiënt op te laden.",
         "publish": false,
-        "publishAt": "2025-11-21T08:00:00.000Z"
+        "publishAt": "2025-11-25T13:56:42.000Z"
+      },
+      {
+        "slug": "airdrop-systemen-voor-drone",
+        "name": "Airdrop Systemen voor drone",
+        "categoryNameCanonical": "Airdrop Systemen voor drone",
+        "description": "Accessoires om kleine voorwerpen met je drone te vervoeren en op afstand te laten vallen.",
+        "publish": false,
+        "publishAt": "2025-11-25T13:56:42.000Z"
       }
     ],
     "publish": false,
-    "publishAt": "2025-11-18T08:00:00.000Z"
+    "publishAt": "2025-11-22T13:56:42.000Z"
+  },
+  {
+    "slug": "op-materiaal",
+    "name": "Op Materiaal",
+    "categoryNameCanonical": "Op Materiaal",
+    "description": "Kies een drone op basis van het materiaal van de frame en behuizing.",
+    "subcategories": [
+      {
+        "slug": "carbon-fiber-drones",
+        "name": "Carbon Fiber Drones",
+        "categoryNameCanonical": "Carbon Fiber Drones",
+        "description": "Lichtgewicht en extreem duurzame drones, ideaal voor racen en freestyle vliegen.",
+        "publish": false,
+        "publishAt": "2025-11-25T13:56:42.000Z"
+      },
+      {
+        "slug": "kunststof-drones",
+        "name": "Kunststof Drones",
+        "categoryNameCanonical": "Kunststof Drones",
+        "description": "Veelvoorkomende en betaalbare drones gemaakt van duurzame kunststoffen zoals ABS.",
+        "publish": false,
+        "publishAt": "2025-11-25T13:56:42.000Z"
+      },
+      {
+        "slug": "aluminium-drones",
+        "name": "Aluminium Drones",
+        "categoryNameCanonical": "Aluminium Drones",
+        "description": "Drones met onderdelen van aluminiumlegering voor extra stevigheid en warmteafvoer.",
+        "publish": false,
+        "publishAt": "2025-11-26T13:56:42.000Z"
+      }
+    ],
+    "publish": false,
+    "publishAt": "2025-11-25T13:56:42.000Z"
+  },
+  {
+    "slug": "op-stijl",
+    "name": "Op Stijl",
+    "categoryNameCanonical": "Op Stijl",
+    "description": "Vind een drone die past bij jouw persoonlijke stijl met verschillende kleuropties.",
+    "subcategories": [
+      {
+        "slug": "oranje-drones",
+        "name": "Oranje Drones",
+        "categoryNameCanonical": "Oranje Drones",
+        "description": "Opvallende oranje drones voor een uitstekende zichtbaarheid in de lucht.",
+        "publish": false,
+        "publishAt": "2025-11-26T13:56:42.000Z"
+      },
+      {
+        "slug": "zwarte-drones",
+        "name": "Zwarte Drones",
+        "categoryNameCanonical": "Zwarte Drones",
+        "description": "Strakke en stijlvolle drones met een klassieke zwarte afwerking.",
+        "publish": false,
+        "publishAt": "2025-11-26T13:56:42.000Z"
+      },
+      {
+        "slug": "witte-drones",
+        "name": "Witte Drones",
+        "categoryNameCanonical": "Witte Drones",
+        "description": "Moderne en populaire drones in een heldere witte kleur.",
+        "publish": false,
+        "publishAt": "2025-11-26T13:56:42.000Z"
+      }
+    ],
+    "publish": false,
+    "publishAt": "2025-11-26T13:56:42.000Z"
   }
 ]
