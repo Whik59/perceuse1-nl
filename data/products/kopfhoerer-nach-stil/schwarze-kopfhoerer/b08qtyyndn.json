@@ -1,0 +1,42 @@
+{
+  "productId": "B08QTYYNDN",
+  "name": "JBL Tune 510 BT - Schwarz",
+  "slug": "jbl-tune-510-bt-schwarz",
+  "description": "WIRELESS BLUETOOTH: Diese Kopfhörer werden drahtlos von Ihrem Gerät übertragen und können sogar zwischen zwei Geräten wechseln, damit Sie keinen Anruf verpassen",
+  "shortDescription": "JBL Tune 510 BT - Schwarz",
+  "price": "34,98",
+  "compareAtPrice": 40,
+  "images": [
+    "https://m.media-amazon.com/images/I/61kFL7ywsZS._AC_UY218_.jpg"
+  ],
+  "videos": [],
+  "category": "Schwarze Kopfhörer",
+  "tags": [
+    "jbl",
+    "schwarze kopfhörer"
+  ],
+  "amazonUrl": "https://amazon.de/dp/B08QTYYNDN/?tag=clickclickh0b-21",
+  "amazonASIN": "B08QTYYNDN",
+  "affiliateId": "clickclickh0b-21",
+  "originalAmazonTitle": "JBL Tune 510 BT - Schwarz",
+  "amazonPrice": "34,98€",
+  "amazonRating": 4.5,
+  "amazonReviewCount": 21,
+  "brand": "JBL",
+  "seo": {
+    "title": "",
+    "description": "",
+    "keywords": []
+  },
+  "reviews": {
+    "averageRating": 4.5,
+    "totalReviews": 21,
+    "breakdown": {
+      "5": 60,
+      "4": 25,
+      "3": 10,
+      "2": 3,
+      "1": 2
+    }
+  }
+}

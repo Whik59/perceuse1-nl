@@ -1,0 +1,46 @@
+{
+  "productId": "B00I3LUXGO",
+  "name": "Sony MDR-ZX310W Lifestyle Kopfhörer, Weiß",
+  "slug": "sony-mdr-zx310w-lifestyle-kopfhorer-weiß",
+  "description": "Leichtes, faltbares Design für ein hochmobiles Musikerlebnis | 30-mm-Ferrit-Treiber für leistungsstarken, ausgewogenen Klang | Frequenzbereich: 10–24.000 Hz | Gepolsterte Ohrmuscheln für angenehmen Hörkomfort | Auswahl an zu Ihrem Look passenden Farben",
+  "shortDescription": "Sony MDR-ZX310W Lifestyle Kopfhörer, Weiß",
+  "price": "17,99",
+  "compareAtPrice": 20,
+  "images": [
+    "https://m.media-amazon.com/images/I/51DLOvadJzL._AC_SL1000_.jpg",
+    "https://m.media-amazon.com/images/I/51G66gBg-xL._AC_SL1000_.jpg",
+    "https://m.media-amazon.com/images/I/31EPQ6RWrCL._AC_SL1000_.jpg",
+    "https://m.media-amazon.com/images/I/31AHcW1OjDL._AC_SL1000_.jpg",
+    "https://m.media-amazon.com/images/I/315gkQajH5L._AC_.jpg"
+  ],
+  "videos": [],
+  "category": "Weiße Kopfhörer",
+  "tags": [
+    "besuche den sony-store",
+    "weiße kopfhörer"
+  ],
+  "amazonUrl": "https://amazon.de/dp/B00I3LUXGO/?tag=clickclickh0b-21",
+  "amazonASIN": "B00I3LUXGO",
+  "affiliateId": "clickclickh0b-21",
+  "originalAmazonTitle": "Sony MDR-ZX310W Lifestyle Kopfhörer, Weiß",
+  "amazonPrice": "17,99€",
+  "amazonRating": 4.5,
+  "amazonReviewCount": 24,
+  "brand": "Besuche den Sony-Store",
+  "seo": {
+    "title": "",
+    "description": "",
+    "keywords": []
+  },
+  "reviews": {
+    "averageRating": 4.5,
+    "totalReviews": 24,
+    "breakdown": {
+      "5": 60,
+      "4": 25,
+      "3": 10,
+      "2": 3,
+      "1": 2
+    }
+  }
+}

@@ -1,98 +1,98 @@
 {
   "categories": {
-    "title": "Drohnen Kategorien",
+    "title": "Kopfhörer Kategorien",
     "hero": {
-      "title": "Finden Sie die perfekte Drohne für Ihre Bedürfnisse",
-      "subtitle": "Vergleiche, detaillierte Datenblätter und Top 10 nach Budget, um die beste Drohne zu wählen."
+      "title": "Finden Sie die perfekten Kopfhörer für Ihre Bedürfnisse",
+      "subtitle": "Vergleiche, detaillierte Datenblätter und Top 10 nach Budget, um die besten Kopfhörer zu wählen."
     },
-    "subtitle": "Entdecken Sie unsere spezialisierten Drohnen Ratgeber",
-    "helpDescription": "Unsere Drohnen Experten helfen Ihnen, das richtige Modell für Ihre Bedürfnisse zu finden: Hobby, Fotografie, professionelle Arbeit oder Racing."
+    "subtitle": "Entdecken Sie unsere spezialisierten Kopfhörer Ratgeber",
+    "helpDescription": "Unsere Kopfhörer Experten helfen Ihnen, das richtige Modell für Ihre Bedürfnisse zu finden: Musik, Gaming, Sport oder professionelle Nutzung."
   },
-  "siteName": "Drohne Kaufen Deutschland",
-  "companyName": "Drohne Kaufen GmbH",
-  "domainName": "kaufen-drohne.de",
-  "defaultProductCategory": "drohnen",
+  "siteName": "Kopfhörer Kaufen Deutschland",
+  "companyName": "Kopfhörer Kaufen GmbH",
+  "domainName": "kaufen-kopfhoerer.de",
+  "defaultProductCategory": "kopfhoerer",
   "navigation": {
     "about": "Über uns"
   },
-  "products": "Drohnen",
-  "productNotFound": "Drohne nicht gefunden",
+  "products": "Kopfhörer",
+  "productNotFound": "Kopfhörer nicht gefunden",
   "support": {
     "title": "Kundenservice",
-    "subtitle": "Wir beantworten alle Ihre Fragen zu Drohnen, Zubehör und Amazon-Lieferung.",
+    "subtitle": "Wir beantworten alle Ihre Fragen zu Kopfhörern, Zubehör und Amazon-Lieferung.",
     "faq": {
       "title": "Häufig gestellte Fragen",
       "categoryTitle": "Häufig gestellte Fragen",
-      "subtitle": "Finden Sie schnell Antworten auf Ihre Fragen zu Drohnen, Flugzeit, Kamera, Reichweite und Zubehör.",
+      "subtitle": "Finden Sie schnell Antworten auf Ihre Fragen zu Kopfhörern, Klangqualität, Komfort, Akkulaufzeit und Zubehör.",
       "contactCta": "Können Sie keine Antwort auf Ihre Frage finden?",
       "contactTeam": "Kontaktieren Sie unser Team",
       "sendEmail": "E-Mail senden",
       "questions": [
         {
           "id": "1",
-          "question": "Wie lange ist die durchschnittliche Flugzeit einer Drohne?",
-          "answer": "Die Flugzeit variiert je nach Modell und Batterie: Einsteigermodelle bieten 10 bis 20 Minuten Flugzeit, während professionelle Modelle 30 bis 45 Minuten erreichen können. Die Flugzeit hängt von der Batteriekapazität (mAh), dem Flugmodus (Sport, normal, cinematisch) und externen Faktoren wie Wind und Temperatur ab."
+          "question": "Wie lange hält der Akku von Bluetooth-Kopfhörern?",
+          "answer": "Die Akkulaufzeit variiert je nach Modell und Nutzung: Einsteigermodelle bieten 15 bis 20 Stunden, während Premium-Modelle 30 bis 50 Stunden erreichen können. Die Laufzeit hängt von der Batteriekapazität, der Lautstärke, der Nutzung von ANC (Active Noise Cancelling) und der Verbindungsqualität ab."
         },
         {
           "id": "2",
-          "question": "Brauche ich eine Genehmigung, um eine Drohne zu fliegen?",
-          "answer": "Für Freizeitnutzung in Deutschland benötigen Sie keine Genehmigung für Drohnen unter 250g. Für schwerere Drohnen oder kommerzielle Nutzung benötigen Sie einen Drohnenführerschein (A1/A3 oder A2) von der Luftfahrtbehörde. Überprüfen Sie immer die lokalen Vorschriften und fliegen Sie nur in erlaubten Zonen."
+          "question": "Was ist der Unterschied zwischen On-Ear und Over-Ear Kopfhörern?",
+          "answer": "On-Ear Kopfhörer liegen auf den Ohren auf und sind kompakter, während Over-Ear Kopfhörer die Ohren vollständig umschließen und in der Regel besseren Komfort und bessere Klangisolierung bieten. Over-Ear Modelle sind ideal für längeres Tragen und besseren Klang, während On-Ear Modelle portabler sind."
         },
         {
           "id": "3",
-          "question": "Wie funktioniert die Amazon Prime Lieferung für Drohnen?",
-          "answer": "Die meisten unserer Empfehlungen sind Prime-berechtigt. Je nach Ihrer Region erfolgt die Lieferung innerhalb von 24 bis 48 Stunden, mit Echtzeit-Tracking und kostenloser Rücksendung innerhalb von 30 Tagen, falls das Produkt nicht geeignet ist. Drohnen werden in sicherer Verpackung geliefert, um das Gerät zu schützen."
+          "question": "Wie funktioniert die Amazon Prime Lieferung für Kopfhörer?",
+          "answer": "Die meisten unserer Empfehlungen sind Prime-berechtigt. Je nach Ihrer Region erfolgt die Lieferung innerhalb von 24 bis 48 Stunden, mit Echtzeit-Tracking und kostenloser Rücksendung innerhalb von 30 Tagen, falls das Produkt nicht geeignet ist. Kopfhörer werden in sicherer Verpackung geliefert, um das Gerät zu schützen."
         },
         {
           "id": "4",
-          "question": "Kann ich eine Drohne zurückgeben, wenn ich nicht zufrieden bin?",
-          "answer": "Ja, Amazon und Partnermarken bieten ein Rückgaberecht von 30 Tagen. Bewahren Sie die Verpackung und alle Zubehörteile auf, prüfen Sie, ob die Drohne nicht beschädigt ist, und folgen Sie dem spezifischen Verfahren in Ihrem Kundenkonto."
+          "question": "Kann ich Kopfhörer zurückgeben, wenn ich nicht zufrieden bin?",
+          "answer": "Ja, Amazon und Partnermarken bieten ein Rückgaberecht von 30 Tagen. Bewahren Sie die Verpackung und alle Zubehörteile auf, prüfen Sie, ob die Kopfhörer nicht beschädigt sind, und folgen Sie dem spezifischen Verfahren in Ihrem Kundenkonto."
         },
         {
           "id": "5",
-          "question": "Welche Drohne sollte ich für den Einstieg wählen?",
-          "answer": "Für den Einstieg wählen Sie eine kompakte und leichte Drohne mit Sicherheitsfunktionen (GPS, automatische Landung, Hinderniserkennung, Anfängermodus). Modelle mit 4K-Kamera und Stabilisierung sind ideal, um zu lernen, während Sie schöne Aufnahmen machen. Empfohlenes Budget: €100 bis €300."
+          "question": "Welche Kopfhörer sollte ich für den Einstieg wählen?",
+          "answer": "Für den Einstieg wählen Sie komfortable Kopfhörer mit guter Klangqualität, einfacher Bedienung und langer Akkulaufzeit. Modelle mit Bluetooth 5.0 oder höher und Noise Cancelling sind ideal für den täglichen Gebrauch. Empfohlenes Budget: €50 bis €150."
         },
         {
           "id": "6",
-          "question": "Welches Zubehör ist für eine Drohne unverzichtbar?",
-          "answer": "Das unverzichtbare Zubehör umfasst: zusätzliche Batterien, Schnellladegerät, Propeller-Set, Aufbewahrungstasche, microSD-Karte und eventuell einen Propeller-Schutz. Für fortgeschrittene Nutzung fügen Sie ND-Filter, Landepads, Signalverstärker und Wartungswerkzeuge hinzu."
+          "question": "Welches Zubehör ist für Kopfhörer unverzichtbar?",
+          "answer": "Das unverzichtbare Zubehör umfasst: Ladekabel, Tragetasche oder -etui, Ersatz-Ohrpolster, Adapter für Klinkenstecker und eventuell ein USB-C-zu-3,5mm-Adapter. Für Gaming fügen Sie ein Mikrofon oder eine Soundkarte hinzu."
         },
         {
           "id": "7",
-          "question": "Ist eine Drohne einfach zu bedienen für einen Anfänger?",
-          "answer": "Ja, moderne Drohnen sind mit GPS, automatischer Stabilisierung, Hinderniserkennung, Return-to-Home-Funktion und Anfängermodi ausgestattet. Beginnen Sie mit einfachen Flügen auf offenem Gelände, folgen Sie der Anleitung und üben Sie schrittweise. Die meisten Modelle sind nach ein paar Flügen intuitiv."
+          "question": "Sind Kopfhörer einfach zu bedienen?",
+          "answer": "Ja, moderne Kopfhörer sind mit intuitiven Bedienelementen, einfacher Bluetooth-Paarung, Sprachassistenten-Integration und klaren Anleitungen ausgestattet. Die meisten Modelle verbinden sich automatisch mit Ihrem Gerät und sind nach dem ersten Setup sehr einfach zu verwenden."
         },
         {
           "id": "8",
-          "question": "Welche Vorsichtsmaßnahmen sollte ich beim Fliegen einer Drohne beachten?",
-          "answer": "Überprüfen Sie immer die lokalen Vorschriften, fliegen Sie nur in erlaubten Zonen, respektieren Sie die Privatsphäre anderer, halten Sie mindestens 50 Meter Abstand zu Menschen und Gebäuden, fliegen Sie nicht über 120 Meter, vermeiden Sie Flughäfen und überprüfen Sie die Wetterbedingungen. Stellen Sie sicher, dass Ihre Drohne registriert ist, falls erforderlich."
+          "question": "Welche Vorsichtsmaßnahmen sollte ich bei der Verwendung von Kopfhörern beachten?",
+          "answer": "Vermeiden Sie zu lautes Hören (maximal 60% der Lautstärke), machen Sie regelmäßige Pausen, reinigen Sie die Ohrpolster regelmäßig, lagern Sie die Kopfhörer in der Tragetasche, vermeiden Sie Feuchtigkeit und überprüfen Sie regelmäßig auf Verschleiß. Für die Ohrengesundheit ist es wichtig, nicht zu lange mit hoher Lautstärke zu hören."
         }
       ]
     }
   },
   "product": {
-    "alsoLikeSubtitle": "Andere Drohnen, die Sie interessieren könnten",
-    "ourShop": "kaufen-drohne.de",
+    "alsoLikeSubtitle": "Andere Kopfhörer, die Sie interessieren könnten",
+    "ourShop": "kaufen-kopfhoerer.de",
     "whyChoose": {
       "subtitle": "Entdecken Sie die wichtigsten Funktionen und technischen Vorteile dieses Modells"
     },
     "altTexts": {
-      "ourShop": "Unser Drohnen Shop",
-      "professionalTools": "Premium Drohnen",
-      "professionalTools2": "Zubehör für Drohnen"
+      "ourShop": "Unser Kopfhörer Shop",
+      "professionalTools": "Premium Kopfhörer",
+      "professionalTools2": "Zubehör für Kopfhörer"
     }
   },
   "topProducts": {
     "hero": {
       "title": "Bewertungen, Tests: die besten {categoryName}",
-      "description": "Expertenvergleich, detaillierte Bewertungen und verifizierte beste Angebote, um die perfekte Drohne zu wählen."
+      "description": "Expertenvergleich, detaillierte Bewertungen und verifizierte beste Angebote, um die perfekten Kopfhörer zu wählen."
     }
   },
   "hero": {
     "expertise": {
-      "title": "Perfekte Drohnen!",
-      "subtitle": "Optimale Leistung, garantierte Qualität und Expertenauswahl für jedes Budget und jeden Einsatzbereich.",
+      "title": "Perfekte Kopfhörer!",
+      "subtitle": "Optimale Klangqualität, garantierte Qualität und Expertenauswahl für jedes Budget und jeden Einsatzbereich.",
       "cta": "Entdecken Sie die besten Angebote",
       "expertSelection": "Expertenauswahl",
       "verifiedReviews": "Verifizierte Bewertungen",
@@ -107,53 +107,53 @@
     },
     "features": {
       "quality": {
-        "title": "Professionelle Kamera",
-        "description": "4K-Video, fortgeschrittene Stabilisierung und hochwertige Sensoren für kristallklare Bilder und flüssige Aufnahmen."
+        "title": "Hervorragender Klang",
+        "description": "Hochwertige Treiber, präzise Klangwiedergabe und erweiterte Frequenzbereiche für kristallklaren, ausgewogenen Sound in allen Musikgenres."
       },
       "design": {
-        "title": "Lange Flugzeit",
-        "description": "Leistungsstarke Batterien mit hoher Kapazität und Energieoptimierungstechnologien für längere Flugsitzungen."
+        "title": "Lange Akkulaufzeit",
+        "description": "Leistungsstarke Batterien mit hoher Kapazität und Energieoptimierungstechnologien für stundenlanges Musikhören ohne Aufladen."
       },
       "innovation": {
-        "title": "Fortgeschrittene Technologie",
-        "description": "GPS-Navigation, Hinderniserkennung, automatische Landung, Return-to-Home und intelligente Flugmodi für optimale Leistung."
+        "title": "Moderne Technologie",
+        "description": "Active Noise Cancelling, Bluetooth 5.0+, Sprachassistenten-Integration, Touch-Steuerung und schnelles Aufladen für optimalen Komfort."
       },
       "support": {
         "title": "Experten-Support",
-        "description": "Praktische Ratgeber, technische Beratung und persönliche Unterstützung, um das Beste aus Ihrer Drohne herauszuholen."
+        "description": "Praktische Ratgeber, technische Beratung und persönliche Unterstützung, um das Beste aus Ihren Kopfhörern herauszuholen."
       }
     }
   },
   "homepage": {
     "hero": {
       "featured": {
-        "title": "Perfekte Drohnen!",
-        "subtitle": "Probieren Sie unsere Vergleiche, um die perfekte Drohne zu finden: garantierte Leistung, optimale Kamera, wettbewerbsfähige Preise.",
-        "loading": "Ihre ausgewählten Drohnen werden geladen..."
+        "title": "Perfekte Kopfhörer!",
+        "subtitle": "Probieren Sie unsere Vergleiche, um die perfekten Kopfhörer zu finden: garantierte Klangqualität, optimaler Komfort, wettbewerbsfähige Preise.",
+        "loading": "Ihre ausgewählten Kopfhörer werden geladen..."
       }
     },
     "intro": {
-      "eyebrow": "Drohnen Ratgeber 2025",
-      "title": "Vergleiche, Tests und Beratung, um die perfekte Drohne zu wählen",
-      "description": "Unser Expertenteam analysiert jede Drohne, als würden wir für den eigenen Gebrauch kaufen: Kameraqualität, Flugzeit, Reichweite, Stabilisierung und Kundenbewertungen. Sie verlassen uns mit einer klaren Auswahl, nützlichen Ratschlägen und praktischen Ratgebern für Ihre Flüge in aller Sicherheit.",
+      "eyebrow": "Kopfhörer Ratgeber 2025",
+      "title": "Vergleiche, Tests und Beratung, um die perfekten Kopfhörer zu wählen",
+      "description": "Unser Expertenteam analysiert jeden Kopfhörer, als würden wir für den eigenen Gebrauch kaufen: Klangqualität, Komfort, Akkulaufzeit, Noise Cancelling und Kundenbewertungen. Sie verlassen uns mit einer klaren Auswahl, nützlichen Ratschlägen und praktischen Ratgebern für Ihr Musikerlebnis in allen Situationen.",
       "bullets": [
         {
           "title": "Neutrale Vergleiche",
-          "description": "Top 10 Rankings nach Budget, Einsatzbereich (Hobby, Fotografie, professionell), Kamera und Premium-Funktionen."
+          "description": "Top 10 Rankings nach Budget, Einsatzbereich (Musik, Gaming, Sport), Klangqualität und Premium-Funktionen."
         },
         {
           "title": "Tests unter realen Bedingungen",
-          "description": "Messungen von Kameraqualität, Flugzeit, echter Reichweite, Stabilisierung und Widerstandsfähigkeit gegen verschiedene Wetterbedingungen."
+          "description": "Messungen von Klangqualität, Komfort, echter Akkulaufzeit, Noise Cancelling und Widerstandsfähigkeit gegen verschiedene Nutzungsbedingungen."
         },
         {
           "title": "Praktische Ratgeber",
-          "description": "Kauf-Checklisten, technische Ratgeber, Flughinweise und Tipps für Ihre ersten Flüge ab dem ersten Gebrauch."
+          "description": "Kauf-Checklisten, technische Ratgeber, Nutzungshinweise und Tipps für Ihr erstes Musikerlebnis ab dem ersten Gebrauch."
         }
       ]
     },
     "authority": {
-      "title": "Warum unsere Drohnen Bewertungen maßgeblich sind",
-      "description": "Wir decken den gesamten deutschen Drohnen Markt ab, von Einsteigermodellen bis hin zu Premium-Profimodellen.",
+      "title": "Warum unsere Kopfhörer Bewertungen maßgeblich sind",
+      "description": "Wir decken den gesamten deutschen Kopfhörer Markt ab, von Einsteigermodellen bis hin zu Premium-Profimodellen.",
       "stats": [
         {
           "value": "+150",
@@ -161,7 +161,7 @@
         },
         {
           "value": "48 Std",
-          "label": "Tests pro Gerät (Kamera, Flugzeit, Reichweite, Stabilisierung)"
+          "label": "Tests pro Gerät (Klangqualität, Komfort, Akkulaufzeit, Noise Cancelling)"
         },
         {
           "value": "4,9/5",
@@ -171,153 +171,153 @@
       "bullets": [
         "Transparente Methodik: gewichtete Kriterien, Verifizierung von Amazon-Bewertungen und Tests unter realen Bedingungen.",
         "Tägliche Überwachung von Amazon, MediaMarkt und Fachhändler-Angeboten, um Sie über echte gute Deals zu informieren.",
-        "Exklusive Ratgeber zu Flugtechniken, Nutzungshinweisen und Best Practices für sicheres Fliegen."
+        "Exklusive Ratgeber zu Klangtechniken, Nutzungshinweisen und Best Practices für optimales Musikhören."
       ]
     },
     "faqPreview": {
-      "title": "Häufig gestellte Fragen zu Drohnen",
+      "title": "Häufig gestellte Fragen zu Kopfhörern",
       "subtitle": "Erhalten Sie vor Ihrer Investition klare und nützliche Antworten.",
       "questions": [
         {
-          "question": "Wie wähle ich eine Drohne, die zu meinem Bedarf passt?",
-          "answer": "Identifizieren Sie Ihren Einsatzbereich (Hobby, Fotografie, professionell), Ihr Budget und Ihre Erfahrung. Wir empfehlen Drohnen mit GPS und automatischer Stabilisierung für Anfänger, und leistungsstärkere Modelle mit fortgeschrittenen Kamera-Funktionen für erfahrene Nutzer."
+          "question": "Wie wähle ich Kopfhörer, die zu meinem Bedarf passen?",
+          "answer": "Identifizieren Sie Ihren Einsatzbereich (Musik, Gaming, Sport), Ihr Budget und Ihre Anforderungen. Wir empfehlen Bluetooth-Kopfhörer mit guter Klangqualität und Noise Cancelling für den täglichen Gebrauch, und spezialisierte Modelle mit Gaming-Features oder Sport-Funktionen für spezifische Anwendungen."
         },
         {
-          "question": "Was ist der Unterschied zwischen einem Einsteigermodell und einer professionellen Drohne?",
-          "answer": "Einsteigermodelle sind erschwinglicher, leichter und für gelegentliche Hobby-Nutzung geeignet. Professionelle Drohnen bieten bessere Flugzeit, überlegene Kameraqualität, bessere Stabilisierung und fortgeschrittene Funktionen (4K/8K-Video, RAW-Fotografie, intelligente Flugmodi)."
+          "question": "Was ist der Unterschied zwischen einem Einsteigermodell und professionellen Kopfhörern?",
+          "answer": "Einsteigermodelle sind erschwinglicher, bieten solide Klangqualität und sind für gelegentliche Nutzung geeignet. Professionelle Kopfhörer bieten überlegene Klangqualität, besseres Noise Cancelling, längere Akkulaufzeit und erweiterte Funktionen (High-Resolution Audio, Mehrkanal-Audio, professionelle Klangregelung)."
         },
         {
-          "question": "Ist eine Ausbildung erforderlich, um eine Drohne zu fliegen?",
-          "answer": "Nein, keine offizielle Ausbildung ist für Freizeitnutzung erforderlich. Es wird jedoch dringend empfohlen, die Anleitung zu lesen, die Sicherheitshinweise zu befolgen und mit einfachen Flügen zu beginnen. Für kommerzielle Nutzung ist ein Drohnenführerschein (A1/A3 oder A2) erforderlich."
+          "question": "Ist eine spezielle Installation für Kopfhörer erforderlich?",
+          "answer": "Nein, die meisten Kopfhörer sind sofort einsatzbereit. Bluetooth-Kopfhörer benötigen nur die erste Paarung mit Ihrem Gerät. Es wird jedoch empfohlen, die Anleitung zu lesen, die App herunterzuladen (falls verfügbar) und die Einstellungen anzupassen. Für kabelgebundene Modelle benötigen Sie nur den entsprechenden Anschluss."
         },
         {
-          "question": "Welches Zubehör sollte ich kaufen, um meine Drohne zu ergänzen?",
-          "answer": "Zusätzliche Batterien, Schnellladegerät, Propeller-Set, Aufbewahrungstasche, microSD-Karte und Propeller-Schutz sind unverzichtbar. Für fortgeschrittene Nutzung fügen Sie ND-Filter, Landepads, Signalverstärker und Wartungswerkzeuge hinzu."
+          "question": "Welches Zubehör sollte ich kaufen, um meine Kopfhörer zu ergänzen?",
+          "answer": "Ladekabel, Tragetasche, Ersatz-Ohrpolster und Adapter sind unverzichtbar. Für Gaming fügen Sie ein externes Mikrofon oder eine Soundkarte hinzu. Für Reisen fügen Sie ein Flugzeugadapter und ein USB-Ladegerät hinzu."
         },
         {
-          "question": "Wie pflege ich eine Drohne, um ihre Lebensdauer zu verlängern?",
-          "answer": "Reinigen Sie die Drohne regelmäßig nach jedem Flug, prüfen Sie die Propeller auf Schäden, überprüfen Sie die Batterieverbindungen, lagern Sie die Drohne an einem trockenen Ort und geschützt vor Staub, und laden Sie die Batterien regelmäßig auf, auch wenn sie nicht verwendet werden. Ersetzen Sie beschädigte Propeller sofort."
+          "question": "Wie pflege ich Kopfhörer, um ihre Lebensdauer zu verlängern?",
+          "answer": "Reinigen Sie die Ohrpolster regelmäßig mit einem feuchten Tuch, vermeiden Sie Feuchtigkeit, lagern Sie die Kopfhörer in der Tragetasche, schützen Sie sie vor direkter Sonneneinstrahlung und Hitze, und ersetzen Sie beschädigte Ohrpolster sofort. Für die Hygiene sollten Sie die Polster regelmäßig reinigen."
         },
         {
-          "question": "Welche Anwendungen sind mit Drohnen möglich?",
-          "answer": "Luftfotografie, Videografie, Vermessung, Inspektion, Überwachung, Racing und vieles mehr. Moderne Drohnen bieten außergewöhnliche Vielseitigkeit je nach gewähltem Modell und Zubehör."
+          "question": "Welche Anwendungen sind mit Kopfhörern möglich?",
+          "answer": "Musik hören, Gaming, Videokonferenzen, Sport, Reisen, Podcasts, Filme schauen und vieles mehr. Moderne Kopfhörer bieten außergewöhnliche Vielseitigkeit je nach gewähltem Modell und Zubehör."
         },
         {
-          "question": "Verbraucht eine Drohne viel Energie?",
-          "answer": "Der Verbrauch hängt vom Modell und der Nutzung ab. Lithium-Batterien bieten gute Flugzeit (10 Minuten bis 45 Minuten je nach Modell und Flugmodus). Planen Sie zusätzliche Batterien für längere Flugsitzungen ein. Schnellladegeräte ermöglichen das Aufladen in 30 Minuten bis 2 Stunden je nach Modell."
+          "question": "Wie lange hält der Akku von Bluetooth-Kopfhörern?",
+          "answer": "Die Akkulaufzeit hängt vom Modell und der Nutzung ab. Bluetooth-Kopfhörer bieten typischerweise 15-30 Stunden Akkulaufzeit, während Premium-Modelle bis zu 50 Stunden erreichen können. Die Nutzung von Noise Cancelling reduziert die Laufzeit. Schnellladefunktionen ermöglichen das Aufladen in 15 Minuten bis 2 Stunden je nach Modell."
         }
       ]
     },
     "ctaBanner": {
-      "title": "Bereit, die perfekte Drohne zu finden?",
+      "title": "Bereit, die perfekten Kopfhörer zu finden?",
       "subtitle": "Zugang zu unseren Vergleichen nach Budget, Einsatzbereich und Funktionen, wöchentlich aktualisiert.",
-      "button": "Drohnen Vergleiche ansehen"
+      "button": "Kopfhörer Vergleiche ansehen"
     },
     "whyChoose": {
-      "subtitle": "Warum uns vertrauen, um Ihre Drohne zu wählen",
+      "subtitle": "Warum uns vertrauen, um Ihre Kopfhörer zu wählen",
       "advantage1": {
         "title": "Getestete Auswahl",
-        "description": "Jede Drohne wird auf Kameraqualität, Flugzeit, Reichweite und Benutzerfreundlichkeit bewertet."
+        "description": "Jeder Kopfhörer wird auf Klangqualität, Komfort, Akkulaufzeit und Benutzerfreundlichkeit bewertet."
       },
       "advantage3": {
         "title": "Experten-Support",
-        "description": "Technische Ratgeber, Flughinweise und Tipps, um das Beste aus Ihrer Drohne herauszuholen, sicher und effizient."
+        "description": "Technische Ratgeber, Nutzungshinweise und Tipps, um das Beste aus Ihren Kopfhörern herauszuholen, sicher und effizient."
       },
-      "cta": "Schließen Sie sich mehr als 20.000 zufriedenen Drohnen Enthusiasten an"
+      "cta": "Schließen Sie sich mehr als 20.000 zufriedenen Kopfhörer Enthusiasten an"
     }
   },
   "categoriesPage": {
     "hero": {
-      "eyebrow": "Erkunden Sie die Drohnen Welten",
-      "title": "Alle unsere Drohnen Kategorien verglichen und aktualisiert",
-      "description": "Finden Sie auf einen Blick unsere Ratgeber nach Einsatzbereich, Budget, Flugzeit oder Funktionen. Jede Kategorie verweist auf einen detaillierten Vergleich, praktische Tests und angepasste Ratgeber, um das Beste aus Ihrer Drohne ab dem ersten Gebrauch herauszuholen.",
+      "eyebrow": "Erkunden Sie die Kopfhörer Welten",
+      "title": "Alle unsere Kopfhörer Kategorien verglichen und aktualisiert",
+      "description": "Finden Sie auf einen Blick unsere Ratgeber nach Einsatzbereich, Budget, Klangqualität oder Funktionen. Jede Kategorie verweist auf einen detaillierten Vergleich, praktische Tests und angepasste Ratgeber, um das Beste aus Ihren Kopfhörern ab dem ersten Gebrauch herauszuholen.",
       "highlights": [
         {
           "title": "Vergleiche nach Bedarf",
-          "description": "Rankings für Einsteiger, Hobbyisten, Profis oder kleine Budgets."
+          "description": "Rankings für Einsteiger, Musik, Gaming oder kleine Budgets."
         },
         {
           "title": "Tests im Feld",
-          "description": "Kameraqualität, Flugzeit, echte Reichweite, Stabilisierung und Widerstandsfähigkeit gegen verschiedene Wetterbedingungen unter realen Bedingungen gemessen."
+          "description": "Klangqualität, Komfort, echte Akkulaufzeit, Noise Cancelling und Widerstandsfähigkeit gegen verschiedene Nutzungsbedingungen unter realen Bedingungen gemessen."
         },
         {
           "title": "Zugehörige Ratgeber",
-          "description": "Auswahl von sofort einsatzbereiten Ratgebern für jede Kategorie: Techniken, Flughinweise, Wartung."
+          "description": "Auswahl von sofort einsatzbereiten Ratgebern für jede Kategorie: Techniken, Nutzungshinweise, Wartung."
         }
       ]
     },
     "interlinks": {
-      "title": "Meist konsultierte Drohnen Ratgeber"
+      "title": "Meist konsultierte Kopfhörer Ratgeber"
     },
     "viewAll": "Alle Unterkategorien ansehen",
     "overview": {
-      "title": "Wählen Sie die richtige Drohnen Kategorie",
-      "description": "Unsere Kategorien sind darauf ausgelegt, einen spezifischen Bedarf zu erfüllen: Hobby, Fotografie, professionelle Nutzung oder begrenztes Budget. Klicken Sie auf die Kategorie, die zu Ihnen passt, um Zugang zu den Top 10, Tests und verifizierten Amazon-Angeboten zu erhalten.",
+      "title": "Wählen Sie die richtige Kopfhörer Kategorie",
+      "description": "Unsere Kategorien sind darauf ausgelegt, einen spezifischen Bedarf zu erfüllen: Musik, Gaming, professionelle Nutzung oder begrenztes Budget. Klicken Sie auf die Kategorie, die zu Ihnen passt, um Zugang zu den Top 10, Tests und verifizierten Amazon-Angeboten zu erhalten.",
       "bullets": [
-        "Einsatzbereich: von Einsteigermodellen zum Start bis hin zu professionellen Drohnen für intensiven Gebrauch.",
-        "Funktionen: 4K-Kamera, GPS-Navigation, Hinderniserkennung, automatische Landung oder kompakte Modelle.",
-        "Budget: von günstigen Drohnen unter €100 bis hin zu Premium-Modellen über €2000 für professionelle Anwendungen."
+        "Einsatzbereich: von Einsteigermodellen zum Start bis hin zu professionellen Kopfhörern für intensiven Gebrauch.",
+        "Funktionen: Noise Cancelling, Bluetooth 5.0+, Gaming-Features, Sport-Funktionen oder kompakte Modelle.",
+        "Budget: von günstigen Kopfhörern unter €30 bis hin zu Premium-Modellen über €500 für professionelle Anwendungen."
       ]
     },
     "faqSection": {
-      "title": "FAQ Drohnen Kategorien",
+      "title": "FAQ Kopfhörer Kategorien",
       "subtitle": "Unsere Expertenantworten, um das Modell zu finden, das zu Ihren Bedürfnissen passt."
     },
     "metadata": {
-      "title": "Drohnen Kategorien - Vergleiche nach Einsatzbereich, Budget und Funktionen",
-      "description": "Sehen Sie alle unsere Drohnen Kategorien: Einsteiger, Hobby, professionell, kompakt und Premium-Modelle. Zugang zu Tests, Bewertungen und besten Amazon-Angeboten.",
+      "title": "Kopfhörer Kategorien - Vergleiche nach Einsatzbereich, Budget und Funktionen",
+      "description": "Sehen Sie alle unsere Kopfhörer Kategorien: Einsteiger, Musik, professionell, kompakt und Premium-Modelle. Zugang zu Tests, Bewertungen und besten Amazon-Angeboten.",
       "keywords": [
-        "Drohnen Kategorien",
-        "Drohne Vergleich nach Einsatzbereich",
-        "Drohne Hobby",
-        "beste Drohne Einsteiger",
-        "günstige Drohne",
-        "Drohne Tests 2025"
+        "Kopfhörer Kategorien",
+        "Kopfhörer Vergleich nach Einsatzbereich",
+        "Kopfhörer Musik",
+        "beste Kopfhörer Einsteiger",
+        "günstige Kopfhörer",
+        "Kopfhörer Tests 2025"
       ]
     },
     "faq": [
       {
-        "question": "Welche Drohnen Kategorie sollte ich für den Einstieg wählen?",
-        "answer": "Wählen Sie die Kategorie Einsteiger Drohnen: Sie sind stabil, einfach zu verwenden, mit Sicherheitsfunktionen (GPS, automatische Landung, Hinderniserkennung) und oft erschwinglich. Wir listen Modelle mit 4K-Kamera und Stabilisierung auf, perfekt zum Lernen, während Sie schöne Aufnahmen machen."
+        "question": "Welche Kopfhörer Kategorie sollte ich für den Einstieg wählen?",
+        "answer": "Wählen Sie die Kategorie Einsteiger Kopfhörer: Sie sind zuverlässig, einfach zu verwenden, mit praktischen Funktionen (Bluetooth, gute Klangqualität, lange Akkulaufzeit) und oft erschwinglich. Wir listen Modelle mit Noise Cancelling und Komfort auf, perfekt zum Lernen, während Sie großartige Musik genießen."
       },
       {
-        "question": "Welche Drohne sollte ich für professionelle Nutzung priorisieren?",
-        "answer": "Konsultieren Sie unsere Kategorie \"professionelle Drohnen\": Dort finden Sie Geräte mit hoher Kameraqualität, langer Flugzeit, fortgeschrittener GPS-Navigation, leistungsstarker Stabilisierung und robuster Konstruktion für intensiven Gebrauch und professionelle Anwendungen."
+        "question": "Welche Kopfhörer sollte ich für professionelle Nutzung priorisieren?",
+        "answer": "Konsultieren Sie unsere Kategorie \"professionelle Kopfhörer\": Dort finden Sie Geräte mit hoher Klangqualität, langer Akkulaufzeit, erweiterten Audio-Funktionen, hohem Komfort und robuster Konstruktion für intensiven Gebrauch und professionelle Anwendungen."
       },
       {
-        "question": "Gibt es Drohnen, die für schwere Nutzung geeignet sind?",
-        "answer": "Ja, unsere Ratgeber \"professionelle Drohnen\" gruppieren Modelle, die für schwere Bedingungen geeignet sind: robuste Konstruktion, überlegene Kameraqualität, bessere Widerstandsfähigkeit gegen Wind und fortgeschrittene Funktionen. Sie sind geeignet für Vermessung, Inspektion und professionelle Nutzung."
+        "question": "Gibt es Kopfhörer, die für schwere Nutzung geeignet sind?",
+        "answer": "Ja, unsere Ratgeber \"professionelle Kopfhörer\" gruppieren Modelle, die für schwere Bedingungen geeignet sind: robuste Konstruktion, überlegene Klangqualität, bessere Widerstandsfähigkeit gegen Verschleiß und erweiterte Funktionen. Sie sind geeignet für tägliche Nutzung, Studioarbeit und professionelle Anwendungen."
       },
       {
-        "question": "Wie identifiziere ich die richtige Kategorie, wenn ich hauptsächlich Hobby-Nutzung möchte?",
-        "answer": "Gehen Sie zu unseren Hobby Drohnen: Sie bieten gute Leistung, Benutzerfreundlichkeit, GPS-Navigation, automatische Stabilisierung und kompakte Abmessungen für den Heimgebrauch und gelegentliche Projekte."
+        "question": "Wie identifiziere ich die richtige Kategorie, wenn ich hauptsächlich Musik hören möchte?",
+        "answer": "Gehen Sie zu unseren Musik Kopfhörern: Sie bieten gute Leistung, Benutzerfreundlichkeit, hervorragende Klangqualität, Noise Cancelling und komfortables Design für den täglichen Gebrauch und gelegentliche Projekte."
       }
     ]
   },
   "categoryPage": {
     "imageAlt": {
-      "category": "Drohnen Kategorie",
-      "guide": "Drohnen Kaufratgeber"
+      "category": "Kopfhörer Kategorie",
+      "guide": "Kopfhörer Kaufratgeber"
     },
     "hero": {
       "title": "Bewertungen, Tests: die besten {categoryName}",
-      "subtitle": "Expertenvergleich, detaillierte Bewertungen und verifizierte beste Angebote, um die perfekte Drohne zu wählen."
+      "subtitle": "Expertenvergleich, detaillierte Bewertungen und verifizierte beste Angebote, um die perfekten Kopfhörer zu wählen."
     }
   },
   "metadata": {
-    "title": "Drohne kaufen - Vergleich der besten Drohnen 2025",
-    "description": "Entdecken Sie die besten Drohnen 2025: Tests, Bewertungen, Ratgeber und Amazon-Angebote. Vergleichen Sie Leistung, Kameraqualität, Flugzeit und Preise, um die perfekte Drohne zu finden."
+    "title": "Kopfhörer kaufen - Vergleich der besten Kopfhörer 2025",
+    "description": "Entdecken Sie die besten Kopfhörer 2025: Tests, Bewertungen, Ratgeber und Amazon-Angebote. Vergleichen Sie Leistung, Klangqualität, Komfort und Preise, um die perfekten Kopfhörer zu finden."
   },
   "about": {
     "hero": {
       "title": "Über uns",
-      "subtitle": "Ihr vertrauenswürdiger Partner, um eine leistungsstarke und geeignete Drohne zu wählen",
+      "subtitle": "Ihr vertrauenswürdiger Partner, um leistungsstarke und geeignete Kopfhörer zu wählen",
       "expertise": "Expertenauswahl",
       "trusted": "Vertraut von Tausenden",
       "customers": "Zufriedene Kunden"
     },
-    "introduction": "Wir sind leidenschaftlich für Drohnen und Luftfotografie. Seit mehr als acht Jahren testen wir die besten Drohnen auf dem Markt, um Ihnen zu helfen, das Modell zu finden, das zu Ihren Bedürfnissen passt: Hobby, Fotografie oder professionelle Nutzung.\n\nUnsere Vergleiche decken alle Bereiche ab: Einsteiger Drohnen zum Lernen, Modelle mit hoher Leistung für professionelle Arbeit, Geräte für intensiven Gebrauch und kompakte Optionen für den Heimgebrauch. Wir arbeiten eng mit Amazon zusammen, um aktuelle Preise, zuverlässige Verfügbarkeit und schnelle Lieferung zu gewährleisten.",
-    "mission": "Unsere Mission ist es, den Zugang zu Drohnen zu demokratisieren, indem wir Sie zum Modell führen, das zu Ihrem Budget, Ihrem Niveau und Ihren Zielen passt. Wir stellen Transparenz, Unabhängigkeit und persönliche Beratung in den Mittelpunkt jeder Empfehlung.",
+    "introduction": "Wir sind leidenschaftlich für Kopfhörer und Audio-Technologie. Seit mehr als acht Jahren testen wir die besten Kopfhörer auf dem Markt, um Ihnen zu helfen, das Modell zu finden, das zu Ihren Bedürfnissen passt: Musik, Gaming oder professionelle Nutzung.\n\nUnsere Vergleiche decken alle Bereiche ab: Einsteiger Kopfhörer zum Lernen, Modelle mit hoher Leistung für professionelle Arbeit, Geräte für intensiven Gebrauch und kompakte Optionen für den Heimgebrauch. Wir arbeiten eng mit Amazon zusammen, um aktuelle Preise, zuverlässige Verfügbarkeit und schnelle Lieferung zu gewährleisten.",
+    "mission": "Unsere Mission ist es, den Zugang zu Kopfhörern zu demokratisieren, indem wir Sie zum Modell führen, das zu Ihrem Budget, Ihrem Niveau und Ihren Zielen passt. Wir stellen Transparenz, Unabhängigkeit und persönliche Beratung in den Mittelpunkt jeder Empfehlung.",
     "missionTitle": "Unsere Mission",
     "contactInfo": {
       "emailLabel": "E-Mail",
@@ -328,27 +328,27 @@
       "methods": {
         "title": "Kontaktmethoden",
         "phone": "Telefon: +49 30 123 4567",
-        "email": "E-Mail: info@kaufen-drohne.de",
+        "email": "E-Mail: info@kaufen-kopfhoerer.de",
         "whatsapp": "WhatsApp: +49 151 234 5678",
         "hours": "Servicezeiten: Montag bis Freitag, 9:00 - 18:00"
       }
     },
     "whyChooseUs": {
-      "quality": "Nur getestete, bewertete und von unseren Experten genehmigte Drohnen",
-      "expertise": "Jahrelange Erfahrung in vergleichenden Tests und Flugtechniken",
+      "quality": "Nur getestete, bewertete und von unseren Experten genehmigte Kopfhörer",
+      "expertise": "Jahrelange Erfahrung in vergleichenden Tests und Audio-Techniken",
       "customerService": "Reaktionsschneller Kundenservice, um Sie vor und nach dem Kauf zu begleiten",
       "amazonPartnership": "Amazon-Partner für wettbewerbsfähige Preise und zuverlässigen Service",
       "localSupport": "Berater mit Sitz in Deutschland, verfügbar auf Deutsch",
       "trust": "Aktive Gemeinschaft von Enthusiasten, die Feedback und Techniken teilen"
     },
     "whyChooseUsTitle": "Warum uns wählen?",
-    "whyChooseUsSubtitle": "Entdecken Sie, was unsere Drohnen Empfehlungen einzigartig macht",
-    "expertise": "Unser Team führt praktische Tests durch und vergleicht Drohnen auf Leistung, Kameraqualität, Flugzeit, Reichweite, Stabilisierung und Benutzerfreundlichkeit. Wir analysieren Kundenfeedback, messen echte Flugzeit und erstellen klare Vergleichstabellen, um Ihnen Zeit zu sparen.\n\nWir bleiben auf dem Laufenden über Innovationen: 4K/8K-Video, fortgeschrittene GPS-Navigation, Hinderniserkennung, automatische Landung, Return-to-Home oder Widerstandsfähigkeit gegen verschiedene Wetterbedingungen. Mit unseren Ratgebern fliegen Sie sicher, machen effizient Aufnahmen und nutzen Ihre Drohne optimal.",
+    "whyChooseUsSubtitle": "Entdecken Sie, was unsere Kopfhörer Empfehlungen einzigartig macht",
+    "expertise": "Unser Team führt praktische Tests durch und vergleicht Kopfhörer auf Leistung, Klangqualität, Komfort, Akkulaufzeit, Noise Cancelling und Benutzerfreundlichkeit. Wir analysieren Kundenfeedback, messen echte Akkulaufzeit und erstellen klare Vergleichstabellen, um Ihnen Zeit zu sparen.\n\nWir bleiben auf dem Laufenden über Innovationen: Active Noise Cancelling, High-Resolution Audio, Bluetooth 5.0+, Sprachassistenten-Integration oder schnelles Aufladen. Mit unseren Ratgebern hören Sie sicher, effizient und optimal Ihre Musik.",
     "expertiseTitle": "Unsere Expertise",
     "values": {
       "quality": {
         "title": "Qualität",
-        "description": "Wir empfehlen zuverlässige, robuste und einfach zu verwendende Drohnen, validiert durch umfassende Tests unter realen Bedingungen."
+        "description": "Wir empfehlen zuverlässige, robuste und einfach zu verwendende Kopfhörer, validiert durch umfassende Tests unter realen Bedingungen."
       },
       "trust": {
         "title": "Vertrauen",
@@ -356,45 +356,45 @@
       },
       "customerFirst": {
         "title": "Kunde zuerst",
-        "description": "Schritt-für-Schritt Ratgeber, Flughinweise und persönliche Unterstützung für sicheres Fliegen."
+        "description": "Schritt-für-Schritt Ratgeber, Nutzungshinweise und persönliche Unterstützung für optimales Musikhören."
       },
       "innovation": {
         "title": "Innovation",
-        "description": "Verfolgung neuer Drohnen Technologien: 4K/8K-Video, fortgeschrittene GPS-Navigation, Hinderniserkennung, automatische Landung, Return-to-Home, exklusives Zubehör."
+        "description": "Verfolgung neuer Kopfhörer Technologien: Active Noise Cancelling, High-Resolution Audio, Bluetooth 5.0+, Sprachassistenten-Integration, schnelles Aufladen, exklusives Zubehör."
       }
     },
     "valuesTitle": "Unsere Werte",
-    "valuesSubtitle": "Die Prinzipien, die unsere Drohnen Vergleiche leiten"
+    "valuesSubtitle": "Die Prinzipien, die unsere Kopfhörer Vergleiche leiten"
   },
   "siteConfig": {
     "language": "de",
     "locale": "de-DE",
     "site": {
-      "name": "Drohne Kaufen",
-      "description": "Wählen Sie die perfekte Drohne: Vergleiche, Tests, Ratgeber und Zubehör für Ihre Hobby- und professionellen Projekte.",
-      "url": "https://kaufen-drohne.de",
+      "name": "Kopfhörer Kaufen",
+      "description": "Wählen Sie die perfekten Kopfhörer: Vergleiche, Tests, Ratgeber und Zubehör für Ihre Musik- und professionellen Projekte.",
+      "url": "https://kaufen-kopfhoerer.de",
       "logo": "/logo.png",
       "favicon": "/favicon.ico"
     },
     "seo": {
-      "defaultTitle": "Drohnen - Vergleiche und Ratgeber zum Kauf einer Drohne",
-      "titleTemplate": "%s | Drohne Kaufen",
-      "defaultDescription": "Vergleichen Sie die besten Drohnen, entdecken Sie unsere Tests, Bewertungen und exklusive Ratgeber, um die Drohne zu wählen, die zu Ihren Bedürfnissen passt.",
+      "defaultTitle": "Kopfhörer - Vergleiche und Ratgeber zum Kauf von Kopfhörern",
+      "titleTemplate": "%s | Kopfhörer Kaufen",
+      "defaultDescription": "Vergleichen Sie die besten Kopfhörer, entdecken Sie unsere Tests, Bewertungen und exklusive Ratgeber, um die Kopfhörer zu wählen, die zu Ihren Bedürfnissen passen.",
       "keywords": [
-        "Drohne",
-        "Drohne kaufen",
-        "Günstige Drohne",
-        "Beste Drohne 2025",
-        "Drohne Einsteiger",
-        "4K Drohne",
-        "Drohne mit Kamera",
-        "Drohne Zubehör",
-        "Drohne Vergleich"
+        "Kopfhörer",
+        "Kopfhörer kaufen",
+        "Günstige Kopfhörer",
+        "Beste Kopfhörer 2025",
+        "Kopfhörer Einsteiger",
+        "Bluetooth Kopfhörer",
+        "Kopfhörer mit Noise Cancelling",
+        "Kopfhörer Zubehör",
+        "Kopfhörer Vergleich"
       ],
-      "ogImage": "/og-image-drohne.jpg"
+      "ogImage": "/og-image-kopfhoerer.jpg"
     },
     "business": {
-      "email": "info@kaufen-drohne.de",
+      "email": "info@kaufen-kopfhoerer.de",
       "phone": "+49 30 123 4567",
       "whatsapp": "+49 151 234 5678",
       "address": "Friedrichstraße 123, 10117 Berlin, Deutschland",
@@ -405,16 +405,16 @@
       }
     },
     "affiliate": {
-      "amazonTag": "kaufen-drohne-21",
+      "amazonTag": "kaufen-kopfhoerer-21",
       "disclaimer": "Als Amazon-Partner verdienen wir an qualifizierten Verkäufen."
     }
   },
   "author": {
     "id": "author",
     "name": "Thomas Müller",
-    "title": "Drohnen Experte",
-    "bio": "Leidenschaftlich für Drohnen und Luftfotografie seit mehr als 12 Jahren, teste ich Drohnen aller Marken – DJI, Parrot, Autel, Skydio oder Fimi. Ich teste jedes Modell mit Dutzenden von Flugsitzungen, um ihre Kameraqualität, Flugzeit, Reichweite und Benutzerfreundlichkeit zu bewerten. Über {domainName} teile ich mein ehrliches Feedback, meine Flughinweise und meine Techniken, um Ihnen zu helfen, die Drohne zu wählen, die zu Ihren Bedürfnissen passt und sicher zu fliegen.",
-    "expertise": "Drohnen, Luftfotografie, Videografie, Hobby, Professionelle Nutzung, Zubehör, Flugtechniken",
+    "title": "Kopfhörer Experte",
+    "bio": "Leidenschaftlich für Kopfhörer und Audio-Technologie seit mehr als 12 Jahren, teste ich Kopfhörer aller Marken – Sony, Bose, Sennheiser, Apple oder JBL. Ich teste jedes Modell mit Dutzenden von Nutzungssitzungen, um ihre Klangqualität, Komfort, Akkulaufzeit, Noise Cancelling und Benutzerfreundlichkeit zu bewerten. Über {domainName} teile ich mein ehrliches Feedback, meine Nutzungshinweise und meine Techniken, um Ihnen zu helfen, die Kopfhörer zu wählen, die zu Ihren Bedürfnissen passen und optimal zu nutzen.",
+    "expertise": "Kopfhörer, Audio-Technologie, Musik, Gaming, Professionelle Nutzung, Zubehör, Klangtechniken",
     "experience": "12+ Jahre Erfahrung",
     "image": "author.png"
   }

@@ -1,187 +1,179 @@
 [
   {
-    "slug": "airfryer-nach-typ",
+    "slug": "kopfhoerer-nach-typ",
     "name": "Nach Typ",
     "categoryNameCanonical": "Nach Typ",
-    "description": "Wählen Sie Ihren Airfryer nach Modell und Bauart, von klassischen Einzelkorb-Geräten bis hin zu vielseitigen Multifunktionsmodellen.",
+    "description": "Kategorisiert Kopfhörer nach ihrer Bauform und wie sie getragen werden, z.B. im Ohr, über dem Ohr oder auf dem Ohr.",
     "subcategories": [
       {
-        "slug": "airfryer-doppelkammer",
-        "name": "Doppelkammer Airfryer",
-        "categoryNameCanonical": "Doppelkammer Airfryer",
-        "description": "Heißluftfritteusen mit zwei separaten Garkammern (Dual Zone) für die gleichzeitige Zubereitung verschiedener Speisen.",
+        "slug": "in-ear-kopfhoerer",
+        "name": "In-Ear Kopfhörer",
+        "categoryNameCanonical": "In-Ear Kopfhörer",
+        "description": "Kleine Kopfhörer, die direkt im Gehörgang sitzen und eine gute Geräuschisolierung bieten.",
         "publish": false,
         "publishAt": "2025-11-08T08:00:00.000Z"
       },
       {
-        "slug": "airfryer-einzelschublade",
-        "name": "Einzelkorb Airfryer",
-        "categoryNameCanonical": "Einzelkorb Airfryer",
-        "description": "Klassische Heißluftfritteusen mit einer einzelnen, geräumigen Schublade, ideal für die meisten Gerichte.",
+        "slug": "over-ear-kopfhoerer",
+        "name": "Over-Ear Kopfhörer",
+        "categoryNameCanonical": "Over-Ear Kopfhörer",
+        "description": "Große Kopfhörer, die das gesamte Ohr umschließen und für maximalen Komfort und Klangqualität sorgen.",
         "publish": false,
         "publishAt": "2025-11-08T08:00:00.000Z"
       },
       {
-        "slug": "airfryer-mit-dampffunktion",
-        "name": "Airfryer mit Dampffunktion",
-        "categoryNameCanonical": "Airfryer mit Dampffunktion",
-        "description": "Kombigeräte, die Heißluftfrittieren mit Dampfgaren verbinden für besonders saftige Ergebnisse.",
+        "slug": "on-ear-kopfhoerer",
+        "name": "On-Ear Kopfhörer",
+        "categoryNameCanonical": "On-Ear Kopfhörer",
+        "description": "Kopfhörer, die auf den Ohren aufliegen und einen Kompromiss zwischen Portabilität und Klang bieten.",
         "publish": false,
         "publishAt": "2025-11-08T08:00:00.000Z"
       },
       {
-        "slug": "airfryer-multifunktion",
-        "name": "Multifunktions-Airfryer",
-        "categoryNameCanonical": "Multifunktions-Airfryer",
-        "description": "All-in-One-Geräte, die frittieren, backen, grillen, dörren und mehr können.",
+        "slug": "open-ear-kopfhoerer",
+        "name": "Open-Ear Kopfhörer",
+        "categoryNameCanonical": "Open-Ear Kopfhörer",
+        "description": "Kopfhörer, die den Gehörgang frei lassen, um Umgebungsgeräusche wahrnehmen zu können.",
         "publish": false,
         "publishAt": "2025-11-08T08:00:00.000Z"
       },
       {
-        "slug": "airfryer-kompakt",
-        "name": "Kompakte Airfryer",
-        "categoryNameCanonical": "Kompakte Airfryer",
-        "description": "Platzsparende Modelle, ideal für kleine Küchen, Singles oder als Zweitgerät.",
+        "slug": "true-wireless-earbuds",
+        "name": "True-Wireless Earbuds",
+        "categoryNameCanonical": "True-Wireless Earbuds",
+        "description": "Vollständig kabellose In-Ear-Kopfhörer ohne Verbindungskabel zwischen den beiden Ohrstöpseln.",
         "publish": false,
         "publishAt": "2025-11-08T08:00:00.000Z"
       },
       {
-        "slug": "airfryer-mit-ofenfunktion",
-        "name": "Airfryer mit Ofenfunktion",
-        "categoryNameCanonical": "Airfryer mit Ofenfunktion",
-        "description": "Größere Modelle im Mini-Ofen-Design mit mehreren Einschubebenen für maximale Vielseitigkeit.",
+        "slug": "knochenschall-kopfhoerer",
+        "name": "Knochenschall-Kopfhörer",
+        "categoryNameCanonical": "Knochenschall-Kopfhörer",
+        "description": "Übertragen den Schall durch Vibrationen auf die Wangenknochen, ideal für Sportler und Personen mit Hörproblemen.",
         "publish": false,
         "publishAt": "2025-11-08T08:00:00.000Z"
-      },
-      {
-        "slug": "airfryer-digital",
-        "name": "Digitale Airfryer",
-        "categoryNameCanonical": "Digitale Airfryer",
-        "description": "Modelle mit digitalem Display und präziser Steuerung für einfache Bedienung und perfekte Ergebnisse.",
-        "publish": false,
-        "publishAt": "2025-11-09T08:00:00.000Z"
-      },
-      {
-        "slug": "airfryer-analog",
-        "name": "Analoge Airfryer",
-        "categoryNameCanonical": "Analoge Airfryer",
-        "description": "Einfach zu bedienende Heißluftfritteusen mit manuellen Drehreglern für Temperatur und Zeit.",
-        "publish": false,
-        "publishAt": "2025-11-09T08:00:00.000Z"
       }
     ],
     "publish": false,
     "publishAt": "2025-11-08T08:00:00.000Z"
   },
   {
-    "slug": "airfryer-nach-kapazitaet",
-    "name": "Nach Kapazität",
-    "categoryNameCanonical": "Nach Kapazität",
-    "description": "Finden Sie die perfekte Größe für Ihren Haushalt, von kompakten Modellen für Singles bis hin zu XXL-Geräten für die ganze Familie.",
+    "slug": "kopfhoerer-nach-konnektivitaet",
+    "name": "Nach Konnektivität",
+    "categoryNameCanonical": "Nach Konnektivität",
+    "description": "Finden Sie Kopfhörer basierend auf ihrer Verbindungstechnologie, ob mit Kabel, Bluetooth oder anderen drahtlosen Standards.",
     "subcategories": [
       {
-        "slug": "airfryer-bis-3l",
-        "name": "Airfryer bis 3 Liter",
-        "categoryNameCanonical": "Airfryer bis 3 Liter",
-        "description": "Ideal für Single-Haushalte oder die Zubereitung kleinerer Portionen und Beilagen.",
+        "slug": "kopfhoerer-bluetooth",
+        "name": "Bluetooth Kopfhörer",
+        "categoryNameCanonical": "Bluetooth Kopfhörer",
+        "description": "Kabellose Kopfhörer, die sich über Bluetooth mit Geräten wie Smartphones und Laptops verbinden.",
         "publish": false,
         "publishAt": "2025-11-09T08:00:00.000Z"
       },
       {
-        "slug": "airfryer-3l-5l",
-        "name": "Airfryer 3L - 5L",
-        "categoryNameCanonical": "Airfryer 3L - 5L",
-        "description": "Die perfekte Größe für 2-3 Personen, geeignet für die meisten alltäglichen Mahlzeiten.",
+        "slug": "kopfhoerer-wireless",
+        "name": "Wireless Kopfhörer",
+        "categoryNameCanonical": "Wireless Kopfhörer",
+        "description": "Allgemeine Kategorie für alle Kopfhörer ohne Kabel, einschließlich Bluetooth und Funktechnologie.",
         "publish": false,
         "publishAt": "2025-11-09T08:00:00.000Z"
       },
       {
-        "slug": "airfryer-5l-8l",
-        "name": "Airfryer 5L - 8L",
-        "categoryNameCanonical": "Airfryer 5L - 8L",
-        "description": "Geeignet für Familien mit 3-5 Personen, bietet ausreichend Platz für Hauptgerichte.",
+        "slug": "kopfhoerer-mit-kabel",
+        "name": "Kopfhörer mit Kabel",
+        "categoryNameCanonical": "Kopfhörer mit Kabel",
+        "description": "Traditionelle Kopfhörer, die eine physische Kabelverbindung für eine stabile und verlustfreie Audioübertragung nutzen.",
         "publish": false,
         "publishAt": "2025-11-09T08:00:00.000Z"
       },
       {
-        "slug": "airfryer-ab-8l",
-        "name": "Airfryer ab 8 Liter",
-        "categoryNameCanonical": "Airfryer ab 8 Liter",
-        "description": "Großraum-Heißluftfritteusen für große Familien oder wenn Sie oft Gäste haben.",
+        "slug": "kopfhoerer-mit-usb-c",
+        "name": "Kopfhörer mit USB-C",
+        "categoryNameCanonical": "Kopfhörer mit USB-C",
+        "description": "Kabelgebundene Kopfhörer mit einem USB-C-Anschluss, kompatibel mit modernen Smartphones und Laptops.",
         "publish": false,
         "publishAt": "2025-11-09T08:00:00.000Z"
       },
       {
-        "slug": "airfryer-xl",
-        "name": "Airfryer XL",
-        "categoryNameCanonical": "Airfryer XL",
-        "description": "Geräte mit extra großem Fassungsvermögen für große Portionen, oft zwischen 6 und 8 Litern.",
+        "slug": "kopfhoerer-mit-klinkenanschluss",
+        "name": "Kopfhörer mit Klinkenanschluss",
+        "categoryNameCanonical": "Kopfhörer mit Klinkenanschluss",
+        "description": "Klassische Kopfhörer mit einem 3,5-mm-Klinkenstecker für eine breite Kompatibilität mit Audiogeräten.",
         "publish": false,
-        "publishAt": "2025-11-10T08:00:00.000Z"
+        "publishAt": "2025-11-09T08:00:00.000Z"
+      },
+      {
+        "slug": "kopfhoerer-mit-lightning-anschluss",
+        "name": "Kopfhörer mit Lightning-Anschluss",
+        "categoryNameCanonical": "Kopfhörer mit Lightning-Anschluss",
+        "description": "Speziell für Apple-Geräte wie iPhones und iPads entwickelte Kopfhörer mit Lightning-Stecker.",
+        "publish": false,
+        "publishAt": "2025-11-09T08:00:00.000Z"
       }
     ],
     "publish": false,
     "publishAt": "2025-11-09T08:00:00.000Z"
   },
   {
-    "slug": "airfryer-nach-funktionen",
+    "slug": "kopfhoerer-nach-funktionen",
     "name": "Nach Funktionen",
     "categoryNameCanonical": "Nach Funktionen",
-    "description": "Entdecken Sie Airfryer mit speziellen Features, die das Kochen noch einfacher und vielseitiger machen.",
+    "description": "Wählen Sie Kopfhörer nach spezifischen technischen Merkmalen und Zusatzfunktionen wie Geräuschunterdrückung oder Wasserfestigkeit.",
     "subcategories": [
       {
-        "slug": "airfryer-mit-app-steuerung",
-        "name": "Airfryer mit App-Steuerung",
-        "categoryNameCanonical": "Airfryer mit App-Steuerung",
-        "description": "Smarte Heißluftfritteusen, die sich bequem per Smartphone-App steuern und überwachen lassen.",
+        "slug": "kopfhoerer-noise-cancelling",
+        "name": "Kopfhörer Noise Cancelling",
+        "categoryNameCanonical": "Kopfhörer Noise Cancelling",
+        "description": "Kopfhörer mit aktiver Geräuschunterdrückung (ANC) zur Reduzierung von Umgebungsgeräuschen.",
         "publish": false,
         "publishAt": "2025-11-10T08:00:00.000Z"
       },
       {
-        "slug": "airfryer-mit-sichtfenster",
-        "name": "Airfryer mit Sichtfenster",
-        "categoryNameCanonical": "Airfryer mit Sichtfenster",
-        "description": "Behalten Sie den Garvorgang im Blick, ohne die Schublade öffnen zu müssen.",
+        "slug": "kopfhoerer-mit-mikrofon",
+        "name": "Kopfhörer mit Mikrofon",
+        "categoryNameCanonical": "Kopfhörer mit Mikrofon",
+        "description": "Headsets mit integriertem Mikrofon für Telefonate, Online-Meetings und Gaming.",
         "publish": false,
         "publishAt": "2025-11-10T08:00:00.000Z"
       },
       {
-        "slug": "airfryer-mit-dehydrator",
-        "name": "Airfryer mit Dehydrator-Funktion",
-        "categoryNameCanonical": "Airfryer mit Dehydrator-Funktion",
-        "description": "Geräte mit Dörrfunktion zur Herstellung von Trockenobst, Gemüsechips oder Beef Jerky.",
+        "slug": "wasserfeste-kopfhoerer",
+        "name": "Wasserfeste Kopfhörer",
+        "categoryNameCanonical": "Wasserfeste Kopfhörer",
+        "description": "Kopfhörer mit IPX-Zertifizierung, die gegen Wasser und Schweiß geschützt sind, ideal für Sport.",
         "publish": false,
         "publishAt": "2025-11-10T08:00:00.000Z"
       },
       {
-        "slug": "airfryer-mit-grillfunktion",
-        "name": "Airfryer mit Grillfunktion",
-        "categoryNameCanonical": "Airfryer mit Grillfunktion",
-        "description": "Modelle mit speziellen Grilleinsätzen oder -programmen für perfekte Grillergebnisse.",
+        "slug": "faltbare-kopfhoerer",
+        "name": "Faltbare Kopfhörer",
+        "categoryNameCanonical": "Faltbare Kopfhörer",
+        "description": "Kompakte Kopfhörer, die sich zusammenfalten lassen und somit ideal für Reisen und unterwegs sind.",
         "publish": false,
         "publishAt": "2025-11-10T08:00:00.000Z"
       },
       {
-        "slug": "airfryer-mit-alexa",
-        "name": "Airfryer mit Alexa-Kompatibilität",
-        "categoryNameCanonical": "Airfryer mit Alexa-Kompatibilität",
-        "description": "Steuern Sie Ihren Airfryer bequem per Sprachbefehl über Amazon Alexa.",
+        "slug": "kopfhoerer-mit-lautstaerkeregelung",
+        "name": "Kopfhörer mit Lautstärkeregelung",
+        "categoryNameCanonical": "Kopfhörer mit Lautstärkeregelung",
+        "description": "Modelle mit integrierten Tasten oder Touch-Bedienung zur einfachen Steuerung der Lautstärke.",
         "publish": false,
         "publishAt": "2025-11-10T08:00:00.000Z"
       },
       {
-        "slug": "airfryer-mit-warmhaltefunktion",
-        "name": "Airfryer mit Warmhaltefunktion",
-        "categoryNameCanonical": "Airfryer mit Warmhaltefunktion",
-        "description": "Hält Ihre Speisen nach dem Garen automatisch auf der perfekten Serviertemperatur.",
+        "slug": "kopfhoerer-mit-abnehmbarem-kabel",
+        "name": "Kopfhörer mit abnehmbarem Kabel",
+        "categoryNameCanonical": "Kopfhörer mit abnehmbarem Kabel",
+        "description": "Ermöglicht den einfachen Austausch des Kabels bei Defekt oder für unterschiedliche Anschlussarten.",
         "publish": false,
-        "publishAt": "2025-11-11T08:00:00.000Z"
+        "publishAt": "2025-11-10T08:00:00.000Z"
       },
       {
-        "slug": "airfryer-spuelmaschinenfest",
-        "name": "Airfryer mit spülmaschinenfesten Teilen",
-        "categoryNameCanonical": "Airfryer mit spülmaschinenfesten Teilen",
-        "description": "Modelle, deren abnehmbare Teile für eine einfache Reinigung in die Spülmaschine gegeben werden können.",
+        "slug": "kopfhoerer-smart-funktionen",
+        "name": "Kopfhörer mit Smart-Funktionen",
+        "categoryNameCanonical": "Kopfhörer mit Smart-Funktionen",
+        "description": "Intelligente Kopfhörer mit Funktionen wie Sprachassistenten, Trageerkennung und App-Steuerung.",
         "publish": false,
         "publishAt": "2025-11-11T08:00:00.000Z"
       }
@@ -190,72 +182,88 @@
     "publishAt": "2025-11-10T08:00:00.000Z"
   },
   {
-    "slug": "airfryer-nach-marke",
-    "name": "Nach Marke",
-    "categoryNameCanonical": "Nach Marke",
-    "description": "Kaufen Sie Heißluftfritteusen von führenden und beliebten Marken, die für ihre Qualität und Innovation bekannt sind.",
+    "slug": "kopfhoerer-nach-verwendung",
+    "name": "Nach Verwendung",
+    "categoryNameCanonical": "Nach Verwendung",
+    "description": "Finden Sie die perfekten Kopfhörer für Ihren spezifischen Anwendungsbereich, sei es für Sport, Gaming, Reisen oder den professionellen Einsatz.",
     "subcategories": [
       {
-        "slug": "ninja-airfryer",
-        "name": "Ninja Airfryer",
-        "categoryNameCanonical": "Ninja Airfryer",
-        "description": "Entdecken Sie die leistungsstarken und vielseitigen Dual Zone Airfryer und Multikocher von Ninja.",
+        "slug": "kopfhoerer-gaming",
+        "name": "Kopfhörer Gaming",
+        "categoryNameCanonical": "Kopfhörer Gaming",
+        "description": "Speziell für Gamer entwickelte Headsets mit Surround-Sound, klarem Mikrofon und hohem Tragekomfort.",
         "publish": false,
         "publishAt": "2025-11-11T08:00:00.000Z"
       },
       {
-        "slug": "philips-airfryer",
-        "name": "Philips Airfryer",
-        "categoryNameCanonical": "Philips Airfryer",
-        "description": "Finden Sie die originalen Airfryer von Philips, bekannt für ihre patentierte Heißlufttechnologie und Zuverlässigkeit.",
+        "slug": "kopfhoerer-sport",
+        "name": "Kopfhörer Sport",
+        "categoryNameCanonical": "Kopfhörer Sport",
+        "description": "Schweiß- und wasserresistente Kopfhörer mit sicherem Sitz für Workouts und sportliche Aktivitäten.",
         "publish": false,
         "publishAt": "2025-11-11T08:00:00.000Z"
       },
       {
-        "slug": "tefal-airfryer",
-        "name": "Tefal Airfryer",
-        "categoryNameCanonical": "Tefal Airfryer",
-        "description": "Stöbern Sie in der Auswahl an Tefal ActiFry und Easy Fry Heißluftfritteusen für gesundes Frittieren.",
+        "slug": "kopfhoerer-schwimmen",
+        "name": "Kopfhörer zum Schwimmen",
+        "categoryNameCanonical": "Kopfhörer zum Schwimmen",
+        "description": "Vollständig wasserdichte Kopfhörer, oft mit integriertem MP3-Player, für den Einsatz im Wasser.",
         "publish": false,
         "publishAt": "2025-11-11T08:00:00.000Z"
       },
       {
-        "slug": "bosch-airfryer",
-        "name": "Bosch Airfryer",
-        "categoryNameCanonical": "Bosch Airfryer",
-        "description": "Entdecken Sie hochwertige Heißluftfritteusen von Bosch, die für Langlebigkeit und deutsche Ingenieurskunst stehen.",
+        "slug": "kopfhoerer-tv",
+        "name": "Kopfhörer für TV",
+        "categoryNameCanonical": "Kopfhörer für TV",
+        "description": "Kabellose Kopfhörer mit geringer Latenz für ein ungestörtes Fernseherlebnis ohne Tonverzögerung.",
         "publish": false,
         "publishAt": "2025-11-11T08:00:00.000Z"
       },
       {
-        "slug": "cosori-airfryer",
-        "name": "Cosori Airfryer",
-        "categoryNameCanonical": "Cosori Airfryer",
-        "description": "Beliebte und hoch bewertete Airfryer, bekannt für ihr modernes Design und ihre benutzerfreundlichen Funktionen.",
+        "slug": "kopfhoerer-smartphone",
+        "name": "Kopfhörer für Smartphone",
+        "categoryNameCanonical": "Kopfhörer für Smartphone",
+        "description": "Vielseitige Kopfhörer, die für den mobilen Einsatz mit dem Handy optimiert sind, oft mit Mikrofon.",
+        "publish": false,
+        "publishAt": "2025-11-11T08:00:00.000Z"
+      },
+      {
+        "slug": "kopfhoerer-fuer-kinder",
+        "name": "Kopfhörer für Kinder",
+        "categoryNameCanonical": "Kopfhörer für Kinder",
+        "description": "Robuste Kopfhörer mit Lautstärkebegrenzung zum Schutz des empfindlichen Gehörs von Kindern.",
         "publish": false,
         "publishAt": "2025-11-12T08:00:00.000Z"
       },
       {
-        "slug": "cecotec-airfryer",
-        "name": "Cecotec Airfryer",
-        "categoryNameCanonical": "Cecotec Airfryer",
-        "description": "Preis-leistungsstarke Heißluftfritteusen von Cecotec mit einer breiten Palette an Modellen und Größen.",
+        "slug": "kopfhoerer-fuer-toniebox",
+        "name": "Kopfhörer für Toniebox",
+        "categoryNameCanonical": "Kopfhörer für Toniebox",
+        "description": "Kinderfreundliche Kopfhörer, die speziell für die Verwendung mit der Toniebox entwickelt wurden.",
         "publish": false,
         "publishAt": "2025-11-12T08:00:00.000Z"
       },
       {
-        "slug": "caso-airfryer",
-        "name": "Caso Airfryer",
-        "categoryNameCanonical": "Caso Airfryer",
-        "description": "Designorientierte und innovative Küchengeräte, einschließlich hochwertiger Heißluftfritteusen von Caso Germany.",
+        "slug": "kopfhoerer-fuer-reisen",
+        "name": "Kopfhörer für Reisen",
+        "categoryNameCanonical": "Kopfhörer für Reisen",
+        "description": "Leichte, faltbare Modelle, oft mit Noise Cancelling und langer Akkulaufzeit, ideal für unterwegs.",
         "publish": false,
         "publishAt": "2025-11-12T08:00:00.000Z"
       },
       {
-        "slug": "princess-airfryer",
-        "name": "Princess Airfryer",
-        "categoryNameCanonical": "Princess Airfryer",
-        "description": "Finden Sie eine große Auswahl an erschwinglichen und funktionalen Heißluftfritteusen von Princess.",
+        "slug": "kopfhoerer-fuer-skihelm",
+        "name": "Kopfhörer für Skihelm",
+        "categoryNameCanonical": "Kopfhörer für Skihelm",
+        "description": "Flache, helmkompatible Audio-Systeme für Musik und Kommunikation beim Skifahren und Snowboarden.",
+        "publish": false,
+        "publishAt": "2025-11-12T08:00:00.000Z"
+      },
+      {
+        "slug": "studiokopfhoerer",
+        "name": "Studiokopfhörer",
+        "categoryNameCanonical": "Studiokopfhörer",
+        "description": "Professionelle Kopfhörer mit neutraler Klangwiedergabe für Musikproduktion, Mixing und Mastering.",
         "publish": false,
         "publishAt": "2025-11-12T08:00:00.000Z"
       }
@@ -264,228 +272,260 @@
     "publishAt": "2025-11-11T08:00:00.000Z"
   },
   {
-    "slug": "airfryer-nach-preis",
-    "name": "Nach Preis",
-    "categoryNameCanonical": "Nach Preis",
-    "description": "Filtern Sie Heißluftfritteusen nach Ihrem Budget. Finden Sie alles von günstigen Einsteigermodellen bis hin zu Premium-Geräten.",
+    "slug": "kopfhoerer-nach-marke",
+    "name": "Nach Marke",
+    "categoryNameCanonical": "Nach Marke",
+    "description": "Stöbern Sie durch das Kopfhörer-Sortiment führender und beliebter Marken in der Audiowelt.",
     "subcategories": [
       {
-        "slug": "airfryer-unter-50-euro",
-        "name": "Airfryer unter 50€",
-        "categoryNameCanonical": "Airfryer unter 50€",
-        "description": "Sehr günstige Einsteigermodelle, oft kompakt und mit grundlegenden Funktionen.",
-        "priceRange": {
-          "lowPrice": 0,
-          "highPrice": 5000
-        },
+        "slug": "sony-kopfhoerer",
+        "name": "Sony Kopfhörer",
+        "categoryNameCanonical": "Sony Kopfhörer",
+        "description": "Entdecken Sie Kopfhörer von Sony, bekannt für branchenführendes Noise Cancelling und hohe Audioqualität.",
         "publish": false,
         "publishAt": "2025-11-12T08:00:00.000Z"
       },
       {
-        "slug": "airfryer-50-100-euro",
-        "name": "Airfryer 50€-100€",
-        "categoryNameCanonical": "Airfryer 50€-100€",
-        "description": "Gute Auswahl an soliden Standardmodellen für kleine bis mittlere Haushalte.",
-        "priceRange": {
-          "lowPrice": 5000,
-          "highPrice": 10000
-        },
-        "publish": false,
-        "publishAt": "2025-11-12T08:00:00.000Z"
-      },
-      {
-        "slug": "airfryer-100-150-euro",
-        "name": "Airfryer 100€-150€",
-        "categoryNameCanonical": "Airfryer 100€-150€",
-        "description": "Mittelklasse-Geräte von bekannten Marken mit erweiterten Funktionen und größerem Volumen.",
-        "priceRange": {
-          "lowPrice": 10000,
-          "highPrice": 15000
-        },
+        "slug": "bose-kopfhoerer",
+        "name": "Bose Kopfhörer",
+        "categoryNameCanonical": "Bose Kopfhörer",
+        "description": "Finden Sie Kopfhörer von Bose, ein Pionier im Bereich der aktiven Geräuschunterdrückung und des Premium-Klangs.",
         "publish": false,
         "publishAt": "2025-11-13T08:00:00.000Z"
       },
       {
-        "slug": "airfryer-150-250-euro",
-        "name": "Airfryer 150€-250€",
-        "categoryNameCanonical": "Airfryer 150€-250€",
-        "description": "Hochwertige Modelle, einschließlich vieler Dual-Zone-Geräte und Modelle von Top-Marken wie Ninja und Philips.",
-        "priceRange": {
-          "lowPrice": 15000,
-          "highPrice": 25000
-        },
+        "slug": "sennheiser-kopfhoerer",
+        "name": "Sennheiser Kopfhörer",
+        "categoryNameCanonical": "Sennheiser Kopfhörer",
+        "description": "Kopfhörer von Sennheiser, die deutsche Ingenieurskunst mit herausragender Klangtreue verbinden.",
         "publish": false,
         "publishAt": "2025-11-13T08:00:00.000Z"
       },
       {
-        "slug": "airfryer-250-500-euro",
-        "name": "Airfryer 250€-500€",
-        "categoryNameCanonical": "Airfryer 250€-500€",
-        "description": "Premium-Heißluftfritteusen und Multikocher mit maximaler Ausstattung, App-Steuerung und bester Leistung.",
-        "priceRange": {
-          "lowPrice": 25000,
-          "highPrice": 50000
-        },
+        "slug": "jbl-kopfhoerer",
+        "name": "JBL Kopfhörer",
+        "categoryNameCanonical": "JBL Kopfhörer",
+        "description": "Erleben Sie den charakteristischen JBL Signature Sound mit einer breiten Auswahl an Kopfhörern für jeden Lebensstil.",
         "publish": false,
         "publishAt": "2025-11-13T08:00:00.000Z"
       },
       {
-        "slug": "airfryer-ueber-500-euro",
-        "name": "Airfryer über 500€",
-        "categoryNameCanonical": "Airfryer über 500€",
-        "description": "Absolute High-End-Multifunktionsgeräte für professionelle Ansprüche und maximale Vielseitigkeit.",
-        "priceRange": {
-          "lowPrice": 50000,
-          "highPrice": null
-        },
+        "slug": "apple-kopfhoerer",
+        "name": "Apple Kopfhörer",
+        "categoryNameCanonical": "Apple Kopfhörer",
+        "description": "Entdecken Sie Apple AirPods und Beats Kopfhörer, die nahtlos in das Apple-Ökosystem integriert sind.",
         "publish": false,
         "publishAt": "2025-11-13T08:00:00.000Z"
+      },
+      {
+        "slug": "beats-kopfhoerer",
+        "name": "Beats Kopfhörer",
+        "categoryNameCanonical": "Beats Kopfhörer",
+        "description": "Kopfhörer von Beats by Dr. Dre, bekannt für ihr ikonisches Design und einen kraftvollen, bassbetonten Klang.",
+        "publish": false,
+        "publishAt": "2025-11-13T08:00:00.000Z"
+      },
+      {
+        "slug": "anker-soundcore-kopfhoerer",
+        "name": "Anker Soundcore Kopfhörer",
+        "categoryNameCanonical": "Anker Soundcore Kopfhörer",
+        "description": "Kopfhörer von Anker Soundcore, die ein hervorragendes Preis-Leistungs-Verhältnis und moderne Features bieten.",
+        "publish": false,
+        "publishAt": "2025-11-13T08:00:00.000Z"
+      },
+      {
+        "slug": "jabra-kopfhoerer",
+        "name": "Jabra Kopfhörer",
+        "categoryNameCanonical": "Jabra Kopfhörer",
+        "description": "Finden Sie Jabra Kopfhörer, die für exzellente Gesprächsqualität und zuverlässige kabellose Verbindungen bekannt sind.",
+        "publish": false,
+        "publishAt": "2025-11-13T08:00:00.000Z"
+      },
+      {
+        "slug": "teufel-kopfhoerer",
+        "name": "Teufel Kopfhörer",
+        "categoryNameCanonical": "Teufel Kopfhörer",
+        "description": "Kopfhörer der Berliner Audioschmiede Teufel, die für kraftvollen und präzisen Sound stehen.",
+        "publish": false,
+        "publishAt": "2025-11-14T08:00:00.000Z"
+      },
+      {
+        "slug": "beyerdynamic-kopfhoerer",
+        "name": "Beyerdynamic Kopfhörer",
+        "categoryNameCanonical": "Beyerdynamic Kopfhörer",
+        "description": "Entdecken Sie hochwertige Kopfhörer von Beyerdynamic, handgefertigt in Deutschland und geschätzt von Profis.",
+        "publish": false,
+        "publishAt": "2025-11-14T08:00:00.000Z"
+      },
+      {
+        "slug": "audio-technica-kopfhoerer",
+        "name": "Audio-Technica Kopfhörer",
+        "categoryNameCanonical": "Audio-Technica Kopfhörer",
+        "description": "Professionelle und audiophile Kopfhörer von Audio-Technica mit detailreichem und klarem Klang.",
+        "publish": false,
+        "publishAt": "2025-11-14T08:00:00.000Z"
+      },
+      {
+        "slug": "philips-kopfhoerer",
+        "name": "Philips Kopfhörer",
+        "categoryNameCanonical": "Philips Kopfhörer",
+        "description": "Eine breite Palette an Kopfhörern von Philips für den täglichen Gebrauch, Sport und Hi-Fi-Genuss.",
+        "publish": false,
+        "publishAt": "2025-11-14T08:00:00.000Z"
       }
     ],
     "publish": false,
     "publishAt": "2025-11-12T08:00:00.000Z"
   },
   {
-    "slug": "airfryer-teile-und-zubehoer",
-    "name": "Teile und Zubehör",
-    "categoryNameCanonical": "Teile und Zubehör",
-    "description": "Erweitern Sie die Möglichkeiten Ihres Airfryers mit praktischem Zubehör, von Backformen bis hin zu Ersatzteilen.",
+    "slug": "kopfhoerer-nach-preis",
+    "name": "Nach Preis",
+    "categoryNameCanonical": "Nach Preis",
+    "description": "Filtern Sie Kopfhörer nach Ihrem Budget. Von preisgünstigen Einsteigermodellen bis hin zu Premium-High-End-Geräten.",
     "subcategories": [
       {
-        "slug": "zubehoer-sets-fuer-airfryer",
-        "name": "Zubehör-Sets für Airfryer",
-        "categoryNameCanonical": "Zubehör-Sets für Airfryer",
-        "description": "Komplette Sets mit den wichtigsten Zubehörteilen wie Grillrost, Backform und Silikonmatte.",
-        "publish": false,
-        "publishAt": "2025-11-13T08:00:00.000Z"
-      },
-      {
-        "slug": "silikonformen-fuer-airfryer",
-        "name": "Silikonformen für Airfryer",
-        "categoryNameCanonical": "Silikonformen für Airfryer",
-        "description": "Wiederverwendbare Silikoneinsätze, die die Reinigung erleichtern und als Ersatz für Backpapier dienen.",
-        "publish": false,
-        "publishAt": "2025-11-13T08:00:00.000Z"
-      },
-      {
-        "slug": "backpapier-fuer-airfryer",
-        "name": "Backpapier für Airfryer",
-        "categoryNameCanonical": "Backpapier für Airfryer",
-        "description": "Vorgeschnittene, runde oder eckige Backpapiereinlagen mit Löchern für optimale Luftzirkulation.",
+        "slug": "kopfhoerer-unter-30",
+        "name": "Kopfhörer unter 30€",
+        "categoryNameCanonical": "Kopfhörer unter 30€",
+        "description": "Finden Sie günstige Kopfhörer für den alltäglichen Gebrauch und als preiswerte Ersatzoption.",
+        "priceRange": {
+          "lowPrice": 0,
+          "highPrice": 3000
+        },
         "publish": false,
         "publishAt": "2025-11-14T08:00:00.000Z"
       },
       {
-        "slug": "gitter-roste-fuer-airfryer",
-        "name": "Gitter & Roste für Airfryer",
-        "categoryNameCanonical": "Gitter & Roste für Airfryer",
-        "description": "Erhöhungsgitter zum Garen auf zwei Ebenen, um die Kapazität Ihrer Heißluftfritteuse zu verdoppeln.",
+        "slug": "kopfhoerer-30-50",
+        "name": "Kopfhörer 30€-50€",
+        "categoryNameCanonical": "Kopfhörer 30€-50€",
+        "description": "Entdecken Sie Einsteigermodelle mit solider Klangqualität und grundlegenden Funktionen.",
+        "priceRange": {
+          "lowPrice": 3000,
+          "highPrice": 5000
+        },
         "publish": false,
         "publishAt": "2025-11-14T08:00:00.000Z"
       },
       {
-        "slug": "backformen-fuer-airfryer",
-        "name": "Backformen für Airfryer",
-        "categoryNameCanonical": "Backformen für Airfryer",
-        "description": "Kleine Kuchen-, Brot- oder Auflaufformen, die perfekt in den Korb Ihres Airfryers passen.",
+        "slug": "kopfhoerer-50-100",
+        "name": "Kopfhörer 50€-100€",
+        "categoryNameCanonical": "Kopfhörer 50€-100€",
+        "description": "Kopfhörer der Mittelklasse mit gutem Klang, oft mit Bluetooth und weiteren Features.",
+        "priceRange": {
+          "lowPrice": 5000,
+          "highPrice": 10000
+        },
         "publish": false,
-        "publishAt": "2025-11-14T08:00:00.000Z"
+        "publishAt": "2025-11-15T08:00:00.000Z"
       },
       {
-        "slug": "abdeckungen-fuer-airfryer",
-        "name": "Abdeckungen für Airfryer",
-        "categoryNameCanonical": "Abdeckungen für Airfryer",
-        "description": "Staubschutzhauben zur Abdeckung Ihres Geräts, wenn es nicht in Gebrauch ist.",
+        "slug": "kopfhoerer-100-200",
+        "name": "Kopfhörer 100€-200€",
+        "categoryNameCanonical": "Kopfhörer 100€-200€",
+        "description": "Hochwertige Kopfhörer mit fortschrittlichen Funktionen wie Noise Cancelling und langer Akkulaufzeit.",
+        "priceRange": {
+          "lowPrice": 10000,
+          "highPrice": 20000
+        },
         "publish": false,
-        "publishAt": "2025-11-14T08:00:00.000Z"
+        "publishAt": "2025-11-15T08:00:00.000Z"
       },
       {
-        "slug": "kochbuecher-fuer-airfryer",
-        "name": "Kochbücher für Airfryer",
-        "categoryNameCanonical": "Kochbücher für Airfryer",
-        "description": "Finden Sie Inspiration und neue Rezepte speziell für die Zubereitung in der Heißluftfritteuse.",
+        "slug": "kopfhoerer-200-400",
+        "name": "Kopfhörer 200€-400€",
+        "categoryNameCanonical": "Kopfhörer 200€-400€",
+        "description": "Premium-Kopfhörer von Top-Marken mit exzellentem Sound, Komfort und modernster Technologie.",
+        "priceRange": {
+          "lowPrice": 20000,
+          "highPrice": 40000
+        },
         "publish": false,
-        "publishAt": "2025-11-14T08:00:00.000Z"
+        "publishAt": "2025-11-15T08:00:00.000Z"
       },
       {
-        "slug": "spruehflaschen-fuer-oel-fuer-airfryer",
-        "name": "Ölsprühflaschen für Airfryer",
-        "categoryNameCanonical": "Ölsprühflaschen für Airfryer",
-        "description": "Sprüher für das sparsame und gleichmäßige Auftragen von Öl auf Ihre Speisen.",
-        "publish": false,
-        "publishAt": "2025-11-14T08:00:00.000Z"
-      },
-      {
-        "slug": "ersatzkoerbe-fuer-airfryer",
-        "name": "Ersatzkörbe für Airfryer",
-        "categoryNameCanonical": "Ersatzkörbe für Airfryer",
-        "description": "Originale oder kompatible Ersatz-Frittierkörbe und -schubladen für Ihr Modell.",
-        "publish": false,
-        "publishAt": "2025-11-14T08:00:00.000Z"
-      },
-      {
-        "slug": "trennstege-fuer-airfryer",
-        "name": "Trennstege für Airfryer",
-        "categoryNameCanonical": "Trennstege für Airfryer",
-        "description": "Teiler zur Unterteilung des Garkorbs, um verschiedene Lebensmittel gleichzeitig zu garen, ohne dass sie sich vermischen.",
+        "slug": "kopfhoerer-ueber-400",
+        "name": "Kopfhörer über 400€",
+        "categoryNameCanonical": "Kopfhörer über 400€",
+        "description": "High-End und audiophile Kopfhörer für anspruchsvollste Hörer und professionelle Anwendungen.",
+        "priceRange": {
+          "lowPrice": 40000,
+          "highPrice": null
+        },
         "publish": false,
         "publishAt": "2025-11-15T08:00:00.000Z"
       }
     ],
     "publish": false,
-    "publishAt": "2025-11-13T08:00:00.000Z"
+    "publishAt": "2025-11-14T08:00:00.000Z"
   },
   {
-    "slug": "airfryer-nach-verwendung",
-    "name": "Nach Verwendung",
-    "categoryNameCanonical": "Nach Verwendung",
-    "description": "Finden Sie den richtigen Airfryer für Ihren Lebensstil und Ihre Kochgewohnheiten.",
+    "slug": "teile-und-zubehoer-fuer-kopfhoerer",
+    "name": "Teile und Zubehör",
+    "categoryNameCanonical": "Teile und Zubehör",
+    "description": "Alles, was Sie für Ihre Kopfhörer benötigen: von Ersatzteilen wie Ohrpolstern und Kabeln bis hin zu praktischem Zubehör.",
     "subcategories": [
       {
-        "slug": "airfryer-fuer-familien",
-        "name": "Airfryer für Familien",
-        "categoryNameCanonical": "Airfryer für Familien",
-        "description": "Große Modelle mit hohem Fassungsvermögen (ab 5L) oder Doppelkammer-Geräte für komplette Familienmahlzeiten.",
+        "slug": "ersatz-ohrpolster-fur-kopfhorer-fur-kopfhoerer",
+        "name": "Ersatz-Ohrpolster für Kopfhörer für kopfhoerer",
+        "categoryNameCanonical": "Ersatz-Ohrpolster für Kopfhörer für kopfhoerer",
+        "description": "Neue Ohrpolster zur Wiederherstellung des Komforts und der Geräuschisolierung Ihrer Over-Ear- oder On-Ear-Kopfhörer.",
         "publish": false,
         "publishAt": "2025-11-15T08:00:00.000Z"
       },
       {
-        "slug": "airfryer-fuer-singles",
-        "name": "Airfryer für Singles",
-        "categoryNameCanonical": "Airfryer für Singles",
-        "description": "Kompakte und platzsparende Heißluftfritteusen (bis 3L) für schnelle und einfache Einzelportionen.",
+        "slug": "ersatzkabel-fur-kopfhorer-fur-kopfhoerer",
+        "name": "Ersatzkabel für Kopfhörer für kopfhoerer",
+        "categoryNameCanonical": "Ersatzkabel für Kopfhörer für kopfhoerer",
+        "description": "Audiokabel in verschiedenen Längen und mit unterschiedlichen Anschlüssen zum Austausch oder Upgrade.",
         "publish": false,
         "publishAt": "2025-11-15T08:00:00.000Z"
       },
       {
-        "slug": "airfryer-zum-abnehmen",
-        "name": "Airfryer zum Abnehmen",
-        "categoryNameCanonical": "Airfryer zum Abnehmen",
-        "description": "Ideal für die fettarme Zubereitung von Speisen im Rahmen einer gesunden Ernährung oder Diät.",
+        "slug": "transporttaschen-fur-kopfhorer-fur-kopfhoerer",
+        "name": "Transporttaschen für Kopfhörer für kopfhoerer",
+        "categoryNameCanonical": "Transporttaschen für Kopfhörer für kopfhoerer",
+        "description": "Schutzhüllen und Hardcases, um Ihre Kopfhörer sicher auf Reisen und unterwegs zu transportieren.",
         "publish": false,
-        "publishAt": "2025-11-15T08:00:00.000Z"
+        "publishAt": "2025-11-16T08:00:00.000Z"
       },
       {
-        "slug": "airfryer-fuer-camping",
-        "name": "Airfryer für Camping",
-        "categoryNameCanonical": "Airfryer für Camping",
-        "description": "Kleine, leichte und robuste Modelle, die sich gut für den Einsatz im Wohnmobil oder beim Campen eignen.",
+        "slug": "kopfhorerstander-fur-kopfhoerer",
+        "name": "Kopfhörerständer für kopfhoerer",
+        "categoryNameCanonical": "Kopfhörerständer für kopfhoerer",
+        "description": "Stilvolle Halterungen und Ständer zur sicheren und ordentlichen Aufbewahrung Ihrer Kopfhörer auf dem Schreibtisch.",
         "publish": false,
-        "publishAt": "2025-11-15T08:00:00.000Z"
+        "publishAt": "2025-11-16T08:00:00.000Z"
       },
       {
-        "slug": "airfryer-fuer-studenten",
-        "name": "Airfryer für Studenten",
-        "categoryNameCanonical": "Airfryer für Studenten",
-        "description": "Preiswerte und kompakte All-in-One-Geräte für die schnelle und unkomplizierte Küche im Studentenwohnheim.",
+        "slug": "kopfhorerverstarker-fur-kopfhoerer",
+        "name": "Kopfhörerverstärker für kopfhoerer",
+        "categoryNameCanonical": "Kopfhörerverstärker für kopfhoerer",
+        "description": "Geräte zur Verbesserung der Klangqualität und zur Erhöhung der Lautstärke, insbesondere für High-End-Kopfhörer.",
         "publish": false,
-        "publishAt": "2025-11-15T08:00:00.000Z"
+        "publishAt": "2025-11-16T08:00:00.000Z"
       },
       {
-        "slug": "airfryer-fuer-berufstaetige",
-        "name": "Airfryer für Berufstätige",
-        "categoryNameCanonical": "Airfryer für Berufstätige",
-        "description": "Schnelle und effiziente Modelle, ideal für die Zubereitung gesunder Mahlzeiten nach einem langen Arbeitstag.",
+        "slug": "flugzeugadapter-fur-kopfhorer-fur-kopfhoerer",
+        "name": "Flugzeugadapter für Kopfhörer für kopfhoerer",
+        "categoryNameCanonical": "Flugzeugadapter für Kopfhörer für kopfhoerer",
+        "description": "Adapter, um Ihre Kopfhörer mit dem In-Flight-Entertainment-System im Flugzeug zu verbinden.",
+        "publish": false,
+        "publishAt": "2025-11-16T08:00:00.000Z"
+      },
+      {
+        "slug": "klinkensplitter-fur-kopfhorer-fur-kopfhoerer",
+        "name": "Klinkensplitter für Kopfhörer für kopfhoerer",
+        "categoryNameCanonical": "Klinkensplitter für Kopfhörer für kopfhoerer",
+        "description": "Adapter zum Anschluss von zwei Kopfhörern an eine einzige Audioquelle, um Musik gemeinsam zu hören.",
+        "publish": false,
+        "publishAt": "2025-11-16T08:00:00.000Z"
+      },
+      {
+        "slug": "silikonhullen-fur-kopfhorer-cases-fur-kopfhoerer",
+        "name": "Silikonhüllen für Kopfhörer-Cases für kopfhoerer",
+        "categoryNameCanonical": "Silikonhüllen für Kopfhörer-Cases für kopfhoerer",
+        "description": "Schutzhüllen für die Ladecases von True-Wireless-Earbuds zum Schutz vor Kratzern und Stößen.",
         "publish": false,
         "publishAt": "2025-11-16T08:00:00.000Z"
       }
@@ -494,64 +534,56 @@
     "publishAt": "2025-11-15T08:00:00.000Z"
   },
   {
-    "slug": "airfryer-nach-material-und-farbe",
-    "name": "Nach Material & Farbe",
-    "categoryNameCanonical": "Nach Material & Farbe",
-    "description": "Wählen Sie einen Airfryer, der nicht nur funktional ist, sondern auch optisch perfekt in Ihre Küche passt.",
+    "slug": "kopfhoerer-nach-stil",
+    "name": "Nach Stil",
+    "categoryNameCanonical": "Nach Stil",
+    "description": "Wählen Sie Ihre Kopfhörer nach Farbe und Design, um Ihren persönlichen Stil zu unterstreichen.",
     "subcategories": [
       {
-        "slug": "airfryer-edelstahl",
-        "name": "Airfryer aus Edelstahl",
-        "categoryNameCanonical": "Airfryer aus Edelstahl",
-        "description": "Robuste und langlebige Modelle mit einem modernen, professionellen Look.",
-        "publish": false,
-        "publishAt": "2025-11-16T08:00:00.000Z"
-      },
-      {
-        "slug": "airfryer-schwarz",
-        "name": "Airfryer Schwarz",
-        "categoryNameCanonical": "Airfryer Schwarz",
-        "description": "Klassische und elegante schwarze Heißluftfritteusen, die in jede Küche passen.",
-        "publish": false,
-        "publishAt": "2025-11-16T08:00:00.000Z"
-      },
-      {
-        "slug": "airfryer-weiss",
-        "name": "Airfryer Weiß",
-        "categoryNameCanonical": "Airfryer Weiß",
-        "description": "Helle und freundliche weiße Modelle für ein sauberes und modernes Küchendesign.",
-        "publish": false,
-        "publishAt": "2025-11-16T08:00:00.000Z"
-      },
-      {
-        "slug": "airfryer-keramikbeschichtung",
-        "name": "Airfryer mit Keramikbeschichtung",
-        "categoryNameCanonical": "Airfryer mit Keramikbeschichtung",
-        "description": "Geräte mit einer kratzfesten und leicht zu reinigenden Keramik-Antihaftbeschichtung.",
-        "publish": false,
-        "publishAt": "2025-11-16T08:00:00.000Z"
-      },
-      {
-        "slug": "airfryer-rot",
-        "name": "Airfryer Rot",
-        "categoryNameCanonical": "Airfryer Rot",
-        "description": "Setzen Sie einen farblichen Akzent in Ihrer Küche mit einem Airfryer in einem kräftigen Rotton.",
-        "publish": false,
-        "publishAt": "2025-11-16T08:00:00.000Z"
-      },
-      {
-        "slug": "airfryer-creme-beige",
-        "name": "Airfryer Creme / Beige",
-        "categoryNameCanonical": "Airfryer Creme / Beige",
-        "description": "Heißluftfritteusen in sanften Creme- oder Beigetönen für einen warmen und wohnlichen Look.",
+        "slug": "schwarze-kopfhoerer",
+        "name": "Schwarze Kopfhörer",
+        "categoryNameCanonical": "Schwarze Kopfhörer",
+        "description": "Klassische und vielseitige Kopfhörer in Schwarz, passend zu jedem Outfit und Gerät.",
         "publish": false,
         "publishAt": "2025-11-17T08:00:00.000Z"
       },
       {
-        "slug": "airfryer-grau-anthrazit",
-        "name": "Airfryer Grau / Anthrazit",
-        "categoryNameCanonical": "Airfryer Grau / Anthrazit",
-        "description": "Moderne und zeitlose Geräte in verschiedenen Grau- und Anthrazittönen.",
+        "slug": "weisse-kopfhoerer",
+        "name": "Weiße Kopfhörer",
+        "categoryNameCanonical": "Weiße Kopfhörer",
+        "description": "Moderne und stilvolle Kopfhörer in Weiß für einen sauberen und minimalistischen Look.",
+        "publish": false,
+        "publishAt": "2025-11-17T08:00:00.000Z"
+      },
+      {
+        "slug": "blaue-kopfhoerer",
+        "name": "Blaue Kopfhörer",
+        "categoryNameCanonical": "Blaue Kopfhörer",
+        "description": "Setzen Sie ein farbliches Statement mit Kopfhörern in verschiedenen Blautönen.",
+        "publish": false,
+        "publishAt": "2025-11-17T08:00:00.000Z"
+      },
+      {
+        "slug": "rote-kopfhoerer",
+        "name": "Rote Kopfhörer",
+        "categoryNameCanonical": "Rote Kopfhörer",
+        "description": "Auffällige und energiegeladene Kopfhörer in Rot für einen dynamischen Auftritt.",
+        "publish": false,
+        "publishAt": "2025-11-17T08:00:00.000Z"
+      },
+      {
+        "slug": "silberne-kopfhoerer",
+        "name": "Silberne Kopfhörer",
+        "categoryNameCanonical": "Silberne Kopfhörer",
+        "description": "Elegante Kopfhörer in Silber oder Grau für einen technisch-modernen Look.",
+        "publish": false,
+        "publishAt": "2025-11-17T08:00:00.000Z"
+      },
+      {
+        "slug": "orange-kopfhoerer",
+        "name": "Orange Kopfhörer",
+        "categoryNameCanonical": "Orange Kopfhörer",
+        "description": "Lebhafte und einzigartige Kopfhörer in Orange für alle, die sich von der Masse abheben wollen.",
         "publish": false,
         "publishAt": "2025-11-17T08:00:00.000Z"
       }
