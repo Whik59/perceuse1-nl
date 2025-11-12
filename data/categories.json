@@ -1,63 +1,87 @@
 [
   {
-    "slug": "kinderwagen-nach-typ",
+    "slug": "drohne-nach-typ",
     "name": "Nach Typ",
     "categoryNameCanonical": "Nach Typ",
-    "description": "Finden Sie den perfekten Kinderwagen-Typ, der Ihren Bedürfnissen entspricht, von Kombikinderwagen bis zu leichten Buggys.",
+    "description": "Klassifizierung von Drohnen basierend auf ihrer Bauart, Konfiguration und dem primären Einsatzzweck.",
     "subcategories": [
       {
-        "slug": "kombikinderwagen",
-        "name": "Kombikinderwagen",
-        "categoryNameCanonical": "Kombikinderwagen",
-        "description": "Multifunktionale Kinderwagen, die von Geburt an mit Babywanne und später als Sportwagen genutzt werden können.",
+        "slug": "kameradrohne",
+        "name": "Kameradrohne",
+        "categoryNameCanonical": "Kameradrohne",
+        "description": "Drohnen, die speziell für hochwertige Luftbild- und Videoaufnahmen konzipiert sind, oft mit stabilisierten Kameras.",
         "publish": false,
         "publishAt": "2025-11-03T08:00:00.000Z"
       },
       {
-        "slug": "buggys-sportwagen",
-        "name": "Buggys & Sportwagen",
-        "categoryNameCanonical": "Buggys & Sportwagen",
-        "description": "Leichte und wendige Buggys, ideal für Kleinkinder, Reisen und den Stadtgebrauch.",
+        "slug": "fpv-drohne",
+        "name": "FPV Drohne",
+        "categoryNameCanonical": "FPV Drohne",
+        "description": "Drohnen für ein immersives Flugerlebnis aus der Ich-Perspektive (First Person View) mithilfe einer Videobrille.",
         "publish": false,
         "publishAt": "2025-11-03T08:00:00.000Z"
       },
       {
-        "slug": "geschwisterwagen-zwillingswagen",
-        "name": "Geschwisterwagen & Zwillingswagen",
-        "categoryNameCanonical": "Geschwisterwagen & Zwillingswagen",
-        "description": "Doppelkinderwagen für Zwillinge oder Geschwister unterschiedlichen Alters, nebeneinander oder hintereinander.",
+        "slug": "renndrohne",
+        "name": "Renndrohne",
+        "categoryNameCanonical": "Renndrohne",
+        "description": "Kleine, schnelle und wendige Drohnen, die für Hochgeschwindigkeitsrennen und akrobatische Manöver gebaut wurden.",
         "publish": false,
         "publishAt": "2025-11-03T08:00:00.000Z"
       },
       {
-        "slug": "reisesysteme-kinderwagen",
-        "name": "Reisesysteme",
-        "categoryNameCanonical": "Reisesysteme",
-        "description": "Sets bestehend aus Kinderwagengestell, Babyschale und oft auch Babywanne für maximale Flexibilität unterwegs.",
+        "slug": "spielzeugdrohne",
+        "name": "Spielzeugdrohne",
+        "categoryNameCanonical": "Spielzeugdrohne",
+        "description": "Einfach zu bedienende und robuste Drohnen für Kinder und Einsteiger, ideal zum Erlernen der Grundlagen.",
         "publish": false,
         "publishAt": "2025-11-03T08:00:00.000Z"
       },
       {
-        "slug": "jogger-kinderwagen",
-        "name": "Jogger-Kinderwagen",
-        "categoryNameCanonical": "Jogger-Kinderwagen",
-        "description": "Sportliche Dreirad-Kinderwagen für aktive Eltern, geeignet zum Joggen und für unebenes Gelände.",
+        "slug": "gps-drohne",
+        "name": "GPS Drohne",
+        "categoryNameCanonical": "GPS Drohne",
+        "description": "Drohnen mit GPS-Modul für stabilen Schwebeflug, präzise Positionierung und automatisierte Flugfunktionen wie Return-to-Home.",
         "publish": false,
         "publishAt": "2025-11-03T08:00:00.000Z"
       },
       {
-        "slug": "klassische-kinderwagen",
-        "name": "Klassische Kinderwagen",
-        "categoryNameCanonical": "Klassische Kinderwagen",
-        "description": "Traditionelle und oft retro-designte Kinderwagen mit großen Rädern und ausgezeichneter Federung.",
+        "slug": "brushless-drohne",
+        "name": "Brushless Drohne",
+        "categoryNameCanonical": "Brushless Drohne",
+        "description": "Drohnen mit bürstenlosen Motoren, die mehr Leistung, Effizienz und eine längere Lebensdauer bieten.",
         "publish": false,
         "publishAt": "2025-11-03T08:00:00.000Z"
       },
       {
-        "slug": "kinderwagen-3-in-1",
-        "name": "3-in-1 Kinderwagen",
-        "categoryNameCanonical": "3-in-1 Kinderwagen",
-        "description": "All-in-One-Lösungen, die Babywanne, Sportsitz und eine kompatible Babyschale kombinieren.",
+        "slug": "quadrocopter",
+        "name": "Quadrocopter",
+        "categoryNameCanonical": "Quadrocopter",
+        "description": "Die gängigste Drohnenart mit vier Rotoren, die eine gute Balance zwischen Stabilität und Agilität bietet.",
+        "publish": false,
+        "publishAt": "2025-11-04T08:00:00.000Z"
+      },
+      {
+        "slug": "hexacopter",
+        "name": "Hexacopter",
+        "categoryNameCanonical": "Hexacopter",
+        "description": "Drohnen mit sechs Rotoren für erhöhte Stabilität und Tragfähigkeit, oft im professionellen Bereich eingesetzt.",
+        "publish": false,
+        "publishAt": "2025-11-04T08:00:00.000Z"
+      },
+      {
+        "slug": "unterwasserdrohne",
+        "name": "Unterwasserdrohne",
+        "categoryNameCanonical": "Unterwasserdrohne",
+        "description": "Tauchfähige Drohnen zur Erkundung und Aufnahme von Unterwasserwelten.",
+        "publish": false,
+        "publishAt": "2025-11-04T08:00:00.000Z"
+      },
+      {
+        "slug": "drohnen-bausatz",
+        "name": "Drohnen-Bausatz (DIY)",
+        "categoryNameCanonical": "Drohnen-Bausatz (DIY)",
+        "description": "Sets zum Selbstbauen einer Drohne, ideal für Bastler und Technikbegeisterte.",
         "publish": false,
         "publishAt": "2025-11-04T08:00:00.000Z"
       }
@@ -66,270 +90,252 @@
     "publishAt": "2025-11-03T08:00:00.000Z"
   },
   {
-    "slug": "kinderwagen-nach-kapazitaet",
-    "name": "Nach Kapazität",
-    "categoryNameCanonical": "Nach Kapazität",
-    "description": "Wählen Sie Ihren Kinderwagen basierend auf der Anzahl der Kinder, die Sie transportieren möchten.",
+    "slug": "drohne-nach-groesse",
+    "name": "Nach Größe",
+    "categoryNameCanonical": "Nach Größe",
+    "description": "Auswahl von Drohnen basierend auf ihrer physischen Größe, ihrem Gewicht und ihrer Portabilität.",
     "subcategories": [
       {
-        "slug": "kinderwagen-fuer-ein-kind",
-        "name": "Kinderwagen für ein Kind",
-        "categoryNameCanonical": "Kinderwagen für ein Kind",
-        "description": "Standard-Kinderwagen, konzipiert für den Transport eines einzelnen Kindes.",
+        "slug": "mini-drohne",
+        "name": "Mini Drohne",
+        "categoryNameCanonical": "Mini Drohne",
+        "description": "Sehr kleine und leichte Drohnen, oft unter 250g, ideal für den Innenbereich und unterwegs.",
         "publish": false,
         "publishAt": "2025-11-04T08:00:00.000Z"
       },
       {
-        "slug": "kinderwagen-fuer-zwei-kinder",
-        "name": "Kinderwagen für zwei Kinder",
-        "categoryNameCanonical": "Kinderwagen für zwei Kinder",
-        "description": "Lösungen für den Transport von zwei Kindern, sei es als Zwillings- oder Geschwisterwagen.",
+        "slug": "nano-drohne",
+        "name": "Nano Drohne",
+        "categoryNameCanonical": "Nano Drohne",
+        "description": "Extrem kleine, handtellergroße Drohnen, die hauptsächlich zum Spaß und für den Flug in Innenräumen gedacht sind.",
         "publish": false,
         "publishAt": "2025-11-04T08:00:00.000Z"
       },
       {
-        "slug": "kinderwagen-fuer-zwillinge",
-        "name": "Kinderwagen für Zwillinge",
-        "categoryNameCanonical": "Kinderwagen für Zwillinge",
-        "description": "Speziell entwickelte Kinderwagen für Zwillinge mit zwei Sitzen oder Babywannen nebeneinander.",
+        "slug": "faltbare-drohne",
+        "name": "Faltbare Drohne",
+        "categoryNameCanonical": "Faltbare Drohne",
+        "description": "Drohnen mit einklappbaren Armen für maximale Portabilität und einfachen Transport.",
         "publish": false,
-        "publishAt": "2025-11-04T08:00:00.000Z"
+        "publishAt": "2025-11-05T08:00:00.000Z"
       },
       {
-        "slug": "kinderwagen-fuer-geschwister",
-        "name": "Kinderwagen für Geschwister",
-        "categoryNameCanonical": "Kinderwagen für Geschwister",
-        "description": "Flexible Kinderwagen für Kinder unterschiedlichen Alters, oft mit Tandem-Anordnung der Sitze.",
+        "slug": "kleine-drohne",
+        "name": "Kleine Drohne",
+        "categoryNameCanonical": "Kleine Drohne",
+        "description": "Kompakte Drohnen, die ein gutes Gleichgewicht zwischen Portabilität und Flugleistung bieten.",
         "publish": false,
-        "publishAt": "2025-11-04T08:00:00.000Z"
+        "publishAt": "2025-11-05T08:00:00.000Z"
       },
       {
-        "slug": "erweiterbare-kinderwagen",
-        "name": "Erweiterbare Kinderwagen",
-        "categoryNameCanonical": "Erweiterbare Kinderwagen",
-        "description": "Kinderwagen, die von einem Einzel- zu einem Geschwisterwagen umgebaut werden können.",
+        "slug": "mittelgrosse-drohne",
+        "name": "Mittelgroße Drohne",
+        "categoryNameCanonical": "Mittelgroße Drohne",
+        "description": "Standardgroße Drohnen für Hobby- und semiprofessionelle Anwendungen mit erweiterten Funktionen.",
         "publish": false,
-        "publishAt": "2025-11-04T08:00:00.000Z"
+        "publishAt": "2025-11-05T08:00:00.000Z"
+      },
+      {
+        "slug": "grosse-drohne",
+        "name": "Große Drohne",
+        "categoryNameCanonical": "Große Drohne",
+        "description": "Größere Drohnen für professionelle Einsätze, die schwere Kameras oder andere Nutzlasten tragen können.",
+        "publish": false,
+        "publishAt": "2025-11-05T08:00:00.000Z"
       }
     ],
     "publish": false,
     "publishAt": "2025-11-04T08:00:00.000Z"
   },
   {
-    "slug": "kinderwagen-nach-funktionen",
+    "slug": "drohne-nach-funktionen",
     "name": "Nach Funktionen",
     "categoryNameCanonical": "Nach Funktionen",
-    "description": "Filtern Sie Kinderwagen nach spezifischen Merkmalen und Funktionen für mehr Komfort und Sicherheit.",
+    "description": "Filtern Sie Drohnen nach spezifischen technischen Merkmalen und intelligenten Flugmodi.",
     "subcategories": [
       {
-        "slug": "all-terrain-kinderwagen",
-        "name": "All-Terrain-Kinderwagen",
-        "categoryNameCanonical": "All-Terrain-Kinderwagen",
-        "description": "Robuste Kinderwagen mit großen, oft luftgefüllten Reifen für jedes Gelände, von Stadt bis Landweg.",
+        "slug": "drohne-mit-kamera-4k",
+        "name": "Drohne mit 4K Kamera",
+        "categoryNameCanonical": "Drohne mit 4K Kamera",
+        "description": "Drohnen, die in der Lage sind, ultrahochauflösende 4K-Videos aufzunehmen.",
         "publish": false,
         "publishAt": "2025-11-05T08:00:00.000Z"
       },
       {
-        "slug": "kompakte-kinderwagen",
-        "name": "Kompakte Kinderwagen",
-        "categoryNameCanonical": "Kompakte Kinderwagen",
-        "description": "Leicht zusammenklappbare und platzsparende Kinderwagen, ideal für die Reise und kleine Kofferräume.",
+        "slug": "drohne-mit-hinderniserkennung",
+        "name": "Drohne mit Hinderniserkennung",
+        "categoryNameCanonical": "Drohne mit Hinderniserkennung",
+        "description": "Ausgestattet mit Sensoren, um Hindernissen automatisch auszuweichen und Kollisionen zu vermeiden.",
         "publish": false,
         "publishAt": "2025-11-05T08:00:00.000Z"
       },
       {
-        "slug": "leichte-kinderwagen",
-        "name": "Leichte Kinderwagen",
-        "categoryNameCanonical": "Leichte Kinderwagen",
-        "description": "Kinderwagen mit geringem Gewicht für einfaches Tragen und Manövrieren.",
-        "publish": false,
-        "publishAt": "2025-11-05T08:00:00.000Z"
-      },
-      {
-        "slug": "kinderwagen-mit-federung",
-        "name": "Kinderwagen mit Federung",
-        "categoryNameCanonical": "Kinderwagen mit Federung",
-        "description": "Modelle mit fortschrittlicher Federung für eine besonders sanfte Fahrt auf unebenem Untergrund.",
-        "publish": false,
-        "publishAt": "2025-11-05T08:00:00.000Z"
-      },
-      {
-        "slug": "kinderwagen-mit-umsetzbarer-sitzeinheit",
-        "name": "Kinderwagen mit umsetzbarer Sitzeinheit",
-        "categoryNameCanonical": "Kinderwagen mit umsetzbarer Sitzeinheit",
-        "description": "Kinderwagen, bei denen der Sitz sowohl in als auch gegen die Fahrtrichtung montiert werden kann.",
-        "publish": false,
-        "publishAt": "2025-11-05T08:00:00.000Z"
-      },
-      {
-        "slug": "kinderwagen-mit-babyschale",
-        "name": "Kinderwagen mit Babyschale",
-        "categoryNameCanonical": "Kinderwagen mit Babyschale",
-        "description": "Komplettsets, die eine passende Babyschale für das Auto beinhalten.",
-        "publish": false,
-        "publishAt": "2025-11-05T08:00:00.000Z"
-      },
-      {
-        "slug": "kinderwagen-mit-schwenkraedern",
-        "name": "Kinderwagen mit Schwenkrädern",
-        "categoryNameCanonical": "Kinderwagen mit Schwenkrädern",
-        "description": "Wendige Modelle mit feststellbaren 360-Grad-Schwenkrädern vorne für müheloses Navigieren.",
+        "slug": "drohne-mit-follow-me-funktion",
+        "name": "Drohne mit Follow-Me-Funktion",
+        "categoryNameCanonical": "Drohne mit Follow-Me-Funktion",
+        "description": "Drohnen, die einem sich bewegenden Motiv (z.B. einer Person) automatisch folgen können.",
         "publish": false,
         "publishAt": "2025-11-06T08:00:00.000Z"
+      },
+      {
+        "slug": "drohne-mit-langer-flugzeit",
+        "name": "Drohne mit langer Flugzeit",
+        "categoryNameCanonical": "Drohne mit langer Flugzeit",
+        "description": "Modelle mit optimierten Akkus für Flugzeiten von über 25-30 Minuten pro Ladung.",
+        "publish": false,
+        "publishAt": "2025-11-06T08:00:00.000Z"
+      },
+      {
+        "slug": "drohne-mit-gestensteuerung",
+        "name": "Drohne mit Gestensteuerung",
+        "categoryNameCanonical": "Drohne mit Gestensteuerung",
+        "description": "Steuern Sie die Drohne oder lösen Sie Aufnahmen durch einfache Handgesten aus.",
+        "publish": false,
+        "publishAt": "2025-11-06T08:00:00.000Z"
+      },
+      {
+        "slug": "drohne-mit-bildschirm-controller",
+        "name": "Drohne mit Bildschirm im Controller",
+        "categoryNameCanonical": "Drohne mit Bildschirm im Controller",
+        "description": "Fernsteuerungen mit integriertem Display, sodass kein Smartphone oder Tablet benötigt wird.",
+        "publish": false,
+        "publishAt": "2025-11-06T08:00:00.000Z"
+      },
+      {
+        "slug": "drohne-mit-abwurfsystem",
+        "name": "Drohne mit Abwurfsystem",
+        "categoryNameCanonical": "Drohne mit Abwurfsystem",
+        "description": "Drohnen, die mit einem Mechanismus zum Transportieren und Abwerfen kleiner Gegenstände ausgestattet sind.",
+        "publish": false,
+        "publishAt": "2025-11-06T08:00:00.000Z"
+      },
+      {
+        "slug": "drohne-mit-waermebildkamera",
+        "name": "Drohne mit Wärmebildkamera",
+        "categoryNameCanonical": "Drohne mit Wärmebildkamera",
+        "description": "Spezialisierte Drohnen für Inspektionen, Suche und Rettung, die Wärmesignaturen sichtbar machen.",
+        "publish": false,
+        "publishAt": "2025-11-06T08:00:00.000Z"
+      },
+      {
+        "slug": "wasserdichte-drohne",
+        "name": "Wasserdichte Drohne",
+        "categoryNameCanonical": "Wasserdichte Drohne",
+        "description": "Drohnen, die gegen Regen und Spritzwasser geschützt sind oder sogar auf dem Wasser landen können.",
+        "publish": false,
+        "publishAt": "2025-11-06T08:00:00.000Z"
+      },
+      {
+        "slug": "drohne-mit-langer-reichweite",
+        "name": "Drohne mit langer Reichweite",
+        "categoryNameCanonical": "Drohne mit langer Reichweite",
+        "description": "Modelle mit fortschrittlicher Übertragungstechnologie für eine stabile Verbindung über mehrere Kilometer.",
+        "publish": false,
+        "publishAt": "2025-11-07T08:00:00.000Z"
       }
     ],
     "publish": false,
     "publishAt": "2025-11-05T08:00:00.000Z"
   },
   {
-    "slug": "kinderwagen-nach-marke",
-    "name": "Nach Marke",
-    "categoryNameCanonical": "Nach Marke",
-    "description": "Entdecken Sie Kinderwagen von führenden und beliebten Marken.",
-    "subcategories": [
-      {
-        "slug": "lg-kinderwagen",
-        "name": "LG Kinderwagen",
-        "categoryNameCanonical": "LG Kinderwagen",
-        "description": "Entdecken Sie das Kinderwagen-Sortiment von LG.",
-        "publish": false,
-        "publishAt": "2025-11-06T08:00:00.000Z"
-      },
-      {
-        "slug": "abc-design-kinderwagen",
-        "name": "ABC Design Kinderwagen",
-        "categoryNameCanonical": "ABC Design Kinderwagen",
-        "description": "Finden Sie beliebte und zuverlässige Kinderwagen-Modelle von ABC Design.",
-        "publish": false,
-        "publishAt": "2025-11-06T08:00:00.000Z"
-      },
-      {
-        "slug": "cybex-kinderwagen",
-        "name": "Cybex Kinderwagen",
-        "categoryNameCanonical": "Cybex Kinderwagen",
-        "description": "Entdecken Sie stilvolle und sichere Premium-Kinderwagen von Cybex.",
-        "publish": false,
-        "publishAt": "2025-11-06T08:00:00.000Z"
-      },
-      {
-        "slug": "bugaboo-kinderwagen",
-        "name": "Bugaboo Kinderwagen",
-        "categoryNameCanonical": "Bugaboo Kinderwagen",
-        "description": "Hochwertige und modulare Kinderwagen von der niederländischen Premium-Marke Bugaboo.",
-        "publish": false,
-        "publishAt": "2025-11-06T08:00:00.000Z"
-      },
-      {
-        "slug": "britax-roemer-kinderwagen",
-        "name": "Britax Römer Kinderwagen",
-        "categoryNameCanonical": "Britax Römer Kinderwagen",
-        "description": "Sichere und praktische Kinderwagen und Reisesysteme von Britax Römer.",
-        "publish": false,
-        "publishAt": "2025-11-06T08:00:00.000Z"
-      },
-      {
-        "slug": "chicco-kinderwagen",
-        "name": "Chicco Kinderwagen",
-        "categoryNameCanonical": "Chicco Kinderwagen",
-        "description": "Praktische und erschwingliche Kinderwagen-Lösungen von der italienischen Marke Chicco.",
-        "publish": false,
-        "publishAt": "2025-11-07T08:00:00.000Z"
-      },
-      {
-        "slug": "anex-kinderwagen",
-        "name": "Anex Kinderwagen",
-        "categoryNameCanonical": "Anex Kinderwagen",
-        "description": "Moderne und stilvolle Kinderwagen von Anex, die Design und Funktionalität vereinen.",
-        "publish": false,
-        "publishAt": "2025-11-07T08:00:00.000Z"
-      },
-      {
-        "slug": "doona-kinderwagen",
-        "name": "Doona Kinderwagen",
-        "categoryNameCanonical": "Doona Kinderwagen",
-        "description": "Innovative Babyschalen, die sich mit einem Klick in einen Kinderwagen verwandeln.",
-        "publish": false,
-        "publishAt": "2025-11-07T08:00:00.000Z"
-      },
-      {
-        "slug": "cosatto-kinderwagen",
-        "name": "Cosatto Kinderwagen",
-        "categoryNameCanonical": "Cosatto Kinderwagen",
-        "description": "Auffällige und farbenfrohe Kinderwagen mit einzigartigen Mustern von Cosatto.",
-        "publish": false,
-        "publishAt": "2025-11-07T08:00:00.000Z"
-      },
-      {
-        "slug": "cam-kinderwagen",
-        "name": "Cam Kinderwagen",
-        "categoryNameCanonical": "Cam Kinderwagen",
-        "description": "Italienisches Design und Funktionalität in den Kinderwagen von Cam il mondo del bambino.",
-        "publish": false,
-        "publishAt": "2025-11-07T08:00:00.000Z"
-      }
-    ],
-    "publish": false,
-    "publishAt": "2025-11-06T08:00:00.000Z"
-  },
-  {
-    "slug": "kinderwagen-nach-verwendung",
+    "slug": "drohne-nach-verwendung",
     "name": "Nach Verwendung",
     "categoryNameCanonical": "Nach Verwendung",
-    "description": "Wählen Sie den passenden Kinderwagen für Ihren Lebensstil und spezielle Anforderungen.",
+    "description": "Finden Sie die passende Drohne für Ihren spezifischen Anwendungsfall oder Erfahrungslevel.",
     "subcategories": [
       {
-        "slug": "kinderwagen-fuer-die-stadt",
-        "name": "Kinderwagen für die Stadt",
-        "categoryNameCanonical": "Kinderwagen für die Stadt",
-        "description": "Wendie, leichte und oft kompakte Kinderwagen, perfekt für öffentliche Verkehrsmittel und enge Gehwege.",
+        "slug": "drohne-fuer-anfaenger",
+        "name": "Drohne für Anfänger & Einsteiger",
+        "categoryNameCanonical": "Drohne für Anfänger & Einsteiger",
+        "description": "Einfach zu fliegende, oft preisgünstige und robuste Drohnen, ideal für die ersten Flugversuche.",
         "publish": false,
         "publishAt": "2025-11-07T08:00:00.000Z"
       },
       {
-        "slug": "kinderwagen-fuer-reisen",
-        "name": "Kinderwagen für Reisen",
-        "categoryNameCanonical": "Kinderwagen für Reisen",
-        "description": "Besonders leichte und kompakt faltbare Buggys, die oft als Handgepäck im Flugzeug zugelassen sind.",
+        "slug": "drohne-fuer-kinder",
+        "name": "Drohne für Kinder",
+        "categoryNameCanonical": "Drohne für Kinder",
+        "description": "Besonders sichere und einfach zu steuernde Drohnen mit Schutzvorrichtungen, geeignet für verschiedene Altersgruppen.",
+        "publish": false,
+        "publishAt": "2025-11-07T08:00:00.000Z"
+      },
+      {
+        "slug": "drohne-ab-8-jahre",
+        "name": "Drohne ab 8 Jahre",
+        "categoryNameCanonical": "Drohne ab 8 Jahre",
+        "description": "Einsteigerfreundliche Drohnen, die für Kinder ab 8 Jahren geeignet sind.",
+        "publish": false,
+        "publishAt": "2025-11-07T08:00:00.000Z"
+      },
+      {
+        "slug": "drohne-ab-10-jahre",
+        "name": "Drohne ab 10 Jahre",
+        "categoryNameCanonical": "Drohne ab 10 Jahre",
+        "description": "Drohnen mit etwas mehr Funktionen für Kinder ab 10 Jahren.",
+        "publish": false,
+        "publishAt": "2025-11-07T08:00:00.000Z"
+      },
+      {
+        "slug": "drohne-ab-12-jahre",
+        "name": "Drohne ab 12 Jahre",
+        "categoryNameCanonical": "Drohne ab 12 Jahre",
+        "description": "Fortgeschrittenere Drohnen für Jugendliche ab 12 Jahren, oft mit Kamerafunktionen.",
+        "publish": false,
+        "publishAt": "2025-11-07T08:00:00.000Z"
+      },
+      {
+        "slug": "drohne-fuer-erwachsene",
+        "name": "Drohne für Erwachsene",
+        "categoryNameCanonical": "Drohne für Erwachsene",
+        "description": "Leistungsstarke Drohnen mit fortgeschrittenen Funktionen für Hobbyisten und anspruchsvolle Nutzer.",
         "publish": false,
         "publishAt": "2025-11-08T08:00:00.000Z"
       },
       {
-        "slug": "kinderwagen-fuer-gelaende",
-        "name": "Kinderwagen für Gelände",
-        "categoryNameCanonical": "Kinderwagen für Gelände",
-        "description": "Robuste Kinderwagen mit guter Federung und großen Reifen für Spaziergänge in der Natur und auf unebenen Wegen.",
+        "slug": "drohne-fuer-profis",
+        "name": "Drohne für Profis",
+        "categoryNameCanonical": "Drohne für Profis",
+        "description": "High-End-Drohnen für kommerzielle Anwendungen wie professionelle Filmproduktion, Vermessung oder Inspektionen.",
         "publish": false,
         "publishAt": "2025-11-08T08:00:00.000Z"
       },
       {
-        "slug": "kinderwagen-fuer-neugeborene",
-        "name": "Kinderwagen für Neugeborene",
-        "categoryNameCanonical": "Kinderwagen für Neugeborene",
-        "description": "Modelle mit flacher Liegeposition oder Babywanne, die ab der Geburt geeignet sind.",
+        "slug": "drohne-fuer-fotografie",
+        "name": "Drohne für Fotografie und Video",
+        "categoryNameCanonical": "Drohne für Fotografie und Video",
+        "description": "Drohnen mit hochwertigen Kameras und Gimbals für atemberaubende Luftaufnahmen.",
         "publish": false,
         "publishAt": "2025-11-08T08:00:00.000Z"
       },
       {
-        "slug": "kinderwagen-ab-6-monate",
-        "name": "Kinderwagen ab 6 Monate",
-        "categoryNameCanonical": "Kinderwagen ab 6 Monate",
-        "description": "Buggys und Sportwagen für Babys, die bereits selbstständig sitzen können.",
+        "slug": "drohne-fuer-innenraeume",
+        "name": "Drohne für Innenräume",
+        "categoryNameCanonical": "Drohne für Innenräume",
+        "description": "Kleine, leichte Drohnen mit Propellerschutz, die sicher in geschlossenen Räumen geflogen werden können.",
         "publish": false,
         "publishAt": "2025-11-08T08:00:00.000Z"
       },
       {
-        "slug": "kinderwagen-ab-1-jahr",
-        "name": "Kinderwagen ab 1 Jahr",
-        "categoryNameCanonical": "Kinderwagen ab 1 Jahr",
-        "description": "Leichte und robuste Buggys für Kleinkinder, die Komfort auf längeren Ausflügen bieten.",
+        "slug": "drohne-fuer-aussenbereiche",
+        "name": "Drohne für Außenbereiche",
+        "categoryNameCanonical": "Drohne für Außenbereiche",
+        "description": "Robustere und oft GPS-gestützte Drohnen, die für den Einsatz im Freien konzipiert sind.",
         "publish": false,
         "publishAt": "2025-11-08T08:00:00.000Z"
       },
       {
-        "slug": "kinderwagen-fuer-den-winter",
-        "name": "Kinderwagen für den Winter",
-        "categoryNameCanonical": "Kinderwagen für den Winter",
-        "description": "Modelle mit großen Rädern, gutem Schutz vor Kälte und passendem Winterzubehör.",
+        "slug": "drohne-fuer-landwirtschaft",
+        "name": "Drohne für Landwirtschaft",
+        "categoryNameCanonical": "Drohne für Landwirtschaft",
+        "description": "Spezialisierte Drohnen für die Agrarwirtschaft, z.B. zur Feldanalyse oder zum Ausbringen von Saatgut.",
+        "publish": false,
+        "publishAt": "2025-11-08T08:00:00.000Z"
+      },
+      {
+        "slug": "drohne-zum-angeln",
+        "name": "Drohne zum Angeln",
+        "categoryNameCanonical": "Drohne zum Angeln",
+        "description": "Wasserdichte Drohnen oder solche mit Abwurfsystem, um den Köder präzise zu platzieren.",
         "publish": false,
         "publishAt": "2025-11-08T08:00:00.000Z"
       }
@@ -338,170 +344,166 @@
     "publishAt": "2025-11-07T08:00:00.000Z"
   },
   {
-    "slug": "teile-und-zubehoer-fuer-kinderwagen",
-    "name": "Teile und Zubehör für Kinderwagen",
-    "categoryNameCanonical": "Teile und Zubehör für Kinderwagen",
-    "description": "Erweitern und personalisieren Sie Ihren Kinderwagen mit praktischem Zubehör und Ersatzteilen.",
+    "slug": "drohne-nach-marke",
+    "name": "Nach Marke",
+    "categoryNameCanonical": "Nach Marke",
+    "description": "Stöbern Sie im Sortiment der beliebtesten und führenden Drohnenhersteller.",
     "subcategories": [
       {
-        "slug": "adapter-fuer-kinderwagen",
-        "name": "Adapter für Kinderwagen",
-        "categoryNameCanonical": "Adapter für Kinderwagen",
-        "description": "Adapter zur Befestigung von Babyschalen verschiedener Marken auf Ihrem Kinderwagengestell.",
+        "slug": "lg-drohne",
+        "name": "Lg Drohne",
+        "categoryNameCanonical": "Lg Drohne",
+        "description": "Entdecken Sie Drohnen und Zubehör von Lg.",
         "publish": false,
         "publishAt": "2025-11-09T08:00:00.000Z"
       },
       {
-        "slug": "fusssaecke-fuer-kinderwagen",
-        "name": "Fußsäcke für Kinderwagen",
-        "categoryNameCanonical": "Fußsäcke für Kinderwagen",
-        "description": "Warme und kuschelige Fußsäcke, die Ihr Kind bei kaltem Wetter schützen.",
+        "slug": "xiaomi-drohne",
+        "name": "Xiaomi Drohne",
+        "categoryNameCanonical": "Xiaomi Drohne",
+        "description": "Entdecken Sie Drohnen und Zubehör von Xiaomi, bekannt für ihr gutes Preis-Leistungs-Verhältnis.",
         "publish": false,
         "publishAt": "2025-11-09T08:00:00.000Z"
       },
       {
-        "slug": "regenschutz-fuer-kinderwagen",
-        "name": "Regenschutz für Kinderwagen",
-        "categoryNameCanonical": "Regenschutz für Kinderwagen",
-        "description": "Transparente Regenverdecke, um Ihr Kind und den Kinderwagen bei Regen trocken zu halten.",
+        "slug": "dji-drohne",
+        "name": "DJI Drohne",
+        "categoryNameCanonical": "DJI Drohne",
+        "description": "Entdecken Sie die marktführenden Drohnen von DJI, von der Mini-Serie bis zu professionellen Modellen.",
         "publish": false,
         "publishAt": "2025-11-09T08:00:00.000Z"
       },
       {
-        "slug": "sonnenschutz-fuer-kinderwagen",
-        "name": "Sonnenschutz für Kinderwagen",
-        "categoryNameCanonical": "Sonnenschutz für Kinderwagen",
-        "description": "Sonnenschirme, Sonnensegel und Verdecke mit UV-Schutz für sonnige Tage.",
+        "slug": "amewi-drohne",
+        "name": "Amewi Drohne",
+        "categoryNameCanonical": "Amewi Drohne",
+        "description": "Entdecken Sie Drohnen und RC-Produkte von Amewi.",
         "publish": false,
         "publishAt": "2025-11-09T08:00:00.000Z"
       },
       {
-        "slug": "taschen-organizer-fuer-kinderwagen",
-        "name": "Taschen & Organizer für Kinderwagen",
-        "categoryNameCanonical": "Taschen & Organizer für Kinderwagen",
-        "description": "Praktische Organizer, Wickeltaschen und Netze zur Befestigung am Schiebegriff.",
+        "slug": "carrera-drohne",
+        "name": "Carrera Drohne",
+        "categoryNameCanonical": "Carrera Drohne",
+        "description": "Entdecken Sie die ferngesteuerten Drohnen von Carrera, ideal für Einsteiger und Fans der Marke.",
         "publish": false,
         "publishAt": "2025-11-09T08:00:00.000Z"
       },
       {
-        "slug": "mitfahrbretter-fuer-kinderwagen",
-        "name": "Mitfahrbretter für Kinderwagen",
-        "categoryNameCanonical": "Mitfahrbretter für Kinderwagen",
-        "description": "Buggy Boards, auf denen ein älteres Geschwisterkind während der Fahrt stehen kann.",
+        "slug": "deerc-drohne",
+        "name": "DEERC Drohne",
+        "categoryNameCanonical": "DEERC Drohne",
+        "description": "Entdecken Sie die beliebten Spielzeug- und Anfängerdrohnen von DEERC.",
         "publish": false,
         "publishAt": "2025-11-09T08:00:00.000Z"
       },
       {
-        "slug": "getraenkehalter-fuer-kinderwagen",
-        "name": "Getränkehalter für Kinderwagen",
-        "categoryNameCanonical": "Getränkehalter für Kinderwagen",
-        "description": "Becher- und Flaschenhalter zur praktischen Befestigung am Kinderwagen.",
-        "publish": false,
-        "publishAt": "2025-11-09T08:00:00.000Z"
-      },
-      {
-        "slug": "bezuege-auflagen-fuer-kinderwagen",
-        "name": "Bezüge & Auflagen für Kinderwagen",
-        "categoryNameCanonical": "Bezüge & Auflagen für Kinderwagen",
-        "description": "Weiche Sitzauflagen und Ersatzbezüge für mehr Komfort und einen neuen Look.",
+        "slug": "holy-stone-drohne",
+        "name": "Holy Stone Drohne",
+        "categoryNameCanonical": "Holy Stone Drohne",
+        "description": "Finden Sie Drohnen von Holy Stone, eine populäre Wahl für Anfänger und Hobby-Piloten.",
         "publish": false,
         "publishAt": "2025-11-10T08:00:00.000Z"
       },
       {
-        "slug": "ersatzraeder-fuer-kinderwagen",
-        "name": "Ersatzräder für Kinderwagen",
-        "categoryNameCanonical": "Ersatzräder für Kinderwagen",
-        "description": "Ersatzräder, Schläuche und Achsen für die Wartung Ihres Kinderwagens.",
-        "publish": false,
-        "publishAt": "2025-11-10T08:00:00.000Z"
-      },
-      {
-        "slug": "spielzeug-anhaenger-fuer-kinderwagen",
-        "name": "Spielzeug & Anhänger für Kinderwagen",
-        "categoryNameCanonical": "Spielzeug & Anhänger für Kinderwagen",
-        "description": "Kinderwagenketten, Spielbögen und Anhänger zur Unterhaltung Ihres Babys unterwegs.",
-        "publish": false,
-        "publishAt": "2025-11-10T08:00:00.000Z"
-      },
-      {
-        "slug": "beleuchtung-fuer-kinderwagen",
-        "name": "Beleuchtung für Kinderwagen",
-        "categoryNameCanonical": "Beleuchtung für Kinderwagen",
-        "description": "Lichter und Reflektoren für bessere Sichtbarkeit und Sicherheit bei Dämmerung und Dunkelheit.",
-        "publish": false,
-        "publishAt": "2025-11-10T08:00:00.000Z"
-      },
-      {
-        "slug": "diebstahlschutz-fuer-kinderwagen",
-        "name": "Diebstahlschutz für Kinderwagen",
-        "categoryNameCanonical": "Diebstahlschutz für Kinderwagen",
-        "description": "Spezielle Schlösser und Alarmsysteme, um Ihren Kinderwagen vor Diebstahl zu schützen.",
+        "slug": "potensic-drohne",
+        "name": "Potensic Drohne",
+        "categoryNameCanonical": "Potensic Drohne",
+        "description": "Entdecken Sie das Sortiment an GPS- und Anfängerdrohnen von Potensic.",
         "publish": false,
         "publishAt": "2025-11-10T08:00:00.000Z"
       }
     ],
     "publish": false,
-    "publishAt": "2025-11-08T08:00:00.000Z"
+    "publishAt": "2025-11-09T08:00:00.000Z"
   },
   {
-    "slug": "kinderwagen-nach-farbe",
-    "name": "Nach Farbe",
-    "categoryNameCanonical": "Nach Farbe",
-    "description": "Finden Sie Kinderwagen in Ihrer Lieblingsfarbe, von klassischen Tönen bis zu bunten Designs.",
+    "slug": "drohne-nach-preis",
+    "name": "Nach Preis",
+    "categoryNameCanonical": "Nach Preis",
+    "description": "Finden Sie die perfekte Drohne, die zu Ihrem Budget passt, von günstigen Einsteigermodellen bis hin zu professioneller Ausrüstung.",
     "subcategories": [
       {
-        "slug": "kinderwagen-schwarz",
-        "name": "Kinderwagen Schwarz",
-        "categoryNameCanonical": "Kinderwagen Schwarz",
-        "description": "Zeitlose und elegante Kinderwagen in klassischem Schwarz.",
+        "slug": "drohne-unter-50-euro",
+        "name": "Drohne unter 50€",
+        "categoryNameCanonical": "Drohne unter 50€",
+        "description": "Sehr günstige Drohnen, ideal für Kinder oder um das Fliegen auszuprobieren.",
+        "priceRange": {
+          "lowPrice": 0,
+          "highPrice": 5000
+        },
         "publish": false,
         "publishAt": "2025-11-10T08:00:00.000Z"
       },
       {
-        "slug": "kinderwagen-grau",
-        "name": "Kinderwagen Grau",
-        "categoryNameCanonical": "Kinderwagen Grau",
-        "description": "Moderne und vielseitige Kinderwagen in verschiedenen Grautönen.",
+        "slug": "drohne-50-100-euro",
+        "name": "Drohne 50€-100€",
+        "categoryNameCanonical": "Drohne 50€-100€",
+        "description": "Einsteigerdrohnen mit grundlegenden Kamerafunktionen und besserer Stabilität.",
+        "priceRange": {
+          "lowPrice": 5000,
+          "highPrice": 10000
+        },
+        "publish": false,
+        "publishAt": "2025-11-10T08:00:00.000Z"
+      },
+      {
+        "slug": "drohne-100-250-euro",
+        "name": "Drohne 100€-250€",
+        "categoryNameCanonical": "Drohne 100€-250€",
+        "description": "Drohnen für Hobby-Piloten mit besseren Kameras und ersten intelligenten Flugmodi.",
+        "priceRange": {
+          "lowPrice": 10000,
+          "highPrice": 25000
+        },
+        "publish": false,
+        "publishAt": "2025-11-10T08:00:00.000Z"
+      },
+      {
+        "slug": "drohne-250-500-euro",
+        "name": "Drohne 250€-500€",
+        "categoryNameCanonical": "Drohne 250€-500€",
+        "description": "Fortgeschrittene Hobby-Drohnen, oft mit GPS, 4K-Kamera und guter Flugleistung.",
+        "priceRange": {
+          "lowPrice": 25000,
+          "highPrice": 50000
+        },
+        "publish": false,
+        "publishAt": "2025-11-10T08:00:00.000Z"
+      },
+      {
+        "slug": "drohne-500-1000-euro",
+        "name": "Drohne 500€-1000€",
+        "categoryNameCanonical": "Drohne 500€-1000€",
+        "description": "Semiprofessionelle Drohnen mit exzellenter Kameraqualität, Hinderniserkennung und langer Flugzeit.",
+        "priceRange": {
+          "lowPrice": 50000,
+          "highPrice": 100000
+        },
         "publish": false,
         "publishAt": "2025-11-11T08:00:00.000Z"
       },
       {
-        "slug": "kinderwagen-beige",
-        "name": "Kinderwagen Beige",
-        "categoryNameCanonical": "Kinderwagen Beige",
-        "description": "Elegante und neutrale Kinderwagen in sanften Beige- und Cremetönen.",
+        "slug": "drohne-1000-2000-euro",
+        "name": "Drohne 1000€-2000€",
+        "categoryNameCanonical": "Drohne 1000€-2000€",
+        "description": "High-End-Drohnen für anspruchsvolle Fotografen und Videografen mit professionellen Features.",
+        "priceRange": {
+          "lowPrice": 100000,
+          "highPrice": 200000
+        },
         "publish": false,
         "publishAt": "2025-11-11T08:00:00.000Z"
       },
       {
-        "slug": "kinderwagen-blau",
-        "name": "Kinderwagen Blau",
-        "categoryNameCanonical": "Kinderwagen Blau",
-        "description": "Kinderwagen in beruhigenden und stilvollen Blautönen, von Marine bis Hellblau.",
-        "publish": false,
-        "publishAt": "2025-11-11T08:00:00.000Z"
-      },
-      {
-        "slug": "kinderwagen-rosa",
-        "name": "Kinderwagen Rosa",
-        "categoryNameCanonical": "Kinderwagen Rosa",
-        "description": "Entdecken Sie Kinderwagen in zarten Rosatönen und kräftigem Pink.",
-        "publish": false,
-        "publishAt": "2025-11-11T08:00:00.000Z"
-      },
-      {
-        "slug": "kinderwagen-braun",
-        "name": "Kinderwagen Braun",
-        "categoryNameCanonical": "Kinderwagen Braun",
-        "description": "Kinderwagen in warmen Erdtönen mit hochwertigen braunen Stoffen oder Lederdetails.",
-        "publish": false,
-        "publishAt": "2025-11-11T08:00:00.000Z"
-      },
-      {
-        "slug": "kinderwagen-orange",
-        "name": "Kinderwagen Orange",
-        "categoryNameCanonical": "Kinderwagen Orange",
-        "description": "Auffällige und fröhliche Kinderwagen in leuchtendem Orange.",
+        "slug": "drohne-ueber-2000-euro",
+        "name": "Drohne über 2000€",
+        "categoryNameCanonical": "Drohne über 2000€",
+        "description": "Professionelle Drohnensysteme für kommerzielle Filmproduktionen, Vermessung und industrielle Inspektionen.",
+        "priceRange": {
+          "lowPrice": 200000,
+          "highPrice": null
+        },
         "publish": false,
         "publishAt": "2025-11-11T08:00:00.000Z"
       }
@@ -510,85 +512,193 @@
     "publishAt": "2025-11-10T08:00:00.000Z"
   },
   {
-    "slug": "kinderwagen-nach-preis",
-    "name": "Nach Preis",
-    "categoryNameCanonical": "Nach Preis",
-    "description": "Shoppen Sie Kinderwagen, die zu Ihrem Budget passen, von günstigen Modellen bis hin zu Premium-Optionen.",
+    "slug": "drohne-teile-und-zubehoer",
+    "name": "Teile und Zubehör",
+    "categoryNameCanonical": "Teile und Zubehör",
+    "description": "Alles, was Sie zur Wartung, Reparatur und Erweiterung Ihrer Drohne benötigen.",
     "subcategories": [
       {
-        "slug": "kinderwagen-unter-250-euro",
-        "name": "Kinderwagen unter 250€",
-        "categoryNameCanonical": "Kinderwagen unter 250€",
-        "description": "Finden Sie preiswerte Kinderwagen und Buggys für den kleinen Geldbeutel.",
-        "priceRange": {
-          "lowPrice": 0,
-          "highPrice": 25000
-        },
+        "slug": "akkus-fuer-drohne",
+        "name": "Akkus für Drohne",
+        "categoryNameCanonical": "Akkus für Drohne",
+        "description": "Ersatz- und Zusatzakkus, um Ihre Flugzeit zu verlängern. Finden Sie hier intelligente Flugakkus und Standard-LiPos.",
+        "publish": false,
+        "publishAt": "2025-11-11T08:00:00.000Z"
+      },
+      {
+        "slug": "propeller-fuer-drohne",
+        "name": "Propeller für Drohne",
+        "categoryNameCanonical": "Propeller für Drohne",
+        "description": "Ersatzpropeller für den Fall einer Beschädigung. Entdecken Sie geräuscharme und farbige Propeller.",
+        "publish": false,
+        "publishAt": "2025-11-11T08:00:00.000Z"
+      },
+      {
+        "slug": "taschen-koffer-fuer-drohne",
+        "name": "Taschen & Koffer für Drohne",
+        "categoryNameCanonical": "Taschen & Koffer für Drohne",
+        "description": "Schützen Sie Ihre Drohne und Ihr Zubehör beim Transport mit passgenauen Taschen, Rucksäcken und Hartschalenkoffern.",
+        "publish": false,
+        "publishAt": "2025-11-11T08:00:00.000Z"
+      },
+      {
+        "slug": "controller-fernsteuerungen-fuer-drohne",
+        "name": "Controller & Fernsteuerungen für Drohne",
+        "categoryNameCanonical": "Controller & Fernsteuerungen für Drohne",
+        "description": "Ersatzfernsteuerungen oder verbesserte Controller für eine präzisere Steuerung und größere Reichweite.",
         "publish": false,
         "publishAt": "2025-11-12T08:00:00.000Z"
       },
       {
-        "slug": "kinderwagen-250-500-euro",
-        "name": "Kinderwagen 250€-500€",
-        "categoryNameCanonical": "Kinderwagen 250€-500€",
-        "description": "Entdecken Sie eine große Auswahl an Kinderwagen mit gutem Preis-Leistungs-Verhältnis.",
-        "priceRange": {
-          "lowPrice": 25000,
-          "highPrice": 50000
-        },
+        "slug": "ladegeraete-fuer-drohne",
+        "name": "Ladegeräte für Drohne",
+        "categoryNameCanonical": "Ladegeräte für Drohne",
+        "description": "Finden Sie Ladegeräte, Ladehubs zum gleichzeitigen Laden mehrerer Akkus und Autoladegeräte.",
         "publish": false,
         "publishAt": "2025-11-12T08:00:00.000Z"
       },
       {
-        "slug": "kinderwagen-500-750-euro",
-        "name": "Kinderwagen 500€-750€",
-        "categoryNameCanonical": "Kinderwagen 500€-750€",
-        "description": "Hochwertige Kinderwagen im mittleren Preissegment mit vielen Komfortfunktionen.",
-        "priceRange": {
-          "lowPrice": 50000,
-          "highPrice": 75000
-        },
+        "slug": "fpv-brillen-fuer-drohne",
+        "name": "FPV-Brillen für Drohne",
+        "categoryNameCanonical": "FPV-Brillen für Drohne",
+        "description": "Erleben Sie den Flug aus der Cockpit-Perspektive mit digitalen oder analogen FPV-Videobrillen.",
         "publish": false,
         "publishAt": "2025-11-12T08:00:00.000Z"
       },
       {
-        "slug": "kinderwagen-750-1000-euro",
-        "name": "Kinderwagen 750€-1000€",
-        "categoryNameCanonical": "Kinderwagen 750€-1000€",
-        "description": "Modelle von Top-Marken mit erstklassiger Ausstattung und Materialien.",
-        "priceRange": {
-          "lowPrice": 75000,
-          "highPrice": 100000
-        },
+        "slug": "ersatzteile-fuer-drohne",
+        "name": "Ersatzteile für Drohne",
+        "categoryNameCanonical": "Ersatzteile für Drohne",
+        "description": "Allgemeine Ersatzteile wie Arme, Gehäuseteile, Motoren und Landegestelle zur Reparatur Ihrer Drohne.",
         "publish": false,
         "publishAt": "2025-11-12T08:00:00.000Z"
       },
       {
-        "slug": "kinderwagen-1000-1500-euro",
-        "name": "Kinderwagen 1000€-1500€",
-        "categoryNameCanonical": "Kinderwagen 1000€-1500€",
-        "description": "Premium-Kinderwagen mit exklusivem Design und höchster Funktionalität.",
-        "priceRange": {
-          "lowPrice": 100000,
-          "highPrice": 150000
-        },
+        "slug": "landematten-fuer-drohne",
+        "name": "Landematten für Drohne",
+        "categoryNameCanonical": "Landematten für Drohne",
+        "description": "Schützen Sie Ihre Drohne vor Staub und Schmutz bei Start und Landung auf unebenem Gelände.",
         "publish": false,
         "publishAt": "2025-11-12T08:00:00.000Z"
       },
       {
-        "slug": "kinderwagen-ueber-1500-euro",
-        "name": "Kinderwagen über 1500€",
-        "categoryNameCanonical": "Kinderwagen über 1500€",
-        "description": "Luxus-Kinderwagen und exklusive Sondereditionen für höchste Ansprüche.",
-        "priceRange": {
-          "lowPrice": 150000,
-          "highPrice": null
-        },
+        "slug": "filter-fuer-drohnenkamera",
+        "name": "Filter für Drohnenkamera",
+        "categoryNameCanonical": "Filter für Drohnenkamera",
+        "description": "ND-, CPL- und UV-Filter zur Verbesserung der Bildqualität Ihrer Luftaufnahmen unter verschiedenen Lichtbedingungen.",
         "publish": false,
         "publishAt": "2025-11-12T08:00:00.000Z"
+      },
+      {
+        "slug": "propellerschuetzer-fuer-drohne",
+        "name": "Propellerschützer für Drohne",
+        "categoryNameCanonical": "Propellerschützer für Drohne",
+        "description": "Schutzvorrichtungen, die um die Propeller montiert werden, um die Sicherheit bei Flügen in Innenräumen oder in der Nähe von Hindernissen zu erhöhen.",
+        "publish": false,
+        "publishAt": "2025-11-12T08:00:00.000Z"
+      },
+      {
+        "slug": "aufkleber-skins-fuer-drohne",
+        "name": "Aufkleber & Skins für Drohne",
+        "categoryNameCanonical": "Aufkleber & Skins für Drohne",
+        "description": "Individualisieren Sie das Aussehen Ihrer Drohne und schützen Sie sie gleichzeitig vor Kratzern.",
+        "publish": false,
+        "publishAt": "2025-11-13T08:00:00.000Z"
       }
     ],
     "publish": false,
     "publishAt": "2025-11-11T08:00:00.000Z"
+  },
+  {
+    "slug": "drohne-nach-material",
+    "name": "Nach Material",
+    "categoryNameCanonical": "Nach Material",
+    "description": "Wählen Sie Ihre Drohne nach dem Material des Rahmens und des Gehäuses aus, das die Haltbarkeit und das Gewicht beeinflusst.",
+    "subcategories": [
+      {
+        "slug": "carbon-drohne",
+        "name": "Carbon Drohne",
+        "categoryNameCanonical": "Carbon Drohne",
+        "description": "Leichte und extrem robuste Drohnen mit einem Rahmen aus Kohlefaser, beliebt bei Renn- und FPV-Drohnen.",
+        "publish": false,
+        "publishAt": "2025-11-13T08:00:00.000Z"
+      },
+      {
+        "slug": "kunststoff-drohne",
+        "name": "Kunststoff Drohne",
+        "categoryNameCanonical": "Kunststoff Drohne",
+        "description": "Drohnen mit einem Gehäuse aus hochwertigem Kunststoff, die eine gute Balance zwischen Gewicht und Kosten bieten.",
+        "publish": false,
+        "publishAt": "2025-11-13T08:00:00.000Z"
+      },
+      {
+        "slug": "aluminium-drohne",
+        "name": "Aluminium Drohne",
+        "categoryNameCanonical": "Aluminium Drohne",
+        "description": "Drohnen, bei denen Teile des Rahmens oder der Arme aus Aluminium gefertigt sind, für zusätzliche Steifigkeit.",
+        "publish": false,
+        "publishAt": "2025-11-13T08:00:00.000Z"
+      }
+    ],
+    "publish": false,
+    "publishAt": "2025-11-13T08:00:00.000Z"
+  },
+  {
+    "slug": "drohne-nach-stil",
+    "name": "Nach Stil",
+    "categoryNameCanonical": "Nach Stil",
+    "description": "Finden Sie eine Drohne in Ihrer Lieblingsfarbe oder einem besonderen Design.",
+    "subcategories": [
+      {
+        "slug": "drohne-schwarz",
+        "name": "Drohne Schwarz",
+        "categoryNameCanonical": "Drohne Schwarz",
+        "description": "Drohnen in klassischem und unauffälligem Schwarz.",
+        "publish": false,
+        "publishAt": "2025-11-13T08:00:00.000Z"
+      },
+      {
+        "slug": "drohne-weiss",
+        "name": "Drohne Weiß",
+        "categoryNameCanonical": "Drohne Weiß",
+        "description": "Drohnen in einem sauberen und modernen weißen Design.",
+        "publish": false,
+        "publishAt": "2025-11-14T08:00:00.000Z"
+      },
+      {
+        "slug": "drohne-grau",
+        "name": "Drohne Grau",
+        "categoryNameCanonical": "Drohne Grau",
+        "description": "Drohnen in verschiedenen Grau- und Silbertönen für einen technischen Look.",
+        "publish": false,
+        "publishAt": "2025-11-14T08:00:00.000Z"
+      },
+      {
+        "slug": "drohne-orange",
+        "name": "Drohne Orange",
+        "categoryNameCanonical": "Drohne Orange",
+        "description": "Auffällige Drohnen in Orange für bessere Sichtbarkeit am Himmel.",
+        "publish": false,
+        "publishAt": "2025-11-14T08:00:00.000Z"
+      },
+      {
+        "slug": "drohne-blau",
+        "name": "Drohne Blau",
+        "categoryNameCanonical": "Drohne Blau",
+        "description": "Finden Sie Drohnen in verschiedenen Blautönen.",
+        "publish": false,
+        "publishAt": "2025-11-14T08:00:00.000Z"
+      },
+      {
+        "slug": "drohne-camouflage",
+        "name": "Drohne Camouflage",
+        "categoryNameCanonical": "Drohne Camouflage",
+        "description": "Drohnen im Tarnmuster für einen besonderen militärischen oder Outdoor-Look.",
+        "publish": false,
+        "publishAt": "2025-11-14T08:00:00.000Z"
+      }
+    ],
+    "publish": false,
+    "publishAt": "2025-11-13T08:00:00.000Z"
   }
 ]

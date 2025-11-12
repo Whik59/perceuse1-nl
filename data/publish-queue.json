@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2025-11-12T17:22:37.544Z",
+  "generatedAt": "2025-11-12T18:19:03.228Z",
   "daily": {
     "categories": 7,
     "products": 50
@@ -9,633 +9,609 @@
   "items": [
     {
       "type": "category",
-      "slug": "kinderwagen-nach-typ",
+      "slug": "drohne-nach-typ",
       "filePath": "data\\categories.json",
       "publishAt": "2025-11-03T08:00:00.000Z"
     },
     {
       "type": "category",
-      "slug": "kinderwagen-nach-typ/kombikinderwagen",
+      "slug": "drohne-nach-typ/kameradrohne",
       "filePath": "data\\categories.json",
       "publishAt": "2025-11-03T08:00:00.000Z"
     },
     {
       "type": "category",
-      "slug": "kinderwagen-nach-typ/buggys-sportwagen",
+      "slug": "drohne-nach-typ/fpv-drohne",
       "filePath": "data\\categories.json",
       "publishAt": "2025-11-03T08:00:00.000Z"
     },
     {
       "type": "category",
-      "slug": "kinderwagen-nach-typ/geschwisterwagen-zwillingswagen",
+      "slug": "drohne-nach-typ/renndrohne",
       "filePath": "data\\categories.json",
       "publishAt": "2025-11-03T08:00:00.000Z"
     },
     {
       "type": "category",
-      "slug": "kinderwagen-nach-typ/reisesysteme-kinderwagen",
+      "slug": "drohne-nach-typ/spielzeugdrohne",
       "filePath": "data\\categories.json",
       "publishAt": "2025-11-03T08:00:00.000Z"
     },
     {
       "type": "category",
-      "slug": "kinderwagen-nach-typ/jogger-kinderwagen",
+      "slug": "drohne-nach-typ/gps-drohne",
       "filePath": "data\\categories.json",
       "publishAt": "2025-11-03T08:00:00.000Z"
     },
     {
       "type": "category",
-      "slug": "kinderwagen-nach-typ/klassische-kinderwagen",
+      "slug": "drohne-nach-typ/brushless-drohne",
       "filePath": "data\\categories.json",
       "publishAt": "2025-11-03T08:00:00.000Z"
     },
     {
       "type": "category",
-      "slug": "kinderwagen-nach-typ/kinderwagen-3-in-1",
+      "slug": "drohne-nach-typ/quadrocopter",
       "filePath": "data\\categories.json",
       "publishAt": "2025-11-04T08:00:00.000Z"
     },
     {
       "type": "category",
-      "slug": "kinderwagen-nach-kapazitaet",
+      "slug": "drohne-nach-typ/hexacopter",
       "filePath": "data\\categories.json",
       "publishAt": "2025-11-04T08:00:00.000Z"
     },
     {
       "type": "category",
-      "slug": "kinderwagen-nach-kapazitaet/kinderwagen-fuer-ein-kind",
+      "slug": "drohne-nach-typ/unterwasserdrohne",
       "filePath": "data\\categories.json",
       "publishAt": "2025-11-04T08:00:00.000Z"
     },
     {
       "type": "category",
-      "slug": "kinderwagen-nach-kapazitaet/kinderwagen-fuer-zwei-kinder",
+      "slug": "drohne-nach-typ/drohnen-bausatz",
       "filePath": "data\\categories.json",
       "publishAt": "2025-11-04T08:00:00.000Z"
     },
     {
       "type": "category",
-      "slug": "kinderwagen-nach-kapazitaet/kinderwagen-fuer-zwillinge",
+      "slug": "drohne-nach-groesse",
       "filePath": "data\\categories.json",
       "publishAt": "2025-11-04T08:00:00.000Z"
     },
     {
       "type": "category",
-      "slug": "kinderwagen-nach-kapazitaet/kinderwagen-fuer-geschwister",
+      "slug": "drohne-nach-groesse/mini-drohne",
       "filePath": "data\\categories.json",
       "publishAt": "2025-11-04T08:00:00.000Z"
     },
     {
       "type": "category",
-      "slug": "kinderwagen-nach-kapazitaet/erweiterbare-kinderwagen",
+      "slug": "drohne-nach-groesse/nano-drohne",
       "filePath": "data\\categories.json",
       "publishAt": "2025-11-04T08:00:00.000Z"
     },
     {
       "type": "category",
-      "slug": "kinderwagen-nach-funktionen",
+      "slug": "drohne-nach-groesse/faltbare-drohne",
       "filePath": "data\\categories.json",
       "publishAt": "2025-11-05T08:00:00.000Z"
     },
     {
       "type": "category",
-      "slug": "kinderwagen-nach-funktionen/all-terrain-kinderwagen",
+      "slug": "drohne-nach-groesse/kleine-drohne",
       "filePath": "data\\categories.json",
       "publishAt": "2025-11-05T08:00:00.000Z"
     },
     {
       "type": "category",
-      "slug": "kinderwagen-nach-funktionen/kompakte-kinderwagen",
+      "slug": "drohne-nach-groesse/mittelgrosse-drohne",
       "filePath": "data\\categories.json",
       "publishAt": "2025-11-05T08:00:00.000Z"
     },
     {
       "type": "category",
-      "slug": "kinderwagen-nach-funktionen/leichte-kinderwagen",
+      "slug": "drohne-nach-groesse/grosse-drohne",
       "filePath": "data\\categories.json",
       "publishAt": "2025-11-05T08:00:00.000Z"
     },
     {
       "type": "category",
-      "slug": "kinderwagen-nach-funktionen/kinderwagen-mit-federung",
+      "slug": "drohne-nach-funktionen",
       "filePath": "data\\categories.json",
       "publishAt": "2025-11-05T08:00:00.000Z"
     },
     {
       "type": "category",
-      "slug": "kinderwagen-nach-funktionen/kinderwagen-mit-umsetzbarer-sitzeinheit",
+      "slug": "drohne-nach-funktionen/drohne-mit-kamera-4k",
       "filePath": "data\\categories.json",
       "publishAt": "2025-11-05T08:00:00.000Z"
     },
     {
       "type": "category",
-      "slug": "kinderwagen-nach-funktionen/kinderwagen-mit-babyschale",
+      "slug": "drohne-nach-funktionen/drohne-mit-hinderniserkennung",
       "filePath": "data\\categories.json",
       "publishAt": "2025-11-05T08:00:00.000Z"
     },
     {
       "type": "category",
-      "slug": "kinderwagen-nach-funktionen/kinderwagen-mit-schwenkraedern",
+      "slug": "drohne-nach-funktionen/drohne-mit-follow-me-funktion",
       "filePath": "data\\categories.json",
       "publishAt": "2025-11-06T08:00:00.000Z"
     },
     {
       "type": "category",
-      "slug": "kinderwagen-nach-marke",
+      "slug": "drohne-nach-funktionen/drohne-mit-langer-flugzeit",
       "filePath": "data\\categories.json",
       "publishAt": "2025-11-06T08:00:00.000Z"
     },
     {
       "type": "category",
-      "slug": "kinderwagen-nach-marke/lg-kinderwagen",
+      "slug": "drohne-nach-funktionen/drohne-mit-gestensteuerung",
       "filePath": "data\\categories.json",
       "publishAt": "2025-11-06T08:00:00.000Z"
     },
     {
       "type": "category",
-      "slug": "kinderwagen-nach-marke/abc-design-kinderwagen",
+      "slug": "drohne-nach-funktionen/drohne-mit-bildschirm-controller",
       "filePath": "data\\categories.json",
       "publishAt": "2025-11-06T08:00:00.000Z"
     },
     {
       "type": "category",
-      "slug": "kinderwagen-nach-marke/cybex-kinderwagen",
+      "slug": "drohne-nach-funktionen/drohne-mit-abwurfsystem",
       "filePath": "data\\categories.json",
       "publishAt": "2025-11-06T08:00:00.000Z"
     },
     {
       "type": "category",
-      "slug": "kinderwagen-nach-marke/bugaboo-kinderwagen",
+      "slug": "drohne-nach-funktionen/drohne-mit-waermebildkamera",
       "filePath": "data\\categories.json",
       "publishAt": "2025-11-06T08:00:00.000Z"
     },
     {
       "type": "category",
-      "slug": "kinderwagen-nach-marke/britax-roemer-kinderwagen",
+      "slug": "drohne-nach-funktionen/wasserdichte-drohne",
       "filePath": "data\\categories.json",
       "publishAt": "2025-11-06T08:00:00.000Z"
     },
     {
       "type": "category",
-      "slug": "kinderwagen-nach-marke/chicco-kinderwagen",
+      "slug": "drohne-nach-funktionen/drohne-mit-langer-reichweite",
       "filePath": "data\\categories.json",
       "publishAt": "2025-11-07T08:00:00.000Z"
     },
     {
       "type": "category",
-      "slug": "kinderwagen-nach-marke/anex-kinderwagen",
+      "slug": "drohne-nach-verwendung",
       "filePath": "data\\categories.json",
       "publishAt": "2025-11-07T08:00:00.000Z"
     },
     {
       "type": "category",
-      "slug": "kinderwagen-nach-marke/doona-kinderwagen",
+      "slug": "drohne-nach-verwendung/drohne-fuer-anfaenger",
       "filePath": "data\\categories.json",
       "publishAt": "2025-11-07T08:00:00.000Z"
     },
     {
       "type": "category",
-      "slug": "kinderwagen-nach-marke/cosatto-kinderwagen",
+      "slug": "drohne-nach-verwendung/drohne-fuer-kinder",
       "filePath": "data\\categories.json",
       "publishAt": "2025-11-07T08:00:00.000Z"
     },
     {
       "type": "category",
-      "slug": "kinderwagen-nach-marke/cam-kinderwagen",
+      "slug": "drohne-nach-verwendung/drohne-ab-8-jahre",
       "filePath": "data\\categories.json",
       "publishAt": "2025-11-07T08:00:00.000Z"
     },
     {
       "type": "category",
-      "slug": "kinderwagen-nach-verwendung",
+      "slug": "drohne-nach-verwendung/drohne-ab-10-jahre",
       "filePath": "data\\categories.json",
       "publishAt": "2025-11-07T08:00:00.000Z"
     },
     {
       "type": "category",
-      "slug": "kinderwagen-nach-verwendung/kinderwagen-fuer-die-stadt",
+      "slug": "drohne-nach-verwendung/drohne-ab-12-jahre",
       "filePath": "data\\categories.json",
       "publishAt": "2025-11-07T08:00:00.000Z"
     },
     {
       "type": "category",
-      "slug": "kinderwagen-nach-verwendung/kinderwagen-fuer-reisen",
+      "slug": "drohne-nach-verwendung/drohne-fuer-erwachsene",
       "filePath": "data\\categories.json",
       "publishAt": "2025-11-08T08:00:00.000Z"
     },
     {
       "type": "category",
-      "slug": "kinderwagen-nach-verwendung/kinderwagen-fuer-gelaende",
+      "slug": "drohne-nach-verwendung/drohne-fuer-profis",
       "filePath": "data\\categories.json",
       "publishAt": "2025-11-08T08:00:00.000Z"
     },
     {
       "type": "category",
-      "slug": "kinderwagen-nach-verwendung/kinderwagen-fuer-neugeborene",
+      "slug": "drohne-nach-verwendung/drohne-fuer-fotografie",
       "filePath": "data\\categories.json",
       "publishAt": "2025-11-08T08:00:00.000Z"
     },
     {
       "type": "category",
-      "slug": "kinderwagen-nach-verwendung/kinderwagen-ab-6-monate",
+      "slug": "drohne-nach-verwendung/drohne-fuer-innenraeume",
       "filePath": "data\\categories.json",
       "publishAt": "2025-11-08T08:00:00.000Z"
     },
     {
       "type": "category",
-      "slug": "kinderwagen-nach-verwendung/kinderwagen-ab-1-jahr",
+      "slug": "drohne-nach-verwendung/drohne-fuer-aussenbereiche",
       "filePath": "data\\categories.json",
       "publishAt": "2025-11-08T08:00:00.000Z"
     },
     {
       "type": "category",
-      "slug": "kinderwagen-nach-verwendung/kinderwagen-fuer-den-winter",
+      "slug": "drohne-nach-verwendung/drohne-fuer-landwirtschaft",
       "filePath": "data\\categories.json",
       "publishAt": "2025-11-08T08:00:00.000Z"
     },
     {
       "type": "category",
-      "slug": "teile-und-zubehoer-fuer-kinderwagen",
+      "slug": "drohne-nach-verwendung/drohne-zum-angeln",
       "filePath": "data\\categories.json",
       "publishAt": "2025-11-08T08:00:00.000Z"
     },
     {
       "type": "category",
-      "slug": "teile-und-zubehoer-fuer-kinderwagen/adapter-fuer-kinderwagen",
+      "slug": "drohne-nach-marke",
       "filePath": "data\\categories.json",
       "publishAt": "2025-11-09T08:00:00.000Z"
     },
     {
       "type": "category",
-      "slug": "teile-und-zubehoer-fuer-kinderwagen/fusssaecke-fuer-kinderwagen",
+      "slug": "drohne-nach-marke/lg-drohne",
       "filePath": "data\\categories.json",
       "publishAt": "2025-11-09T08:00:00.000Z"
     },
     {
       "type": "category",
-      "slug": "teile-und-zubehoer-fuer-kinderwagen/regenschutz-fuer-kinderwagen",
+      "slug": "drohne-nach-marke/xiaomi-drohne",
       "filePath": "data\\categories.json",
       "publishAt": "2025-11-09T08:00:00.000Z"
     },
     {
       "type": "category",
-      "slug": "teile-und-zubehoer-fuer-kinderwagen/sonnenschutz-fuer-kinderwagen",
+      "slug": "drohne-nach-marke/dji-drohne",
       "filePath": "data\\categories.json",
       "publishAt": "2025-11-09T08:00:00.000Z"
     },
     {
       "type": "category",
-      "slug": "teile-und-zubehoer-fuer-kinderwagen/taschen-organizer-fuer-kinderwagen",
+      "slug": "drohne-nach-marke/amewi-drohne",
       "filePath": "data\\categories.json",
       "publishAt": "2025-11-09T08:00:00.000Z"
     },
     {
       "type": "category",
-      "slug": "teile-und-zubehoer-fuer-kinderwagen/mitfahrbretter-fuer-kinderwagen",
+      "slug": "drohne-nach-marke/carrera-drohne",
       "filePath": "data\\categories.json",
       "publishAt": "2025-11-09T08:00:00.000Z"
     },
     {
       "type": "category",
-      "slug": "teile-und-zubehoer-fuer-kinderwagen/getraenkehalter-fuer-kinderwagen",
+      "slug": "drohne-nach-marke/deerc-drohne",
       "filePath": "data\\categories.json",
       "publishAt": "2025-11-09T08:00:00.000Z"
     },
     {
       "type": "category",
-      "slug": "teile-und-zubehoer-fuer-kinderwagen/bezuege-auflagen-fuer-kinderwagen",
+      "slug": "drohne-nach-marke/holy-stone-drohne",
       "filePath": "data\\categories.json",
       "publishAt": "2025-11-10T08:00:00.000Z"
     },
     {
       "type": "category",
-      "slug": "teile-und-zubehoer-fuer-kinderwagen/ersatzraeder-fuer-kinderwagen",
+      "slug": "drohne-nach-marke/potensic-drohne",
       "filePath": "data\\categories.json",
       "publishAt": "2025-11-10T08:00:00.000Z"
     },
     {
       "type": "category",
-      "slug": "teile-und-zubehoer-fuer-kinderwagen/spielzeug-anhaenger-fuer-kinderwagen",
+      "slug": "drohne-nach-preis",
       "filePath": "data\\categories.json",
       "publishAt": "2025-11-10T08:00:00.000Z"
     },
     {
       "type": "category",
-      "slug": "teile-und-zubehoer-fuer-kinderwagen/beleuchtung-fuer-kinderwagen",
+      "slug": "drohne-nach-preis/drohne-unter-50-euro",
       "filePath": "data\\categories.json",
       "publishAt": "2025-11-10T08:00:00.000Z"
     },
     {
       "type": "category",
-      "slug": "teile-und-zubehoer-fuer-kinderwagen/diebstahlschutz-fuer-kinderwagen",
+      "slug": "drohne-nach-preis/drohne-50-100-euro",
       "filePath": "data\\categories.json",
       "publishAt": "2025-11-10T08:00:00.000Z"
     },
     {
       "type": "category",
-      "slug": "kinderwagen-nach-farbe",
+      "slug": "drohne-nach-preis/drohne-100-250-euro",
       "filePath": "data\\categories.json",
       "publishAt": "2025-11-10T08:00:00.000Z"
     },
     {
       "type": "category",
-      "slug": "kinderwagen-nach-farbe/kinderwagen-schwarz",
+      "slug": "drohne-nach-preis/drohne-250-500-euro",
       "filePath": "data\\categories.json",
       "publishAt": "2025-11-10T08:00:00.000Z"
     },
     {
       "type": "category",
-      "slug": "kinderwagen-nach-farbe/kinderwagen-grau",
+      "slug": "drohne-nach-preis/drohne-500-1000-euro",
       "filePath": "data\\categories.json",
       "publishAt": "2025-11-11T08:00:00.000Z"
     },
     {
       "type": "category",
-      "slug": "kinderwagen-nach-farbe/kinderwagen-beige",
+      "slug": "drohne-nach-preis/drohne-1000-2000-euro",
       "filePath": "data\\categories.json",
       "publishAt": "2025-11-11T08:00:00.000Z"
     },
     {
       "type": "category",
-      "slug": "kinderwagen-nach-farbe/kinderwagen-blau",
+      "slug": "drohne-nach-preis/drohne-ueber-2000-euro",
       "filePath": "data\\categories.json",
       "publishAt": "2025-11-11T08:00:00.000Z"
     },
     {
       "type": "category",
-      "slug": "kinderwagen-nach-farbe/kinderwagen-rosa",
+      "slug": "drohne-teile-und-zubehoer",
       "filePath": "data\\categories.json",
       "publishAt": "2025-11-11T08:00:00.000Z"
     },
     {
       "type": "category",
-      "slug": "kinderwagen-nach-farbe/kinderwagen-braun",
+      "slug": "drohne-teile-und-zubehoer/akkus-fuer-drohne",
       "filePath": "data\\categories.json",
       "publishAt": "2025-11-11T08:00:00.000Z"
     },
     {
       "type": "category",
-      "slug": "kinderwagen-nach-farbe/kinderwagen-orange",
+      "slug": "drohne-teile-und-zubehoer/propeller-fuer-drohne",
       "filePath": "data\\categories.json",
       "publishAt": "2025-11-11T08:00:00.000Z"
     },
     {
       "type": "category",
-      "slug": "kinderwagen-nach-preis",
+      "slug": "drohne-teile-und-zubehoer/taschen-koffer-fuer-drohne",
       "filePath": "data\\categories.json",
       "publishAt": "2025-11-11T08:00:00.000Z"
     },
     {
       "type": "category",
-      "slug": "kinderwagen-nach-preis/kinderwagen-unter-250-euro",
+      "slug": "drohne-teile-und-zubehoer/controller-fernsteuerungen-fuer-drohne",
       "filePath": "data\\categories.json",
       "publishAt": "2025-11-12T08:00:00.000Z"
     },
     {
       "type": "category",
-      "slug": "kinderwagen-nach-preis/kinderwagen-250-500-euro",
+      "slug": "drohne-teile-und-zubehoer/ladegeraete-fuer-drohne",
       "filePath": "data\\categories.json",
       "publishAt": "2025-11-12T08:00:00.000Z"
     },
     {
       "type": "category",
-      "slug": "kinderwagen-nach-preis/kinderwagen-500-750-euro",
+      "slug": "drohne-teile-und-zubehoer/fpv-brillen-fuer-drohne",
       "filePath": "data\\categories.json",
       "publishAt": "2025-11-12T08:00:00.000Z"
     },
     {
       "type": "category",
-      "slug": "kinderwagen-nach-preis/kinderwagen-750-1000-euro",
+      "slug": "drohne-teile-und-zubehoer/ersatzteile-fuer-drohne",
       "filePath": "data\\categories.json",
       "publishAt": "2025-11-12T08:00:00.000Z"
     },
     {
       "type": "category",
-      "slug": "kinderwagen-nach-preis/kinderwagen-1000-1500-euro",
+      "slug": "drohne-teile-und-zubehoer/landematten-fuer-drohne",
       "filePath": "data\\categories.json",
       "publishAt": "2025-11-12T08:00:00.000Z"
     },
     {
       "type": "category",
-      "slug": "kinderwagen-nach-preis/kinderwagen-ueber-1500-euro",
+      "slug": "drohne-teile-und-zubehoer/filter-fuer-drohnenkamera",
       "filePath": "data\\categories.json",
       "publishAt": "2025-11-12T08:00:00.000Z"
     },
     {
-      "type": "product",
-      "slug": "lionelo-amber-3-in-1-kombikinderwagen-set-blau-test-bewertun",
-      "filePath": "data\\products\\kinderwagen-nach-farbe\\kinderwagen-blau\\b08whw1xld.json",
+      "type": "category",
+      "slug": "drohne-teile-und-zubehoer/propellerschuetzer-fuer-drohne",
+      "filePath": "data\\categories.json",
       "publishAt": "2025-11-12T08:00:00.000Z"
     },
     {
-      "type": "product",
-      "slug": "kesser-loops-4in1-kinderwagen-set-ece-test-bewertung",
-      "filePath": "data\\products\\kinderwagen-nach-farbe\\kinderwagen-grau\\b08p9tj488.json",
-      "publishAt": "2025-11-12T08:00:00.000Z"
+      "type": "category",
+      "slug": "drohne-teile-und-zubehoer/aufkleber-skins-fuer-drohne",
+      "filePath": "data\\categories.json",
+      "publishAt": "2025-11-13T08:00:00.000Z"
+    },
+    {
+      "type": "category",
+      "slug": "drohne-nach-material",
+      "filePath": "data\\categories.json",
+      "publishAt": "2025-11-13T08:00:00.000Z"
+    },
+    {
+      "type": "category",
+      "slug": "drohne-nach-material/carbon-drohne",
+      "filePath": "data\\categories.json",
+      "publishAt": "2025-11-13T08:00:00.000Z"
+    },
+    {
+      "type": "category",
+      "slug": "drohne-nach-material/kunststoff-drohne",
+      "filePath": "data\\categories.json",
+      "publishAt": "2025-11-13T08:00:00.000Z"
+    },
+    {
+      "type": "category",
+      "slug": "drohne-nach-material/aluminium-drohne",
+      "filePath": "data\\categories.json",
+      "publishAt": "2025-11-13T08:00:00.000Z"
+    },
+    {
+      "type": "category",
+      "slug": "drohne-nach-stil",
+      "filePath": "data\\categories.json",
+      "publishAt": "2025-11-13T08:00:00.000Z"
+    },
+    {
+      "type": "category",
+      "slug": "drohne-nach-stil/drohne-schwarz",
+      "filePath": "data\\categories.json",
+      "publishAt": "2025-11-13T08:00:00.000Z"
+    },
+    {
+      "type": "category",
+      "slug": "drohne-nach-stil/drohne-weiss",
+      "filePath": "data\\categories.json",
+      "publishAt": "2025-11-14T08:00:00.000Z"
+    },
+    {
+      "type": "category",
+      "slug": "drohne-nach-stil/drohne-grau",
+      "filePath": "data\\categories.json",
+      "publishAt": "2025-11-14T08:00:00.000Z"
+    },
+    {
+      "type": "category",
+      "slug": "drohne-nach-stil/drohne-orange",
+      "filePath": "data\\categories.json",
+      "publishAt": "2025-11-14T08:00:00.000Z"
+    },
+    {
+      "type": "category",
+      "slug": "drohne-nach-stil/drohne-blau",
+      "filePath": "data\\categories.json",
+      "publishAt": "2025-11-14T08:00:00.000Z"
+    },
+    {
+      "type": "category",
+      "slug": "drohne-nach-stil/drohne-camouflage",
+      "filePath": "data\\categories.json",
+      "publishAt": "2025-11-14T08:00:00.000Z"
     },
     {
       "type": "product",
-      "slug": "beaba-wickeltasche-sydney-modulierbar-schwarz-test-bewertung",
-      "filePath": "data\\products\\kinderwagen-nach-farbe\\kinderwagen-schwarz\\b01name7cc.json",
-      "publishAt": "2025-11-12T08:00:00.000Z"
+      "slug": "parrot-anafi-drone-hdr-kamera-ultrakompakt-test-bewertung",
+      "filePath": "data\\products\\drohne-nach-funktionen\\drohne-mit-follow-me-funktion\\b07d5r2jkl.json",
+      "publishAt": "2025-11-14T08:00:00.000Z"
     },
     {
       "type": "product",
-      "slug": "lionelo-amber-3in1-kombikinderwagen-komplettset-test-bewertu",
-      "filePath": "data\\products\\kinderwagen-nach-funktionen\\kinderwagen-mit-babyschale\\b0cv7zpxdj.json",
-      "publishAt": "2025-11-12T08:00:00.000Z"
+      "slug": "3-achsen-gimbal-potensic-atom-fly-more-combo-test-bewertung",
+      "filePath": "data\\products\\drohne-nach-funktionen\\drohne-mit-waermebildkamera\\b0fsdq49rm.json",
+      "publishAt": "2025-11-14T08:00:00.000Z"
     },
     {
       "type": "product",
-      "slug": "vihir-buggy-board-mit-sitz-universal-test-bewertung",
-      "filePath": "data\\products\\kinderwagen-nach-funktionen\\kinderwagen-mit-federung\\b0b5zmgk2x.json",
-      "publishAt": "2025-11-12T08:00:00.000Z"
+      "slug": "pro-4k-kamera-dji-mini-drohne-faltbar-test-bewertung",
+      "filePath": "data\\products\\drohne-nach-groesse\\faltbare-drohne\\b0cff1sj3p.json",
+      "publishAt": "2025-11-14T08:00:00.000Z"
     },
     {
       "type": "product",
-      "slug": "lionelo-emma-plus-kinderwagen-bis-kg-test-bewertung",
-      "filePath": "data\\products\\kinderwagen-nach-funktionen\\kinderwagen-mit-umsetzbarer-sitzeinheit\\b0dj2wyrrp.json",
-      "publishAt": "2025-11-12T08:00:00.000Z"
+      "slug": "holy-stone-hs440g-drohne-gps-fpv-test-bewertung",
+      "filePath": "data\\products\\drohne-nach-groesse\\faltbare-drohne\\b0cwkwbzjt.json",
+      "publishAt": "2025-11-14T08:00:00.000Z"
     },
     {
       "type": "product",
-      "slug": "lionelo-emma-plus-kinderwagen-leicht-modern-test-bewertung",
-      "filePath": "data\\products\\kinderwagen-nach-funktionen\\leichte-kinderwagen\\b0djr7pcrs.json",
-      "publishAt": "2025-11-12T08:00:00.000Z"
+      "slug": "mini-drohne-720p-kamera-kinder-led-test-bewertung",
+      "filePath": "data\\products\\drohne-nach-groesse\\mittelgrosse-drohne\\b0crr5kdkx.json",
+      "publishAt": "2025-11-14T08:00:00.000Z"
     },
     {
       "type": "product",
-      "slug": "chicco-echo-lite-buggy-grun-geburt-test-bewertung",
-      "filePath": "data\\products\\kinderwagen-nach-funktionen\\leichte-kinderwagen\\b0dlwj2nqg.json",
-      "publishAt": "2025-11-12T08:00:00.000Z"
+      "slug": "holy-stone-hs360s-drohne-kamera-gps-test-bewertung",
+      "filePath": "data\\products\\drohne-nach-groesse\\nano-drohne\\b0btnmlnc8.json",
+      "publishAt": "2025-11-14T08:00:00.000Z"
     },
     {
       "type": "product",
-      "slug": "buggy-board-led-rader-dinositz-universell-test-bewertung",
-      "filePath": "data\\products\\kinderwagen-nach-kapazitaet\\kinderwagen-fuer-ein-kind\\b0fcmhh6tj.json",
-      "publishAt": "2025-11-12T08:00:00.000Z"
+      "slug": "deerc-ferngesteuertes-auto-2-4ghz-leuchtende-autos-test-bewe",
+      "filePath": "data\\products\\drohne-nach-marke\\deerc-drohne\\b0cb9rcqr2.json",
+      "publishAt": "2025-11-14T08:00:00.000Z"
     },
     {
       "type": "product",
-      "slug": "chicco-ohlala-twin-geschwisterwagen-faltbar-test-bewertung",
-      "filePath": "data\\products\\kinderwagen-nach-kapazitaet\\kinderwagen-fuer-geschwister\\b07yp34p45.json",
-      "publishAt": "2025-11-12T08:00:00.000Z"
+      "slug": "dji-rc-n3-fernsteuerung-fur-dji-drohnen-test-bewertung",
+      "filePath": "data\\products\\drohne-nach-marke\\dji-drohne\\b07ftjm482.json",
+      "publishAt": "2025-11-14T08:00:00.000Z"
     },
     {
       "type": "product",
-      "slug": "kinderkraft-aveo-dreirad-dunkelgrau-monate-test-bewertung",
-      "filePath": "data\\products\\kinderwagen-nach-kapazitaet\\kinderwagen-fuer-zwei-kinder\\b0c2d8wcp3.json",
-      "publishAt": "2025-11-12T08:00:00.000Z"
+      "slug": "potensic-atom-standard-kit-drohne-hdr-test-bewertung",
+      "filePath": "data\\products\\drohne-nach-preis\\drohne-250-500-euro\\b0fskm6y72.json",
+      "publishAt": "2025-11-14T08:00:00.000Z"
     },
     {
       "type": "product",
-      "slug": "abc-design-adapter-2017-maxi-cosi-cybex-test-bewertung",
-      "filePath": "data\\products\\kinderwagen-nach-marke\\abc-design-kinderwagen\\b01itcko2y.json",
-      "publishAt": "2025-11-12T08:00:00.000Z"
+      "slug": "holy-stone-hs290-drohne-1080p-fpv-test-bewertung",
+      "filePath": "data\\products\\drohne-nach-stil\\drohne-blau\\b0fbwpk9c1.json",
+      "publishAt": "2025-11-14T08:00:00.000Z"
     },
     {
       "type": "product",
-      "slug": "britax-romer-jockey-zweithalterung-adapter-test-bewertung",
-      "filePath": "data\\products\\kinderwagen-nach-marke\\britax-roemer-kinderwagen\\b003eurb5a.json",
-      "publishAt": "2025-11-12T08:00:00.000Z"
+      "slug": "tbest-mini-quadcopter-optische-positionierung-weiss-test-bew",
+      "filePath": "data\\products\\drohne-nach-stil\\drohne-weiss\\b08gc3wd5h.json",
+      "publishAt": "2025-11-14T08:00:00.000Z"
     },
     {
       "type": "product",
-      "slug": "rockit-kinderwagenschaukler-usb-baby-einschlafhilfe-leise-te",
-      "filePath": "data\\products\\kinderwagen-nach-marke\\cam-kinderwagen\\b0bnp1g2zd.json",
-      "publishAt": "2025-11-12T08:00:00.000Z"
+      "slug": "dji-neo-mini-drohne-uhd-135g-test-bewertung",
+      "filePath": "data\\products\\drohne-nach-typ\\fpv-drohne\\b07ftpx71f.json",
+      "publishAt": "2025-11-14T08:00:00.000Z"
     },
     {
       "type": "product",
-      "slug": "chicco-trolley-buggy-schwarz-geburt-15kg-test-bewertung",
-      "filePath": "data\\products\\kinderwagen-nach-marke\\chicco-kinderwagen\\b07ylxh11c.json",
-      "publishAt": "2025-11-12T08:00:00.000Z"
+      "slug": "3-achsen-gimbal-dji-mini-drohne-uhd-kamera-test-bewertung",
+      "filePath": "data\\products\\drohne-nach-typ\\fpv-drohne\\b0cxj9gm3g.json",
+      "publishAt": "2025-11-14T08:00:00.000Z"
     },
     {
       "type": "product",
-      "slug": "leichter-reisebuggy-einhandfaltbar-5-punkt-gurt-test-bewertu",
-      "filePath": "data\\products\\kinderwagen-nach-marke\\cosatto-kinderwagen\\b095yyyhc6.json",
-      "publishAt": "2025-11-12T08:00:00.000Z"
+      "slug": "potensic-atom-gps-drohne-hdr-foto-test-bewertung",
+      "filePath": "data\\products\\drohne-nach-typ\\gps-drohne\\b0dk96yns1.json",
+      "publishAt": "2025-11-14T08:00:00.000Z"
     },
     {
       "type": "product",
-      "slug": "lionelo-julie-one-buggy-kinderwagen-22kg-test-bewertung",
-      "filePath": "data\\products\\kinderwagen-nach-marke\\lg-kinderwagen\\b08bf4l3hn.json",
-      "publishAt": "2025-11-12T08:00:00.000Z"
+      "slug": "potensic-atom-gps-drohne-hdr-foto-test-bewertung",
+      "filePath": "data\\products\\drohne-nach-typ\\kameradrohne\\b0dk96gzk4.json",
+      "publishAt": "2025-11-14T08:00:00.000Z"
     },
     {
       "type": "product",
-      "slug": "hauck-freerider-geschwisterbuggy-schwarz-flexibel-test-bewer",
-      "filePath": "data\\products\\kinderwagen-nach-typ\\geschwisterwagen-zwillingswagen\\b009m3hz2m.json",
-      "publishAt": "2025-11-12T08:00:00.000Z"
+      "slug": "loolinn-mini-drohne-kamera-c0-zertifikat-kinder-test-bewertu",
+      "filePath": "data\\products\\drohne-nach-typ\\unterwasserdrohne\\b0927s2343.json",
+      "publishAt": "2025-11-14T08:00:00.000Z"
     },
     {
       "type": "product",
-      "slug": "hauck-roadster-duo-slx-zwillingsbuggy-grau-silber-test-bewer",
-      "filePath": "data\\products\\kinderwagen-nach-typ\\geschwisterwagen-zwillingswagen\\b07xzpbx4n.json",
-      "publishAt": "2025-11-12T08:00:00.000Z"
+      "slug": "bizak-sky-viper-force-drohne-handgesteuert-test-bewertung",
+      "filePath": "data\\products\\drohne-nach-verwendung\\drohne-ab-8-jahre\\b0b1v27nh2.json",
+      "publishAt": "2025-11-14T08:00:00.000Z"
     },
     {
       "type": "product",
-      "slug": "graco-stadium-duo-geschwisterwagen-zwillingswagen-0-15-test-",
-      "filePath": "data\\products\\kinderwagen-nach-typ\\geschwisterwagen-zwillingswagen\\b09nmb2vnk.json",
-      "publishAt": "2025-11-12T08:00:00.000Z"
+      "slug": "bizak-jet-xtreme-harrier-flugzeug-stunts-test-bewertung",
+      "filePath": "data\\products\\drohne-nach-verwendung\\drohne-ab-8-jahre\\b0f9lhmjg8.json",
+      "publishAt": "2025-11-14T08:00:00.000Z"
     },
     {
       "type": "product",
-      "slug": "baby-jogger-gleitbrett-geschwister-mitfahrbrett-test-bewertu",
-      "filePath": "data\\products\\kinderwagen-nach-typ\\jogger-kinderwagen\\b07p37flbb.json",
-      "publishAt": "2025-11-12T08:00:00.000Z"
-    },
-    {
-      "type": "product",
-      "slug": "lionelo-aurora-3-in-1-babybett-beistellbett-wiege-test-bewer",
-      "filePath": "data\\products\\kinderwagen-nach-typ\\kinderwagen-3-in-1\\b0c2hh97ld.json",
-      "publishAt": "2025-11-12T08:00:00.000Z"
-    },
-    {
-      "type": "product",
-      "slug": "lionelo-annet-buggy-22kg-liegefunktion-eva-test-bewertung",
-      "filePath": "data\\products\\kinderwagen-nach-typ\\klassische-kinderwagen\\b0bb316673.json",
-      "publishAt": "2025-11-12T08:00:00.000Z"
-    },
-    {
-      "type": "product",
-      "slug": "hauck-rapid-air-schwarz-dreirad-buggy-test-bewertung",
-      "filePath": "data\\products\\kinderwagen-nach-typ\\klassische-kinderwagen\\b0dgt1g9jc.json",
-      "publishAt": "2025-11-12T08:00:00.000Z"
-    },
-    {
-      "type": "product",
-      "slug": "lionelo-amber-3-in-1-kombikinderwagen-set-grau-test-bewertun",
-      "filePath": "data\\products\\kinderwagen-nach-typ\\kombikinderwagen\\b08wh8csy4.json",
-      "publishAt": "2025-11-12T08:00:00.000Z"
-    },
-    {
-      "type": "product",
-      "slug": "maxi-cosi-zelia-trio-kinderwagen-3-in-1-grau-test-bewertung",
-      "filePath": "data\\products\\kinderwagen-nach-typ\\kombikinderwagen\\b09ks5ht2r.json",
-      "publishAt": "2025-11-12T08:00:00.000Z"
-    },
-    {
-      "type": "product",
-      "slug": "lionelo-amber-3in1-kombikinderwagen-set-test-bewertung",
-      "filePath": "data\\products\\kinderwagen-nach-typ\\kombikinderwagen\\b0fk5m3pr9.json",
-      "publishAt": "2025-11-12T08:00:00.000Z"
-    },
-    {
-      "type": "product",
-      "slug": "kinderkraft-aveo-dreirad-rosa-monate-test-bewertung",
-      "filePath": "data\\products\\kinderwagen-nach-verwendung\\kinderwagen-ab-1-jahr\\b0c2d7bj26.json",
-      "publishAt": "2025-11-12T08:00:00.000Z"
-    },
-    {
-      "type": "product",
-      "slug": "momi-estelle-kinderwagen-klappbar-leicht-komfortabel-test-be",
-      "filePath": "data\\products\\kinderwagen-nach-verwendung\\kinderwagen-ab-6-monate\\b08zjp3kx6.json",
-      "publishAt": "2025-11-12T08:00:00.000Z"
-    },
-    {
-      "type": "product",
-      "slug": "lionelo-annet-buggy-22kg-liegefunktion-kompakt-test-bewertun",
-      "filePath": "data\\products\\kinderwagen-nach-verwendung\\kinderwagen-fuer-gelaende\\b09688rvnn.json",
-      "publishAt": "2025-11-12T08:00:00.000Z"
-    },
-    {
-      "type": "product",
-      "slug": "maxi-cosi-sommerbezug-passend-fur-maxi-cosi-mica-test-bewert",
-      "filePath": "data\\products\\teile-und-zubehoer-fuer-kinderwagen\\bezuege-auflagen-fuer-kinderwagen\\b08g51gs45.json",
-      "publishAt": "2025-11-12T08:00:00.000Z"
-    },
-    {
-      "type": "product",
-      "slug": "kaiser-thermo-aktion-fusssack-schwarz-winter-test-bewertung",
-      "filePath": "data\\products\\teile-und-zubehoer-fuer-kinderwagen\\fusssaecke-fuer-kinderwagen\\b000znpuos.json",
-      "publishAt": "2025-11-12T08:00:00.000Z"
-    },
-    {
-      "type": "product",
-      "slug": "vihir-buggy-board-mit-sitz-universal-test-bewertung",
-      "filePath": "data\\products\\teile-und-zubehoer-fuer-kinderwagen\\mitfahrbretter-fuer-kinderwagen\\b0b5znm58w.json",
-      "publishAt": "2025-11-12T08:00:00.000Z"
-    },
-    {
-      "type": "product",
-      "slug": "universal-buggy-board-mit-sitz-kiddy-test-bewertung",
-      "filePath": "data\\products\\teile-und-zubehoer-fuer-kinderwagen\\mitfahrbretter-fuer-kinderwagen\\b0cfxld35l.json",
-      "publishAt": "2025-11-12T08:00:00.000Z"
-    },
-    {
-      "type": "product",
-      "slug": "buggy-board-mit-vergrossertem-sitz-trittbrett-test-bewertung",
-      "filePath": "data\\products\\teile-und-zubehoer-fuer-kinderwagen\\mitfahrbretter-fuer-kinderwagen\\b0dkx79tqc.json",
-      "publishAt": "2025-11-12T08:00:00.000Z"
-    },
-    {
-      "type": "product",
-      "slug": "kinderwagen-buggy-board-sitz-universal-2-6-test-bewertung",
-      "filePath": "data\\products\\teile-und-zubehoer-fuer-kinderwagen\\mitfahrbretter-fuer-kinderwagen\\b0f6y8jztc.json",
-      "publishAt": "2025-11-12T08:00:00.000Z"
+      "slug": "dji-mavic-care-refresh-vip-serviceplan-test-bewertung",
+      "filePath": "data\\products\\drohne-nach-verwendung\\drohne-fuer-erwachsene\\b07hjgnhgc.json",
+      "publishAt": "2025-11-14T08:00:00.000Z"
     }
   ]
 }

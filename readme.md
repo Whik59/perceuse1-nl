@@ -15,7 +15,7 @@ python scripts/amazon-product-scraper.py --country de
 
 # Step 5: Enhance with AI
 
-python scripts/ai-product-enhancer.py --language german --mode ultra-fast --workers 40
+python scripts/ai-product-enhancer.py --language dutch --mode ultra-fast --workers 40
 
 
 
@@ -34,8 +34,8 @@ git remote -v
 
 
 
-git remote remove origin; git remote add origin https://github.com/Whik59/perceuse-fr; git add .; git commit -m "update"; git push --force origin main
 
-git remote remove origin; git remote add origin git@github.com:Whik59/categoryamazon.git; git add .; git commit -m "test canapé"; git push -u origin main
 
-python scripts/pipeline.py "drone" "fr" --language french --min-subcategories 80 --max-subcategories 150 --start-date "2025-11-03T08:00:00Z" --daily-categories 7  --english-keyword "drone"
+git remote remove origin; git remote add origin git@github.com:Whik59/drone-de.git; git add .; git commit -m "new template"; git push -u origin main
+
+python scripts/pipeline.py "drohne" "de" --language german --min-subcategories 80 --max-subcategories 150 --start-date "2025-11-08T08:00:00Z" --daily-categories 7  --english-keyword "drone" --min-reviews 500

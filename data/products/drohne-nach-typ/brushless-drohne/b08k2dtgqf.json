@@ -1,0 +1,46 @@
+{
+  "productId": "B08K2DTGQF",
+  "name": "QWinOut A2212 1000KV Outrunner Motor + 30A ESC + 1045 Prop Propeller for F450 F500 F550 DIY Drone Kit (4 Set)",
+  "slug": "qwinout-a2212-1000kv-outrunner-motor-30a-esc-1045-",
+  "description": "NOTE: Motors and ESC was soldered with 3.5mm Female banana connectors, effectively avoid welding problems; 2. We have set up the ESC program, do not need additional program | ESC Features: 2.1 Safety Arming Feature: Regardless the throttle stick position, the motor will not spin after battery connected. 2.2 Throttle Calibration: Throttle range can be configured to provide best throttle linearity, fully compatible with all market available transmitters. | ESC Features: 2.3 Programmable Items: Brake Setting: brake enabled / brake disabled. Battery Type: Li-xx(Li-ion or LiPo) / Ni-xx(NiMh or NiCd). Low Voltage Protection Mode(Cutoff Mode): Gradually reduce the output power / Cutoff the output power. Low Voltage Cutoff Protection Threshold (Cutoff Threshold): low / medium / high. Start Mode: normal / soft / very soft. Timing: low / medium / high. Reset: reset all the programmable items to their default settings. | ESC Features: 2.4 Full Protection Features: Low voltage cutoff protection / Over-heat protection / Throttle signal lost protection. | ESC Advantages: 3.1 Military standard capacitor of extreme low resistance increases the ability of prevention of unwanted RF noise during flying. 3.2 Extreme low resistance PCB is helpful for getting a super current endurance capability. 3.3 Microprocessor uses separate voltage regulator IC, with good anti-jamming capability.",
+  "shortDescription": "QWinOut A2212 1000KV Outrunner Motor + 30A ESC + 1045 Prop Propeller for F450 F500 F550 DIY Drone Ki",
+  "price": "69,99",
+  "compareAtPrice": 80,
+  "images": [
+    "https://m.media-amazon.com/images/I/61Ec-WvS47L._AC_SL1001_.jpg",
+    "https://m.media-amazon.com/images/I/51DfIBVPk9L._AC_SL1100_.jpg",
+    "https://m.media-amazon.com/images/I/519yRcrsqJL._AC_SL1100_.jpg",
+    "https://m.media-amazon.com/images/I/61guxPRsxfL._AC_SL1001_.jpg",
+    "https://m.media-amazon.com/images/I/612C-Ux+18L._AC_SL1100_.jpg"
+  ],
+  "videos": [],
+  "category": "Brushless Drohne",
+  "tags": [
+    "besuche den qwinout-store",
+    "brushless drohne"
+  ],
+  "amazonUrl": "https://amazon.de/dp/B08K2DTGQF/?tag=clickclickh0b-21",
+  "amazonASIN": "B08K2DTGQF",
+  "affiliateId": "clickclickh0b-21",
+  "originalAmazonTitle": "QWinOut A2212 1000KV Outrunner Motor + 30A ESC + 1045 Prop Propeller for F450 F500 F550 DIY Drone Kit (4 Set)",
+  "amazonPrice": "69,99€",
+  "amazonRating": 5.0,
+  "amazonReviewCount": 2,
+  "brand": "Besuche den QWinOut-Store",
+  "seo": {
+    "title": "",
+    "description": "",
+    "keywords": []
+  },
+  "reviews": {
+    "averageRating": 5.0,
+    "totalReviews": 2,
+    "breakdown": {
+      "5": 60,
+      "4": 25,
+      "3": 10,
+      "2": 3,
+      "1": 2
+    }
+  }
+}

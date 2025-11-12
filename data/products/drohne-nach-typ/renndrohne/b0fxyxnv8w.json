@@ -1,0 +1,46 @@
+{
+  "productId": "B0FXYXNV8W",
+  "name": "AUNMAS Flight Controller ESC-Board, Integriertes Gyroskop, Unterstützt Telemetrie für FPV-Renndrohne mit STM32H743 und 70A ESC-Leistung",
+  "slug": "aunmas-flight-controller-esc-board-integriertes-gy",
+  "description": "[Hochleistungsverarbeitung] Funktionen für den STM32H743-Prozessor für schnelle Steuerungsreaktion und stabilen Flug, was präzise Manöver im FPV-Rennsport ermöglicht. | [Erweiterte Stabilisierung] Ausgestattet mit dem MPU6000-Gyroskop für eine genaue Lagewahrnehmung, wodurch die Systemzuverlässigkeit während des Fluges verbessert wird. | [Vielseitige Kommunikation] Unterstützt die Telemetrierückgabe zur Echtzeitüberwachung von Motorgeschwindigkeit und -temperatur und hält Piloten dynamisch auf dem Laufenden. | [Kompaktes Design] Passend für die meisten Drohnenträger mit 20-mm- und 30,5-mm-Befestigungslöchern, für Rennsport- und Luftbild-Enthusiasten. | [Ausreichend Speicher] Beinhaltet 16 MB integrierten Speicher für eine effektive Flugdatenaufzeichnung, sodass Sie jeden Moment Ihrer Rennabenteuer festhalten können.",
+  "shortDescription": "AUNMAS Flight Controller ESC-Board, Integriertes Gyroskop, Unterstützt Telemetrie für FPV-Renndrohne",
+  "price": "183,54",
+  "compareAtPrice": 211,
+  "images": [
+    "https://m.media-amazon.com/images/I/71o351Q5ZEL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/71pj0ysxlsL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/71e27p7pGaL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/71Mq29b3KIL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/614hfv8mk8L._AC_SL1500_.jpg"
+  ],
+  "videos": [],
+  "category": "Renndrohne",
+  "tags": [
+    "besuche den aunmas-store",
+    "renndrohne"
+  ],
+  "amazonUrl": "https://amazon.de/dp/B0FXYXNV8W/?tag=clickclickh0b-21",
+  "amazonASIN": "B0FXYXNV8W",
+  "affiliateId": "clickclickh0b-21",
+  "originalAmazonTitle": "AUNMAS Flight Controller ESC-Board, Integriertes Gyroskop, Unterstützt Telemetrie für FPV-Renndrohne mit STM32H743 und 70A ESC-Leistung",
+  "amazonPrice": "183,54€",
+  "amazonRating": 0,
+  "amazonReviewCount": 42,
+  "brand": "Besuche den AUNMAS-Store",
+  "seo": {
+    "title": "",
+    "description": "",
+    "keywords": []
+  },
+  "reviews": {
+    "averageRating": 0,
+    "totalReviews": 42,
+    "breakdown": {
+      "5": 60,
+      "4": 25,
+      "3": 10,
+      "2": 3,
+      "1": 2
+    }
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "productId": "B09TZWXL6J",
+  "name": "PGYTECH P-GM-143 pièce de drone avec caméra",
+  "slug": "pgytech-p-gm-143-piece-de-drone-avec-camera",
+  "description": "",
+  "shortDescription": "PGYTECH P-GM-143 pièce de drone avec caméra",
+  "price": "23,60",
+  "compareAtPrice": 27,
+  "images": [
+    "https://m.media-amazon.com/images/I/51XQg1tWfrL._AC_SL1000_.jpg",
+    "https://m.media-amazon.com/images/I/41eBXeLMpVL._AC_SL1000_.jpg",
+    "https://m.media-amazon.com/images/I/4197GwUomTL._AC_SL1000_.jpg",
+    "https://m.media-amazon.com/images/I/61nh65j+nlL._AC_SL1000_.jpg",
+    "https://m.media-amazon.com/images/I/61FQprMYihL._AC_SL1000_.jpg"
+  ],
+  "videos": [],
+  "category": "Mittelgroße Drohne",
+  "tags": [
+    "besuche den pgytech-store",
+    "mittelgroße drohne"
+  ],
+  "amazonUrl": "https://amazon.de/dp/B09TZWXL6J/?tag=clickclickh0b-21",
+  "amazonASIN": "B09TZWXL6J",
+  "affiliateId": "clickclickh0b-21",
+  "originalAmazonTitle": "PGYTECH P-GM-143 pièce de drone avec caméra",
+  "amazonPrice": "23,60€",
+  "amazonRating": 4.7,
+  "amazonReviewCount": 8,
+  "brand": "Besuche den PGYTECH-Store",
+  "seo": {
+    "title": "",
+    "description": "",
+    "keywords": []
+  },
+  "reviews": {
+    "averageRating": 4.7,
+    "totalReviews": 8,
+    "breakdown": {
+      "5": 60,
+      "4": 25,
+      "3": 10,
+      "2": 3,
+      "1": 2
+    }
+  }
+}

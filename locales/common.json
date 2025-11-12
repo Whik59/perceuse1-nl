@@ -1,97 +1,97 @@
 {
   "categories": {
-    "title": "Kinderwagen Kategorien",
+    "title": "Drohnen Kategorien",
     "hero": {
-      "title": "Finden Sie den perfekten Kinderwagen für Ihre Bedürfnisse",
-      "subtitle": "Vergleiche, detaillierte Datenblätter und Top 10 nach Budget, um den besten Kinderwagen zu wählen."
+      "title": "Finden Sie die perfekte Drohne für Ihre Bedürfnisse",
+      "subtitle": "Vergleiche, detaillierte Datenblätter und Top 10 nach Budget, um die beste Drohne zu wählen."
     },
-    "subtitle": "Entdecken Sie unsere spezialisierten Kinderwagen Ratgeber",
-    "helpDescription": "Unsere Kinderwagen Experten helfen Ihnen, das richtige Modell für Ihre Bedürfnisse zu finden: Stadt, Reisen, Zwillinge oder Sport."
+    "subtitle": "Entdecken Sie unsere spezialisierten Drohnen Ratgeber",
+    "helpDescription": "Unsere Drohnen Experten helfen Ihnen, das richtige Modell für Ihre Bedürfnisse zu finden: Hobby, Fotografie, professionelle Arbeit oder Racing."
   },
-  "siteName": "Kinderwagen Kaufen Deutschland",
-  "companyName": "Kinderwagen Kaufen GmbH",
-  "domainName": "kaufen-kinderwagen.de",
-  "defaultProductCategory": "kinderwagen",
+  "siteName": "Drohne Kaufen Deutschland",
+  "companyName": "Drohne Kaufen GmbH",
+  "domainName": "kaufen-drohne.de",
+  "defaultProductCategory": "drohnen",
   "navigation": {
     "about": "Über uns"
   },
-  "products": "Kinderwagen",
-  "productNotFound": "Kinderwagen nicht gefunden",
+  "products": "Drohnen",
+  "productNotFound": "Drohne nicht gefunden",
   "support": {
     "title": "Kundenservice",
-    "subtitle": "Wir beantworten alle Ihre Fragen zu Kinderwagen, Zubehör und Amazon-Lieferung.",
+    "subtitle": "Wir beantworten alle Ihre Fragen zu Drohnen, Zubehör und Amazon-Lieferung.",
     "faq": {
       "title": "Häufig gestellte Fragen",
       "categoryTitle": "Häufig gestellte Fragen",
-      "subtitle": "Finden Sie schnell Antworten auf Ihre Fragen zu Kinderwagen, Gewicht, Faltbarkeit, Sicherheit und Zubehör.",
+      "subtitle": "Finden Sie schnell Antworten auf Ihre Fragen zu Drohnen, Flugzeit, Kamera, Reichweite und Zubehör.",
       "contactCta": "Können Sie keine Antwort auf Ihre Frage finden?",
       "contactTeam": "Kontaktieren Sie unser Team",
       "sendEmail": "E-Mail senden",
       "questions": [
         {
           "id": "1",
-          "question": "Wie viel wiegt ein durchschnittlicher Kinderwagen?",
-          "answer": "Das Gewicht variiert je nach Modell und Typ: Leichtgewichtsmodelle wiegen 5-8 kg, Standard-Kinderwagen 8-12 kg, während robuste Reisekinderwagen 12-15 kg wiegen können. Das Gewicht hängt von der Konstruktion, den Materialien und den Funktionen ab."
+          "question": "Wie lange ist die durchschnittliche Flugzeit einer Drohne?",
+          "answer": "Die Flugzeit variiert je nach Modell und Batterie: Einsteigermodelle bieten 10 bis 20 Minuten Flugzeit, während professionelle Modelle 30 bis 45 Minuten erreichen können. Die Flugzeit hängt von der Batteriekapazität (mAh), dem Flugmodus (Sport, normal, cinematisch) und externen Faktoren wie Wind und Temperatur ab."
         },
         {
           "id": "2",
-          "question": "Passt jeder Kinderwagen in mein Auto?",
-          "answer": "Die meisten modernen Kinderwagen sind faltbar und passen in die meisten Kofferräume. Kompakt faltbare Modelle sind ideal für kleinere Autos. Prüfen Sie die Faltmaße und das Gewicht vor dem Kauf. Viele Modelle können in zwei Teilen gefaltet werden, um Platz zu sparen."
+          "question": "Brauche ich eine Genehmigung, um eine Drohne zu fliegen?",
+          "answer": "Für Freizeitnutzung in Deutschland benötigen Sie keine Genehmigung für Drohnen unter 250g. Für schwerere Drohnen oder kommerzielle Nutzung benötigen Sie einen Drohnenführerschein (A1/A3 oder A2) von der Luftfahrtbehörde. Überprüfen Sie immer die lokalen Vorschriften und fliegen Sie nur in erlaubten Zonen."
         },
         {
           "id": "3",
-          "question": "Wie funktioniert die Amazon Prime Lieferung für Kinderwagen?",
-          "answer": "Die meisten unserer Empfehlungen sind Prime-berechtigt. Je nach Ihrer Region erfolgt die Lieferung innerhalb von 24 bis 48 Stunden, mit Echtzeit-Tracking und kostenloser Rücksendung innerhalb von 30 Tagen, falls das Produkt nicht geeignet ist. Kinderwagen werden in sicherer Verpackung geliefert, um das Produkt zu schützen."
+          "question": "Wie funktioniert die Amazon Prime Lieferung für Drohnen?",
+          "answer": "Die meisten unserer Empfehlungen sind Prime-berechtigt. Je nach Ihrer Region erfolgt die Lieferung innerhalb von 24 bis 48 Stunden, mit Echtzeit-Tracking und kostenloser Rücksendung innerhalb von 30 Tagen, falls das Produkt nicht geeignet ist. Drohnen werden in sicherer Verpackung geliefert, um das Gerät zu schützen."
         },
         {
           "id": "4",
-          "question": "Kann ich einen Kinderwagen zurückgeben, wenn ich nicht zufrieden bin?",
-          "answer": "Ja, Amazon und Partnermarken bieten ein Rückgaberecht von 30 Tagen. Bewahren Sie die Verpackung und alle Zubehörteile auf, prüfen Sie, ob der Kinderwagen nicht beschädigt ist, und folgen Sie dem spezifischen Verfahren in Ihrem Kundenkonto."
+          "question": "Kann ich eine Drohne zurückgeben, wenn ich nicht zufrieden bin?",
+          "answer": "Ja, Amazon und Partnermarken bieten ein Rückgaberecht von 30 Tagen. Bewahren Sie die Verpackung und alle Zubehörteile auf, prüfen Sie, ob die Drohne nicht beschädigt ist, und folgen Sie dem spezifischen Verfahren in Ihrem Kundenkonto."
         },
         {
           "id": "5",
-          "question": "Welchen Kinderwagen sollte ich für den Einstieg wählen?",
-          "answer": "Für den Einstieg wählen Sie einen kompakten, leicht faltbaren Kinderwagen mit guter Manövrierbarkeit, verstellbarem Sitz und Sonnenschutz. Modelle mit 3-Rad-System und Federung sind ideal für den Stadtgebrauch. Empfohlenes Budget: €150 bis €400."
+          "question": "Welche Drohne sollte ich für den Einstieg wählen?",
+          "answer": "Für den Einstieg wählen Sie eine kompakte und leichte Drohne mit Sicherheitsfunktionen (GPS, automatische Landung, Hinderniserkennung, Anfängermodus). Modelle mit 4K-Kamera und Stabilisierung sind ideal, um zu lernen, während Sie schöne Aufnahmen machen. Empfohlenes Budget: €100 bis €300."
         },
         {
           "id": "6",
-          "question": "Welches Zubehör ist für einen Kinderwagen unverzichtbar?",
-          "answer": "Das unverzichtbare Zubehör umfasst: Regenverdeck, Sonnenschutz, Einkaufstasche, Fußsack für den Winter, Trinkflaschenhalter und eventuell ein Adapter für die Babyschale. Für Reisen fügen Sie Reisekoffer, Transporttasche und zusätzliche Reifen hinzu."
+          "question": "Welches Zubehör ist für eine Drohne unverzichtbar?",
+          "answer": "Das unverzichtbare Zubehör umfasst: zusätzliche Batterien, Schnellladegerät, Propeller-Set, Aufbewahrungstasche, microSD-Karte und eventuell einen Propeller-Schutz. Für fortgeschrittene Nutzung fügen Sie ND-Filter, Landepads, Signalverstärker und Wartungswerkzeuge hinzu."
         },
         {
           "id": "7",
-          "question": "Ist ein Kinderwagen einfach zu bedienen?",
-          "answer": "Ja, moderne Kinderwagen sind mit intuitiven Faltmechanismen, verstellbaren Griffen, einfacher Lenkung und klaren Bedienungsanleitungen ausgestattet. Die meisten Modelle können mit einer Hand gefaltet werden und sind nach ein paar Versuchen sehr einfach zu bedienen."
+          "question": "Ist eine Drohne einfach zu bedienen für einen Anfänger?",
+          "answer": "Ja, moderne Drohnen sind mit GPS, automatischer Stabilisierung, Hinderniserkennung, Return-to-Home-Funktion und Anfängermodi ausgestattet. Beginnen Sie mit einfachen Flügen auf offenem Gelände, folgen Sie der Anleitung und üben Sie schrittweise. Die meisten Modelle sind nach ein paar Flügen intuitiv."
         },
         {
           "id": "8",
-          "question": "Welche Sicherheitsvorkehrungen sollte ich bei der Verwendung eines Kinderwagens beachten?",
-          "answer": "Stellen Sie sicher, dass der Kinderwagen die europäischen Sicherheitsstandards (EN 1888) erfüllt, verwenden Sie immer die Gurte, prüfen Sie regelmäßig die Bremsen und Reifen, falten Sie den Kinderwagen nicht, wenn das Kind darin ist, und vermeiden Sie das Abstellen auf unebenen Flächen. Prüfen Sie regelmäßig auf Verschleiß."
+          "question": "Welche Vorsichtsmaßnahmen sollte ich beim Fliegen einer Drohne beachten?",
+          "answer": "Überprüfen Sie immer die lokalen Vorschriften, fliegen Sie nur in erlaubten Zonen, respektieren Sie die Privatsphäre anderer, halten Sie mindestens 50 Meter Abstand zu Menschen und Gebäuden, fliegen Sie nicht über 120 Meter, vermeiden Sie Flughäfen und überprüfen Sie die Wetterbedingungen. Stellen Sie sicher, dass Ihre Drohne registriert ist, falls erforderlich."
         }
       ]
     }
   },
   "product": {
-    "alsoLikeSubtitle": "Andere Kinderwagen, die Sie interessieren könnten",
-    "ourShop": "kaufen-kinderwagen.de",
+    "alsoLikeSubtitle": "Andere Drohnen, die Sie interessieren könnten",
+    "ourShop": "kaufen-drohne.de",
     "whyChoose": {
       "subtitle": "Entdecken Sie die wichtigsten Funktionen und technischen Vorteile dieses Modells"
     },
     "altTexts": {
-      "ourShop": "Unser Kinderwagen Shop",
-      "professionalTools": "Premium Kinderwagen",
-      "professionalTools2": "Zubehör für Kinderwagen"
+      "ourShop": "Unser Drohnen Shop",
+      "professionalTools": "Premium Drohnen",
+      "professionalTools2": "Zubehör für Drohnen"
     }
   },
   "topProducts": {
     "hero": {
       "title": "Bewertungen, Tests: die besten {categoryName}",
-      "description": "Expertenvergleich, detaillierte Bewertungen und verifizierte beste Angebote, um den perfekten Kinderwagen zu wählen."
+      "description": "Expertenvergleich, detaillierte Bewertungen und verifizierte beste Angebote, um die perfekte Drohne zu wählen."
     }
   },
   "hero": {
     "expertise": {
-      "title": "Perfekte Kinderwagen!",
+      "title": "Perfekte Drohnen!",
       "subtitle": "Optimale Leistung, garantierte Qualität und Expertenauswahl für jedes Budget und jeden Einsatzbereich.",
       "cta": "Entdecken Sie die besten Angebote",
       "expertSelection": "Expertenauswahl",
@@ -107,53 +107,53 @@
     },
     "features": {
       "quality": {
-        "title": "Hochwertige Konstruktion",
-        "description": "Robuste Materialien, langlebige Verarbeitung und zuverlässige Mechanik für jahrelange sichere Nutzung und Komfort für Ihr Kind."
+        "title": "Professionelle Kamera",
+        "description": "4K-Video, fortgeschrittene Stabilisierung und hochwertige Sensoren für kristallklare Bilder und flüssige Aufnahmen."
       },
       "design": {
-        "title": "Leicht und kompakt",
-        "description": "Leichtgewichtige Konstruktion mit kompakter Faltfunktion für einfachen Transport und platzsparende Aufbewahrung."
+        "title": "Lange Flugzeit",
+        "description": "Leistungsstarke Batterien mit hoher Kapazität und Energieoptimierungstechnologien für längere Flugsitzungen."
       },
       "innovation": {
-        "title": "Moderne Funktionen",
-        "description": "Verstellbare Sitze, Federung, große Reifen, Sonnenschutz, Regenverdeck und intelligente Faltmechanismen für optimalen Komfort."
+        "title": "Fortgeschrittene Technologie",
+        "description": "GPS-Navigation, Hinderniserkennung, automatische Landung, Return-to-Home und intelligente Flugmodi für optimale Leistung."
       },
       "support": {
         "title": "Experten-Support",
-        "description": "Praktische Ratgeber, technische Beratung und persönliche Unterstützung, um das Beste aus Ihrem Kinderwagen herauszuholen."
+        "description": "Praktische Ratgeber, technische Beratung und persönliche Unterstützung, um das Beste aus Ihrer Drohne herauszuholen."
       }
     }
   },
   "homepage": {
     "hero": {
       "featured": {
-        "title": "Perfekte Kinderwagen!",
-        "subtitle": "Probieren Sie unsere Vergleiche, um den perfekten Kinderwagen zu finden: garantierte Leistung, optimale Sicherheit, wettbewerbsfähige Preise.",
-        "loading": "Ihre ausgewählten Kinderwagen werden geladen..."
+        "title": "Perfekte Drohnen!",
+        "subtitle": "Probieren Sie unsere Vergleiche, um die perfekte Drohne zu finden: garantierte Leistung, optimale Kamera, wettbewerbsfähige Preise.",
+        "loading": "Ihre ausgewählten Drohnen werden geladen..."
       }
     },
     "intro": {
-      "eyebrow": "Kinderwagen Ratgeber 2025",
-      "title": "Vergleiche, Tests und Beratung, um den perfekten Kinderwagen zu wählen",
-      "description": "Unser Expertenteam analysiert jeden Kinderwagen, als würden wir für den eigenen Gebrauch kaufen: Sicherheit, Gewicht, Faltbarkeit, Manövrierbarkeit und Kundenbewertungen. Sie verlassen uns mit einer klaren Auswahl, nützlichen Ratschlägen und praktischen Ratgebern für Ihre täglichen Spaziergänge in allen Situationen.",
+      "eyebrow": "Drohnen Ratgeber 2025",
+      "title": "Vergleiche, Tests und Beratung, um die perfekte Drohne zu wählen",
+      "description": "Unser Expertenteam analysiert jede Drohne, als würden wir für den eigenen Gebrauch kaufen: Kameraqualität, Flugzeit, Reichweite, Stabilisierung und Kundenbewertungen. Sie verlassen uns mit einer klaren Auswahl, nützlichen Ratschlägen und praktischen Ratgebern für Ihre Flüge in aller Sicherheit.",
       "bullets": [
         {
           "title": "Neutrale Vergleiche",
-          "description": "Top 10 Rankings nach Budget, Einsatzbereich (Stadt, Reisen, Zwillinge), Gewicht und Premium-Funktionen."
+          "description": "Top 10 Rankings nach Budget, Einsatzbereich (Hobby, Fotografie, professionell), Kamera und Premium-Funktionen."
         },
         {
           "title": "Tests unter realen Bedingungen",
-          "description": "Messungen von Sicherheit, Gewicht, echter Faltbarkeit, Manövrierbarkeit und Widerstandsfähigkeit gegen verschiedene Nutzungsbedingungen."
+          "description": "Messungen von Kameraqualität, Flugzeit, echter Reichweite, Stabilisierung und Widerstandsfähigkeit gegen verschiedene Wetterbedingungen."
         },
         {
           "title": "Praktische Ratgeber",
-          "description": "Kauf-Checklisten, technische Ratgeber, Nutzungshinweise und Tipps für Ihre ersten Spaziergänge ab dem ersten Gebrauch."
+          "description": "Kauf-Checklisten, technische Ratgeber, Flughinweise und Tipps für Ihre ersten Flüge ab dem ersten Gebrauch."
         }
       ]
     },
     "authority": {
-      "title": "Warum unsere Kinderwagen Bewertungen maßgeblich sind",
-      "description": "Wir decken den gesamten deutschen Kinderwagen Markt ab, von Einsteigermodellen bis hin zu Premium-Profimodellen.",
+      "title": "Warum unsere Drohnen Bewertungen maßgeblich sind",
+      "description": "Wir decken den gesamten deutschen Drohnen Markt ab, von Einsteigermodellen bis hin zu Premium-Profimodellen.",
       "stats": [
         {
           "value": "+150",
@@ -161,7 +161,7 @@
         },
         {
           "value": "48 Std",
-          "label": "Tests pro Gerät (Sicherheit, Gewicht, Faltbarkeit, Manövrierbarkeit)"
+          "label": "Tests pro Gerät (Kamera, Flugzeit, Reichweite, Stabilisierung)"
         },
         {
           "value": "4,9/5",
@@ -170,154 +170,154 @@
       ],
       "bullets": [
         "Transparente Methodik: gewichtete Kriterien, Verifizierung von Amazon-Bewertungen und Tests unter realen Bedingungen.",
-        "Tägliche Überwachung von Amazon, BabyOne und Fachhändler-Angeboten, um Sie über echte gute Deals zu informieren.",
-        "Exklusive Ratgeber zu Nutzungsmethoden, Pflegehinweisen und Best Practices für sichere Spaziergänge."
+        "Tägliche Überwachung von Amazon, MediaMarkt und Fachhändler-Angeboten, um Sie über echte gute Deals zu informieren.",
+        "Exklusive Ratgeber zu Flugtechniken, Nutzungshinweisen und Best Practices für sicheres Fliegen."
       ]
     },
     "faqPreview": {
-      "title": "Häufig gestellte Fragen zu Kinderwagen",
+      "title": "Häufig gestellte Fragen zu Drohnen",
       "subtitle": "Erhalten Sie vor Ihrer Investition klare und nützliche Antworten.",
       "questions": [
         {
-          "question": "Wie wähle ich einen Kinderwagen, der zu meinem Bedarf passt?",
-          "answer": "Identifizieren Sie Ihren Einsatzbereich (Stadt, Reisen, Zwillinge), Ihr Budget und Ihre Anforderungen. Wir empfehlen leichte, faltbare Kinderwagen mit guter Manövrierbarkeit für die Stadt, und robustere Modelle mit großen Reifen für unebenes Gelände."
+          "question": "Wie wähle ich eine Drohne, die zu meinem Bedarf passt?",
+          "answer": "Identifizieren Sie Ihren Einsatzbereich (Hobby, Fotografie, professionell), Ihr Budget und Ihre Erfahrung. Wir empfehlen Drohnen mit GPS und automatischer Stabilisierung für Anfänger, und leistungsstärkere Modelle mit fortgeschrittenen Kamera-Funktionen für erfahrene Nutzer."
         },
         {
-          "question": "Was ist der Unterschied zwischen einem Einsteigermodell und einem professionellen Kinderwagen?",
-          "answer": "Einsteigermodelle sind erschwinglicher, leichter und für gelegentliche Nutzung geeignet. Professionelle Kinderwagen bieten bessere Federung, überlegene Materialqualität, bessere Faltbarkeit und erweiterte Funktionen (verstellbare Sitze, große Reifen, Zwillingsoptionen)."
+          "question": "Was ist der Unterschied zwischen einem Einsteigermodell und einer professionellen Drohne?",
+          "answer": "Einsteigermodelle sind erschwinglicher, leichter und für gelegentliche Hobby-Nutzung geeignet. Professionelle Drohnen bieten bessere Flugzeit, überlegene Kameraqualität, bessere Stabilisierung und fortgeschrittene Funktionen (4K/8K-Video, RAW-Fotografie, intelligente Flugmodi)."
         },
         {
-          "question": "Ist eine spezielle Montage für Kinderwagen erforderlich?",
-          "answer": "Nein, die meisten Kinderwagen sind vormontiert oder benötigen nur eine einfache Montage der Räder. Es wird jedoch empfohlen, die Anleitung zu lesen, die Sicherheitshinweise zu befolgen und alle Teile vor dem ersten Gebrauch zu prüfen. Für einige Modelle kann eine Anpassung der Griffhöhe erforderlich sein."
+          "question": "Ist eine Ausbildung erforderlich, um eine Drohne zu fliegen?",
+          "answer": "Nein, keine offizielle Ausbildung ist für Freizeitnutzung erforderlich. Es wird jedoch dringend empfohlen, die Anleitung zu lesen, die Sicherheitshinweise zu befolgen und mit einfachen Flügen zu beginnen. Für kommerzielle Nutzung ist ein Drohnenführerschein (A1/A3 oder A2) erforderlich."
         },
         {
-          "question": "Welches Zubehör sollte ich kaufen, um meinen Kinderwagen zu ergänzen?",
-          "answer": "Regenverdeck, Sonnenschutz, Einkaufstasche, Fußsack, Trinkflaschenhalter und Adapter für Babyschale sind unverzichtbar. Für Reisen fügen Sie Reisekoffer, Transporttasche und zusätzliche Reifen hinzu."
+          "question": "Welches Zubehör sollte ich kaufen, um meine Drohne zu ergänzen?",
+          "answer": "Zusätzliche Batterien, Schnellladegerät, Propeller-Set, Aufbewahrungstasche, microSD-Karte und Propeller-Schutz sind unverzichtbar. Für fortgeschrittene Nutzung fügen Sie ND-Filter, Landepads, Signalverstärker und Wartungswerkzeuge hinzu."
         },
         {
-          "question": "Wie pflege ich einen Kinderwagen, um seine Lebensdauer zu verlängern?",
-          "answer": "Reinigen Sie den Kinderwagen regelmäßig mit einem feuchten Tuch, prüfen Sie die Reifen auf Verschleiß, ölen Sie bewegliche Teile regelmäßig, lagern Sie den Kinderwagen an einem trockenen Ort und schützen Sie ihn vor direkter Sonneneinstrahlung, und ersetzen Sie beschädigte Teile sofort."
+          "question": "Wie pflege ich eine Drohne, um ihre Lebensdauer zu verlängern?",
+          "answer": "Reinigen Sie die Drohne regelmäßig nach jedem Flug, prüfen Sie die Propeller auf Schäden, überprüfen Sie die Batterieverbindungen, lagern Sie die Drohne an einem trockenen Ort und geschützt vor Staub, und laden Sie die Batterien regelmäßig auf, auch wenn sie nicht verwendet werden. Ersetzen Sie beschädigte Propeller sofort."
         },
         {
-          "question": "Welche Anwendungen sind mit Kinderwagen möglich?",
-          "answer": "Stadtspaziergänge, Reisen, Jogging, Einkaufen, Ausflüge, Strandbesuche und vieles mehr. Moderne Kinderwagen bieten außergewöhnliche Vielseitigkeit je nach gewähltem Modell und Zubehör."
+          "question": "Welche Anwendungen sind mit Drohnen möglich?",
+          "answer": "Luftfotografie, Videografie, Vermessung, Inspektion, Überwachung, Racing und vieles mehr. Moderne Drohnen bieten außergewöhnliche Vielseitigkeit je nach gewähltem Modell und Zubehör."
         },
         {
-          "question": "Wie schwer ist ein typischer Kinderwagen?",
-          "answer": "Das Gewicht hängt vom Modell und der Nutzung ab. Leichtgewichtsmodelle wiegen 5-8 kg, Standard-Kinderwagen 8-12 kg, während robuste Reisekinderwagen 12-15 kg wiegen. Wählen Sie je nach Ihren Transportanforderungen: leichter für häufiges Ein- und Ausladen, robuster für unebenes Gelände."
+          "question": "Verbraucht eine Drohne viel Energie?",
+          "answer": "Der Verbrauch hängt vom Modell und der Nutzung ab. Lithium-Batterien bieten gute Flugzeit (10 Minuten bis 45 Minuten je nach Modell und Flugmodus). Planen Sie zusätzliche Batterien für längere Flugsitzungen ein. Schnellladegeräte ermöglichen das Aufladen in 30 Minuten bis 2 Stunden je nach Modell."
         }
       ]
     },
     "ctaBanner": {
-      "title": "Bereit, den perfekten Kinderwagen zu finden?",
+      "title": "Bereit, die perfekte Drohne zu finden?",
       "subtitle": "Zugang zu unseren Vergleichen nach Budget, Einsatzbereich und Funktionen, wöchentlich aktualisiert.",
-      "button": "Kinderwagen Vergleiche ansehen"
+      "button": "Drohnen Vergleiche ansehen"
     },
     "whyChoose": {
-      "subtitle": "Warum uns vertrauen, um Ihren Kinderwagen zu wählen",
+      "subtitle": "Warum uns vertrauen, um Ihre Drohne zu wählen",
       "advantage1": {
         "title": "Getestete Auswahl",
-        "description": "Jeder Kinderwagen wird auf Sicherheit, Gewicht, Faltbarkeit, Manövrierbarkeit und Benutzerfreundlichkeit bewertet."
+        "description": "Jede Drohne wird auf Kameraqualität, Flugzeit, Reichweite und Benutzerfreundlichkeit bewertet."
       },
       "advantage3": {
         "title": "Experten-Support",
-        "description": "Technische Ratgeber, Nutzungshinweise und Tipps, um das Beste aus Ihrem Kinderwagen herauszuholen, sicher und effizient."
+        "description": "Technische Ratgeber, Flughinweise und Tipps, um das Beste aus Ihrer Drohne herauszuholen, sicher und effizient."
       },
-      "cta": "Schließen Sie sich mehr als 20.000 zufriedenen Kinderwagen Enthusiasten an"
+      "cta": "Schließen Sie sich mehr als 20.000 zufriedenen Drohnen Enthusiasten an"
     }
   },
   "categoriesPage": {
     "hero": {
-      "eyebrow": "Erkunden Sie die Kinderwagen Welten",
-      "title": "Alle unsere Kinderwagen Kategorien verglichen und aktualisiert",
-      "description": "Finden Sie auf einen Blick unsere Ratgeber nach Einsatzbereich, Budget, Gewicht oder Funktionen. Jede Kategorie verweist auf einen detaillierten Vergleich, praktische Tests und angepasste Ratgeber, um das Beste aus Ihrem Kinderwagen ab dem ersten Gebrauch herauszuholen.",
+      "eyebrow": "Erkunden Sie die Drohnen Welten",
+      "title": "Alle unsere Drohnen Kategorien verglichen und aktualisiert",
+      "description": "Finden Sie auf einen Blick unsere Ratgeber nach Einsatzbereich, Budget, Flugzeit oder Funktionen. Jede Kategorie verweist auf einen detaillierten Vergleich, praktische Tests und angepasste Ratgeber, um das Beste aus Ihrer Drohne ab dem ersten Gebrauch herauszuholen.",
       "highlights": [
         {
           "title": "Vergleiche nach Bedarf",
-          "description": "Rankings für Einsteiger, Stadt, Reisen oder kleine Budgets."
+          "description": "Rankings für Einsteiger, Hobbyisten, Profis oder kleine Budgets."
         },
         {
           "title": "Tests im Feld",
-          "description": "Sicherheit, Gewicht, echte Faltbarkeit, Manövrierbarkeit und Widerstandsfähigkeit gegen verschiedene Nutzungsbedingungen unter realen Bedingungen gemessen."
+          "description": "Kameraqualität, Flugzeit, echte Reichweite, Stabilisierung und Widerstandsfähigkeit gegen verschiedene Wetterbedingungen unter realen Bedingungen gemessen."
         },
         {
           "title": "Zugehörige Ratgeber",
-          "description": "Auswahl von sofort einsatzbereiten Ratgebern für jede Kategorie: Techniken, Nutzungshinweise, Wartung."
+          "description": "Auswahl von sofort einsatzbereiten Ratgebern für jede Kategorie: Techniken, Flughinweise, Wartung."
         }
       ]
     },
     "interlinks": {
-      "title": "Meist konsultierte Kinderwagen Ratgeber"
+      "title": "Meist konsultierte Drohnen Ratgeber"
     },
     "viewAll": "Alle Unterkategorien ansehen",
     "overview": {
-      "title": "Wählen Sie die richtige Kinderwagen Kategorie",
-      "description": "Unsere Kategorien sind darauf ausgelegt, einen spezifischen Bedarf zu erfüllen: Stadt, Reisen, professionelle Nutzung oder begrenztes Budget. Klicken Sie auf die Kategorie, die zu Ihnen passt, um Zugang zu den Top 10, Tests und verifizierten Amazon-Angeboten zu erhalten.",
+      "title": "Wählen Sie die richtige Drohnen Kategorie",
+      "description": "Unsere Kategorien sind darauf ausgelegt, einen spezifischen Bedarf zu erfüllen: Hobby, Fotografie, professionelle Nutzung oder begrenztes Budget. Klicken Sie auf die Kategorie, die zu Ihnen passt, um Zugang zu den Top 10, Tests und verifizierten Amazon-Angeboten zu erhalten.",
       "bullets": [
-        "Einsatzbereich: von Einsteigermodellen zum Start bis hin zu professionellen Kinderwagen für intensiven Gebrauch.",
-        "Funktionen: faltbar, verstellbarer Sitz, große Reifen, Federung, Sonnenschutz oder kompakte Modelle.",
-        "Budget: von günstigen Kinderwagen unter €100 bis hin zu Premium-Modellen über €800 für professionelle Anwendungen."
+        "Einsatzbereich: von Einsteigermodellen zum Start bis hin zu professionellen Drohnen für intensiven Gebrauch.",
+        "Funktionen: 4K-Kamera, GPS-Navigation, Hinderniserkennung, automatische Landung oder kompakte Modelle.",
+        "Budget: von günstigen Drohnen unter €100 bis hin zu Premium-Modellen über €2000 für professionelle Anwendungen."
       ]
     },
     "faqSection": {
-      "title": "FAQ Kinderwagen Kategorien",
+      "title": "FAQ Drohnen Kategorien",
       "subtitle": "Unsere Expertenantworten, um das Modell zu finden, das zu Ihren Bedürfnissen passt."
     },
     "metadata": {
-      "title": "Kinderwagen Kategorien - Vergleiche nach Einsatzbereich, Budget und Funktionen",
-      "description": "Sehen Sie alle unsere Kinderwagen Kategorien: Einsteiger, Stadt, professionell, kompakt und Premium-Modelle. Zugang zu Tests, Bewertungen und besten Amazon-Angeboten.",
+      "title": "Drohnen Kategorien - Vergleiche nach Einsatzbereich, Budget und Funktionen",
+      "description": "Sehen Sie alle unsere Drohnen Kategorien: Einsteiger, Hobby, professionell, kompakt und Premium-Modelle. Zugang zu Tests, Bewertungen und besten Amazon-Angeboten.",
       "keywords": [
-        "Kinderwagen Kategorien",
-        "Kinderwagen Vergleich nach Einsatzbereich",
-        "Kinderwagen Stadt",
-        "bester Kinderwagen Einsteiger",
-        "günstiger Kinderwagen",
-        "Kinderwagen Tests 2025"
+        "Drohnen Kategorien",
+        "Drohne Vergleich nach Einsatzbereich",
+        "Drohne Hobby",
+        "beste Drohne Einsteiger",
+        "günstige Drohne",
+        "Drohne Tests 2025"
       ]
     },
     "faq": [
       {
-        "question": "Welche Kinderwagen Kategorie sollte ich für den Einstieg wählen?",
-        "answer": "Wählen Sie die Kategorie Einsteiger Kinderwagen: Sie sind zuverlässig, einfach zu verwenden, mit praktischen Funktionen (faltbar, verstellbarer Sitz, gute Manövrierbarkeit) und oft erschwinglich. Wir listen Modelle mit 3-Rad-System und Federung auf, perfekt zum Lernen, während Sie sichere Spaziergänge genießen."
+        "question": "Welche Drohnen Kategorie sollte ich für den Einstieg wählen?",
+        "answer": "Wählen Sie die Kategorie Einsteiger Drohnen: Sie sind stabil, einfach zu verwenden, mit Sicherheitsfunktionen (GPS, automatische Landung, Hinderniserkennung) und oft erschwinglich. Wir listen Modelle mit 4K-Kamera und Stabilisierung auf, perfekt zum Lernen, während Sie schöne Aufnahmen machen."
       },
       {
-        "question": "Welchen Kinderwagen sollte ich für professionelle Nutzung priorisieren?",
-        "answer": "Konsultieren Sie unsere Kategorie \"professionelle Kinderwagen\": Dort finden Sie Geräte mit hoher Sicherheit, robuster Konstruktion, erweiterten Funktionen, hoher Faltbarkeit und langlebiger Materialqualität für intensiven Gebrauch und professionelle Anwendungen."
+        "question": "Welche Drohne sollte ich für professionelle Nutzung priorisieren?",
+        "answer": "Konsultieren Sie unsere Kategorie \"professionelle Drohnen\": Dort finden Sie Geräte mit hoher Kameraqualität, langer Flugzeit, fortgeschrittener GPS-Navigation, leistungsstarker Stabilisierung und robuster Konstruktion für intensiven Gebrauch und professionelle Anwendungen."
       },
       {
-        "question": "Gibt es Kinderwagen, die für schwere Nutzung geeignet sind?",
-        "answer": "Ja, unsere Ratgeber \"professionelle Kinderwagen\" gruppieren Modelle, die für schwere Bedingungen geeignet sind: robuste Konstruktion, überlegene Materialqualität, bessere Widerstandsfähigkeit gegen Verschleiß und erweiterte Funktionen. Sie sind geeignet für tägliche Nutzung, Reisen und professionelle Anwendungen."
+        "question": "Gibt es Drohnen, die für schwere Nutzung geeignet sind?",
+        "answer": "Ja, unsere Ratgeber \"professionelle Drohnen\" gruppieren Modelle, die für schwere Bedingungen geeignet sind: robuste Konstruktion, überlegene Kameraqualität, bessere Widerstandsfähigkeit gegen Wind und fortgeschrittene Funktionen. Sie sind geeignet für Vermessung, Inspektion und professionelle Nutzung."
       },
       {
-        "question": "Wie identifiziere ich die richtige Kategorie, wenn ich hauptsächlich Stadtnutzung möchte?",
-        "answer": "Gehen Sie zu unseren Stadt Kinderwagen: Sie bieten gute Leistung, Benutzerfreundlichkeit, kompakte Faltbarkeit, leichte Konstruktion und gute Manövrierbarkeit für den täglichen Gebrauch und gelegentliche Projekte."
+        "question": "Wie identifiziere ich die richtige Kategorie, wenn ich hauptsächlich Hobby-Nutzung möchte?",
+        "answer": "Gehen Sie zu unseren Hobby Drohnen: Sie bieten gute Leistung, Benutzerfreundlichkeit, GPS-Navigation, automatische Stabilisierung und kompakte Abmessungen für den Heimgebrauch und gelegentliche Projekte."
       }
     ]
   },
   "categoryPage": {
     "imageAlt": {
-      "category": "Kinderwagen Kategorie",
-      "guide": "Kinderwagen Kaufratgeber"
+      "category": "Drohnen Kategorie",
+      "guide": "Drohnen Kaufratgeber"
     },
     "hero": {
       "title": "Bewertungen, Tests: die besten {categoryName}",
-      "subtitle": "Expertenvergleich, detaillierte Bewertungen und verifizierte beste Angebote, um den perfekten Kinderwagen zu wählen."
+      "subtitle": "Expertenvergleich, detaillierte Bewertungen und verifizierte beste Angebote, um die perfekte Drohne zu wählen."
     }
   },
   "metadata": {
-    "title": "Kinderwagen kaufen - Vergleich der besten Kinderwagen 2025",
-    "description": "Entdecken Sie die besten Kinderwagen 2025: Tests, Bewertungen, Ratgeber und Amazon-Angebote. Vergleichen Sie Leistung, Sicherheit, Gewicht und Preise, um den perfekten Kinderwagen zu finden."
+    "title": "Drohne kaufen - Vergleich der besten Drohnen 2025",
+    "description": "Entdecken Sie die besten Drohnen 2025: Tests, Bewertungen, Ratgeber und Amazon-Angebote. Vergleichen Sie Leistung, Kameraqualität, Flugzeit und Preise, um die perfekte Drohne zu finden."
   },
   "about": {
     "hero": {
       "title": "Über uns",
-      "subtitle": "Ihr vertrauenswürdiger Partner, um einen leistungsstarken und geeigneten Kinderwagen zu wählen",
+      "subtitle": "Ihr vertrauenswürdiger Partner, um eine leistungsstarke und geeignete Drohne zu wählen",
       "expertise": "Expertenauswahl",
       "trusted": "Vertraut von Tausenden",
       "customers": "Zufriedene Kunden"
     },
-    "introduction": "Wir sind leidenschaftlich für Kinderwagen und Babyausstattung. Seit mehr als acht Jahren testen wir die besten Kinderwagen auf dem Markt, um Ihnen zu helfen, das Modell zu finden, das zu Ihren Bedürfnissen passt: Stadt, Reisen oder professionelle Nutzung.\n\nUnsere Vergleiche decken alle Bereiche ab: Einsteiger Kinderwagen zum Lernen, Modelle mit hoher Leistung für professionelle Arbeit, Geräte für intensiven Gebrauch und kompakte Optionen für den Heimgebrauch. Wir arbeiten eng mit Amazon zusammen, um aktuelle Preise, zuverlässige Verfügbarkeit und schnelle Lieferung zu gewährleisten.",
-    "mission": "Unsere Mission ist es, den Zugang zu Kinderwagen zu demokratisieren, indem wir Sie zum Modell führen, das zu Ihrem Budget, Ihrem Niveau und Ihren Zielen passt. Wir stellen Transparenz, Unabhängigkeit und persönliche Beratung in den Mittelpunkt jeder Empfehlung.",
+    "introduction": "Wir sind leidenschaftlich für Drohnen und Luftfotografie. Seit mehr als acht Jahren testen wir die besten Drohnen auf dem Markt, um Ihnen zu helfen, das Modell zu finden, das zu Ihren Bedürfnissen passt: Hobby, Fotografie oder professionelle Nutzung.\n\nUnsere Vergleiche decken alle Bereiche ab: Einsteiger Drohnen zum Lernen, Modelle mit hoher Leistung für professionelle Arbeit, Geräte für intensiven Gebrauch und kompakte Optionen für den Heimgebrauch. Wir arbeiten eng mit Amazon zusammen, um aktuelle Preise, zuverlässige Verfügbarkeit und schnelle Lieferung zu gewährleisten.",
+    "mission": "Unsere Mission ist es, den Zugang zu Drohnen zu demokratisieren, indem wir Sie zum Modell führen, das zu Ihrem Budget, Ihrem Niveau und Ihren Zielen passt. Wir stellen Transparenz, Unabhängigkeit und persönliche Beratung in den Mittelpunkt jeder Empfehlung.",
     "missionTitle": "Unsere Mission",
     "contactInfo": {
       "emailLabel": "E-Mail",
@@ -328,27 +328,27 @@
       "methods": {
         "title": "Kontaktmethoden",
         "phone": "Telefon: +49 30 123 4567",
-        "email": "E-Mail: info@kaufen-kinderwagen.de",
+        "email": "E-Mail: info@kaufen-drohne.de",
         "whatsapp": "WhatsApp: +49 151 234 5678",
         "hours": "Servicezeiten: Montag bis Freitag, 9:00 - 18:00"
       }
     },
     "whyChooseUs": {
-      "quality": "Nur getestete, bewertete und von unseren Experten genehmigte Kinderwagen",
-      "expertise": "Jahrelange Erfahrung in vergleichenden Tests und Nutzungstechniken",
+      "quality": "Nur getestete, bewertete und von unseren Experten genehmigte Drohnen",
+      "expertise": "Jahrelange Erfahrung in vergleichenden Tests und Flugtechniken",
       "customerService": "Reaktionsschneller Kundenservice, um Sie vor und nach dem Kauf zu begleiten",
       "amazonPartnership": "Amazon-Partner für wettbewerbsfähige Preise und zuverlässigen Service",
       "localSupport": "Berater mit Sitz in Deutschland, verfügbar auf Deutsch",
       "trust": "Aktive Gemeinschaft von Enthusiasten, die Feedback und Techniken teilen"
     },
     "whyChooseUsTitle": "Warum uns wählen?",
-    "whyChooseUsSubtitle": "Entdecken Sie, was unsere Kinderwagen Empfehlungen einzigartig macht",
-    "expertise": "Unser Team führt praktische Tests durch und vergleicht Kinderwagen auf Leistung, Sicherheit, Gewicht, Faltbarkeit, Manövrierbarkeit und Benutzerfreundlichkeit. Wir analysieren Kundenfeedback, messen echte Faltbarkeit und erstellen klare Vergleichstabellen, um Ihnen Zeit zu sparen.\n\nWir bleiben auf dem Laufenden über Innovationen: verstellbare Sitze, Federung, große Reifen, intelligente Faltmechanismen oder Widerstandsfähigkeit gegen verschiedene Nutzungsbedingungen. Mit unseren Ratgebern nutzen Sie sicher, effizient und optimal Ihren Kinderwagen.",
+    "whyChooseUsSubtitle": "Entdecken Sie, was unsere Drohnen Empfehlungen einzigartig macht",
+    "expertise": "Unser Team führt praktische Tests durch und vergleicht Drohnen auf Leistung, Kameraqualität, Flugzeit, Reichweite, Stabilisierung und Benutzerfreundlichkeit. Wir analysieren Kundenfeedback, messen echte Flugzeit und erstellen klare Vergleichstabellen, um Ihnen Zeit zu sparen.\n\nWir bleiben auf dem Laufenden über Innovationen: 4K/8K-Video, fortgeschrittene GPS-Navigation, Hinderniserkennung, automatische Landung, Return-to-Home oder Widerstandsfähigkeit gegen verschiedene Wetterbedingungen. Mit unseren Ratgebern fliegen Sie sicher, machen effizient Aufnahmen und nutzen Ihre Drohne optimal.",
     "expertiseTitle": "Unsere Expertise",
     "values": {
       "quality": {
         "title": "Qualität",
-        "description": "Wir empfehlen zuverlässige, robuste und einfach zu verwendende Kinderwagen, validiert durch umfassende Tests unter realen Bedingungen."
+        "description": "Wir empfehlen zuverlässige, robuste und einfach zu verwendende Drohnen, validiert durch umfassende Tests unter realen Bedingungen."
       },
       "trust": {
         "title": "Vertrauen",
@@ -356,45 +356,45 @@
       },
       "customerFirst": {
         "title": "Kunde zuerst",
-        "description": "Schritt-für-Schritt Ratgeber, Nutzungshinweise und persönliche Unterstützung für sichere Spaziergänge."
+        "description": "Schritt-für-Schritt Ratgeber, Flughinweise und persönliche Unterstützung für sicheres Fliegen."
       },
       "innovation": {
         "title": "Innovation",
-        "description": "Verfolgung neuer Kinderwagen Technologien: verstellbare Sitze, Federung, große Reifen, intelligente Faltmechanismen, exklusives Zubehör."
+        "description": "Verfolgung neuer Drohnen Technologien: 4K/8K-Video, fortgeschrittene GPS-Navigation, Hinderniserkennung, automatische Landung, Return-to-Home, exklusives Zubehör."
       }
     },
     "valuesTitle": "Unsere Werte",
-    "valuesSubtitle": "Die Prinzipien, die unsere Kinderwagen Vergleiche leiten"
+    "valuesSubtitle": "Die Prinzipien, die unsere Drohnen Vergleiche leiten"
   },
   "siteConfig": {
     "language": "de",
     "locale": "de-DE",
     "site": {
-      "name": "Kinderwagen Kaufen",
-      "description": "Wählen Sie den perfekten Kinderwagen: Vergleiche, Tests, Ratgeber und Zubehör für Ihre Stadt- und Reise-Projekte.",
-      "url": "https://kaufen-kinderwagen.de",
+      "name": "Drohne Kaufen",
+      "description": "Wählen Sie die perfekte Drohne: Vergleiche, Tests, Ratgeber und Zubehör für Ihre Hobby- und professionellen Projekte.",
+      "url": "https://kaufen-drohne.de",
       "logo": "/logo.png",
       "favicon": "/favicon.ico"
     },
     "seo": {
-      "defaultTitle": "Kinderwagen - Vergleiche und Ratgeber zum Kauf eines Kinderwagens",
-      "titleTemplate": "%s | Kinderwagen Kaufen",
-      "defaultDescription": "Vergleichen Sie die besten Kinderwagen, entdecken Sie unsere Tests, Bewertungen und exklusive Ratgeber, um den Kinderwagen zu wählen, der zu Ihren Bedürfnissen passt.",
+      "defaultTitle": "Drohnen - Vergleiche und Ratgeber zum Kauf einer Drohne",
+      "titleTemplate": "%s | Drohne Kaufen",
+      "defaultDescription": "Vergleichen Sie die besten Drohnen, entdecken Sie unsere Tests, Bewertungen und exklusive Ratgeber, um die Drohne zu wählen, die zu Ihren Bedürfnissen passt.",
       "keywords": [
-        "Kinderwagen",
-        "Kinderwagen kaufen",
-        "Günstiger Kinderwagen",
-        "Bester Kinderwagen 2025",
-        "Kinderwagen Einsteiger",
-        "Leichter Kinderwagen",
-        "Kinderwagen mit Federung",
-        "Kinderwagen Zubehör",
-        "Kinderwagen Vergleich"
+        "Drohne",
+        "Drohne kaufen",
+        "Günstige Drohne",
+        "Beste Drohne 2025",
+        "Drohne Einsteiger",
+        "4K Drohne",
+        "Drohne mit Kamera",
+        "Drohne Zubehör",
+        "Drohne Vergleich"
       ],
-      "ogImage": "/og-image-kinderwagen.jpg"
+      "ogImage": "/og-image-drohne.jpg"
     },
     "business": {
-      "email": "info@kaufen-kinderwagen.de",
+      "email": "info@kaufen-drohne.de",
       "phone": "+49 30 123 4567",
       "whatsapp": "+49 151 234 5678",
       "address": "Friedrichstraße 123, 10117 Berlin, Deutschland",
@@ -405,16 +405,16 @@
       }
     },
     "affiliate": {
-      "amazonTag": "kaufen-kinderwagen-21",
+      "amazonTag": "kaufen-drohne-21",
       "disclaimer": "Als Amazon-Partner verdienen wir an qualifizierten Verkäufen."
     }
   },
   "author": {
     "id": "author",
     "name": "Thomas Müller",
-    "title": "Kinderwagen Experte",
-    "bio": "Leidenschaftlich für Kinderwagen und Babyausstattung seit mehr als 12 Jahren, teste ich Kinderwagen aller Marken – Bugaboo, Stokke, Cybex, Joie oder Maxi-Cosi. Ich teste jedes Modell mit Dutzenden von Nutzungssitzungen, um ihre Sicherheit, Gewicht, Faltbarkeit, Manövrierbarkeit und Benutzerfreundlichkeit zu bewerten. Über {domainName} teile ich mein ehrliches Feedback, meine Nutzungshinweise und meine Techniken, um Ihnen zu helfen, den Kinderwagen zu wählen, der zu Ihren Bedürfnissen passt und sicher zu nutzen.",
-    "expertise": "Kinderwagen, Babyausstattung, Stadtkinderwagen, Reisekinderwagen, Zwillingskinderwagen, Zubehör, Nutzungsmethoden",
+    "title": "Drohnen Experte",
+    "bio": "Leidenschaftlich für Drohnen und Luftfotografie seit mehr als 12 Jahren, teste ich Drohnen aller Marken – DJI, Parrot, Autel, Skydio oder Fimi. Ich teste jedes Modell mit Dutzenden von Flugsitzungen, um ihre Kameraqualität, Flugzeit, Reichweite und Benutzerfreundlichkeit zu bewerten. Über {domainName} teile ich mein ehrliches Feedback, meine Flughinweise und meine Techniken, um Ihnen zu helfen, die Drohne zu wählen, die zu Ihren Bedürfnissen passt und sicher zu fliegen.",
+    "expertise": "Drohnen, Luftfotografie, Videografie, Hobby, Professionelle Nutzung, Zubehör, Flugtechniken",
     "experience": "12+ Jahre Erfahrung",
     "image": "author.png"
   }

@@ -1,0 +1,46 @@
+{
+  "productId": "B07SK58YKK",
+  "name": "+ 17 andere Farben/Muster",
+  "slug": "17-andere-farbenmuster",
+  "description": "",
+  "shortDescription": "+ 17 andere Farben/Muster",
+  "price": "17,99",
+  "compareAtPrice": 20,
+  "images": [
+    "https://m.media-amazon.com/images/I/B1mlL2+UhdL._CLa%7C2140%2C2000%7C81qVo4A-8%2BL.png%7C0%2C0%2C2140%2C2000%2B0.0%2C0.0%2C2140.0%2C2000.0_AC_SL1500_.png",
+    "https://m.media-amazon.com/images/I/71hYFkqWXKL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/B1-OrUcPAEL._CLa%7C2140%2C2000%7C81Kep1hrIXL.png%7C0%2C0%2C2140%2C2000%2B0.0%2C0.0%2C2140.0%2C2000.0_AC_SL1500_.png",
+    "https://m.media-amazon.com/images/I/B1EWx17iUcL._CLa%7C2140%2C2000%7C81qVo4A-8%2BL.png%7C0%2C0%2C2140%2C2000%2B0.0%2C0.0%2C2140.0%2C2000.0_AC_SL1500_.png",
+    "https://m.media-amazon.com/images/I/B1mlL2+UhdL._CLa%7C500%2C468%7C81qVo4A-8%2BL.png%7C0%2C0%2C500%2C468%2B0.0%2C0.0%2C500.0%2C468.0_AC_.png"
+  ],
+  "videos": [],
+  "category": "Drohne Blau",
+  "tags": [
+    "marke: pilot geschenk shirt",
+    "drohne blau"
+  ],
+  "amazonUrl": "https://amazon.de/dp/B07SK58YKK/?tag=clickclickh0b-21",
+  "amazonASIN": "B07SK58YKK",
+  "affiliateId": "clickclickh0b-21",
+  "originalAmazonTitle": "+ 17 andere Farben/Muster",
+  "amazonPrice": "17,99€",
+  "amazonRating": 4.5,
+  "amazonReviewCount": 38,
+  "brand": "Marke: Pilot Geschenk Shirt",
+  "seo": {
+    "title": "",
+    "description": "",
+    "keywords": []
+  },
+  "reviews": {
+    "averageRating": 4.5,
+    "totalReviews": 38,
+    "breakdown": {
+      "5": 60,
+      "4": 25,
+      "3": 10,
+      "2": 3,
+      "1": 2
+    }
+  }
+}

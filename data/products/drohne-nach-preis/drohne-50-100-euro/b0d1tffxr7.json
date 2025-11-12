@@ -1,0 +1,46 @@
+{
+  "productId": "B0D1TFFXR7",
+  "name": "GHF745AIO MPU6000 F745 Flight Controller BLHELI32 G071 4in1 ESC 25,5X25,5mm 3-6S für FPV Freestyle Drohnen (50A)",
+  "slug": "ghf745aio-mpu6000-f745-flight-controller-blheli32-",
+  "description": "MCU: STM32F745/216MHZ | IMU: MPU6000/Gyro/ | Bürstenloser ESC-Teil des 32-Bit-STG071 mit Hochleistungs-MOS, integriertem -, keine Notwendigkeit, das - im äußeren Teil zu verschweißen. | GHF745AI0 verwendet das Gyroskop STM32F745+MPU6000, um einen stabilen Flugeffekt zu erzielen, integriertes 5V/2,5A, 10V/2A BEC, integriertes OSD-, Barometer und .",
+  "shortDescription": "GHF745AIO MPU6000 F745 Flight Controller BLHELI32 G071 4in1 ESC 25,5X25,5mm 3-6S für FPV Freestyle D",
+  "price": "97,34",
+  "compareAtPrice": 111,
+  "images": [
+    "https://m.media-amazon.com/images/I/61j6SVfZV8L._AC_SL1001_.jpg",
+    "https://m.media-amazon.com/images/I/61AeEeRgYaL._AC_SL1001_.jpg",
+    "https://m.media-amazon.com/images/I/61--25xXgnL._AC_SL1001_.jpg",
+    "https://m.media-amazon.com/images/I/51ebwkzd2vL._AC_SL1001_.jpg",
+    "https://m.media-amazon.com/images/I/617+PuCaBXL._AC_SL1001_.jpg"
+  ],
+  "videos": [],
+  "category": "Drohne 50€-100€",
+  "tags": [
+    "marke: asdfs",
+    "drohne 50€-100€"
+  ],
+  "amazonUrl": "https://amazon.de/dp/B0D1TFFXR7/?tag=clickclickh0b-21",
+  "amazonASIN": "B0D1TFFXR7",
+  "affiliateId": "clickclickh0b-21",
+  "originalAmazonTitle": "GHF745AIO MPU6000 F745 Flight Controller BLHELI32 G071 4in1 ESC 25,5X25,5mm 3-6S für FPV Freestyle Drohnen (50A)",
+  "amazonPrice": "97,34€",
+  "amazonRating": 0,
+  "amazonReviewCount": 46,
+  "brand": "Marke: asdfs",
+  "seo": {
+    "title": "",
+    "description": "",
+    "keywords": []
+  },
+  "reviews": {
+    "averageRating": 0,
+    "totalReviews": 46,
+    "breakdown": {
+      "5": 60,
+      "4": 25,
+      "3": 10,
+      "2": 3,
+      "1": 2
+    }
+  }
+}
