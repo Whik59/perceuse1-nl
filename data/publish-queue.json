@@ -1,617 +1,647 @@
 {
-  "generatedAt": "2025-11-12T18:19:03.228Z",
+  "generatedAt": "2025-11-12T19:03:48.634Z",
   "daily": {
     "categories": 7,
     "products": 50
   },
-  "startDate": "2025-11-03T08:00:00.000Z",
+  "startDate": "2025-11-08T08:00:00.000Z",
   "intervalMinutes": 0,
   "items": [
     {
       "type": "category",
-      "slug": "drohne-nach-typ",
-      "filePath": "data\\categories.json",
-      "publishAt": "2025-11-03T08:00:00.000Z"
-    },
-    {
-      "type": "category",
-      "slug": "drohne-nach-typ/kameradrohne",
-      "filePath": "data\\categories.json",
-      "publishAt": "2025-11-03T08:00:00.000Z"
-    },
-    {
-      "type": "category",
-      "slug": "drohne-nach-typ/fpv-drohne",
-      "filePath": "data\\categories.json",
-      "publishAt": "2025-11-03T08:00:00.000Z"
-    },
-    {
-      "type": "category",
-      "slug": "drohne-nach-typ/renndrohne",
-      "filePath": "data\\categories.json",
-      "publishAt": "2025-11-03T08:00:00.000Z"
-    },
-    {
-      "type": "category",
-      "slug": "drohne-nach-typ/spielzeugdrohne",
-      "filePath": "data\\categories.json",
-      "publishAt": "2025-11-03T08:00:00.000Z"
-    },
-    {
-      "type": "category",
-      "slug": "drohne-nach-typ/gps-drohne",
-      "filePath": "data\\categories.json",
-      "publishAt": "2025-11-03T08:00:00.000Z"
-    },
-    {
-      "type": "category",
-      "slug": "drohne-nach-typ/brushless-drohne",
-      "filePath": "data\\categories.json",
-      "publishAt": "2025-11-03T08:00:00.000Z"
-    },
-    {
-      "type": "category",
-      "slug": "drohne-nach-typ/quadrocopter",
-      "filePath": "data\\categories.json",
-      "publishAt": "2025-11-04T08:00:00.000Z"
-    },
-    {
-      "type": "category",
-      "slug": "drohne-nach-typ/hexacopter",
-      "filePath": "data\\categories.json",
-      "publishAt": "2025-11-04T08:00:00.000Z"
-    },
-    {
-      "type": "category",
-      "slug": "drohne-nach-typ/unterwasserdrohne",
-      "filePath": "data\\categories.json",
-      "publishAt": "2025-11-04T08:00:00.000Z"
-    },
-    {
-      "type": "category",
-      "slug": "drohne-nach-typ/drohnen-bausatz",
-      "filePath": "data\\categories.json",
-      "publishAt": "2025-11-04T08:00:00.000Z"
-    },
-    {
-      "type": "category",
-      "slug": "drohne-nach-groesse",
-      "filePath": "data\\categories.json",
-      "publishAt": "2025-11-04T08:00:00.000Z"
-    },
-    {
-      "type": "category",
-      "slug": "drohne-nach-groesse/mini-drohne",
-      "filePath": "data\\categories.json",
-      "publishAt": "2025-11-04T08:00:00.000Z"
-    },
-    {
-      "type": "category",
-      "slug": "drohne-nach-groesse/nano-drohne",
-      "filePath": "data\\categories.json",
-      "publishAt": "2025-11-04T08:00:00.000Z"
-    },
-    {
-      "type": "category",
-      "slug": "drohne-nach-groesse/faltbare-drohne",
-      "filePath": "data\\categories.json",
-      "publishAt": "2025-11-05T08:00:00.000Z"
-    },
-    {
-      "type": "category",
-      "slug": "drohne-nach-groesse/kleine-drohne",
-      "filePath": "data\\categories.json",
-      "publishAt": "2025-11-05T08:00:00.000Z"
-    },
-    {
-      "type": "category",
-      "slug": "drohne-nach-groesse/mittelgrosse-drohne",
-      "filePath": "data\\categories.json",
-      "publishAt": "2025-11-05T08:00:00.000Z"
-    },
-    {
-      "type": "category",
-      "slug": "drohne-nach-groesse/grosse-drohne",
-      "filePath": "data\\categories.json",
-      "publishAt": "2025-11-05T08:00:00.000Z"
-    },
-    {
-      "type": "category",
-      "slug": "drohne-nach-funktionen",
-      "filePath": "data\\categories.json",
-      "publishAt": "2025-11-05T08:00:00.000Z"
-    },
-    {
-      "type": "category",
-      "slug": "drohne-nach-funktionen/drohne-mit-kamera-4k",
-      "filePath": "data\\categories.json",
-      "publishAt": "2025-11-05T08:00:00.000Z"
-    },
-    {
-      "type": "category",
-      "slug": "drohne-nach-funktionen/drohne-mit-hinderniserkennung",
-      "filePath": "data\\categories.json",
-      "publishAt": "2025-11-05T08:00:00.000Z"
-    },
-    {
-      "type": "category",
-      "slug": "drohne-nach-funktionen/drohne-mit-follow-me-funktion",
-      "filePath": "data\\categories.json",
-      "publishAt": "2025-11-06T08:00:00.000Z"
-    },
-    {
-      "type": "category",
-      "slug": "drohne-nach-funktionen/drohne-mit-langer-flugzeit",
-      "filePath": "data\\categories.json",
-      "publishAt": "2025-11-06T08:00:00.000Z"
-    },
-    {
-      "type": "category",
-      "slug": "drohne-nach-funktionen/drohne-mit-gestensteuerung",
-      "filePath": "data\\categories.json",
-      "publishAt": "2025-11-06T08:00:00.000Z"
-    },
-    {
-      "type": "category",
-      "slug": "drohne-nach-funktionen/drohne-mit-bildschirm-controller",
-      "filePath": "data\\categories.json",
-      "publishAt": "2025-11-06T08:00:00.000Z"
-    },
-    {
-      "type": "category",
-      "slug": "drohne-nach-funktionen/drohne-mit-abwurfsystem",
-      "filePath": "data\\categories.json",
-      "publishAt": "2025-11-06T08:00:00.000Z"
-    },
-    {
-      "type": "category",
-      "slug": "drohne-nach-funktionen/drohne-mit-waermebildkamera",
-      "filePath": "data\\categories.json",
-      "publishAt": "2025-11-06T08:00:00.000Z"
-    },
-    {
-      "type": "category",
-      "slug": "drohne-nach-funktionen/wasserdichte-drohne",
-      "filePath": "data\\categories.json",
-      "publishAt": "2025-11-06T08:00:00.000Z"
-    },
-    {
-      "type": "category",
-      "slug": "drohne-nach-funktionen/drohne-mit-langer-reichweite",
-      "filePath": "data\\categories.json",
-      "publishAt": "2025-11-07T08:00:00.000Z"
-    },
-    {
-      "type": "category",
-      "slug": "drohne-nach-verwendung",
-      "filePath": "data\\categories.json",
-      "publishAt": "2025-11-07T08:00:00.000Z"
-    },
-    {
-      "type": "category",
-      "slug": "drohne-nach-verwendung/drohne-fuer-anfaenger",
-      "filePath": "data\\categories.json",
-      "publishAt": "2025-11-07T08:00:00.000Z"
-    },
-    {
-      "type": "category",
-      "slug": "drohne-nach-verwendung/drohne-fuer-kinder",
-      "filePath": "data\\categories.json",
-      "publishAt": "2025-11-07T08:00:00.000Z"
-    },
-    {
-      "type": "category",
-      "slug": "drohne-nach-verwendung/drohne-ab-8-jahre",
-      "filePath": "data\\categories.json",
-      "publishAt": "2025-11-07T08:00:00.000Z"
-    },
-    {
-      "type": "category",
-      "slug": "drohne-nach-verwendung/drohne-ab-10-jahre",
-      "filePath": "data\\categories.json",
-      "publishAt": "2025-11-07T08:00:00.000Z"
-    },
-    {
-      "type": "category",
-      "slug": "drohne-nach-verwendung/drohne-ab-12-jahre",
-      "filePath": "data\\categories.json",
-      "publishAt": "2025-11-07T08:00:00.000Z"
-    },
-    {
-      "type": "category",
-      "slug": "drohne-nach-verwendung/drohne-fuer-erwachsene",
+      "slug": "airfryer-nach-typ",
       "filePath": "data\\categories.json",
       "publishAt": "2025-11-08T08:00:00.000Z"
     },
     {
       "type": "category",
-      "slug": "drohne-nach-verwendung/drohne-fuer-profis",
+      "slug": "airfryer-nach-typ/airfryer-doppelkammer",
       "filePath": "data\\categories.json",
       "publishAt": "2025-11-08T08:00:00.000Z"
     },
     {
       "type": "category",
-      "slug": "drohne-nach-verwendung/drohne-fuer-fotografie",
+      "slug": "airfryer-nach-typ/airfryer-einzelschublade",
       "filePath": "data\\categories.json",
       "publishAt": "2025-11-08T08:00:00.000Z"
     },
     {
       "type": "category",
-      "slug": "drohne-nach-verwendung/drohne-fuer-innenraeume",
+      "slug": "airfryer-nach-typ/airfryer-mit-dampffunktion",
       "filePath": "data\\categories.json",
       "publishAt": "2025-11-08T08:00:00.000Z"
     },
     {
       "type": "category",
-      "slug": "drohne-nach-verwendung/drohne-fuer-aussenbereiche",
+      "slug": "airfryer-nach-typ/airfryer-multifunktion",
       "filePath": "data\\categories.json",
       "publishAt": "2025-11-08T08:00:00.000Z"
     },
     {
       "type": "category",
-      "slug": "drohne-nach-verwendung/drohne-fuer-landwirtschaft",
+      "slug": "airfryer-nach-typ/airfryer-kompakt",
       "filePath": "data\\categories.json",
       "publishAt": "2025-11-08T08:00:00.000Z"
     },
     {
       "type": "category",
-      "slug": "drohne-nach-verwendung/drohne-zum-angeln",
+      "slug": "airfryer-nach-typ/airfryer-mit-ofenfunktion",
       "filePath": "data\\categories.json",
       "publishAt": "2025-11-08T08:00:00.000Z"
     },
     {
       "type": "category",
-      "slug": "drohne-nach-marke",
+      "slug": "airfryer-nach-typ/airfryer-digital",
       "filePath": "data\\categories.json",
       "publishAt": "2025-11-09T08:00:00.000Z"
     },
     {
       "type": "category",
-      "slug": "drohne-nach-marke/lg-drohne",
+      "slug": "airfryer-nach-typ/airfryer-analog",
       "filePath": "data\\categories.json",
       "publishAt": "2025-11-09T08:00:00.000Z"
     },
     {
       "type": "category",
-      "slug": "drohne-nach-marke/xiaomi-drohne",
+      "slug": "airfryer-nach-kapazitaet",
       "filePath": "data\\categories.json",
       "publishAt": "2025-11-09T08:00:00.000Z"
     },
     {
       "type": "category",
-      "slug": "drohne-nach-marke/dji-drohne",
+      "slug": "airfryer-nach-kapazitaet/airfryer-bis-3l",
       "filePath": "data\\categories.json",
       "publishAt": "2025-11-09T08:00:00.000Z"
     },
     {
       "type": "category",
-      "slug": "drohne-nach-marke/amewi-drohne",
+      "slug": "airfryer-nach-kapazitaet/airfryer-3l-5l",
       "filePath": "data\\categories.json",
       "publishAt": "2025-11-09T08:00:00.000Z"
     },
     {
       "type": "category",
-      "slug": "drohne-nach-marke/carrera-drohne",
+      "slug": "airfryer-nach-kapazitaet/airfryer-5l-8l",
       "filePath": "data\\categories.json",
       "publishAt": "2025-11-09T08:00:00.000Z"
     },
     {
       "type": "category",
-      "slug": "drohne-nach-marke/deerc-drohne",
+      "slug": "airfryer-nach-kapazitaet/airfryer-ab-8l",
       "filePath": "data\\categories.json",
       "publishAt": "2025-11-09T08:00:00.000Z"
     },
     {
       "type": "category",
-      "slug": "drohne-nach-marke/holy-stone-drohne",
+      "slug": "airfryer-nach-kapazitaet/airfryer-xl",
       "filePath": "data\\categories.json",
       "publishAt": "2025-11-10T08:00:00.000Z"
     },
     {
       "type": "category",
-      "slug": "drohne-nach-marke/potensic-drohne",
+      "slug": "airfryer-nach-funktionen",
       "filePath": "data\\categories.json",
       "publishAt": "2025-11-10T08:00:00.000Z"
     },
     {
       "type": "category",
-      "slug": "drohne-nach-preis",
+      "slug": "airfryer-nach-funktionen/airfryer-mit-app-steuerung",
       "filePath": "data\\categories.json",
       "publishAt": "2025-11-10T08:00:00.000Z"
     },
     {
       "type": "category",
-      "slug": "drohne-nach-preis/drohne-unter-50-euro",
+      "slug": "airfryer-nach-funktionen/airfryer-mit-sichtfenster",
       "filePath": "data\\categories.json",
       "publishAt": "2025-11-10T08:00:00.000Z"
     },
     {
       "type": "category",
-      "slug": "drohne-nach-preis/drohne-50-100-euro",
+      "slug": "airfryer-nach-funktionen/airfryer-mit-dehydrator",
       "filePath": "data\\categories.json",
       "publishAt": "2025-11-10T08:00:00.000Z"
     },
     {
       "type": "category",
-      "slug": "drohne-nach-preis/drohne-100-250-euro",
+      "slug": "airfryer-nach-funktionen/airfryer-mit-grillfunktion",
       "filePath": "data\\categories.json",
       "publishAt": "2025-11-10T08:00:00.000Z"
     },
     {
       "type": "category",
-      "slug": "drohne-nach-preis/drohne-250-500-euro",
+      "slug": "airfryer-nach-funktionen/airfryer-mit-alexa",
       "filePath": "data\\categories.json",
       "publishAt": "2025-11-10T08:00:00.000Z"
     },
     {
       "type": "category",
-      "slug": "drohne-nach-preis/drohne-500-1000-euro",
+      "slug": "airfryer-nach-funktionen/airfryer-mit-warmhaltefunktion",
       "filePath": "data\\categories.json",
       "publishAt": "2025-11-11T08:00:00.000Z"
     },
     {
       "type": "category",
-      "slug": "drohne-nach-preis/drohne-1000-2000-euro",
+      "slug": "airfryer-nach-funktionen/airfryer-spuelmaschinenfest",
       "filePath": "data\\categories.json",
       "publishAt": "2025-11-11T08:00:00.000Z"
     },
     {
       "type": "category",
-      "slug": "drohne-nach-preis/drohne-ueber-2000-euro",
+      "slug": "airfryer-nach-marke",
       "filePath": "data\\categories.json",
       "publishAt": "2025-11-11T08:00:00.000Z"
     },
     {
       "type": "category",
-      "slug": "drohne-teile-und-zubehoer",
+      "slug": "airfryer-nach-marke/ninja-airfryer",
       "filePath": "data\\categories.json",
       "publishAt": "2025-11-11T08:00:00.000Z"
     },
     {
       "type": "category",
-      "slug": "drohne-teile-und-zubehoer/akkus-fuer-drohne",
+      "slug": "airfryer-nach-marke/philips-airfryer",
       "filePath": "data\\categories.json",
       "publishAt": "2025-11-11T08:00:00.000Z"
     },
     {
       "type": "category",
-      "slug": "drohne-teile-und-zubehoer/propeller-fuer-drohne",
+      "slug": "airfryer-nach-marke/tefal-airfryer",
       "filePath": "data\\categories.json",
       "publishAt": "2025-11-11T08:00:00.000Z"
     },
     {
       "type": "category",
-      "slug": "drohne-teile-und-zubehoer/taschen-koffer-fuer-drohne",
+      "slug": "airfryer-nach-marke/bosch-airfryer",
       "filePath": "data\\categories.json",
       "publishAt": "2025-11-11T08:00:00.000Z"
     },
     {
       "type": "category",
-      "slug": "drohne-teile-und-zubehoer/controller-fernsteuerungen-fuer-drohne",
+      "slug": "airfryer-nach-marke/cosori-airfryer",
       "filePath": "data\\categories.json",
       "publishAt": "2025-11-12T08:00:00.000Z"
     },
     {
       "type": "category",
-      "slug": "drohne-teile-und-zubehoer/ladegeraete-fuer-drohne",
+      "slug": "airfryer-nach-marke/cecotec-airfryer",
       "filePath": "data\\categories.json",
       "publishAt": "2025-11-12T08:00:00.000Z"
     },
     {
       "type": "category",
-      "slug": "drohne-teile-und-zubehoer/fpv-brillen-fuer-drohne",
+      "slug": "airfryer-nach-marke/caso-airfryer",
       "filePath": "data\\categories.json",
       "publishAt": "2025-11-12T08:00:00.000Z"
     },
     {
       "type": "category",
-      "slug": "drohne-teile-und-zubehoer/ersatzteile-fuer-drohne",
+      "slug": "airfryer-nach-marke/princess-airfryer",
       "filePath": "data\\categories.json",
       "publishAt": "2025-11-12T08:00:00.000Z"
     },
     {
       "type": "category",
-      "slug": "drohne-teile-und-zubehoer/landematten-fuer-drohne",
+      "slug": "airfryer-nach-preis",
       "filePath": "data\\categories.json",
       "publishAt": "2025-11-12T08:00:00.000Z"
     },
     {
       "type": "category",
-      "slug": "drohne-teile-und-zubehoer/filter-fuer-drohnenkamera",
+      "slug": "airfryer-nach-preis/airfryer-unter-50-euro",
       "filePath": "data\\categories.json",
       "publishAt": "2025-11-12T08:00:00.000Z"
     },
     {
       "type": "category",
-      "slug": "drohne-teile-und-zubehoer/propellerschuetzer-fuer-drohne",
+      "slug": "airfryer-nach-preis/airfryer-50-100-euro",
       "filePath": "data\\categories.json",
       "publishAt": "2025-11-12T08:00:00.000Z"
     },
     {
       "type": "category",
-      "slug": "drohne-teile-und-zubehoer/aufkleber-skins-fuer-drohne",
+      "slug": "airfryer-nach-preis/airfryer-100-150-euro",
       "filePath": "data\\categories.json",
       "publishAt": "2025-11-13T08:00:00.000Z"
     },
     {
       "type": "category",
-      "slug": "drohne-nach-material",
+      "slug": "airfryer-nach-preis/airfryer-150-250-euro",
       "filePath": "data\\categories.json",
       "publishAt": "2025-11-13T08:00:00.000Z"
     },
     {
       "type": "category",
-      "slug": "drohne-nach-material/carbon-drohne",
+      "slug": "airfryer-nach-preis/airfryer-250-500-euro",
       "filePath": "data\\categories.json",
       "publishAt": "2025-11-13T08:00:00.000Z"
     },
     {
       "type": "category",
-      "slug": "drohne-nach-material/kunststoff-drohne",
+      "slug": "airfryer-nach-preis/airfryer-ueber-500-euro",
       "filePath": "data\\categories.json",
       "publishAt": "2025-11-13T08:00:00.000Z"
     },
     {
       "type": "category",
-      "slug": "drohne-nach-material/aluminium-drohne",
+      "slug": "airfryer-teile-und-zubehoer",
       "filePath": "data\\categories.json",
       "publishAt": "2025-11-13T08:00:00.000Z"
     },
     {
       "type": "category",
-      "slug": "drohne-nach-stil",
+      "slug": "airfryer-teile-und-zubehoer/zubehoer-sets-fuer-airfryer",
       "filePath": "data\\categories.json",
       "publishAt": "2025-11-13T08:00:00.000Z"
     },
     {
       "type": "category",
-      "slug": "drohne-nach-stil/drohne-schwarz",
+      "slug": "airfryer-teile-und-zubehoer/silikonformen-fuer-airfryer",
       "filePath": "data\\categories.json",
       "publishAt": "2025-11-13T08:00:00.000Z"
     },
     {
       "type": "category",
-      "slug": "drohne-nach-stil/drohne-weiss",
+      "slug": "airfryer-teile-und-zubehoer/backpapier-fuer-airfryer",
       "filePath": "data\\categories.json",
       "publishAt": "2025-11-14T08:00:00.000Z"
     },
     {
       "type": "category",
-      "slug": "drohne-nach-stil/drohne-grau",
+      "slug": "airfryer-teile-und-zubehoer/gitter-roste-fuer-airfryer",
       "filePath": "data\\categories.json",
       "publishAt": "2025-11-14T08:00:00.000Z"
     },
     {
       "type": "category",
-      "slug": "drohne-nach-stil/drohne-orange",
+      "slug": "airfryer-teile-und-zubehoer/backformen-fuer-airfryer",
       "filePath": "data\\categories.json",
       "publishAt": "2025-11-14T08:00:00.000Z"
     },
     {
       "type": "category",
-      "slug": "drohne-nach-stil/drohne-blau",
+      "slug": "airfryer-teile-und-zubehoer/abdeckungen-fuer-airfryer",
       "filePath": "data\\categories.json",
       "publishAt": "2025-11-14T08:00:00.000Z"
     },
     {
       "type": "category",
-      "slug": "drohne-nach-stil/drohne-camouflage",
+      "slug": "airfryer-teile-und-zubehoer/kochbuecher-fuer-airfryer",
       "filePath": "data\\categories.json",
       "publishAt": "2025-11-14T08:00:00.000Z"
     },
     {
-      "type": "product",
-      "slug": "parrot-anafi-drone-hdr-kamera-ultrakompakt-test-bewertung",
-      "filePath": "data\\products\\drohne-nach-funktionen\\drohne-mit-follow-me-funktion\\b07d5r2jkl.json",
+      "type": "category",
+      "slug": "airfryer-teile-und-zubehoer/spruehflaschen-fuer-oel-fuer-airfryer",
+      "filePath": "data\\categories.json",
       "publishAt": "2025-11-14T08:00:00.000Z"
     },
     {
-      "type": "product",
-      "slug": "3-achsen-gimbal-potensic-atom-fly-more-combo-test-bewertung",
-      "filePath": "data\\products\\drohne-nach-funktionen\\drohne-mit-waermebildkamera\\b0fsdq49rm.json",
+      "type": "category",
+      "slug": "airfryer-teile-und-zubehoer/ersatzkoerbe-fuer-airfryer",
+      "filePath": "data\\categories.json",
       "publishAt": "2025-11-14T08:00:00.000Z"
     },
     {
-      "type": "product",
-      "slug": "pro-4k-kamera-dji-mini-drohne-faltbar-test-bewertung",
-      "filePath": "data\\products\\drohne-nach-groesse\\faltbare-drohne\\b0cff1sj3p.json",
-      "publishAt": "2025-11-14T08:00:00.000Z"
+      "type": "category",
+      "slug": "airfryer-teile-und-zubehoer/trennstege-fuer-airfryer",
+      "filePath": "data\\categories.json",
+      "publishAt": "2025-11-15T08:00:00.000Z"
+    },
+    {
+      "type": "category",
+      "slug": "airfryer-nach-verwendung",
+      "filePath": "data\\categories.json",
+      "publishAt": "2025-11-15T08:00:00.000Z"
+    },
+    {
+      "type": "category",
+      "slug": "airfryer-nach-verwendung/airfryer-fuer-familien",
+      "filePath": "data\\categories.json",
+      "publishAt": "2025-11-15T08:00:00.000Z"
+    },
+    {
+      "type": "category",
+      "slug": "airfryer-nach-verwendung/airfryer-fuer-singles",
+      "filePath": "data\\categories.json",
+      "publishAt": "2025-11-15T08:00:00.000Z"
+    },
+    {
+      "type": "category",
+      "slug": "airfryer-nach-verwendung/airfryer-zum-abnehmen",
+      "filePath": "data\\categories.json",
+      "publishAt": "2025-11-15T08:00:00.000Z"
+    },
+    {
+      "type": "category",
+      "slug": "airfryer-nach-verwendung/airfryer-fuer-camping",
+      "filePath": "data\\categories.json",
+      "publishAt": "2025-11-15T08:00:00.000Z"
+    },
+    {
+      "type": "category",
+      "slug": "airfryer-nach-verwendung/airfryer-fuer-studenten",
+      "filePath": "data\\categories.json",
+      "publishAt": "2025-11-15T08:00:00.000Z"
+    },
+    {
+      "type": "category",
+      "slug": "airfryer-nach-verwendung/airfryer-fuer-berufstaetige",
+      "filePath": "data\\categories.json",
+      "publishAt": "2025-11-16T08:00:00.000Z"
+    },
+    {
+      "type": "category",
+      "slug": "airfryer-nach-material-und-farbe",
+      "filePath": "data\\categories.json",
+      "publishAt": "2025-11-16T08:00:00.000Z"
+    },
+    {
+      "type": "category",
+      "slug": "airfryer-nach-material-und-farbe/airfryer-edelstahl",
+      "filePath": "data\\categories.json",
+      "publishAt": "2025-11-16T08:00:00.000Z"
+    },
+    {
+      "type": "category",
+      "slug": "airfryer-nach-material-und-farbe/airfryer-schwarz",
+      "filePath": "data\\categories.json",
+      "publishAt": "2025-11-16T08:00:00.000Z"
+    },
+    {
+      "type": "category",
+      "slug": "airfryer-nach-material-und-farbe/airfryer-weiss",
+      "filePath": "data\\categories.json",
+      "publishAt": "2025-11-16T08:00:00.000Z"
+    },
+    {
+      "type": "category",
+      "slug": "airfryer-nach-material-und-farbe/airfryer-keramikbeschichtung",
+      "filePath": "data\\categories.json",
+      "publishAt": "2025-11-16T08:00:00.000Z"
+    },
+    {
+      "type": "category",
+      "slug": "airfryer-nach-material-und-farbe/airfryer-rot",
+      "filePath": "data\\categories.json",
+      "publishAt": "2025-11-16T08:00:00.000Z"
+    },
+    {
+      "type": "category",
+      "slug": "airfryer-nach-material-und-farbe/airfryer-creme-beige",
+      "filePath": "data\\categories.json",
+      "publishAt": "2025-11-17T08:00:00.000Z"
+    },
+    {
+      "type": "category",
+      "slug": "airfryer-nach-material-und-farbe/airfryer-grau-anthrazit",
+      "filePath": "data\\categories.json",
+      "publishAt": "2025-11-17T08:00:00.000Z"
     },
     {
       "type": "product",
-      "slug": "holy-stone-hs440g-drohne-gps-fpv-test-bewertung",
-      "filePath": "data\\products\\drohne-nach-groesse\\faltbare-drohne\\b0cwkwbzjt.json",
-      "publishAt": "2025-11-14T08:00:00.000Z"
+      "slug": "smart-4-5l-xiaomi-air-fryer-intelligente-test-bewertung",
+      "filePath": "data\\products\\airfryer-nach-funktionen\\airfryer-mit-app-steuerung\\b0d8whqmht.json",
+      "publishAt": "2025-11-17T08:00:00.000Z"
     },
     {
       "type": "product",
-      "slug": "mini-drohne-720p-kamera-kinder-led-test-bewertung",
-      "filePath": "data\\products\\drohne-nach-groesse\\mittelgrosse-drohne\\b0crr5kdkx.json",
-      "publishAt": "2025-11-14T08:00:00.000Z"
+      "slug": "smart-5-5l-xiaomi-air-fryer-heissluftfritteuse-test-bewertun",
+      "filePath": "data\\products\\airfryer-nach-funktionen\\airfryer-mit-app-steuerung\\b0d8wkc1hw.json",
+      "publishAt": "2025-11-17T08:00:00.000Z"
     },
     {
       "type": "product",
-      "slug": "holy-stone-hs360s-drohne-kamera-gps-test-bewertung",
-      "filePath": "data\\products\\drohne-nach-groesse\\nano-drohne\\b0btnmlnc8.json",
-      "publishAt": "2025-11-14T08:00:00.000Z"
+      "slug": "1760w-princess-2-in-1-heissluftfritteuse-grill-test-bewertun",
+      "filePath": "data\\products\\airfryer-nach-funktionen\\airfryer-mit-grillfunktion\\b0brbkbgl9.json",
+      "publishAt": "2025-11-17T08:00:00.000Z"
     },
     {
       "type": "product",
-      "slug": "deerc-ferngesteuertes-auto-2-4ghz-leuchtende-autos-test-bewe",
-      "filePath": "data\\products\\drohne-nach-marke\\deerc-drohne\\b0cb9rcqr2.json",
-      "publishAt": "2025-11-14T08:00:00.000Z"
+      "slug": "smart-9l-dual-zone-heissluftfritteuse-airfryer-test-bewertun",
+      "filePath": "data\\products\\airfryer-nach-funktionen\\airfryer-mit-sichtfenster\\b0cvxpnvcy.json",
+      "publishAt": "2025-11-17T08:00:00.000Z"
     },
     {
       "type": "product",
-      "slug": "dji-rc-n3-fernsteuerung-fur-dji-drohnen-test-bewertung",
-      "filePath": "data\\products\\drohne-nach-marke\\dji-drohne\\b07ftjm482.json",
-      "publishAt": "2025-11-14T08:00:00.000Z"
+      "slug": "smart-3-5l-princess-mini-airfryer-effizient-test-bewertung",
+      "filePath": "data\\products\\airfryer-nach-kapazitaet\\airfryer-3l-5l\\b0b9sx12f9.json",
+      "publishAt": "2025-11-17T08:00:00.000Z"
     },
     {
       "type": "product",
-      "slug": "potensic-atom-standard-kit-drohne-hdr-test-bewertung",
-      "filePath": "data\\products\\drohne-nach-preis\\drohne-250-500-euro\\b0fskm6y72.json",
-      "publishAt": "2025-11-14T08:00:00.000Z"
+      "slug": "pro-cecotec-cecofry-full-inox-5500-test-bewertung",
+      "filePath": "data\\products\\airfryer-nach-kapazitaet\\airfryer-3l-5l\\b0bfb36bdj.json",
+      "publishAt": "2025-11-17T08:00:00.000Z"
     },
     {
       "type": "product",
-      "slug": "holy-stone-hs290-drohne-1080p-fpv-test-bewertung",
-      "filePath": "data\\products\\drohne-nach-stil\\drohne-blau\\b0fbwpk9c1.json",
-      "publishAt": "2025-11-14T08:00:00.000Z"
+      "slug": "8l-clatronic-xxl-doppel-heissluftfritteuse-2700w-3804-test-b",
+      "filePath": "data\\products\\airfryer-nach-kapazitaet\\airfryer-5l-8l\\b0cq8rbzfz.json",
+      "publishAt": "2025-11-17T08:00:00.000Z"
     },
     {
       "type": "product",
-      "slug": "tbest-mini-quadcopter-optische-positionierung-weiss-test-bew",
-      "filePath": "data\\products\\drohne-nach-stil\\drohne-weiss\\b08gc3wd5h.json",
-      "publishAt": "2025-11-14T08:00:00.000Z"
+      "slug": "8l-uten-doppel-airfryer-dual-zone-test-bewertung",
+      "filePath": "data\\products\\airfryer-nach-kapazitaet\\airfryer-5l-8l\\b0dm925gwc.json",
+      "publishAt": "2025-11-17T08:00:00.000Z"
     },
     {
       "type": "product",
-      "slug": "dji-neo-mini-drohne-uhd-135g-test-bewertung",
-      "filePath": "data\\products\\drohne-nach-typ\\fpv-drohne\\b07ftpx71f.json",
-      "publishAt": "2025-11-14T08:00:00.000Z"
+      "slug": "10l-proficook-xxl-heissluftfritteuse-dual-kammer-test-bewert",
+      "filePath": "data\\products\\airfryer-nach-kapazitaet\\airfryer-ab-8l\\b0fpm9c6g3.json",
+      "publishAt": "2025-11-17T08:00:00.000Z"
     },
     {
       "type": "product",
-      "slug": "3-achsen-gimbal-dji-mini-drohne-uhd-kamera-test-bewertung",
-      "filePath": "data\\products\\drohne-nach-typ\\fpv-drohne\\b0cxj9gm3g.json",
-      "publishAt": "2025-11-14T08:00:00.000Z"
+      "slug": "3l-bella-heissluftfritteuse-mattblau-olfrei-spulmaschinenfes",
+      "filePath": "data\\products\\airfryer-nach-kapazitaet\\airfryer-bis-3l\\b0bczld52z.json",
+      "publishAt": "2025-11-17T08:00:00.000Z"
     },
     {
       "type": "product",
-      "slug": "potensic-atom-gps-drohne-hdr-foto-test-bewertung",
-      "filePath": "data\\products\\drohne-nach-typ\\gps-drohne\\b0dk96yns1.json",
-      "publishAt": "2025-11-14T08:00:00.000Z"
+      "slug": "3l-crux-digitale-heissluftfritteuse-edelstahl-test-bewertung",
+      "filePath": "data\\products\\airfryer-nach-kapazitaet\\airfryer-bis-3l\\b0bkl9dmd6.json",
+      "publishAt": "2025-11-17T08:00:00.000Z"
     },
     {
       "type": "product",
-      "slug": "potensic-atom-gps-drohne-hdr-foto-test-bewertung",
-      "filePath": "data\\products\\drohne-nach-typ\\kameradrohne\\b0dk96gzk4.json",
-      "publishAt": "2025-11-14T08:00:00.000Z"
+      "slug": "9l-dual-kammer-heissluftfritteuse-6-in-1-touch-airfryer-test",
+      "filePath": "data\\products\\airfryer-nach-kapazitaet\\airfryer-bis-3l\\b0cyhb87mk.json",
+      "publishAt": "2025-11-17T08:00:00.000Z"
     },
     {
       "type": "product",
-      "slug": "loolinn-mini-drohne-kamera-c0-zertifikat-kinder-test-bewertu",
-      "filePath": "data\\products\\drohne-nach-typ\\unterwasserdrohne\\b0927s2343.json",
-      "publishAt": "2025-11-14T08:00:00.000Z"
+      "slug": "5-5l-cecotec-heissluftfritteuse-cecofry-advance-precision-te",
+      "filePath": "data\\products\\airfryer-nach-marke\\cecotec-airfryer\\b0b12qwp5g.json",
+      "publishAt": "2025-11-17T08:00:00.000Z"
     },
     {
       "type": "product",
-      "slug": "bizak-sky-viper-force-drohne-handgesteuert-test-bewertung",
-      "filePath": "data\\products\\drohne-nach-verwendung\\drohne-ab-8-jahre\\b0b1v27nh2.json",
-      "publishAt": "2025-11-14T08:00:00.000Z"
+      "slug": "cecotec-cecofry-absolute-7600-heissluftfritteuse-digital-tes",
+      "filePath": "data\\products\\airfryer-nach-marke\\cecotec-airfryer\\b0bpzpp3gk.json",
+      "publishAt": "2025-11-17T08:00:00.000Z"
     },
     {
       "type": "product",
-      "slug": "bizak-jet-xtreme-harrier-flugzeug-stunts-test-bewertung",
-      "filePath": "data\\products\\drohne-nach-verwendung\\drohne-ab-8-jahre\\b0f9lhmjg8.json",
-      "publishAt": "2025-11-14T08:00:00.000Z"
+      "slug": "3l-princess-edelstahl-fritteuse-2000w-kaltzone-test-bewertun",
+      "filePath": "data\\products\\airfryer-nach-marke\\princess-airfryer\\b00564n566.json",
+      "publishAt": "2025-11-17T08:00:00.000Z"
     },
     {
       "type": "product",
-      "slug": "dji-mavic-care-refresh-vip-serviceplan-test-bewertung",
-      "filePath": "data\\products\\drohne-nach-verwendung\\drohne-fuer-erwachsene\\b07hjgnhgc.json",
-      "publishAt": "2025-11-14T08:00:00.000Z"
+      "slug": "5-2l-princess-xxl-aerofryer-digital-182055-test-bewertung",
+      "filePath": "data\\products\\airfryer-nach-marke\\princess-airfryer\\b07rszdknd.json",
+      "publishAt": "2025-11-17T08:00:00.000Z"
+    },
+    {
+      "type": "product",
+      "slug": "4-5l-princess-aerofryer-heissluftfritteuse-digital-test-bewe",
+      "filePath": "data\\products\\airfryer-nach-marke\\princess-airfryer\\b07xq6gcdw.json",
+      "publishAt": "2025-11-17T08:00:00.000Z"
+    },
+    {
+      "type": "product",
+      "slug": "smart-8l-princess-digitale-heissluftfritteuse-fritteuse-test",
+      "filePath": "data\\products\\airfryer-nach-marke\\princess-airfryer\\b0c4v2ttw4.json",
+      "publishAt": "2025-11-17T08:00:00.000Z"
+    },
+    {
+      "type": "product",
+      "slug": "2x4l-princess-dual-zone-heissluftfritteuse-2400w-test-bewert",
+      "filePath": "data\\products\\airfryer-nach-marke\\princess-airfryer\\b0c6fgpg98.json",
+      "publishAt": "2025-11-17T08:00:00.000Z"
+    },
+    {
+      "type": "product",
+      "slug": "tefal-easy-fry-grill-heissluftfritteuse-2-in-1-test-bewertun",
+      "filePath": "data\\products\\airfryer-nach-material-und-farbe\\airfryer-edelstahl\\b09dl9jy4g.json",
+      "publishAt": "2025-11-17T08:00:00.000Z"
+    },
+    {
+      "type": "product",
+      "slug": "smart-6-5l-xiaomi-air-fryer-schwarz-test-bewertung",
+      "filePath": "data\\products\\airfryer-nach-material-und-farbe\\airfryer-schwarz\\b0ckfnwwdd.json",
+      "publishAt": "2025-11-17T08:00:00.000Z"
+    },
+    {
+      "type": "product",
+      "slug": "5-5l-nutrichef-heissluftfritteuse-schwarz-8-in-1-test-bewert",
+      "filePath": "data\\products\\airfryer-nach-material-und-farbe\\airfryer-schwarz\\b0d5nkx2hf.json",
+      "publishAt": "2025-11-17T08:00:00.000Z"
+    },
+    {
+      "type": "product",
+      "slug": "9l-philips-airfryer-3000-dual-basket-test-bewertung",
+      "filePath": "data\\products\\airfryer-nach-material-und-farbe\\airfryer-weiss\\b0ffn7g8sz.json",
+      "publishAt": "2025-11-17T08:00:00.000Z"
+    },
+    {
+      "type": "product",
+      "slug": "aeg-af5-1-4gb-heissluftfritteuse-multifunktionell-test-bewer",
+      "filePath": "data\\products\\airfryer-nach-preis\\airfryer-50-100-euro\\b09xvnf39s.json",
+      "publishAt": "2025-11-17T08:00:00.000Z"
+    },
+    {
+      "type": "product",
+      "slug": "6-5l-uten-airfryer-xxl-heissluftfritteuse-1800w-test-bewertu",
+      "filePath": "data\\products\\airfryer-nach-typ\\airfryer-analog\\b07xhkhg2m.json",
+      "publishAt": "2025-11-17T08:00:00.000Z"
+    },
+    {
+      "type": "product",
+      "slug": "2800w-tristar-dualzone-flex-heissluftfritteuse-kapazitat-tes",
+      "filePath": "data\\products\\airfryer-nach-typ\\airfryer-digital\\b0fcsqcrmj.json",
+      "publishAt": "2025-11-17T08:00:00.000Z"
+    },
+    {
+      "type": "product",
+      "slug": "3-5l-gourmetmaxx-doppel-airfryer-synchro-2400w-test-bewertun",
+      "filePath": "data\\products\\airfryer-nach-typ\\airfryer-doppelkammer\\b0c6qjqsxt.json",
+      "publishAt": "2025-11-17T08:00:00.000Z"
+    },
+    {
+      "type": "product",
+      "slug": "8-5l-cosori-airfryer-dual-testsieger-metall-innenraum-test-b",
+      "filePath": "data\\products\\airfryer-nach-typ\\airfryer-doppelkammer\\b0chb7tnwh.json",
+      "publishAt": "2025-11-17T08:00:00.000Z"
+    },
+    {
+      "type": "product",
+      "slug": "10l-doppelkammer-heissluftfritteuse-2600w-airfryer-test-bewe",
+      "filePath": "data\\products\\airfryer-nach-typ\\airfryer-doppelkammer\\b0fpcp3lcl.json",
+      "publishAt": "2025-11-17T08:00:00.000Z"
+    },
+    {
+      "type": "product",
+      "slug": "10l-duronic-af34-xxl-heissluftfritteuse-kammern-test-bewertu",
+      "filePath": "data\\products\\airfryer-nach-typ\\airfryer-einzelschublade\\b0cn1lcz25.json",
+      "publishAt": "2025-11-17T08:00:00.000Z"
+    },
+    {
+      "type": "product",
+      "slug": "tefal-easy-fry-essential-ey1303-heissluftfritteuse-test-bewe",
+      "filePath": "data\\products\\airfryer-nach-typ\\airfryer-kompakt\\b0cf9rjh18.json",
+      "publishAt": "2025-11-17T08:00:00.000Z"
+    },
+    {
+      "type": "product",
+      "slug": "philips-airfryer-1000-series-flexible-basket-test-bewertung",
+      "filePath": "data\\products\\airfryer-nach-typ\\airfryer-kompakt\\b0dkkh9h5v.json",
+      "publishAt": "2025-11-17T08:00:00.000Z"
+    },
+    {
+      "type": "product",
+      "slug": "8-3l-russell-hobbs-satisfry-xxl-airfryer-test-bewertung",
+      "filePath": "data\\products\\airfryer-nach-typ\\airfryer-kompakt\\b0dwslj7hq.json",
+      "publishAt": "2025-11-17T08:00:00.000Z"
+    },
+    {
+      "type": "product",
+      "slug": "fw2018-tefal-easy-fry-grill-steam-test-bewertung",
+      "filePath": "data\\products\\airfryer-nach-typ\\airfryer-mit-dampffunktion\\b09dlbdhkh.json",
+      "publishAt": "2025-11-17T08:00:00.000Z"
+    },
+    {
+      "type": "product",
+      "slug": "fw5018-tefal-easy-fry-oven-grill-test-bewertung",
+      "filePath": "data\\products\\airfryer-nach-typ\\airfryer-mit-ofenfunktion\\b08zsxyqmp.json",
+      "publishAt": "2025-11-17T08:00:00.000Z"
+    },
+    {
+      "type": "product",
+      "slug": "9l-philips-airfryer-dual-basket-3000-test-bewertung",
+      "filePath": "data\\products\\airfryer-nach-typ\\airfryer-mit-ofenfunktion\\b0d4q8qfth.json",
+      "publishAt": "2025-11-17T08:00:00.000Z"
+    },
+    {
+      "type": "product",
+      "slug": "premium-smarter-koch-assistent-amazon-edition-test-bewertung",
+      "filePath": "data\\products\\airfryer-nach-typ\\airfryer-mit-ofenfunktion\\b0djm86h8j.json",
+      "publishAt": "2025-11-17T08:00:00.000Z"
+    },
+    {
+      "type": "product",
+      "slug": "12l-arendo-4in1-heissluftfritteuse-led-touchscreen-test-bewe",
+      "filePath": "data\\products\\airfryer-nach-typ\\airfryer-multifunktion\\b09cz8tqtm.json",
+      "publishAt": "2025-11-17T08:00:00.000Z"
+    },
+    {
+      "type": "product",
+      "slug": "30l-xxl-heissluftfritteuse-1800w-mini-backofen-test-bewertun",
+      "filePath": "data\\products\\airfryer-nach-typ\\airfryer-multifunktion\\b0btd1xg2b.json",
+      "publishAt": "2025-11-17T08:00:00.000Z"
+    },
+    {
+      "type": "product",
+      "slug": "fw6058-tefal-heissluftfritteuse-multifunktionsofen-test-bewe",
+      "filePath": "data\\products\\airfryer-nach-typ\\airfryer-multifunktion\\b0cgzrwmhx.json",
+      "publishAt": "2025-11-17T08:00:00.000Z"
+    },
+    {
+      "type": "product",
+      "slug": "4l-severin-frylight-heissluftfritteuse-2461-test-bewertung",
+      "filePath": "data\\products\\airfryer-nach-verwendung\\airfryer-fuer-singles\\b0f9trbwpd.json",
+      "publishAt": "2025-11-17T08:00:00.000Z"
     }
   ]
 }

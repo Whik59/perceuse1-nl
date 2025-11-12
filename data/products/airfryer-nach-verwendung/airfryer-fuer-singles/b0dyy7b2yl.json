@@ -1,0 +1,44 @@
+{
+  "productId": "B0DYY7B2YL",
+  "name": "SCHNELL & HIGH PROTEIN - Aus dem Airfryer: Schnelle, gesunde und eiweißreiche Rezepte für die Heißluftfritteuse",
+  "slug": "schnell-high-protein-aus-dem-airfryer-schnelle-ges",
+  "description": "",
+  "shortDescription": "SCHNELL & HIGH PROTEIN - Aus dem Airfryer: Schnelle, gesunde und eiweißreiche Rezepte für die Heißlu",
+  "price": "12,95",
+  "compareAtPrice": 14,
+  "images": [
+    "https://m.media-amazon.com/images/I/71KlTubU5BL._SL1499_.jpg",
+    "https://m.media-amazon.com/images/I/51ZpFdD+bjL.jpg",
+    "https://m.media-amazon.com/images/I/61U2AuPbHgL.jpg"
+  ],
+  "videos": [],
+  "category": "Airfryer für Singles",
+  "tags": [
+    "schnell",
+    "airfryer für singles"
+  ],
+  "amazonUrl": "https://amazon.de/dp/B0DYY7B2YL/?tag=clickclickh0b-21",
+  "amazonASIN": "B0DYY7B2YL",
+  "affiliateId": "clickclickh0b-21",
+  "originalAmazonTitle": "SCHNELL & HIGH PROTEIN - Aus dem Airfryer: Schnelle, gesunde und eiweißreiche Rezepte für die Heißluftfritteuse",
+  "amazonPrice": "12,95€",
+  "amazonRating": 4.1,
+  "amazonReviewCount": 12,
+  "brand": "SCHNELL",
+  "seo": {
+    "title": "",
+    "description": "",
+    "keywords": []
+  },
+  "reviews": {
+    "averageRating": 4.1,
+    "totalReviews": 12,
+    "breakdown": {
+      "5": 60,
+      "4": 25,
+      "3": 10,
+      "2": 3,
+      "1": 2
+    }
+  }
+}

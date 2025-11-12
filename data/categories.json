@@ -1,415 +1,121 @@
 [
   {
-    "slug": "drohne-nach-typ",
+    "slug": "airfryer-nach-typ",
     "name": "Nach Typ",
     "categoryNameCanonical": "Nach Typ",
-    "description": "Klassifizierung von Drohnen basierend auf ihrer Bauart, Konfiguration und dem primären Einsatzzweck.",
+    "description": "Wählen Sie Ihren Airfryer nach Modell und Bauart, von klassischen Einzelkorb-Geräten bis hin zu vielseitigen Multifunktionsmodellen.",
     "subcategories": [
       {
-        "slug": "kameradrohne",
-        "name": "Kameradrohne",
-        "categoryNameCanonical": "Kameradrohne",
-        "description": "Drohnen, die speziell für hochwertige Luftbild- und Videoaufnahmen konzipiert sind, oft mit stabilisierten Kameras.",
+        "slug": "airfryer-doppelkammer",
+        "name": "Doppelkammer Airfryer",
+        "categoryNameCanonical": "Doppelkammer Airfryer",
+        "description": "Heißluftfritteusen mit zwei separaten Garkammern (Dual Zone) für die gleichzeitige Zubereitung verschiedener Speisen.",
         "publish": false,
-        "publishAt": "2025-11-03T08:00:00.000Z"
+        "publishAt": "2025-11-08T08:00:00.000Z"
       },
       {
-        "slug": "fpv-drohne",
-        "name": "FPV Drohne",
-        "categoryNameCanonical": "FPV Drohne",
-        "description": "Drohnen für ein immersives Flugerlebnis aus der Ich-Perspektive (First Person View) mithilfe einer Videobrille.",
+        "slug": "airfryer-einzelschublade",
+        "name": "Einzelkorb Airfryer",
+        "categoryNameCanonical": "Einzelkorb Airfryer",
+        "description": "Klassische Heißluftfritteusen mit einer einzelnen, geräumigen Schublade, ideal für die meisten Gerichte.",
         "publish": false,
-        "publishAt": "2025-11-03T08:00:00.000Z"
+        "publishAt": "2025-11-08T08:00:00.000Z"
       },
       {
-        "slug": "renndrohne",
-        "name": "Renndrohne",
-        "categoryNameCanonical": "Renndrohne",
-        "description": "Kleine, schnelle und wendige Drohnen, die für Hochgeschwindigkeitsrennen und akrobatische Manöver gebaut wurden.",
+        "slug": "airfryer-mit-dampffunktion",
+        "name": "Airfryer mit Dampffunktion",
+        "categoryNameCanonical": "Airfryer mit Dampffunktion",
+        "description": "Kombigeräte, die Heißluftfrittieren mit Dampfgaren verbinden für besonders saftige Ergebnisse.",
         "publish": false,
-        "publishAt": "2025-11-03T08:00:00.000Z"
+        "publishAt": "2025-11-08T08:00:00.000Z"
       },
       {
-        "slug": "spielzeugdrohne",
-        "name": "Spielzeugdrohne",
-        "categoryNameCanonical": "Spielzeugdrohne",
-        "description": "Einfach zu bedienende und robuste Drohnen für Kinder und Einsteiger, ideal zum Erlernen der Grundlagen.",
+        "slug": "airfryer-multifunktion",
+        "name": "Multifunktions-Airfryer",
+        "categoryNameCanonical": "Multifunktions-Airfryer",
+        "description": "All-in-One-Geräte, die frittieren, backen, grillen, dörren und mehr können.",
         "publish": false,
-        "publishAt": "2025-11-03T08:00:00.000Z"
+        "publishAt": "2025-11-08T08:00:00.000Z"
       },
       {
-        "slug": "gps-drohne",
-        "name": "GPS Drohne",
-        "categoryNameCanonical": "GPS Drohne",
-        "description": "Drohnen mit GPS-Modul für stabilen Schwebeflug, präzise Positionierung und automatisierte Flugfunktionen wie Return-to-Home.",
+        "slug": "airfryer-kompakt",
+        "name": "Kompakte Airfryer",
+        "categoryNameCanonical": "Kompakte Airfryer",
+        "description": "Platzsparende Modelle, ideal für kleine Küchen, Singles oder als Zweitgerät.",
         "publish": false,
-        "publishAt": "2025-11-03T08:00:00.000Z"
+        "publishAt": "2025-11-08T08:00:00.000Z"
       },
       {
-        "slug": "brushless-drohne",
-        "name": "Brushless Drohne",
-        "categoryNameCanonical": "Brushless Drohne",
-        "description": "Drohnen mit bürstenlosen Motoren, die mehr Leistung, Effizienz und eine längere Lebensdauer bieten.",
+        "slug": "airfryer-mit-ofenfunktion",
+        "name": "Airfryer mit Ofenfunktion",
+        "categoryNameCanonical": "Airfryer mit Ofenfunktion",
+        "description": "Größere Modelle im Mini-Ofen-Design mit mehreren Einschubebenen für maximale Vielseitigkeit.",
         "publish": false,
-        "publishAt": "2025-11-03T08:00:00.000Z"
+        "publishAt": "2025-11-08T08:00:00.000Z"
       },
       {
-        "slug": "quadrocopter",
-        "name": "Quadrocopter",
-        "categoryNameCanonical": "Quadrocopter",
-        "description": "Die gängigste Drohnenart mit vier Rotoren, die eine gute Balance zwischen Stabilität und Agilität bietet.",
+        "slug": "airfryer-digital",
+        "name": "Digitale Airfryer",
+        "categoryNameCanonical": "Digitale Airfryer",
+        "description": "Modelle mit digitalem Display und präziser Steuerung für einfache Bedienung und perfekte Ergebnisse.",
         "publish": false,
-        "publishAt": "2025-11-04T08:00:00.000Z"
+        "publishAt": "2025-11-09T08:00:00.000Z"
       },
       {
-        "slug": "hexacopter",
-        "name": "Hexacopter",
-        "categoryNameCanonical": "Hexacopter",
-        "description": "Drohnen mit sechs Rotoren für erhöhte Stabilität und Tragfähigkeit, oft im professionellen Bereich eingesetzt.",
+        "slug": "airfryer-analog",
+        "name": "Analoge Airfryer",
+        "categoryNameCanonical": "Analoge Airfryer",
+        "description": "Einfach zu bedienende Heißluftfritteusen mit manuellen Drehreglern für Temperatur und Zeit.",
         "publish": false,
-        "publishAt": "2025-11-04T08:00:00.000Z"
-      },
-      {
-        "slug": "unterwasserdrohne",
-        "name": "Unterwasserdrohne",
-        "categoryNameCanonical": "Unterwasserdrohne",
-        "description": "Tauchfähige Drohnen zur Erkundung und Aufnahme von Unterwasserwelten.",
-        "publish": false,
-        "publishAt": "2025-11-04T08:00:00.000Z"
-      },
-      {
-        "slug": "drohnen-bausatz",
-        "name": "Drohnen-Bausatz (DIY)",
-        "categoryNameCanonical": "Drohnen-Bausatz (DIY)",
-        "description": "Sets zum Selbstbauen einer Drohne, ideal für Bastler und Technikbegeisterte.",
-        "publish": false,
-        "publishAt": "2025-11-04T08:00:00.000Z"
+        "publishAt": "2025-11-09T08:00:00.000Z"
       }
     ],
     "publish": false,
-    "publishAt": "2025-11-03T08:00:00.000Z"
+    "publishAt": "2025-11-08T08:00:00.000Z"
   },
   {
-    "slug": "drohne-nach-groesse",
-    "name": "Nach Größe",
-    "categoryNameCanonical": "Nach Größe",
-    "description": "Auswahl von Drohnen basierend auf ihrer physischen Größe, ihrem Gewicht und ihrer Portabilität.",
+    "slug": "airfryer-nach-kapazitaet",
+    "name": "Nach Kapazität",
+    "categoryNameCanonical": "Nach Kapazität",
+    "description": "Finden Sie die perfekte Größe für Ihren Haushalt, von kompakten Modellen für Singles bis hin zu XXL-Geräten für die ganze Familie.",
     "subcategories": [
       {
-        "slug": "mini-drohne",
-        "name": "Mini Drohne",
-        "categoryNameCanonical": "Mini Drohne",
-        "description": "Sehr kleine und leichte Drohnen, oft unter 250g, ideal für den Innenbereich und unterwegs.",
-        "publish": false,
-        "publishAt": "2025-11-04T08:00:00.000Z"
-      },
-      {
-        "slug": "nano-drohne",
-        "name": "Nano Drohne",
-        "categoryNameCanonical": "Nano Drohne",
-        "description": "Extrem kleine, handtellergroße Drohnen, die hauptsächlich zum Spaß und für den Flug in Innenräumen gedacht sind.",
-        "publish": false,
-        "publishAt": "2025-11-04T08:00:00.000Z"
-      },
-      {
-        "slug": "faltbare-drohne",
-        "name": "Faltbare Drohne",
-        "categoryNameCanonical": "Faltbare Drohne",
-        "description": "Drohnen mit einklappbaren Armen für maximale Portabilität und einfachen Transport.",
-        "publish": false,
-        "publishAt": "2025-11-05T08:00:00.000Z"
-      },
-      {
-        "slug": "kleine-drohne",
-        "name": "Kleine Drohne",
-        "categoryNameCanonical": "Kleine Drohne",
-        "description": "Kompakte Drohnen, die ein gutes Gleichgewicht zwischen Portabilität und Flugleistung bieten.",
-        "publish": false,
-        "publishAt": "2025-11-05T08:00:00.000Z"
-      },
-      {
-        "slug": "mittelgrosse-drohne",
-        "name": "Mittelgroße Drohne",
-        "categoryNameCanonical": "Mittelgroße Drohne",
-        "description": "Standardgroße Drohnen für Hobby- und semiprofessionelle Anwendungen mit erweiterten Funktionen.",
-        "publish": false,
-        "publishAt": "2025-11-05T08:00:00.000Z"
-      },
-      {
-        "slug": "grosse-drohne",
-        "name": "Große Drohne",
-        "categoryNameCanonical": "Große Drohne",
-        "description": "Größere Drohnen für professionelle Einsätze, die schwere Kameras oder andere Nutzlasten tragen können.",
-        "publish": false,
-        "publishAt": "2025-11-05T08:00:00.000Z"
-      }
-    ],
-    "publish": false,
-    "publishAt": "2025-11-04T08:00:00.000Z"
-  },
-  {
-    "slug": "drohne-nach-funktionen",
-    "name": "Nach Funktionen",
-    "categoryNameCanonical": "Nach Funktionen",
-    "description": "Filtern Sie Drohnen nach spezifischen technischen Merkmalen und intelligenten Flugmodi.",
-    "subcategories": [
-      {
-        "slug": "drohne-mit-kamera-4k",
-        "name": "Drohne mit 4K Kamera",
-        "categoryNameCanonical": "Drohne mit 4K Kamera",
-        "description": "Drohnen, die in der Lage sind, ultrahochauflösende 4K-Videos aufzunehmen.",
-        "publish": false,
-        "publishAt": "2025-11-05T08:00:00.000Z"
-      },
-      {
-        "slug": "drohne-mit-hinderniserkennung",
-        "name": "Drohne mit Hinderniserkennung",
-        "categoryNameCanonical": "Drohne mit Hinderniserkennung",
-        "description": "Ausgestattet mit Sensoren, um Hindernissen automatisch auszuweichen und Kollisionen zu vermeiden.",
-        "publish": false,
-        "publishAt": "2025-11-05T08:00:00.000Z"
-      },
-      {
-        "slug": "drohne-mit-follow-me-funktion",
-        "name": "Drohne mit Follow-Me-Funktion",
-        "categoryNameCanonical": "Drohne mit Follow-Me-Funktion",
-        "description": "Drohnen, die einem sich bewegenden Motiv (z.B. einer Person) automatisch folgen können.",
-        "publish": false,
-        "publishAt": "2025-11-06T08:00:00.000Z"
-      },
-      {
-        "slug": "drohne-mit-langer-flugzeit",
-        "name": "Drohne mit langer Flugzeit",
-        "categoryNameCanonical": "Drohne mit langer Flugzeit",
-        "description": "Modelle mit optimierten Akkus für Flugzeiten von über 25-30 Minuten pro Ladung.",
-        "publish": false,
-        "publishAt": "2025-11-06T08:00:00.000Z"
-      },
-      {
-        "slug": "drohne-mit-gestensteuerung",
-        "name": "Drohne mit Gestensteuerung",
-        "categoryNameCanonical": "Drohne mit Gestensteuerung",
-        "description": "Steuern Sie die Drohne oder lösen Sie Aufnahmen durch einfache Handgesten aus.",
-        "publish": false,
-        "publishAt": "2025-11-06T08:00:00.000Z"
-      },
-      {
-        "slug": "drohne-mit-bildschirm-controller",
-        "name": "Drohne mit Bildschirm im Controller",
-        "categoryNameCanonical": "Drohne mit Bildschirm im Controller",
-        "description": "Fernsteuerungen mit integriertem Display, sodass kein Smartphone oder Tablet benötigt wird.",
-        "publish": false,
-        "publishAt": "2025-11-06T08:00:00.000Z"
-      },
-      {
-        "slug": "drohne-mit-abwurfsystem",
-        "name": "Drohne mit Abwurfsystem",
-        "categoryNameCanonical": "Drohne mit Abwurfsystem",
-        "description": "Drohnen, die mit einem Mechanismus zum Transportieren und Abwerfen kleiner Gegenstände ausgestattet sind.",
-        "publish": false,
-        "publishAt": "2025-11-06T08:00:00.000Z"
-      },
-      {
-        "slug": "drohne-mit-waermebildkamera",
-        "name": "Drohne mit Wärmebildkamera",
-        "categoryNameCanonical": "Drohne mit Wärmebildkamera",
-        "description": "Spezialisierte Drohnen für Inspektionen, Suche und Rettung, die Wärmesignaturen sichtbar machen.",
-        "publish": false,
-        "publishAt": "2025-11-06T08:00:00.000Z"
-      },
-      {
-        "slug": "wasserdichte-drohne",
-        "name": "Wasserdichte Drohne",
-        "categoryNameCanonical": "Wasserdichte Drohne",
-        "description": "Drohnen, die gegen Regen und Spritzwasser geschützt sind oder sogar auf dem Wasser landen können.",
-        "publish": false,
-        "publishAt": "2025-11-06T08:00:00.000Z"
-      },
-      {
-        "slug": "drohne-mit-langer-reichweite",
-        "name": "Drohne mit langer Reichweite",
-        "categoryNameCanonical": "Drohne mit langer Reichweite",
-        "description": "Modelle mit fortschrittlicher Übertragungstechnologie für eine stabile Verbindung über mehrere Kilometer.",
-        "publish": false,
-        "publishAt": "2025-11-07T08:00:00.000Z"
-      }
-    ],
-    "publish": false,
-    "publishAt": "2025-11-05T08:00:00.000Z"
-  },
-  {
-    "slug": "drohne-nach-verwendung",
-    "name": "Nach Verwendung",
-    "categoryNameCanonical": "Nach Verwendung",
-    "description": "Finden Sie die passende Drohne für Ihren spezifischen Anwendungsfall oder Erfahrungslevel.",
-    "subcategories": [
-      {
-        "slug": "drohne-fuer-anfaenger",
-        "name": "Drohne für Anfänger & Einsteiger",
-        "categoryNameCanonical": "Drohne für Anfänger & Einsteiger",
-        "description": "Einfach zu fliegende, oft preisgünstige und robuste Drohnen, ideal für die ersten Flugversuche.",
-        "publish": false,
-        "publishAt": "2025-11-07T08:00:00.000Z"
-      },
-      {
-        "slug": "drohne-fuer-kinder",
-        "name": "Drohne für Kinder",
-        "categoryNameCanonical": "Drohne für Kinder",
-        "description": "Besonders sichere und einfach zu steuernde Drohnen mit Schutzvorrichtungen, geeignet für verschiedene Altersgruppen.",
-        "publish": false,
-        "publishAt": "2025-11-07T08:00:00.000Z"
-      },
-      {
-        "slug": "drohne-ab-8-jahre",
-        "name": "Drohne ab 8 Jahre",
-        "categoryNameCanonical": "Drohne ab 8 Jahre",
-        "description": "Einsteigerfreundliche Drohnen, die für Kinder ab 8 Jahren geeignet sind.",
-        "publish": false,
-        "publishAt": "2025-11-07T08:00:00.000Z"
-      },
-      {
-        "slug": "drohne-ab-10-jahre",
-        "name": "Drohne ab 10 Jahre",
-        "categoryNameCanonical": "Drohne ab 10 Jahre",
-        "description": "Drohnen mit etwas mehr Funktionen für Kinder ab 10 Jahren.",
-        "publish": false,
-        "publishAt": "2025-11-07T08:00:00.000Z"
-      },
-      {
-        "slug": "drohne-ab-12-jahre",
-        "name": "Drohne ab 12 Jahre",
-        "categoryNameCanonical": "Drohne ab 12 Jahre",
-        "description": "Fortgeschrittenere Drohnen für Jugendliche ab 12 Jahren, oft mit Kamerafunktionen.",
-        "publish": false,
-        "publishAt": "2025-11-07T08:00:00.000Z"
-      },
-      {
-        "slug": "drohne-fuer-erwachsene",
-        "name": "Drohne für Erwachsene",
-        "categoryNameCanonical": "Drohne für Erwachsene",
-        "description": "Leistungsstarke Drohnen mit fortgeschrittenen Funktionen für Hobbyisten und anspruchsvolle Nutzer.",
-        "publish": false,
-        "publishAt": "2025-11-08T08:00:00.000Z"
-      },
-      {
-        "slug": "drohne-fuer-profis",
-        "name": "Drohne für Profis",
-        "categoryNameCanonical": "Drohne für Profis",
-        "description": "High-End-Drohnen für kommerzielle Anwendungen wie professionelle Filmproduktion, Vermessung oder Inspektionen.",
-        "publish": false,
-        "publishAt": "2025-11-08T08:00:00.000Z"
-      },
-      {
-        "slug": "drohne-fuer-fotografie",
-        "name": "Drohne für Fotografie und Video",
-        "categoryNameCanonical": "Drohne für Fotografie und Video",
-        "description": "Drohnen mit hochwertigen Kameras und Gimbals für atemberaubende Luftaufnahmen.",
-        "publish": false,
-        "publishAt": "2025-11-08T08:00:00.000Z"
-      },
-      {
-        "slug": "drohne-fuer-innenraeume",
-        "name": "Drohne für Innenräume",
-        "categoryNameCanonical": "Drohne für Innenräume",
-        "description": "Kleine, leichte Drohnen mit Propellerschutz, die sicher in geschlossenen Räumen geflogen werden können.",
-        "publish": false,
-        "publishAt": "2025-11-08T08:00:00.000Z"
-      },
-      {
-        "slug": "drohne-fuer-aussenbereiche",
-        "name": "Drohne für Außenbereiche",
-        "categoryNameCanonical": "Drohne für Außenbereiche",
-        "description": "Robustere und oft GPS-gestützte Drohnen, die für den Einsatz im Freien konzipiert sind.",
-        "publish": false,
-        "publishAt": "2025-11-08T08:00:00.000Z"
-      },
-      {
-        "slug": "drohne-fuer-landwirtschaft",
-        "name": "Drohne für Landwirtschaft",
-        "categoryNameCanonical": "Drohne für Landwirtschaft",
-        "description": "Spezialisierte Drohnen für die Agrarwirtschaft, z.B. zur Feldanalyse oder zum Ausbringen von Saatgut.",
-        "publish": false,
-        "publishAt": "2025-11-08T08:00:00.000Z"
-      },
-      {
-        "slug": "drohne-zum-angeln",
-        "name": "Drohne zum Angeln",
-        "categoryNameCanonical": "Drohne zum Angeln",
-        "description": "Wasserdichte Drohnen oder solche mit Abwurfsystem, um den Köder präzise zu platzieren.",
-        "publish": false,
-        "publishAt": "2025-11-08T08:00:00.000Z"
-      }
-    ],
-    "publish": false,
-    "publishAt": "2025-11-07T08:00:00.000Z"
-  },
-  {
-    "slug": "drohne-nach-marke",
-    "name": "Nach Marke",
-    "categoryNameCanonical": "Nach Marke",
-    "description": "Stöbern Sie im Sortiment der beliebtesten und führenden Drohnenhersteller.",
-    "subcategories": [
-      {
-        "slug": "lg-drohne",
-        "name": "Lg Drohne",
-        "categoryNameCanonical": "Lg Drohne",
-        "description": "Entdecken Sie Drohnen und Zubehör von Lg.",
+        "slug": "airfryer-bis-3l",
+        "name": "Airfryer bis 3 Liter",
+        "categoryNameCanonical": "Airfryer bis 3 Liter",
+        "description": "Ideal für Single-Haushalte oder die Zubereitung kleinerer Portionen und Beilagen.",
         "publish": false,
         "publishAt": "2025-11-09T08:00:00.000Z"
       },
       {
-        "slug": "xiaomi-drohne",
-        "name": "Xiaomi Drohne",
-        "categoryNameCanonical": "Xiaomi Drohne",
-        "description": "Entdecken Sie Drohnen und Zubehör von Xiaomi, bekannt für ihr gutes Preis-Leistungs-Verhältnis.",
+        "slug": "airfryer-3l-5l",
+        "name": "Airfryer 3L - 5L",
+        "categoryNameCanonical": "Airfryer 3L - 5L",
+        "description": "Die perfekte Größe für 2-3 Personen, geeignet für die meisten alltäglichen Mahlzeiten.",
         "publish": false,
         "publishAt": "2025-11-09T08:00:00.000Z"
       },
       {
-        "slug": "dji-drohne",
-        "name": "DJI Drohne",
-        "categoryNameCanonical": "DJI Drohne",
-        "description": "Entdecken Sie die marktführenden Drohnen von DJI, von der Mini-Serie bis zu professionellen Modellen.",
+        "slug": "airfryer-5l-8l",
+        "name": "Airfryer 5L - 8L",
+        "categoryNameCanonical": "Airfryer 5L - 8L",
+        "description": "Geeignet für Familien mit 3-5 Personen, bietet ausreichend Platz für Hauptgerichte.",
         "publish": false,
         "publishAt": "2025-11-09T08:00:00.000Z"
       },
       {
-        "slug": "amewi-drohne",
-        "name": "Amewi Drohne",
-        "categoryNameCanonical": "Amewi Drohne",
-        "description": "Entdecken Sie Drohnen und RC-Produkte von Amewi.",
+        "slug": "airfryer-ab-8l",
+        "name": "Airfryer ab 8 Liter",
+        "categoryNameCanonical": "Airfryer ab 8 Liter",
+        "description": "Großraum-Heißluftfritteusen für große Familien oder wenn Sie oft Gäste haben.",
         "publish": false,
         "publishAt": "2025-11-09T08:00:00.000Z"
       },
       {
-        "slug": "carrera-drohne",
-        "name": "Carrera Drohne",
-        "categoryNameCanonical": "Carrera Drohne",
-        "description": "Entdecken Sie die ferngesteuerten Drohnen von Carrera, ideal für Einsteiger und Fans der Marke.",
-        "publish": false,
-        "publishAt": "2025-11-09T08:00:00.000Z"
-      },
-      {
-        "slug": "deerc-drohne",
-        "name": "DEERC Drohne",
-        "categoryNameCanonical": "DEERC Drohne",
-        "description": "Entdecken Sie die beliebten Spielzeug- und Anfängerdrohnen von DEERC.",
-        "publish": false,
-        "publishAt": "2025-11-09T08:00:00.000Z"
-      },
-      {
-        "slug": "holy-stone-drohne",
-        "name": "Holy Stone Drohne",
-        "categoryNameCanonical": "Holy Stone Drohne",
-        "description": "Finden Sie Drohnen von Holy Stone, eine populäre Wahl für Anfänger und Hobby-Piloten.",
-        "publish": false,
-        "publishAt": "2025-11-10T08:00:00.000Z"
-      },
-      {
-        "slug": "potensic-drohne",
-        "name": "Potensic Drohne",
-        "categoryNameCanonical": "Potensic Drohne",
-        "description": "Entdecken Sie das Sortiment an GPS- und Anfängerdrohnen von Potensic.",
+        "slug": "airfryer-xl",
+        "name": "Airfryer XL",
+        "categoryNameCanonical": "Airfryer XL",
+        "description": "Geräte mit extra großem Fassungsvermögen für große Portionen, oft zwischen 6 und 8 Litern.",
         "publish": false,
         "publishAt": "2025-11-10T08:00:00.000Z"
       }
@@ -418,92 +124,64 @@
     "publishAt": "2025-11-09T08:00:00.000Z"
   },
   {
-    "slug": "drohne-nach-preis",
-    "name": "Nach Preis",
-    "categoryNameCanonical": "Nach Preis",
-    "description": "Finden Sie die perfekte Drohne, die zu Ihrem Budget passt, von günstigen Einsteigermodellen bis hin zu professioneller Ausrüstung.",
+    "slug": "airfryer-nach-funktionen",
+    "name": "Nach Funktionen",
+    "categoryNameCanonical": "Nach Funktionen",
+    "description": "Entdecken Sie Airfryer mit speziellen Features, die das Kochen noch einfacher und vielseitiger machen.",
     "subcategories": [
       {
-        "slug": "drohne-unter-50-euro",
-        "name": "Drohne unter 50€",
-        "categoryNameCanonical": "Drohne unter 50€",
-        "description": "Sehr günstige Drohnen, ideal für Kinder oder um das Fliegen auszuprobieren.",
-        "priceRange": {
-          "lowPrice": 0,
-          "highPrice": 5000
-        },
+        "slug": "airfryer-mit-app-steuerung",
+        "name": "Airfryer mit App-Steuerung",
+        "categoryNameCanonical": "Airfryer mit App-Steuerung",
+        "description": "Smarte Heißluftfritteusen, die sich bequem per Smartphone-App steuern und überwachen lassen.",
         "publish": false,
         "publishAt": "2025-11-10T08:00:00.000Z"
       },
       {
-        "slug": "drohne-50-100-euro",
-        "name": "Drohne 50€-100€",
-        "categoryNameCanonical": "Drohne 50€-100€",
-        "description": "Einsteigerdrohnen mit grundlegenden Kamerafunktionen und besserer Stabilität.",
-        "priceRange": {
-          "lowPrice": 5000,
-          "highPrice": 10000
-        },
+        "slug": "airfryer-mit-sichtfenster",
+        "name": "Airfryer mit Sichtfenster",
+        "categoryNameCanonical": "Airfryer mit Sichtfenster",
+        "description": "Behalten Sie den Garvorgang im Blick, ohne die Schublade öffnen zu müssen.",
         "publish": false,
         "publishAt": "2025-11-10T08:00:00.000Z"
       },
       {
-        "slug": "drohne-100-250-euro",
-        "name": "Drohne 100€-250€",
-        "categoryNameCanonical": "Drohne 100€-250€",
-        "description": "Drohnen für Hobby-Piloten mit besseren Kameras und ersten intelligenten Flugmodi.",
-        "priceRange": {
-          "lowPrice": 10000,
-          "highPrice": 25000
-        },
+        "slug": "airfryer-mit-dehydrator",
+        "name": "Airfryer mit Dehydrator-Funktion",
+        "categoryNameCanonical": "Airfryer mit Dehydrator-Funktion",
+        "description": "Geräte mit Dörrfunktion zur Herstellung von Trockenobst, Gemüsechips oder Beef Jerky.",
         "publish": false,
         "publishAt": "2025-11-10T08:00:00.000Z"
       },
       {
-        "slug": "drohne-250-500-euro",
-        "name": "Drohne 250€-500€",
-        "categoryNameCanonical": "Drohne 250€-500€",
-        "description": "Fortgeschrittene Hobby-Drohnen, oft mit GPS, 4K-Kamera und guter Flugleistung.",
-        "priceRange": {
-          "lowPrice": 25000,
-          "highPrice": 50000
-        },
+        "slug": "airfryer-mit-grillfunktion",
+        "name": "Airfryer mit Grillfunktion",
+        "categoryNameCanonical": "Airfryer mit Grillfunktion",
+        "description": "Modelle mit speziellen Grilleinsätzen oder -programmen für perfekte Grillergebnisse.",
         "publish": false,
         "publishAt": "2025-11-10T08:00:00.000Z"
       },
       {
-        "slug": "drohne-500-1000-euro",
-        "name": "Drohne 500€-1000€",
-        "categoryNameCanonical": "Drohne 500€-1000€",
-        "description": "Semiprofessionelle Drohnen mit exzellenter Kameraqualität, Hinderniserkennung und langer Flugzeit.",
-        "priceRange": {
-          "lowPrice": 50000,
-          "highPrice": 100000
-        },
+        "slug": "airfryer-mit-alexa",
+        "name": "Airfryer mit Alexa-Kompatibilität",
+        "categoryNameCanonical": "Airfryer mit Alexa-Kompatibilität",
+        "description": "Steuern Sie Ihren Airfryer bequem per Sprachbefehl über Amazon Alexa.",
+        "publish": false,
+        "publishAt": "2025-11-10T08:00:00.000Z"
+      },
+      {
+        "slug": "airfryer-mit-warmhaltefunktion",
+        "name": "Airfryer mit Warmhaltefunktion",
+        "categoryNameCanonical": "Airfryer mit Warmhaltefunktion",
+        "description": "Hält Ihre Speisen nach dem Garen automatisch auf der perfekten Serviertemperatur.",
         "publish": false,
         "publishAt": "2025-11-11T08:00:00.000Z"
       },
       {
-        "slug": "drohne-1000-2000-euro",
-        "name": "Drohne 1000€-2000€",
-        "categoryNameCanonical": "Drohne 1000€-2000€",
-        "description": "High-End-Drohnen für anspruchsvolle Fotografen und Videografen mit professionellen Features.",
-        "priceRange": {
-          "lowPrice": 100000,
-          "highPrice": 200000
-        },
-        "publish": false,
-        "publishAt": "2025-11-11T08:00:00.000Z"
-      },
-      {
-        "slug": "drohne-ueber-2000-euro",
-        "name": "Drohne über 2000€",
-        "categoryNameCanonical": "Drohne über 2000€",
-        "description": "Professionelle Drohnensysteme für kommerzielle Filmproduktionen, Vermessung und industrielle Inspektionen.",
-        "priceRange": {
-          "lowPrice": 200000,
-          "highPrice": null
-        },
+        "slug": "airfryer-spuelmaschinenfest",
+        "name": "Airfryer mit spülmaschinenfesten Teilen",
+        "categoryNameCanonical": "Airfryer mit spülmaschinenfesten Teilen",
+        "description": "Modelle, deren abnehmbare Teile für eine einfache Reinigung in die Spülmaschine gegeben werden können.",
         "publish": false,
         "publishAt": "2025-11-11T08:00:00.000Z"
       }
@@ -512,193 +190,373 @@
     "publishAt": "2025-11-10T08:00:00.000Z"
   },
   {
-    "slug": "drohne-teile-und-zubehoer",
-    "name": "Teile und Zubehör",
-    "categoryNameCanonical": "Teile und Zubehör",
-    "description": "Alles, was Sie zur Wartung, Reparatur und Erweiterung Ihrer Drohne benötigen.",
+    "slug": "airfryer-nach-marke",
+    "name": "Nach Marke",
+    "categoryNameCanonical": "Nach Marke",
+    "description": "Kaufen Sie Heißluftfritteusen von führenden und beliebten Marken, die für ihre Qualität und Innovation bekannt sind.",
     "subcategories": [
       {
-        "slug": "akkus-fuer-drohne",
-        "name": "Akkus für Drohne",
-        "categoryNameCanonical": "Akkus für Drohne",
-        "description": "Ersatz- und Zusatzakkus, um Ihre Flugzeit zu verlängern. Finden Sie hier intelligente Flugakkus und Standard-LiPos.",
+        "slug": "ninja-airfryer",
+        "name": "Ninja Airfryer",
+        "categoryNameCanonical": "Ninja Airfryer",
+        "description": "Entdecken Sie die leistungsstarken und vielseitigen Dual Zone Airfryer und Multikocher von Ninja.",
         "publish": false,
         "publishAt": "2025-11-11T08:00:00.000Z"
       },
       {
-        "slug": "propeller-fuer-drohne",
-        "name": "Propeller für Drohne",
-        "categoryNameCanonical": "Propeller für Drohne",
-        "description": "Ersatzpropeller für den Fall einer Beschädigung. Entdecken Sie geräuscharme und farbige Propeller.",
+        "slug": "philips-airfryer",
+        "name": "Philips Airfryer",
+        "categoryNameCanonical": "Philips Airfryer",
+        "description": "Finden Sie die originalen Airfryer von Philips, bekannt für ihre patentierte Heißlufttechnologie und Zuverlässigkeit.",
         "publish": false,
         "publishAt": "2025-11-11T08:00:00.000Z"
       },
       {
-        "slug": "taschen-koffer-fuer-drohne",
-        "name": "Taschen & Koffer für Drohne",
-        "categoryNameCanonical": "Taschen & Koffer für Drohne",
-        "description": "Schützen Sie Ihre Drohne und Ihr Zubehör beim Transport mit passgenauen Taschen, Rucksäcken und Hartschalenkoffern.",
+        "slug": "tefal-airfryer",
+        "name": "Tefal Airfryer",
+        "categoryNameCanonical": "Tefal Airfryer",
+        "description": "Stöbern Sie in der Auswahl an Tefal ActiFry und Easy Fry Heißluftfritteusen für gesundes Frittieren.",
         "publish": false,
         "publishAt": "2025-11-11T08:00:00.000Z"
       },
       {
-        "slug": "controller-fernsteuerungen-fuer-drohne",
-        "name": "Controller & Fernsteuerungen für Drohne",
-        "categoryNameCanonical": "Controller & Fernsteuerungen für Drohne",
-        "description": "Ersatzfernsteuerungen oder verbesserte Controller für eine präzisere Steuerung und größere Reichweite.",
+        "slug": "bosch-airfryer",
+        "name": "Bosch Airfryer",
+        "categoryNameCanonical": "Bosch Airfryer",
+        "description": "Entdecken Sie hochwertige Heißluftfritteusen von Bosch, die für Langlebigkeit und deutsche Ingenieurskunst stehen.",
+        "publish": false,
+        "publishAt": "2025-11-11T08:00:00.000Z"
+      },
+      {
+        "slug": "cosori-airfryer",
+        "name": "Cosori Airfryer",
+        "categoryNameCanonical": "Cosori Airfryer",
+        "description": "Beliebte und hoch bewertete Airfryer, bekannt für ihr modernes Design und ihre benutzerfreundlichen Funktionen.",
         "publish": false,
         "publishAt": "2025-11-12T08:00:00.000Z"
       },
       {
-        "slug": "ladegeraete-fuer-drohne",
-        "name": "Ladegeräte für Drohne",
-        "categoryNameCanonical": "Ladegeräte für Drohne",
-        "description": "Finden Sie Ladegeräte, Ladehubs zum gleichzeitigen Laden mehrerer Akkus und Autoladegeräte.",
+        "slug": "cecotec-airfryer",
+        "name": "Cecotec Airfryer",
+        "categoryNameCanonical": "Cecotec Airfryer",
+        "description": "Preis-leistungsstarke Heißluftfritteusen von Cecotec mit einer breiten Palette an Modellen und Größen.",
         "publish": false,
         "publishAt": "2025-11-12T08:00:00.000Z"
       },
       {
-        "slug": "fpv-brillen-fuer-drohne",
-        "name": "FPV-Brillen für Drohne",
-        "categoryNameCanonical": "FPV-Brillen für Drohne",
-        "description": "Erleben Sie den Flug aus der Cockpit-Perspektive mit digitalen oder analogen FPV-Videobrillen.",
+        "slug": "caso-airfryer",
+        "name": "Caso Airfryer",
+        "categoryNameCanonical": "Caso Airfryer",
+        "description": "Designorientierte und innovative Küchengeräte, einschließlich hochwertiger Heißluftfritteusen von Caso Germany.",
         "publish": false,
         "publishAt": "2025-11-12T08:00:00.000Z"
       },
       {
-        "slug": "ersatzteile-fuer-drohne",
-        "name": "Ersatzteile für Drohne",
-        "categoryNameCanonical": "Ersatzteile für Drohne",
-        "description": "Allgemeine Ersatzteile wie Arme, Gehäuseteile, Motoren und Landegestelle zur Reparatur Ihrer Drohne.",
+        "slug": "princess-airfryer",
+        "name": "Princess Airfryer",
+        "categoryNameCanonical": "Princess Airfryer",
+        "description": "Finden Sie eine große Auswahl an erschwinglichen und funktionalen Heißluftfritteusen von Princess.",
         "publish": false,
         "publishAt": "2025-11-12T08:00:00.000Z"
-      },
-      {
-        "slug": "landematten-fuer-drohne",
-        "name": "Landematten für Drohne",
-        "categoryNameCanonical": "Landematten für Drohne",
-        "description": "Schützen Sie Ihre Drohne vor Staub und Schmutz bei Start und Landung auf unebenem Gelände.",
-        "publish": false,
-        "publishAt": "2025-11-12T08:00:00.000Z"
-      },
-      {
-        "slug": "filter-fuer-drohnenkamera",
-        "name": "Filter für Drohnenkamera",
-        "categoryNameCanonical": "Filter für Drohnenkamera",
-        "description": "ND-, CPL- und UV-Filter zur Verbesserung der Bildqualität Ihrer Luftaufnahmen unter verschiedenen Lichtbedingungen.",
-        "publish": false,
-        "publishAt": "2025-11-12T08:00:00.000Z"
-      },
-      {
-        "slug": "propellerschuetzer-fuer-drohne",
-        "name": "Propellerschützer für Drohne",
-        "categoryNameCanonical": "Propellerschützer für Drohne",
-        "description": "Schutzvorrichtungen, die um die Propeller montiert werden, um die Sicherheit bei Flügen in Innenräumen oder in der Nähe von Hindernissen zu erhöhen.",
-        "publish": false,
-        "publishAt": "2025-11-12T08:00:00.000Z"
-      },
-      {
-        "slug": "aufkleber-skins-fuer-drohne",
-        "name": "Aufkleber & Skins für Drohne",
-        "categoryNameCanonical": "Aufkleber & Skins für Drohne",
-        "description": "Individualisieren Sie das Aussehen Ihrer Drohne und schützen Sie sie gleichzeitig vor Kratzern.",
-        "publish": false,
-        "publishAt": "2025-11-13T08:00:00.000Z"
       }
     ],
     "publish": false,
     "publishAt": "2025-11-11T08:00:00.000Z"
   },
   {
-    "slug": "drohne-nach-material",
-    "name": "Nach Material",
-    "categoryNameCanonical": "Nach Material",
-    "description": "Wählen Sie Ihre Drohne nach dem Material des Rahmens und des Gehäuses aus, das die Haltbarkeit und das Gewicht beeinflusst.",
+    "slug": "airfryer-nach-preis",
+    "name": "Nach Preis",
+    "categoryNameCanonical": "Nach Preis",
+    "description": "Filtern Sie Heißluftfritteusen nach Ihrem Budget. Finden Sie alles von günstigen Einsteigermodellen bis hin zu Premium-Geräten.",
     "subcategories": [
       {
-        "slug": "carbon-drohne",
-        "name": "Carbon Drohne",
-        "categoryNameCanonical": "Carbon Drohne",
-        "description": "Leichte und extrem robuste Drohnen mit einem Rahmen aus Kohlefaser, beliebt bei Renn- und FPV-Drohnen.",
+        "slug": "airfryer-unter-50-euro",
+        "name": "Airfryer unter 50€",
+        "categoryNameCanonical": "Airfryer unter 50€",
+        "description": "Sehr günstige Einsteigermodelle, oft kompakt und mit grundlegenden Funktionen.",
+        "priceRange": {
+          "lowPrice": 0,
+          "highPrice": 5000
+        },
+        "publish": false,
+        "publishAt": "2025-11-12T08:00:00.000Z"
+      },
+      {
+        "slug": "airfryer-50-100-euro",
+        "name": "Airfryer 50€-100€",
+        "categoryNameCanonical": "Airfryer 50€-100€",
+        "description": "Gute Auswahl an soliden Standardmodellen für kleine bis mittlere Haushalte.",
+        "priceRange": {
+          "lowPrice": 5000,
+          "highPrice": 10000
+        },
+        "publish": false,
+        "publishAt": "2025-11-12T08:00:00.000Z"
+      },
+      {
+        "slug": "airfryer-100-150-euro",
+        "name": "Airfryer 100€-150€",
+        "categoryNameCanonical": "Airfryer 100€-150€",
+        "description": "Mittelklasse-Geräte von bekannten Marken mit erweiterten Funktionen und größerem Volumen.",
+        "priceRange": {
+          "lowPrice": 10000,
+          "highPrice": 15000
+        },
         "publish": false,
         "publishAt": "2025-11-13T08:00:00.000Z"
       },
       {
-        "slug": "kunststoff-drohne",
-        "name": "Kunststoff Drohne",
-        "categoryNameCanonical": "Kunststoff Drohne",
-        "description": "Drohnen mit einem Gehäuse aus hochwertigem Kunststoff, die eine gute Balance zwischen Gewicht und Kosten bieten.",
+        "slug": "airfryer-150-250-euro",
+        "name": "Airfryer 150€-250€",
+        "categoryNameCanonical": "Airfryer 150€-250€",
+        "description": "Hochwertige Modelle, einschließlich vieler Dual-Zone-Geräte und Modelle von Top-Marken wie Ninja und Philips.",
+        "priceRange": {
+          "lowPrice": 15000,
+          "highPrice": 25000
+        },
         "publish": false,
         "publishAt": "2025-11-13T08:00:00.000Z"
       },
       {
-        "slug": "aluminium-drohne",
-        "name": "Aluminium Drohne",
-        "categoryNameCanonical": "Aluminium Drohne",
-        "description": "Drohnen, bei denen Teile des Rahmens oder der Arme aus Aluminium gefertigt sind, für zusätzliche Steifigkeit.",
+        "slug": "airfryer-250-500-euro",
+        "name": "Airfryer 250€-500€",
+        "categoryNameCanonical": "Airfryer 250€-500€",
+        "description": "Premium-Heißluftfritteusen und Multikocher mit maximaler Ausstattung, App-Steuerung und bester Leistung.",
+        "priceRange": {
+          "lowPrice": 25000,
+          "highPrice": 50000
+        },
         "publish": false,
         "publishAt": "2025-11-13T08:00:00.000Z"
+      },
+      {
+        "slug": "airfryer-ueber-500-euro",
+        "name": "Airfryer über 500€",
+        "categoryNameCanonical": "Airfryer über 500€",
+        "description": "Absolute High-End-Multifunktionsgeräte für professionelle Ansprüche und maximale Vielseitigkeit.",
+        "priceRange": {
+          "lowPrice": 50000,
+          "highPrice": null
+        },
+        "publish": false,
+        "publishAt": "2025-11-13T08:00:00.000Z"
+      }
+    ],
+    "publish": false,
+    "publishAt": "2025-11-12T08:00:00.000Z"
+  },
+  {
+    "slug": "airfryer-teile-und-zubehoer",
+    "name": "Teile und Zubehör",
+    "categoryNameCanonical": "Teile und Zubehör",
+    "description": "Erweitern Sie die Möglichkeiten Ihres Airfryers mit praktischem Zubehör, von Backformen bis hin zu Ersatzteilen.",
+    "subcategories": [
+      {
+        "slug": "zubehoer-sets-fuer-airfryer",
+        "name": "Zubehör-Sets für Airfryer",
+        "categoryNameCanonical": "Zubehör-Sets für Airfryer",
+        "description": "Komplette Sets mit den wichtigsten Zubehörteilen wie Grillrost, Backform und Silikonmatte.",
+        "publish": false,
+        "publishAt": "2025-11-13T08:00:00.000Z"
+      },
+      {
+        "slug": "silikonformen-fuer-airfryer",
+        "name": "Silikonformen für Airfryer",
+        "categoryNameCanonical": "Silikonformen für Airfryer",
+        "description": "Wiederverwendbare Silikoneinsätze, die die Reinigung erleichtern und als Ersatz für Backpapier dienen.",
+        "publish": false,
+        "publishAt": "2025-11-13T08:00:00.000Z"
+      },
+      {
+        "slug": "backpapier-fuer-airfryer",
+        "name": "Backpapier für Airfryer",
+        "categoryNameCanonical": "Backpapier für Airfryer",
+        "description": "Vorgeschnittene, runde oder eckige Backpapiereinlagen mit Löchern für optimale Luftzirkulation.",
+        "publish": false,
+        "publishAt": "2025-11-14T08:00:00.000Z"
+      },
+      {
+        "slug": "gitter-roste-fuer-airfryer",
+        "name": "Gitter & Roste für Airfryer",
+        "categoryNameCanonical": "Gitter & Roste für Airfryer",
+        "description": "Erhöhungsgitter zum Garen auf zwei Ebenen, um die Kapazität Ihrer Heißluftfritteuse zu verdoppeln.",
+        "publish": false,
+        "publishAt": "2025-11-14T08:00:00.000Z"
+      },
+      {
+        "slug": "backformen-fuer-airfryer",
+        "name": "Backformen für Airfryer",
+        "categoryNameCanonical": "Backformen für Airfryer",
+        "description": "Kleine Kuchen-, Brot- oder Auflaufformen, die perfekt in den Korb Ihres Airfryers passen.",
+        "publish": false,
+        "publishAt": "2025-11-14T08:00:00.000Z"
+      },
+      {
+        "slug": "abdeckungen-fuer-airfryer",
+        "name": "Abdeckungen für Airfryer",
+        "categoryNameCanonical": "Abdeckungen für Airfryer",
+        "description": "Staubschutzhauben zur Abdeckung Ihres Geräts, wenn es nicht in Gebrauch ist.",
+        "publish": false,
+        "publishAt": "2025-11-14T08:00:00.000Z"
+      },
+      {
+        "slug": "kochbuecher-fuer-airfryer",
+        "name": "Kochbücher für Airfryer",
+        "categoryNameCanonical": "Kochbücher für Airfryer",
+        "description": "Finden Sie Inspiration und neue Rezepte speziell für die Zubereitung in der Heißluftfritteuse.",
+        "publish": false,
+        "publishAt": "2025-11-14T08:00:00.000Z"
+      },
+      {
+        "slug": "spruehflaschen-fuer-oel-fuer-airfryer",
+        "name": "Ölsprühflaschen für Airfryer",
+        "categoryNameCanonical": "Ölsprühflaschen für Airfryer",
+        "description": "Sprüher für das sparsame und gleichmäßige Auftragen von Öl auf Ihre Speisen.",
+        "publish": false,
+        "publishAt": "2025-11-14T08:00:00.000Z"
+      },
+      {
+        "slug": "ersatzkoerbe-fuer-airfryer",
+        "name": "Ersatzkörbe für Airfryer",
+        "categoryNameCanonical": "Ersatzkörbe für Airfryer",
+        "description": "Originale oder kompatible Ersatz-Frittierkörbe und -schubladen für Ihr Modell.",
+        "publish": false,
+        "publishAt": "2025-11-14T08:00:00.000Z"
+      },
+      {
+        "slug": "trennstege-fuer-airfryer",
+        "name": "Trennstege für Airfryer",
+        "categoryNameCanonical": "Trennstege für Airfryer",
+        "description": "Teiler zur Unterteilung des Garkorbs, um verschiedene Lebensmittel gleichzeitig zu garen, ohne dass sie sich vermischen.",
+        "publish": false,
+        "publishAt": "2025-11-15T08:00:00.000Z"
       }
     ],
     "publish": false,
     "publishAt": "2025-11-13T08:00:00.000Z"
   },
   {
-    "slug": "drohne-nach-stil",
-    "name": "Nach Stil",
-    "categoryNameCanonical": "Nach Stil",
-    "description": "Finden Sie eine Drohne in Ihrer Lieblingsfarbe oder einem besonderen Design.",
+    "slug": "airfryer-nach-verwendung",
+    "name": "Nach Verwendung",
+    "categoryNameCanonical": "Nach Verwendung",
+    "description": "Finden Sie den richtigen Airfryer für Ihren Lebensstil und Ihre Kochgewohnheiten.",
     "subcategories": [
       {
-        "slug": "drohne-schwarz",
-        "name": "Drohne Schwarz",
-        "categoryNameCanonical": "Drohne Schwarz",
-        "description": "Drohnen in klassischem und unauffälligem Schwarz.",
+        "slug": "airfryer-fuer-familien",
+        "name": "Airfryer für Familien",
+        "categoryNameCanonical": "Airfryer für Familien",
+        "description": "Große Modelle mit hohem Fassungsvermögen (ab 5L) oder Doppelkammer-Geräte für komplette Familienmahlzeiten.",
         "publish": false,
-        "publishAt": "2025-11-13T08:00:00.000Z"
+        "publishAt": "2025-11-15T08:00:00.000Z"
       },
       {
-        "slug": "drohne-weiss",
-        "name": "Drohne Weiß",
-        "categoryNameCanonical": "Drohne Weiß",
-        "description": "Drohnen in einem sauberen und modernen weißen Design.",
+        "slug": "airfryer-fuer-singles",
+        "name": "Airfryer für Singles",
+        "categoryNameCanonical": "Airfryer für Singles",
+        "description": "Kompakte und platzsparende Heißluftfritteusen (bis 3L) für schnelle und einfache Einzelportionen.",
         "publish": false,
-        "publishAt": "2025-11-14T08:00:00.000Z"
+        "publishAt": "2025-11-15T08:00:00.000Z"
       },
       {
-        "slug": "drohne-grau",
-        "name": "Drohne Grau",
-        "categoryNameCanonical": "Drohne Grau",
-        "description": "Drohnen in verschiedenen Grau- und Silbertönen für einen technischen Look.",
+        "slug": "airfryer-zum-abnehmen",
+        "name": "Airfryer zum Abnehmen",
+        "categoryNameCanonical": "Airfryer zum Abnehmen",
+        "description": "Ideal für die fettarme Zubereitung von Speisen im Rahmen einer gesunden Ernährung oder Diät.",
         "publish": false,
-        "publishAt": "2025-11-14T08:00:00.000Z"
+        "publishAt": "2025-11-15T08:00:00.000Z"
       },
       {
-        "slug": "drohne-orange",
-        "name": "Drohne Orange",
-        "categoryNameCanonical": "Drohne Orange",
-        "description": "Auffällige Drohnen in Orange für bessere Sichtbarkeit am Himmel.",
+        "slug": "airfryer-fuer-camping",
+        "name": "Airfryer für Camping",
+        "categoryNameCanonical": "Airfryer für Camping",
+        "description": "Kleine, leichte und robuste Modelle, die sich gut für den Einsatz im Wohnmobil oder beim Campen eignen.",
         "publish": false,
-        "publishAt": "2025-11-14T08:00:00.000Z"
+        "publishAt": "2025-11-15T08:00:00.000Z"
       },
       {
-        "slug": "drohne-blau",
-        "name": "Drohne Blau",
-        "categoryNameCanonical": "Drohne Blau",
-        "description": "Finden Sie Drohnen in verschiedenen Blautönen.",
+        "slug": "airfryer-fuer-studenten",
+        "name": "Airfryer für Studenten",
+        "categoryNameCanonical": "Airfryer für Studenten",
+        "description": "Preiswerte und kompakte All-in-One-Geräte für die schnelle und unkomplizierte Küche im Studentenwohnheim.",
         "publish": false,
-        "publishAt": "2025-11-14T08:00:00.000Z"
+        "publishAt": "2025-11-15T08:00:00.000Z"
       },
       {
-        "slug": "drohne-camouflage",
-        "name": "Drohne Camouflage",
-        "categoryNameCanonical": "Drohne Camouflage",
-        "description": "Drohnen im Tarnmuster für einen besonderen militärischen oder Outdoor-Look.",
+        "slug": "airfryer-fuer-berufstaetige",
+        "name": "Airfryer für Berufstätige",
+        "categoryNameCanonical": "Airfryer für Berufstätige",
+        "description": "Schnelle und effiziente Modelle, ideal für die Zubereitung gesunder Mahlzeiten nach einem langen Arbeitstag.",
         "publish": false,
-        "publishAt": "2025-11-14T08:00:00.000Z"
+        "publishAt": "2025-11-16T08:00:00.000Z"
       }
     ],
     "publish": false,
-    "publishAt": "2025-11-13T08:00:00.000Z"
+    "publishAt": "2025-11-15T08:00:00.000Z"
+  },
+  {
+    "slug": "airfryer-nach-material-und-farbe",
+    "name": "Nach Material & Farbe",
+    "categoryNameCanonical": "Nach Material & Farbe",
+    "description": "Wählen Sie einen Airfryer, der nicht nur funktional ist, sondern auch optisch perfekt in Ihre Küche passt.",
+    "subcategories": [
+      {
+        "slug": "airfryer-edelstahl",
+        "name": "Airfryer aus Edelstahl",
+        "categoryNameCanonical": "Airfryer aus Edelstahl",
+        "description": "Robuste und langlebige Modelle mit einem modernen, professionellen Look.",
+        "publish": false,
+        "publishAt": "2025-11-16T08:00:00.000Z"
+      },
+      {
+        "slug": "airfryer-schwarz",
+        "name": "Airfryer Schwarz",
+        "categoryNameCanonical": "Airfryer Schwarz",
+        "description": "Klassische und elegante schwarze Heißluftfritteusen, die in jede Küche passen.",
+        "publish": false,
+        "publishAt": "2025-11-16T08:00:00.000Z"
+      },
+      {
+        "slug": "airfryer-weiss",
+        "name": "Airfryer Weiß",
+        "categoryNameCanonical": "Airfryer Weiß",
+        "description": "Helle und freundliche weiße Modelle für ein sauberes und modernes Küchendesign.",
+        "publish": false,
+        "publishAt": "2025-11-16T08:00:00.000Z"
+      },
+      {
+        "slug": "airfryer-keramikbeschichtung",
+        "name": "Airfryer mit Keramikbeschichtung",
+        "categoryNameCanonical": "Airfryer mit Keramikbeschichtung",
+        "description": "Geräte mit einer kratzfesten und leicht zu reinigenden Keramik-Antihaftbeschichtung.",
+        "publish": false,
+        "publishAt": "2025-11-16T08:00:00.000Z"
+      },
+      {
+        "slug": "airfryer-rot",
+        "name": "Airfryer Rot",
+        "categoryNameCanonical": "Airfryer Rot",
+        "description": "Setzen Sie einen farblichen Akzent in Ihrer Küche mit einem Airfryer in einem kräftigen Rotton.",
+        "publish": false,
+        "publishAt": "2025-11-16T08:00:00.000Z"
+      },
+      {
+        "slug": "airfryer-creme-beige",
+        "name": "Airfryer Creme / Beige",
+        "categoryNameCanonical": "Airfryer Creme / Beige",
+        "description": "Heißluftfritteusen in sanften Creme- oder Beigetönen für einen warmen und wohnlichen Look.",
+        "publish": false,
+        "publishAt": "2025-11-17T08:00:00.000Z"
+      },
+      {
+        "slug": "airfryer-grau-anthrazit",
+        "name": "Airfryer Grau / Anthrazit",
+        "categoryNameCanonical": "Airfryer Grau / Anthrazit",
+        "description": "Moderne und zeitlose Geräte in verschiedenen Grau- und Anthrazittönen.",
+        "publish": false,
+        "publishAt": "2025-11-17T08:00:00.000Z"
+      }
+    ],
+    "publish": false,
+    "publishAt": "2025-11-16T08:00:00.000Z"
   }
 ]

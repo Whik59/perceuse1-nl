@@ -1,0 +1,43 @@
+{
+  "productId": "B0FPFHBD1T",
+  "name": "Das Ultimative Philips Dual Zone Airfryer Kochbuch: Über 350 einfache & gesunde Rezepte. Knusprig genießen, fettarm kochen & Familiengerichte im Handumdrehen",
+  "slug": "das-ultimative-philips-dual-zone-airfryer-kochbuch",
+  "description": "",
+  "shortDescription": "Das Ultimative Philips Dual Zone Airfryer Kochbuch: Über 350 einfache & gesunde Rezepte. Knusprig ge",
+  "price": "5,49",
+  "compareAtPrice": 6,
+  "images": [
+    "https://m.media-amazon.com/images/I/91TGcUxgBML._SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/51ol08-a+vL.jpg"
+  ],
+  "videos": [],
+  "category": "Airfryer für Studenten",
+  "tags": [
+    "philips",
+    "airfryer für studenten"
+  ],
+  "amazonUrl": "https://amazon.de/dp/B0FPFHBD1T/?tag=clickclickh0b-21",
+  "amazonASIN": "B0FPFHBD1T",
+  "affiliateId": "clickclickh0b-21",
+  "originalAmazonTitle": "Das Ultimative Philips Dual Zone Airfryer Kochbuch: Über 350 einfache & gesunde Rezepte. Knusprig genießen, fettarm kochen & Familiengerichte im Handumdrehen",
+  "amazonPrice": "5,49€",
+  "amazonRating": 5.0,
+  "amazonReviewCount": 23,
+  "brand": "Philips",
+  "seo": {
+    "title": "",
+    "description": "",
+    "keywords": []
+  },
+  "reviews": {
+    "averageRating": 5.0,
+    "totalReviews": 23,
+    "breakdown": {
+      "5": 60,
+      "4": 25,
+      "3": 10,
+      "2": 3,
+      "1": 2
+    }
+  }
+}

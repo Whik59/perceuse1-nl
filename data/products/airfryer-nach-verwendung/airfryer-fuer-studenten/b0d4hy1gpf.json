@@ -1,0 +1,43 @@
+{
+  "productId": "B0D4HY1GPF",
+  "name": "Airfryer-Rezepte : Gesunder Genuss für die schlanke Küche",
+  "slug": "airfryer-rezepte-gesunder-genuss-fur-die-schlanke-",
+  "description": "",
+  "shortDescription": "Airfryer-Rezepte : Gesunder Genuss für die schlanke Küche",
+  "price": "2,69",
+  "compareAtPrice": 3,
+  "images": [
+    "https://m.media-amazon.com/images/I/81qq3i39CHL._SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/51zNjB6S41L.jpg"
+  ],
+  "videos": [],
+  "category": "Airfryer für Studenten",
+  "tags": [
+    "airfryer-rezepte",
+    "airfryer für studenten"
+  ],
+  "amazonUrl": "https://amazon.de/dp/B0D4HY1GPF/?tag=clickclickh0b-21",
+  "amazonASIN": "B0D4HY1GPF",
+  "affiliateId": "clickclickh0b-21",
+  "originalAmazonTitle": "Airfryer-Rezepte : Gesunder Genuss für die schlanke Küche",
+  "amazonPrice": "2,69€",
+  "amazonRating": 3.4,
+  "amazonReviewCount": 13,
+  "brand": "Airfryer-Rezepte",
+  "seo": {
+    "title": "",
+    "description": "",
+    "keywords": []
+  },
+  "reviews": {
+    "averageRating": 3.4,
+    "totalReviews": 13,
+    "breakdown": {
+      "5": 60,
+      "4": 25,
+      "3": 10,
+      "2": 3,
+      "1": 2
+    }
+  }
+}

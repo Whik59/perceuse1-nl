@@ -1,0 +1,48 @@
+{
+  "productId": "B08PBF1SLJ",
+  "name": "Bestseller",
+  "slug": "bestseller",
+  "description": "Funktion: Das Auto-Kühlergrillgitter kann verhindern, dass Schmutz oder schädliche Gegenstände den Kühler beschädigen. | Material: Das Autogrillgitter besteht aus einer korrosionsbeständigen Aluminiumlegierung und ist langlebig. | Installation: Dieses Autogrillgitter ist einfach zu schneiden und zu installieren. Das Gitter kann in die gewünschte Form gebracht werden. | Vielseitig verwendbar: Das Autogrillgitter kann gebogen und in verschiedene Formen gebracht werden, sodass es für jede Stoßstange, jedes Bodykit, jede Motorhaubenentlüftung, jede Fahrzeugöffnung usw. geeignet ist. Es kann auch bei Bedarf zu Hause verwendet werden.",
+  "shortDescription": "Bestseller",
+  "price": "19,75",
+  "compareAtPrice": 22,
+  "images": [
+    "https://m.media-amazon.com/images/I/81qVZZ+9T3L._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/81m87XiDCNL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/91V3beiXeZS._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/81ValwW-dNL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/91qKRg6EbKS._AC_SL1500_.jpg"
+  ],
+  "videos": [
+    "https://m.media-amazon.com/images/S/vse-vms-transcoding-artifact-eu-west-1-prod/5bdbacb4-2f3f-4996-b6f6-2f3b6c8119e1/default.jobtemplate.hls.m3u8"
+  ],
+  "category": "Gitter & Roste für Airfryer",
+  "tags": [
+    "besuche den aggauto-store",
+    "gitter & roste für airfryer"
+  ],
+  "amazonUrl": "https://amazon.de/dp/B08PBF1SLJ/?tag=clickclickh0b-21",
+  "amazonASIN": "B08PBF1SLJ",
+  "affiliateId": "clickclickh0b-21",
+  "originalAmazonTitle": "Bestseller",
+  "amazonPrice": "19,75€",
+  "amazonRating": 4.4,
+  "amazonReviewCount": 5,
+  "brand": "Besuche den AggAuto-Store",
+  "seo": {
+    "title": "",
+    "description": "",
+    "keywords": []
+  },
+  "reviews": {
+    "averageRating": 4.4,
+    "totalReviews": 5,
+    "breakdown": {
+      "5": 60,
+      "4": 25,
+      "3": 10,
+      "2": 3,
+      "1": 2
+    }
+  }
+}

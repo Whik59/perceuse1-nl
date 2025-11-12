@@ -1,0 +1,43 @@
+{
+  "productId": "3911647123",
+  "name": "Das Philips Airfryer Kochbuch: Über 100 einfache & kreative Rezepte speziell für die Philips Heißluftfritteuse | Das ultimative Heissluftfritteuse Rezeptbuch vom Friteusen-Profi",
+  "slug": "das-philips-airfryer-kochbuch-uber-100-einfache-kr",
+  "description": "",
+  "shortDescription": "Das Philips Airfryer Kochbuch: Über 100 einfache & kreative Rezepte speziell für die Philips Heißluf",
+  "price": "16,00",
+  "compareAtPrice": 18,
+  "images": [
+    "https://m.media-amazon.com/images/I/910dsXbQi5L._SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/51E7QobHF0L.jpg"
+  ],
+  "videos": [],
+  "category": "Airfryer für Singles",
+  "tags": [
+    "philips",
+    "airfryer für singles"
+  ],
+  "amazonUrl": "https://amazon.de/dp/3911647123/?tag=clickclickh0b-21",
+  "amazonASIN": "3911647123",
+  "affiliateId": "clickclickh0b-21",
+  "originalAmazonTitle": "Das Philips Airfryer Kochbuch: Über 100 einfache & kreative Rezepte speziell für die Philips Heißluftfritteuse | Das ultimative Heissluftfritteuse Rezeptbuch vom Friteusen-Profi",
+  "amazonPrice": "16,00€",
+  "amazonRating": 5.0,
+  "amazonReviewCount": 59,
+  "brand": "Philips",
+  "seo": {
+    "title": "",
+    "description": "",
+    "keywords": []
+  },
+  "reviews": {
+    "averageRating": 5.0,
+    "totalReviews": 59,
+    "breakdown": {
+      "5": 60,
+      "4": 25,
+      "3": 10,
+      "2": 3,
+      "1": 2
+    }
+  }
+}

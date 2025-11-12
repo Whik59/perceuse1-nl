@@ -1,0 +1,46 @@
+{
+  "productId": "3833899638",
+  "name": "Airfryer for Family: Das große GU-Familienkochbuch",
+  "slug": "airfryer-for-family-das-große-gu-familienkochbuch",
+  "description": "",
+  "shortDescription": "Airfryer for Family: Das große GU-Familienkochbuch",
+  "price": "28,00",
+  "compareAtPrice": 32,
+  "images": [
+    "https://m.media-amazon.com/images/I/81-DKwWTFTL._SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/81KR4fCLTJL._SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/81OPpERTS8L._SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/91DrKpxJumL._SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/81+53Us0UYL._SL1500_.jpg"
+  ],
+  "videos": [],
+  "category": "Kochbücher für Airfryer",
+  "tags": [
+    "airfryer",
+    "kochbücher für airfryer"
+  ],
+  "amazonUrl": "https://amazon.de/dp/3833899638/?tag=clickclickh0b-21",
+  "amazonASIN": "3833899638",
+  "affiliateId": "clickclickh0b-21",
+  "originalAmazonTitle": "Airfryer for Family: Das große GU-Familienkochbuch",
+  "amazonPrice": "28,00€",
+  "amazonRating": 4.7,
+  "amazonReviewCount": 30,
+  "brand": "Airfryer",
+  "seo": {
+    "title": "",
+    "description": "",
+    "keywords": []
+  },
+  "reviews": {
+    "averageRating": 4.7,
+    "totalReviews": 30,
+    "breakdown": {
+      "5": 60,
+      "4": 25,
+      "3": 10,
+      "2": 3,
+      "1": 2
+    }
+  }
+}

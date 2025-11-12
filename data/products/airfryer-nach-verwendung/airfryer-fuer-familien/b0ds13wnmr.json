@@ -1,0 +1,44 @@
+{
+  "productId": "B0DS13WNMR",
+  "name": "Das ultimative Rezeptbuch für die Philips Dual Basket Airfryer: 300 leckere, schnelle und abwechslungsreiche Mahlzeiten für grenzenlosen Genuss",
+  "slug": "das-ultimative-rezeptbuch-fur-die-philips-dual-bas",
+  "description": "",
+  "shortDescription": "Das ultimative Rezeptbuch für die Philips Dual Basket Airfryer: 300 leckere, schnelle und abwechslun",
+  "price": "14,98",
+  "compareAtPrice": 17,
+  "images": [
+    "https://m.media-amazon.com/images/I/71+BNCPydJL._SL1293_.jpg",
+    "https://m.media-amazon.com/images/I/51iE5p02xJL.jpg",
+    "https://m.media-amazon.com/images/I/2139O8XiLuL.jpg"
+  ],
+  "videos": [],
+  "category": "Airfryer für Familien",
+  "tags": [
+    "philips",
+    "airfryer für familien"
+  ],
+  "amazonUrl": "https://amazon.de/dp/B0DS13WNMR/?tag=clickclickh0b-21",
+  "amazonASIN": "B0DS13WNMR",
+  "affiliateId": "clickclickh0b-21",
+  "originalAmazonTitle": "Das ultimative Rezeptbuch für die Philips Dual Basket Airfryer: 300 leckere, schnelle und abwechslungsreiche Mahlzeiten für grenzenlosen Genuss",
+  "amazonPrice": "14,98€",
+  "amazonRating": 4.7,
+  "amazonReviewCount": 15,
+  "brand": "Philips",
+  "seo": {
+    "title": "",
+    "description": "",
+    "keywords": []
+  },
+  "reviews": {
+    "averageRating": 4.7,
+    "totalReviews": 15,
+    "breakdown": {
+      "5": 60,
+      "4": 25,
+      "3": 10,
+      "2": 3,
+      "1": 2
+    }
+  }
+}

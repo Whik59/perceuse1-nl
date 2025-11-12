@@ -1,0 +1,44 @@
+{
+  "productId": "3982706351",
+  "name": "Das Ninja Heißluftfritteuse Low Carb Kochbuch für Berufstätige: Gesunde, schnelle und leckere Low Carb Rezepte zum abnehmen",
+  "slug": "das-ninja-heißluftfritteuse-low-carb-kochbuch-fur-",
+  "description": "",
+  "shortDescription": "Das Ninja Heißluftfritteuse Low Carb Kochbuch für Berufstätige: Gesunde, schnelle und leckere Low Ca",
+  "price": "13,90",
+  "compareAtPrice": 15,
+  "images": [
+    "https://m.media-amazon.com/images/I/71pPxWe0EhL._SL1499_.jpg",
+    "https://m.media-amazon.com/images/I/518MI4nOfnL.jpg",
+    "https://m.media-amazon.com/images/I/61FOcBa2wfL.jpg"
+  ],
+  "videos": [],
+  "category": "Airfryer für Berufstätige",
+  "tags": [
+    "ninja",
+    "airfryer für berufstätige"
+  ],
+  "amazonUrl": "https://amazon.de/dp/3982706351/?tag=clickclickh0b-21",
+  "amazonASIN": "3982706351",
+  "affiliateId": "clickclickh0b-21",
+  "originalAmazonTitle": "Das Ninja Heißluftfritteuse Low Carb Kochbuch für Berufstätige: Gesunde, schnelle und leckere Low Carb Rezepte zum abnehmen",
+  "amazonPrice": "13,90€",
+  "amazonRating": 4.6,
+  "amazonReviewCount": 25,
+  "brand": "Ninja",
+  "seo": {
+    "title": "",
+    "description": "",
+    "keywords": []
+  },
+  "reviews": {
+    "averageRating": 4.6,
+    "totalReviews": 25,
+    "breakdown": {
+      "5": 60,
+      "4": 25,
+      "3": 10,
+      "2": 3,
+      "1": 2
+    }
+  }
+}

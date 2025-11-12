@@ -1,0 +1,42 @@
+{
+  "productId": "B0FRYGY7R4",
+  "name": "V/H/S/94",
+  "slug": "vhs94",
+  "description": "",
+  "shortDescription": "V/H/S/94",
+  "price": "3,99",
+  "compareAtPrice": 4,
+  "images": [
+    "https://m.media-amazon.com/images/I/91LEzNdBKRL._AC_UY218_.jpg"
+  ],
+  "videos": [],
+  "category": "Airfryer Schwarz",
+  "tags": [
+    "v/h/s/94",
+    "airfryer schwarz"
+  ],
+  "amazonUrl": "https://amazon.de/dp/B0FRYGY7R4/?tag=clickclickh0b-21",
+  "amazonASIN": "B0FRYGY7R4",
+  "affiliateId": "clickclickh0b-21",
+  "originalAmazonTitle": "V/H/S/94",
+  "amazonPrice": "3,99€",
+  "amazonRating": 3.8,
+  "amazonReviewCount": 51,
+  "brand": "V/H/S/94",
+  "seo": {
+    "title": "",
+    "description": "",
+    "keywords": []
+  },
+  "reviews": {
+    "averageRating": 3.8,
+    "totalReviews": 51,
+    "breakdown": {
+      "5": 60,
+      "4": 25,
+      "3": 10,
+      "2": 3,
+      "1": 2
+    }
+  }
+}
