@@ -197,7 +197,7 @@ async function main() {
       if (typeof cat.slug === 'string') {
         const slot = catSlots[idx++];
         if (slot) {
-          if (!cat.publish) cat.publish = false; // default until date is reached
+          cat.publish = true;
           if (!cat.publishAt) cat.publishAt = isoAt(slot);
         }
       }
@@ -209,7 +209,7 @@ async function main() {
           if (sub && typeof sub.slug === 'string') {
             const slot = catSlots[idx++];
             if (slot) {
-              if (!sub.publish) sub.publish = false;
+              sub.publish = true;
               if (!sub.publishAt) sub.publishAt = isoAt(slot);
             }
           }
@@ -239,7 +239,7 @@ async function main() {
       const slot = prodSlots[idx++];
       if (!slot) break;
       const data = readJson<any>(p.filePath) || {};
-      if (data.publish === undefined) data.publish = false; // default until date is reached
+      data.publish = true;
       if (!data.publishAt) data.publishAt = isoAt(slot);
       if (!DRY_RUN) writeJson(p.filePath, data);
       const relativePath = toRelativePath(p.filePath);

@@ -1,0 +1,619 @@
+{
+  "categories": {
+    "browseAll": "Visa alla kategorier",
+    "discoverNow": "Upptäck nu",
+    "noProducts": "Inga produkter finns i den här kategorin",
+    "loading": "Kategorier laddas...",
+    "error": "Fel vid inläsning av kategorierna",
+    "collectionsAvailable": "Tillgängliga kollektioner",
+    "discover": "Upptäck",
+    "subcategories": "Underkategorier",
+    "popular": "Populärt",
+    "rating": "Betyg",
+    "products": "Produkter",
+    "viewAll": "Visa alla",
+    "showMore": "Visa mer",
+    "showLess": "Visa mindre",
+    "filterBy": "Filtrera efter",
+    "sortBy": "Sortera efter",
+    "priceRange": "Prisintervall",
+    "inStock": "I lager",
+    "onSale": "På rea",
+    "newArrivals": "Nyheter",
+    "bestSellers": "Bästsäljare",
+    "topRated": "Bäst betyg",
+    "searchPlaceholder": "Sök i kategorier...",
+    "allSubcategories": "Alla underkategorier",
+    "subcategoriesDescription": "Utforska alla tillgängliga underkategorier",
+    "needHelp": "Behöver du hjälp?",
+    "backToHome": "Tillbaka till startsidan",
+    "exploreBySpecialty": "Utforska efter specialitet",
+    "refineSearch": "Finslipa din sökning med våra specialiserade underkategorier",
+    "viewCollection": "Visa kollektion",
+    "priceAscending": "Pris: lågt till högt",
+    "priceDescending": "Pris: högt till lågt",
+    "productsFound": "Produkter hittade",
+    "productFound": "Produkt hittad",
+    "allSpecialtiesIncluded": "(alla specialiteter inkluderade)",
+    "minimumRating": "Minsta betyg",
+    "allRatings": "Alla betyg",
+    "fourStarsAndUp": "4★ och uppåt",
+    "threeStarsAndUp": "3★ och uppåt",
+    "twoStarsAndUp": "2★ och uppåt",
+    "inStockOnly": "Endast i lager",
+    "noProductsFound": "Inga produkter hittades",
+    "modifyFilters": "Försök justera dina filter eller upptäck våra andra kategorier",
+    "viewMoreProducts": "Visa fler produkter",
+    "relatedTerms": "Relaterade sökningar",
+    "collections": "Kollektioner",
+    "mostPopularCategories": "Mest populära kategorier",
+    "discoverCollections": "Upptäck våra noggrant utvalda kollektioner för alla smaker",
+    "viewAllCategories": "Visa alla kategorier",
+    "availableCategories": "Tillgängliga kategorier",
+    "viewAllSubcategories": "Visa alla underkategorier",
+    "subcategoriesCount": "{count} underkategorier",
+    "clickToShowAdvice": "Klicka för att se råd",
+    "clickToShowContent": "Klicka för att visa innehåll"
+  },
+  "navigation": {
+    "home": "Start",
+    "products": "Produkter",
+    "categories": "Kategorier",
+    "about": "Om oss",
+    "cart": "Varukorg",
+    "checkout": "Till kassan",
+    "account": "Mitt konto",
+    "contact": "Kontakt"
+  },
+  "product": {
+    "description": "Beskrivning",
+    "specifications": "Specifikationer",
+    "customerReviews": "Kundrecensioner",
+    "faq": "Vanliga frågor",
+    "quickReview": "Vår bedömning på 30 sekunder",
+    "reviewAnalysis": "Analys",
+    "reviewAnalysisSummary": "Fullständig produktanalys",
+    "reviewAnalysisStrengths": "Styrkor",
+    "reviewAnalysisWeaknesses": "Förbättringsområden",
+    "expertReview": "Expertomdöme",
+    "pros": "Fördelar",
+    "cons": "Nackdelar",
+    "reviewAnalysisDetailed": "Detaljerad analys",
+    "reviewAnalysisRecommendation": "Rekommendation",
+    "reviewAnalysisValue": "Prisvärdhet",
+    "reviewAnalysisFinalVerdict": "Vårt slutgiltiga omdöme",
+    "heroReviews": {
+      "title": "Vårt omfattande test",
+      "subtitle": ""
+    },
+    "alsoLike": "Du kanske också gillar",
+    "buyNow": "Köp nu",
+    "viewProduct": "Visa",
+    "whyChoose": {
+      "title": "Varför välja {productTitle}",
+      "subtitle": "Upptäck de viktigaste funktionerna och fördelarna med den här produkten"
+    },
+    "overallAssessment": "Helhetsbedömning",
+    "pointsToConsider": "Att tänka på",
+    "finalRecommendation": "Slutlig rekommendation",
+    "targetAudience": "Målgrupp",
+    "loading": "Laddar...",
+    "notFound": "Produkten kunde inte hittas",
+    "notFoundDescription": "Produkten du letade efter är inte tillgänglig",
+    "viewersCount": "personer tittar på den här produkten",
+    "lastOrderBy": "Senaste beställning av",
+    "temporarilyUnavailable": "Tillfälligt slut",
+    "limitedStock": "Begränsat lager",
+    "remaining": "kvar",
+    "inStock": "I lager",
+    "savings": "Besparing",
+    "paymentInstallments": "Delbetalning",
+    "secureTransaction": "Säker transaktion",
+    "delivery48h": "Leverans inom 48 timmar",
+    "outOfStock": "Slut i lager",
+    "offer24h": "24-timmarserbjudande",
+    "checkAvailability": "Kontrollera tillgänglighet",
+    "quantity": "Antal",
+    "redirecting": "Omdirigerar...",
+    "buyOnAmazon": "Köp",
+    "favorites": "Favoriter",
+    "share": "Dela",
+    "technicalSpecifications": "Tekniska specifikationer",
+    "noSpecifications": "Det finns inga specifikationer för den här produkten",
+    "frequentlyAskedQuestions": "Vanliga frågor",
+    "basedOnReviews": "Baserat på",
+    "reviews": "Recensioner",
+    "review": "Recension",
+    "verifiedPurchase": "Verifierat köp",
+    "verifiedPositiveReviews": "{count} verifierade positiva recensioner",
+    "clientsRecommend": "Kunder rekommenderar den här produkten",
+    "similarProductsLoading": "Liknande produkter laddas...",
+    "limitedOffer": "Begränsat erbjudande",
+    "expiresIn": "Går ut om",
+    "addToCartForDiscount": "Klicka nedan",
+    "cartDiscountDisclaimer": "Lägg till produkten i varukorgen = 30 % rabatt!",
+    "quickPreview": "Snabbvy",
+    "saveAmount": "Spara {amount}",
+    "filters": "Filter",
+    "products": "Produkter",
+    "product": "Produkt",
+    "productPlural": "Produkter",
+    "showDetails": "Visa detaljer",
+    "hideDetails": "Dölj detaljer",
+    "sort": {
+      "newest": "Nyaste",
+      "priceLow": "Pris: låg till hög",
+      "priceHigh": "Pris: hög till låg",
+      "rating": "Bäst betyg"
+    },
+    "priceRange": "Prisintervall",
+    "minRating": "Minsta betyg",
+    "allRatings": "Alla betyg",
+    "4stars": "4 stjärnor och uppåt",
+    "3stars": "3 stjärnor och uppåt",
+    "2stars": "2 stjärnor och uppåt",
+    "1star": "1 stjärna och uppåt",
+    "availability": "Tillgänglighet",
+    "noProducts": "Inga produkter tillgängliga",
+    "noProductsDescription": "Inga produkter matchar de valda filtren"
+  },
+  "common": {
+    "close": "Stäng",
+    "cancel": "Avbryt",
+    "confirm": "Bekräfta",
+    "loading": "Laddar...",
+    "error": "Ett fel uppstod",
+    "home": "Start",
+    "linkCopied": "Länken kopierad",
+    "qualityExceptional": "Exceptionell kvalitet",
+    "amazonShipping": "Leverans via Amazon"
+  },
+  "homepage": {
+    "title": "Start",
+    "loading": "Laddar...",
+    "whyChooseUs": {
+      "title": "Varför välja oss?",
+      "advantage2": {
+        "title": "Snabb leverans",
+        "description": "Gratis leverans inom 24–48 timmar i hela Tyskland. Din nöjdhet är vår prioritet, därför garanterar vi snabba och säkra leveranser."
+      },
+      "advantage4": {
+        "title": "Omfattande garanti",
+        "description": "2 års garanti på alla våra produkter. Din nöjdhet garanteras av vår förstklassiga kundtjänst."
+      },
+      "comparison": {
+        "title": "Jämförelse med konkurrenterna",
+        "us": "Vi",
+        "others": "Andra",
+        "criteria": "Kriterier",
+        "quality": "Kvalitet",
+        "standardQuality": "Standardkvalitet",
+        "fastShipping": "Snabb leverans 24 h",
+        "slowShipping": "Långsam leverans 5-7 dagar",
+        "warranty": "Garanti 2 år",
+        "limitedWarranty": "Begränsad garanti",
+        "support": "Specialiserad support",
+        "basicSupport": "Bas-support",
+        "tableFooter": "Jämförelse av de {count} bästa {categoryName} baserat på specifikationer och kundrecensioner. Klicka på en rad för att se produkten. Priser kan variera."
+      }
+    }
+  },
+  "errors": {
+    "somethingWrong": "Något gick fel",
+    "tryAgain": "Försök igen",
+    "pageNotFound": "Sidan hittades inte",
+    "productNotFound": "Produkten hittades inte",
+    "categoryNotFound": "Kategorin hittades inte",
+    "amazonRedirectError": "Fel vid omdirigering till Amazon",
+    "amazonUnavailable": "Amazon är inte tillgängligt",
+    "404": {
+      "title": "404",
+      "heading": "Sidan kunde inte hittas",
+      "description": "Tyvärr kunde vi inte hitta sidan du letade efter. Den kan ha flyttats, tagits bort eller aldrig funnits.",
+      "goHome": "Tillbaka till startsidan",
+      "browseCategories": "Bläddra i kategorier",
+      "helpText": "Om du tror att detta är ett fel, vänligen kontakta vår support."
+    }
+  },
+  "search": {
+    "placeholder": "Sök efter produkter...",
+    "noResults": "Inga produkter hittades",
+    "searchFor": "Sök efter produkter",
+    "suggestions": "Förslag:",
+    "all": "Alla",
+    "products": "Produkter",
+    "categories": "Kategorier",
+    "searching": "Söker...",
+    "noResultsFound": "Inga resultat",
+    "tryOtherKeywords": "Prova andra sökord eller utforska våra kategorier",
+    "viewAllCategories": "Visa alla kategorier",
+    "loading": "Laddar..."
+  },
+  "comparison": {
+    "title": "Recensioner, tester: de bästa {categoryName}",
+    "compareProducts": "Jämför produkter",
+    "specifications": "Specifikationer",
+    "price": "Pris",
+    "rating": "Betyg",
+    "availability": "Tillgänglighet",
+    "description": "Jämförelse av de {count} bästa {categoryName} baserat på specifikationer och kundrecensioner. Klicka på en rad för att se produkten. Priser kan variera.",
+    "clickToView": "Klicka på en rad för att se produkten",
+    "pricesMayVary": "Priser kan variera",
+    "productsFallback": "Produkter"
+  },
+  "header": {
+    "premium": "PREMIUM",
+    "partner": "Amazon-partner",
+    "madeInGermany": "Tillverkat i Europa",
+    "verified": "Verifierad",
+    "rating": "4,9/5",
+    "search": {
+      "placeholder": "Sök efter produkter..."
+    },
+    "support": "Support",
+    "cart": {
+      "title": "Min varukorg"
+    }
+  },
+  "social": {
+    "shareProduct": "Dela den här produkten",
+    "followUs": "Följ oss",
+    "customerReviews": "Amazon kundrecensioner"
+  },
+  "urgency": {
+    "orderInNext": "Beställ inom",
+    "hours": "timmar",
+    "minutes": "minuter",
+    "toReceiveBy": "för att ta emot senast",
+    "popularChoice": "Populärt val",
+    "bestSeller": "Bästsäljare",
+    "almostSoldOut": "Nästan slutsåld",
+    "amazonPrime": "Amazon Prime-leverans tillgänglig",
+    "freeShipping": "Fri frakt",
+    "cartDiscount": "-30% om du lägger till den inom 5 minuter!"
+  },
+  "amazon": {
+    "buyOnAmazon": "Köp på Amazon",
+    "buyNow": "Köp nu",
+    "viewOnAmazon": "Visa på Amazon",
+    "priceOnAmazon": "Pris på Amazon",
+    "onAmazon": "på Amazon",
+    "affiliateNotice": "Som Amazon-partner tjänar vi på kvalificerade köp.",
+    "redirecting": "Omdirigerar till Amazon...",
+    "openInNewTab": "Öppna i ny flik",
+    "viaAmazon": "via Amazon",
+    "amazonLogo": "/Amazon_icon.svg"
+  },
+  "banner": {
+    "discount": "Rabatt",
+    "clientReviews": "Kundrecensioner",
+    "ordersDelivered": "Levererade beställningar",
+    "amazonPartenaire": "Amazon-partner",
+    "madeInGermany": "Tillverkat i Tyskland",
+    "qualityAssured": "Kvalitetssäkrat",
+    "fastDelivery": "Snabb leverans",
+    "securePayment": "Säker betalning",
+    "customerSupport": "Kundtjänst 24/7",
+    "freeReturns": "Gratis retur",
+    "emergencyDiscount": "-30% på alla produkter",
+    "timeLeft": "Återstående tid",
+    "hours": "Tim",
+    "minutes": "Min",
+    "seconds": "Sek",
+    "discountAllProducts": "-30% på alla produkter"
+  },
+  "support": {
+    "title": "Kundtjänst",
+    "subtitle": "Vi finns här för att hjälpa dig med alla frågor",
+    "faq": {
+      "title": "Vanliga frågor",
+      "deliveryTime": {
+        "question": "Hur lång är leveranstiden?",
+        "answer": "Leveranstiden beror på din plats. Inom Tyskland tar standardleverans 2–3 arbetsdagar. För övriga europeiska länder 3–5 arbetsdagar. Beställningar behandlas inom 24 timmar (arbetsdagar) och du får ett bekräftelsemail med spårningsnummer."
+      },
+      "returns": {
+        "question": "Hur fungerar returpolicyn?",
+        "answer": "Vi erbjuder 30 dagars nöjdhetsgaranti. Du kan returnera produkterna i originalförpackning om du inte är helt nöjd. Returkostnaden står du för, om inte felet beror på produkten. Återbetalning sker inom 5–7 arbetsdagar efter att vi mottagit produkten."
+      },
+      "warranty": {
+        "question": "Vilken garanti gäller?",
+        "answer": "Alla våra produkter har 2 års fabriksgaranti som täcker tillverkningsfel och tekniska problem som inte orsakats av användaren. Denna garanti kompletterar dina lagliga rättigheter. Spara kvittot och kontakta vår kundtjänst för att utnyttja garantin."
+      },
+      "payment": {
+        "question": "Vilka betalningsmetoder accepterar ni?",
+        "answer": "Vi accepterar alla större kredit- och betalkort (Visa, Mastercard, American Express), PayPal, banköverföring och betalning vid leverans. Alla betalningar hanteras säkert via Amazon."
+      },
+      "tracking": {
+        "question": "Hur spårar jag min beställning?",
+        "answer": "När din beställning har behandlats får du ett bekräftelsemail med spårningsnummer. Du kan spåra paketet via Amazons webbplats eller transportörens spårningssida. Du kan även kontakta vår kundtjänst för uppdateringar."
+      }
+    },
+    "contact": {
+      "title": "Kontakta oss",
+      "subjectLabel": "Ämne",
+      "subjectPlaceholder": "Välj ett ämne",
+      "emailLabel": "Din e-post",
+      "messageLabel": "Meddelande",
+      "messagePlaceholder": "Beskriv din fråga här...",
+      "sendWhatsApp": "Skicka via WhatsApp",
+      "whatsappResponse": "Vi svarar snabbt via WhatsApp",
+      "subjects": {
+        "order": "Fråga om en beställning",
+        "refund": "Begäran om återbetalning",
+        "exchange": "Byta produkt",
+        "quality": "Kvalitetsproblem",
+        "delivery": "Fråga om leverans",
+        "other": "Annat"
+      }
+    }
+  },
+  "cart": {
+    "title": "Min varukorg",
+    "addToCart": "Lägg i varukorg",
+    "yourCart": "Din varukorg",
+    "cartEmpty": "Din varukorg är tom",
+    "continueShopping": "Fortsätt handla",
+    "removeItem": "Ta bort",
+    "updateQuantity": "Ändra antal",
+    "subtotal": "Delsumma",
+    "shipping": "Frakt",
+    "total": "Totalt",
+    "proceedToCheckout": "Gå till kassan",
+    "empty": {
+      "title": "Din varukorg är tom",
+      "description": "Lägg till produkter i varukorgen för att fortsätta",
+      "button": "Tillbaka till butiken"
+    },
+    "removeFromCart": "Ta bort från varukorgen",
+    "quantity": "Antal",
+    "price": "Pris",
+    "added": "Tillagd i varukorg",
+    "removed": "Borttagen från varukorg",
+    "updated": "Varukorgen uppdaterad",
+    "checkout": "Till kassan",
+    "discountCode": "Rabattkod",
+    "applyDiscount": "Använd",
+    "discountApplied": "Kod {code} använd",
+    "invalidDiscount": "Ogiltig kod",
+    "discountError": "Ett fel uppstod",
+    "reduction": "Rabatt",
+    "freeShipping": "Gratis",
+    "crossedOutShipping": "5,99 €",
+    "orderCommand": "Beställ",
+    "totalEstimated": "Beräknat totalbelopp",
+    "amazonNotice": "Slutpris och fraktkostnader på Amazon",
+    "buyOnAmazon": "Köp",
+    "buyNow": "Köp nu",
+    "viewFullSelection": "Visa hela min varukorg",
+    "pageTitle": "Din varukorg",
+    "pageSubtitle": "Produkterna du valt - Köp direkt på Amazon",
+    "summary": "Översikt",
+    "items": "Artiklar",
+    "clearCart": "Töm varukorgen",
+    "amazonPartenaire": "Köp på Amazon",
+    "amazonPartenaireText": "Som Amazon-partner tjänar vi provision på kvalificerade köp.",
+    "trustSignals": {
+      "freeShipping": "Fri frakt",
+      "securePayment": "Säker betalning",
+      "freeReturns": "Gratis retur"
+    },
+    "amazonButton": {
+      "buyNow": "Köp nu",
+      "buyOnAmazon": "Köp på Amazon",
+      "viaAmazon": "via Amazon",
+      "amazonLogo": "/Amazon_icon.svg"
+    }
+  },
+  "checkout": {
+    "empty": {
+      "title": "Din varukorg är tom",
+      "description": "Lägg till produkter innan du går till kassan",
+      "button": "Upptäck våra produkter"
+    },
+    "backToCart": "Tillbaka till varukorgen",
+    "pageTitle": "Slutför köpet",
+    "pageSubtitle": "Du omdirigeras till Amazon för att slutföra ditt köp",
+    "securePurchase": {
+      "title": "Säkert köp på Amazon",
+      "subtitle": "Njut av Amazons säkerhet och garantier"
+    },
+    "benefits": {
+      "securePayment": "100% säker betalning",
+      "fastShipping": "Snabb leverans med Amazon Prime",
+      "allPayments": "Alla betalningsmetoder accepteras"
+    },
+    "amazonGuarantee": {
+      "title": "Amazon A-Z-garanti",
+      "description": "Dina köp skyddas av Amazons A–Z-garanti. Gratis retur och full återbetalning vid problem."
+    },
+    "partnerInfo": {
+      "title": "Partnerinformation",
+      "description": "Som Amazon-partner tjänar vi på kvalificerade köp. Det påverkar inte priset du betalar."
+    },
+    "orderSummary": {
+      "title": "Sammanfattning av varukorgen",
+      "quantity": "Antal",
+      "subtotal": "Delsumma",
+      "shipping": "Fraktkostnad",
+      "shippingNote": "Beräknas på Amazon",
+      "totalEstimated": "Beräknat totalbelopp",
+      "finalPrice": "Slutpris på Amazon"
+    },
+    "buttons": {
+      "continueToAmazon": "Fortsätt till Amazon",
+      "modifySelection": "Ändra varukorg"
+    }
+  },
+  "floatingButtons": {
+    "videoTooltip": "Se video",
+    "cartTooltip": "Varukorg",
+    "cartAriaLabel": "Visa varukorg",
+    "closeVideoAriaLabel": "Stäng video"
+  },
+  "exitIntent": {
+    "title": "Vänta! Gå inte tomhänt",
+    "subtitle": "Du har {count} artikel{plural} i varukorgen",
+    "specialOffer": {
+      "title": "BEGRÄNSAT SPECIALERBJUDANDE",
+      "discount": "35 % RABATT",
+      "saveAmount": "Spara {amount} på din beställning",
+      "currentPrice": "Nuvarande pris",
+      "newPrice": "Nytt pris",
+      "expiresIn": "Detta erbjudande går ut om:"
+    },
+    "cartPreview": {
+      "title": "Dina valda produkter",
+      "quantity": "Antal",
+      "moreItems": "+{count} extra artikel{plural}"
+    },
+    "trustSignals": {
+      "shipping": "Frakt",
+      "free": "Gratis",
+      "returns": "Returer",
+      "days": "30 dagar",
+      "warranty": "Garanti",
+      "years": "2 år"
+    },
+    "buttons": {
+      "takeOffer": "Utnyttja erbjudandet",
+      "continueShopping": "Fortsätt handla"
+    },
+    "footer": "Rabattkoden tillämpas automatiskt i kassan"
+  },
+  "trustSignals": {
+    "freeShipping": "Fri frakt",
+    "freeReturns": "Fri retur inom 30 dagar",
+    "warranty": "Omfattande skydd ingår",
+    "expertSupport": "Expertstöd",
+    "customerSupport": "Kundsupport 7 dagar i veckan via chatt och telefon"
+  },
+  "promotions": {
+    "freeShipping": "Fri frakt",
+    "amazonPartenaire": "Amazon-partner",
+    "trustBanner": "Amazon-partner • 10 timmar • 30% rabatt • 4,6/5 kundrecensioner • 2000+ levererade beställningar",
+    "amazonVerified": "Verifierad av Amazon",
+    "secureCheckout": "Säker checkout",
+    "fastDelivery": "Snabb leverans"
+  },
+  "internalLinks": {
+    "title": "Upptäck också",
+    "footer": "Utforska våra andra kategorier för att hitta exakt vad du behöver"
+  },
+  "buyingGuide": {
+    "label": "Köpguide",
+    "lead": "Våra expert-tips för att välja modellen som passar dina behov.",
+    "footer": "Expertråd för rätt val"
+  },
+  "productTestLinks": {
+    "title": "Utforska våra olika tester",
+    "showAll": "Visa alla {count} produkter",
+    "showLess": "Visa färre",
+    "footer": "Utforska våra detaljerade tester och fullständiga recensioner av dessa produkter"
+  },
+  "subcategoryCards": {
+    "title": "Upptäck underkategorier",
+    "loading": "Underkategorier laddas...",
+    "noSubcategories": "Inga underkategorier tillgängliga"
+  },
+  "subcategoryComparison": {
+    "quickSummary": "Kort sammanfattning",
+    "option": "Alternativ",
+    "cons": "Nackdelar",
+    "bestFor": "Bäst för",
+    "decisionTips": "Tips inför beslutet"
+  },
+  "categoryPage": {
+    "notFound": {
+      "title": "Kategorin finns inte",
+      "description": "Kategorin du söker finns inte."
+    },
+    "exploreCategories": "Utforska kategorier {categoryName}",
+    "faq": "Vanliga frågor",
+    "priceRange": {
+      "min": "Min",
+      "max": "Max"
+    },
+    "comparisonTable": {
+      "title": "Recensioner, tester: de bästa {categoryName}"
+    },
+    "stickyButton": {
+      "text": "Se på Amazon, exklusiva priser!",
+      "subtext": "Begränsade erbjudanden uppdateras i realtid på Amazon."
+    },
+    "expertAnswer": "Expertens svar {index}",
+    "countdownRemaining": "återstår"
+  },
+  "productCard": {
+    "viewButton": "Visa"
+  },
+  "topProducts": {
+    "ctas": [
+      "Utnyttja rabatten nu!",
+      "Ta del av det begränsade erbjudandet",
+      "Se det rabatterade priset på Amazon",
+      "Köp med kampanjen",
+      "Säkra bästa dealen",
+      "Beställ innan nedräkningen tar slut",
+      "Upptäck det exklusiva erbjudandet"
+    ],
+    "mobileCta": "Se kampanjen!",
+    "amazonIconSvg": "<svg className=\"w-5 h-5\" viewBox=\"2.167 .438 251.038 259.969\" xmlns=\"http://www.w3.org/2000/svg\"><g fill=\"none\" fillRule=\"evenodd\"><path d=\"m221.503 210.324c-105.235 50.083-170.545 8.18-212.352-17.271-2.587-1.604-6.984.375-3.169 4.757 13.928 16.888 59.573 57.593 119.153 57.593 59.621 0 95.09-32.532 99.527-38.207 4.407-5.627 1.294-8.731-3.16-6.872zm29.555-16.322c-2.826-3.68-17.184-4.366-26.22-3.256-9.05 1.078-22.634 6.609-21.453 9.93.606 1.244 1.843.686 8.06.127 6.234-.622 23.698-2.826 27.337 1.931 3.656 4.79-5.57 27.608-7.255 31.288-1.628 3.68.622 4.629 3.68 2.178 3.016-2.45 8.476-8.795 12.14-17.774 3.639-9.028 5.858-21.622 3.71-24.424z\" fill=\"#FFFFFF\" fillRule=\"nonzero\"/><path d=\"m150.744 108.13c0 13.141.332 24.1-6.31 35.77-5.361 9.489-13.853 15.324-23.341 15.324-12.952 0-20.495-9.868-20.495-24.432 0-28.75 25.76-33.968 50.146-33.968zm34.015 82.216c-2.23 1.992-5.456 2.135-7.97.806-11.196-9.298-13.189-13.615-19.356-22.487-18.502 18.882-31.596 24.527-55.601 24.527-28.37 0-50.478-17.506-50.478-52.565 0-27.373 14.85-46.018 35.96-55.126 18.313-8.066 43.884-9.489 63.43-11.718v-4.365c0-8.018.616-17.506-4.08-24.432-4.128-6.215-12.003-8.777-18.93-8.777-12.856 0-24.337 6.594-27.136 20.257-.57 3.037-2.799 6.026-5.835 6.168l-32.735-3.51c-2.751-.618-5.787-2.847-5.028-7.07 7.543-39.66 43.36-51.616 75.43-51.616 16.415 0 37.858 4.365 50.81 16.795 16.415 15.323 14.849 35.77 14.849 58.02v52.565c0 15.798 6.547 22.724 12.714 31.264 2.182 3.036 2.657 6.69-.095 8.966-6.879 5.74-19.119 16.415-25.855 22.393l-.095-.095\" fill=\"#FFFFFF\"/></g></svg>"
+  },
+  "footer": {
+    "affiliateDisclaimer": "Den här webbplatsen innehåller affiliatelänkar. Vi kan få provision när du köper via våra länkar, utan extra kostnad för dig. Det hjälper oss att hålla sidan kostnadsfri och erbjuda värdefulla recensioner och jämförelser.",
+    "legal": {
+      "mentionsLegales": "Juridisk information",
+      "politiqueConfidentialite": "Integritetspolicy",
+      "cgu": "Användarvillkor",
+      "cookies": "Cookiepolicy",
+      "contact": "Kontakt",
+      "allRightsReserved": "Alla rättigheter förbehållna",
+      "routes": {
+        "mentionsLegales": "legal",
+        "politiqueConfidentialite": "privacy",
+        "cgu": "terms",
+        "cookies": "cookie-policy",
+        "contact": "contact"
+      }
+    }
+  },
+  "terms": {
+    "title": "Användarvillkor",
+    "subtitle": "Villkor för användning av våra tjänster",
+    "lastUpdated": "Senast uppdaterad:",
+    "lastUpdatedDate": "12 september 2025",
+    "introduction": "Välkommen till vår webbplats. Dessa villkor reglerar användningen av våra tjänster.",
+    "acceptance": "Genom att använda vår webbplats accepterar du dessa villkor i sin helhet.",
+    "general": {
+      "title": "Allmänna bestämmelser",
+      "content1": "Dessa villkor reglerar användningen av vår webbplats och de tjänster vi erbjuder. Genom att använda våra tjänster godkänner du samtliga bestämmelser.",
+      "content2": "Vi förbehåller oss rätten att ändra dessa villkor när som helst. Ändringar gäller direkt när de publiceras på webbplatsen."
+    },
+    "orders": {
+      "title": "Beställningar och köp",
+      "process": "Alla beställningar hanteras via Amazon. När du klickar på 'Köp på Amazon' omdirigeras du till Amazons webbplats för att slutföra köpet.",
+      "confirmation": "Orderbekräftelsen skickas direkt av Amazon. Du får ett e-postmeddelande med information om ditt köp.",
+      "payment": "Alla betalningar sker säkert via Amazon. Vi accepterar alla betalningsmetoder som finns på Amazon."
+    },
+    "prices": {
+      "title": "Priser och betalningar",
+      "currency": "Alla priser är i euro (€) och inkluderar moms. Priser kan variera beroende på tillgänglighet och Amazons erbjudanden."
+    },
+    "services": {
+      "title": "Våra tjänster",
+      "description": "Vi erbjuder information om kvalitetsprodukter och möjliggör köp via Amazon."
+    },
+    "userObligations": {
+      "title": "Användarens skyldigheter",
+      "description": "Användare måste lämna korrekta uppgifter och använda våra tjänster ansvarsfullt."
+    },
+    "liability": {
+      "title": "Ansvarsbegränsning",
+      "description": "Vi ansvarar inte för produkter som köps via Amazon. Se Amazons villkor för mer information."
+    },
+    "modifications": {
+      "title": "Ändringar",
+      "description": "Vi förbehåller oss rätten att ändra dessa villkor när som helst."
+    }
+  },
+

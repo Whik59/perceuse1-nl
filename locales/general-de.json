@@ -1,0 +1,951 @@
+
+{
+    "categories": {
+    "browseAll": "Alle Kategorien anzeigen",
+    "discoverNow": "Jetzt entdecken",
+    "noProducts": "Keine Produkte in dieser Kategorie verfügbar",
+    "loading": "Kategorien werden geladen...",
+    "error": "Fehler beim Laden der Kategorien",
+    "collectionsAvailable": "Verfügbare Kollektionen",
+    "discover": "Entdecken",
+    "subcategories": "Unterkategorien",
+    "popular": "Beliebt",
+    "rating": "Bewertung",
+    "products": "Produkte",
+    "viewAll": "Alle anzeigen",
+    "showMore": "Mehr anzeigen",
+    "showLess": "Weniger anzeigen",
+    "filterBy": "Filtern nach",
+    "sortBy": "Sortieren nach",
+    "priceRange": "Preisspanne",
+    "inStock": "Auf Lager",
+    "onSale": "Im Angebot",
+    "newArrivals": "Neu",
+    "bestSellers": "Bestseller",
+    "topRated": "Am besten bewertet",
+    "searchPlaceholder": "In Kategorien suchen...",
+    "allSubcategories": "Alle Unterkategorien",
+    "subcategoriesDescription": "Entdecken Sie alle verfügbaren Unterkategorien",
+    "needHelp": "Brauchen Sie Hilfe?",
+    "backToHome": "Zurück zur Startseite",
+    "exploreBySpecialty": "Nach Spezialität erkunden",
+    "refineSearch": "Verfeinern Sie Ihre Suche mit unseren spezialisierten Unterkategorien",
+    "viewCollection": "Kollektion anzeigen",
+    "priceAscending": "Preis: niedrig bis hoch",
+    "priceDescending": "Preis: hoch bis niedrig",
+    "productsFound": "Produkte gefunden",
+    "productFound": "Produkt gefunden",
+    "allSpecialtiesIncluded": "(alle Spezialitäten enthalten)",
+    "minimumRating": "Mindestbewertung",
+    "allRatings": "Alle Bewertungen",
+    "fourStarsAndUp": "4★ und höher",
+    "threeStarsAndUp": "3★ und höher",
+    "twoStarsAndUp": "2★ und höher",
+    "inStockOnly": "Nur auf Lager",
+    "noProductsFound": "Keine Produkte gefunden",
+    "modifyFilters": "Versuchen Sie, Ihre Filter anzupassen oder entdecken Sie unsere anderen Kategorien",
+    "viewMoreProducts": "Mehr Produkte anzeigen",
+    "relatedTerms": "Verwandte Begriffe",
+    "collections": "Kollektionen",
+    "mostPopularCategories": "Beliebteste Kategorien",
+    "discoverCollections": "Entdecken Sie unsere sorgfältig ausgewählten Kollektionen für jeden Geschmack",
+    "viewAllCategories": "Alle Kategorien anzeigen",
+    "availableCategories": "Verfügbare Kategorien",
+    "viewAllSubcategories": "Alle Unterkategorien anzeigen",
+    "subcategoriesCount": "{count} Unterkategorien",
+    "clickToShowAdvice": "Klicken Sie, um Rat anzuzeigen",
+    "clickToShowContent": "Klicken Sie, um Inhalte anzuzeigen"
+    },
+    "navigation": {
+    "home": "Startseite",
+    "products": "Produkte",
+    "categories": "Kategorien",
+    "about": "Über uns",
+    "cart": "Warenkorb",
+    "checkout": "Zur Kasse",
+    "account": "Mein Konto",
+    "contact": "Kontakt"
+    },
+    "product": {
+    "description": "Beschreibung",
+    "specifications": "Spezifikationen",
+    "customerReviews": "Kundenbewertungen",
+    "faq": "Häufig gestellte Fragen",
+    "quickReview": "Unsere Bewertung in 30 Sekunden",
+    "reviewAnalysis": "Analyse",
+    "reviewAnalysisSummary": "Vollständige Produktanalyse",
+    "reviewAnalysisStrengths": "Stärken",
+    "reviewAnalysisWeaknesses": "Verbesserungspunkte",
+    "expertReview": "Expertenbewertung",
+    "pros": "Vorteile",
+    "cons": "Nachteile",
+    "reviewAnalysisDetailed": "Detaillierte Analyse",
+    "reviewAnalysisRecommendation": "Empfehlung",
+    "reviewAnalysisValue": "Preis-Leistungs-Verhältnis",
+    "reviewAnalysisFinalVerdict": "Unser Endurteil",
+    "heroReviews": {
+    "title": "Unser umfassender Test",
+    "subtitle": ""
+    },
+    "alsoLike": "Das könnte Ihnen auch gefallen",
+    "buyNow": "Jetzt kaufen",
+    "viewProduct": "Anzeigen",
+    "whyChoose": {
+    "title": "Warum {productTitle} wählen",
+    "subtitle": "Entdecken Sie die wichtigsten Funktionen und Vorteile dieses Produkts"
+    },
+    "overallAssessment": "Gesamtbewertung",
+    "pointsToConsider": "Zu beachtende Punkte",
+    "finalRecommendation": "Letzte Empfehlung",
+    "targetAudience": "Zielgruppe",
+    "loading": "Laden...",
+    "notFound": "Produkt nicht gefunden",
+    "notFoundDescription": "Das gesuchte Produkt ist nicht verfügbar",
+    "viewersCount": "Personen sehen sich dieses Produkt an",
+    "lastOrderBy": "Letzte Bestellung von",
+    "temporarilyUnavailable": "Vorübergehend nicht verfügbar",
+    "limitedStock": "Begrenzte Verfügbarkeit",
+    "remaining": "verbleibend",
+    "inStock": "Auf Lager",
+    "savings": "Ersparnis von",
+    "paymentInstallments": "Ratenzahlung",
+    "secureTransaction": "Sichere Transaktion",
+    "delivery48h": "Lieferung innerhalb von 48 Stunden",
+    "outOfStock": "Nicht auf Lager",
+    "offer24h": "24-Stunden-Angebot",
+    "checkAvailability": "Verfügbarkeit prüfen",
+    "quantity": "Menge",
+    "redirecting": "Weiterleitung...",
+    "buyOnAmazon": "Kaufen",
+    "favorites": "Favoriten",
+    "share": "Teilen",
+    "technicalSpecifications": "Technische Spezifikationen",
+    "noSpecifications": "Keine Spezifikationen für dieses Produkt verfügbar",
+    "frequentlyAskedQuestions": "Häufig gestellte Fragen",
+    "basedOnReviews": "Basierend auf",
+    "reviews": "Bewertungen",
+    "review": "Bewertung",
+    "verifiedPurchase": "Verifizierter Kauf",
+    "verifiedPositiveReviews": "{count} verifizierte positive Bewertungen",
+    "clientsRecommend": "Kunden empfehlen dieses Produkt",
+    "similarProductsLoading": "Ähnliche Produkte werden geladen...",
+    "limitedOffer": "Begrenztes Angebot",
+    "expiresIn": "Läuft ab in",
+    "addToCartForDiscount": "Klicken Sie unten",
+    "cartDiscountDisclaimer": "Produkt zum Warenkorb hinzufügen = 30% Rabatt!",
+    "quickPreview": "Schnelle Vorschau",
+    "saveAmount": "Sparen Sie {amount}",
+    "filters": "Filter",
+    "products": "Produkte",
+    "product": "Produkt",
+    "productPlural": "Produkte",
+    "showDetails": "Details anzeigen",
+    "hideDetails": "Details ausblenden",
+    "sort": {
+    "newest": "Neueste",
+    "priceLow": "Preis: niedrig bis hoch",
+    "priceHigh": "Preis: hoch bis niedrig",
+    "rating": "Am besten bewertet"
+    },
+    "priceRange": "Preisspanne",
+    "minRating": "Mindestbewertung",
+    "allRatings": "Alle Bewertungen",
+    "4stars": "4 Sterne und höher",
+    "3stars": "3 Sterne und höher",
+    "2stars": "2 Sterne und höher",
+    "1star": "1 Stern und höher",
+    "availability": "Verfügbarkeit",
+    "noProducts": "Keine Produkte verfügbar",
+    "noProductsDescription": "Keine Produkte gefunden, die den ausgewählten Filtern entsprechen"
+    },
+    "common": {
+    "close": "Schließen",
+    "cancel": "Abbrechen",
+    "confirm": "Bestätigen",
+    "loading": "Laden...",
+    "error": "Ein Fehler ist aufgetreten",
+    "home": "Startseite",
+    "linkCopied": "Link kopiert",
+    "qualityExceptional": "Außergewöhnliche Qualität",
+    "amazonShipping": "Amazon Lieferung"
+    },
+    "homepage": {
+    "title": "Startseite",
+    "loading": "Laden...",
+    "whyChooseUs": {
+    "title": "Warum uns wählen?",
+    "advantage2": {
+    "title": "Schnelle Lieferung",
+    "description": "Kostenloser Versand innerhalb von 24-48 Stunden in ganz Deutschland. Ihre Zufriedenheit ist unsere Priorität, daher garantieren wir schnelle und sichere Lieferungen."
+    },
+    "advantage4": {
+    "title": "Umfassende Garantie",
+    "description": "2 Jahre Garantie auf alle unsere Produkte. Ihre Zufriedenheit ist mit unserem erstklassigen Kundenservice garantiert."
+    },
+    "comparison": {
+    "title": "Vergleich mit der Konkurrenz",
+    "us": "Wir",
+    "others": "Andere",
+    "criteria": "Kriterien",
+    "quality": "Qualität",
+    "standardQuality": "Standardqualität",
+    "fastShipping": "Schnelle Lieferung 24h",
+    "slowShipping": "Langsame Lieferung 5-7 Tage",
+    "warranty": "Garantie 2 Jahre",
+    "limitedWarranty": "Begrenzte Garantie",
+    "support": "Spezialisierter Support",
+    "basicSupport": "Basis-Support",
+    "tableFooter": "Vergleich der {count} besten {categoryName} basierend auf Spezifikationen und Kundenbewertungen. Klicken Sie auf eine Zeile, um das Produkt anzuzeigen. Preise können variieren."
+    }
+    }
+    },
+    "errors": {
+    "somethingWrong": "Etwas ist schief gelaufen",
+    "tryAgain": "Erneut versuchen",
+    "pageNotFound": "Seite nicht gefunden",
+    "productNotFound": "Produkt nicht gefunden",
+    "categoryNotFound": "Kategorie nicht gefunden",
+    "amazonRedirectError": "Fehler bei der Weiterleitung zu Amazon",
+    "amazonUnavailable": "Amazon nicht verfügbar",
+    "404": {
+    "title": "404",
+    "heading": "Seite nicht gefunden",
+    "description": "Entschuldigung, wir konnten die gesuchte Seite nicht finden. Sie wurde möglicherweise verschoben, gelöscht oder existiert nicht.",
+    "goHome": "Zurück zur Startseite",
+    "browseCategories": "Kategorien durchsuchen",
+    "helpText": "Wenn Sie glauben, dass dies ein Fehler ist, kontaktieren Sie bitte unser Support-Team."
+    }
+    },
+    "search": {
+    "placeholder": "Nach Produkten suchen...",
+    "noResults": "Keine Produkte gefunden",
+    "searchFor": "Nach Produkten suchen",
+    "suggestions": "Vorschläge:",
+    "all": "Alle",
+    "products": "Produkte",
+    "categories": "Kategorien",
+    "searching": "Suchen...",
+    "noResultsFound": "Keine Ergebnisse gefunden",
+    "tryOtherKeywords": "Versuchen Sie andere Suchbegriffe oder entdecken Sie unsere Kategorien",
+    "viewAllCategories": "Alle Kategorien anzeigen",
+    "loading": "Laden..."
+    },
+    "comparison": {
+    "title": "Bewertungen, Tests: die besten {categoryName}",
+    "compareProducts": "Produkte vergleichen",
+    "specifications": "Spezifikationen",
+    "price": "Preis",
+    "rating": "Bewertung",
+    "availability": "Verfügbarkeit",
+    "description": "Vergleich der {count} besten {categoryName} basierend auf Spezifikationen und Kundenbewertungen. Klicken Sie auf eine Zeile, um das Produkt anzuzeigen. Preise können variieren.",
+    "clickToView": "Klicken Sie auf eine Zeile, um das Produkt anzuzeigen",
+    "pricesMayVary": "Preise können variieren",
+    "productsFallback": "Produkte"
+    },
+    "header": {
+    "premium": "PREMIUM",
+    "partner": "Amazon Partner",
+    "madeInGermany": "Hergestellt in Europa",
+    "verified": "Verifiziert",
+    "rating": "4,9/5",
+    "search": {
+    "placeholder": "Nach Produkten suchen..."
+    },
+    "support": "Support",
+    "cart": {
+    "title": "Mein Warenkorb"
+    }
+    },
+    "social": {
+    "shareProduct": "Dieses Produkt teilen",
+    "followUs": "Folgen Sie uns",
+    "customerReviews": "Amazon Kundenbewertungen"
+    },
+    "urgency": {
+    "orderInNext": "Bestellen Sie in den nächsten",
+    "hours": "Stunden",
+    "minutes": "Minuten",
+    "toReceiveBy": "um zu erhalten bis",
+    "popularChoice": "Beliebte Wahl",
+    "bestSeller": "Bestseller",
+    "almostSoldOut": "Fast ausverkauft",
+    "amazonPrime": "Amazon Prime Lieferung verfügbar",
+    "freeShipping": "Kostenloser Versand",
+    "cartDiscount": "-30% wenn Sie es innerhalb von 5 Minuten zu Ihrem Warenkorb hinzufügen!"
+    },
+    "amazon": {
+    "buyOnAmazon": "Bei Amazon kaufen",
+    "buyNow": "Jetzt kaufen",
+    "viewOnAmazon": "Bei Amazon anzeigen",
+    "priceOnAmazon": "Preis bei Amazon",
+    "onAmazon": "bei Amazon",
+    "affiliateNotice": "Als Amazon-Partner verdienen wir an qualifizierten Käufen.",
+    "redirecting": "Weiterleitung zu Amazon...",
+    "openInNewTab": "In neuem Tab öffnen",
+    "viaAmazon": "über Amazon",
+    "amazonLogo": "/Amazon_icon.svg"
+    },
+    "banner": {
+    "discount": "Rabatt",
+    "clientReviews": "Kundenbewertungen",
+    "ordersDelivered": "Bestellungen geliefert",
+    "amazonPartenaire": "Amazon Partner",
+    "madeInGermany": "Hergestellt in Deutschland",
+    "qualityAssured": "Geprüfte Qualität",
+    "fastDelivery": "Schnelle Lieferung",
+    "securePayment": "Sichere Zahlung",
+    "customerSupport": "Kundenservice 24/7",
+    "freeReturns": "Kostenlose Rücksendung",
+    "emergencyDiscount": "-30% auf alle Produkte",
+    "timeLeft": "Verbleibende Zeit",
+    "hours": "Stunde",
+    "minutes": "Min",
+    "seconds": "Sek",
+    "discountAllProducts": "-30% auf alle Produkte"
+    },
+    "support": {
+    "title": "Kundenservice",
+    "subtitle": "Wir sind da, um Ihnen bei all Ihren Fragen zu helfen",
+    "faq": {
+    "title": "Häufig gestellte Fragen",
+    "deliveryTime": {
+    "question": "Wie lange dauert die Lieferung?",
+    "answer": "Die Lieferzeit hängt von Ihrem Standort ab. Für Deutschland beträgt die Standardlieferung 2-3 Werktage. Für andere europäische Länder beträgt die Lieferzeit 3-5 Werktage. Bestellungen werden innerhalb von 24 Stunden (Werktage) bearbeitet und Sie erhalten eine Bestätigungs-E-Mail mit der Sendungsnummer."
+    },
+    "returns": {
+    "question": "Wie ist die Rückgaberichtlinie?",
+    "answer": "Wir bieten eine Zufriedenheitsgarantie von 30 Tagen. Sie können Ihre Produkte in der Originalverpackung zurücksenden, wenn Sie nicht vollständig zufrieden sind. Die Rücksendekosten gehen zu Ihren Lasten, es sei denn, es liegt ein Herstellungsfehler vor. Die Rückerstattung wird innerhalb von 5-7 Werktagen nach Erhalt des Produkts bearbeitet."
+    },
+    "warranty": {
+    "question": "Welche Garantie haben die Produkte?",
+    "answer": "Alle unsere Produkte haben eine Herstellergarantie von 2 Jahren, die Herstellungsfehler und technische Probleme abdeckt, die nicht vom Benutzer verursacht wurden. Diese Garantie ergänzt Ihre gesetzlichen Verbraucherrechte. Bewahren Sie Ihre Rechnung auf und kontaktieren Sie unseren Kundenservice, um die Garantie geltend zu machen."
+    },
+    "payment": {
+    "question": "Welche Zahlungsmethoden akzeptieren Sie?",
+    "answer": "Wir akzeptieren alle gängigen Kredit- und Debitkarten (Visa, Mastercard, American Express), PayPal, Banküberweisung und Zahlung bei Lieferung. Alle Zahlungen werden sicher über Amazon verarbeitet und garantieren maximale Sicherheit für Ihre Transaktionen."
+    },
+    "tracking": {
+    "question": "Wie kann ich meine Bestellung verfolgen?",
+    "answer": "Sobald Ihre Bestellung bearbeitet wurde, erhalten Sie eine Bestätigungs-E-Mail mit der Sendungsnummer. Sie können Ihr Paket direkt auf der Amazon-Website verfolgen oder mit der Sendungsnummer auf der Website des Transportunternehmens. Sie können auch unseren Kundenservice für Updates kontaktieren."
+    }
+    },
+    "contact": {
+    "title": "Kontaktieren Sie uns",
+    "subjectLabel": "Betreff",
+    "subjectPlaceholder": "Wählen Sie ein Thema",
+    "emailLabel": "Ihre E-Mail",
+    "messageLabel": "Nachricht",
+    "messagePlaceholder": "Beschreiben Sie hier Ihre Frage...",
+    "sendWhatsApp": "Über WhatsApp senden",
+    "whatsappResponse": "Wir antworten schnell über WhatsApp",
+    "subjects": {
+    "order": "Frage zu einer Bestellung",
+    "refund": "Rückerstattungsanfrage",
+    "exchange": "Produkt umtauschen",
+    "quality": "Qualitätsproblem",
+    "delivery": "Frage zur Lieferung",
+    "other": "Sonstiges"
+    }
+    }
+    },
+    "cart": {
+    "title": "Mein Warenkorb",
+    "addToCart": "In den Warenkorb",
+    "yourCart": "Ihr Warenkorb",
+    "cartEmpty": "Ihr Warenkorb ist leer",
+    "continueShopping": "Weiter einkaufen",
+    "removeItem": "Entfernen",
+    "updateQuantity": "Menge anpassen",
+    "subtotal": "Zwischensumme",
+    "shipping": "Versand",
+    "total": "Gesamt",
+    "proceedToCheckout": "Zur Kasse",
+    "empty": {
+    "title": "Ihr Warenkorb ist leer",
+    "description": "Fügen Sie Produkte zu Ihrem Warenkorb hinzu, um fortzufahren",
+    "button": "Zurück zum Shop"
+    },
+    "removeFromCart": "Aus Warenkorb entfernen",
+    "quantity": "Menge",
+    "price": "Preis",
+    "added": "Zum Warenkorb hinzugefügt",
+    "removed": "Aus Warenkorb entfernt",
+    "updated": "Warenkorb aktualisiert",
+    "checkout": "Zur Kasse",
+    "discountCode": "Rabattcode",
+    "applyDiscount": "Anwenden",
+    "discountApplied": "Code {code} angewendet",
+    "invalidDiscount": "Ungültiger Rabattcode",
+    "discountError": "Ein Fehler ist aufgetreten",
+    "reduction": "Rabatt",
+    "freeShipping": "Kostenlos",
+    "crossedOutShipping": "€5,99",
+    "orderCommand": "Bestellen",
+    "totalEstimated": "Geschätzte Gesamtsumme",
+    "amazonNotice": "Endpreis und Versandkosten bei Amazon",
+    "buyOnAmazon": "Kaufen",
+    "buyNow": "Jetzt kaufen",
+    "viewFullSelection": "Meinen vollständigen Warenkorb anzeigen",
+    "pageTitle": "Ihr Warenkorb",
+    "pageSubtitle": "Ihre ausgewählten Produkte - Direkt bei Amazon kaufen",
+    "summary": "Zusammenfassung",
+    "items": "Artikel",
+    "clearCart": "Warenkorb leeren",
+    "amazonPartenaire": "Bei Amazon kaufen",
+    "amazonPartenaireText": "Als Amazon-Partner verdienen wir an qualifizierten Käufen.",
+    "trustSignals": {
+    "freeShipping": "Kostenloser Versand",
+    "securePayment": "Sichere Zahlung",
+    "freeReturns": "Kostenlose Rücksendung"
+    },
+    "amazonButton": {
+    "buyNow": "Jetzt kaufen",
+    "buyOnAmazon": "Bei Amazon kaufen",
+    "viaAmazon": "über Amazon",
+    "amazonLogo": "/Amazon_icon.svg"
+    }
+    },
+    "checkout": {
+    "empty": {
+    "title": "Ihr Warenkorb ist leer",
+    "description": "Fügen Sie Produkte zu Ihrem Warenkorb hinzu, bevor Sie zur Kasse gehen",
+    "button": "Unsere Produkte entdecken"
+    },
+    "backToCart": "Zurück zum Warenkorb",
+    "pageTitle": "Kauf abschließen",
+    "pageSubtitle": "Sie werden zu Amazon weitergeleitet, um Ihren Kauf abzuschließen",
+    "securePurchase": {
+    "title": "Sicherer Kauf bei Amazon",
+    "subtitle": "Genießen Sie die Sicherheit und Garantien von Amazon"
+    },
+    "benefits": {
+    "securePayment": "100% sichere Zahlung",
+    "fastShipping": "Schnelle Lieferung mit Amazon Prime",
+    "allPayments": "Alle Zahlungsmethoden akzeptiert"
+    },
+    "amazonGuarantee": {
+    "title": "Amazon A-Z Garantie",
+    "description": "Ihre Käufe sind durch die Amazon A-Z Garantie geschützt. Kostenlose Rücksendung und vollständige Rückerstattung bei Problemen."
+    },
+    "partnerInfo": {
+    "title": "Partnerinformationen",
+    "description": "Als Amazon-Partner verdienen wir an qualifizierten Käufen. Dies hat keinen Einfluss auf den Preis, den Sie zahlen."
+    },
+    "orderSummary": {
+    "title": "Zusammenfassung Ihres Warenkorbs",
+    "quantity": "Menge",
+    "subtotal": "Zwischensumme",
+    "shipping": "Versandkosten",
+    "shippingNote": "Berechnet bei Amazon",
+    "totalEstimated": "Geschätzte Gesamtsumme",
+    "finalPrice": "Endpreis bei Amazon"
+    },
+    "buttons": {
+    "continueToAmazon": "Weiter zu Amazon",
+    "modifySelection": "Warenkorb anpassen"
+    }
+    },
+    "floatingButtons": {
+    "videoTooltip": "Video ansehen",
+    "cartTooltip": "Warenkorb",
+    "cartAriaLabel": "Warenkorb anzeigen",
+    "closeVideoAriaLabel": "Video schließen"
+    },
+    "exitIntent": {
+    "title": "Warten Sie! Gehen Sie nicht leer aus",
+    "subtitle": "Sie haben {count} Artikel{plural} in Ihrem Warenkorb",
+    "specialOffer": {
+    "title": "LIMITIERTES SPECIALANGEBOT",
+    "discount": "35% RABATT",
+    "saveAmount": "Sparen Sie {amount} bei Ihrer Bestellung",
+    "currentPrice": "Aktueller Preis",
+    "newPrice": "Neuer Preis",
+    "expiresIn": "Dieses Angebot läuft ab in:"
+    },
+    "cartPreview": {
+    "title": "Ihre ausgewählten Artikel",
+    "quantity": "Menge",
+    "moreItems": "+{count} Artikel{plural} zusätzlich"
+    },
+    "trustSignals": {
+    "shipping": "Lieferung",
+    "free": "Kostenlos",
+    "returns": "Rücksendung",
+    "days": "30 Tage",
+    "warranty": "Garantie",
+    "years": "2 Jahre"
+    },
+    "buttons": {
+    "takeOffer": "Angebot nutzen",
+    "continueShopping": "Weiter einkaufen"
+    },
+    "footer": "Der Rabattcode wird automatisch beim Checkout angewendet"
+    },
+    "trustSignals": {
+    "freeShipping": "Kostenloser Versand",
+    "freeReturns": "Kostenlose Rücksendung innerhalb von 30 Tagen",
+    "warranty": "Umfassender Schutz inklusive",
+    "expertSupport": "Experten-Support",
+    "customerSupport": "Kundenservice 7 Tage die Woche per Chat und Telefon"
+    },
+    "promotions": {
+    "freeShipping": "Kostenloser Versand",
+    "amazonPartenaire": "Amazon Partner",
+    "trustBanner": "Amazon Partner • 10 Stunden • 30% Rabatt • 4,6/5 Kundenbewertungen • 2000+ Bestellungen geliefert",
+    "amazonVerified": "Von Amazon verifiziert",
+    "secureCheckout": "Sichere Kasse",
+    "fastDelivery": "Schnelle Lieferung"
+    },
+    "internalLinks": {
+    "title": "Auch entdecken",
+    "footer": "Entdecken Sie unsere anderen Kategorien, um genau das zu finden, was Sie brauchen"
+    },
+    "buyingGuide": {
+    "label": "Kaufratgeber",
+    "lead": "Unsere Expertenratschläge zur Auswahl des Modells, das Ihren Bedürfnissen entspricht.",
+    "footer": "Expertenratschläge für die richtige Wahl"
+    },
+    "productTestLinks": {
+    "title": "Entdecken Sie unsere verschiedenen Tests",
+    "showAll": "Alle {count} Produkte anzeigen",
+    "showLess": "Weniger anzeigen",
+    "footer": "Entdecken Sie unsere detaillierten Tests und vollständigen Bewertungen zu diesen Produkten"
+    },
+    "subcategoryCards": {
+    "title": "Unterkategorien entdecken",
+    "loading": "Unterkategorien werden geladen...",
+    "noSubcategories": "Keine Unterkategorien verfügbar"
+    },
+    "subcategoryComparison": {
+    "quickSummary": "Kurze Zusammenfassung",
+    "option": "Option",
+    "cons": "Nachteile",
+    "bestFor": "Ideal für",
+    "decisionTips": "Tipps zur Entscheidung"
+    },
+    "categoryPage": {
+    "notFound": {
+    "title": "Kategorie nicht gefunden",
+    "description": "Die gesuchte Kategorie existiert nicht."
+    },
+    "exploreCategories": "Kategorien {categoryName} erkunden",
+    "faq": "Häufig gestellte Fragen",
+    "priceRange": {
+    "min": "Min",
+    "max": "Max"
+    },
+    "comparisonTable": {
+    "title": "Bewertungen, Tests: die besten {categoryName}"
+    },
+    "stickyButton": {
+    "text": "Bei Amazon ansehen, exklusive Preise!",
+    "subtext": "Begrenzte Angebote in Echtzeit bei Amazon aktualisiert."
+    },
+    "expertAnswer": "Expertenantwort {index}",
+    "countdownRemaining": "verbleibend"
+    },
+    "productCard": {
+    "viewButton": "Anzeigen"
+    },
+    "topProducts": {
+    "ctas": [
+    "Nutzen Sie jetzt den Rabatt!",
+    "Nutzen Sie das begrenzte Angebot",
+    "Sehen Sie den reduzierten Preis bei Amazon",
+    "Mit der Aktion kaufen",
+    "Erhalten Sie das beste Angebot",
+    "Bestellen Sie vor Ablauf des Timers",
+    "Entdecken Sie das exklusive Angebot"
+    ],
+    "mobileCta": "Aktion ansehen!",
+    "amazonIconSvg": "<svg className=\"w-5 h-5\" viewBox=\"2.167 .438 251.038 259.969\" xmlns=\"http://www.w3.org/2000/svg\"><g fill=\"none\" fillRule=\"evenodd\"><path d=\"m221.503 210.324c-105.235 50.083-170.545 8.18-212.352-17.271-2.587-1.604-6.984.375-3.169 4.757 13.928 16.888 59.573 57.593 119.153 57.593 59.621 0 95.09-32.532 99.527-38.207 4.407-5.627 1.294-8.731-3.16-6.872zm29.555-16.322c-2.826-3.68-17.184-4.366-26.22-3.256-9.05 1.078-22.634 6.609-21.453 9.93.606 1.244 1.843.686 8.06.127 6.234-.622 23.698-2.826 27.337 1.931 3.656 4.79-5.57 27.608-7.255 31.288-1.628 3.68.622 4.629 3.68 2.178 3.016-2.45 8.476-8.795 12.14-17.774 3.639-9.028 5.858-21.622 3.71-24.424z\" fill=\"#FFFFFF\" fillRule=\"nonzero\"/><path d=\"m150.744 108.13c0 13.141.332 24.1-6.31 35.77-5.361 9.489-13.853 15.324-23.341 15.324-12.952 0-20.495-9.868-20.495-24.432 0-28.75 25.76-33.968 50.146-33.968zm34.015 82.216c-2.23 1.992-5.456 2.135-7.97.806-11.196-9.298-13.189-13.615-19.356-22.487-18.502 18.882-31.596 24.527-55.601 24.527-28.37 0-50.478-17.506-50.478-52.565 0-27.373 14.85-46.018 35.96-55.126 18.313-8.066 43.884-9.489 63.43-11.718v-4.365c0-8.018.616-17.506-4.08-24.432-4.128-6.215-12.003-8.777-18.93-8.777-12.856 0-24.337 6.594-27.136 20.257-.57 3.037-2.799 6.026-5.835 6.168l-32.735-3.51c-2.751-.618-5.787-2.847-5.028-7.07 7.543-39.66 43.36-51.616 75.43-51.616 16.415 0 37.858 4.365 50.81 16.795 16.415 15.323 14.849 35.77 14.849 58.02v52.565c0 15.798 6.547 22.724 12.714 31.264 2.182 3.036 2.657 6.69-.095 8.966-6.879 5.74-19.119 16.415-25.855 22.393l-.095-.095\" fill=\"#FFFFFF\"/></g></svg>"
+    },
+    "footer": {
+    "affiliateDisclaimer": "Diese Website enthält Affiliate-Links. Wir können eine Provision erhalten, wenn Sie einen Kauf über unsere Links tätigen, ohne zusätzliche Kosten für Sie. Dies hilft uns, die Website kostenlos zu halten und Ihnen wertvolle Bewertungen und Vergleiche zu bieten.",
+    "legal": {
+    "mentionsLegales": "Rechtliche Informationen",
+    "politiqueConfidentialite": "Datenschutzerklärung",
+    "cgu": "Allgemeine Geschäftsbedingungen",
+    "cookies": "Cookie-Richtlinie",
+    "contact": "Kontakt",
+    "allRightsReserved": "Alle Rechte vorbehalten",
+    "routes": {
+    "mentionsLegales": "legal",
+    "politiqueConfidentialite": "privacy",
+    "cgu": "terms",
+    "cookies": "cookie-policy",
+    "contact": "contact"
+    }
+    }
+    },
+    "terms": {
+    "title": "Allgemeine Geschäftsbedingungen",
+    "subtitle": "Nutzungsbedingungen unserer Dienste",
+    "lastUpdated": "Zuletzt aktualisiert:",
+    "lastUpdatedDate": "12. September 2025",
+    "introduction": "Willkommen auf unserer Website. Diese Allgemeinen Geschäftsbedingungen regeln die Nutzung unserer Website und Dienste.",
+    "acceptance": "Durch den Zugriff auf und die Nutzung unserer Website akzeptieren Sie diese Bedingungen vollständig.",
+    "general": {
+    "title": "Allgemeine Bestimmungen",
+    "content1": "Diese Allgemeinen Geschäftsbedingungen regeln die Nutzung unserer Website und der von uns angebotenen Dienste. Durch die Nutzung unserer Dienste stimmen Sie allen hier aufgeführten Bestimmungen zu.",
+    "content2": "Wir behalten uns das Recht vor, diese Bedingungen jederzeit zu ändern. Änderungen treten sofort nach Veröffentlichung auf unserer Website in Kraft."
+    },
+    "orders": {
+    "title": "Bestellungen und Käufe",
+    "process": "Alle Bestellungen werden über Amazon abgewickelt. Durch Klicken auf 'Bei Amazon kaufen' werden Sie zur Amazon-Website weitergeleitet, um Ihren Kauf abzuschließen.",
+    "confirmation": "Die Bestellbestätigung wird direkt über Amazon versendet. Sie erhalten eine Bestätigungs-E-Mail von Amazon mit den Details Ihres Kaufs.",
+    "payment": "Alle Zahlungen werden sicher über Amazon verarbeitet. Wir akzeptieren alle Zahlungsmethoden, die bei Amazon verfügbar sind."
+    },
+    "prices": {
+    "title": "Preise und Zahlungen",
+    "currency": "Alle Preise sind in Euro (€) und enthalten die geltende Mehrwertsteuer. Preise können je nach Verfügbarkeit und Amazon-Angeboten variieren."
+    },
+    "services": {
+    "title": "Unsere Dienste",
+    "description": "Wir bieten Informationen über hochwertige Produkte und ermöglichen Käufe über Amazon."
+    },
+    "userObligations": {
+    "title": "Verpflichtungen des Benutzers",
+    "description": "Benutzer müssen wahrheitsgemäße Informationen bereitstellen und unsere Dienste verantwortungsvoll nutzen."
+    },
+    "liability": {
+    "title": "Haftungsbeschränkung",
+    "description": "Wir sind nicht verantwortlich für Produkte, die über Amazon gekauft werden. Bitte konsultieren Sie die Bedingungen von Amazon für weitere Informationen."
+    },
+    "modifications": {
+    "title": "Änderungen",
+    "description": "Wir behalten uns das Recht vor, diese Bedingungen jederzeit zu ändern."
+    }
+    },
+    "privacy": {
+    "title": "Datenschutzerklärung",
+    "subtitle": "Wie wir Ihre persönlichen Daten schützen und verwenden",
+    "lastUpdated": "Zuletzt aktualisiert:",
+    "lastUpdatedDate": "12. September 2025",
+    "introduction": {
+    "title": "Platzhalter Titel",
+    "content1": "Platzhalter Inhalt1",
+    "content2": "Platzhalter Inhalt2"
+    },
+    "dataCollection": {
+    "intro": "Platzhalter Einleitung",
+    "personalInfo": "Platzhalter persönliche Informationen",
+    "contactInfo": "Platzhalter Kontaktinformationen",
+    "paymentInfo": "Platzhalter Zahlungsinformationen",
+    "navigationInfo": "Platzhalter Navigationsinformationen"
+    },
+    "dataUsage": {
+    "intro": "Platzhalter Einleitung",
+    "orderProcessing": "Platzhalter Bestellabwicklung",
+    "customerService": "Platzhalter Kundenservice",
+    "marketing": "Platzhalter Marketing",
+    "improvements": "Platzhalter Verbesserungen"
+    },
+    "dataProtection": {
+    "content1": "Platzhalter Inhalt1",
+    "content2": "Platzhalter Inhalt2"
+    },
+    "userRights": {
+    "title": "Platzhalter Titel",
+    "intro": "Platzhalter Einleitung",
+    "access": "Platzhalter Zugriff",
+    "rectification": "Platzhalter Berichtigung",
+    "deletion": "Platzhalter Löschung",
+    "portability": "Platzhalter Portabilität",
+    "opposition": "Platzhalter Widerspruch"
+    },
+    "cookies": {
+    "content1": "Platzhalter Inhalt1",
+    "content2": "Platzhalter Inhalt2"
+    },
+    "contact": {
+    "title": "Platzhalter Titel",
+    "content": "Platzhalter Inhalt",
+    "email": "Platzhalter E-Mail",
+    "address": "Platzhalter Adresse",
+    "responseTime": "Platzhalter Antwortzeit"
+    }
+    },
+    "legal": {
+    "mentionsLegales": {
+    "title": "Rechtliche Informationen",
+    "description": "Rechtliche Informationen der Website {domainName}",
+    "editeur": {
+    "title": "Herausgeber der Website",
+    "content": "Diese Website wird von {companyName} mit Sitz in Deutschland herausgegeben. Handelsregisternummer: 12345678, USt-IdNr.: DE123456789. Herausgeber: der Geschäftsführer von {companyName}."
+    },
+    "hebergeur": {
+    "title": "Hosting",
+    "content": "Die Website wird von Vercel Inc., 340 S Lemon Ave #4133, Walnut, CA 91789, Vereinigte Staaten gehostet. Bei Fragen zum Hosting können Sie sich direkt an Vercel wenden."
+    },
+    "responsable": {
+    "title": "Verantwortlich für die Veröffentlichung",
+    "content": "Der Verantwortliche für die Veröffentlichung ist der Geschäftsführer von {companyName}, erreichbar unter info@{domainName} oder telefonisch unter +49 30 123 4567."
+    },
+    "propriete": {
+    "title": "Geistiges Eigentum",
+    "content": "Diese Website unterliegt dem deutschen und internationalen Recht bezüglich Urheberrecht und geistigem Eigentum. Alle Vervielfältigungsrechte vorbehalten, einschließlich für herunterladbare Dokumente und ikonografische und fotografische Darstellungen. Die vollständige oder teilweise Vervielfältigung dieser Website auf elektronischem Medium ist strengstens untersagt, außer mit ausdrücklicher Genehmigung des Herausgebers."
+    },
+    "liens": {
+    "title": "Hyperlinks",
+    "content": "Diese Website kann Links zu anderen Websites enthalten. Wir sind nicht verantwortlich für den Inhalt dieser externen Websites und können nicht für Schäden haftbar gemacht werden, die aus deren Nutzung entstehen."
+    },
+    "contact": {
+    "title": "Kontakt",
+    "content": "Bei Fragen zu diesen rechtlichen Informationen können Sie uns unter info@{domainName} oder per Post an {companyName}, Postfach 123, 10115 Berlin kontaktieren."
+    }
+    },
+    "politiqueConfidentialite": {
+    "title": "Datenschutzerklärung",
+    "description": "Datenschutzerklärung der Website {domainName}",
+    "introduction": {
+    "title": "Einführung",
+    "content": "Diese Datenschutzerklärung beschreibt, wie {companyName} Ihre persönlichen Daten sammelt, verwendet und schützt, wenn Sie unsere Website {domainName} besuchen."
+    },
+    "collecte": {
+    "title": "Datenerfassung",
+    "content": "Wir erfassen Daten, die Sie uns direkt zur Verfügung stellen (Name, E-Mail-Adresse) sowie Daten, die automatisch während Ihrer Navigation erfasst werden (IP-Adresse, Cookies, besuchte Seiten). Diese Informationen werden in Übereinstimmung mit der DSGVO erfasst."
+    },
+    "utilisation": {
+    "title": "Nutzung der Daten",
+    "content": "Ihre persönlichen Daten werden verwendet für: die Verbesserung unserer Website, die Bereitstellung unserer Dienste, das Versenden von Marketingkommunikation (mit Ihrer Zustimmung) und die Einhaltung unserer gesetzlichen Verpflichtungen."
+    },
+    "cookies": {
+    "title": "Cookies",
+    "content": "Unsere Website verwendet Cookies, um Ihr Browsing-Erlebnis zu verbessern. Sie können Ihre Cookie-Einstellungen über unser Einwilligungsbanner oder die Einstellungen Ihres Browsers verwalten."
+    },
+    "droits": {
+    "title": "Ihre Rechte",
+    "content": "In Übereinstimmung mit der DSGVO haben Sie folgende Rechte: Zugang zu Ihren Daten, Berichtigung, Löschung, Einschränkung der Verarbeitung, Datenportabilität und Widerspruch gegen die Verarbeitung. Um diese Rechte auszuüben, kontaktieren Sie uns unter info@{domainName}."
+    },
+    "contact": {
+    "title": "Kontakt",
+    "content": "Bei Fragen zu dieser Datenschutzerklärung können Sie sich an unseren Datenschutzbeauftragten unter info@{domainName} oder per Post an {companyName}, Postfach 123, 10115 Berlin wenden."
+    }
+    },
+    "cgu": {
+    "title": "Allgemeine Geschäftsbedingungen",
+    "description": "Allgemeine Geschäftsbedingungen der Website {domainName}",
+    "objet": {
+    "title": "Zweck",
+    "content": "Diese Allgemeinen Geschäftsbedingungen regeln die Nutzung der Website {domainName}, die von {companyName} herausgegeben wird. Die Nutzung der Website impliziert die vollständige Annahme dieser Allgemeinen Geschäftsbedingungen."
+    },
+    "acceptation": {
+    "title": "Annahme der Bedingungen",
+    "content": "Der Zugriff auf und die Nutzung der Website unterliegen diesen Allgemeinen Geschäftsbedingungen. Durch den Zugriff auf die Website erkennen Sie an, diese Bedingungen gelesen zu haben und stimmen deren Einhaltung zu."
+    },
+    "services": {
+    "title": "Angebotene Dienste",
+    "content": "Die Website {domainName} bietet Informationen, Bewertungen und Vergleiche über Produkte. Diese Informationen werden zu Informationszwecken bereitgestellt und stellen keine persönliche Beratung dar."
+    },
+    "responsabilite": {
+    "title": "Haftung",
+    "content": "Der Benutzer ist ausschließlich verantwortlich für die Nutzung der Informationen der Website. {companyName} kann nicht für direkte oder indirekte Schäden haftbar gemacht werden, die aus der Nutzung der Website entstehen."
+    },
+    "modification": {
+    "title": "Änderung der Allgemeinen Geschäftsbedingungen",
+    "content": "Wir behalten uns das Recht vor, diese Allgemeinen Geschäftsbedingungen jederzeit zu ändern. Änderungen treten in Kraft, sobald sie auf der Website veröffentlicht werden. Es ist Ihre Verantwortung, diese Bedingungen regelmäßig zu konsultieren."
+    }
+    },
+    "cookies": {
+    "title": "Cookie-Richtlinie",
+    "description": "Cookie-Richtlinie der Website {domainName}",
+    "definition": {
+    "title": "Was ist ein Cookie?",
+    "content": "Ein Cookie ist eine kleine Textdatei, die auf Ihrem Computer, Tablet oder Smartphone platziert wird, wenn Sie eine Website besuchen. Es ermöglicht der Website, Ihre Aktionen und Präferenzen über einen bestimmten Zeitraum zu speichern."
+    },
+    "types": {
+    "title": "Arten von Cookies, die wir verwenden",
+    "content": "Unsere Website verwendet verschiedene Arten von Cookies: technische Cookies (für die Funktionalität erforderlich), analytische Cookies (Google Analytics), Präferenz-Cookies (Speicherung Ihrer Auswahl) und Social-Media-Cookies (Teilen-Buttons)."
+    },
+    "utilisation": {
+    "title": "Nutzung von Cookies",
+    "content": "Wir verwenden Cookies, um Ihr Browsing-Erlebnis zu verbessern, den Website-Verkehr zu analysieren, Inhalte zu personalisieren und die Effektivität unserer Werbekampagnen zu messen."
+    },
+    "gestion": {
+    "title": "Verwaltung Ihrer Präferenzen",
+    "content": "Sie können Cookies über unser Einwilligungsbanner akzeptieren oder ablehnen. Sie können auch Ihren Browser so konfigurieren, dass Cookies blockiert werden, dies kann jedoch die Funktionalität der Website beeinträchtigen."
+    },
+    "contact": {
+    "title": "Kontakt",
+    "content": "Bei Fragen zu unserer Cookie-Nutzung können Sie uns unter info@{domainName} kontaktieren oder unsere Datenschutzerklärung konsultieren."
+    }
+    },
+    "contact": {
+    "title": "Kontakt",
+    "description": "Kontaktseite der Website {domainName}",
+    "information": {
+    "title": "Allgemeine Informationen",
+    "content": "Haben Sie eine Frage zu unseren Produkten oder benötigen Sie Hilfe? Unser Team steht Ihnen zur Verfügung. Kontaktieren Sie uns gerne für Informationen oder Unterstützung."
+    },
+    "contact": {
+    "title": "Kontaktieren Sie uns",
+    "content": "E-Mail: info@{domainName}\nTelefon: +49 30 123 4567\nAdresse: {companyName}, Postfach 123, 10115 Berlin\n\nWir antworten so schnell wie möglich auf Ihre Nachricht."
+    },
+    "horaires": {
+    "title": "Öffnungszeiten",
+    "content": "Unser Kundenservice ist von Montag bis Freitag von 09:00 bis 18:00 Uhr verfügbar. Außerhalb dieser Zeiten können Sie eine Nachricht hinterlassen und wir antworten so schnell wie möglich."
+    },
+    "reponse": {
+    "title": "Antwortzeit",
+    "content": "Wir bemühen uns, E-Mail-Anfragen innerhalb von 24 Stunden und Postanfragen innerhalb von 48 Stunden zu beantworten."
+    }
+    }
+    },
+    "cookies": {
+    "title": "Cookie-Richtlinie",
+    "subtitle": "Informationen über die Verwendung von Cookies auf unserer Website",
+    "lastUpdated": "Zuletzt aktualisiert:",
+    "lastUpdatedDate": "12. September 2025",
+    "introduction": "Diese Website verwendet Cookies, um Ihr Browsing-Erlebnis zu verbessern.",
+    "whatAreCookies": {
+    "title": "Was ist ein Cookie?",
+    "description": "Cookies sind kleine Textdateien, die auf Ihrem Gerät gespeichert werden, wenn Sie unsere Website besuchen."
+    },
+    "typesOfCookies": {
+    "title": "Arten von Cookies, die wir verwenden",
+    "essential": "Notwendige Cookies: Erforderlich für grundlegende Funktionen der Website",
+    "analytics": "Analytische Cookies: Helfen uns zu verstehen, wie Sie unsere Website nutzen",
+    "marketing": "Marketing-Cookies: Um Ihnen relevante Inhalte anzuzeigen"
+    },
+    "managingCookies": {
+    "title": "Verwaltung von Cookies",
+    "description": "Sie können Cookies über die Einstellungen Ihres Browsers verwalten und löschen."
+    }
+    },
+    "returns": {
+    "title": "Rückgaberichtlinie",
+    "subtitle": "Informationen über Rücksendungen und Rückerstattungen",
+    "lastUpdated": "Zuletzt aktualisiert:",
+    "lastUpdatedDate": "12. September 2025",
+    "introduction": "Wir verstehen, dass Sie manchmal ein Produkt zurücksenden müssen. So funktioniert unser Rückgabeprozess.",
+    "returnPeriod": {
+    "title": "Rückgabefrist",
+    "description": "Sie haben 30 Tage ab dem Lieferdatum, um ein Produkt zurückzusenden."
+    },
+    "returnConditions": {
+    "title": "Rückgabebedingungen",
+    "description": "Das Produkt muss im Originalzustand sein, mit allen Zubehörteilen und der Originalverpackung."
+    },
+    "returnProcess": {
+    "title": "Rückgabeprozess",
+    "description": "Kontaktieren Sie unseren Kundenservice, um den Rückgabeprozess zu starten."
+    },
+    "refunds": {
+    "title": "Rückerstattungen",
+    "description": "Rückerstattungen werden nach Erhalt und Überprüfung des zurückgesendeten Produkts bearbeitet."
+    }
+    },
+    "shipping": {
+    "title": "Versandinformationen",
+    "subtitle": "Details zu Lieferung und Versand",
+    "lastUpdated": "Zuletzt aktualisiert:",
+    "lastUpdatedDate": "12. September 2025",
+    "introduction": "Wichtige Informationen zu unseren Liefer- und Versanddiensten.",
+    "shippingMethods": {
+    "title": "Versandmethoden",
+    "description": "Alle Produkte werden über Amazon mit Standard- oder Prime-Versand versendet."
+    },
+    "deliveryTimes": {
+    "title": "Lieferzeiten",
+    "description": "Die Lieferzeiten variieren je nach Standort, normalerweise zwischen 1 und 3 Werktagen."
+    },
+    "shippingCosts": {
+    "title": "Versandkosten",
+    "description": "Die Versandkosten werden automatisch bei Amazon basierend auf Ihrem Standort berechnet."
+    },
+    "tracking": {
+    "title": "Sendung verfolgen",
+    "description": "Sie erhalten eine Sendungsnummer, um den Status Ihres Pakets zu verfolgen."
+    }
+    },
+    "warranty": {
+    "title": "Garantie",
+    "subtitle": "Informationen zu Produktgarantien",
+    "lastUpdated": "Zuletzt aktualisiert:",
+    "lastUpdatedDate": "12. September 2025",
+    "introduction": "Alle unsere Produkte enthalten die Herstellergarantie und zusätzlichen Schutz.",
+    "manufacturerWarranty": {
+    "title": "Herstellergarantie",
+    "description": "Alle Produkte haben die Standard-Herstellergarantie, normalerweise 2 Jahre."
+    },
+    "amazonProtection": {
+    "title": "Amazon A-Z Garantie",
+    "description": "Alle Produkte sind durch die Amazon A-Z Garantie geschützt."
+    },
+    "warrantyCoverage": {
+    "title": "Garantieabdeckung",
+    "description": "Die Garantie deckt Herstellungsfehler und technische Störungen ab, die nicht vom Benutzer verursacht wurden."
+    },
+    "warrantyClaims": {
+    "title": "Garantieansprüche",
+    "description": "Für Garantieansprüche kontaktieren Sie bitte direkt Amazon oder den Hersteller."
+    }
+    },
+    "about": {
+    "title": "Über uns",
+    "subtitle": "Mehr Informationen über unser Unternehmen",
+    "lastUpdated": "Zuletzt aktualisiert:",
+    "lastUpdatedDate": "12. September 2025",
+    "introduction": "Wir sind spezialisiert auf hochwertige Produkte für Enthusiasten und Profis.",
+    "mission": {
+    "title": "Unsere Mission",
+    "description": "Zugang zu hochwertigen Produkten, modernsten Technologien und Experten-Support für Enthusiasten und Profis bieten."
+    },
+    "values": {
+    "title": "Unsere Werte",
+    "description": "Einfachheit, Qualität, persönlicher Support und Vertrauen sind die Säulen unseres Service."
+    },
+    "team": {
+    "title": "Unser Team",
+    "description": "Wir haben Produkt- und Kundenservice-Experten, spezialisiert auf Enthusiasten und Profis."
+    },
+    "trustSignals": {
+    "amazonPartner": "Offizieller Amazon Partner",
+    "securePayment": "100% sichere Zahlung",
+    "fastDelivery": "Schnelle Lieferung",
+    "customerSupport": "Kundenservice 24/7"
+    },
+    "trustSignalsTitle": "Warum uns vertrauen?",
+    "trustSignalsSubtitle": "Ihr Vertrauen ist unser wertvollstes Gut",
+    "contact": {
+    "title": "Kontaktieren Sie uns",
+    "subtitle": "Wir sind da, um Ihnen bei all Ihren Fragen zu helfen",
+    "email": "E-Mail",
+    "phone": "Telefon",
+    "responseTime": "Antwortzeit",
+    "button": "Kontakt aufnehmen"
+    },
+    "contactTitle": "Kontaktieren Sie uns",
+    "contactSubtitle": "Wir sind da, um Ihnen bei all Ihren Fragen zu helfen"
+    },
+    "contact": {
+    "title": "Kontakt",
+    "subtitle": "Kontaktieren Sie uns",
+    "lastUpdated": "Zuletzt aktualisiert:",
+    "lastUpdatedDate": "12. September 2025",
+    "introduction": "Wir sind da, um Ihnen bei all Ihren Fragen zu helfen.",
+    "responseTime": {
+    "title": "Antwortzeit",
+    "description": "Wir beantworten alle Anfragen innerhalb von 24 Stunden."
+    }
+    },
+    "features": {
+    "expertReviews": {
+    "enabled": true,
+    "message": "Expertenbewertungen und detaillierte Tests"
+    },
+    "priceComparison": {
+    "enabled": true,
+    "message": "Echtzeit-Preisvergleich"
+    },
+    "buyingGuides": {
+    "enabled": true,
+    "message": "Detaillierte Kaufberatung"
+    }
+    },
+    "author": {
+    "publishedOn": "Veröffentlicht am",
+    "updatedOn": "Aktualisiert am"
+    }
+    }
