@@ -11,7 +11,9 @@ const productsDirectory = path.join(process.cwd(), 'data/products');
 const isPublished = (item: { publish?: boolean; publishAt?: string }): boolean => {
   if (!item) return false;
 
-  // Explicit false always hides the entry
+  // Manual override: explicit true means publish immediately
+  if (item.publish === true) return true;
+
   if (item.publish === false) return false;
 
   if (item.publishAt) {
@@ -21,7 +23,6 @@ const isPublished = (item: { publish?: boolean; publishAt?: string }): boolean =
     }
   }
 
-  // Default to published (covers publish === true or undefined)
   return true;
 };
 

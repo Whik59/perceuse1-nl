@@ -68,6 +68,7 @@ async function processPublish() {
       // Also revalidate homepage, listing pages, and the sitemap
       revalidatePath('/');
       revalidatePath('/categories');
+      revalidatePath('/products');
       revalidatePath('/sitemap.xml');
       
       // Clear relevant cache entries to ensure fresh data
