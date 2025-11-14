@@ -9,6 +9,7 @@ export const getS3ImageUrl = (imagePath: string, size?: 'thumb' | 'large'): stri
     return imagePath; // Return original path as fallback
   }
   
+  
   // If imagePath already includes the full URL, return it
   if (imagePath.startsWith('http')) {
     return imagePath;
