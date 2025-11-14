@@ -1,0 +1,46 @@
+{
+  "productId": "B0BDK9X2ZC",
+  "name": "AirPods Pro - 2nd generation",
+  "slug": "airpods-pro-2nd-generation",
+  "description": "APPLE AIRPODS PRO (2ND GENERATION) AURICULARES INALÁMBRICO DENTRO DE OÍDO LLAMADAS/MÚSICA BLUETOOTH BLANCO",
+  "shortDescription": "AirPods Pro - 2nd generation",
+  "price": "297,80",
+  "compareAtPrice": 342,
+  "images": [
+    "https://m.media-amazon.com/images/I/61D7V464vaL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/610jC6Z6yUL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/51by3xIN0AL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/51+CCT9xmkL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/51SWYwvaW6L._AC_SL1500_.jpg"
+  ],
+  "videos": [],
+  "category": "Apple Kopfhörer",
+  "tags": [
+    "besuche den apple-store",
+    "apple kopfhörer"
+  ],
+  "amazonUrl": "https://amazon.de/dp/B0BDK9X2ZC/?tag=clickclickh0b-21",
+  "amazonASIN": "B0BDK9X2ZC",
+  "affiliateId": "clickclickh0b-21",
+  "originalAmazonTitle": "AirPods Pro - 2nd generation",
+  "amazonPrice": "297,80€",
+  "amazonRating": 4.7,
+  "amazonReviewCount": 5,
+  "brand": "Besuche den Apple-Store",
+  "seo": {
+    "title": "",
+    "description": "",
+    "keywords": []
+  },
+  "reviews": {
+    "averageRating": 4.7,
+    "totalReviews": 5,
+    "breakdown": {
+      "1": 2,
+      "2": 3,
+      "3": 10,
+      "4": 25,
+      "5": 60
+    }
+  }
+}

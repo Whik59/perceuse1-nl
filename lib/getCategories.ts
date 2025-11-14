@@ -5,7 +5,7 @@ import { memoryCache, CACHE_KEYS } from './cache';
 
 const categoriesFilePath = path.join(process.cwd(), 'data/categories.json');
 
-// Publishing is now unconditional – keep this helper for backward compatibility
+// Publishing is unconditional now; this helper remains for compatibility
 const isPublished = () => true;
 
 export const getCategories = async (includeUnpublished = false): Promise<Category[]> => {
@@ -43,8 +43,6 @@ export const getCategories = async (includeUnpublished = false): Promise<Categor
         description: rawCategory.description,
         name: rawCategory.name,
         subcategories: rawCategory.subcategories || [],
-        publish: rawCategory.publish,
-        publishAt: rawCategory.publishAt,
       };
 
       categories.push(mainCategory);
@@ -60,8 +58,6 @@ export const getCategories = async (includeUnpublished = false): Promise<Categor
             level: 1,
             description: subcat.description,
             name: subcat.name,
-            publish: subcat.publish,
-            publishAt: subcat.publishAt,
           };
           categories.push(subcategory);
         });
@@ -74,7 +70,7 @@ export const getCategories = async (includeUnpublished = false): Promise<Categor
     if (includeUnpublished) {
       return categories;
     }
-    return categories.filter(isPublished);
+    return categories.filter(() => isPublished());
   } catch (error) {
     console.error('Error fetching categories:', error);
     return []; // Return empty array on error
@@ -87,7 +83,7 @@ export const getCategoryBySlug = (slug: string, includeUnpublished = false): Cat
   const cached = memoryCache.get<Category>(cacheKey);
   if (cached) {
     // Check publish status if not including unpublished
-    if (!includeUnpublished && !isPublished(cached)) {
+    if (!includeUnpublished && !isPublished()) {
       return null;
     }
     return cached;
@@ -117,8 +113,6 @@ export const getCategoryBySlug = (slug: string, includeUnpublished = false): Cat
         description: rawCategory.description,
         name: rawCategory.name,
         subcategories: rawCategory.subcategories || [],
-        publish: rawCategory.publish,
-        publishAt: rawCategory.publishAt,
       };
 
       categories.push(mainCategory);
@@ -134,8 +128,6 @@ export const getCategoryBySlug = (slug: string, includeUnpublished = false): Cat
             level: 1,
             description: subcat.description,
             name: subcat.name,
-            publish: subcat.publish,
-            publishAt: subcat.publishAt,
           };
           categories.push(subcategory);
         });
@@ -146,7 +138,7 @@ export const getCategoryBySlug = (slug: string, includeUnpublished = false): Cat
     const category = categories.find(cat => cat.slug === slug) || null;
     
     // Check publish status
-    if (category && !includeUnpublished && !isPublished(category)) {
+    if (category && !includeUnpublished && !isPublished()) {
       return null;
     }
     

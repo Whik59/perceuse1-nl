@@ -1,0 +1,42 @@
+{
+  "productId": "B0D7MNX9Y5",
+  "name": "Bestseller",
+  "slug": "bestseller",
+  "description": "Anders als bei herkömmlichen runden Ohrhörern beruht das Design der EarPods auf der Geometrie des Ohrs. Deshalb passen sie mehr Menschen als jeder andere Ohrhörer. | Die Lautsprecher in den EarPods sind so konstruiert, dass sie Klangverluste minimieren und die Klangausgabe maximieren – so bekommst du hochwertigen Sound. | Die EarPods mit Lightning Connector haben eine integrierte Fernbedienung, mit der du per Knopfdruck die Lautstärke anpassen, die Wiedergabe von Musik und Videos steuern und Anrufe annehmen oder beenden kannst. | Besserer Schutz vor Schweiß und Wasser | Wiedergabe von Musik und Videos steuern",
+  "shortDescription": "Bestseller",
+  "price": "16,49",
+  "compareAtPrice": 18,
+  "images": [
+    "https://images-na.ssl-images-amazon.com/images/G/01/x-locale/common/grey-pixel.gif"
+  ],
+  "videos": [],
+  "category": "Kopfhörer mit Lightning-Anschluss",
+  "tags": [
+    "besuche den apple-store",
+    "kopfhörer mit lightning-anschluss"
+  ],
+  "amazonUrl": "https://amazon.de/dp/B0D7MNX9Y5/?tag=clickclickh0b-21",
+  "amazonASIN": "B0D7MNX9Y5",
+  "affiliateId": "clickclickh0b-21",
+  "originalAmazonTitle": "Bestseller",
+  "amazonPrice": "16,49€",
+  "amazonRating": 4.6,
+  "amazonReviewCount": 15,
+  "brand": "Besuche den Apple-Store",
+  "seo": {
+    "title": "",
+    "description": "",
+    "keywords": []
+  },
+  "reviews": {
+    "averageRating": 4.6,
+    "totalReviews": 15,
+    "breakdown": {
+      "1": 2,
+      "2": 3,
+      "3": 10,
+      "4": 25,
+      "5": 60
+    }
+  }
+}

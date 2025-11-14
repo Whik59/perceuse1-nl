@@ -1,0 +1,46 @@
+{
+  "productId": "B09S3VWMX6",
+  "name": "Exklusiv bei Amazon",
+  "slug": "exklusiv-bei-amazon",
+  "description": "40mm dynamische Neodymium-Magnettreiber liefern hochwertigen Sound, perfekt für Studiomonitoring, Podcasting und privates Hören | Um 180-Grad rotierbarer Rahmen, skalierbare Teleskoparme aus rostfreiem Stahl, Lederpolsterung und flexibler Kopfbügel für einen perfekten Sitz und bequemes Hören über Stunden | Impedanz von 32Ω und 95dB Empfindlichkeit garantiert Kompatibilität mit einer großen Bandbreite an Zubehör | Festverdrahtetes 2.7m Kabel für eine sichere Verbindung, verbinde Tablets und Smartphones,6.3mm Adapter für professionelles Audiozubehör wie Mischpulte, Audioschnittstellen und Digitalpianos | Perfekt für Musik,Filme,Audiobücher,Podcasts,Studio-Recording und Monitoring,kompatibel mit iPhone,Android,PlayStation und mehr",
+  "shortDescription": "Exklusiv bei Amazon",
+  "price": "39,99",
+  "compareAtPrice": 45,
+  "images": [
+    "https://m.media-amazon.com/images/I/71V7tJ98roL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/7135lVJTo+L._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/81gb5RaW9aL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/71RPqYfKWtL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/81u-TTvXleL._AC_SL1500_.jpg"
+  ],
+  "videos": [],
+  "category": "Studiokopfhörer",
+  "tags": [
+    "besuche den m-audio-store",
+    "studiokopfhörer"
+  ],
+  "amazonUrl": "https://amazon.de/dp/B09S3VWMX6/?tag=clickclickh0b-21",
+  "amazonASIN": "B09S3VWMX6",
+  "affiliateId": "clickclickh0b-21",
+  "originalAmazonTitle": "Exklusiv bei Amazon",
+  "amazonPrice": "39,99€",
+  "amazonRating": 4.5,
+  "amazonReviewCount": 1,
+  "brand": "Besuche den M-Audio-Store",
+  "seo": {
+    "title": "",
+    "description": "",
+    "keywords": []
+  },
+  "reviews": {
+    "averageRating": 4.5,
+    "totalReviews": 1,
+    "breakdown": {
+      "1": 2,
+      "2": 3,
+      "3": 10,
+      "4": 25,
+      "5": 60
+    }
+  }
+}
