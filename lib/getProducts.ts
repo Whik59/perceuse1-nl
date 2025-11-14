@@ -7,21 +7,8 @@ import { siteConfig } from './config';
 
 const productsDirectory = path.join(process.cwd(), 'data/products');
 
-// Helper to check if an item is published
-const isPublished = (item: { publish?: boolean; publishAt?: string }): boolean => {
-  if (!item) return false;
-
-  if (item.publish === false) return false;
-
-  if (item.publishAt) {
-    const publishTime = new Date(item.publishAt).getTime();
-    if (!Number.isNaN(publishTime) && publishTime > Date.now()) {
-      return false;
-    }
-  }
-
-  return true;
-};
+// Helper to check if an item is published (publishing is unconditional now)
+const isPublished = () => true;
 
 // Cache products list for 10 minutes (reduces CPU significantly)
 export const getProducts = (includeUnpublished = false): Product[] => {

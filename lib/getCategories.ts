@@ -5,21 +5,8 @@ import { memoryCache, CACHE_KEYS } from './cache';
 
 const categoriesFilePath = path.join(process.cwd(), 'data/categories.json');
 
-// Helper to check if an item is published
-const isPublished = (item: { publish?: boolean; publishAt?: string }): boolean => {
-  if (!item) return false;
-
-  if (item.publish === false) return false;
-
-  if (item.publishAt) {
-    const publishTime = new Date(item.publishAt).getTime();
-    if (!Number.isNaN(publishTime) && publishTime > Date.now()) {
-      return false;
-    }
-  }
-
-  return true;
-};
+// Publishing is now unconditional – keep this helper for backward compatibility
+const isPublished = () => true;
 
 export const getCategories = async (includeUnpublished = false): Promise<Category[]> => {
   // Check cache first (reduces CPU significantly)

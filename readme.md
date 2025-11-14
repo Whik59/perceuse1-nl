@@ -23,7 +23,7 @@ python scripts/ai_category_enhancer.py --language french --all
 
 python scripts/generate_logo.py "canapé" "france" --english-keyword "sofa"
 
-npx tsx scripts/schedule-publish.ts --resetSchedule true --startDate "2025-11-10T08:00:00Z" --dailyCategories 5 --dailyProducts 50 --intervalMinutes 0
+python scripts/remove_publish_flags.py
 
 
 
