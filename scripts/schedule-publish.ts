@@ -49,6 +49,7 @@ const DAILY_CATEGORIES = parseInt(getArg('dailyCategories', '5'), 10);
 const DAILY_PRODUCTS = parseInt(getArg('dailyProducts', '50'), 10);
 const INTERVAL_MINUTES = parseInt(getArg('intervalMinutes', '0'), 10); // 0 = publish all daily items at once
 const DRY_RUN = getArg('dryRun', 'false').toLowerCase() === 'true';
+const RESET_EXISTING_SCHEDULE = getArg('resetSchedule', 'false').toLowerCase() === 'true';
 const OVERWRITE_PUBLISH_DATES = getArg('overwritePublishDates', 'true').toLowerCase() !== 'false';
 
 function isoAt(date: Date): string {
@@ -131,6 +132,20 @@ async function main() {
 
   // 1) Collect categories from categories.json (main + subcategories)
   const categoriesRoot = readJson<any[]>(categoriesJsonPath) || [];
+  if (RESET_EXISTING_SCHEDULE) {
+    categoriesRoot.forEach((cat) => {
+      if (!cat) return;
+      cat.publish = false;
+      cat.publishAt = undefined;
+      if (Array.isArray(cat.subcategories)) {
+        cat.subcategories.forEach((sub: any) => {
+          if (!sub) return;
+          sub.publish = false;
+          sub.publishAt = undefined;
+        });
+      }
+    });
+  }
   const flatCategories: { slug: string; isSub?: boolean }[] = [];
   for (const cat of categoriesRoot) {
     if (cat && typeof cat.slug === 'string') flatCategories.push({ slug: cat.slug });
@@ -160,6 +175,12 @@ async function main() {
       } else if (entry.isFile() && entry.name.endsWith('.json')) {
         const data = readJson<any>(fullPath);
         if (!data) continue;
+
+        if (RESET_EXISTING_SCHEDULE) {
+          data.publish = false;
+          data.publishAt = undefined;
+          if (!DRY_RUN) writeJson(fullPath, data);
+        }
         
         // Filter: Only include products with more than 800 reviews (same as getProducts.ts)
         const reviewCount = parseInt(String(data.amazonReviewCount || data.reviews?.totalReviews || 0));
