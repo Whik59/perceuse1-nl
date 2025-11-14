@@ -14,7 +14,7 @@ const BASE_URL = getBaseUrl();
 export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   // 1. Get all published products and categories
   const products = getProducts();
-  const categories = await getCategories(true);
+  const categories = await getCategories();
 
   // 2. Create sitemap entries for products
   const productEntries: MetadataRoute.Sitemap = products.map((product) => ({
