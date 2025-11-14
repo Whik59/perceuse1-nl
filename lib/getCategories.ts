@@ -9,9 +9,6 @@ const categoriesFilePath = path.join(process.cwd(), 'data/categories.json');
 const isPublished = (item: { publish?: boolean; publishAt?: string }): boolean => {
   if (!item) return false;
 
-  // Explicit true should override future publishAt (manual override)
-  if (item.publish === true) return true;
-
   if (item.publish === false) return false;
 
   if (item.publishAt) {
