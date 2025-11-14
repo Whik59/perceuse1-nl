@@ -11,7 +11,7 @@
         "categoryNameCanonical": "In-Ear Kopfhörer",
         "description": "Kleine Kopfhörer, die direkt im Gehörgang sitzen und eine gute Geräuschisolierung bieten.",
         "publish": true,
-        "publishAt": "2025-11-08T08:00:00.000Z"
+        "publishAt": "2025-11-12T08:00:00.000Z"
       },
       {
         "slug": "over-ear-kopfhoerer",
@@ -19,7 +19,7 @@
         "categoryNameCanonical": "Over-Ear Kopfhörer",
         "description": "Große Kopfhörer, die das gesamte Ohr umschließen und für maximalen Komfort und Klangqualität sorgen.",
         "publish": true,
-        "publishAt": "2025-11-08T08:00:00.000Z"
+        "publishAt": "2025-11-12T08:00:00.000Z"
       },
       {
         "slug": "on-ear-kopfhoerer",
@@ -27,7 +27,7 @@
         "categoryNameCanonical": "On-Ear Kopfhörer",
         "description": "Kopfhörer, die auf den Ohren aufliegen und einen Kompromiss zwischen Portabilität und Klang bieten.",
         "publish": true,
-        "publishAt": "2025-11-08T08:00:00.000Z"
+        "publishAt": "2025-11-12T08:00:00.000Z"
       },
       {
         "slug": "open-ear-kopfhoerer",
@@ -35,7 +35,7 @@
         "categoryNameCanonical": "Open-Ear Kopfhörer",
         "description": "Kopfhörer, die den Gehörgang frei lassen, um Umgebungsgeräusche wahrnehmen zu können.",
         "publish": true,
-        "publishAt": "2025-11-08T08:00:00.000Z"
+        "publishAt": "2025-11-12T08:00:00.000Z"
       },
       {
         "slug": "true-wireless-earbuds",
@@ -43,7 +43,7 @@
         "categoryNameCanonical": "True-Wireless Earbuds",
         "description": "Vollständig kabellose In-Ear-Kopfhörer ohne Verbindungskabel zwischen den beiden Ohrstöpseln.",
         "publish": true,
-        "publishAt": "2025-11-08T08:00:00.000Z"
+        "publishAt": "2025-11-13T08:00:00.000Z"
       },
       {
         "slug": "knochenschall-kopfhoerer",
@@ -51,11 +51,11 @@
         "categoryNameCanonical": "Knochenschall-Kopfhörer",
         "description": "Übertragen den Schall durch Vibrationen auf die Wangenknochen, ideal für Sportler und Personen mit Hörproblemen.",
         "publish": true,
-        "publishAt": "2025-11-08T08:00:00.000Z"
+        "publishAt": "2025-11-13T08:00:00.000Z"
       }
     ],
     "publish": true,
-    "publishAt": "2025-11-08T08:00:00.000Z"
+    "publishAt": "2025-11-12T08:00:00.000Z"
   },
   {
     "slug": "kopfhoerer-nach-konnektivitaet",
@@ -69,7 +69,7 @@
         "categoryNameCanonical": "Bluetooth Kopfhörer",
         "description": "Kabellose Kopfhörer, die sich über Bluetooth mit Geräten wie Smartphones und Laptops verbinden.",
         "publish": true,
-        "publishAt": "2025-11-09T08:00:00.000Z"
+        "publishAt": "2025-11-13T08:00:00.000Z"
       },
       {
         "slug": "kopfhoerer-wireless",
@@ -77,7 +77,7 @@
         "categoryNameCanonical": "Wireless Kopfhörer",
         "description": "Allgemeine Kategorie für alle Kopfhörer ohne Kabel, einschließlich Bluetooth und Funktechnologie.",
         "publish": true,
-        "publishAt": "2025-11-09T08:00:00.000Z"
+        "publishAt": "2025-11-13T08:00:00.000Z"
       },
       {
         "slug": "kopfhoerer-mit-kabel",
@@ -85,7 +85,7 @@
         "categoryNameCanonical": "Kopfhörer mit Kabel",
         "description": "Traditionelle Kopfhörer, die eine physische Kabelverbindung für eine stabile und verlustfreie Audioübertragung nutzen.",
         "publish": true,
-        "publishAt": "2025-11-09T08:00:00.000Z"
+        "publishAt": "2025-11-14T08:00:00.000Z"
       },
       {
         "slug": "kopfhoerer-mit-usb-c",
@@ -93,7 +93,7 @@
         "categoryNameCanonical": "Kopfhörer mit USB-C",
         "description": "Kabelgebundene Kopfhörer mit einem USB-C-Anschluss, kompatibel mit modernen Smartphones und Laptops.",
         "publish": true,
-        "publishAt": "2025-11-09T08:00:00.000Z"
+        "publishAt": "2025-11-14T08:00:00.000Z"
       },
       {
         "slug": "kopfhoerer-mit-klinkenanschluss",
@@ -101,7 +101,7 @@
         "categoryNameCanonical": "Kopfhörer mit Klinkenanschluss",
         "description": "Klassische Kopfhörer mit einem 3,5-mm-Klinkenstecker für eine breite Kompatibilität mit Audiogeräten.",
         "publish": true,
-        "publishAt": "2025-11-09T08:00:00.000Z"
+        "publishAt": "2025-11-14T08:00:00.000Z"
       },
       {
         "slug": "kopfhoerer-mit-lightning-anschluss",
@@ -109,11 +109,11 @@
         "categoryNameCanonical": "Kopfhörer mit Lightning-Anschluss",
         "description": "Speziell für Apple-Geräte wie iPhones und iPads entwickelte Kopfhörer mit Lightning-Stecker.",
         "publish": true,
-        "publishAt": "2025-11-09T08:00:00.000Z"
+        "publishAt": "2025-11-14T08:00:00.000Z"
       }
     ],
     "publish": true,
-    "publishAt": "2025-11-09T08:00:00.000Z"
+    "publishAt": "2025-11-13T08:00:00.000Z"
   },
   {
     "slug": "kopfhoerer-nach-funktionen",
@@ -127,7 +127,7 @@
         "categoryNameCanonical": "Kopfhörer Noise Cancelling",
         "description": "Kopfhörer mit aktiver Geräuschunterdrückung (ANC) zur Reduzierung von Umgebungsgeräuschen.",
         "publish": true,
-        "publishAt": "2025-11-10T08:00:00.000Z"
+        "publishAt": "2025-11-15T08:00:00.000Z"
       },
       {
         "slug": "kopfhoerer-mit-mikrofon",
@@ -135,7 +135,7 @@
         "categoryNameCanonical": "Kopfhörer mit Mikrofon",
         "description": "Headsets mit integriertem Mikrofon für Telefonate, Online-Meetings und Gaming.",
         "publish": true,
-        "publishAt": "2025-11-10T08:00:00.000Z"
+        "publishAt": "2025-11-15T08:00:00.000Z"
       },
       {
         "slug": "wasserfeste-kopfhoerer",
@@ -143,7 +143,7 @@
         "categoryNameCanonical": "Wasserfeste Kopfhörer",
         "description": "Kopfhörer mit IPX-Zertifizierung, die gegen Wasser und Schweiß geschützt sind, ideal für Sport.",
         "publish": true,
-        "publishAt": "2025-11-10T08:00:00.000Z"
+        "publishAt": "2025-11-15T08:00:00.000Z"
       },
       {
         "slug": "faltbare-kopfhoerer",
@@ -151,7 +151,7 @@
         "categoryNameCanonical": "Faltbare Kopfhörer",
         "description": "Kompakte Kopfhörer, die sich zusammenfalten lassen und somit ideal für Reisen und unterwegs sind.",
         "publish": true,
-        "publishAt": "2025-11-10T08:00:00.000Z"
+        "publishAt": "2025-11-15T08:00:00.000Z"
       },
       {
         "slug": "kopfhoerer-mit-lautstaerkeregelung",
@@ -159,7 +159,7 @@
         "categoryNameCanonical": "Kopfhörer mit Lautstärkeregelung",
         "description": "Modelle mit integrierten Tasten oder Touch-Bedienung zur einfachen Steuerung der Lautstärke.",
         "publish": true,
-        "publishAt": "2025-11-10T08:00:00.000Z"
+        "publishAt": "2025-11-15T08:00:00.000Z"
       },
       {
         "slug": "kopfhoerer-mit-abnehmbarem-kabel",
@@ -167,7 +167,7 @@
         "categoryNameCanonical": "Kopfhörer mit abnehmbarem Kabel",
         "description": "Ermöglicht den einfachen Austausch des Kabels bei Defekt oder für unterschiedliche Anschlussarten.",
         "publish": true,
-        "publishAt": "2025-11-10T08:00:00.000Z"
+        "publishAt": "2025-11-16T08:00:00.000Z"
       },
       {
         "slug": "kopfhoerer-smart-funktionen",
@@ -175,11 +175,11 @@
         "categoryNameCanonical": "Kopfhörer mit Smart-Funktionen",
         "description": "Intelligente Kopfhörer mit Funktionen wie Sprachassistenten, Trageerkennung und App-Steuerung.",
         "publish": true,
-        "publishAt": "2025-11-11T08:00:00.000Z"
+        "publishAt": "2025-11-16T08:00:00.000Z"
       }
     ],
     "publish": true,
-    "publishAt": "2025-11-10T08:00:00.000Z"
+    "publishAt": "2025-11-14T08:00:00.000Z"
   },
   {
     "slug": "kopfhoerer-nach-verwendung",
@@ -193,7 +193,7 @@
         "categoryNameCanonical": "Kopfhörer Gaming",
         "description": "Speziell für Gamer entwickelte Headsets mit Surround-Sound, klarem Mikrofon und hohem Tragekomfort.",
         "publish": true,
-        "publishAt": "2025-11-11T08:00:00.000Z"
+        "publishAt": "2025-11-16T08:00:00.000Z"
       },
       {
         "slug": "kopfhoerer-sport",
@@ -201,7 +201,7 @@
         "categoryNameCanonical": "Kopfhörer Sport",
         "description": "Schweiß- und wasserresistente Kopfhörer mit sicherem Sitz für Workouts und sportliche Aktivitäten.",
         "publish": true,
-        "publishAt": "2025-11-11T08:00:00.000Z"
+        "publishAt": "2025-11-16T08:00:00.000Z"
       },
       {
         "slug": "kopfhoerer-schwimmen",
@@ -209,7 +209,7 @@
         "categoryNameCanonical": "Kopfhörer zum Schwimmen",
         "description": "Vollständig wasserdichte Kopfhörer, oft mit integriertem MP3-Player, für den Einsatz im Wasser.",
         "publish": true,
-        "publishAt": "2025-11-11T08:00:00.000Z"
+        "publishAt": "2025-11-17T08:00:00.000Z"
       },
       {
         "slug": "kopfhoerer-tv",
@@ -217,7 +217,7 @@
         "categoryNameCanonical": "Kopfhörer für TV",
         "description": "Kabellose Kopfhörer mit geringer Latenz für ein ungestörtes Fernseherlebnis ohne Tonverzögerung.",
         "publish": true,
-        "publishAt": "2025-11-11T08:00:00.000Z"
+        "publishAt": "2025-11-17T08:00:00.000Z"
       },
       {
         "slug": "kopfhoerer-smartphone",
@@ -225,7 +225,7 @@
         "categoryNameCanonical": "Kopfhörer für Smartphone",
         "description": "Vielseitige Kopfhörer, die für den mobilen Einsatz mit dem Handy optimiert sind, oft mit Mikrofon.",
         "publish": true,
-        "publishAt": "2025-11-11T08:00:00.000Z"
+        "publishAt": "2025-11-17T08:00:00.000Z"
       },
       {
         "slug": "kopfhoerer-fuer-kinder",
@@ -233,7 +233,7 @@
         "categoryNameCanonical": "Kopfhörer für Kinder",
         "description": "Robuste Kopfhörer mit Lautstärkebegrenzung zum Schutz des empfindlichen Gehörs von Kindern.",
         "publish": true,
-        "publishAt": "2025-11-12T08:00:00.000Z"
+        "publishAt": "2025-11-17T08:00:00.000Z"
       },
       {
         "slug": "kopfhoerer-fuer-toniebox",
@@ -241,7 +241,7 @@
         "categoryNameCanonical": "Kopfhörer für Toniebox",
         "description": "Kinderfreundliche Kopfhörer, die speziell für die Verwendung mit der Toniebox entwickelt wurden.",
         "publish": true,
-        "publishAt": "2025-11-12T08:00:00.000Z"
+        "publishAt": "2025-11-17T08:00:00.000Z"
       },
       {
         "slug": "kopfhoerer-fuer-reisen",
@@ -249,7 +249,7 @@
         "categoryNameCanonical": "Kopfhörer für Reisen",
         "description": "Leichte, faltbare Modelle, oft mit Noise Cancelling und langer Akkulaufzeit, ideal für unterwegs.",
         "publish": true,
-        "publishAt": "2025-11-12T08:00:00.000Z"
+        "publishAt": "2025-11-18T08:00:00.000Z"
       },
       {
         "slug": "kopfhoerer-fuer-skihelm",
@@ -257,7 +257,7 @@
         "categoryNameCanonical": "Kopfhörer für Skihelm",
         "description": "Flache, helmkompatible Audio-Systeme für Musik und Kommunikation beim Skifahren und Snowboarden.",
         "publish": true,
-        "publishAt": "2025-11-12T08:00:00.000Z"
+        "publishAt": "2025-11-18T08:00:00.000Z"
       },
       {
         "slug": "studiokopfhoerer",
@@ -265,11 +265,11 @@
         "categoryNameCanonical": "Studiokopfhörer",
         "description": "Professionelle Kopfhörer mit neutraler Klangwiedergabe für Musikproduktion, Mixing und Mastering.",
         "publish": true,
-        "publishAt": "2025-11-12T08:00:00.000Z"
+        "publishAt": "2025-11-18T08:00:00.000Z"
       }
     ],
     "publish": true,
-    "publishAt": "2025-11-11T08:00:00.000Z"
+    "publishAt": "2025-11-16T08:00:00.000Z"
   },
   {
     "slug": "kopfhoerer-nach-marke",
@@ -283,7 +283,7 @@
         "categoryNameCanonical": "Sony Kopfhörer",
         "description": "Entdecken Sie Kopfhörer von Sony, bekannt für branchenführendes Noise Cancelling und hohe Audioqualität.",
         "publish": true,
-        "publishAt": "2025-11-12T08:00:00.000Z"
+        "publishAt": "2025-11-18T08:00:00.000Z"
       },
       {
         "slug": "bose-kopfhoerer",
@@ -291,7 +291,7 @@
         "categoryNameCanonical": "Bose Kopfhörer",
         "description": "Finden Sie Kopfhörer von Bose, ein Pionier im Bereich der aktiven Geräuschunterdrückung und des Premium-Klangs.",
         "publish": true,
-        "publishAt": "2025-11-13T08:00:00.000Z"
+        "publishAt": "2025-11-19T08:00:00.000Z"
       },
       {
         "slug": "sennheiser-kopfhoerer",
@@ -299,7 +299,7 @@
         "categoryNameCanonical": "Sennheiser Kopfhörer",
         "description": "Kopfhörer von Sennheiser, die deutsche Ingenieurskunst mit herausragender Klangtreue verbinden.",
         "publish": true,
-        "publishAt": "2025-11-13T08:00:00.000Z"
+        "publishAt": "2025-11-19T08:00:00.000Z"
       },
       {
         "slug": "jbl-kopfhoerer",
@@ -307,7 +307,7 @@
         "categoryNameCanonical": "JBL Kopfhörer",
         "description": "Erleben Sie den charakteristischen JBL Signature Sound mit einer breiten Auswahl an Kopfhörern für jeden Lebensstil.",
         "publish": true,
-        "publishAt": "2025-11-13T08:00:00.000Z"
+        "publishAt": "2025-11-19T08:00:00.000Z"
       },
       {
         "slug": "apple-kopfhoerer",
@@ -315,7 +315,7 @@
         "categoryNameCanonical": "Apple Kopfhörer",
         "description": "Entdecken Sie Apple AirPods und Beats Kopfhörer, die nahtlos in das Apple-Ökosystem integriert sind.",
         "publish": true,
-        "publishAt": "2025-11-13T08:00:00.000Z"
+        "publishAt": "2025-11-19T08:00:00.000Z"
       },
       {
         "slug": "beats-kopfhoerer",
@@ -323,7 +323,7 @@
         "categoryNameCanonical": "Beats Kopfhörer",
         "description": "Kopfhörer von Beats by Dr. Dre, bekannt für ihr ikonisches Design und einen kraftvollen, bassbetonten Klang.",
         "publish": true,
-        "publishAt": "2025-11-13T08:00:00.000Z"
+        "publishAt": "2025-11-19T08:00:00.000Z"
       },
       {
         "slug": "anker-soundcore-kopfhoerer",
@@ -331,7 +331,7 @@
         "categoryNameCanonical": "Anker Soundcore Kopfhörer",
         "description": "Kopfhörer von Anker Soundcore, die ein hervorragendes Preis-Leistungs-Verhältnis und moderne Features bieten.",
         "publish": true,
-        "publishAt": "2025-11-13T08:00:00.000Z"
+        "publishAt": "2025-11-20T08:00:00.000Z"
       },
       {
         "slug": "jabra-kopfhoerer",
@@ -339,7 +339,7 @@
         "categoryNameCanonical": "Jabra Kopfhörer",
         "description": "Finden Sie Jabra Kopfhörer, die für exzellente Gesprächsqualität und zuverlässige kabellose Verbindungen bekannt sind.",
         "publish": true,
-        "publishAt": "2025-11-13T08:00:00.000Z"
+        "publishAt": "2025-11-20T08:00:00.000Z"
       },
       {
         "slug": "teufel-kopfhoerer",
@@ -347,7 +347,7 @@
         "categoryNameCanonical": "Teufel Kopfhörer",
         "description": "Kopfhörer der Berliner Audioschmiede Teufel, die für kraftvollen und präzisen Sound stehen.",
         "publish": true,
-        "publishAt": "2025-11-14T08:00:00.000Z"
+        "publishAt": "2025-11-20T08:00:00.000Z"
       },
       {
         "slug": "beyerdynamic-kopfhoerer",
@@ -355,7 +355,7 @@
         "categoryNameCanonical": "Beyerdynamic Kopfhörer",
         "description": "Entdecken Sie hochwertige Kopfhörer von Beyerdynamic, handgefertigt in Deutschland und geschätzt von Profis.",
         "publish": true,
-        "publishAt": "2025-11-14T08:00:00.000Z"
+        "publishAt": "2025-11-20T08:00:00.000Z"
       },
       {
         "slug": "audio-technica-kopfhoerer",
@@ -363,7 +363,7 @@
         "categoryNameCanonical": "Audio-Technica Kopfhörer",
         "description": "Professionelle und audiophile Kopfhörer von Audio-Technica mit detailreichem und klarem Klang.",
         "publish": true,
-        "publishAt": "2025-11-14T08:00:00.000Z"
+        "publishAt": "2025-11-20T08:00:00.000Z"
       },
       {
         "slug": "philips-kopfhoerer",
@@ -371,11 +371,11 @@
         "categoryNameCanonical": "Philips Kopfhörer",
         "description": "Eine breite Palette an Kopfhörern von Philips für den täglichen Gebrauch, Sport und Hi-Fi-Genuss.",
         "publish": true,
-        "publishAt": "2025-11-14T08:00:00.000Z"
+        "publishAt": "2025-11-21T08:00:00.000Z"
       }
     ],
     "publish": true,
-    "publishAt": "2025-11-12T08:00:00.000Z"
+    "publishAt": "2025-11-18T08:00:00.000Z"
   },
   {
     "slug": "kopfhoerer-nach-preis",
@@ -393,7 +393,7 @@
           "highPrice": 3000
         },
         "publish": true,
-        "publishAt": "2025-11-14T08:00:00.000Z"
+        "publishAt": "2025-11-21T08:00:00.000Z"
       },
       {
         "slug": "kopfhoerer-30-50",
@@ -405,7 +405,7 @@
           "highPrice": 5000
         },
         "publish": true,
-        "publishAt": "2025-11-14T08:00:00.000Z"
+        "publishAt": "2025-11-21T08:00:00.000Z"
       },
       {
         "slug": "kopfhoerer-50-100",
@@ -417,7 +417,7 @@
           "highPrice": 10000
         },
         "publish": true,
-        "publishAt": "2025-11-15T08:00:00.000Z"
+        "publishAt": "2025-11-21T08:00:00.000Z"
       },
       {
         "slug": "kopfhoerer-100-200",
@@ -429,7 +429,7 @@
           "highPrice": 20000
         },
         "publish": true,
-        "publishAt": "2025-11-15T08:00:00.000Z"
+        "publishAt": "2025-11-22T08:00:00.000Z"
       },
       {
         "slug": "kopfhoerer-200-400",
@@ -441,7 +441,7 @@
           "highPrice": 40000
         },
         "publish": true,
-        "publishAt": "2025-11-15T08:00:00.000Z"
+        "publishAt": "2025-11-22T08:00:00.000Z"
       },
       {
         "slug": "kopfhoerer-ueber-400",
@@ -453,11 +453,11 @@
           "highPrice": null
         },
         "publish": true,
-        "publishAt": "2025-11-15T08:00:00.000Z"
+        "publishAt": "2025-11-22T08:00:00.000Z"
       }
     ],
     "publish": true,
-    "publishAt": "2025-11-14T08:00:00.000Z"
+    "publishAt": "2025-11-21T08:00:00.000Z"
   },
   {
     "slug": "teile-und-zubehoer-fuer-kopfhoerer",
@@ -471,7 +471,7 @@
         "categoryNameCanonical": "Ersatz-Ohrpolster für Kopfhörer für kopfhoerer",
         "description": "Neue Ohrpolster zur Wiederherstellung des Komforts und der Geräuschisolierung Ihrer Over-Ear- oder On-Ear-Kopfhörer.",
         "publish": true,
-        "publishAt": "2025-11-15T08:00:00.000Z"
+        "publishAt": "2025-11-22T08:00:00.000Z"
       },
       {
         "slug": "ersatzkabel-fur-kopfhorer-fur-kopfhoerer",
@@ -479,7 +479,7 @@
         "categoryNameCanonical": "Ersatzkabel für Kopfhörer für kopfhoerer",
         "description": "Audiokabel in verschiedenen Längen und mit unterschiedlichen Anschlüssen zum Austausch oder Upgrade.",
         "publish": true,
-        "publishAt": "2025-11-15T08:00:00.000Z"
+        "publishAt": "2025-11-23T08:00:00.000Z"
       },
       {
         "slug": "transporttaschen-fur-kopfhorer-fur-kopfhoerer",
@@ -487,7 +487,7 @@
         "categoryNameCanonical": "Transporttaschen für Kopfhörer für kopfhoerer",
         "description": "Schutzhüllen und Hardcases, um Ihre Kopfhörer sicher auf Reisen und unterwegs zu transportieren.",
         "publish": true,
-        "publishAt": "2025-11-16T08:00:00.000Z"
+        "publishAt": "2025-11-23T08:00:00.000Z"
       },
       {
         "slug": "kopfhorerstander-fur-kopfhoerer",
@@ -495,7 +495,7 @@
         "categoryNameCanonical": "Kopfhörerständer für kopfhoerer",
         "description": "Stilvolle Halterungen und Ständer zur sicheren und ordentlichen Aufbewahrung Ihrer Kopfhörer auf dem Schreibtisch.",
         "publish": true,
-        "publishAt": "2025-11-16T08:00:00.000Z"
+        "publishAt": "2025-11-23T08:00:00.000Z"
       },
       {
         "slug": "kopfhorerverstarker-fur-kopfhoerer",
@@ -503,7 +503,7 @@
         "categoryNameCanonical": "Kopfhörerverstärker für kopfhoerer",
         "description": "Geräte zur Verbesserung der Klangqualität und zur Erhöhung der Lautstärke, insbesondere für High-End-Kopfhörer.",
         "publish": true,
-        "publishAt": "2025-11-16T08:00:00.000Z"
+        "publishAt": "2025-11-23T08:00:00.000Z"
       },
       {
         "slug": "flugzeugadapter-fur-kopfhorer-fur-kopfhoerer",
@@ -511,7 +511,7 @@
         "categoryNameCanonical": "Flugzeugadapter für Kopfhörer für kopfhoerer",
         "description": "Adapter, um Ihre Kopfhörer mit dem In-Flight-Entertainment-System im Flugzeug zu verbinden.",
         "publish": true,
-        "publishAt": "2025-11-16T08:00:00.000Z"
+        "publishAt": "2025-11-23T08:00:00.000Z"
       },
       {
         "slug": "klinkensplitter-fur-kopfhorer-fur-kopfhoerer",
@@ -519,7 +519,7 @@
         "categoryNameCanonical": "Klinkensplitter für Kopfhörer für kopfhoerer",
         "description": "Adapter zum Anschluss von zwei Kopfhörern an eine einzige Audioquelle, um Musik gemeinsam zu hören.",
         "publish": true,
-        "publishAt": "2025-11-16T08:00:00.000Z"
+        "publishAt": "2025-11-24T08:00:00.000Z"
       },
       {
         "slug": "silikonhullen-fur-kopfhorer-cases-fur-kopfhoerer",
@@ -527,11 +527,11 @@
         "categoryNameCanonical": "Silikonhüllen für Kopfhörer-Cases für kopfhoerer",
         "description": "Schutzhüllen für die Ladecases von True-Wireless-Earbuds zum Schutz vor Kratzern und Stößen.",
         "publish": true,
-        "publishAt": "2025-11-16T08:00:00.000Z"
+        "publishAt": "2025-11-24T08:00:00.000Z"
       }
     ],
     "publish": true,
-    "publishAt": "2025-11-15T08:00:00.000Z"
+    "publishAt": "2025-11-22T08:00:00.000Z"
   },
   {
     "slug": "kopfhoerer-nach-stil",
@@ -545,7 +545,7 @@
         "categoryNameCanonical": "Schwarze Kopfhörer",
         "description": "Klassische und vielseitige Kopfhörer in Schwarz, passend zu jedem Outfit und Gerät.",
         "publish": true,
-        "publishAt": "2025-11-17T08:00:00.000Z"
+        "publishAt": "2025-11-24T08:00:00.000Z"
       },
       {
         "slug": "weisse-kopfhoerer",
@@ -553,7 +553,7 @@
         "categoryNameCanonical": "Weiße Kopfhörer",
         "description": "Moderne und stilvolle Kopfhörer in Weiß für einen sauberen und minimalistischen Look.",
         "publish": true,
-        "publishAt": "2025-11-17T08:00:00.000Z"
+        "publishAt": "2025-11-24T08:00:00.000Z"
       },
       {
         "slug": "blaue-kopfhoerer",
@@ -561,7 +561,7 @@
         "categoryNameCanonical": "Blaue Kopfhörer",
         "description": "Setzen Sie ein farbliches Statement mit Kopfhörern in verschiedenen Blautönen.",
         "publish": true,
-        "publishAt": "2025-11-17T08:00:00.000Z"
+        "publishAt": "2025-11-25T08:00:00.000Z"
       },
       {
         "slug": "rote-kopfhoerer",
@@ -569,7 +569,7 @@
         "categoryNameCanonical": "Rote Kopfhörer",
         "description": "Auffällige und energiegeladene Kopfhörer in Rot für einen dynamischen Auftritt.",
         "publish": true,
-        "publishAt": "2025-11-17T08:00:00.000Z"
+        "publishAt": "2025-11-25T08:00:00.000Z"
       },
       {
         "slug": "silberne-kopfhoerer",
@@ -577,7 +577,7 @@
         "categoryNameCanonical": "Silberne Kopfhörer",
         "description": "Elegante Kopfhörer in Silber oder Grau für einen technisch-modernen Look.",
         "publish": true,
-        "publishAt": "2025-11-17T08:00:00.000Z"
+        "publishAt": "2025-11-25T08:00:00.000Z"
       },
       {
         "slug": "orange-kopfhoerer",
@@ -585,10 +585,10 @@
         "categoryNameCanonical": "Orange Kopfhörer",
         "description": "Lebhafte und einzigartige Kopfhörer in Orange für alle, die sich von der Masse abheben wollen.",
         "publish": true,
-        "publishAt": "2025-11-17T08:00:00.000Z"
+        "publishAt": "2025-11-25T08:00:00.000Z"
       }
     ],
     "publish": true,
-    "publishAt": "2025-11-16T08:00:00.000Z"
+    "publishAt": "2025-11-24T08:00:00.000Z"
   }
 ]

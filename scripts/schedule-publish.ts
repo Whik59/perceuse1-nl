@@ -49,6 +49,7 @@ const DAILY_CATEGORIES = parseInt(getArg('dailyCategories', '5'), 10);
 const DAILY_PRODUCTS = parseInt(getArg('dailyProducts', '50'), 10);
 const INTERVAL_MINUTES = parseInt(getArg('intervalMinutes', '0'), 10); // 0 = publish all daily items at once
 const DRY_RUN = getArg('dryRun', 'false').toLowerCase() === 'true';
+const OVERWRITE_PUBLISH_DATES = getArg('overwritePublishDates', 'true').toLowerCase() !== 'false';
 
 function isoAt(date: Date): string {
   return new Date(date).toISOString();
@@ -197,8 +198,12 @@ async function main() {
       if (typeof cat.slug === 'string') {
         const slot = catSlots[idx++];
         if (slot) {
-          cat.publish = true;
-          if (!cat.publishAt) cat.publishAt = isoAt(slot);
+          if (cat.publish !== true) {
+            cat.publish = false; // stay hidden until cron flips to true
+          }
+          if (OVERWRITE_PUBLISH_DATES || !cat.publishAt) {
+            cat.publishAt = isoAt(slot);
+          }
         }
       }
 
@@ -209,8 +214,12 @@ async function main() {
           if (sub && typeof sub.slug === 'string') {
             const slot = catSlots[idx++];
             if (slot) {
-              sub.publish = true;
-              if (!sub.publishAt) sub.publishAt = isoAt(slot);
+              if (sub.publish !== true) {
+                sub.publish = false;
+              }
+              if (OVERWRITE_PUBLISH_DATES || !sub.publishAt) {
+                sub.publishAt = isoAt(slot);
+              }
             }
           }
         }
@@ -239,8 +248,12 @@ async function main() {
       const slot = prodSlots[idx++];
       if (!slot) break;
       const data = readJson<any>(p.filePath) || {};
-      data.publish = true;
-      if (!data.publishAt) data.publishAt = isoAt(slot);
+      if (data.publish !== true) {
+        data.publish = false;
+      }
+      if (OVERWRITE_PUBLISH_DATES || !data.publishAt) {
+        data.publishAt = isoAt(slot);
+      }
       if (!DRY_RUN) writeJson(p.filePath, data);
       const relativePath = toRelativePath(p.filePath);
       queue.push({ type: 'product', slug: p.slug, filePath: relativePath, publishAt: isoAt(slot) });
