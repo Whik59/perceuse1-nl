@@ -22,7 +22,7 @@
   "affiliateId": "clickclickh0b-21",
   "originalAmazonTitle": "Fresh 'n Rebel Twins Fuse, True Wireless kabellose In-Ear-Bluetooth-Kopfhörer mit Spitze, mit Sprachassistent, Touch-Steuerung und eingebautem Mikrofon, 30 Stunden Spielzeit (Ice Grey)",
   "amazonPrice": "35,99€",
-  "amazonRating": 4.0,
+  "amazonRating": 4,
   "amazonReviewCount": 86,
   "brand": "Besuche den Fresh 'n Rebel-Store",
   "seo": {
@@ -31,14 +31,15 @@
     "keywords": []
   },
   "reviews": {
-    "averageRating": 4.0,
+    "averageRating": 4,
     "totalReviews": 86,
     "breakdown": {
-      "5": 60,
-      "4": 25,
-      "3": 10,
+      "1": 2,
       "2": 3,
-      "1": 2
+      "3": 10,
+      "4": 25,
+      "5": 60
     }
-  }
+  },
+  "publish": true
 }

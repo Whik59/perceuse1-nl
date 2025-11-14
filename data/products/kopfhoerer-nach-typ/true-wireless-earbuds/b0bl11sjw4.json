@@ -24,7 +24,7 @@
   "affiliateId": "clickclickh0b-21",
   "originalAmazonTitle": "ASUS ROG Cetra True Wireless Moonlight White In-Ear Gaming Kopfhörer (aktive Geräuschunterdrückung (ANC), 27 Stunden Akkulaufzeit, kabelloses Laden, Touch-Steuerung, wasserdicht, weiß)",
   "amazonPrice": "167,07€",
-  "amazonRating": 4.0,
+  "amazonRating": 4,
   "amazonReviewCount": 1,
   "brand": "Besuche den ASUS-Store",
   "seo": {
@@ -33,14 +33,15 @@
     "keywords": []
   },
   "reviews": {
-    "averageRating": 4.0,
+    "averageRating": 4,
     "totalReviews": 1,
     "breakdown": {
-      "5": 60,
-      "4": 25,
-      "3": 10,
+      "1": 2,
       "2": 3,
-      "1": 2
+      "3": 10,
+      "4": 25,
+      "5": 60
     }
-  }
+  },
+  "publish": true
 }

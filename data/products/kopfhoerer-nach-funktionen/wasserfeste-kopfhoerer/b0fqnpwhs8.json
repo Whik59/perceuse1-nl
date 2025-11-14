@@ -26,7 +26,7 @@
   "affiliateId": "clickclickh0b-21",
   "originalAmazonTitle": "Open-Ear Kopfhörer 5.4 Bluetooth Kopfhörer, 2025 Verstellbare Ohrhaken Kopfhörer Kabellos Bluetooth starker Bass, 36H Spielzeit kopfhörer Sport IP7 Wasserfest für Sport, LED, Laufen,Tiefschwarz",
   "amazonPrice": "19,99€",
-  "amazonRating": 5.0,
+  "amazonRating": 5,
   "amazonReviewCount": 106,
   "brand": "Marke: STECEi",
   "seo": {
@@ -35,14 +35,15 @@
     "keywords": []
   },
   "reviews": {
-    "averageRating": 5.0,
+    "averageRating": 5,
     "totalReviews": 106,
     "breakdown": {
-      "5": 60,
-      "4": 25,
-      "3": 10,
+      "1": 2,
       "2": 3,
-      "1": 2
+      "3": 10,
+      "4": 25,
+      "5": 60
     }
-  }
+  },
+  "publish": true
 }

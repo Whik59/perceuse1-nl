@@ -24,7 +24,7 @@
   "affiliateId": "clickclickh0b-21",
   "originalAmazonTitle": "Audio-Technica S220BT Kabelloser Kopfhörer Schwarz",
   "amazonPrice": "69,00€",
-  "amazonRating": 4.0,
+  "amazonRating": 4,
   "amazonReviewCount": 261,
   "brand": "Besuche den Audio-Technica-Store",
   "seo": {
@@ -33,14 +33,15 @@
     "keywords": []
   },
   "reviews": {
-    "averageRating": 4.0,
+    "averageRating": 4,
     "totalReviews": 261,
     "breakdown": {
-      "5": 60,
-      "4": 25,
-      "3": 10,
+      "1": 2,
       "2": 3,
-      "1": 2
+      "3": 10,
+      "4": 25,
+      "5": 60
     }
-  }
+  },
+  "publish": true
 }

@@ -24,7 +24,7 @@
   "affiliateId": "clickclickh0b-21",
   "originalAmazonTitle": "beyerdynamic 733016 TYGR 300R Open-Back Gaming Kopfhörer Bundle mit 1 YR CPS Enhanced Protection Pack",
   "amazonPrice": "9,99€",
-  "amazonRating": 5.0,
+  "amazonRating": 5,
   "amazonReviewCount": 2,
   "brand": "Besuche den beyerdynamic-Store",
   "seo": {
@@ -33,14 +33,15 @@
     "keywords": []
   },
   "reviews": {
-    "averageRating": 5.0,
+    "averageRating": 5,
     "totalReviews": 2,
     "breakdown": {
-      "5": 60,
-      "4": 25,
-      "3": 10,
+      "1": 2,
       "2": 3,
-      "1": 2
+      "3": 10,
+      "4": 25,
+      "5": 60
     }
-  }
+  },
+  "publish": true
 }

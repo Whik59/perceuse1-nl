@@ -24,7 +24,7 @@
   "affiliateId": "clickclickh0b-21",
   "originalAmazonTitle": "Motorrad Headset, BT Helm Kopfhörer Lautsprecher Motorrad Headset Bluetooth V5.0 Unterstützung Freisprecheinrichtung Intercom Motorrad Sprachansagefunktion",
   "amazonPrice": "19,49€",
-  "amazonRating": 4.0,
+  "amazonRating": 4,
   "amazonReviewCount": 34,
   "brand": "Besuche den DewinLVD-Store",
   "seo": {
@@ -33,14 +33,15 @@
     "keywords": []
   },
   "reviews": {
-    "averageRating": 4.0,
+    "averageRating": 4,
     "totalReviews": 34,
     "breakdown": {
-      "5": 60,
-      "4": 25,
-      "3": 10,
+      "1": 2,
       "2": 3,
-      "1": 2
+      "3": 10,
+      "4": 25,
+      "5": 60
     }
-  }
+  },
+  "publish": true
 }

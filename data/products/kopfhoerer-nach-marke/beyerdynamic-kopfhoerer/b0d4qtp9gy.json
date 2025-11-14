@@ -26,7 +26,7 @@
   "affiliateId": "clickclickh0b-21",
   "originalAmazonTitle": "Beyerdynamic Auriculares True Wireless Abiertos VERIO 200 (Sport)",
   "amazonPrice": "29,99€",
-  "amazonRating": 4.0,
+  "amazonRating": 4,
   "amazonReviewCount": 34,
   "brand": "Besuche den beyerdynamic-Store",
   "seo": {
@@ -35,14 +35,15 @@
     "keywords": []
   },
   "reviews": {
-    "averageRating": 4.0,
+    "averageRating": 4,
     "totalReviews": 34,
     "breakdown": {
-      "5": 60,
-      "4": 25,
-      "3": 10,
+      "1": 2,
       "2": 3,
-      "1": 2
+      "3": 10,
+      "4": 25,
+      "5": 60
     }
-  }
+  },
+  "publish": true
 }

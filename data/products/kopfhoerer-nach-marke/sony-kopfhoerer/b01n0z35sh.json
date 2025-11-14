@@ -24,7 +24,7 @@
   "affiliateId": "clickclickh0b-21",
   "originalAmazonTitle": "Sony MDR-RF895RK kabellose Kopfhörer (bis zu 100 Meter Reichweite, Geräuschminimierungssystem, automatische Frequenzsuche)",
   "amazonPrice": "193,96€",
-  "amazonRating": 4.0,
+  "amazonRating": 4,
   "amazonReviewCount": 3,
   "brand": "Besuche den Sony-Store",
   "seo": {
@@ -33,14 +33,15 @@
     "keywords": []
   },
   "reviews": {
-    "averageRating": 4.0,
+    "averageRating": 4,
     "totalReviews": 3,
     "breakdown": {
-      "5": 60,
-      "4": 25,
-      "3": 10,
+      "1": 2,
       "2": 3,
-      "1": 2
+      "3": 10,
+      "4": 25,
+      "5": 60
     }
-  }
+  },
+  "publish": true
 }

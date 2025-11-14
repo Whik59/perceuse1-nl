@@ -42,11 +42,11 @@
     "averageRating": 4.4,
     "totalReviews": 442,
     "breakdown": {
-      "5": 60,
-      "4": 25,
-      "3": 10,
+      "1": 2,
       "2": 3,
-      "1": 2
+      "3": 10,
+      "4": 25,
+      "5": 60
     }
   },
   "specifications": {
@@ -87,7 +87,7 @@
   "originalName": "HIFIMAN Sundara Over-Ear-Kopfhörer mit geschlossener Rückseite, magnetisch, kabelgebunden, mit Stealth-Magnet-Design, abnehmbares Kabel, Holz-Ohrmuscheln für Zuhause, Studio, Aufnahme",
   "enhanced": true,
   "reviewAnalysis": {
-    "overall_rating": 4.0,
+    "overall_rating": 4,
     "summary": "Die HIFIMAN Sundara Closed-Back liefern einen beeindruckenden planar-magnetischen Klang mit hervorragender Isolation, ideal für anspruchsvolle Hörer und professionelle Anwendungen zu einem exzellenten Preis-Leistungs-Verhältnis.",
     "strengths": [
       "Hervorragende Klangauflösung und Detailtreue",
@@ -167,5 +167,6 @@
       "date": "2024-02-28"
     }
   ],
-  "quickReview": "Das HIFIMAN Sundara setzt auf eine immersive, detaillierte Klangwiedergabe dank fortschrittlicher planar-magnetischer Treiber und Over-Ear-Design. Diese Technologie garantiert außergewöhnliche Präzision und Klarheit. Die solide Verarbeitung bietet hohen Tragekomfort. Ideal, wenn Sie audiophilen Genuss zu einem außergewöhnlichen Preis suchen."
+  "quickReview": "Das HIFIMAN Sundara setzt auf eine immersive, detaillierte Klangwiedergabe dank fortschrittlicher planar-magnetischer Treiber und Over-Ear-Design. Diese Technologie garantiert außergewöhnliche Präzision und Klarheit. Die solide Verarbeitung bietet hohen Tragekomfort. Ideal, wenn Sie audiophilen Genuss zu einem außergewöhnlichen Preis suchen.",
+  "publish": true
 }

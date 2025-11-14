@@ -24,7 +24,7 @@
   "affiliateId": "clickclickh0b-21",
   "originalAmazonTitle": "Logitech Brio 500 Full HD-Webcam und Zone Vibe 100 kabellose Kopfhörer mit geräuschunterdrückendem Mikrofon, funktioniert mit Microsoft Teams, Google Meet, Zoom, Mac/PC - Graphit",
   "amazonPrice": "164,94€",
-  "amazonRating": 4.0,
+  "amazonRating": 4,
   "amazonReviewCount": 3,
   "brand": "Besuche den Logitech-Store",
   "seo": {
@@ -33,14 +33,15 @@
     "keywords": []
   },
   "reviews": {
-    "averageRating": 4.0,
+    "averageRating": 4,
     "totalReviews": 3,
     "breakdown": {
-      "5": 60,
-      "4": 25,
-      "3": 10,
+      "1": 2,
       "2": 3,
-      "1": 2
+      "3": 10,
+      "4": 25,
+      "5": 60
     }
-  }
+  },
+  "publish": true
 }

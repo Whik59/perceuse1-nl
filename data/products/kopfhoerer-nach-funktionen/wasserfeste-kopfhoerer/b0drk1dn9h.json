@@ -42,11 +42,11 @@
     "averageRating": 4.4,
     "totalReviews": 743,
     "breakdown": {
-      "5": 60,
-      "4": 25,
-      "3": 10,
+      "1": 2,
       "2": 3,
-      "1": 2
+      "3": 10,
+      "4": 25,
+      "5": 60
     }
   },
   "specifications": {
@@ -166,5 +166,6 @@
       "date": "2024-01-10"
     }
   ],
-  "quickReview": "Die MONODEAL Knochenschall Kopfhörer setzen auf maximale Freiheit im Wasser dank IP68 Schwimmfunktion. 32GB interner Speicher und BT 5.4 garantieren unabhängigen, stabilen Musikgenuss. Ideal für Schwimmer und Wassersportler, die zuverlässige Audio-Performance suchen."
+  "quickReview": "Die MONODEAL Knochenschall Kopfhörer setzen auf maximale Freiheit im Wasser dank IP68 Schwimmfunktion. 32GB interner Speicher und BT 5.4 garantieren unabhängigen, stabilen Musikgenuss. Ideal für Schwimmer und Wassersportler, die zuverlässige Audio-Performance suchen.",
+  "publish": true
 }

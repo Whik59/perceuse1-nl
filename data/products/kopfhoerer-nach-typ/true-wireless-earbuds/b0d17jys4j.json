@@ -44,11 +44,11 @@
     "averageRating": 3.8,
     "totalReviews": 480,
     "breakdown": {
-      "5": 60,
-      "4": 25,
-      "3": 10,
+      "1": 2,
       "2": 3,
-      "1": 2
+      "3": 10,
+      "4": 25,
+      "5": 60
     }
   },
   "specifications": {
@@ -92,7 +92,7 @@
   "originalName": "Sennheiser ACCENTUM True Wireless Earbuds - hochkomfortables, ergonomisches Design und 28 Stunden Akkulaufzeit für den ganzen Tag - kristallklarer Sound mit Hybrid ANC und Touch-Interface – Weiß",
   "enhanced": true,
   "reviewAnalysis": {
-    "overall_rating": 4.0,
+    "overall_rating": 4,
     "summary": "Die Sennheiser ACCENTUM True Wireless Earbuds überzeugen mit einer starken Kombination aus Tragekomfort, effektivem Hybrid ANC und kristallklarem Sound. Ein idealer Begleiter für den Alltag.",
     "strengths": [
       "Hervorragender Tragekomfort dank ergonomischem Design",
@@ -173,5 +173,6 @@
       "date": "2024-01-10"
     }
   ],
-  "quickReview": "Die Sennheiser ACCENTUM True Wireless Earbuds bieten immersiven Klang mit aktiver Geräuschunterdrückung. High-Fidelity-Audio und langer Akku sichern Genuss. Ergonomisches Design für optimalen Komfort. Ideal für Hörer, die Klang und Ruhe suchen."
+  "quickReview": "Die Sennheiser ACCENTUM True Wireless Earbuds bieten immersiven Klang mit aktiver Geräuschunterdrückung. High-Fidelity-Audio und langer Akku sichern Genuss. Ergonomisches Design für optimalen Komfort. Ideal für Hörer, die Klang und Ruhe suchen.",
+  "publish": true
 }

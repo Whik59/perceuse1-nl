@@ -40,11 +40,11 @@
     "averageRating": 4.3,
     "totalReviews": 311,
     "breakdown": {
-      "5": 60,
-      "4": 25,
-      "3": 10,
+      "1": 2,
       "2": 3,
-      "1": 2
+      "3": 10,
+      "4": 25,
+      "5": 60
     }
   },
   "specifications": {
@@ -85,7 +85,7 @@
   "originalName": "Jabra Evolve2 55 - schnurloses Stereo-Headset Air Comfort - Mikrofone mit Geräuschunterdrückung und ANC - für MS Teams Zertifiziert, mit Anderen Plattformen kompatibel - Schwarz",
   "enhanced": true,
   "reviewAnalysis": {
-    "overall_rating": 4.0,
+    "overall_rating": 4,
     "summary": "Das Jabra Evolve2 55 überzeugt als professionelles Stereo-Headset mit exzellenter ANC, klaren Mikrofonen und hohem Tragekomfort, ideal für hybride Arbeitswelten.",
     "strengths": [
       "Hervorragende Aktive Geräuschunterdrückung (ANC) und Geräuschunterdrückung der Mikrofone",
@@ -162,5 +162,6 @@
       "date": "2024-02-25"
     }
   ],
-  "quickReview": "Das Jabra Evolve2 55 Stereo Headset setzt auf höchste Konzentration dank fortschrittlichem ANC und MS Teams Zertifizierung. Der Stereo-Klang garantiert eine immersive Audioerfahrung. Sein Premium-Design ermöglicht ermüdungsfreies Arbeiten. Ideal für Profis in hybriden Arbeitsumgebungen."
+  "quickReview": "Das Jabra Evolve2 55 Stereo Headset setzt auf höchste Konzentration dank fortschrittlichem ANC und MS Teams Zertifizierung. Der Stereo-Klang garantiert eine immersive Audioerfahrung. Sein Premium-Design ermöglicht ermüdungsfreies Arbeiten. Ideal für Profis in hybriden Arbeitsumgebungen.",
+  "publish": true
 }

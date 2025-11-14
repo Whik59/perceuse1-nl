@@ -42,11 +42,11 @@
     "averageRating": 3.9,
     "totalReviews": 733,
     "breakdown": {
-      "5": 60,
-      "4": 25,
-      "3": 10,
+      "1": 2,
       "2": 3,
-      "1": 2
+      "3": 10,
+      "4": 25,
+      "5": 60
     }
   },
   "specifications": {
@@ -87,7 +87,7 @@
   "originalName": "soundcore C30i by Anker, Open-Ear Earbuds, Clip On Kopfhörer, Leichtes Design, Stabiler Halt, Abnehmbare Klammern, Intensiver Klang, 30h Wiedergabe, IPX4 Wasserschutz für Sport/Fitnessstudio",
   "enhanced": true,
   "reviewAnalysis": {
-    "overall_rating": 4.0,
+    "overall_rating": 4,
     "summary": "Die soundcore C30i überzeugen als innovative Open-Ear Clip On Kopfhörer mit hohem Tragekomfort, sicherem Halt und solidem Klang, ideal für Sport und den aktiven Alltag. Die lange Akkulaufzeit und der IPX4 Schutz runden das Gesamtpaket ab.",
     "strengths": [
       "Ultraleichtes Open-Ear Design",
@@ -169,5 +169,6 @@
       "date": "2024-01-10"
     }
   ],
-  "quickReview": "Die soundcore C30i Open-Ear Clip-On Kopfhörer bieten ultimativen Tragekomfort und Umgebungsbewusstsein durch ihr offenes Design. Das ergonomische Clip-On sichert stabilen Halt und klarsichtigen Sound. Ideal für Aktive, die ihre Umgebung nicht ausblenden wollen."
+  "quickReview": "Die soundcore C30i Open-Ear Clip-On Kopfhörer bieten ultimativen Tragekomfort und Umgebungsbewusstsein durch ihr offenes Design. Das ergonomische Clip-On sichert stabilen Halt und klarsichtigen Sound. Ideal für Aktive, die ihre Umgebung nicht ausblenden wollen.",
+  "publish": true
 }

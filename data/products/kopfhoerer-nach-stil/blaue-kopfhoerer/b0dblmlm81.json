@@ -40,11 +40,11 @@
     "averageRating": 4.3,
     "totalReviews": 510,
     "breakdown": {
-      "5": 60,
-      "4": 25,
-      "3": 10,
+      "1": 2,
       "2": 3,
-      "1": 2
+      "3": 10,
+      "4": 25,
+      "5": 60
     }
   },
   "specifications": {
@@ -87,7 +87,7 @@
   "originalName": "Sony WF-C510 Truly Wireless Kopfhörer - Kleine, leichte Bluetooth In-Ear-Kopfhörer mit Multipoint-Connection, Ambient Sound, IPX4 Rating, Spotify Tap, Quick Charge, 22 HR Akku, iOS & Android - blau",
   "enhanced": true,
   "reviewAnalysis": {
-    "overall_rating": 4.0,
+    "overall_rating": 4,
     "summary": "Solide In-Ear-Kopfhörer für den Alltag mit intelligenten Features und gutem Preis-Leistungs-Verhältnis.",
     "strengths": [
       "Multipoint-Connection für nahtloses Wechseln",
@@ -164,5 +164,6 @@
       "date": "2024-03-15"
     }
   ],
-  "quickReview": "Die Sony WF-C510 True Wireless Kopfhörer Blau bieten kabellose Freiheit durch komfortables In-Ear-Design und lange Akkulaufzeit für ununterbrochenen Musikgenuss. Sie garantieren zuverlässige Konnektivität. Ideal für preisbewusste Nutzer, die alltagstaugliche Kopfhörer suchen."
+  "quickReview": "Die Sony WF-C510 True Wireless Kopfhörer Blau bieten kabellose Freiheit durch komfortables In-Ear-Design und lange Akkulaufzeit für ununterbrochenen Musikgenuss. Sie garantieren zuverlässige Konnektivität. Ideal für preisbewusste Nutzer, die alltagstaugliche Kopfhörer suchen.",
+  "publish": true
 }

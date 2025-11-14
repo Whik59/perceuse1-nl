@@ -24,7 +24,7 @@
   "affiliateId": "clickclickh0b-21",
   "originalAmazonTitle": "3er Pack Kabelkopfhörer für iPhone, In-Ear Kabelkopfhörer für Apple mit Mikrofon & Lautstärkeregler, Geräuschisolierung, kompatibel mit iPhone 14/13/12/11/X/SE, alle iOS",
   "amazonPrice": "10,99€",
-  "amazonRating": 5.0,
+  "amazonRating": 5,
   "amazonReviewCount": 1,
   "brand": "Marke: SRLWMYI",
   "seo": {
@@ -33,14 +33,15 @@
     "keywords": []
   },
   "reviews": {
-    "averageRating": 5.0,
+    "averageRating": 5,
     "totalReviews": 1,
     "breakdown": {
-      "5": 60,
-      "4": 25,
-      "3": 10,
+      "1": 2,
       "2": 3,
-      "1": 2
+      "3": 10,
+      "4": 25,
+      "5": 60
     }
-  }
+  },
+  "publish": true
 }

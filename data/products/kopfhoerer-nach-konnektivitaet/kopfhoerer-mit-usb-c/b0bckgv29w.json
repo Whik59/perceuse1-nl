@@ -24,7 +24,7 @@
   "affiliateId": "clickclickh0b-21",
   "originalAmazonTitle": "USB C Kopfhörer für Samsung Galaxy S24 S23 S22 Ultra S21 S20 FE A54 A53 iPhone 15 Pro Max, Magnetic in Ear Typ C Ohrhörer Anschluss mit Kabel und Mikrofon für Huawei, Google Pixel, Xiaomi, Oneplus",
   "amazonPrice": "13,99€",
-  "amazonRating": 4.0,
+  "amazonRating": 4,
   "amazonReviewCount": 1,
   "brand": "Marke: Hoyromany",
   "seo": {
@@ -33,14 +33,15 @@
     "keywords": []
   },
   "reviews": {
-    "averageRating": 4.0,
+    "averageRating": 4,
     "totalReviews": 1,
     "breakdown": {
-      "5": 60,
-      "4": 25,
-      "3": 10,
+      "1": 2,
       "2": 3,
-      "1": 2
+      "3": 10,
+      "4": 25,
+      "5": 60
     }
-  }
+  },
+  "publish": true
 }

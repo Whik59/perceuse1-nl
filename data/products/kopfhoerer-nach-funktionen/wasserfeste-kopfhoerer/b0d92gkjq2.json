@@ -24,7 +24,7 @@
   "affiliateId": "clickclickh0b-21",
   "originalAmazonTitle": "Belkin SoundForm ClearFit kabelloser Open-Ear Kopfhörer, Leichter, bequemer Sportkopfhörer, Kopfhörer kabellos Bluetooth und wasserfest nach Schutzart IPX5, zum Wandern, Radfahren, Joggen – Schwarz",
   "amazonPrice": "40,17€",
-  "amazonRating": 4.0,
+  "amazonRating": 4,
   "amazonReviewCount": 377,
   "brand": "Besuche den Belkin-Store",
   "seo": {
@@ -39,14 +39,14 @@
     "ogDescription": "Belkin SoundForm ClearFit: Leichter, wasserfester IPX5 Open-Ear Sportkopfhörer für sicheres Wandern, Radfahren, Joggen."
   },
   "reviews": {
-    "averageRating": 4.0,
+    "averageRating": 4,
     "totalReviews": 377,
     "breakdown": {
-      "5": 60,
-      "4": 25,
-      "3": 10,
+      "1": 2,
       "2": 3,
-      "1": 2
+      "3": 10,
+      "4": 25,
+      "5": 60
     }
   },
   "specifications": {
@@ -90,7 +90,7 @@
   "originalName": "Belkin SoundForm ClearFit kabelloser Open-Ear Kopfhörer, Leichter, bequemer Sportkopfhörer, Kopfhörer kabellos Bluetooth und wasserfest nach Schutzart IPX5, zum Wandern, Radfahren, Joggen – Schwarz",
   "enhanced": true,
   "reviewAnalysis": {
-    "overall_rating": 4.0,
+    "overall_rating": 4,
     "summary": "Der Belkin SoundForm ClearFit ist ein hervorragender Open-Ear Sportkopfhörer für alle, die Wert auf Sicherheit, Komfort und Zuverlässigkeit beim Sport legen. Seine IPX5-Zertifizierung und das leichte Design machen ihn zum idealen Trainingspartner.",
     "strengths": [
       "Sicheres Open-Ear Design für erhöhte Umgebungs awareness",
@@ -170,5 +170,6 @@
       "date": "2024-03-15"
     }
   ],
-  "quickReview": "Die Belkin SoundForm ClearFit Open-Ear Sportkopfhörer setzen auf Ihr Umgebungsbewusstsein dank ihres innovativen Open-Ear-Designs. Der leichte, sichere Halt garantiert hohen Tragekomfort und klangliche Klarheit. Ideal, wenn Sie beim Sport maximale Freiheit und Sicherheit suchen."
+  "quickReview": "Die Belkin SoundForm ClearFit Open-Ear Sportkopfhörer setzen auf Ihr Umgebungsbewusstsein dank ihres innovativen Open-Ear-Designs. Der leichte, sichere Halt garantiert hohen Tragekomfort und klangliche Klarheit. Ideal, wenn Sie beim Sport maximale Freiheit und Sicherheit suchen.",
+  "publish": true
 }

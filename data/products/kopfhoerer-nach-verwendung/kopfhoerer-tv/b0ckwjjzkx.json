@@ -24,7 +24,7 @@
   "affiliateId": "clickclickh0b-21",
   "originalAmazonTitle": "R-MUSIC RM306841 – Kabellose TV-Kopfhörer mit USB-Empfänger 2,4 GHz – 12 Stunden Akkulaufzeit – FM-Radio, 3,5 mm Klinkenstecker, drehbare Ohrmuscheln – Schwarz",
   "amazonPrice": "36,91€",
-  "amazonRating": 4.0,
+  "amazonRating": 4,
   "amazonReviewCount": 20,
   "brand": "Marke: R-MUSIC",
   "seo": {
@@ -33,14 +33,15 @@
     "keywords": []
   },
   "reviews": {
-    "averageRating": 4.0,
+    "averageRating": 4,
     "totalReviews": 20,
     "breakdown": {
-      "5": 60,
-      "4": 25,
-      "3": 10,
+      "1": 2,
       "2": 3,
-      "1": 2
+      "3": 10,
+      "4": 25,
+      "5": 60
     }
-  }
+  },
+  "publish": true
 }

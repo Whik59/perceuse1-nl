@@ -24,7 +24,7 @@
   "affiliateId": "clickclickh0b-21",
   "originalAmazonTitle": "RJ45 Headset Telefon mit Mikrofon Noise Cancelling & Quick Disconnect Kabel, Mono Festnetztelefon Kopfhörer Kompatibel mit Siemens Unify OpenStage 30 40 60 80 Mitel/Aastra 5370 6773 6867i Telefone",
   "amazonPrice": "35,95€",
-  "amazonRating": 4.0,
+  "amazonRating": 4,
   "amazonReviewCount": 70,
   "brand": "Besuche den Callez-Store",
   "seo": {
@@ -33,14 +33,15 @@
     "keywords": []
   },
   "reviews": {
-    "averageRating": 4.0,
+    "averageRating": 4,
     "totalReviews": 70,
     "breakdown": {
-      "5": 60,
-      "4": 25,
-      "3": 10,
+      "1": 2,
       "2": 3,
-      "1": 2
+      "3": 10,
+      "4": 25,
+      "5": 60
     }
-  }
+  },
+  "publish": true
 }

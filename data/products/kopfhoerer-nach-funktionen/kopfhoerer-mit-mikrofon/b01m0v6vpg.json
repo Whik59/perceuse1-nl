@@ -24,7 +24,7 @@
   "affiliateId": "clickclickh0b-21",
   "originalAmazonTitle": "Trust Primo Chat Kopfhörer mit Kabel 3.5 mm, Einstellbares Mikrofon, Leichtes Design, Y-Adapter, 1,8 m Kabel mit Lautstärkeregler, Kabelgebundenes PC Headset für Mac Office Skype Teams, Schwarz",
   "amazonPrice": "7,99€",
-  "amazonRating": 4.0,
+  "amazonRating": 4,
   "amazonReviewCount": 8,
   "brand": "Besuche den Trust-Store",
   "seo": {
@@ -33,14 +33,15 @@
     "keywords": []
   },
   "reviews": {
-    "averageRating": 4.0,
+    "averageRating": 4,
     "totalReviews": 8,
     "breakdown": {
-      "5": 60,
-      "4": 25,
-      "3": 10,
+      "1": 2,
       "2": 3,
-      "1": 2
+      "3": 10,
+      "4": 25,
+      "5": 60
     }
-  }
+  },
+  "publish": true
 }

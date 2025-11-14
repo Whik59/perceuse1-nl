@@ -44,11 +44,11 @@
     "averageRating": 4.4,
     "totalReviews": 479,
     "breakdown": {
-      "5": 60,
-      "4": 25,
-      "3": 10,
+      "1": 2,
       "2": 3,
-      "1": 2
+      "3": 10,
+      "4": 25,
+      "5": 60
     }
   },
   "specifications": {
@@ -160,5 +160,6 @@
       "date": "2024-02-25"
     }
   ],
-  "quickReview": "Der Kiwi Ears Orchestra Lite 8BA IEM setzt auf audiophile Präzision dank seiner 8 Balanced Armature Treiber. Die optimierte 8BA-Konfiguration garantiert detaillierte Klangwiedergabe. Seine Performance-Custom-Abstimmung bietet höchste Audiotreue. Ideal für Profis und anspruchsvolle Hörer, die Top-Performance suchen."
+  "quickReview": "Der Kiwi Ears Orchestra Lite 8BA IEM setzt auf audiophile Präzision dank seiner 8 Balanced Armature Treiber. Die optimierte 8BA-Konfiguration garantiert detaillierte Klangwiedergabe. Seine Performance-Custom-Abstimmung bietet höchste Audiotreue. Ideal für Profis und anspruchsvolle Hörer, die Top-Performance suchen.",
+  "publish": true
 }

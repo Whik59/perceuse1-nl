@@ -24,7 +24,7 @@
   "affiliateId": "clickclickh0b-21",
   "originalAmazonTitle": "Lightning Kopfhörer Mit Kabel, 2 Pack In-Ear Kopfhörer für iPhone 14/13/12/11/8/7/X/Pro/Pro Max, MFi-Zertifiziert Hi-Fi Stereo Apple Kopfhörer Lightning (Schwarz)",
   "amazonPrice": "8,99€",
-  "amazonRating": 3.0,
+  "amazonRating": 3,
   "amazonReviewCount": 25,
   "brand": "Marke: MOSON",
   "seo": {
@@ -33,14 +33,15 @@
     "keywords": []
   },
   "reviews": {
-    "averageRating": 3.0,
+    "averageRating": 3,
     "totalReviews": 25,
     "breakdown": {
-      "5": 60,
-      "4": 25,
-      "3": 10,
+      "1": 2,
       "2": 3,
-      "1": 2
+      "3": 10,
+      "4": 25,
+      "5": 60
     }
-  }
+  },
+  "publish": true
 }

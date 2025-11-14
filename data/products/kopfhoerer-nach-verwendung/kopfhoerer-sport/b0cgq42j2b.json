@@ -38,11 +38,11 @@
     "averageRating": 4.4,
     "totalReviews": 552,
     "breakdown": {
-      "5": 60,
-      "4": 25,
-      "3": 10,
+      "1": 2,
       "2": 3,
-      "1": 2
+      "3": 10,
+      "4": 25,
+      "5": 60
     }
   },
   "specifications": {
@@ -87,7 +87,7 @@
   "originalName": "JBL Soundgear Sense, Wireless Bluetooth Open-Ear Headphones, Waterproof with Comfortable Fit, in White",
   "enhanced": true,
   "reviewAnalysis": {
-    "overall_rating": 4.0,
+    "overall_rating": 4,
     "summary": "Die JBL Soundgear Sense bieten eine einzigartige Mischung aus hervorragendem Klang und Umweltwahrnehmung, ideal für aktive Nutzer, die Sicherheit und Komfort schätzen.",
     "strengths": [
       "Innovative Open-Ear Technologie für Umweltwahrnehmung",
@@ -136,5 +136,6 @@
       "date": "2024-01-10"
     }
   ],
-  "quickReview": "Die JBL Soundgear Sense setzen auf offenes Hörerlebnis und Umgebungsbewusstsein dank Open-Ear und Bluetooth. Kristallklarer Sound und sicherer Halt garantieren Genuss. Das leichte, weiße Design bietet Komfort und Stil. Ideal für aktive Nutzer, die Freiheit und Umweltwahrnehmung schätzen."
+  "quickReview": "Die JBL Soundgear Sense setzen auf offenes Hörerlebnis und Umgebungsbewusstsein dank Open-Ear und Bluetooth. Kristallklarer Sound und sicherer Halt garantieren Genuss. Das leichte, weiße Design bietet Komfort und Stil. Ideal für aktive Nutzer, die Freiheit und Umweltwahrnehmung schätzen.",
+  "publish": true
 }

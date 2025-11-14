@@ -38,11 +38,11 @@
     "averageRating": 4.4,
     "totalReviews": 552,
     "breakdown": {
-      "5": 60,
-      "4": 25,
-      "3": 10,
+      "1": 2,
       "2": 3,
-      "1": 2
+      "3": 10,
+      "4": 25,
+      "5": 60
     }
   },
   "specifications": {
@@ -84,7 +84,7 @@
   "originalName": "JBL Soundgear Sense – Kabellose Bluetooth-Open-Ear-Kopfhörer – Spritzwassergeschützt und komfortabel – In Schwarz",
   "enhanced": true,
   "reviewAnalysis": {
-    "overall_rating": 4.0,
+    "overall_rating": 4,
     "summary": "Die JBL Soundgear Sense bieten eine innovative Open-Ear-Lösung für Hörer, die ihre Umgebung nicht ausblenden möchten. Hervorragender Komfort und JBL-typischer Sound zeichnen sie aus.",
     "strengths": [
       "Exzellenter Tragekomfort und sicherer Sitz",
@@ -162,5 +162,6 @@
       "date": "2024-01-10"
     }
   ],
-  "quickReview": "Der JBL Soundgear Sense Open-Ear Bluetooth Kopfhörer setzt auf Sicherheit und Tragekomfort dank seines Open-Ear-Designs und Bluetooth-Konnektivität. Klares Audio und die stabile Verbindung garantieren ein nahtloses Erlebnis. Ideal für Aktive, die ihre Umgebung wahrnehmen möchten."
+  "quickReview": "Der JBL Soundgear Sense Open-Ear Bluetooth Kopfhörer setzt auf Sicherheit und Tragekomfort dank seines Open-Ear-Designs und Bluetooth-Konnektivität. Klares Audio und die stabile Verbindung garantieren ein nahtloses Erlebnis. Ideal für Aktive, die ihre Umgebung wahrnehmen möchten.",
+  "publish": true
 }

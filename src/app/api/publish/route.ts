@@ -65,8 +65,9 @@ async function processPublish() {
       const pathToRevalidate = item.type === 'product' ? `/product/${item.slug}` : `/category/${item.slug}`;
       revalidatePath(pathToRevalidate);
       
-      // Also revalidate homepage and the main sitemap
+      // Also revalidate homepage, listing pages, and the sitemap
       revalidatePath('/');
+      revalidatePath('/categories');
       revalidatePath('/sitemap.xml');
       
       // Clear relevant cache entries to ensure fresh data

@@ -26,7 +26,7 @@
   "affiliateId": "clickclickh0b-21",
   "originalAmazonTitle": "Jabra Elite 10 Gen 2 kabellose Bluetooth-Earbuds, Verbesserter 3D-Sound, LE-Audio-Smartcase, halboffenes Design, Advanced ANC, 6 integrierte Mikrofone und bis zu 36 Std. Akkulaufzeit – Titanium Black",
   "amazonPrice": "347,42€",
-  "amazonRating": 4.0,
+  "amazonRating": 4,
   "amazonReviewCount": 482,
   "brand": "Besuche den Jabra-Store",
   "seo": {
@@ -41,14 +41,14 @@
     "ogDescription": "Jabra Elite 10 Gen 2: Ultimativer 3D-Sound, LE-Audio Smartcase, Advanced ANC & 36 Std. Akku. Premium-Hörerlebnis in Titanium Black."
   },
   "reviews": {
-    "averageRating": 4.0,
+    "averageRating": 4,
     "totalReviews": 482,
     "breakdown": {
-      "5": 60,
-      "4": 25,
-      "3": 10,
+      "1": 2,
       "2": 3,
-      "1": 2
+      "3": 10,
+      "4": 25,
+      "5": 60
     }
   },
   "specifications": {
@@ -215,5 +215,6 @@
       "date": "2024-01-10"
     }
   ],
-  "quickReview": "Die Jabra Elite 10 Gen 2 Earbuds bieten überragenden Sound und Stille dank intelligentem ANC und LE-Audio. Die LE-Audio-Technologie garantiert eine effiziente, hochwertige Audiowiedergabe. Ihr ergonomisches Design sorgt für exzellenten Komfort. Ideal für Audiophile, die kompromisslose Klangtreue suchen."
+  "quickReview": "Die Jabra Elite 10 Gen 2 Earbuds bieten überragenden Sound und Stille dank intelligentem ANC und LE-Audio. Die LE-Audio-Technologie garantiert eine effiziente, hochwertige Audiowiedergabe. Ihr ergonomisches Design sorgt für exzellenten Komfort. Ideal für Audiophile, die kompromisslose Klangtreue suchen.",
+  "publish": true
 }

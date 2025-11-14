@@ -44,11 +44,11 @@
     "averageRating": 4.4,
     "totalReviews": 479,
     "breakdown": {
-      "5": 60,
-      "4": 25,
-      "3": 10,
+      "1": 2,
       "2": 3,
-      "1": 2
+      "3": 10,
+      "4": 25,
+      "5": 60
     }
   },
   "specifications": {
@@ -174,5 +174,6 @@
       "date": "2024-03-15"
     }
   ],
-  "quickReview": "Der Kiwi Ears Orchestra Lite setzt auf präzise Klangwiedergabe dank seiner 8 Balanced Armature Treiber pro Seite. Diese garantieren ausgezeichnete Klarheit und Frequenzseparation. Sein stilvolles Design in Grün bietet zudem angenehmen Tragekomfort. Ideal für Audiophile, die kompromisslose Klangqualität suchen."
+  "quickReview": "Der Kiwi Ears Orchestra Lite setzt auf präzise Klangwiedergabe dank seiner 8 Balanced Armature Treiber pro Seite. Diese garantieren ausgezeichnete Klarheit und Frequenzseparation. Sein stilvolles Design in Grün bietet zudem angenehmen Tragekomfort. Ideal für Audiophile, die kompromisslose Klangqualität suchen.",
+  "publish": true
 }

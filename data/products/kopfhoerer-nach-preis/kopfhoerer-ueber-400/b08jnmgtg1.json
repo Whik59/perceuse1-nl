@@ -42,11 +42,11 @@
     "averageRating": 4.1,
     "totalReviews": 382,
     "breakdown": {
-      "5": 60,
-      "4": 25,
-      "3": 10,
+      "1": 2,
       "2": 3,
-      "1": 2
+      "3": 10,
+      "4": 25,
+      "5": 60
     }
   },
   "specifications": {
@@ -175,5 +175,6 @@
       "date": "2024-01-10"
     }
   ],
-  "quickReview": "Die Shure SRH1540 High-End Over-Ear Kopfhörer setzen auf außergewöhnliche Klangtreue dank präziser Neodym-Treiber für räumliche Wiedergabe. Aluminium und Carbonfaser garantieren höchsten Komfort und Langlebigkeit. Ideal für Audiophile und Profis, die Referenzqualität suchen."
+  "quickReview": "Die Shure SRH1540 High-End Over-Ear Kopfhörer setzen auf außergewöhnliche Klangtreue dank präziser Neodym-Treiber für räumliche Wiedergabe. Aluminium und Carbonfaser garantieren höchsten Komfort und Langlebigkeit. Ideal für Audiophile und Profis, die Referenzqualität suchen.",
+  "publish": true
 }

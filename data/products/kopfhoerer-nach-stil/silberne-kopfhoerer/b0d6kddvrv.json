@@ -42,11 +42,11 @@
     "averageRating": 4.4,
     "totalReviews": 471,
     "breakdown": {
-      "5": 60,
-      "4": 25,
-      "3": 10,
+      "1": 2,
       "2": 3,
-      "1": 2
+      "3": 10,
+      "4": 25,
+      "5": 60
     }
   },
   "specifications": {
@@ -87,7 +87,7 @@
   "originalName": "Bluetooth Headset V5.3, kabelloser Ohrhörer mit 1000-mAh-Ladeetui, 96 Stunden Gesprächszeit, freihändige Kopfhörer mit Geräuschunterdrückung und Doppelmikrofon für Computer, Mobiltelefone",
   "enhanced": true,
   "reviewAnalysis": {
-    "overall_rating": 4.0,
+    "overall_rating": 4,
     "summary": "Das Bluetooth Headset V5.3 überzeugt mit exzellenter Akkulaufzeit und klarer Sprachqualität dank Geräuschunterdrückung. Ein zuverlässiger Begleiter für Beruf und Alltag.",
     "strengths": [
       "Extrem lange Akkulaufzeit von bis zu 96 Stunden durch 1000-mAh-Ladeetui.",
@@ -164,5 +164,6 @@
       "date": "2024-01-10"
     }
   ],
-  "quickReview": "Das Bluetooth Headset V5.3 setzt auf eine immersive Audioerfahrung dank modernster V5.3-Technologie und effektiver Geräuschunterdrückung. Eine beeindruckende Akkulaufzeit von 96h gewährleistet ununterbrochenen Genuss. Ideal, wenn Sie zuverlässige Konnektivität und ungestörten Hörgenuss suchen."
+  "quickReview": "Das Bluetooth Headset V5.3 setzt auf eine immersive Audioerfahrung dank modernster V5.3-Technologie und effektiver Geräuschunterdrückung. Eine beeindruckende Akkulaufzeit von 96h gewährleistet ununterbrochenen Genuss. Ideal, wenn Sie zuverlässige Konnektivität und ungestörten Hörgenuss suchen.",
+  "publish": true
 }

@@ -26,7 +26,7 @@
   "affiliateId": "clickclickh0b-21",
   "originalAmazonTitle": "soundcore P30i by Anker Noise Cancelling Earbuds, smarte Geräuschunterdrückung, kraftvolle Bässe, 45h Spielzeit, 2-in-1 Case und Handyständer, IP54, kabellose Kopfhörer, Bluetooth 5.4(Generalüberholt)",
   "amazonPrice": "29,99€",
-  "amazonRating": 4.0,
+  "amazonRating": 4,
   "amazonReviewCount": 286,
   "brand": "Besuche den Amazon Renewed-Store",
   "seo": {
@@ -35,14 +35,15 @@
     "keywords": []
   },
   "reviews": {
-    "averageRating": 4.0,
+    "averageRating": 4,
     "totalReviews": 286,
     "breakdown": {
-      "5": 60,
-      "4": 25,
-      "3": 10,
+      "1": 2,
       "2": 3,
-      "1": 2
+      "3": 10,
+      "4": 25,
+      "5": 60
     }
-  }
+  },
+  "publish": true
 }

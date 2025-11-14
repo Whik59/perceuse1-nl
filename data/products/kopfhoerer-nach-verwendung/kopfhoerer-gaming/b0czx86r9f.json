@@ -22,7 +22,7 @@
   "affiliateId": "clickclickh0b-21",
   "originalAmazonTitle": "Turtle Beach Stealth 500 Schwarz PC Kabelloses Gaming Headset w/ 40hr Stunden and Bluetooth für PC, PS5, PS4",
   "amazonPrice": "59,99€",
-  "amazonRating": 4.0,
+  "amazonRating": 4,
   "amazonReviewCount": 284,
   "brand": "Besuche den Turtle Beach-Store",
   "seo": {
@@ -31,14 +31,15 @@
     "keywords": []
   },
   "reviews": {
-    "averageRating": 4.0,
+    "averageRating": 4,
     "totalReviews": 284,
     "breakdown": {
-      "5": 60,
-      "4": 25,
-      "3": 10,
+      "1": 2,
       "2": 3,
-      "1": 2
+      "3": 10,
+      "4": 25,
+      "5": 60
     }
-  }
+  },
+  "publish": true
 }

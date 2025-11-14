@@ -24,7 +24,7 @@
   "affiliateId": "clickclickh0b-21",
   "originalAmazonTitle": "HENGBIRD 6 Stück Flugzeug Adapter Kopfhörer, Kopfhörer Flugzeugs, Airline Adapters Flugzeugadapter Flugzeug Kopfhörer, Dual 3,5 mm Stecker auf Buchse Kopfhörer Adapters Gold überzogen",
   "amazonPrice": "6,49€",
-  "amazonRating": 5.0,
+  "amazonRating": 5,
   "amazonReviewCount": 3,
   "brand": "Marke: HENGBIRD",
   "seo": {
@@ -33,14 +33,15 @@
     "keywords": []
   },
   "reviews": {
-    "averageRating": 5.0,
+    "averageRating": 5,
     "totalReviews": 3,
     "breakdown": {
-      "5": 60,
-      "4": 25,
-      "3": 10,
+      "1": 2,
       "2": 3,
-      "1": 2
+      "3": 10,
+      "4": 25,
+      "5": 60
     }
-  }
+  },
+  "publish": true
 }

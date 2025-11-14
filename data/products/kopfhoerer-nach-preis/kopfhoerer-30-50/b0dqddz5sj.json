@@ -24,7 +24,7 @@
   "affiliateId": "clickclickh0b-21",
   "originalAmazonTitle": "Kabellose TV-Kopfhörer mit Bluetooth-Sender, Hi-Fi, 30 Stunden, bequem und einfach zu bedienen für Senioren, mit einem digitalen Konverter, kompatibel mit allen Audio-Ausgangsgeräten wie TV",
   "amazonPrice": "47,97€",
-  "amazonRating": 4.0,
+  "amazonRating": 4,
   "amazonReviewCount": 17,
   "brand": "Marke: RETRADEKING",
   "seo": {
@@ -33,14 +33,15 @@
     "keywords": []
   },
   "reviews": {
-    "averageRating": 4.0,
+    "averageRating": 4,
     "totalReviews": 17,
     "breakdown": {
-      "5": 60,
-      "4": 25,
-      "3": 10,
+      "1": 2,
       "2": 3,
-      "1": 2
+      "3": 10,
+      "4": 25,
+      "5": 60
     }
-  }
+  },
+  "publish": true
 }

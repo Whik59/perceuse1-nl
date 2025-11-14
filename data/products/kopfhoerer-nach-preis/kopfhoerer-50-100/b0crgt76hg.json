@@ -23,7 +23,7 @@
   "affiliateId": "clickclickh0b-21",
   "originalAmazonTitle": "50 Stück weiche einseitige Haken Kopfhörer Mono-Ohrhörer D-Form Ohrhörer Einweg-Kopfhörer für Tour-Guide-System, Empfänger, Tablet, Laptop, PC, Skype, YouTube, MP3/4 DVD (Stereo-Stecker)",
   "amazonPrice": "79,99€",
-  "amazonRating": 5.0,
+  "amazonRating": 5,
   "amazonReviewCount": 3,
   "brand": "Marke: Saidbuds",
   "seo": {
@@ -32,14 +32,15 @@
     "keywords": []
   },
   "reviews": {
-    "averageRating": 5.0,
+    "averageRating": 5,
     "totalReviews": 3,
     "breakdown": {
-      "5": 60,
-      "4": 25,
-      "3": 10,
+      "1": 2,
       "2": 3,
-      "1": 2
+      "3": 10,
+      "4": 25,
+      "5": 60
     }
-  }
+  },
+  "publish": true
 }

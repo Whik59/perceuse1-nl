@@ -44,11 +44,11 @@
     "averageRating": 4.3,
     "totalReviews": 521,
     "breakdown": {
-      "5": 60,
-      "4": 25,
-      "3": 10,
+      "1": 2,
       "2": 3,
-      "1": 2
+      "3": 10,
+      "4": 25,
+      "5": 60
     }
   },
   "specifications": {},
@@ -183,5 +183,6 @@
       "date": "2025-09-09"
     }
   ],
-  "quickReview": "Der Sennheiser HD 660S2 liefert herausragende audiophile Klangqualität mit kraftvollem Subbass und optimiertem Surround-Sound. Verbesserter Schallwandler-Airflow, Magnetsystem und Schwingspule garantieren unvergleichliche Detailtreue und ein immersives Hörerlebnis. Ideal für Audiophile mit höchsten Ansprüchen an Performance."
+  "quickReview": "Der Sennheiser HD 660S2 liefert herausragende audiophile Klangqualität mit kraftvollem Subbass und optimiertem Surround-Sound. Verbesserter Schallwandler-Airflow, Magnetsystem und Schwingspule garantieren unvergleichliche Detailtreue und ein immersives Hörerlebnis. Ideal für Audiophile mit höchsten Ansprüchen an Performance.",
+  "publish": true
 }

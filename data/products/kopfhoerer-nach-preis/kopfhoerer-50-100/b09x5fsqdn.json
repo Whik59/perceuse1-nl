@@ -26,7 +26,7 @@
   "affiliateId": "clickclickh0b-21",
   "originalAmazonTitle": "Razer Barracuda X - Kabelloses Multiplattform-Headset für Gaming und Mobile Geräte (SmartSwitch Dual Wireless, Triforce 40mm, Mikrofon mit Nierencharakteristik, 50h Akku, USB-C) Mercury Weiß",
   "amazonPrice": "77,60€",
-  "amazonRating": 4.0,
+  "amazonRating": 4,
   "amazonReviewCount": 7,
   "brand": "Besuche den Razer-Store",
   "seo": {
@@ -35,14 +35,15 @@
     "keywords": []
   },
   "reviews": {
-    "averageRating": 4.0,
+    "averageRating": 4,
     "totalReviews": 7,
     "breakdown": {
-      "5": 60,
-      "4": 25,
-      "3": 10,
+      "1": 2,
       "2": 3,
-      "1": 2
+      "3": 10,
+      "4": 25,
+      "5": 60
     }
-  }
+  },
+  "publish": true
 }

@@ -44,11 +44,11 @@
     "averageRating": 4.3,
     "totalReviews": 401,
     "breakdown": {
-      "5": 60,
-      "4": 25,
-      "3": 10,
+      "1": 2,
       "2": 3,
-      "1": 2
+      "3": 10,
+      "4": 25,
+      "5": 60
     }
   },
   "specifications": {},
@@ -181,5 +181,6 @@
       "date": "2025-10-27"
     }
   ],
-  "quickReview": "Die Teufel REAL Blue Kabellosen Bluetooth-Kopfhörer setzen auf High Resolution Audio und 55 Stunden Akkulaufzeit für grenzenlose Musikfreiheit. Freisprecheinrichtung, Sprachsteuerung und ShareMe-Funktion garantieren vielseitigen Komfort. Das Over-Ear-Design sorgt für immersiven Klang. Ideal für Audiophile, die kabellose Spitzenleistung suchen."
+  "quickReview": "Die Teufel REAL Blue Kabellosen Bluetooth-Kopfhörer setzen auf High Resolution Audio und 55 Stunden Akkulaufzeit für grenzenlose Musikfreiheit. Freisprecheinrichtung, Sprachsteuerung und ShareMe-Funktion garantieren vielseitigen Komfort. Das Over-Ear-Design sorgt für immersiven Klang. Ideal für Audiophile, die kabellose Spitzenleistung suchen.",
+  "publish": true
 }

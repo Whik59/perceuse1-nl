@@ -42,11 +42,11 @@
     "averageRating": 3.8,
     "totalReviews": 415,
     "breakdown": {
-      "5": 60,
-      "4": 25,
-      "3": 10,
+      "1": 2,
       "2": 3,
-      "1": 2
+      "3": 10,
+      "4": 25,
+      "5": 60
     }
   },
   "specifications": {
@@ -181,5 +181,6 @@
       "date": "2024-03-15"
     }
   ],
-  "quickReview": "Die Beats Powerbeats Pro 2 ANC bieten immersiven HF-Klang mit Active Noise Cancelling und sicherem Halt. IPX4-Schutz gewährleistet Robustheit für jedes Workout. Ergonomisches Design sorgt für dauerhaften Tragekomfort. Ideal für Sportler, die kompromisslose Performance suchen."
+  "quickReview": "Die Beats Powerbeats Pro 2 ANC bieten immersiven HF-Klang mit Active Noise Cancelling und sicherem Halt. IPX4-Schutz gewährleistet Robustheit für jedes Workout. Ergonomisches Design sorgt für dauerhaften Tragekomfort. Ideal für Sportler, die kompromisslose Performance suchen.",
+  "publish": true
 }

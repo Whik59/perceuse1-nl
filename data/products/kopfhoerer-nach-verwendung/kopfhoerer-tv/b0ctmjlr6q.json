@@ -42,11 +42,11 @@
     "averageRating": 4.3,
     "totalReviews": 717,
     "breakdown": {
-      "5": 60,
-      "4": 25,
-      "3": 10,
+      "1": 2,
       "2": 3,
-      "1": 2
+      "3": 10,
+      "4": 25,
+      "5": 60
     }
   },
   "specifications": {
@@ -170,5 +170,6 @@
       "date": "2024-03-15"
     }
   ],
-  "quickReview": "Die Kabellosen TV-Kopfhörer Senioren setzen auf ungestörtes TV-Hören durch kabellose Technologie, Sender und Ladestation. Dies garantiert klare Audioqualität und stets einsatzbereite Hörer. Ideal für Senioren, die Komfort und einfache Bedienung schätzen."
+  "quickReview": "Die Kabellosen TV-Kopfhörer Senioren setzen auf ungestörtes TV-Hören durch kabellose Technologie, Sender und Ladestation. Dies garantiert klare Audioqualität und stets einsatzbereite Hörer. Ideal für Senioren, die Komfort und einfache Bedienung schätzen.",
+  "publish": true
 }

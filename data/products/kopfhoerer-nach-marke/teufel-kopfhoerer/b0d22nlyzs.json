@@ -40,11 +40,11 @@
     "averageRating": 4.2,
     "totalReviews": 378,
     "breakdown": {
-      "5": 60,
-      "4": 25,
-      "3": 10,
+      "1": 2,
       "2": 3,
-      "1": 2
+      "3": 10,
+      "4": 25,
+      "5": 60
     }
   },
   "specifications": {
@@ -85,7 +85,7 @@
   "originalName": "Teufel AIRY TWS 2 - Kabellos In-Ear Bluetooth Kopfhörer True-Wireless mit Active Noise Cancelling, IPX4 Wasserfest, 6 eingebauten Mikrofonen, Lange Akkulaufzeit (42 h), Touch Control - Pure White",
   "enhanced": true,
   "reviewAnalysis": {
-    "overall_rating": 4.0,
+    "overall_rating": 4,
     "summary": "Die Teufel AIRY TWS 2 überzeugen als preiswerte True-Wireless Kopfhörer mit überraschend effektivem Active Noise Cancelling, langer Akkulaufzeit und dem bekannten Teufel-Sound. Ein solider Allrounder für den täglichen Gebrauch.",
     "strengths": [
       "Sehr gutes Active Noise Cancelling für diese Preisklasse",
@@ -167,5 +167,6 @@
       "date": "2024-01-10"
     }
   ],
-  "quickReview": "Die Teufel AIRY TWS 2 ANC Kopfhörer setzen auf ungestörten Spitzenklang dank ANC und True-Wireless. Satter Sound und sicherer In-Ear-Sitz garantieren Musikgenuss. Komfortables Design. Ideal für Pendler, die exzellente Geräuschunterdrückung und brillanten Sound unterwegs wünschen."
+  "quickReview": "Die Teufel AIRY TWS 2 ANC Kopfhörer setzen auf ungestörten Spitzenklang dank ANC und True-Wireless. Satter Sound und sicherer In-Ear-Sitz garantieren Musikgenuss. Komfortables Design. Ideal für Pendler, die exzellente Geräuschunterdrückung und brillanten Sound unterwegs wünschen.",
+  "publish": true
 }

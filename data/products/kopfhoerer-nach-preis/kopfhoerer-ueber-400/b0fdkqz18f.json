@@ -44,11 +44,11 @@
     "averageRating": 4.6,
     "totalReviews": 377,
     "breakdown": {
-      "5": 60,
-      "4": 25,
-      "3": 10,
+      "1": 2,
       "2": 3,
-      "1": 2
+      "3": 10,
+      "4": 25,
+      "5": 60
     }
   },
   "specifications": {
@@ -178,5 +178,6 @@
       "date": "2024-01-10"
     }
   ],
-  "quickReview": "Die Bose QuietComfort Ultra Kopfhörer (2. Gen.) Wüstengold setzen auf ultimative Geräuschunterdrückung und immersiven Sound. Fortschrittliche Audiotechnologie garantiert ungestörten Hörgenuss. Das Wüstengold-Finish bietet Premium-Stil und Komfort. Ideal für anspruchsvolle Audiophile, die Ruhe suchen."
+  "quickReview": "Die Bose QuietComfort Ultra Kopfhörer (2. Gen.) Wüstengold setzen auf ultimative Geräuschunterdrückung und immersiven Sound. Fortschrittliche Audiotechnologie garantiert ungestörten Hörgenuss. Das Wüstengold-Finish bietet Premium-Stil und Komfort. Ideal für anspruchsvolle Audiophile, die Ruhe suchen.",
+  "publish": true
 }

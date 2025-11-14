@@ -40,11 +40,11 @@
     "averageRating": 4.4,
     "totalReviews": 725,
     "breakdown": {
-      "5": 60,
-      "4": 25,
-      "3": 10,
+      "1": 2,
       "2": 3,
-      "1": 2
+      "3": 10,
+      "4": 25,
+      "5": 60
     }
   },
   "specifications": {
@@ -87,7 +87,7 @@
   "originalName": "Jabra Evolve 30 MS Stereo-Headset - von Microsoft zertifizierter Kopfhörer für VoIP-Softphone mit passiver Geräuschunterdrückung - USB-Kabel mit Controller - Schwarz",
   "enhanced": true,
   "reviewAnalysis": {
-    "overall_rating": 4.0,
+    "overall_rating": 4,
     "summary": "Das Jabra Evolve 30 MS Stereo-Headset ist eine solide Wahl für professionelle Kommunikation, insbesondere in Microsoft-Umgebungen. Es überzeugt durch Benutzerfreundlichkeit und zuverlässige Audioqualität zu einem fairen Preis.",
     "strengths": [
       "Microsoft-Zertifizierung für nahtlose Integration und Funktionalität",
@@ -166,5 +166,6 @@
       "date": "2024-01-10"
     }
   ],
-  "quickReview": "Das Jabra Evolve 30 MS Stereo Headset USB Microsoft setzt auf optimierte Kommunikation dank MS Teams-Zertifizierung und Stereo-Audio. USB-Konnektivität und Noise-Cancelling-Mikrofon gewährleisten klare Sprachqualität. Ideal für professionelle Anwender in Online-Meetings."
+  "quickReview": "Das Jabra Evolve 30 MS Stereo Headset USB Microsoft setzt auf optimierte Kommunikation dank MS Teams-Zertifizierung und Stereo-Audio. USB-Konnektivität und Noise-Cancelling-Mikrofon gewährleisten klare Sprachqualität. Ideal für professionelle Anwender in Online-Meetings.",
+  "publish": true
 }

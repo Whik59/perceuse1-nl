@@ -44,11 +44,11 @@
     "averageRating": 4.6,
     "totalReviews": 377,
     "breakdown": {
-      "5": 60,
-      "4": 25,
-      "3": 10,
+      "1": 2,
       "2": 3,
-      "1": 2
+      "3": 10,
+      "4": 25,
+      "5": 60
     }
   },
   "specifications": {
@@ -180,5 +180,6 @@
       "date": "2024-03-10"
     }
   ],
-  "quickReview": "Die Bose QuietComfort Ultra (2. Gen.) NC Kopfhörer bieten unvergleichliche Stille und Klangtiefe dank Spitzen-Noise-Cancelling und Immersive-Audio. BT 5.3 und 24h Akku garantieren stabile Ausdauer. Ergonomie für maximalen Komfort. Ideal für anspruchsvolle Audiophile."
+  "quickReview": "Die Bose QuietComfort Ultra (2. Gen.) NC Kopfhörer bieten unvergleichliche Stille und Klangtiefe dank Spitzen-Noise-Cancelling und Immersive-Audio. BT 5.3 und 24h Akku garantieren stabile Ausdauer. Ergonomie für maximalen Komfort. Ideal für anspruchsvolle Audiophile.",
+  "publish": true
 }

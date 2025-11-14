@@ -38,11 +38,11 @@
     "averageRating": 3.8,
     "totalReviews": 714,
     "breakdown": {
-      "5": 60,
-      "4": 25,
-      "3": 10,
+      "1": 2,
       "2": 3,
-      "1": 2
+      "3": 10,
+      "4": 25,
+      "5": 60
     }
   },
   "specifications": {
@@ -132,5 +132,6 @@
       "date": "2024-03-15"
     }
   ],
-  "quickReview": "Der soundcore C40i bietet uneingeschränkten Tragekomfort durch sein Open-Ear-Clip-On-Design. Anker-Technologie sichert stabile Verbindung und klaren Sound. Hochwertige Materialien garantieren Langlebigkeit und angenehmen Sitz. Ideal für Aktive, die Bewegungsfreiheit und Umgebungsawareness suchen."
+  "quickReview": "Der soundcore C40i bietet uneingeschränkten Tragekomfort durch sein Open-Ear-Clip-On-Design. Anker-Technologie sichert stabile Verbindung und klaren Sound. Hochwertige Materialien garantieren Langlebigkeit und angenehmen Sitz. Ideal für Aktive, die Bewegungsfreiheit und Umgebungsawareness suchen.",
+  "publish": true
 }

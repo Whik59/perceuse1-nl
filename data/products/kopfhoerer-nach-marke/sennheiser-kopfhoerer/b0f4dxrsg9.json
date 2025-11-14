@@ -44,11 +44,11 @@
     "averageRating": 3.7,
     "totalReviews": 303,
     "breakdown": {
-      "5": 60,
-      "4": 25,
-      "3": 10,
+      "1": 2,
       "2": 3,
-      "1": 2
+      "3": 10,
+      "4": 25,
+      "5": 60
     }
   },
   "specifications": {
@@ -88,7 +88,7 @@
   "originalName": "Sennheiser ACCENTUM Open In-Ear Kopfhörer – Leichtes Open-Ear-Design, ausgewogener Sound, Lange Akkulaufzeit, USB-C Schnellladung, Touch-Steuerung, Spritzwasserschutz – Schwarz",
   "enhanced": true,
   "reviewAnalysis": {
-    "overall_rating": 4.0,
+    "overall_rating": 4,
     "summary": "Die Sennheiser ACCENTUM Open In-Ear Kopfhörer überzeugen mit ihrem einzigartigen Open-Ear-Design, ausgewogenem Klang und praktischen Funktionen für den Alltag.",
     "strengths": [
       "Hervorragender Tragekomfort durch leichtes Open-Ear-Design",
@@ -133,5 +133,6 @@
       "date": "2024-01-10"
     }
   ],
-  "quickReview": "Die Sennheiser ACCENTUM Open-Ear Kopfhörer Schwarz setzen auf Umgebungsbewusstsein bei klarem Klang dank ihres offenen Designs. Lange Akkulaufzeit und zuverlässige Konnektivität garantieren dauerhaften Musikgenuss. Das ergonomische Design sorgt für hohen, druckfreien Tragekomfort. Ideal für aktive Nutzer, die ihre Umgebung nicht ausblenden möchten."
+  "quickReview": "Die Sennheiser ACCENTUM Open-Ear Kopfhörer Schwarz setzen auf Umgebungsbewusstsein bei klarem Klang dank ihres offenen Designs. Lange Akkulaufzeit und zuverlässige Konnektivität garantieren dauerhaften Musikgenuss. Das ergonomische Design sorgt für hohen, druckfreien Tragekomfort. Ideal für aktive Nutzer, die ihre Umgebung nicht ausblenden möchten.",
+  "publish": true
 }

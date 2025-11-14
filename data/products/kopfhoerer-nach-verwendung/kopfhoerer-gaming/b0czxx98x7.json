@@ -44,11 +44,11 @@
     "averageRating": 4.3,
     "totalReviews": 563,
     "breakdown": {
-      "5": 60,
-      "4": 25,
-      "3": 10,
+      "1": 2,
       "2": 3,
-      "1": 2
+      "3": 10,
+      "4": 25,
+      "5": 60
     }
   },
   "specifications": {
@@ -87,7 +87,7 @@
   "originalName": "Razer Blackshark V2 X (Playstation) - Kabelgebundenes E-Sport Headset für Playstation Konsole (250g, Nierenmikrofon, 50mm Treiber, Passive Geräuschunterdrückung, 3,5mm Anschluss) Schwarz",
   "enhanced": true,
   "reviewAnalysis": {
-    "overall_rating": 4.0,
+    "overall_rating": 4,
     "summary": "Das Razer Blackshark V2 X liefert als kabelgebundenes E-Sport Headset für PlayStation eine beeindruckende Leistung. Es überzeugt durch präzisen Sound, klare Kommunikation und hohen Tragekomfort, was es zu einer exzellenten Wahl für ambitionierte Konsolenspieler macht.",
     "strengths": [
       "Präzise Audio-Ortung durch 50mm TriForce Treiber",
@@ -166,5 +166,6 @@
       "date": "2024-03-15"
     }
   ],
-  "quickReview": "Das Razer Blackshark V2 X PlayStation E-Sport Headset setzt auf präzisen Wettbewerbsklang dank Razer TriForce 50mm Treibern und HyperClear Mikrofon. Seine Leichtbauweise und passive Geräuschunterdrückung garantieren Fokus und Komfort. Ideal für PlayStation E-Sportler, die einen akustischen Vorteil suchen."
+  "quickReview": "Das Razer Blackshark V2 X PlayStation E-Sport Headset setzt auf präzisen Wettbewerbsklang dank Razer TriForce 50mm Treibern und HyperClear Mikrofon. Seine Leichtbauweise und passive Geräuschunterdrückung garantieren Fokus und Komfort. Ideal für PlayStation E-Sportler, die einen akustischen Vorteil suchen.",
+  "publish": true
 }

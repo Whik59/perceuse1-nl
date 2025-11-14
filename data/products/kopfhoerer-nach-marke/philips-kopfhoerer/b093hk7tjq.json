@@ -42,11 +42,11 @@
     "averageRating": 3.4,
     "totalReviews": 426,
     "breakdown": {
-      "5": 60,
-      "4": 25,
-      "3": 10,
+      "1": 2,
       "2": 3,
-      "1": 2
+      "3": 10,
+      "4": 25,
+      "5": 60
     }
   },
   "specifications": {
@@ -89,7 +89,7 @@
   "originalName": "Philips Bluetooth Kopfhörer Bluetooth Ohrhörer, Schweißbeständig, 18 Stunden Spielzeit, integriertes Mikrofon, Schmale Ladebox, TAT2236BK/00, Schwarz",
   "enhanced": true,
   "reviewAnalysis": {
-    "overall_rating": 4.0,
+    "overall_rating": 4,
     "summary": "Die Philips TAT2236BK/00 überzeugen als solide True Wireless In-Ear Kopfhörer mit langer Akkulaufzeit und praktischer Schweißbeständigkeit für den aktiven Lebensstil.",
     "strengths": [
       "Lange Akkulaufzeit (18h mit Ladebox)",
@@ -169,5 +169,6 @@
       "date": "2024-03-15"
     }
   ],
-  "quickReview": "Die Philips TAT2236BK Bluetooth Ohrhörer setzen auf kabellose Freiheit dank ihrer stabilen Verbindung und intuitiven Bedienung. Der 18h Akku garantiert langanhaltenden Musikgenuss. Ihr kompaktes Design bietet Komfort und Halt für unterwegs. Ideal für Alltagspendler und aktive Musikliebhaber."
+  "quickReview": "Die Philips TAT2236BK Bluetooth Ohrhörer setzen auf kabellose Freiheit dank ihrer stabilen Verbindung und intuitiven Bedienung. Der 18h Akku garantiert langanhaltenden Musikgenuss. Ihr kompaktes Design bietet Komfort und Halt für unterwegs. Ideal für Alltagspendler und aktive Musikliebhaber.",
+  "publish": true
 }

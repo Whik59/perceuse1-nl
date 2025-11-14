@@ -40,11 +40,11 @@
     "averageRating": 4.4,
     "totalReviews": 417,
     "breakdown": {
-      "5": 60,
-      "4": 25,
-      "3": 10,
+      "1": 2,
       "2": 3,
-      "1": 2
+      "3": 10,
+      "4": 25,
+      "5": 60
     }
   },
   "specifications": {
@@ -85,7 +85,7 @@
   "originalName": "LOBKIN Kopfhörer Schwimmen, In Ear Knochenschall Kopfhörer Bluetooth 5.4,IPX8 Unterwasser wasserdichte mit 8G MP3 Player mit Ohrstöpsel für Schwimmen Laufen Radfahrer",
   "enhanced": true,
   "reviewAnalysis": {
-    "overall_rating": 4.0,
+    "overall_rating": 4,
     "summary": "Innovative Knochenschall-Kopfhörer für Sportler, die Wert auf Wasserdichtigkeit und Unabhängigkeit legen. Der integrierte MP3-Player ist ein Game-Changer.",
     "strengths": [
       "IPX8 Wasserdichtigkeit für uneingeschränktes Schwimmen",
@@ -165,5 +165,6 @@
       "date": "2024-01-10"
     }
   ],
-  "quickReview": "Der LOBKIN Knochenschall Kopfhörer setzt auf Musikfreiheit unter Wasser dank integriertem MP3-Player und IPX8-Wasserdichtigkeit. Die Knochenschall-Technologie liefert klaren Klang. Ideal für Schwimmer und Wassersportler, die Technik und Performance vereinen."
+  "quickReview": "Der LOBKIN Knochenschall Kopfhörer setzt auf Musikfreiheit unter Wasser dank integriertem MP3-Player und IPX8-Wasserdichtigkeit. Die Knochenschall-Technologie liefert klaren Klang. Ideal für Schwimmer und Wassersportler, die Technik und Performance vereinen.",
+  "publish": true
 }

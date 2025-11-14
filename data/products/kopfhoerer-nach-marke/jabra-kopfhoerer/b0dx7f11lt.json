@@ -23,7 +23,7 @@
   "affiliateId": "clickclickh0b-21",
   "originalAmazonTitle": "Jabra Evolve 20 SE Stereo Headset - Unified Communication Zertifizierte Kopfhörer für VoIP Softphone mit passiver Geräuschunterdrückung - USB-C/A - Schwarz UC",
   "amazonPrice": "41,99€",
-  "amazonRating": 5.0,
+  "amazonRating": 5,
   "amazonReviewCount": 1,
   "brand": "Besuche den Jabra-Store",
   "seo": {
@@ -32,14 +32,15 @@
     "keywords": []
   },
   "reviews": {
-    "averageRating": 5.0,
+    "averageRating": 5,
     "totalReviews": 1,
     "breakdown": {
-      "5": 60,
-      "4": 25,
-      "3": 10,
+      "1": 2,
       "2": 3,
-      "1": 2
+      "3": 10,
+      "4": 25,
+      "5": 60
     }
-  }
+  },
+  "publish": true
 }

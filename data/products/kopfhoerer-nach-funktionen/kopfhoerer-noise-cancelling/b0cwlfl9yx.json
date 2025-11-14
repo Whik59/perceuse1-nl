@@ -42,11 +42,11 @@
     "averageRating": 4.2,
     "totalReviews": 516,
     "breakdown": {
-      "5": 60,
-      "4": 25,
-      "3": 10,
+      "1": 2,
       "2": 3,
-      "1": 2
+      "3": 10,
+      "4": 25,
+      "5": 60
     }
   },
   "specifications": {
@@ -89,7 +89,7 @@
   "originalName": "Samsung Galaxy Buds FE Kabellose Bluetooth-Kopfhörer inkl. araree Bean Case, Active Noise Cancelling (ANC), 3 Mikrofone, Touch Control, Tiefer Bass, Mit Ladekabel, White [Exklusiv bei Amazon]",
   "enhanced": true,
   "reviewAnalysis": {
-    "overall_rating": 4.0,
+    "overall_rating": 4,
     "summary": "Die Samsung Galaxy Buds FE bieten effektives ANC, beeindruckenden Sound und hohen Komfort zu einem unschlagbaren Preis, inklusive exklusivem araree Bean Case.",
     "strengths": [
       "Hervorragendes Active Noise Cancelling (ANC) für die Preisklasse",
@@ -171,5 +171,6 @@
       "date": "2024-01-10"
     }
   ],
-  "quickReview": "Die Samsung Galaxy Buds FE ANC Kopfhörer setzen auf ungestörten Hörgenuss dank effektiver Geräuschunterdrückung (ANC). Ihr ergonomisches Design garantiert hohen Tragekomfort. Das mitgelieferte Case bietet Schutz. Ideal für mobile Nutzer, die klaren Klang suchen."
+  "quickReview": "Die Samsung Galaxy Buds FE ANC Kopfhörer setzen auf ungestörten Hörgenuss dank effektiver Geräuschunterdrückung (ANC). Ihr ergonomisches Design garantiert hohen Tragekomfort. Das mitgelieferte Case bietet Schutz. Ideal für mobile Nutzer, die klaren Klang suchen.",
+  "publish": true
 }

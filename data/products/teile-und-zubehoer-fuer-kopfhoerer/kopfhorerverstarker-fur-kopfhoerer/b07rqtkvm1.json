@@ -42,11 +42,11 @@
     "averageRating": 4.4,
     "totalReviews": 487,
     "breakdown": {
-      "5": 60,
-      "4": 25,
-      "3": 10,
+      "1": 2,
       "2": 3,
-      "1": 2
+      "3": 10,
+      "4": 25,
+      "5": 60
     }
   },
   "specifications": {
@@ -172,5 +172,6 @@
       "date": "2024-03-10"
     }
   ],
-  "quickReview": "Der Fosi Audio P2 Röhren Kopfhörerverstärker Hi-Fi bietet warmen, detailreichen Klang durch seine Röhrentechnologie. Die Hi-Fi Schaltung garantiert höchste Audio-Fidelität. Premium-Röhren sichern ein authentisches Hörerlebnis. Ideal für Audiophile, die echten Röhrensound suchen."
+  "quickReview": "Der Fosi Audio P2 Röhren Kopfhörerverstärker Hi-Fi bietet warmen, detailreichen Klang durch seine Röhrentechnologie. Die Hi-Fi Schaltung garantiert höchste Audio-Fidelität. Premium-Röhren sichern ein authentisches Hörerlebnis. Ideal für Audiophile, die echten Röhrensound suchen.",
+  "publish": true
 }

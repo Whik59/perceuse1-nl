@@ -20,7 +20,7 @@
   "affiliateId": "clickclickh0b-21",
   "originalAmazonTitle": "Value Stereo Kopfhoerer mit Lautstaerkeregler, Grau, 15.99.1316, Standard",
   "amazonPrice": "12,89€",
-  "amazonRating": 4.0,
+  "amazonRating": 4,
   "amazonReviewCount": 243,
   "brand": "Besuche den VALUE-Store",
   "seo": {
@@ -29,14 +29,15 @@
     "keywords": []
   },
   "reviews": {
-    "averageRating": 4.0,
+    "averageRating": 4,
     "totalReviews": 243,
     "breakdown": {
-      "5": 60,
-      "4": 25,
-      "3": 10,
+      "1": 2,
       "2": 3,
-      "1": 2
+      "3": 10,
+      "4": 25,
+      "5": 60
     }
-  }
+  },
+  "publish": true
 }

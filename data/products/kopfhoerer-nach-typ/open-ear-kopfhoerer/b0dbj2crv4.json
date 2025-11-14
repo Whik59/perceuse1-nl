@@ -42,11 +42,11 @@
     "averageRating": 4.2,
     "totalReviews": 527,
     "breakdown": {
-      "5": 60,
-      "4": 25,
-      "3": 10,
+      "1": 2,
       "2": 3,
-      "1": 2
+      "3": 10,
+      "4": 25,
+      "5": 60
     }
   },
   "specifications": {
@@ -88,7 +88,7 @@
   "originalName": "Nothing Ear (Open) Open-Ear-ohrhörer mit Zwei Mikrofone und AI Clear Voice, Open Sound Technology, IP54 Staub- und wasserresistent, 30 Stunden Wiedergabe und Erweiterter EQ - Weiß",
   "enhanced": true,
   "reviewAnalysis": {
-    "overall_rating": 4.0,
+    "overall_rating": 4,
     "summary": "Die Nothing Ear (Open) überzeugen durch ihr innovatives Open-Ear-Design, erstklassige Sprachqualität dank AI Clear Voice und eine robuste Bauweise, ideal für den aktiven Lebensstil.",
     "strengths": [
       "Hervorragende Umgebungswahrnehmung für mehr Sicherheit",
@@ -169,5 +169,6 @@
       "date": "2024-03-10"
     }
   ],
-  "quickReview": "Das Nothing Ear (Open) AI Kopfhörer Weiß setzt auf offenes Hörerlebnis für Komfort und Umgebungsbewusstsein dank smarter AI. Klare Audioqualität und das leichte Design garantieren ein stilvolles Erlebnis. Ideal für Technik-Enthusiasten."
+  "quickReview": "Das Nothing Ear (Open) AI Kopfhörer Weiß setzt auf offenes Hörerlebnis für Komfort und Umgebungsbewusstsein dank smarter AI. Klare Audioqualität und das leichte Design garantieren ein stilvolles Erlebnis. Ideal für Technik-Enthusiasten.",
+  "publish": true
 }

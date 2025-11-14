@@ -42,11 +42,11 @@
     "averageRating": 3.8,
     "totalReviews": 415,
     "breakdown": {
-      "5": 60,
-      "4": 25,
-      "3": 10,
+      "1": 2,
       "2": 3,
-      "1": 2
+      "3": 10,
+      "4": 25,
+      "5": 60
     }
   },
   "specifications": {
@@ -205,5 +205,6 @@
       "date": "2024-02-20"
     }
   ],
-  "quickReview": "Die Beats Powerbeats Pro 2 brillieren mit erstklassiger Audioqualität und Performance durch ANC, Bluetooth und Herzfrequenzmessung. IPX4-Schutz und das In-Ear-Design garantieren optimalen Halt beim Training. Ideal für Sportler, die präzise Daten und immersiven Sound erwarten."
+  "quickReview": "Die Beats Powerbeats Pro 2 brillieren mit erstklassiger Audioqualität und Performance durch ANC, Bluetooth und Herzfrequenzmessung. IPX4-Schutz und das In-Ear-Design garantieren optimalen Halt beim Training. Ideal für Sportler, die präzise Daten und immersiven Sound erwarten.",
+  "publish": true
 }

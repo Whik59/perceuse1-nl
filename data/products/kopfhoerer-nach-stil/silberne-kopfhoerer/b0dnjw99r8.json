@@ -24,7 +24,7 @@
   "affiliateId": "clickclickh0b-21",
   "originalAmazonTitle": "Schutzhülle für Samsung Galaxy Buds 3/Buds 3 Pro, silberne Kopfhörer, weiche Schutzhülle, stoßfeste Ohrhörer-Hülle für Jungen und Mädchen (A)",
   "amazonPrice": "11,51€",
-  "amazonRating": 4.0,
+  "amazonRating": 4,
   "amazonReviewCount": 2,
   "brand": "Marke: GULVQYF",
   "seo": {
@@ -33,14 +33,15 @@
     "keywords": []
   },
   "reviews": {
-    "averageRating": 4.0,
+    "averageRating": 4,
     "totalReviews": 2,
     "breakdown": {
-      "5": 60,
-      "4": 25,
-      "3": 10,
+      "1": 2,
       "2": 3,
-      "1": 2
+      "3": 10,
+      "4": 25,
+      "5": 60
     }
-  }
+  },
+  "publish": true
 }

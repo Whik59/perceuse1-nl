@@ -24,7 +24,7 @@
   "affiliateId": "clickclickh0b-21",
   "originalAmazonTitle": "Sennheiser IE 100 PRO Wireless Clear Drahtlose In-Ear-Hörer | Dynamische 10mm Breitbandwandler | BT-Anschluss, USB-C-Kabel & S/M/L Silcone-Adapter Enthalten | Klar & Schwarz (509172)",
   "amazonPrice": "129,00€",
-  "amazonRating": 4.0,
+  "amazonRating": 4,
   "amazonReviewCount": 242,
   "brand": "Besuche den Sennheiser-Store",
   "seo": {
@@ -33,14 +33,15 @@
     "keywords": []
   },
   "reviews": {
-    "averageRating": 4.0,
+    "averageRating": 4,
     "totalReviews": 242,
     "breakdown": {
-      "5": 60,
-      "4": 25,
-      "3": 10,
+      "1": 2,
       "2": 3,
-      "1": 2
+      "3": 10,
+      "4": 25,
+      "5": 60
     }
-  }
+  },
+  "publish": true
 }

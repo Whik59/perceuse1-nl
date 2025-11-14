@@ -44,11 +44,11 @@
     "averageRating": 4.5,
     "totalReviews": 671,
     "breakdown": {
-      "5": 60,
-      "4": 25,
-      "3": 10,
+      "1": 2,
       "2": 3,
-      "1": 2
+      "3": 10,
+      "4": 25,
+      "5": 60
     }
   },
   "specifications": {
@@ -177,5 +177,6 @@
       "date": "2024-03-15"
     }
   ],
-  "quickReview": "Der JBL Live 670 NC setzt auf ungestörten, immersiven Klang dank effektivem ANC und Bluetooth-Konnektivität. Das komfortable On-Ear-Design garantiert langanhaltenden Tragekomfort. Ideal für Musikliebhaber, die Stille und kabellose Freiheit suchen."
+  "quickReview": "Der JBL Live 670 NC setzt auf ungestörten, immersiven Klang dank effektivem ANC und Bluetooth-Konnektivität. Das komfortable On-Ear-Design garantiert langanhaltenden Tragekomfort. Ideal für Musikliebhaber, die Stille und kabellose Freiheit suchen.",
+  "publish": true
 }

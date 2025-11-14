@@ -42,11 +42,11 @@
     "averageRating": 4.3,
     "totalReviews": 407,
     "breakdown": {
-      "5": 60,
-      "4": 25,
-      "3": 10,
+      "1": 2,
       "2": 3,
-      "1": 2
+      "3": 10,
+      "4": 25,
+      "5": 60
     }
   },
   "specifications": {
@@ -88,7 +88,7 @@
   "originalName": "Kabellose TV-Kopfhörer für Senioren – Hohe Lautstärke, Kein Audio-Verzögerung (Plug & Play) – Kompatibel mit Optisch/AUX/RCA/USB – Inkl. Senioren-Ladestation, Schwarz",
   "enhanced": true,
   "reviewAnalysis": {
-    "overall_rating": 4.0,
+    "overall_rating": 4,
     "summary": "Diese kabellosen TV-Kopfhörer bieten Senioren eine hervorragende Lösung, um Fernsehsendungen in hoher Lautstärke und ohne störende Audioverzögerung zu genießen. Die einfache Handhabung und breite Kompatibilität sind überzeugend.",
     "strengths": [
       "Hohe Lautstärke und Klangklarheit, ideal für Menschen mit Hörverlust",
@@ -137,5 +137,6 @@
       "date": "2024-03-10"
     }
   ],
-  "quickReview": "Die Kabellosen TV-Kopfhörer Senioren setzen auf optimalen Hörgenuss dank hoher Lautstärke und einfacher Bedienung. Digitale 2,4 GHz Funktechnologie garantiert störungsfreien Empfang. Ergonomische, leichte Bauweise bietet maximalen Komfort. Ideal, wenn Sie klaren TV-Sound für ältere Menschen suchen."
+  "quickReview": "Die Kabellosen TV-Kopfhörer Senioren setzen auf optimalen Hörgenuss dank hoher Lautstärke und einfacher Bedienung. Digitale 2,4 GHz Funktechnologie garantiert störungsfreien Empfang. Ergonomische, leichte Bauweise bietet maximalen Komfort. Ideal, wenn Sie klaren TV-Sound für ältere Menschen suchen.",
+  "publish": true
 }

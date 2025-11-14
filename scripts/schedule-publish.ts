@@ -132,20 +132,20 @@ async function main() {
 
   // 1) Collect categories from categories.json (main + subcategories)
   const categoriesRoot = readJson<any[]>(categoriesJsonPath) || [];
-  if (RESET_EXISTING_SCHEDULE) {
-    categoriesRoot.forEach((cat) => {
-      if (!cat) return;
-      cat.publish = false;
-      cat.publishAt = undefined;
-      if (Array.isArray(cat.subcategories)) {
-        cat.subcategories.forEach((sub: any) => {
-          if (!sub) return;
-          sub.publish = false;
-          sub.publishAt = undefined;
-        });
-      }
-    });
-  }
+if (RESET_EXISTING_SCHEDULE) {
+  categoriesRoot.forEach((cat) => {
+    if (!cat) return;
+    cat.publish = true;
+    delete cat.publishAt;
+    if (Array.isArray(cat.subcategories)) {
+      cat.subcategories.forEach((sub: any) => {
+        if (!sub) return;
+        sub.publish = true;
+        delete sub.publishAt;
+      });
+    }
+  });
+}
   const flatCategories: { slug: string; isSub?: boolean }[] = [];
   for (const cat of categoriesRoot) {
     if (cat && typeof cat.slug === 'string') flatCategories.push({ slug: cat.slug });
@@ -177,8 +177,8 @@ async function main() {
         if (!data) continue;
 
         if (RESET_EXISTING_SCHEDULE) {
-          data.publish = false;
-          data.publishAt = undefined;
+          data.publish = true;
+          delete data.publishAt;
           if (!DRY_RUN) writeJson(fullPath, data);
         }
         
@@ -219,9 +219,7 @@ async function main() {
       if (typeof cat.slug === 'string') {
         const slot = catSlots[idx++];
         if (slot) {
-          if (cat.publish !== true) {
-            cat.publish = false; // stay hidden until cron flips to true
-          }
+          cat.publish = true;
           if (OVERWRITE_PUBLISH_DATES || !cat.publishAt) {
             cat.publishAt = isoAt(slot);
           }
@@ -235,9 +233,7 @@ async function main() {
           if (sub && typeof sub.slug === 'string') {
             const slot = catSlots[idx++];
             if (slot) {
-              if (sub.publish !== true) {
-                sub.publish = false;
-              }
+              sub.publish = true;
               if (OVERWRITE_PUBLISH_DATES || !sub.publishAt) {
                 sub.publishAt = isoAt(slot);
               }
@@ -269,9 +265,7 @@ async function main() {
       const slot = prodSlots[idx++];
       if (!slot) break;
       const data = readJson<any>(p.filePath) || {};
-      if (data.publish !== true) {
-        data.publish = false;
-      }
+      data.publish = true;
       if (OVERWRITE_PUBLISH_DATES || !data.publishAt) {
         data.publishAt = isoAt(slot);
       }

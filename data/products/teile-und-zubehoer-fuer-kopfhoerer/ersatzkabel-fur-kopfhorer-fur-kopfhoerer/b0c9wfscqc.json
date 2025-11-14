@@ -24,7 +24,7 @@
   "affiliateId": "clickclickh0b-21",
   "originalAmazonTitle": "Yinyoo KBEAR 200cm Ersatzkabel, Kopfhörerkabel für KBEAR INK/INK MK2/ TRI Starsea/Star river/ i3 Pro/HBB KAI/KZ ZS10/ ZST/ZST X/ AS06/ AS10/ ES4/ EDX IEMs (0.78mm 2 PIN, 3.5mm, Schwarz-Blau)",
   "amazonPrice": "23,99€",
-  "amazonRating": 4.0,
+  "amazonRating": 4,
   "amazonReviewCount": 1,
   "brand": "Besuche den Yinyoo-Store",
   "seo": {
@@ -33,14 +33,15 @@
     "keywords": []
   },
   "reviews": {
-    "averageRating": 4.0,
+    "averageRating": 4,
     "totalReviews": 1,
     "breakdown": {
-      "5": 60,
-      "4": 25,
-      "3": 10,
+      "1": 2,
       "2": 3,
-      "1": 2
+      "3": 10,
+      "4": 25,
+      "5": 60
     }
-  }
+  },
+  "publish": true
 }

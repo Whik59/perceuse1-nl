@@ -44,11 +44,11 @@
     "averageRating": 3.8,
     "totalReviews": 480,
     "breakdown": {
-      "5": 60,
-      "4": 25,
-      "3": 10,
+      "1": 2,
       "2": 3,
-      "1": 2
+      "3": 10,
+      "4": 25,
+      "5": 60
     }
   },
   "specifications": {},
@@ -181,5 +181,6 @@
       "date": "2025-09-23"
     }
   ],
-  "quickReview": "Die Sennheiser ACCENTUM True Wireless Ohrhörer setzen auf kristallklaren Sound mit Hybrid ANC. 28 Std. Akkulaufzeit, Touch-Interface, Zwei-Mikrofon-System und ergonomisches Design sorgen für Komfort und Konnektivität. Ideal für anspruchsvolle Hörer."
+  "quickReview": "Die Sennheiser ACCENTUM True Wireless Ohrhörer setzen auf kristallklaren Sound mit Hybrid ANC. 28 Std. Akkulaufzeit, Touch-Interface, Zwei-Mikrofon-System und ergonomisches Design sorgen für Komfort und Konnektivität. Ideal für anspruchsvolle Hörer.",
+  "publish": true
 }

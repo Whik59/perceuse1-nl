@@ -44,11 +44,11 @@
     "averageRating": 4.3,
     "totalReviews": 710,
     "breakdown": {
-      "5": 60,
-      "4": 25,
-      "3": 10,
+      "1": 2,
       "2": 3,
-      "1": 2
+      "3": 10,
+      "4": 25,
+      "5": 60
     }
   },
   "specifications": {
@@ -182,5 +182,6 @@
       "date": "2024-02-18"
     }
   ],
-  "quickReview": "Der B&O Beoplay H95 ANC Over-Ear Kopfhörer setzt auf störungsfreie Audioerlebnisse dank adaptiver Geräuschunterdrückung. Die präzise Akustik und lange Akkulaufzeit garantieren ununterbrochenen Hörgenuss. Hochwertige Materialien sorgen für exzellenten Tragekomfort. Ideal für Audiophile und anspruchsvolle Nutzer, die Premium-Klang suchen."
+  "quickReview": "Der B&O Beoplay H95 ANC Over-Ear Kopfhörer setzt auf störungsfreie Audioerlebnisse dank adaptiver Geräuschunterdrückung. Die präzise Akustik und lange Akkulaufzeit garantieren ununterbrochenen Hörgenuss. Hochwertige Materialien sorgen für exzellenten Tragekomfort. Ideal für Audiophile und anspruchsvolle Nutzer, die Premium-Klang suchen.",
+  "publish": true
 }

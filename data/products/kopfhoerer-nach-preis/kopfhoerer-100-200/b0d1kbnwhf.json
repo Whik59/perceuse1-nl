@@ -42,11 +42,11 @@
     "averageRating": 4.3,
     "totalReviews": 707,
     "breakdown": {
-      "5": 60,
-      "4": 25,
-      "3": 10,
+      "1": 2,
       "2": 3,
-      "1": 2
+      "3": 10,
+      "4": 25,
+      "5": 60
     }
   },
   "specifications": {
@@ -181,5 +181,6 @@
       "date": "2024-02-28"
     }
   ],
-  "quickReview": "Das SteelSeries Arctis Nova 5 Wireless Headset setzt auf kabellose Gaming-Freiheit dank Nova Acoustic System. HD-Sound und Multiplattform garantieren immersive Erlebnisse. Leichtes Design bietet Komfort. Ideal für anspruchsvolle Gamer, die Vielseitigkeit suchen."
+  "quickReview": "Das SteelSeries Arctis Nova 5 Wireless Headset setzt auf kabellose Gaming-Freiheit dank Nova Acoustic System. HD-Sound und Multiplattform garantieren immersive Erlebnisse. Leichtes Design bietet Komfort. Ideal für anspruchsvolle Gamer, die Vielseitigkeit suchen.",
+  "publish": true
 }

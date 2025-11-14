@@ -40,11 +40,11 @@
     "averageRating": 4.2,
     "totalReviews": 378,
     "breakdown": {
-      "5": 60,
-      "4": 25,
-      "3": 10,
+      "1": 2,
       "2": 3,
-      "1": 2
+      "3": 10,
+      "4": 25,
+      "5": 60
     }
   },
   "specifications": {
@@ -168,5 +168,6 @@
       "date": "2024-03-15"
     }
   ],
-  "quickReview": "Die Teufel AIRY TWS 2 setzen auf immersiven Klang und ungestörte Konzentration dank True-Wireless und ANC. Ihre präzise Akustik garantiert lebendigen Sound und tiefe Bässe. Ergonomischer Sitz bringt maximalen Tragekomfort. Ideal für anspruchsvolle Pendler und Audiophile."
+  "quickReview": "Die Teufel AIRY TWS 2 setzen auf immersiven Klang und ungestörte Konzentration dank True-Wireless und ANC. Ihre präzise Akustik garantiert lebendigen Sound und tiefe Bässe. Ergonomischer Sitz bringt maximalen Tragekomfort. Ideal für anspruchsvolle Pendler und Audiophile.",
+  "publish": true
 }

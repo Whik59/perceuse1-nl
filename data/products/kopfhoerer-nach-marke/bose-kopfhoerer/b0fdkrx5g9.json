@@ -44,11 +44,11 @@
     "averageRating": 4.6,
     "totalReviews": 377,
     "breakdown": {
-      "5": 60,
-      "4": 25,
-      "3": 10,
+      "1": 2,
       "2": 3,
-      "1": 2
+      "3": 10,
+      "4": 25,
+      "5": 60
     }
   },
   "specifications": {
@@ -177,5 +177,6 @@
       "date": "2024-03-10"
     }
   ],
-  "quickReview": "Die Bose QuietComfort Ultra Kopfhörer (2. Gen.) Rauchweiß setzen auf unvergleichliche Stille und immersiven Klang dank führender Geräuschunterdrückung und Immersive Audio. Fortschrittliche Audiotechnik garantiert ein Spitzenhörerlebnis. Premium-Verarbeitung bietet höchsten Komfort. Ideal für anspruchsvolle Audio-Enthusiasten."
+  "quickReview": "Die Bose QuietComfort Ultra Kopfhörer (2. Gen.) Rauchweiß setzen auf unvergleichliche Stille und immersiven Klang dank führender Geräuschunterdrückung und Immersive Audio. Fortschrittliche Audiotechnik garantiert ein Spitzenhörerlebnis. Premium-Verarbeitung bietet höchsten Komfort. Ideal für anspruchsvolle Audio-Enthusiasten.",
+  "publish": true
 }

@@ -26,7 +26,7 @@
   "affiliateId": "clickclickh0b-21",
   "originalAmazonTitle": "beyerdynamic AVENTHO 300 Wireless Over-Ear Kopfhörer mit ANC in schwarz- neues Update per App verfügbar",
   "amazonPrice": "299,00€",
-  "amazonRating": 4.0,
+  "amazonRating": 4,
   "amazonReviewCount": 138,
   "brand": "Besuche den beyerdynamic-Store",
   "seo": {
@@ -35,14 +35,15 @@
     "keywords": []
   },
   "reviews": {
-    "averageRating": 4.0,
+    "averageRating": 4,
     "totalReviews": 138,
     "breakdown": {
-      "5": 60,
-      "4": 25,
-      "3": 10,
+      "1": 2,
       "2": 3,
-      "1": 2
+      "3": 10,
+      "4": 25,
+      "5": 60
     }
-  }
+  },
+  "publish": true
 }

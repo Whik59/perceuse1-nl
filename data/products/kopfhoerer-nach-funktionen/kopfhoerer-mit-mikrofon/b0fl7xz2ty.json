@@ -24,7 +24,7 @@
   "affiliateId": "clickclickh0b-21",
   "originalAmazonTitle": "PG4 Wired Gaming Headset für PS4, PS5, PC, Xbox, Switch, Gaming Kopfhörer mit Noise Cancelling Mikrofon, 3.5mm Klinke, Surround Sound, Headset mit LED Licht, Tintenschwarz",
   "amazonPrice": "19,98€",
-  "amazonRating": 4.0,
+  "amazonRating": 4,
   "amazonReviewCount": 39,
   "brand": "Besuche den Krysenix-Store",
   "seo": {
@@ -33,14 +33,15 @@
     "keywords": []
   },
   "reviews": {
-    "averageRating": 4.0,
+    "averageRating": 4,
     "totalReviews": 39,
     "breakdown": {
-      "5": 60,
-      "4": 25,
-      "3": 10,
+      "1": 2,
       "2": 3,
-      "1": 2
+      "3": 10,
+      "4": 25,
+      "5": 60
     }
-  }
+  },
+  "publish": true
 }

@@ -42,11 +42,11 @@
     "averageRating": 4.4,
     "totalReviews": 670,
     "breakdown": {
-      "5": 60,
-      "4": 25,
-      "3": 10,
+      "1": 2,
       "2": 3,
-      "1": 2
+      "3": 10,
+      "4": 25,
+      "5": 60
     }
   },
   "specifications": {},
@@ -179,5 +179,6 @@
       "date": "2025-08-20"
     }
   ],
-  "quickReview": "Der FiiO JadeAudio KA1 Kopfhörer-Verstärker setzt auf audiophile Klangverbesserung dank seines winzigen USB-DACs. Hohe Auflösung und verlustfreie 3,5 mm Übertragung garantieren ein exzellentes Hörerlebnis für Smartphones/PC (Typ C). Ideal für mobile Nutzer, die besten Sound suchen."
+  "quickReview": "Der FiiO JadeAudio KA1 Kopfhörer-Verstärker setzt auf audiophile Klangverbesserung dank seines winzigen USB-DACs. Hohe Auflösung und verlustfreie 3,5 mm Übertragung garantieren ein exzellentes Hörerlebnis für Smartphones/PC (Typ C). Ideal für mobile Nutzer, die besten Sound suchen.",
+  "publish": true
 }

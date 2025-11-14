@@ -24,7 +24,7 @@
   "affiliateId": "clickclickh0b-21",
   "originalAmazonTitle": "Silikon Hülle Schutzhülle Kompatibel für Airpods Pro 2/1 2023/2022/2019 mit Reinigungsset und Silikonband, Stoßfeste Weiche Schutzhülle Case für Airpods Pro 2nd/1st Generation, Weiß",
   "amazonPrice": "6,99€",
-  "amazonRating": 4.0,
+  "amazonRating": 4,
   "amazonReviewCount": 1,
   "brand": "Marke: KOKOKA",
   "seo": {
@@ -33,14 +33,15 @@
     "keywords": []
   },
   "reviews": {
-    "averageRating": 4.0,
+    "averageRating": 4,
     "totalReviews": 1,
     "breakdown": {
-      "5": 60,
-      "4": 25,
-      "3": 10,
+      "1": 2,
       "2": 3,
-      "1": 2
+      "3": 10,
+      "4": 25,
+      "5": 60
     }
-  }
+  },
+  "publish": true
 }

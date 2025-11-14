@@ -38,11 +38,11 @@
     "averageRating": 4.2,
     "totalReviews": 505,
     "breakdown": {
-      "5": 60,
-      "4": 25,
-      "3": 10,
+      "1": 2,
       "2": 3,
-      "1": 2
+      "3": 10,
+      "4": 25,
+      "5": 60
     }
   },
   "specifications": {
@@ -83,7 +83,7 @@
   "originalName": "Panasonic RB-M300BE-K Bluetooth Over-Ear Kopfhörer - Sprachsteuerung, XBS - Extra Bass, 50 Stunden Akkulaufzeit, schwarz",
   "enhanced": true,
   "reviewAnalysis": {
-    "overall_rating": 4.0,
+    "overall_rating": 4,
     "summary": "Die Panasonic RB-M300BE-K Kopfhörer überzeugen mit einem kraftvollen Extra Bass, einer außergewöhnlich langen Akkulaufzeit und praktischer Sprachsteuerung zu einem attraktiven Preis. Ideal für Liebhaber dynamischer Klänge.",
     "strengths": [
       "Beeindruckendes XBS - Extra Bass System für tiefe Klänge",
@@ -131,5 +131,6 @@
       "date": "2024-01-10"
     }
   ],
-  "quickReview": "Der Panasonic RB-M300BE-K Bluetooth Over-Ear Kopfhörer setzt auf immersiven Bass dank XBS DEEP Technologie und kabelloser Freiheit. Bluetooth-Konnektivität und komfortable Over-Ear-Polsterung gewährleisten langanhaltenden Musikgenuss. Ideal, wenn Sie tiefe Bässe und bequemen Wireless-Sound suchen."
+  "quickReview": "Der Panasonic RB-M300BE-K Bluetooth Over-Ear Kopfhörer setzt auf immersiven Bass dank XBS DEEP Technologie und kabelloser Freiheit. Bluetooth-Konnektivität und komfortable Over-Ear-Polsterung gewährleisten langanhaltenden Musikgenuss. Ideal, wenn Sie tiefe Bässe und bequemen Wireless-Sound suchen.",
+  "publish": true
 }

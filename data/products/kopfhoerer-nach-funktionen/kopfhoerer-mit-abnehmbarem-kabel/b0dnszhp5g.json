@@ -38,11 +38,11 @@
     "averageRating": 4.6,
     "totalReviews": 651,
     "breakdown": {
-      "5": 60,
-      "4": 25,
-      "3": 10,
+      "1": 2,
       "2": 3,
-      "1": 2
+      "3": 10,
+      "4": 25,
+      "5": 60
     }
   },
   "specifications": {
@@ -84,7 +84,7 @@
   "originalName": "MAONO Professionelle Studio Kopfhörer, Kopfhörer Over Ear mit 6,35 & 3,5mm Abnehmbarem Kabel, Geschlossene Design, 50 mm Treiber, für DJ, Podcasts, Handy, PC, Mikrofon, Gitarre, MH700 Schwarz",
   "enhanced": true,
   "reviewAnalysis": {
-    "overall_rating": 4.0,
+    "overall_rating": 4,
     "summary": "Die MAONO MH700 liefern ein beeindruckendes Gesamtpaket aus Klangqualität, Komfort und Vielseitigkeit zu einem attraktiven Preis. Ideal für kreative Köpfe und Audioliebhaber.",
     "strengths": [
       "Klarer und detailreicher Sound durch 50 mm Neodym-Treiber",
@@ -163,5 +163,6 @@
       "date": "2024-03-10"
     }
   ],
-  "quickReview": "Die MAONO MH700 Studio Over Ear Kopfhörer setzen auf präzise Klangwiedergabe dank ihres professionellen Designs. Ausgewogene Akustik und Over-Ear-Komfort garantieren ermüdungsfreies, detailliertes Hören und Langlebigkeit. Ideal für Studio-Anwender und anspruchsvolle Audiophile."
+  "quickReview": "Die MAONO MH700 Studio Over Ear Kopfhörer setzen auf präzise Klangwiedergabe dank ihres professionellen Designs. Ausgewogene Akustik und Over-Ear-Komfort garantieren ermüdungsfreies, detailliertes Hören und Langlebigkeit. Ideal für Studio-Anwender und anspruchsvolle Audiophile.",
+  "publish": true
 }

@@ -38,11 +38,11 @@
     "averageRating": 4.1,
     "totalReviews": 427,
     "breakdown": {
-      "5": 60,
-      "4": 25,
-      "3": 10,
+      "1": 2,
       "2": 3,
-      "1": 2
+      "3": 10,
+      "4": 25,
+      "5": 60
     }
   },
   "specifications": {
@@ -84,7 +84,7 @@
   "originalName": "Amazfit Up Bluetooth Kopfhörer, Kabellose Open-Ear-Ohrhörer mit Touch-Steuerung, IPX4 Wasserfest & Schweißresistent, KI-Rauschunterdrückung, Ideal für Sport & Laufen, Kompatibel mit Android & iPhone",
   "enhanced": true,
   "reviewAnalysis": {
-    "overall_rating": 4.0,
+    "overall_rating": 4,
     "summary": "Die Amazfit Up Open-Ear Bluetooth Kopfhörer überzeugen als hervorragende Wahl für Sportler und aktive Nutzer, die Wert auf Sicherheit und Tragekomfort legen, ohne auf gute Klangqualität und intelligente Funktionen verzichten zu wollen.",
     "strengths": [
       "Sicheres Open-Ear-Design für Umgebungsbewusstsein",
@@ -162,5 +162,6 @@
       "date": "2024-03-15"
     }
   ],
-  "quickReview": "Die Amazfit Up Open-Ear Bluetooth Sport-Kopfhörer KI setzen auf Sicherheit und Komfort dank Open-Ear-Design und Bluetooth-Konnektivität. Leichte Bauweise und KI-Optimierung garantieren Umgebungsbewusstsein und sicheren Halt. Schweißresistente Materialien bieten Langlebigkeit. Ideal für Sportler, die ihre Umgebung wahrnehmen möchten."
+  "quickReview": "Die Amazfit Up Open-Ear Bluetooth Sport-Kopfhörer KI setzen auf Sicherheit und Komfort dank Open-Ear-Design und Bluetooth-Konnektivität. Leichte Bauweise und KI-Optimierung garantieren Umgebungsbewusstsein und sicheren Halt. Schweißresistente Materialien bieten Langlebigkeit. Ideal für Sportler, die ihre Umgebung wahrnehmen möchten.",
+  "publish": true
 }

@@ -42,11 +42,11 @@
     "averageRating": 4.2,
     "totalReviews": 488,
     "breakdown": {
-      "5": 60,
-      "4": 25,
-      "3": 10,
+      "1": 2,
       "2": 3,
-      "1": 2
+      "3": 10,
+      "4": 25,
+      "5": 60
     }
   },
   "specifications": {
@@ -91,7 +91,7 @@
   "originalName": "Yamaha HPH-MT5 Studio-Kopfhörer – Faltbare Monitor-Kopfhörer mit 3 m Kabel und 6,3 mm Standard-Stereo-Adapterstecker – Schwarz",
   "enhanced": true,
   "reviewAnalysis": {
-    "overall_rating": 4.0,
+    "overall_rating": 4,
     "summary": "Die Yamaha HPH-MT5 überzeugen als zuverlässige Studio-Kopfhörer mit präzisem Klang, hohem Komfort und robuster Bauweise, ideal für detailorientiertes Audio-Arbeiten.",
     "strengths": [
       "Ausgewogener, neutraler Klang mit hoher Präzision",
@@ -166,5 +166,6 @@
       "date": "2024-01-10"
     }
   ],
-  "quickReview": "Der Yamaha HPH-MT5 Studio Monitor Kopfhörer Schwarz setzt auf präzise Klangwiedergabe dank seiner speziell entwickelten Treiber. Der neutrale Frequenzgang und die hohe Isolation garantieren unverfälschten Sound. Die robuste Bauweise und bequeme Polsterung bieten idealen Komfort. Ideal, wenn Sie professionelle Klangkontrolle und Zuverlässigkeit suchen."
+  "quickReview": "Der Yamaha HPH-MT5 Studio Monitor Kopfhörer Schwarz setzt auf präzise Klangwiedergabe dank seiner speziell entwickelten Treiber. Der neutrale Frequenzgang und die hohe Isolation garantieren unverfälschten Sound. Die robuste Bauweise und bequeme Polsterung bieten idealen Komfort. Ideal, wenn Sie professionelle Klangkontrolle und Zuverlässigkeit suchen.",
+  "publish": true
 }

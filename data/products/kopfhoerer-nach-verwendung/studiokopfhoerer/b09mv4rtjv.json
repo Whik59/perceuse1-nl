@@ -44,11 +44,11 @@
     "averageRating": 4.4,
     "totalReviews": 362,
     "breakdown": {
-      "5": 60,
-      "4": 25,
-      "3": 10,
+      "1": 2,
       "2": 3,
-      "1": 2
+      "3": 10,
+      "4": 25,
+      "5": 60
     }
   },
   "specifications": {
@@ -90,7 +90,7 @@
   "originalName": "Shure SRH840A Over -Ear Over -Ear -Kabel -Kopfhörer für kritisches Hören und Überwachung, professionelles Headset, überlegener detaillierter Klang, zusammenklappbares Design - 2022 Version",
   "enhanced": true,
   "reviewAnalysis": {
-    "overall_rating": 4.0,
+    "overall_rating": 4,
     "summary": "Der Shure SRH840A beeindruckt als professioneller Monitor-Kopfhörer durch seine exzellente Klangpräzision und neutrale Wiedergabe, ideal für Studioarbeiten. Der Tragekomfort ist hoch, das faltbare Design praktisch für den Transport.",
     "strengths": [
       "Herausragende Klangpräzision und Detailtreue",
@@ -171,5 +171,6 @@
       "date": "2024-01-10"
     }
   ],
-  "quickReview": "Die Shure SRH840A Over-Ear Kopfhörer setzen auf präzises Profi-Monitoring dank ihrer detaillierten, neutralen Klangwiedergabe. Der erweiterte Frequenzbereich und das ergonomische Over-Ear-Design garantieren stundenlangen, ermüdungsfreien Hörkomfort. Ideal für Audio-Profis, die höchste akustische Präzision und Zuverlässigkeit suchen."
+  "quickReview": "Die Shure SRH840A Over-Ear Kopfhörer setzen auf präzises Profi-Monitoring dank ihrer detaillierten, neutralen Klangwiedergabe. Der erweiterte Frequenzbereich und das ergonomische Over-Ear-Design garantieren stundenlangen, ermüdungsfreien Hörkomfort. Ideal für Audio-Profis, die höchste akustische Präzision und Zuverlässigkeit suchen.",
+  "publish": true
 }

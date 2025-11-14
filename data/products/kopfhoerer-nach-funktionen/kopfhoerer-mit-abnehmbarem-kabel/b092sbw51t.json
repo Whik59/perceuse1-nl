@@ -42,11 +42,11 @@
     "averageRating": 4.4,
     "totalReviews": 456,
     "breakdown": {
-      "5": 60,
-      "4": 25,
-      "3": 10,
+      "1": 2,
       "2": 3,
-      "1": 2
+      "3": 10,
+      "4": 25,
+      "5": 60
     }
   },
   "specifications": {
@@ -87,7 +87,7 @@
   "originalName": "CCA KZ ZS10 Pro 4BA + 1DD Im Ohr Kopfhörer HiFi Clear Bass Musiker Ohrhörer Kopfhörer Noise Cancelling Monitor Kopfhörer mit abnehmbarem Kabel-Blau",
   "enhanced": true,
   "reviewAnalysis": {
-    "overall_rating": 4.0,
+    "overall_rating": 4,
     "summary": "Ein beeindruckendes Hybrid-In-Ear-Monitoring-System zu einem unschlagbaren Preis.",
     "strengths": [
       "Ausgezeichnete Klangqualität (4BA+1DD Hybrid-System)",
@@ -165,5 +165,6 @@
       "date": "2024-01-10"
     }
   ],
-  "quickReview": "Der CCA KZ ZS10 Pro Hybrid In-Ear Kopfhörer Blau setzt auf präzisen Hi-Fi-Klang dank Hybrid-Treiber-Technologie. Fünf Treiber pro Seite garantieren ausgewogenen, dynamischen Sound. Ergonomisches Design sichert optimalen Tragekomfort. Ideal für Audiophile und professionelle Anwender."
+  "quickReview": "Der CCA KZ ZS10 Pro Hybrid In-Ear Kopfhörer Blau setzt auf präzisen Hi-Fi-Klang dank Hybrid-Treiber-Technologie. Fünf Treiber pro Seite garantieren ausgewogenen, dynamischen Sound. Ergonomisches Design sichert optimalen Tragekomfort. Ideal für Audiophile und professionelle Anwender.",
+  "publish": true
 }

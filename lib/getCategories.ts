@@ -7,20 +7,17 @@ const categoriesFilePath = path.join(process.cwd(), 'data/categories.json');
 
 // Helper to check if an item is published
 const isPublished = (item: { publish?: boolean; publishAt?: string }): boolean => {
-  // If explicitly set to false, check if publishAt makes it published
-  if (item.publish === false && item.publishAt) {
-    return new Date(item.publishAt) <= new Date();
-  }
+  if (!item) return false;
 
-  // If explicitly set to false and no publishAt, it's unpublished
   if (item.publish === false) return false;
 
-  // If publishAt is set and is in the future, it's not published yet
-  if (item.publishAt && new Date(item.publishAt) > new Date()) {
-    return false;
+  if (item.publishAt) {
+    const publishTime = new Date(item.publishAt).getTime();
+    if (!Number.isNaN(publishTime) && publishTime > Date.now()) {
+      return false;
+    }
   }
 
-  // If publish is explicitly true, or if it's undefined/null (backward compatibility), it's published
   return true;
 };
 

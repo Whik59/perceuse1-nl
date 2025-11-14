@@ -40,11 +40,11 @@
     "averageRating": 4.1,
     "totalReviews": 739,
     "breakdown": {
-      "5": 60,
-      "4": 25,
-      "3": 10,
+      "1": 2,
       "2": 3,
-      "1": 2
+      "3": 10,
+      "4": 25,
+      "5": 60
     }
   },
   "specifications": {
@@ -89,7 +89,7 @@
   "originalName": "JLab JBuds Mini In Ear Kopfhörer kabellos Bluetooth, True Wireless Kopfhörer, 20+ Std Headphones, kabellose Ohrhörer, Earbuds mit Mikrofon, Ladebox, Dual Connect, EQ3 Sound, Rosa",
   "enhanced": true,
   "reviewAnalysis": {
-    "overall_rating": 4.0,
+    "overall_rating": 4,
     "summary": "Die JLab JBuds Mini bieten eine beeindruckende Kombination aus Ultra-Kompaktheit, solider Klangqualität und langer Akkulaufzeit zu einem attraktiven Preis, ideal für den täglichen Gebrauch.",
     "strengths": [
       "Extrem kompaktes und leichtes Design",
@@ -139,5 +139,6 @@
       "date": "2024-01-10"
     }
   ],
-  "quickReview": "Die JLab JBuds Mini True Wireless Bluetooth Kopfhörer Rosa setzen auf maximale Bewegungsfreiheit und Diskretion. Ihre Bluetooth-Technologie und das ultrakompakte Design garantieren zuverlässigen Sound und bequemen Sitz. Das leichte Gehäuse in Rosa bietet zudem Stil. Ideal, wenn Sie kleine, kabellose Kopfhörer für den Alltag suchen."
+  "quickReview": "Die JLab JBuds Mini True Wireless Bluetooth Kopfhörer Rosa setzen auf maximale Bewegungsfreiheit und Diskretion. Ihre Bluetooth-Technologie und das ultrakompakte Design garantieren zuverlässigen Sound und bequemen Sitz. Das leichte Gehäuse in Rosa bietet zudem Stil. Ideal, wenn Sie kleine, kabellose Kopfhörer für den Alltag suchen.",
+  "publish": true
 }
