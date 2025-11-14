@@ -7,19 +7,12 @@ import { siteConfig } from './config';
 
 const productsDirectory = path.join(process.cwd(), 'data/products');
 
-// Helper to check if an item is published (publishing is unconditional now)
-const isPublished = () => true;
-
 // Cache products list for 10 minutes (reduces CPU significantly)
 export const getProducts = (includeUnpublished = false): Product[] => {
   // Check cache first
   const cached = memoryCache.get<Product[]>(CACHE_KEYS.PRODUCTS_LIST);
   if (cached) {
-    // Filter cached results if not including unpublished
-    if (includeUnpublished) {
-      return cached;
-    }
-    return cached.filter(isPublished);
+    return cached;
   }
 
   try {
@@ -76,10 +69,7 @@ export const getProducts = (includeUnpublished = false): Product[] => {
     // Cache the result for 10 minutes
     memoryCache.set(CACHE_KEYS.PRODUCTS_LIST, products, 10 * 60 * 1000);
 
-    if (includeUnpublished) {
-      return products;
-    }
-    return products.filter(isPublished);
+    return products;
   } catch (error) {
     console.error('Error loading products:', error);
     return [];
@@ -91,10 +81,6 @@ export const getProductBySlug = (slug: string, includeUnpublished = false, inclu
   const cacheKey = CACHE_KEYS.PRODUCTS_BY_SLUG(slug);
   const cached = memoryCache.get<Product>(cacheKey);
   if (cached) {
-    // Check publish status if not including unpublished
-    if (!includeUnpublished && !isPublished(cached)) {
-      return null;
-    }
     return cached;
   }
 
@@ -131,11 +117,6 @@ export const getProductBySlug = (slug: string, includeUnpublished = false, inclu
             if (product) {
               product.publish = productData.publish;
               product.publishAt = productData.publishAt;
-              
-              // Check publish status
-              if (!includeUnpublished && !isPublished(product)) {
-                return null;
-              }
               
               memoryCache.set(cacheKey, product, 10 * 60 * 1000);
               return product;
@@ -189,11 +170,6 @@ export const getProductBySlug = (slug: string, includeUnpublished = false, inclu
               if (product) {
                 product.publish = productData.publish;
                 product.publishAt = productData.publishAt;
-                
-                // Check publish status
-                if (!includeUnpublished && !isPublished(product)) {
-                  return null;
-                }
                 
                 memoryCache.set(cacheKey, product, 10 * 60 * 1000);
                 return product;
