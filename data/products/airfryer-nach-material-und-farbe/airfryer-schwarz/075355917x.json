@@ -1,0 +1,43 @@
+{
+  "productId": "075355917X",
+  "name": "Material World: A Substantial Story of Our Past and Future",
+  "slug": "material-world-a-substantial-story-of-our-past-and",
+  "description": "",
+  "shortDescription": "Material World: A Substantial Story of Our Past and Future",
+  "price": "8,99",
+  "compareAtPrice": 10,
+  "images": [
+    "https://m.media-amazon.com/images/I/71UaP07x5kL._SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/41M+s+9AubL.jpg"
+  ],
+  "videos": [],
+  "category": "Airfryer Schwarz",
+  "tags": [
+    "material",
+    "airfryer schwarz"
+  ],
+  "amazonUrl": "https://amazon.de/dp/075355917X/?tag=clickclickh0b-21",
+  "amazonASIN": "075355917X",
+  "affiliateId": "clickclickh0b-21",
+  "originalAmazonTitle": "Material World: A Substantial Story of Our Past and Future",
+  "amazonPrice": "8,99€",
+  "amazonRating": 4.7,
+  "amazonReviewCount": 2,
+  "brand": "Material",
+  "seo": {
+    "title": "",
+    "description": "",
+    "keywords": []
+  },
+  "reviews": {
+    "averageRating": 4.7,
+    "totalReviews": 2,
+    "breakdown": {
+      "5": 60,
+      "4": 25,
+      "3": 10,
+      "2": 3,
+      "1": 2
+    }
+  }
+}

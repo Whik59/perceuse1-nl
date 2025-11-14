@@ -1,0 +1,43 @@
+{
+  "productId": "3658344466",
+  "name": "Holzbau: Grundlagen und Bemessung nach EC 5",
+  "slug": "holzbau-grundlagen-und-bemessung-nach-ec-5",
+  "description": "",
+  "shortDescription": "Holzbau: Grundlagen und Bemessung nach EC 5",
+  "price": "34,99",
+  "compareAtPrice": 40,
+  "images": [
+    "https://m.media-amazon.com/images/I/51pHg0HifTL._SL1181_.jpg",
+    "https://m.media-amazon.com/images/I/419z7sC6jcL.jpg"
+  ],
+  "videos": [],
+  "category": "Airfryer Schwarz",
+  "tags": [
+    "holzbau:",
+    "airfryer schwarz"
+  ],
+  "amazonUrl": "https://amazon.de/dp/3658344466/?tag=clickclickh0b-21",
+  "amazonASIN": "3658344466",
+  "affiliateId": "clickclickh0b-21",
+  "originalAmazonTitle": "Holzbau: Grundlagen und Bemessung nach EC 5",
+  "amazonPrice": "34,99€",
+  "amazonRating": 4.4,
+  "amazonReviewCount": 18,
+  "brand": "Holzbau:",
+  "seo": {
+    "title": "",
+    "description": "",
+    "keywords": []
+  },
+  "reviews": {
+    "averageRating": 4.4,
+    "totalReviews": 18,
+    "breakdown": {
+      "5": 60,
+      "4": 25,
+      "3": 10,
+      "2": 3,
+      "1": 2
+    }
+  }
+}

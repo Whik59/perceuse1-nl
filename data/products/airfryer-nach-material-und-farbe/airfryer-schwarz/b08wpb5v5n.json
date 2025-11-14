@@ -1,0 +1,42 @@
+{
+  "productId": "B08WPB5V5N",
+  "name": "Two for a Lie [Explicit]",
+  "slug": "two-for-a-lie-explicit",
+  "description": "",
+  "shortDescription": "Two for a Lie [Explicit]",
+  "price": "14,00",
+  "compareAtPrice": 16,
+  "images": [
+    "https://m.media-amazon.com/images/I/818EO170M+L._AC_UY218_.jpg"
+  ],
+  "videos": [],
+  "category": "Airfryer Schwarz",
+  "tags": [
+    "two",
+    "airfryer schwarz"
+  ],
+  "amazonUrl": "https://amazon.de/dp/B08WPB5V5N/?tag=clickclickh0b-21",
+  "amazonASIN": "B08WPB5V5N",
+  "affiliateId": "clickclickh0b-21",
+  "originalAmazonTitle": "Two for a Lie [Explicit]",
+  "amazonPrice": "14,00€",
+  "amazonRating": 4.6,
+  "amazonReviewCount": 111,
+  "brand": "Two",
+  "seo": {
+    "title": "",
+    "description": "",
+    "keywords": []
+  },
+  "reviews": {
+    "averageRating": 4.6,
+    "totalReviews": 111,
+    "breakdown": {
+      "5": 60,
+      "4": 25,
+      "3": 10,
+      "2": 3,
+      "1": 2
+    }
+  }
+}

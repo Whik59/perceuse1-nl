@@ -1,0 +1,42 @@
+{
+  "productId": "B0B8L3NT6B",
+  "name": "His Dark Materials [OV]",
+  "slug": "his-dark-materials-ov",
+  "description": "",
+  "shortDescription": "His Dark Materials [OV]",
+  "price": "2,99",
+  "compareAtPrice": 3,
+  "images": [
+    "https://m.media-amazon.com/images/I/91C-1LPoo3L._AC_UY218_.jpg"
+  ],
+  "videos": [],
+  "category": "Airfryer Schwarz",
+  "tags": [
+    "his",
+    "airfryer schwarz"
+  ],
+  "amazonUrl": "https://amazon.de/dp/B0B8L3NT6B/?tag=clickclickh0b-21",
+  "amazonASIN": "B0B8L3NT6B",
+  "affiliateId": "clickclickh0b-21",
+  "originalAmazonTitle": "His Dark Materials [OV]",
+  "amazonPrice": "2,99€",
+  "amazonRating": 0,
+  "amazonReviewCount": 73,
+  "brand": "His",
+  "seo": {
+    "title": "",
+    "description": "",
+    "keywords": []
+  },
+  "reviews": {
+    "averageRating": 0,
+    "totalReviews": 73,
+    "breakdown": {
+      "5": 60,
+      "4": 25,
+      "3": 10,
+      "2": 3,
+      "1": 2
+    }
+  }
+}

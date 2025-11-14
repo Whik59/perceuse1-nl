@@ -1,98 +1,98 @@
 {
   "categories": {
-    "title": "Kopfhörer Kategorien",
+    "title": "Heißluftfritteusen Kategorien",
     "hero": {
-      "title": "Finden Sie die perfekten Kopfhörer für Ihre Bedürfnisse",
-      "subtitle": "Vergleiche, detaillierte Datenblätter und Top 10 nach Budget, um die besten Kopfhörer zu wählen."
+      "title": "Finden Sie die perfekte Heißluftfritteuse für Ihre Bedürfnisse",
+      "subtitle": "Vergleiche, detaillierte Datenblätter und Top 10 nach Budget, um die beste Heißluftfritteuse zu wählen."
     },
-    "subtitle": "Entdecken Sie unsere spezialisierten Kopfhörer Ratgeber",
-    "helpDescription": "Unsere Kopfhörer Experten helfen Ihnen, das richtige Modell für Ihre Bedürfnisse zu finden: Musik, Gaming, Sport oder professionelle Nutzung."
+    "subtitle": "Entdecken Sie unsere spezialisierten Heißluftfritteusen Ratgeber",
+    "helpDescription": "Unsere Heißluftfritteusen Experten helfen Ihnen, das richtige Modell für Ihre Bedürfnisse zu finden: Familie, Single, professionelle Nutzung oder kompakte Modelle."
   },
-  "siteName": "Kopfhörer Kaufen Deutschland",
-  "companyName": "Kopfhörer Kaufen GmbH",
-  "domainName": "kaufen-kopfhoerer.de",
-  "defaultProductCategory": "kopfhoerer",
+  "siteName": "Airfryer Kaufen Deutschland",
+  "companyName": "Airfryer Kaufen GmbH",
+  "domainName": "kaufen-airfryer.de",
+  "defaultProductCategory": "airfryer",
   "navigation": {
     "about": "Über uns"
   },
-  "products": "Kopfhörer",
-  "productNotFound": "Kopfhörer nicht gefunden",
+  "products": "Heißluftfritteusen",
+  "productNotFound": "Heißluftfritteuse nicht gefunden",
   "support": {
     "title": "Kundenservice",
-    "subtitle": "Wir beantworten alle Ihre Fragen zu Kopfhörern, Zubehör und Amazon-Lieferung.",
+    "subtitle": "Wir beantworten alle Ihre Fragen zu Heißluftfritteusen, Zubehör und Amazon-Lieferung.",
     "faq": {
       "title": "Häufig gestellte Fragen",
       "categoryTitle": "Häufig gestellte Fragen",
-      "subtitle": "Finden Sie schnell Antworten auf Ihre Fragen zu Kopfhörern, Klangqualität, Komfort, Akkulaufzeit und Zubehör.",
+      "subtitle": "Finden Sie schnell Antworten auf Ihre Fragen zu Heißluftfritteusen, Kapazität, Temperaturbereich, Kochfunktionen und Zubehör.",
       "contactCta": "Können Sie keine Antwort auf Ihre Frage finden?",
       "contactTeam": "Kontaktieren Sie unser Team",
       "sendEmail": "E-Mail senden",
       "questions": [
         {
           "id": "1",
-          "question": "Wie lange hält der Akku von Bluetooth-Kopfhörern?",
-          "answer": "Die Akkulaufzeit variiert je nach Modell und Nutzung: Einsteigermodelle bieten 15 bis 20 Stunden, während Premium-Modelle 30 bis 50 Stunden erreichen können. Die Laufzeit hängt von der Batteriekapazität, der Lautstärke, der Nutzung von ANC (Active Noise Cancelling) und der Verbindungsqualität ab."
+          "question": "Wie lange dauert das Garen in einer Heißluftfritteuse?",
+          "answer": "Die Garzeit variiert je nach Modell und Gericht: Einfache Gerichte wie Pommes benötigen 10 bis 15 Minuten, während größere Gerichte wie ein ganzer Hähnchen 30 bis 45 Minuten benötigen können. Die Garzeit hängt von der Temperatur, der Kapazität des Geräts, der Art des Gerichts und der gewünschten Knusprigkeit ab."
         },
         {
           "id": "2",
-          "question": "Was ist der Unterschied zwischen On-Ear und Over-Ear Kopfhörern?",
-          "answer": "On-Ear Kopfhörer liegen auf den Ohren auf und sind kompakter, während Over-Ear Kopfhörer die Ohren vollständig umschließen und in der Regel besseren Komfort und bessere Klangisolierung bieten. Over-Ear Modelle sind ideal für längeres Tragen und besseren Klang, während On-Ear Modelle portabler sind."
+          "question": "Brauche ich spezielle Kenntnisse, um eine Heißluftfritteuse zu verwenden?",
+          "answer": "Nein, Heißluftfritteusen sind sehr benutzerfreundlich und erfordern keine speziellen Kenntnisse. Die meisten Modelle verfügen über voreingestellte Programme und einfache Bedienelemente. Lesen Sie die Anleitung, folgen Sie den Rezepten und beginnen Sie mit einfachen Gerichten. Die meisten Modelle sind intuitiv zu bedienen."
         },
         {
           "id": "3",
-          "question": "Wie funktioniert die Amazon Prime Lieferung für Kopfhörer?",
-          "answer": "Die meisten unserer Empfehlungen sind Prime-berechtigt. Je nach Ihrer Region erfolgt die Lieferung innerhalb von 24 bis 48 Stunden, mit Echtzeit-Tracking und kostenloser Rücksendung innerhalb von 30 Tagen, falls das Produkt nicht geeignet ist. Kopfhörer werden in sicherer Verpackung geliefert, um das Gerät zu schützen."
+          "question": "Wie funktioniert die Amazon Prime Lieferung für Heißluftfritteusen?",
+          "answer": "Die meisten unserer Empfehlungen sind Prime-berechtigt. Je nach Ihrer Region erfolgt die Lieferung innerhalb von 24 bis 48 Stunden, mit Echtzeit-Tracking und kostenloser Rücksendung innerhalb von 30 Tagen, falls das Produkt nicht geeignet ist. Heißluftfritteusen werden in sicherer Verpackung geliefert, um das Gerät zu schützen."
         },
         {
           "id": "4",
-          "question": "Kann ich Kopfhörer zurückgeben, wenn ich nicht zufrieden bin?",
-          "answer": "Ja, Amazon und Partnermarken bieten ein Rückgaberecht von 30 Tagen. Bewahren Sie die Verpackung und alle Zubehörteile auf, prüfen Sie, ob die Kopfhörer nicht beschädigt sind, und folgen Sie dem spezifischen Verfahren in Ihrem Kundenkonto."
+          "question": "Kann ich eine Heißluftfritteuse zurückgeben, wenn ich nicht zufrieden bin?",
+          "answer": "Ja, Amazon und Partnermarken bieten ein Rückgaberecht von 30 Tagen. Bewahren Sie die Verpackung und alle Zubehörteile auf, prüfen Sie, ob die Heißluftfritteuse nicht beschädigt ist, und folgen Sie dem spezifischen Verfahren in Ihrem Kundenkonto."
         },
         {
           "id": "5",
-          "question": "Welche Kopfhörer sollte ich für den Einstieg wählen?",
-          "answer": "Für den Einstieg wählen Sie komfortable Kopfhörer mit guter Klangqualität, einfacher Bedienung und langer Akkulaufzeit. Modelle mit Bluetooth 5.0 oder höher und Noise Cancelling sind ideal für den täglichen Gebrauch. Empfohlenes Budget: €50 bis €150."
+          "question": "Welche Heißluftfritteuse sollte ich für den Einstieg wählen?",
+          "answer": "Für den Einstieg wählen Sie eine kompakte und benutzerfreundliche Heißluftfritteuse mit voreingestellten Programmen und einfacher Bedienung. Modelle mit digitalem Display und automatischen Timer-Funktionen sind ideal, um zu lernen, während Sie leckere Gerichte zubereiten. Empfohlenes Budget: €50 bis €150."
         },
         {
           "id": "6",
-          "question": "Welches Zubehör ist für Kopfhörer unverzichtbar?",
-          "answer": "Das unverzichtbare Zubehör umfasst: Ladekabel, Tragetasche oder -etui, Ersatz-Ohrpolster, Adapter für Klinkenstecker und eventuell ein USB-C-zu-3,5mm-Adapter. Für Gaming fügen Sie ein Mikrofon oder eine Soundkarte hinzu."
+          "question": "Welches Zubehör ist für eine Heißluftfritteuse unverzichtbar?",
+          "answer": "Das unverzichtbare Zubehör umfasst: zusätzliche Frittierkörbe, Backbleche, Grillroste, Silikonmatten und Reinigungsbürsten. Für fortgeschrittene Nutzung fügen Sie Rezeptbücher, Spezialzubehör für bestimmte Gerichte und Wartungswerkzeuge hinzu."
         },
         {
           "id": "7",
-          "question": "Sind Kopfhörer einfach zu bedienen?",
-          "answer": "Ja, moderne Kopfhörer sind mit intuitiven Bedienelementen, einfacher Bluetooth-Paarung, Sprachassistenten-Integration und klaren Anleitungen ausgestattet. Die meisten Modelle verbinden sich automatisch mit Ihrem Gerät und sind nach dem ersten Setup sehr einfach zu verwenden."
+          "question": "Ist eine Heißluftfritteuse einfach zu bedienen für einen Anfänger?",
+          "answer": "Ja, moderne Heißluftfritteusen sind mit voreingestellten Programmen, digitalen Displays, automatischen Timer-Funktionen und einfachen Bedienelementen ausgestattet. Beginnen Sie mit einfachen Rezepten, folgen Sie der Anleitung und experimentieren Sie schrittweise. Die meisten Modelle sind nach ein paar Anwendungen intuitiv."
         },
         {
           "id": "8",
-          "question": "Welche Vorsichtsmaßnahmen sollte ich bei der Verwendung von Kopfhörern beachten?",
-          "answer": "Vermeiden Sie zu lautes Hören (maximal 60% der Lautstärke), machen Sie regelmäßige Pausen, reinigen Sie die Ohrpolster regelmäßig, lagern Sie die Kopfhörer in der Tragetasche, vermeiden Sie Feuchtigkeit und überprüfen Sie regelmäßig auf Verschleiß. Für die Ohrengesundheit ist es wichtig, nicht zu lange mit hoher Lautstärke zu hören."
+          "question": "Welche Vorsichtsmaßnahmen sollte ich beim Verwenden einer Heißluftfritteuse beachten?",
+          "answer": "Stellen Sie die Heißluftfritteuse auf eine stabile, hitzebeständige Oberfläche, lassen Sie ausreichend Abstand zu Wänden und anderen Geräten, überfüllen Sie den Frittierkorb nicht, verwenden Sie hitzebeständige Utensilien, reinigen Sie das Gerät regelmäßig und überprüfen Sie die Temperatur- und Timer-Einstellungen vor dem Start. Lesen Sie immer die Sicherheitshinweise in der Anleitung."
         }
       ]
     }
   },
   "product": {
-    "alsoLikeSubtitle": "Andere Kopfhörer, die Sie interessieren könnten",
-    "ourShop": "kaufen-kopfhoerer.de",
+    "alsoLikeSubtitle": "Andere Heißluftfritteusen, die Sie interessieren könnten",
+    "ourShop": "kaufen-airfryer.de",
     "whyChoose": {
       "subtitle": "Entdecken Sie die wichtigsten Funktionen und technischen Vorteile dieses Modells"
     },
     "altTexts": {
-      "ourShop": "Unser Kopfhörer Shop",
-      "professionalTools": "Premium Kopfhörer",
-      "professionalTools2": "Zubehör für Kopfhörer"
+      "ourShop": "Unser Airfryer Shop",
+      "professionalTools": "Premium Heißluftfritteusen",
+      "professionalTools2": "Zubehör für Heißluftfritteusen"
     }
   },
   "topProducts": {
     "hero": {
       "title": "Bewertungen, Tests: die besten {categoryName}",
-      "description": "Expertenvergleich, detaillierte Bewertungen und verifizierte beste Angebote, um die perfekten Kopfhörer zu wählen."
+      "description": "Expertenvergleich, detaillierte Bewertungen und verifizierte beste Angebote, um die perfekte Heißluftfritteuse zu wählen."
     }
   },
   "hero": {
     "expertise": {
-      "title": "Perfekte Kopfhörer!",
-      "subtitle": "Optimale Klangqualität, garantierte Qualität und Expertenauswahl für jedes Budget und jeden Einsatzbereich.",
+      "title": "Perfekte Heißluftfritteusen!",
+      "subtitle": "Optimale Leistung, garantierte Qualität und Expertenauswahl für jedes Budget und jeden Einsatzbereich.",
       "cta": "Entdecken Sie die besten Angebote",
       "expertSelection": "Expertenauswahl",
       "verifiedReviews": "Verifizierte Bewertungen",
@@ -107,53 +107,53 @@
     },
     "features": {
       "quality": {
-        "title": "Hervorragender Klang",
-        "description": "Hochwertige Treiber, präzise Klangwiedergabe und erweiterte Frequenzbereiche für kristallklaren, ausgewogenen Sound in allen Musikgenres."
+        "title": "Präzise Temperaturkontrolle",
+        "description": "Digitale Temperaturregelung, gleichmäßige Hitzeverteilung und intelligente Kochprogramme für perfekte Ergebnisse bei jedem Gericht."
       },
       "design": {
-        "title": "Lange Akkulaufzeit",
-        "description": "Leistungsstarke Batterien mit hoher Kapazität und Energieoptimierungstechnologien für stundenlanges Musikhören ohne Aufladen."
+        "title": "Große Kapazität",
+        "description": "Geräumige Frittierkörbe mit hoher Kapazität und energieeffiziente Technologien für die Zubereitung von Mahlzeiten für die ganze Familie."
       },
       "innovation": {
-        "title": "Moderne Technologie",
-        "description": "Active Noise Cancelling, Bluetooth 5.0+, Sprachassistenten-Integration, Touch-Steuerung und schnelles Aufladen für optimalen Komfort."
+        "title": "Fortgeschrittene Technologie",
+        "description": "Touchscreen-Display, voreingestellte Kochprogramme, Timer-Funktionen, automatisches Abschalten und intelligente Sensoren für optimale Kochleistung."
       },
       "support": {
         "title": "Experten-Support",
-        "description": "Praktische Ratgeber, technische Beratung und persönliche Unterstützung, um das Beste aus Ihren Kopfhörern herauszuholen."
+        "description": "Praktische Ratgeber, technische Beratung und persönliche Unterstützung, um das Beste aus Ihrer Heißluftfritteuse herauszuholen."
       }
     }
   },
   "homepage": {
     "hero": {
       "featured": {
-        "title": "Perfekte Kopfhörer!",
-        "subtitle": "Probieren Sie unsere Vergleiche, um die perfekten Kopfhörer zu finden: garantierte Klangqualität, optimaler Komfort, wettbewerbsfähige Preise.",
-        "loading": "Ihre ausgewählten Kopfhörer werden geladen..."
+        "title": "Perfekte Heißluftfritteusen!",
+        "subtitle": "Probieren Sie unsere Vergleiche, um die perfekte Heißluftfritteuse zu finden: garantierte Leistung, optimale Kochfunktionen, wettbewerbsfähige Preise.",
+        "loading": "Ihre ausgewählten Heißluftfritteusen werden geladen..."
       }
     },
     "intro": {
-      "eyebrow": "Kopfhörer Ratgeber 2025",
-      "title": "Vergleiche, Tests und Beratung, um die perfekten Kopfhörer zu wählen",
-      "description": "Unser Expertenteam analysiert jeden Kopfhörer, als würden wir für den eigenen Gebrauch kaufen: Klangqualität, Komfort, Akkulaufzeit, Noise Cancelling und Kundenbewertungen. Sie verlassen uns mit einer klaren Auswahl, nützlichen Ratschlägen und praktischen Ratgebern für Ihr Musikerlebnis in allen Situationen.",
+      "eyebrow": "Heißluftfritteusen Ratgeber 2025",
+      "title": "Vergleiche, Tests und Beratung, um die perfekte Heißluftfritteuse zu wählen",
+      "description": "Unser Expertenteam analysiert jede Heißluftfritteuse, als würden wir für den eigenen Gebrauch kaufen: Kapazität, Temperaturbereich, Kochfunktionen, Energieeffizienz und Kundenbewertungen. Sie verlassen uns mit einer klaren Auswahl, nützlichen Ratschlägen und praktischen Ratgebern für Ihre Kochabenteuer.",
       "bullets": [
         {
           "title": "Neutrale Vergleiche",
-          "description": "Top 10 Rankings nach Budget, Einsatzbereich (Musik, Gaming, Sport), Klangqualität und Premium-Funktionen."
+          "description": "Top 10 Rankings nach Budget, Einsatzbereich (Familie, Single, professionell), Kapazität und Premium-Funktionen."
         },
         {
           "title": "Tests unter realen Bedingungen",
-          "description": "Messungen von Klangqualität, Komfort, echter Akkulaufzeit, Noise Cancelling und Widerstandsfähigkeit gegen verschiedene Nutzungsbedingungen."
+          "description": "Messungen von Kochqualität, Garzeit, echter Kapazität, Energieeffizienz und Zuverlässigkeit bei verschiedenen Gerichten."
         },
         {
           "title": "Praktische Ratgeber",
-          "description": "Kauf-Checklisten, technische Ratgeber, Nutzungshinweise und Tipps für Ihr erstes Musikerlebnis ab dem ersten Gebrauch."
+          "description": "Kauf-Checklisten, technische Ratgeber, Rezepte und Tipps für Ihre ersten Kochversuche ab dem ersten Gebrauch."
         }
       ]
     },
     "authority": {
-      "title": "Warum unsere Kopfhörer Bewertungen maßgeblich sind",
-      "description": "Wir decken den gesamten deutschen Kopfhörer Markt ab, von Einsteigermodellen bis hin zu Premium-Profimodellen.",
+      "title": "Warum unsere Heißluftfritteusen Bewertungen maßgeblich sind",
+      "description": "Wir decken den gesamten deutschen Heißluftfritteusen Markt ab, von Einsteigermodellen bis hin zu Premium-Profimodellen.",
       "stats": [
         {
           "value": "+150",
@@ -161,7 +161,7 @@
         },
         {
           "value": "48 Std",
-          "label": "Tests pro Gerät (Klangqualität, Komfort, Akkulaufzeit, Noise Cancelling)"
+          "label": "Tests pro Gerät (Kapazität, Temperaturbereich, Kochqualität, Energieeffizienz)"
         },
         {
           "value": "4,9/5",
@@ -171,153 +171,153 @@
       "bullets": [
         "Transparente Methodik: gewichtete Kriterien, Verifizierung von Amazon-Bewertungen und Tests unter realen Bedingungen.",
         "Tägliche Überwachung von Amazon, MediaMarkt und Fachhändler-Angeboten, um Sie über echte gute Deals zu informieren.",
-        "Exklusive Ratgeber zu Klangtechniken, Nutzungshinweisen und Best Practices für optimales Musikhören."
+        "Exklusive Ratgeber zu Kochtechniken, Nutzungshinweisen und Best Practices für perfekte Ergebnisse."
       ]
     },
     "faqPreview": {
-      "title": "Häufig gestellte Fragen zu Kopfhörern",
+      "title": "Häufig gestellte Fragen zu Heißluftfritteusen",
       "subtitle": "Erhalten Sie vor Ihrer Investition klare und nützliche Antworten.",
       "questions": [
         {
-          "question": "Wie wähle ich Kopfhörer, die zu meinem Bedarf passen?",
-          "answer": "Identifizieren Sie Ihren Einsatzbereich (Musik, Gaming, Sport), Ihr Budget und Ihre Anforderungen. Wir empfehlen Bluetooth-Kopfhörer mit guter Klangqualität und Noise Cancelling für den täglichen Gebrauch, und spezialisierte Modelle mit Gaming-Features oder Sport-Funktionen für spezifische Anwendungen."
+          "question": "Wie wähle ich eine Heißluftfritteuse, die zu meinem Bedarf passt?",
+          "answer": "Identifizieren Sie Ihren Einsatzbereich (Familie, Single, professionell), Ihr Budget und Ihre Erfahrung. Wir empfehlen Heißluftfritteusen mit voreingestellten Programmen und einfacher Bedienung für Anfänger, und leistungsstärkere Modelle mit fortgeschrittenen Kochfunktionen für erfahrene Nutzer."
         },
         {
-          "question": "Was ist der Unterschied zwischen einem Einsteigermodell und professionellen Kopfhörern?",
-          "answer": "Einsteigermodelle sind erschwinglicher, bieten solide Klangqualität und sind für gelegentliche Nutzung geeignet. Professionelle Kopfhörer bieten überlegene Klangqualität, besseres Noise Cancelling, längere Akkulaufzeit und erweiterte Funktionen (High-Resolution Audio, Mehrkanal-Audio, professionelle Klangregelung)."
+          "question": "Was ist der Unterschied zwischen einem Einsteigermodell und einer professionellen Heißluftfritteuse?",
+          "answer": "Einsteigermodelle sind erschwinglicher, kompakter und für gelegentliche Nutzung geeignet. Professionelle Heißluftfritteusen bieten größere Kapazität, überlegene Temperaturkontrolle, bessere Energieeffizienz und fortgeschrittene Funktionen (Touchscreen, voreingestellte Programme, intelligente Sensoren)."
         },
         {
-          "question": "Ist eine spezielle Installation für Kopfhörer erforderlich?",
-          "answer": "Nein, die meisten Kopfhörer sind sofort einsatzbereit. Bluetooth-Kopfhörer benötigen nur die erste Paarung mit Ihrem Gerät. Es wird jedoch empfohlen, die Anleitung zu lesen, die App herunterzuladen (falls verfügbar) und die Einstellungen anzupassen. Für kabelgebundene Modelle benötigen Sie nur den entsprechenden Anschluss."
+          "question": "Ist eine Ausbildung erforderlich, um eine Heißluftfritteuse zu verwenden?",
+          "answer": "Nein, keine offizielle Ausbildung ist erforderlich. Es wird jedoch dringend empfohlen, die Anleitung zu lesen, die Sicherheitshinweise zu befolgen und mit einfachen Rezepten zu beginnen. Die meisten Modelle sind benutzerfreundlich und intuitiv zu bedienen."
         },
         {
-          "question": "Welches Zubehör sollte ich kaufen, um meine Kopfhörer zu ergänzen?",
-          "answer": "Ladekabel, Tragetasche, Ersatz-Ohrpolster und Adapter sind unverzichtbar. Für Gaming fügen Sie ein externes Mikrofon oder eine Soundkarte hinzu. Für Reisen fügen Sie ein Flugzeugadapter und ein USB-Ladegerät hinzu."
+          "question": "Welches Zubehör sollte ich kaufen, um meine Heißluftfritteuse zu ergänzen?",
+          "answer": "Zusätzliche Frittierkörbe, Backbleche, Grillroste, Silikonmatten und Reinigungsbürsten sind unverzichtbar. Für fortgeschrittene Nutzung fügen Sie Rezeptbücher, Spezialzubehör für bestimmte Gerichte und Wartungswerkzeuge hinzu."
         },
         {
-          "question": "Wie pflege ich Kopfhörer, um ihre Lebensdauer zu verlängern?",
-          "answer": "Reinigen Sie die Ohrpolster regelmäßig mit einem feuchten Tuch, vermeiden Sie Feuchtigkeit, lagern Sie die Kopfhörer in der Tragetasche, schützen Sie sie vor direkter Sonneneinstrahlung und Hitze, und ersetzen Sie beschädigte Ohrpolster sofort. Für die Hygiene sollten Sie die Polster regelmäßig reinigen."
+          "question": "Wie pflege ich eine Heißluftfritteuse, um ihre Lebensdauer zu verlängern?",
+          "answer": "Reinigen Sie die Heißluftfritteuse regelmäßig nach jedem Gebrauch, prüfen Sie die Frittierkörbe auf Beschädigungen, überprüfen Sie die Heizelemente, lagern Sie das Gerät an einem trockenen Ort und geschützt vor Feuchtigkeit, und warten Sie das Gerät regelmäßig. Ersetzen Sie beschädigte Teile sofort."
         },
         {
-          "question": "Welche Anwendungen sind mit Kopfhörern möglich?",
-          "answer": "Musik hören, Gaming, Videokonferenzen, Sport, Reisen, Podcasts, Filme schauen und vieles mehr. Moderne Kopfhörer bieten außergewöhnliche Vielseitigkeit je nach gewähltem Modell und Zubehör."
+          "question": "Welche Anwendungen sind mit Heißluftfritteusen möglich?",
+          "answer": "Frittieren, Backen, Grillen, Rösten, Aufwärmen, Dehydrieren und vieles mehr. Moderne Heißluftfritteusen bieten außergewöhnliche Vielseitigkeit je nach gewähltem Modell und Zubehör."
         },
         {
-          "question": "Wie lange hält der Akku von Bluetooth-Kopfhörern?",
-          "answer": "Die Akkulaufzeit hängt vom Modell und der Nutzung ab. Bluetooth-Kopfhörer bieten typischerweise 15-30 Stunden Akkulaufzeit, während Premium-Modelle bis zu 50 Stunden erreichen können. Die Nutzung von Noise Cancelling reduziert die Laufzeit. Schnellladefunktionen ermöglichen das Aufladen in 15 Minuten bis 2 Stunden je nach Modell."
+          "question": "Verbraucht eine Heißluftfritteuse viel Energie?",
+          "answer": "Der Verbrauch hängt vom Modell und der Nutzung ab. Moderne Heißluftfritteusen sind energieeffizienter als herkömmliche Ölfritteusen und bieten schnelle Garzeiten (5 Minuten bis 30 Minuten je nach Gericht). Die meisten Modelle verbrauchen zwischen 800W und 2000W je nach Größe und Modell."
         }
       ]
     },
     "ctaBanner": {
-      "title": "Bereit, die perfekten Kopfhörer zu finden?",
+      "title": "Bereit, die perfekte Heißluftfritteuse zu finden?",
       "subtitle": "Zugang zu unseren Vergleichen nach Budget, Einsatzbereich und Funktionen, wöchentlich aktualisiert.",
-      "button": "Kopfhörer Vergleiche ansehen"
+      "button": "Heißluftfritteusen Vergleiche ansehen"
     },
     "whyChoose": {
-      "subtitle": "Warum uns vertrauen, um Ihre Kopfhörer zu wählen",
+      "subtitle": "Warum uns vertrauen, um Ihre Heißluftfritteuse zu wählen",
       "advantage1": {
         "title": "Getestete Auswahl",
-        "description": "Jeder Kopfhörer wird auf Klangqualität, Komfort, Akkulaufzeit und Benutzerfreundlichkeit bewertet."
+        "description": "Jede Heißluftfritteuse wird auf Kapazität, Temperaturbereich, Kochqualität und Benutzerfreundlichkeit bewertet."
       },
       "advantage3": {
         "title": "Experten-Support",
-        "description": "Technische Ratgeber, Nutzungshinweise und Tipps, um das Beste aus Ihren Kopfhörern herauszuholen, sicher und effizient."
+        "description": "Technische Ratgeber, Rezepte und Tipps, um das Beste aus Ihrer Heißluftfritteuse herauszuholen, sicher und effizient."
       },
-      "cta": "Schließen Sie sich mehr als 20.000 zufriedenen Kopfhörer Enthusiasten an"
+      "cta": "Schließen Sie sich mehr als 20.000 zufriedenen Heißluftfritteusen Enthusiasten an"
     }
   },
   "categoriesPage": {
     "hero": {
-      "eyebrow": "Erkunden Sie die Kopfhörer Welten",
-      "title": "Alle unsere Kopfhörer Kategorien verglichen und aktualisiert",
-      "description": "Finden Sie auf einen Blick unsere Ratgeber nach Einsatzbereich, Budget, Klangqualität oder Funktionen. Jede Kategorie verweist auf einen detaillierten Vergleich, praktische Tests und angepasste Ratgeber, um das Beste aus Ihren Kopfhörern ab dem ersten Gebrauch herauszuholen.",
+      "eyebrow": "Erkunden Sie die Heißluftfritteusen Welten",
+      "title": "Alle unsere Heißluftfritteusen Kategorien verglichen und aktualisiert",
+      "description": "Finden Sie auf einen Blick unsere Ratgeber nach Einsatzbereich, Budget, Kapazität oder Funktionen. Jede Kategorie verweist auf einen detaillierten Vergleich, praktische Tests und angepasste Ratgeber, um das Beste aus Ihrer Heißluftfritteuse ab dem ersten Gebrauch herauszuholen.",
       "highlights": [
         {
           "title": "Vergleiche nach Bedarf",
-          "description": "Rankings für Einsteiger, Musik, Gaming oder kleine Budgets."
+          "description": "Rankings für Einsteiger, Hobbyisten, Profis oder kleine Budgets."
         },
         {
           "title": "Tests im Feld",
-          "description": "Klangqualität, Komfort, echte Akkulaufzeit, Noise Cancelling und Widerstandsfähigkeit gegen verschiedene Nutzungsbedingungen unter realen Bedingungen gemessen."
+          "description": "Kochqualität, Garzeit, echte Kapazität, Energieeffizienz und Zuverlässigkeit bei verschiedenen Gerichten unter realen Bedingungen gemessen."
         },
         {
           "title": "Zugehörige Ratgeber",
-          "description": "Auswahl von sofort einsatzbereiten Ratgebern für jede Kategorie: Techniken, Nutzungshinweise, Wartung."
+          "description": "Auswahl von sofort einsatzbereiten Ratgebern für jede Kategorie: Techniken, Rezepte, Wartung."
         }
       ]
     },
     "interlinks": {
-      "title": "Meist konsultierte Kopfhörer Ratgeber"
+      "title": "Meist konsultierte Heißluftfritteusen Ratgeber"
     },
     "viewAll": "Alle Unterkategorien ansehen",
     "overview": {
-      "title": "Wählen Sie die richtige Kopfhörer Kategorie",
-      "description": "Unsere Kategorien sind darauf ausgelegt, einen spezifischen Bedarf zu erfüllen: Musik, Gaming, professionelle Nutzung oder begrenztes Budget. Klicken Sie auf die Kategorie, die zu Ihnen passt, um Zugang zu den Top 10, Tests und verifizierten Amazon-Angeboten zu erhalten.",
+      "title": "Wählen Sie die richtige Heißluftfritteusen Kategorie",
+      "description": "Unsere Kategorien sind darauf ausgelegt, einen spezifischen Bedarf zu erfüllen: Familie, Single, professionelle Nutzung oder begrenztes Budget. Klicken Sie auf die Kategorie, die zu Ihnen passt, um Zugang zu den Top 10, Tests und verifizierten Amazon-Angeboten zu erhalten.",
       "bullets": [
-        "Einsatzbereich: von Einsteigermodellen zum Start bis hin zu professionellen Kopfhörern für intensiven Gebrauch.",
-        "Funktionen: Noise Cancelling, Bluetooth 5.0+, Gaming-Features, Sport-Funktionen oder kompakte Modelle.",
-        "Budget: von günstigen Kopfhörern unter €30 bis hin zu Premium-Modellen über €500 für professionelle Anwendungen."
+        "Einsatzbereich: von Einsteigermodellen zum Start bis hin zu professionellen Heißluftfritteusen für intensiven Gebrauch.",
+        "Funktionen: Touchscreen, voreingestellte Programme, Temperaturkontrolle, automatisches Abschalten oder kompakte Modelle.",
+        "Budget: von günstigen Heißluftfritteusen unter €50 bis hin zu Premium-Modellen über €500 für professionelle Anwendungen."
       ]
     },
     "faqSection": {
-      "title": "FAQ Kopfhörer Kategorien",
+      "title": "FAQ Heißluftfritteusen Kategorien",
       "subtitle": "Unsere Expertenantworten, um das Modell zu finden, das zu Ihren Bedürfnissen passt."
     },
     "metadata": {
-      "title": "Kopfhörer Kategorien - Vergleiche nach Einsatzbereich, Budget und Funktionen",
-      "description": "Sehen Sie alle unsere Kopfhörer Kategorien: Einsteiger, Musik, professionell, kompakt und Premium-Modelle. Zugang zu Tests, Bewertungen und besten Amazon-Angeboten.",
+      "title": "Heißluftfritteusen Kategorien - Vergleiche nach Einsatzbereich, Budget und Funktionen",
+      "description": "Sehen Sie alle unsere Heißluftfritteusen Kategorien: Einsteiger, Familie, professionell, kompakt und Premium-Modelle. Zugang zu Tests, Bewertungen und besten Amazon-Angeboten.",
       "keywords": [
-        "Kopfhörer Kategorien",
-        "Kopfhörer Vergleich nach Einsatzbereich",
-        "Kopfhörer Musik",
-        "beste Kopfhörer Einsteiger",
-        "günstige Kopfhörer",
-        "Kopfhörer Tests 2025"
+        "Heißluftfritteusen Kategorien",
+        "Heißluftfritteuse Vergleich nach Einsatzbereich",
+        "Heißluftfritteuse Familie",
+        "beste Heißluftfritteuse Einsteiger",
+        "günstige Heißluftfritteuse",
+        "Heißluftfritteuse Tests 2025"
       ]
     },
     "faq": [
       {
-        "question": "Welche Kopfhörer Kategorie sollte ich für den Einstieg wählen?",
-        "answer": "Wählen Sie die Kategorie Einsteiger Kopfhörer: Sie sind zuverlässig, einfach zu verwenden, mit praktischen Funktionen (Bluetooth, gute Klangqualität, lange Akkulaufzeit) und oft erschwinglich. Wir listen Modelle mit Noise Cancelling und Komfort auf, perfekt zum Lernen, während Sie großartige Musik genießen."
+        "question": "Welche Heißluftfritteusen Kategorie sollte ich für den Einstieg wählen?",
+        "answer": "Wählen Sie die Kategorie Einsteiger Heißluftfritteusen: Sie sind stabil, einfach zu verwenden, mit benutzerfreundlichen Funktionen (voreingestellte Programme, einfache Bedienung) und oft erschwinglich. Wir listen Modelle mit guten Kochfunktionen und einfacher Reinigung auf, perfekt zum Lernen, während Sie leckere Gerichte zubereiten."
       },
       {
-        "question": "Welche Kopfhörer sollte ich für professionelle Nutzung priorisieren?",
-        "answer": "Konsultieren Sie unsere Kategorie \"professionelle Kopfhörer\": Dort finden Sie Geräte mit hoher Klangqualität, langer Akkulaufzeit, erweiterten Audio-Funktionen, hohem Komfort und robuster Konstruktion für intensiven Gebrauch und professionelle Anwendungen."
+        "question": "Welche Heißluftfritteuse sollte ich für professionelle Nutzung priorisieren?",
+        "answer": "Konsultieren Sie unsere Kategorie \"professionelle Heißluftfritteusen\": Dort finden Sie Geräte mit großer Kapazität, präziser Temperaturkontrolle, fortgeschrittenen Kochprogrammen, leistungsstarker Heizleistung und robuster Konstruktion für intensiven Gebrauch und professionelle Anwendungen."
       },
       {
-        "question": "Gibt es Kopfhörer, die für schwere Nutzung geeignet sind?",
-        "answer": "Ja, unsere Ratgeber \"professionelle Kopfhörer\" gruppieren Modelle, die für schwere Bedingungen geeignet sind: robuste Konstruktion, überlegene Klangqualität, bessere Widerstandsfähigkeit gegen Verschleiß und erweiterte Funktionen. Sie sind geeignet für tägliche Nutzung, Studioarbeit und professionelle Anwendungen."
+        "question": "Gibt es Heißluftfritteusen, die für schwere Nutzung geeignet sind?",
+        "answer": "Ja, unsere Ratgeber \"professionelle Heißluftfritteusen\" gruppieren Modelle, die für schwere Bedingungen geeignet sind: robuste Konstruktion, überlegene Kochqualität, bessere Energieeffizienz und fortgeschrittene Funktionen. Sie sind geeignet für Restaurants, Catering und professionelle Nutzung."
       },
       {
-        "question": "Wie identifiziere ich die richtige Kategorie, wenn ich hauptsächlich Musik hören möchte?",
-        "answer": "Gehen Sie zu unseren Musik Kopfhörern: Sie bieten gute Leistung, Benutzerfreundlichkeit, hervorragende Klangqualität, Noise Cancelling und komfortables Design für den täglichen Gebrauch und gelegentliche Projekte."
+        "question": "Wie identifiziere ich die richtige Kategorie, wenn ich hauptsächlich Familien-Nutzung möchte?",
+        "answer": "Gehen Sie zu unseren Familien Heißluftfritteusen: Sie bieten gute Leistung, Benutzerfreundlichkeit, voreingestellte Programme, automatische Timer und kompakte Abmessungen für den Heimgebrauch und regelmäßige Nutzung."
       }
     ]
   },
   "categoryPage": {
     "imageAlt": {
-      "category": "Kopfhörer Kategorie",
-      "guide": "Kopfhörer Kaufratgeber"
+      "category": "Heißluftfritteusen Kategorie",
+      "guide": "Heißluftfritteusen Kaufratgeber"
     },
     "hero": {
       "title": "Bewertungen, Tests: die besten {categoryName}",
-      "subtitle": "Expertenvergleich, detaillierte Bewertungen und verifizierte beste Angebote, um die perfekten Kopfhörer zu wählen."
+      "subtitle": "Expertenvergleich, detaillierte Bewertungen und verifizierte beste Angebote, um die perfekte Heißluftfritteuse zu wählen."
     }
   },
   "metadata": {
-    "title": "Kopfhörer kaufen - Vergleich der besten Kopfhörer 2025",
-    "description": "Entdecken Sie die besten Kopfhörer 2025: Tests, Bewertungen, Ratgeber und Amazon-Angebote. Vergleichen Sie Leistung, Klangqualität, Komfort und Preise, um die perfekten Kopfhörer zu finden."
+    "title": "Heißluftfritteuse kaufen - Vergleich der besten Heißluftfritteusen 2025",
+    "description": "Entdecken Sie die besten Heißluftfritteusen 2025: Tests, Bewertungen, Ratgeber und Amazon-Angebote. Vergleichen Sie Leistung, Kapazität, Temperaturbereich und Preise, um die perfekte Heißluftfritteuse zu finden."
   },
   "about": {
     "hero": {
       "title": "Über uns",
-      "subtitle": "Ihr vertrauenswürdiger Partner, um leistungsstarke und geeignete Kopfhörer zu wählen",
+      "subtitle": "Ihr vertrauenswürdiger Partner, um eine leistungsstarke und geeignete Heißluftfritteuse zu wählen",
       "expertise": "Expertenauswahl",
       "trusted": "Vertraut von Tausenden",
       "customers": "Zufriedene Kunden"
     },
-    "introduction": "Wir sind leidenschaftlich für Kopfhörer und Audio-Technologie. Seit mehr als acht Jahren testen wir die besten Kopfhörer auf dem Markt, um Ihnen zu helfen, das Modell zu finden, das zu Ihren Bedürfnissen passt: Musik, Gaming oder professionelle Nutzung.\n\nUnsere Vergleiche decken alle Bereiche ab: Einsteiger Kopfhörer zum Lernen, Modelle mit hoher Leistung für professionelle Arbeit, Geräte für intensiven Gebrauch und kompakte Optionen für den Heimgebrauch. Wir arbeiten eng mit Amazon zusammen, um aktuelle Preise, zuverlässige Verfügbarkeit und schnelle Lieferung zu gewährleisten.",
-    "mission": "Unsere Mission ist es, den Zugang zu Kopfhörern zu demokratisieren, indem wir Sie zum Modell führen, das zu Ihrem Budget, Ihrem Niveau und Ihren Zielen passt. Wir stellen Transparenz, Unabhängigkeit und persönliche Beratung in den Mittelpunkt jeder Empfehlung.",
+    "introduction": "Wir sind leidenschaftlich für Heißluftfritteusen und gesundes Kochen. Seit mehr als acht Jahren testen wir die besten Heißluftfritteusen auf dem Markt, um Ihnen zu helfen, das Modell zu finden, das zu Ihren Bedürfnissen passt: Familie, Single oder professionelle Nutzung.\n\nUnsere Vergleiche decken alle Bereiche ab: Einsteiger Heißluftfritteusen zum Lernen, Modelle mit hoher Leistung für professionelle Arbeit, Geräte für intensiven Gebrauch und kompakte Optionen für den Heimgebrauch. Wir arbeiten eng mit Amazon zusammen, um aktuelle Preise, zuverlässige Verfügbarkeit und schnelle Lieferung zu gewährleisten.",
+    "mission": "Unsere Mission ist es, den Zugang zu Heißluftfritteusen zu demokratisieren, indem wir Sie zum Modell führen, das zu Ihrem Budget, Ihrem Niveau und Ihren Zielen passt. Wir stellen Transparenz, Unabhängigkeit und persönliche Beratung in den Mittelpunkt jeder Empfehlung.",
     "missionTitle": "Unsere Mission",
     "contactInfo": {
       "emailLabel": "E-Mail",
@@ -328,27 +328,27 @@
       "methods": {
         "title": "Kontaktmethoden",
         "phone": "Telefon: +49 30 123 4567",
-        "email": "E-Mail: info@kaufen-kopfhoerer.de",
+        "email": "E-Mail: info@kaufen-airfryer.de",
         "whatsapp": "WhatsApp: +49 151 234 5678",
         "hours": "Servicezeiten: Montag bis Freitag, 9:00 - 18:00"
       }
     },
     "whyChooseUs": {
-      "quality": "Nur getestete, bewertete und von unseren Experten genehmigte Kopfhörer",
-      "expertise": "Jahrelange Erfahrung in vergleichenden Tests und Audio-Techniken",
+      "quality": "Nur getestete, bewertete und von unseren Experten genehmigte Heißluftfritteusen",
+      "expertise": "Jahrelange Erfahrung in vergleichenden Tests und Kochtechniken",
       "customerService": "Reaktionsschneller Kundenservice, um Sie vor und nach dem Kauf zu begleiten",
       "amazonPartnership": "Amazon-Partner für wettbewerbsfähige Preise und zuverlässigen Service",
       "localSupport": "Berater mit Sitz in Deutschland, verfügbar auf Deutsch",
       "trust": "Aktive Gemeinschaft von Enthusiasten, die Feedback und Techniken teilen"
     },
     "whyChooseUsTitle": "Warum uns wählen?",
-    "whyChooseUsSubtitle": "Entdecken Sie, was unsere Kopfhörer Empfehlungen einzigartig macht",
-    "expertise": "Unser Team führt praktische Tests durch und vergleicht Kopfhörer auf Leistung, Klangqualität, Komfort, Akkulaufzeit, Noise Cancelling und Benutzerfreundlichkeit. Wir analysieren Kundenfeedback, messen echte Akkulaufzeit und erstellen klare Vergleichstabellen, um Ihnen Zeit zu sparen.\n\nWir bleiben auf dem Laufenden über Innovationen: Active Noise Cancelling, High-Resolution Audio, Bluetooth 5.0+, Sprachassistenten-Integration oder schnelles Aufladen. Mit unseren Ratgebern hören Sie sicher, effizient und optimal Ihre Musik.",
+    "whyChooseUsSubtitle": "Entdecken Sie, was unsere Heißluftfritteusen Empfehlungen einzigartig macht",
+    "expertise": "Unser Team führt praktische Tests durch und vergleicht Heißluftfritteusen auf Leistung, Kapazität, Temperaturbereich, Kochqualität, Energieeffizienz und Benutzerfreundlichkeit. Wir analysieren Kundenfeedback, messen echte Garzeiten und erstellen klare Vergleichstabellen, um Ihnen Zeit zu sparen.\n\nWir bleiben auf dem Laufenden über Innovationen: Touchscreen-Displays, fortgeschrittene Temperaturkontrolle, voreingestellte Programme, automatisches Abschalten, intelligente Sensoren oder Energieeffizienz. Mit unseren Ratgebern kochen Sie sicher, machen effizient leckere Gerichte und nutzen Ihre Heißluftfritteuse optimal.",
     "expertiseTitle": "Unsere Expertise",
     "values": {
       "quality": {
         "title": "Qualität",
-        "description": "Wir empfehlen zuverlässige, robuste und einfach zu verwendende Kopfhörer, validiert durch umfassende Tests unter realen Bedingungen."
+        "description": "Wir empfehlen zuverlässige, robuste und einfach zu verwendende Heißluftfritteusen, validiert durch umfassende Tests unter realen Bedingungen."
       },
       "trust": {
         "title": "Vertrauen",
@@ -356,45 +356,45 @@
       },
       "customerFirst": {
         "title": "Kunde zuerst",
-        "description": "Schritt-für-Schritt Ratgeber, Nutzungshinweise und persönliche Unterstützung für optimales Musikhören."
+        "description": "Schritt-für-Schritt Ratgeber, Rezepte und persönliche Unterstützung für perfekte Kochresultate."
       },
       "innovation": {
         "title": "Innovation",
-        "description": "Verfolgung neuer Kopfhörer Technologien: Active Noise Cancelling, High-Resolution Audio, Bluetooth 5.0+, Sprachassistenten-Integration, schnelles Aufladen, exklusives Zubehör."
+        "description": "Verfolgung neuer Heißluftfritteusen Technologien: Touchscreen-Displays, fortgeschrittene Temperaturkontrolle, voreingestellte Programme, automatisches Abschalten, intelligente Sensoren, exklusives Zubehör."
       }
     },
     "valuesTitle": "Unsere Werte",
-    "valuesSubtitle": "Die Prinzipien, die unsere Kopfhörer Vergleiche leiten"
+    "valuesSubtitle": "Die Prinzipien, die unsere Heißluftfritteusen Vergleiche leiten"
   },
   "siteConfig": {
     "language": "de",
     "locale": "de-DE",
     "site": {
-      "name": "Kopfhörer Kaufen",
-      "description": "Wählen Sie die perfekten Kopfhörer: Vergleiche, Tests, Ratgeber und Zubehör für Ihre Musik- und professionellen Projekte.",
-      "url": "https://kaufen-kopfhoerer.de",
+      "name": "Airfryer Kaufen",
+      "description": "Wählen Sie die perfekte Heißluftfritteuse: Vergleiche, Tests, Ratgeber und Zubehör für Ihre Familien- und professionellen Projekte.",
+      "url": "https://kaufen-airfryer.de",
       "logo": "/logo.png",
       "favicon": "/favicon.ico"
     },
     "seo": {
-      "defaultTitle": "Kopfhörer - Vergleiche und Ratgeber zum Kauf von Kopfhörern",
-      "titleTemplate": "%s | Kopfhörer Kaufen",
-      "defaultDescription": "Vergleichen Sie die besten Kopfhörer, entdecken Sie unsere Tests, Bewertungen und exklusive Ratgeber, um die Kopfhörer zu wählen, die zu Ihren Bedürfnissen passen.",
+      "defaultTitle": "Heißluftfritteusen - Vergleiche und Ratgeber zum Kauf einer Heißluftfritteuse",
+      "titleTemplate": "%s | Airfryer Kaufen",
+      "defaultDescription": "Vergleichen Sie die besten Heißluftfritteusen, entdecken Sie unsere Tests, Bewertungen und exklusive Ratgeber, um die Heißluftfritteuse zu wählen, die zu Ihren Bedürfnissen passt.",
       "keywords": [
-        "Kopfhörer",
-        "Kopfhörer kaufen",
-        "Günstige Kopfhörer",
-        "Beste Kopfhörer 2025",
-        "Kopfhörer Einsteiger",
-        "Bluetooth Kopfhörer",
-        "Kopfhörer mit Noise Cancelling",
-        "Kopfhörer Zubehör",
-        "Kopfhörer Vergleich"
+        "Heißluftfritteuse",
+        "Heißluftfritteuse kaufen",
+        "Günstige Heißluftfritteuse",
+        "Beste Heißluftfritteuse 2025",
+        "Heißluftfritteuse Einsteiger",
+        "Airfryer",
+        "Heißluftfritteuse mit Touchscreen",
+        "Heißluftfritteuse Zubehör",
+        "Heißluftfritteuse Vergleich"
       ],
-      "ogImage": "/og-image-kopfhoerer.jpg"
+      "ogImage": "/og-image-airfryer.jpg"
     },
     "business": {
-      "email": "info@kaufen-kopfhoerer.de",
+      "email": "info@kaufen-airfryer.de",
       "phone": "+49 30 123 4567",
       "whatsapp": "+49 151 234 5678",
       "address": "Friedrichstraße 123, 10117 Berlin, Deutschland",
@@ -405,16 +405,16 @@
       }
     },
     "affiliate": {
-      "amazonTag": "kaufen-kopfhoerer-21",
+      "amazonTag": "kaufen-airfryer-21",
       "disclaimer": "Als Amazon-Partner verdienen wir an qualifizierten Verkäufen."
     }
   },
   "author": {
     "id": "author",
     "name": "Thomas Müller",
-    "title": "Kopfhörer Experte",
-    "bio": "Leidenschaftlich für Kopfhörer und Audio-Technologie seit mehr als 12 Jahren, teste ich Kopfhörer aller Marken – Sony, Bose, Sennheiser, Apple oder JBL. Ich teste jedes Modell mit Dutzenden von Nutzungssitzungen, um ihre Klangqualität, Komfort, Akkulaufzeit, Noise Cancelling und Benutzerfreundlichkeit zu bewerten. Über {domainName} teile ich mein ehrliches Feedback, meine Nutzungshinweise und meine Techniken, um Ihnen zu helfen, die Kopfhörer zu wählen, die zu Ihren Bedürfnissen passen und optimal zu nutzen.",
-    "expertise": "Kopfhörer, Audio-Technologie, Musik, Gaming, Professionelle Nutzung, Zubehör, Klangtechniken",
+    "title": "Heißluftfritteusen Experte",
+    "bio": "Leidenschaftlich für Heißluftfritteusen und gesundes Kochen seit mehr als 12 Jahren, teste ich Heißluftfritteusen aller Marken – Philips, Ninja, Cosori, Instant Pot oder Tefal. Ich teste jedes Modell mit Dutzenden von Kochversuchen, um ihre Kapazität, Temperaturkontrolle, Kochqualität und Benutzerfreundlichkeit zu bewerten. Über {domainName} teile ich mein ehrliches Feedback, meine Rezepte und meine Techniken, um Ihnen zu helfen, die Heißluftfritteuse zu wählen, die zu Ihren Bedürfnissen passt und perfekte Ergebnisse liefert.",
+    "expertise": "Heißluftfritteusen, Gesunde Küche, Kochen, Familie, Professionelle Nutzung, Zubehör, Kochtechniken",
     "experience": "12+ Jahre Erfahrung",
     "image": "author.png"
   }

@@ -1,0 +1,46 @@
+{
+  "productId": "3446281185",
+  "name": "Reise nach Laredo: Roman",
+  "slug": "reise-nach-laredo-roman",
+  "description": "",
+  "shortDescription": "Reise nach Laredo: Roman",
+  "price": "26,00",
+  "compareAtPrice": 29,
+  "images": [
+    "https://m.media-amazon.com/images/I/71LMPohg1qL._SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/81qUCcE190L._SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/4107Ro9j1yL.jpg",
+    "https://m.media-amazon.com/images/I/41dTySrT94L.jpg",
+    "https://m.media-amazon.com/images/I/51+lJyUkMqL.jpg"
+  ],
+  "videos": [],
+  "category": "Airfryer Schwarz",
+  "tags": [
+    "reise",
+    "airfryer schwarz"
+  ],
+  "amazonUrl": "https://amazon.de/dp/3446281185/?tag=clickclickh0b-21",
+  "amazonASIN": "3446281185",
+  "affiliateId": "clickclickh0b-21",
+  "originalAmazonTitle": "Reise nach Laredo: Roman",
+  "amazonPrice": "26,00€",
+  "amazonRating": 3.9,
+  "amazonReviewCount": 527,
+  "brand": "Reise",
+  "seo": {
+    "title": "",
+    "description": "",
+    "keywords": []
+  },
+  "reviews": {
+    "averageRating": 3.9,
+    "totalReviews": 527,
+    "breakdown": {
+      "5": 60,
+      "4": 25,
+      "3": 10,
+      "2": 3,
+      "1": 2
+    }
+  }
+}

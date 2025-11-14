@@ -1,0 +1,44 @@
+{
+  "productId": "B0CVDD8VJQ",
+  "name": "Philips Airfryer Kochbuch: 220 leckere Rezepte für den Philips Airfryer. Einfache, gesunde und köstliche Gerichte für jeden Tag und jede Gelegenheit.",
+  "slug": "philips-airfryer-kochbuch-220-leckere-rezepte-fur-",
+  "description": "",
+  "shortDescription": "Philips Airfryer Kochbuch: 220 leckere Rezepte für den Philips Airfryer. Einfache, gesunde und köstl",
+  "price": "12,99",
+  "compareAtPrice": 14,
+  "images": [
+    "https://m.media-amazon.com/images/I/81AF6PiJRaL._SL1499_.jpg",
+    "https://m.media-amazon.com/images/I/51BjlOBURxL.jpg",
+    "https://m.media-amazon.com/images/I/61REC79ygoL.jpg"
+  ],
+  "videos": [],
+  "category": "Airfryer für Singles",
+  "tags": [
+    "philips",
+    "airfryer für singles"
+  ],
+  "amazonUrl": "https://amazon.de/dp/B0CVDD8VJQ/?tag=clickclickh0b-21",
+  "amazonASIN": "B0CVDD8VJQ",
+  "affiliateId": "clickclickh0b-21",
+  "originalAmazonTitle": "Philips Airfryer Kochbuch: 220 leckere Rezepte für den Philips Airfryer. Einfache, gesunde und köstliche Gerichte für jeden Tag und jede Gelegenheit.",
+  "amazonPrice": "12,99€",
+  "amazonRating": 4.5,
+  "amazonReviewCount": 196,
+  "brand": "Philips",
+  "seo": {
+    "title": "",
+    "description": "",
+    "keywords": []
+  },
+  "reviews": {
+    "averageRating": 4.5,
+    "totalReviews": 196,
+    "breakdown": {
+      "5": 60,
+      "4": 25,
+      "3": 10,
+      "2": 3,
+      "1": 2
+    }
+  }
+}
