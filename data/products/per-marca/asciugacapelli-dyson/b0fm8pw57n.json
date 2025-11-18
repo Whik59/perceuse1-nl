@@ -1,0 +1,49 @@
+{
+  "productId": "B0FM8PW57N",
+  "name": "Dyson Airwrap Co-anda 2x™ Multistyler e asciugatrice",
+  "slug": "dyson-airwrap-co-anda-2x-multistyler-e-asciugatric",
+  "description": "",
+  "shortDescription": "Dyson Airwrap Co-anda 2x™ Multistyler e asciugatrice",
+  "price": "649,00",
+  "compareAtPrice": 746,
+  "images": [
+    "https://m.media-amazon.com/images/I/41lond7Q5iL._AC_SL1044_.jpg",
+    "https://m.media-amazon.com/images/I/61S0YCZYWpL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/61PDb4p6MnL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/417p29oMS3L._AC_SL1300_.jpg",
+    "https://m.media-amazon.com/images/I/41WSdC1bzbL._AC_SL1044_.jpg"
+  ],
+  "videos": [
+    "https://m.media-amazon.com/images/S/vse-vms-transcoding-artifact-eu-west-1-prod/0c2a471c-dfa6-496b-b208-960d86c822be/default.jobtemplate.hls.m3u8",
+    "https://m.media-amazon.com/images/S/vse-vms-transcoding-artifact-eu-west-1-prod/6ded380c-28f1-4e3b-bebd-f96332046281/default.jobtemplate.hls.m3u8"
+  ],
+  "category": "Asciugacapelli Dyson",
+  "tags": [
+    "dyson",
+    "asciugacapelli dyson"
+  ],
+  "amazonUrl": "https://amazon.it/dp/B0FM8PW57N/?tag=clickclickh09-21",
+  "amazonASIN": "B0FM8PW57N",
+  "affiliateId": "clickclickh09-21",
+  "originalAmazonTitle": "Dyson Airwrap Co-anda 2x™ Multistyler e asciugatrice",
+  "amazonPrice": "649,00€",
+  "amazonRating": 4.2,
+  "amazonReviewCount": 19,
+  "brand": "Dyson",
+  "seo": {
+    "title": "",
+    "description": "",
+    "keywords": []
+  },
+  "reviews": {
+    "averageRating": 4.2,
+    "totalReviews": 19,
+    "breakdown": {
+      "5": 60,
+      "4": 25,
+      "3": 10,
+      "2": 3,
+      "1": 2
+    }
+  }
+}

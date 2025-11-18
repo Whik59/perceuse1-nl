@@ -1,0 +1,46 @@
+{
+  "productId": "B097C6H8HY",
+  "name": "Xiaomi Hair Dryer Mi Ionic H300 white (BHR5081GL)",
+  "slug": "xiaomi-hair-dryer-mi-ionic-h300-white-bhr5081gl",
+  "description": "",
+  "shortDescription": "Xiaomi Hair Dryer Mi Ionic H300 white (BHR5081GL)",
+  "price": "34,98",
+  "compareAtPrice": 40,
+  "images": [
+    "https://m.media-amazon.com/images/I/41DKbNg0-KL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/41ZAwJZu+EL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/61DGfp2XZqL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/11p5vWsMHSL._AC_.jpg",
+    "https://m.media-amazon.com/images/I/11YfeKqBORL._AC_.jpg"
+  ],
+  "videos": [],
+  "category": "Asciugacapelli Xiaomi",
+  "tags": [
+    "visita lo store di xiaomi",
+    "asciugacapelli xiaomi"
+  ],
+  "amazonUrl": "https://amazon.it/dp/B097C6H8HY/?tag=clickclickh09-21",
+  "amazonASIN": "B097C6H8HY",
+  "affiliateId": "clickclickh09-21",
+  "originalAmazonTitle": "Xiaomi Hair Dryer Mi Ionic H300 white (BHR5081GL)",
+  "amazonPrice": "34,98€",
+  "amazonRating": 4.3,
+  "amazonReviewCount": 601,
+  "brand": "Visita lo Store di XIAOMI",
+  "seo": {
+    "title": "",
+    "description": "",
+    "keywords": []
+  },
+  "reviews": {
+    "averageRating": 4.3,
+    "totalReviews": 601,
+    "breakdown": {
+      "5": 60,
+      "4": 25,
+      "3": 10,
+      "2": 3,
+      "1": 2
+    }
+  }
+}

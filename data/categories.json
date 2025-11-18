@@ -1,562 +1,358 @@
 [
   {
-    "slug": "airfryer-nach-typ",
-    "name": "Nach Typ",
-    "categoryNameCanonical": "Nach Typ",
-    "description": "Wählen Sie Ihren Airfryer nach Modell und Bauart, von klassischen Einzelkorb-Geräten bis hin zu vielseitigen Multifunktionsmodellen.",
+    "slug": "per-tipo",
+    "name": "Per Tipo",
+    "categoryNameCanonical": "Per Tipo",
+    "description": "Scegli l'asciugacapelli in base alla sua tipologia e design funzionale, dal modello tradizionale a quello a spazzola per lo styling.",
     "subcategories": [
       {
-        "slug": "airfryer-doppelkammer",
-        "name": "Doppelkammer Airfryer",
-        "categoryNameCanonical": "Doppelkammer Airfryer",
-        "description": "Heißluftfritteusen mit zwei separaten Garkammern (Dual Zone) für die gleichzeitige Zubereitung verschiedener Speisen.",
-        "publish": false,
-        "publishAt": "2025-11-08T08:00:00.000Z"
+        "slug": "asciugacapelli-tradizionale",
+        "name": "Asciugacapelli Tradizionale",
+        "categoryNameCanonical": "Asciugacapelli Tradizionale",
+        "description": "I classici asciugacapelli a pistola, versatili e adatti a tutti i tipi di capelli."
       },
       {
-        "slug": "airfryer-einzelschublade",
-        "name": "Einzelkorb Airfryer",
-        "categoryNameCanonical": "Einzelkorb Airfryer",
-        "description": "Klassische Heißluftfritteusen mit einer einzelnen, geräumigen Schublade, ideal für die meisten Gerichte.",
-        "publish": false,
-        "publishAt": "2025-11-08T08:00:00.000Z"
+        "slug": "asciugacapelli-a-spazzola",
+        "name": "Asciugacapelli a Spazzola",
+        "categoryNameCanonical": "Asciugacapelli a Spazzola",
+        "description": "Modelli che combinano asciugatura e styling in un unico gesto, ideali per creare volume e pieghe lisce."
       },
       {
-        "slug": "airfryer-mit-dampffunktion",
-        "name": "Airfryer mit Dampffunktion",
-        "categoryNameCanonical": "Airfryer mit Dampffunktion",
-        "description": "Kombigeräte, die Heißluftfrittieren mit Dampfgaren verbinden für besonders saftige Ergebnisse.",
-        "publish": false,
-        "publishAt": "2025-11-08T08:00:00.000Z"
+        "slug": "asciugacapelli-a-casco",
+        "name": "Asciugacapelli a Casco",
+        "categoryNameCanonical": "Asciugacapelli a Casco",
+        "description": "Per un'asciugatura uniforme e trattamenti specifici, come quelli usati nei saloni professionali."
       },
       {
-        "slug": "airfryer-multifunktion",
-        "name": "Multifunktions-Airfryer",
-        "categoryNameCanonical": "Multifunktions-Airfryer",
-        "description": "All-in-One-Geräte, die frittieren, backen, grillen, dörren und mehr können.",
-        "publish": false,
-        "publishAt": "2025-11-08T08:00:00.000Z"
-      },
-      {
-        "slug": "airfryer-kompakt",
-        "name": "Kompakte Airfryer",
-        "categoryNameCanonical": "Kompakte Airfryer",
-        "description": "Platzsparende Modelle, ideal für kleine Küchen, Singles oder als Zweitgerät.",
-        "publish": false,
-        "publishAt": "2025-11-08T08:00:00.000Z"
-      },
-      {
-        "slug": "airfryer-mit-ofenfunktion",
-        "name": "Airfryer mit Ofenfunktion",
-        "categoryNameCanonical": "Airfryer mit Ofenfunktion",
-        "description": "Größere Modelle im Mini-Ofen-Design mit mehreren Einschubebenen für maximale Vielseitigkeit.",
-        "publish": false,
-        "publishAt": "2025-11-08T08:00:00.000Z"
-      },
-      {
-        "slug": "airfryer-digital",
-        "name": "Digitale Airfryer",
-        "categoryNameCanonical": "Digitale Airfryer",
-        "description": "Modelle mit digitalem Display und präziser Steuerung für einfache Bedienung und perfekte Ergebnisse.",
-        "publish": false,
-        "publishAt": "2025-11-09T08:00:00.000Z"
-      },
-      {
-        "slug": "airfryer-analog",
-        "name": "Analoge Airfryer",
-        "categoryNameCanonical": "Analoge Airfryer",
-        "description": "Einfach zu bedienende Heißluftfritteusen mit manuellen Drehreglern für Temperatur und Zeit.",
-        "publish": false,
-        "publishAt": "2025-11-09T08:00:00.000Z"
+        "slug": "asciugacapelli-ciclonico",
+        "name": "Asciugacapelli Ciclonico",
+        "categoryNameCanonical": "Asciugacapelli Ciclonico",
+        "description": "Asciugacapelli con tecnologia ciclonica per un flusso d'aria potente e un'asciugatura ultra-rapida."
       }
-    ],
-    "publish": false,
-    "publishAt": "2025-11-08T08:00:00.000Z"
+    ]
   },
   {
-    "slug": "airfryer-nach-kapazitaet",
-    "name": "Nach Kapazität",
-    "categoryNameCanonical": "Nach Kapazität",
-    "description": "Finden Sie die perfekte Größe für Ihren Haushalt, von kompakten Modellen für Singles bis hin zu XXL-Geräten für die ganze Familie.",
+    "slug": "per-potenza",
+    "name": "Per Potenza",
+    "categoryNameCanonical": "Per Potenza",
+    "description": "Filtra gli asciugacapelli in base alla potenza del motore espressa in Watt, per un'asciugatura più o meno rapida.",
     "subcategories": [
       {
-        "slug": "airfryer-bis-3l",
-        "name": "Airfryer bis 3 Liter",
-        "categoryNameCanonical": "Airfryer bis 3 Liter",
-        "description": "Ideal für Single-Haushalte oder die Zubereitung kleinerer Portionen und Beilagen.",
-        "publish": false,
-        "publishAt": "2025-11-09T08:00:00.000Z"
+        "slug": "asciugacapelli-sotto-i-1800w",
+        "name": "Asciugacapelli sotto i 1800W",
+        "categoryNameCanonical": "Asciugacapelli sotto i 1800W",
+        "description": "Modelli a bassa potenza, ideali per capelli fini, corti o per l'uso in viaggio."
       },
       {
-        "slug": "airfryer-3l-5l",
-        "name": "Airfryer 3L - 5L",
-        "categoryNameCanonical": "Airfryer 3L - 5L",
-        "description": "Die perfekte Größe für 2-3 Personen, geeignet für die meisten alltäglichen Mahlzeiten.",
-        "publish": false,
-        "publishAt": "2025-11-09T08:00:00.000Z"
+        "slug": "asciugacapelli-tra-1800w-e-2200w",
+        "name": "Asciugacapelli tra 1800W e 2200W",
+        "categoryNameCanonical": "Asciugacapelli tra 1800W e 2200W",
+        "description": "La fascia di potenza più comune, offre un ottimo equilibrio tra velocità di asciugatura e delicatezza."
       },
       {
-        "slug": "airfryer-5l-8l",
-        "name": "Airfryer 5L - 8L",
-        "categoryNameCanonical": "Airfryer 5L - 8L",
-        "description": "Geeignet für Familien mit 3-5 Personen, bietet ausreichend Platz für Hauptgerichte.",
-        "publish": false,
-        "publishAt": "2025-11-09T08:00:00.000Z"
+        "slug": "asciugacapelli-tra-2200w-e-2400w",
+        "name": "Asciugacapelli tra 2200W e 2400W",
+        "categoryNameCanonical": "Asciugacapelli tra 2200W e 2400W",
+        "description": "Asciugacapelli potenti per un'asciugatura rapida, adatti a capelli spessi e lunghi."
       },
       {
-        "slug": "airfryer-ab-8l",
-        "name": "Airfryer ab 8 Liter",
-        "categoryNameCanonical": "Airfryer ab 8 Liter",
-        "description": "Großraum-Heißluftfritteusen für große Familien oder wenn Sie oft Gäste haben.",
-        "publish": false,
-        "publishAt": "2025-11-09T08:00:00.000Z"
-      },
-      {
-        "slug": "airfryer-xl",
-        "name": "Airfryer XL",
-        "categoryNameCanonical": "Airfryer XL",
-        "description": "Geräte mit extra großem Fassungsvermögen für große Portionen, oft zwischen 6 und 8 Litern.",
-        "publish": false,
-        "publishAt": "2025-11-10T08:00:00.000Z"
+        "slug": "asciugacapelli-oltre-i-2400w",
+        "name": "Asciugacapelli oltre i 2400W",
+        "categoryNameCanonical": "Asciugacapelli oltre i 2400W",
+        "description": "Modelli ad altissime prestazioni di livello professionale per un'asciugatura ultra-veloce."
       }
-    ],
-    "publish": false,
-    "publishAt": "2025-11-09T08:00:00.000Z"
+    ]
   },
   {
-    "slug": "airfryer-nach-funktionen",
-    "name": "Nach Funktionen",
-    "categoryNameCanonical": "Nach Funktionen",
-    "description": "Entdecken Sie Airfryer mit speziellen Features, die das Kochen noch einfacher und vielseitiger machen.",
+    "slug": "per-materiale",
+    "name": "Per Materiale",
+    "categoryNameCanonical": "Per Materiale",
+    "description": "Seleziona l'asciugacapelli in base ai materiali dei componenti riscaldanti, per benefici specifici sui capelli.",
     "subcategories": [
       {
-        "slug": "airfryer-mit-app-steuerung",
-        "name": "Airfryer mit App-Steuerung",
-        "categoryNameCanonical": "Airfryer mit App-Steuerung",
-        "description": "Smarte Heißluftfritteusen, die sich bequem per Smartphone-App steuern und überwachen lassen.",
-        "publish": false,
-        "publishAt": "2025-11-10T08:00:00.000Z"
+        "slug": "asciugacapelli-in-ceramica",
+        "name": "Asciugacapelli in Ceramica",
+        "categoryNameCanonical": "Asciugacapelli in Ceramica",
+        "description": "Emettono un calore a infrarossi delicato e uniforme che protegge i capelli dal surriscaldamento."
       },
       {
-        "slug": "airfryer-mit-sichtfenster",
-        "name": "Airfryer mit Sichtfenster",
-        "categoryNameCanonical": "Airfryer mit Sichtfenster",
-        "description": "Behalten Sie den Garvorgang im Blick, ohne die Schublade öffnen zu müssen.",
-        "publish": false,
-        "publishAt": "2025-11-10T08:00:00.000Z"
+        "slug": "asciugacapelli-con-tormalina",
+        "name": "Asciugacapelli con Tormalina",
+        "categoryNameCanonical": "Asciugacapelli con Tormalina",
+        "description": "La tormalina emette ioni negativi e calore a infrarossi, riducendo l'effetto crespo e aumentando la lucentezza."
       },
       {
-        "slug": "airfryer-mit-dehydrator",
-        "name": "Airfryer mit Dehydrator-Funktion",
-        "categoryNameCanonical": "Airfryer mit Dehydrator-Funktion",
-        "description": "Geräte mit Dörrfunktion zur Herstellung von Trockenobst, Gemüsechips oder Beef Jerky.",
-        "publish": false,
-        "publishAt": "2025-11-10T08:00:00.000Z"
-      },
-      {
-        "slug": "airfryer-mit-grillfunktion",
-        "name": "Airfryer mit Grillfunktion",
-        "categoryNameCanonical": "Airfryer mit Grillfunktion",
-        "description": "Modelle mit speziellen Grilleinsätzen oder -programmen für perfekte Grillergebnisse.",
-        "publish": false,
-        "publishAt": "2025-11-10T08:00:00.000Z"
-      },
-      {
-        "slug": "airfryer-mit-alexa",
-        "name": "Airfryer mit Alexa-Kompatibilität",
-        "categoryNameCanonical": "Airfryer mit Alexa-Kompatibilität",
-        "description": "Steuern Sie Ihren Airfryer bequem per Sprachbefehl über Amazon Alexa.",
-        "publish": false,
-        "publishAt": "2025-11-10T08:00:00.000Z"
-      },
-      {
-        "slug": "airfryer-mit-warmhaltefunktion",
-        "name": "Airfryer mit Warmhaltefunktion",
-        "categoryNameCanonical": "Airfryer mit Warmhaltefunktion",
-        "description": "Hält Ihre Speisen nach dem Garen automatisch auf der perfekten Serviertemperatur.",
-        "publish": false,
-        "publishAt": "2025-11-11T08:00:00.000Z"
-      },
-      {
-        "slug": "airfryer-spuelmaschinenfest",
-        "name": "Airfryer mit spülmaschinenfesten Teilen",
-        "categoryNameCanonical": "Airfryer mit spülmaschinenfesten Teilen",
-        "description": "Modelle, deren abnehmbare Teile für eine einfache Reinigung in die Spülmaschine gegeben werden können.",
-        "publish": false,
-        "publishAt": "2025-11-11T08:00:00.000Z"
+        "slug": "asciugacapelli-con-cheratina",
+        "name": "Asciugacapelli con Cheratina",
+        "categoryNameCanonical": "Asciugacapelli con Cheratina",
+        "description": "Modelli con griglie infuse di cheratina per capelli più sani, forti e luminosi durante l'asciugatura."
       }
-    ],
-    "publish": false,
-    "publishAt": "2025-11-10T08:00:00.000Z"
+    ]
   },
   {
-    "slug": "airfryer-nach-marke",
-    "name": "Nach Marke",
-    "categoryNameCanonical": "Nach Marke",
-    "description": "Kaufen Sie Heißluftfritteusen von führenden und beliebten Marken, die für ihre Qualität und Innovation bekannt sind.",
+    "slug": "per-prezzo",
+    "name": "Per Prezzo",
+    "categoryNameCanonical": "Per Prezzo",
+    "description": "Trova l'asciugacapelli perfetto per il tuo budget, con fasce di prezzo che vanno dai modelli economici a quelli premium.",
     "subcategories": [
       {
-        "slug": "ninja-airfryer",
-        "name": "Ninja Airfryer",
-        "categoryNameCanonical": "Ninja Airfryer",
-        "description": "Entdecken Sie die leistungsstarken und vielseitigen Dual Zone Airfryer und Multikocher von Ninja.",
-        "publish": false,
-        "publishAt": "2025-11-11T08:00:00.000Z"
-      },
-      {
-        "slug": "philips-airfryer",
-        "name": "Philips Airfryer",
-        "categoryNameCanonical": "Philips Airfryer",
-        "description": "Finden Sie die originalen Airfryer von Philips, bekannt für ihre patentierte Heißlufttechnologie und Zuverlässigkeit.",
-        "publish": false,
-        "publishAt": "2025-11-11T08:00:00.000Z"
-      },
-      {
-        "slug": "tefal-airfryer",
-        "name": "Tefal Airfryer",
-        "categoryNameCanonical": "Tefal Airfryer",
-        "description": "Stöbern Sie in der Auswahl an Tefal ActiFry und Easy Fry Heißluftfritteusen für gesundes Frittieren.",
-        "publish": false,
-        "publishAt": "2025-11-11T08:00:00.000Z"
-      },
-      {
-        "slug": "bosch-airfryer",
-        "name": "Bosch Airfryer",
-        "categoryNameCanonical": "Bosch Airfryer",
-        "description": "Entdecken Sie hochwertige Heißluftfritteusen von Bosch, die für Langlebigkeit und deutsche Ingenieurskunst stehen.",
-        "publish": false,
-        "publishAt": "2025-11-11T08:00:00.000Z"
-      },
-      {
-        "slug": "cosori-airfryer",
-        "name": "Cosori Airfryer",
-        "categoryNameCanonical": "Cosori Airfryer",
-        "description": "Beliebte und hoch bewertete Airfryer, bekannt für ihr modernes Design und ihre benutzerfreundlichen Funktionen.",
-        "publish": false,
-        "publishAt": "2025-11-12T08:00:00.000Z"
-      },
-      {
-        "slug": "cecotec-airfryer",
-        "name": "Cecotec Airfryer",
-        "categoryNameCanonical": "Cecotec Airfryer",
-        "description": "Preis-leistungsstarke Heißluftfritteusen von Cecotec mit einer breiten Palette an Modellen und Größen.",
-        "publish": false,
-        "publishAt": "2025-11-12T08:00:00.000Z"
-      },
-      {
-        "slug": "caso-airfryer",
-        "name": "Caso Airfryer",
-        "categoryNameCanonical": "Caso Airfryer",
-        "description": "Designorientierte und innovative Küchengeräte, einschließlich hochwertiger Heißluftfritteusen von Caso Germany.",
-        "publish": false,
-        "publishAt": "2025-11-12T08:00:00.000Z"
-      },
-      {
-        "slug": "princess-airfryer",
-        "name": "Princess Airfryer",
-        "categoryNameCanonical": "Princess Airfryer",
-        "description": "Finden Sie eine große Auswahl an erschwinglichen und funktionalen Heißluftfritteusen von Princess.",
-        "publish": false,
-        "publishAt": "2025-11-12T08:00:00.000Z"
-      }
-    ],
-    "publish": false,
-    "publishAt": "2025-11-11T08:00:00.000Z"
-  },
-  {
-    "slug": "airfryer-nach-preis",
-    "name": "Nach Preis",
-    "categoryNameCanonical": "Nach Preis",
-    "description": "Filtern Sie Heißluftfritteusen nach Ihrem Budget. Finden Sie alles von günstigen Einsteigermodellen bis hin zu Premium-Geräten.",
-    "subcategories": [
-      {
-        "slug": "airfryer-unter-50-euro",
-        "name": "Airfryer unter 50€",
-        "categoryNameCanonical": "Airfryer unter 50€",
-        "description": "Sehr günstige Einsteigermodelle, oft kompakt und mit grundlegenden Funktionen.",
+        "slug": "asciugacapelli-sotto-i-30-euro",
+        "name": "Asciugacapelli sotto i 30€",
+        "categoryNameCanonical": "Asciugacapelli sotto i 30€",
+        "description": "Scopri la nostra selezione di asciugacapelli economici e funzionali.",
         "priceRange": {
           "lowPrice": 0,
-          "highPrice": 5000
-        },
-        "publish": false,
-        "publishAt": "2025-11-12T08:00:00.000Z"
+          "highPrice": 3000
+        }
       },
       {
-        "slug": "airfryer-50-100-euro",
-        "name": "Airfryer 50€-100€",
-        "categoryNameCanonical": "Airfryer 50€-100€",
-        "description": "Gute Auswahl an soliden Standardmodellen für kleine bis mittlere Haushalte.",
+        "slug": "asciugacapelli-tra-30-e-60-euro",
+        "name": "Asciugacapelli tra 30€ e 60€",
+        "categoryNameCanonical": "Asciugacapelli tra 30€ e 60€",
+        "description": "Asciugacapelli di fascia media con un eccellente rapporto qualità-prezzo.",
         "priceRange": {
-          "lowPrice": 5000,
-          "highPrice": 10000
-        },
-        "publish": false,
-        "publishAt": "2025-11-12T08:00:00.000Z"
+          "lowPrice": 3000,
+          "highPrice": 6000
+        }
       },
       {
-        "slug": "airfryer-100-150-euro",
-        "name": "Airfryer 100€-150€",
-        "categoryNameCanonical": "Airfryer 100€-150€",
-        "description": "Mittelklasse-Geräte von bekannten Marken mit erweiterten Funktionen und größerem Volumen.",
+        "slug": "asciugacapelli-tra-60-e-100-euro",
+        "name": "Asciugacapelli tra 60€ e 100€",
+        "categoryNameCanonical": "Asciugacapelli tra 60€ e 100€",
+        "description": "Modelli semi-professionali con tecnologie avanzate per la cura dei capelli.",
+        "priceRange": {
+          "lowPrice": 6000,
+          "highPrice": 10000
+        }
+      },
+      {
+        "slug": "asciugacapelli-tra-100-e-200-euro",
+        "name": "Asciugacapelli tra 100€ e 200€",
+        "categoryNameCanonical": "Asciugacapelli tra 100€ e 200€",
+        "description": "Asciugacapelli professionali e di marchi rinomati per prestazioni superiori.",
         "priceRange": {
           "lowPrice": 10000,
-          "highPrice": 15000
-        },
-        "publish": false,
-        "publishAt": "2025-11-13T08:00:00.000Z"
+          "highPrice": 20000
+        }
       },
       {
-        "slug": "airfryer-150-250-euro",
-        "name": "Airfryer 150€-250€",
-        "categoryNameCanonical": "Airfryer 150€-250€",
-        "description": "Hochwertige Modelle, einschließlich vieler Dual-Zone-Geräte und Modelle von Top-Marken wie Ninja und Philips.",
+        "slug": "asciugacapelli-tra-200-e-400-euro",
+        "name": "Asciugacapelli tra 200€ e 400€",
+        "categoryNameCanonical": "Asciugacapelli tra 200€ e 400€",
+        "description": "Asciugacapelli di fascia alta con design e tecnologie all'avanguardia.",
         "priceRange": {
-          "lowPrice": 15000,
-          "highPrice": 25000
-        },
-        "publish": false,
-        "publishAt": "2025-11-13T08:00:00.000Z"
+          "lowPrice": 20000,
+          "highPrice": 40000
+        }
       },
       {
-        "slug": "airfryer-250-500-euro",
-        "name": "Airfryer 250€-500€",
-        "categoryNameCanonical": "Airfryer 250€-500€",
-        "description": "Premium-Heißluftfritteusen und Multikocher mit maximaler Ausstattung, App-Steuerung und bester Leistung.",
-        "priceRange": {
-          "lowPrice": 25000,
-          "highPrice": 50000
-        },
-        "publish": false,
-        "publishAt": "2025-11-13T08:00:00.000Z"
-      },
-      {
-        "slug": "airfryer-ueber-500-euro",
-        "name": "Airfryer über 500€",
-        "categoryNameCanonical": "Airfryer über 500€",
-        "description": "Absolute High-End-Multifunktionsgeräte für professionelle Ansprüche und maximale Vielseitigkeit.",
-        "priceRange": {
-          "lowPrice": 50000,
-          "highPrice": null
-        },
-        "publish": false,
-        "publishAt": "2025-11-13T08:00:00.000Z"
+        "slug": "asciugacapelli-oltre-i-400-euro",
+        "name": "Asciugacapelli oltre i 400€",
+        "categoryNameCanonical": "Asciugacapelli oltre i 400€",
+        "description": "La selezione premium di asciugacapelli, inclusi i modelli più iconici e innovativi sul mercato."
       }
-    ],
-    "publish": false,
-    "publishAt": "2025-11-12T08:00:00.000Z"
+    ]
   },
   {
-    "slug": "airfryer-teile-und-zubehoer",
-    "name": "Teile und Zubehör",
-    "categoryNameCanonical": "Teile und Zubehör",
-    "description": "Erweitern Sie die Möglichkeiten Ihres Airfryers mit praktischem Zubehör, von Backformen bis hin zu Ersatzteilen.",
+    "slug": "per-caratteristiche",
+    "name": "Per Caratteristiche",
+    "categoryNameCanonical": "Per Caratteristiche",
+    "description": "Cerca l'asciugacapelli con le funzionalità specifiche che desideri, come la tecnologia ionica o il motore brushless.",
     "subcategories": [
       {
-        "slug": "zubehoer-sets-fuer-airfryer",
-        "name": "Zubehör-Sets für Airfryer",
-        "categoryNameCanonical": "Zubehör-Sets für Airfryer",
-        "description": "Komplette Sets mit den wichtigsten Zubehörteilen wie Grillrost, Backform und Silikonmatte.",
-        "publish": false,
-        "publishAt": "2025-11-13T08:00:00.000Z"
+        "slug": "asciugacapelli-ionico",
+        "name": "Asciugacapelli Ionico",
+        "categoryNameCanonical": "Asciugacapelli Ionico",
+        "description": "Con tecnologia a ioni negativi per ridurre l'elettricità statica e l'effetto crespo."
       },
       {
-        "slug": "silikonformen-fuer-airfryer",
-        "name": "Silikonformen für Airfryer",
-        "categoryNameCanonical": "Silikonformen für Airfryer",
-        "description": "Wiederverwendbare Silikoneinsätze, die die Reinigung erleichtern und als Ersatz für Backpapier dienen.",
-        "publish": false,
-        "publishAt": "2025-11-13T08:00:00.000Z"
+        "slug": "asciugacapelli-con-diffusore",
+        "name": "Asciugacapelli con Diffusore",
+        "categoryNameCanonical": "Asciugacapelli con Diffusore",
+        "description": "Ideali per capelli ricci e mossi, per definire le onde e aggiungere volume senza spettinare."
       },
       {
-        "slug": "backpapier-fuer-airfryer",
-        "name": "Backpapier für Airfryer",
-        "categoryNameCanonical": "Backpapier für Airfryer",
-        "description": "Vorgeschnittene, runde oder eckige Backpapiereinlagen mit Löchern für optimale Luftzirkulation.",
-        "publish": false,
-        "publishAt": "2025-11-14T08:00:00.000Z"
+        "slug": "asciugacapelli-compatto",
+        "name": "Asciugacapelli Compatto",
+        "categoryNameCanonical": "Asciugacapelli Compatto",
+        "description": "Modelli leggeri e di dimensioni ridotte, perfetti da portare in viaggio o in palestra."
       },
       {
-        "slug": "gitter-roste-fuer-airfryer",
-        "name": "Gitter & Roste für Airfryer",
-        "categoryNameCanonical": "Gitter & Roste für Airfryer",
-        "description": "Erhöhungsgitter zum Garen auf zwei Ebenen, um die Kapazität Ihrer Heißluftfritteuse zu verdoppeln.",
-        "publish": false,
-        "publishAt": "2025-11-14T08:00:00.000Z"
+        "slug": "asciugacapelli-senza-fili",
+        "name": "Asciugacapelli Senza Fili",
+        "categoryNameCanonical": "Asciugacapelli Senza Fili",
+        "description": "Asciugacapelli a batteria ricaricabile per la massima libertà di movimento."
       },
       {
-        "slug": "backformen-fuer-airfryer",
-        "name": "Backformen für Airfryer",
-        "categoryNameCanonical": "Backformen für Airfryer",
-        "description": "Kleine Kuchen-, Brot- oder Auflaufformen, die perfekt in den Korb Ihres Airfryers passen.",
-        "publish": false,
-        "publishAt": "2025-11-14T08:00:00.000Z"
+        "slug": "asciugacapelli-con-motore-ac",
+        "name": "Asciugacapelli con Motore AC",
+        "categoryNameCanonical": "Asciugacapelli con Motore AC",
+        "description": "Con motore a corrente alternata, più duraturo e potente, tipico dei modelli professionali."
       },
       {
-        "slug": "abdeckungen-fuer-airfryer",
-        "name": "Abdeckungen für Airfryer",
-        "categoryNameCanonical": "Abdeckungen für Airfryer",
-        "description": "Staubschutzhauben zur Abdeckung Ihres Geräts, wenn es nicht in Gebrauch ist.",
-        "publish": false,
-        "publishAt": "2025-11-14T08:00:00.000Z"
+        "slug": "asciugacapelli-brushless",
+        "name": "Asciugacapelli Brushless",
+        "categoryNameCanonical": "Asciugacapelli Brushless",
+        "description": "Asciugacapelli con motore digitale senza spazzole, per una maggiore efficienza, leggerezza e durata."
       },
       {
-        "slug": "kochbuecher-fuer-airfryer",
-        "name": "Kochbücher für Airfryer",
-        "categoryNameCanonical": "Kochbücher für Airfryer",
-        "description": "Finden Sie Inspiration und neue Rezepte speziell für die Zubereitung in der Heißluftfritteuse.",
-        "publish": false,
-        "publishAt": "2025-11-14T08:00:00.000Z"
-      },
-      {
-        "slug": "spruehflaschen-fuer-oel-fuer-airfryer",
-        "name": "Ölsprühflaschen für Airfryer",
-        "categoryNameCanonical": "Ölsprühflaschen für Airfryer",
-        "description": "Sprüher für das sparsame und gleichmäßige Auftragen von Öl auf Ihre Speisen.",
-        "publish": false,
-        "publishAt": "2025-11-14T08:00:00.000Z"
-      },
-      {
-        "slug": "ersatzkoerbe-fuer-airfryer",
-        "name": "Ersatzkörbe für Airfryer",
-        "categoryNameCanonical": "Ersatzkörbe für Airfryer",
-        "description": "Originale oder kompatible Ersatz-Frittierkörbe und -schubladen für Ihr Modell.",
-        "publish": false,
-        "publishAt": "2025-11-14T08:00:00.000Z"
-      },
-      {
-        "slug": "trennstege-fuer-airfryer",
-        "name": "Trennstege für Airfryer",
-        "categoryNameCanonical": "Trennstege für Airfryer",
-        "description": "Teiler zur Unterteilung des Garkorbs, um verschiedene Lebensmittel gleichzeitig zu garen, ohne dass sie sich vermischen.",
-        "publish": false,
-        "publishAt": "2025-11-15T08:00:00.000Z"
+        "slug": "asciugacapelli-con-avvolgicavo",
+        "name": "Asciugacapelli con Avvolgicavo",
+        "categoryNameCanonical": "Asciugacapelli con Avvolgicavo",
+        "description": "Modelli pratici con sistema di avvolgimento del cavo integrato per riporli facilmente."
       }
-    ],
-    "publish": false,
-    "publishAt": "2025-11-13T08:00:00.000Z"
+    ]
   },
   {
-    "slug": "airfryer-nach-verwendung",
-    "name": "Nach Verwendung",
-    "categoryNameCanonical": "Nach Verwendung",
-    "description": "Finden Sie den richtigen Airfryer für Ihren Lebensstil und Ihre Kochgewohnheiten.",
+    "slug": "per-marca",
+    "name": "Per Marca",
+    "categoryNameCanonical": "Per Marca",
+    "description": "Scegli il tuo asciugacapelli tra i marchi più ricercati e affidabili del settore.",
     "subcategories": [
       {
-        "slug": "airfryer-fuer-familien",
-        "name": "Airfryer für Familien",
-        "categoryNameCanonical": "Airfryer für Familien",
-        "description": "Große Modelle mit hohem Fassungsvermögen (ab 5L) oder Doppelkammer-Geräte für komplette Familienmahlzeiten.",
-        "publish": false,
-        "publishAt": "2025-11-15T08:00:00.000Z"
+        "slug": "asciugacapelli-dyson",
+        "name": "Asciugacapelli Dyson",
+        "categoryNameCanonical": "Asciugacapelli Dyson",
+        "description": "Scopri i rivoluzionari asciugacapelli Dyson, noti per il design innovativo e la tecnologia di asciugatura rapida e controllata."
       },
       {
-        "slug": "airfryer-fuer-singles",
-        "name": "Airfryer für Singles",
-        "categoryNameCanonical": "Airfryer für Singles",
-        "description": "Kompakte und platzsparende Heißluftfritteusen (bis 3L) für schnelle und einfache Einzelportionen.",
-        "publish": false,
-        "publishAt": "2025-11-15T08:00:00.000Z"
+        "slug": "asciugacapelli-philips",
+        "name": "Asciugacapelli Philips",
+        "categoryNameCanonical": "Asciugacapelli Philips",
+        "description": "Una vasta gamma di asciugacapelli Philips con tecnologie avanzate per la protezione e la cura dei capelli."
       },
       {
-        "slug": "airfryer-zum-abnehmen",
-        "name": "Airfryer zum Abnehmen",
-        "categoryNameCanonical": "Airfryer zum Abnehmen",
-        "description": "Ideal für die fettarme Zubereitung von Speisen im Rahmen einer gesunden Ernährung oder Diät.",
-        "publish": false,
-        "publishAt": "2025-11-15T08:00:00.000Z"
+        "slug": "asciugacapelli-braun",
+        "name": "Asciugacapelli Braun",
+        "categoryNameCanonical": "Asciugacapelli Braun",
+        "description": "Affidabilità e tecnologia tedesca con gli asciugacapelli Braun, progettati per uno styling perfetto e capelli sani."
       },
       {
-        "slug": "airfryer-fuer-camping",
-        "name": "Airfryer für Camping",
-        "categoryNameCanonical": "Airfryer für Camping",
-        "description": "Kleine, leichte und robuste Modelle, die sich gut für den Einsatz im Wohnmobil oder beim Campen eignen.",
-        "publish": false,
-        "publishAt": "2025-11-15T08:00:00.000Z"
+        "slug": "asciugacapelli-xiaomi",
+        "name": "Asciugacapelli Xiaomi",
+        "categoryNameCanonical": "Asciugacapelli Xiaomi",
+        "description": "Asciugacapelli Xiaomi dal design minimalista e con funzioni smart per un'esperienza di asciugatura moderna."
       },
       {
-        "slug": "airfryer-fuer-studenten",
-        "name": "Airfryer für Studenten",
-        "categoryNameCanonical": "Airfryer für Studenten",
-        "description": "Preiswerte und kompakte All-in-One-Geräte für die schnelle und unkomplizierte Küche im Studentenwohnheim.",
-        "publish": false,
-        "publishAt": "2025-11-15T08:00:00.000Z"
+        "slug": "asciugacapelli-babyliss",
+        "name": "Asciugacapelli BaByliss",
+        "categoryNameCanonical": "Asciugacapelli BaByliss",
+        "description": "Asciugacapelli BaByliss, un marchio di riferimento per i professionisti dell'hairstyling e per l'uso domestico."
       },
       {
-        "slug": "airfryer-fuer-berufstaetige",
-        "name": "Airfryer für Berufstätige",
-        "categoryNameCanonical": "Airfryer für Berufstätige",
-        "description": "Schnelle und effiziente Modelle, ideal für die Zubereitung gesunder Mahlzeiten nach einem langen Arbeitstag.",
-        "publish": false,
-        "publishAt": "2025-11-16T08:00:00.000Z"
+        "slug": "asciugacapelli-parlux",
+        "name": "Asciugacapelli Parlux",
+        "categoryNameCanonical": "Asciugacapelli Parlux",
+        "description": "La scelta dei parrucchieri: scopri gli asciugacapelli Parlux, sinonimo di potenza, durata e qualità professionale."
       }
-    ],
-    "publish": false,
-    "publishAt": "2025-11-15T08:00:00.000Z"
+    ]
   },
   {
-    "slug": "airfryer-nach-material-und-farbe",
-    "name": "Nach Material & Farbe",
-    "categoryNameCanonical": "Nach Material & Farbe",
-    "description": "Wählen Sie einen Airfryer, der nicht nur funktional ist, sondern auch optisch perfekt in Ihre Küche passt.",
+    "slug": "per-colore",
+    "name": "Per Colore",
+    "categoryNameCanonical": "Per Colore",
+    "description": "Abbina il tuo asciugacapelli al tuo stile personale scegliendo tra una varietà di colori.",
     "subcategories": [
       {
-        "slug": "airfryer-edelstahl",
-        "name": "Airfryer aus Edelstahl",
-        "categoryNameCanonical": "Airfryer aus Edelstahl",
-        "description": "Robuste und langlebige Modelle mit einem modernen, professionellen Look.",
-        "publish": false,
-        "publishAt": "2025-11-16T08:00:00.000Z"
+        "slug": "asciugacapelli-oro",
+        "name": "Asciugacapelli Oro",
+        "categoryNameCanonical": "Asciugacapelli Oro",
+        "description": "Asciugacapelli con finiture dorate o in color oro per un tocco di lusso ed eleganza."
       },
       {
-        "slug": "airfryer-schwarz",
-        "name": "Airfryer Schwarz",
-        "categoryNameCanonical": "Airfryer Schwarz",
-        "description": "Klassische und elegante schwarze Heißluftfritteusen, die in jede Küche passen.",
-        "publish": false,
-        "publishAt": "2025-11-16T08:00:00.000Z"
+        "slug": "asciugacapelli-nero",
+        "name": "Asciugacapelli Nero",
+        "categoryNameCanonical": "Asciugacapelli Nero",
+        "description": "Un classico intramontabile: trova il tuo asciugacapelli in colore nero, elegante e professionale."
       },
       {
-        "slug": "airfryer-weiss",
-        "name": "Airfryer Weiß",
-        "categoryNameCanonical": "Airfryer Weiß",
-        "description": "Helle und freundliche weiße Modelle für ein sauberes und modernes Küchendesign.",
-        "publish": false,
-        "publishAt": "2025-11-16T08:00:00.000Z"
+        "slug": "asciugacapelli-bianco",
+        "name": "Asciugacapelli Bianco",
+        "categoryNameCanonical": "Asciugacapelli Bianco",
+        "description": "Asciugacapelli di colore bianco per un look pulito, moderno e minimalista."
       },
       {
-        "slug": "airfryer-keramikbeschichtung",
-        "name": "Airfryer mit Keramikbeschichtung",
-        "categoryNameCanonical": "Airfryer mit Keramikbeschichtung",
-        "description": "Geräte mit einer kratzfesten und leicht zu reinigenden Keramik-Antihaftbeschichtung.",
-        "publish": false,
-        "publishAt": "2025-11-16T08:00:00.000Z"
-      },
-      {
-        "slug": "airfryer-rot",
-        "name": "Airfryer Rot",
-        "categoryNameCanonical": "Airfryer Rot",
-        "description": "Setzen Sie einen farblichen Akzent in Ihrer Küche mit einem Airfryer in einem kräftigen Rotton.",
-        "publish": false,
-        "publishAt": "2025-11-16T08:00:00.000Z"
-      },
-      {
-        "slug": "airfryer-creme-beige",
-        "name": "Airfryer Creme / Beige",
-        "categoryNameCanonical": "Airfryer Creme / Beige",
-        "description": "Heißluftfritteusen in sanften Creme- oder Beigetönen für einen warmen und wohnlichen Look.",
-        "publish": false,
-        "publishAt": "2025-11-17T08:00:00.000Z"
-      },
-      {
-        "slug": "airfryer-grau-anthrazit",
-        "name": "Airfryer Grau / Anthrazit",
-        "categoryNameCanonical": "Airfryer Grau / Anthrazit",
-        "description": "Moderne und zeitlose Geräte in verschiedenen Grau- und Anthrazittönen.",
-        "publish": false,
-        "publishAt": "2025-11-17T08:00:00.000Z"
+        "slug": "asciugacapelli-rosa",
+        "name": "Asciugacapelli Rosa",
+        "categoryNameCanonical": "Asciugacapelli Rosa",
+        "description": "Esprimi la tua personalità con un asciugacapelli rosa, dal rosa pastello al fucsia."
       }
-    ],
-    "publish": false,
-    "publishAt": "2025-11-16T08:00:00.000Z"
+    ]
+  },
+  {
+    "slug": "per-uso",
+    "name": "Per Uso",
+    "categoryNameCanonical": "Per Uso",
+    "description": "Trova l'asciugacapelli più adatto alle tue esigenze specifiche, che sia per viaggiare, per lavoro o per un tipo di capello particolare.",
+    "subcategories": [
+      {
+        "slug": "asciugacapelli-da-viaggio",
+        "name": "Asciugacapelli da Viaggio",
+        "categoryNameCanonical": "Asciugacapelli da Viaggio",
+        "description": "Modelli compatti, leggeri e spesso con manico pieghevole e doppio voltaggio, ideali da mettere in valigia."
+      },
+      {
+        "slug": "asciugacapelli-professionale",
+        "name": "Asciugacapelli Professionale",
+        "categoryNameCanonical": "Asciugacapelli Professionale",
+        "description": "Asciugacapelli ad alte prestazioni, con motori potenti e duraturi, progettati per l'uso intensivo nei saloni."
+      },
+      {
+        "slug": "asciugacapelli-per-uso-domestico",
+        "name": "Asciugacapelli per Uso Domestico",
+        "categoryNameCanonical": "Asciugacapelli per Uso Domestico",
+        "description": "Una selezione di asciugacapelli affidabili e facili da usare, perfetti per la routine quotidiana."
+      },
+      {
+        "slug": "asciugacapelli-per-capelli-ricci",
+        "name": "Asciugacapelli per Capelli Ricci",
+        "categoryNameCanonical": "Asciugacapelli per Capelli Ricci",
+        "description": "Asciugacapelli con diffusore e tecnologie specifiche per definire i ricci e combattere l'effetto crespo."
+      },
+      {
+        "slug": "asciugacapelli-per-bambini",
+        "name": "Asciugacapelli per Bambini",
+        "categoryNameCanonical": "Asciugacapelli per Bambini",
+        "description": "Modelli più leggeri, silenziosi e con temperature controllate per un'asciugatura sicura e delicata sui più piccoli."
+      }
+    ]
+  },
+  {
+    "slug": "parti-e-accessori",
+    "name": "Parti e Accessori",
+    "categoryNameCanonical": "Parti e Accessori",
+    "description": "Potenzia il tuo asciugacapelli o trova pezzi di ricambio con la nostra selezione di accessori compatibili.",
+    "subcategories": [
+      {
+        "slug": "diffusori-per-asciugacapelli",
+        "name": "Diffusori per asciugacapelli",
+        "categoryNameCanonical": "Diffusori per asciugacapelli",
+        "description": "Accessori universali o specifici per marca per distribuire il calore in modo uniforme e definire i capelli ricci."
+      },
+      {
+        "slug": "beccucci-per-asciugacapelli",
+        "name": "Beccucci per asciugacapelli",
+        "categoryNameCanonical": "Beccucci per asciugacapelli",
+        "description": "Concentratori d'aria per dirigere il getto e realizzare una piega liscia e precisa."
+      },
+      {
+        "slug": "supporti-da-parete-per-asciugacapelli",
+        "name": "Supporti da Parete per asciugacapelli",
+        "categoryNameCanonical": "Supporti da Parete per asciugacapelli",
+        "description": "Soluzioni pratiche per riporre l'asciugacapelli in bagno in modo ordinato e sicuro."
+      },
+      {
+        "slug": "spazzole-per-asciugacapelli",
+        "name": "Spazzole per asciugacapelli",
+        "categoryNameCanonical": "Spazzole per asciugacapelli",
+        "description": "Accessori a spazzola da montare sull'asciugacapelli per asciugare e mettere in piega contemporaneamente."
+      },
+      {
+        "slug": "accessori-magnetici-per-asciugacapelli",
+        "name": "Accessori Magnetici per asciugacapelli",
+        "categoryNameCanonical": "Accessori Magnetici per asciugacapelli",
+        "description": "Beccucci e diffusori con attacco magnetico per un cambio rapido e sicuro degli accessori."
+      }
+    ]
   }
 ]

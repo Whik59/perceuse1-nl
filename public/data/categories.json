@@ -1,0 +1,358 @@
+[
+  {
+    "slug": "per-tipo",
+    "name": "Per Tipo",
+    "categoryNameCanonical": "Per Tipo",
+    "description": "Scegli l'asciugacapelli in base alla sua tipologia e design funzionale, dal modello tradizionale a quello a spazzola per lo styling.",
+    "subcategories": [
+      {
+        "slug": "asciugacapelli-tradizionale",
+        "name": "Asciugacapelli Tradizionale",
+        "categoryNameCanonical": "Asciugacapelli Tradizionale",
+        "description": "I classici asciugacapelli a pistola, versatili e adatti a tutti i tipi di capelli."
+      },
+      {
+        "slug": "asciugacapelli-a-spazzola",
+        "name": "Asciugacapelli a Spazzola",
+        "categoryNameCanonical": "Asciugacapelli a Spazzola",
+        "description": "Modelli che combinano asciugatura e styling in un unico gesto, ideali per creare volume e pieghe lisce."
+      },
+      {
+        "slug": "asciugacapelli-a-casco",
+        "name": "Asciugacapelli a Casco",
+        "categoryNameCanonical": "Asciugacapelli a Casco",
+        "description": "Per un'asciugatura uniforme e trattamenti specifici, come quelli usati nei saloni professionali."
+      },
+      {
+        "slug": "asciugacapelli-ciclonico",
+        "name": "Asciugacapelli Ciclonico",
+        "categoryNameCanonical": "Asciugacapelli Ciclonico",
+        "description": "Asciugacapelli con tecnologia ciclonica per un flusso d'aria potente e un'asciugatura ultra-rapida."
+      }
+    ]
+  },
+  {
+    "slug": "per-potenza",
+    "name": "Per Potenza",
+    "categoryNameCanonical": "Per Potenza",
+    "description": "Filtra gli asciugacapelli in base alla potenza del motore espressa in Watt, per un'asciugatura più o meno rapida.",
+    "subcategories": [
+      {
+        "slug": "asciugacapelli-sotto-i-1800w",
+        "name": "Asciugacapelli sotto i 1800W",
+        "categoryNameCanonical": "Asciugacapelli sotto i 1800W",
+        "description": "Modelli a bassa potenza, ideali per capelli fini, corti o per l'uso in viaggio."
+      },
+      {
+        "slug": "asciugacapelli-tra-1800w-e-2200w",
+        "name": "Asciugacapelli tra 1800W e 2200W",
+        "categoryNameCanonical": "Asciugacapelli tra 1800W e 2200W",
+        "description": "La fascia di potenza più comune, offre un ottimo equilibrio tra velocità di asciugatura e delicatezza."
+      },
+      {
+        "slug": "asciugacapelli-tra-2200w-e-2400w",
+        "name": "Asciugacapelli tra 2200W e 2400W",
+        "categoryNameCanonical": "Asciugacapelli tra 2200W e 2400W",
+        "description": "Asciugacapelli potenti per un'asciugatura rapida, adatti a capelli spessi e lunghi."
+      },
+      {
+        "slug": "asciugacapelli-oltre-i-2400w",
+        "name": "Asciugacapelli oltre i 2400W",
+        "categoryNameCanonical": "Asciugacapelli oltre i 2400W",
+        "description": "Modelli ad altissime prestazioni di livello professionale per un'asciugatura ultra-veloce."
+      }
+    ]
+  },
+  {
+    "slug": "per-materiale",
+    "name": "Per Materiale",
+    "categoryNameCanonical": "Per Materiale",
+    "description": "Seleziona l'asciugacapelli in base ai materiali dei componenti riscaldanti, per benefici specifici sui capelli.",
+    "subcategories": [
+      {
+        "slug": "asciugacapelli-in-ceramica",
+        "name": "Asciugacapelli in Ceramica",
+        "categoryNameCanonical": "Asciugacapelli in Ceramica",
+        "description": "Emettono un calore a infrarossi delicato e uniforme che protegge i capelli dal surriscaldamento."
+      },
+      {
+        "slug": "asciugacapelli-con-tormalina",
+        "name": "Asciugacapelli con Tormalina",
+        "categoryNameCanonical": "Asciugacapelli con Tormalina",
+        "description": "La tormalina emette ioni negativi e calore a infrarossi, riducendo l'effetto crespo e aumentando la lucentezza."
+      },
+      {
+        "slug": "asciugacapelli-con-cheratina",
+        "name": "Asciugacapelli con Cheratina",
+        "categoryNameCanonical": "Asciugacapelli con Cheratina",
+        "description": "Modelli con griglie infuse di cheratina per capelli più sani, forti e luminosi durante l'asciugatura."
+      }
+    ]
+  },
+  {
+    "slug": "per-prezzo",
+    "name": "Per Prezzo",
+    "categoryNameCanonical": "Per Prezzo",
+    "description": "Trova l'asciugacapelli perfetto per il tuo budget, con fasce di prezzo che vanno dai modelli economici a quelli premium.",
+    "subcategories": [
+      {
+        "slug": "asciugacapelli-sotto-i-30-euro",
+        "name": "Asciugacapelli sotto i 30€",
+        "categoryNameCanonical": "Asciugacapelli sotto i 30€",
+        "description": "Scopri la nostra selezione di asciugacapelli economici e funzionali.",
+        "priceRange": {
+          "lowPrice": 0,
+          "highPrice": 3000
+        }
+      },
+      {
+        "slug": "asciugacapelli-tra-30-e-60-euro",
+        "name": "Asciugacapelli tra 30€ e 60€",
+        "categoryNameCanonical": "Asciugacapelli tra 30€ e 60€",
+        "description": "Asciugacapelli di fascia media con un eccellente rapporto qualità-prezzo.",
+        "priceRange": {
+          "lowPrice": 3000,
+          "highPrice": 6000
+        }
+      },
+      {
+        "slug": "asciugacapelli-tra-60-e-100-euro",
+        "name": "Asciugacapelli tra 60€ e 100€",
+        "categoryNameCanonical": "Asciugacapelli tra 60€ e 100€",
+        "description": "Modelli semi-professionali con tecnologie avanzate per la cura dei capelli.",
+        "priceRange": {
+          "lowPrice": 6000,
+          "highPrice": 10000
+        }
+      },
+      {
+        "slug": "asciugacapelli-tra-100-e-200-euro",
+        "name": "Asciugacapelli tra 100€ e 200€",
+        "categoryNameCanonical": "Asciugacapelli tra 100€ e 200€",
+        "description": "Asciugacapelli professionali e di marchi rinomati per prestazioni superiori.",
+        "priceRange": {
+          "lowPrice": 10000,
+          "highPrice": 20000
+        }
+      },
+      {
+        "slug": "asciugacapelli-tra-200-e-400-euro",
+        "name": "Asciugacapelli tra 200€ e 400€",
+        "categoryNameCanonical": "Asciugacapelli tra 200€ e 400€",
+        "description": "Asciugacapelli di fascia alta con design e tecnologie all'avanguardia.",
+        "priceRange": {
+          "lowPrice": 20000,
+          "highPrice": 40000
+        }
+      },
+      {
+        "slug": "asciugacapelli-oltre-i-400-euro",
+        "name": "Asciugacapelli oltre i 400€",
+        "categoryNameCanonical": "Asciugacapelli oltre i 400€",
+        "description": "La selezione premium di asciugacapelli, inclusi i modelli più iconici e innovativi sul mercato."
+      }
+    ]
+  },
+  {
+    "slug": "per-caratteristiche",
+    "name": "Per Caratteristiche",
+    "categoryNameCanonical": "Per Caratteristiche",
+    "description": "Cerca l'asciugacapelli con le funzionalità specifiche che desideri, come la tecnologia ionica o il motore brushless.",
+    "subcategories": [
+      {
+        "slug": "asciugacapelli-ionico",
+        "name": "Asciugacapelli Ionico",
+        "categoryNameCanonical": "Asciugacapelli Ionico",
+        "description": "Con tecnologia a ioni negativi per ridurre l'elettricità statica e l'effetto crespo."
+      },
+      {
+        "slug": "asciugacapelli-con-diffusore",
+        "name": "Asciugacapelli con Diffusore",
+        "categoryNameCanonical": "Asciugacapelli con Diffusore",
+        "description": "Ideali per capelli ricci e mossi, per definire le onde e aggiungere volume senza spettinare."
+      },
+      {
+        "slug": "asciugacapelli-compatto",
+        "name": "Asciugacapelli Compatto",
+        "categoryNameCanonical": "Asciugacapelli Compatto",
+        "description": "Modelli leggeri e di dimensioni ridotte, perfetti da portare in viaggio o in palestra."
+      },
+      {
+        "slug": "asciugacapelli-senza-fili",
+        "name": "Asciugacapelli Senza Fili",
+        "categoryNameCanonical": "Asciugacapelli Senza Fili",
+        "description": "Asciugacapelli a batteria ricaricabile per la massima libertà di movimento."
+      },
+      {
+        "slug": "asciugacapelli-con-motore-ac",
+        "name": "Asciugacapelli con Motore AC",
+        "categoryNameCanonical": "Asciugacapelli con Motore AC",
+        "description": "Con motore a corrente alternata, più duraturo e potente, tipico dei modelli professionali."
+      },
+      {
+        "slug": "asciugacapelli-brushless",
+        "name": "Asciugacapelli Brushless",
+        "categoryNameCanonical": "Asciugacapelli Brushless",
+        "description": "Asciugacapelli con motore digitale senza spazzole, per una maggiore efficienza, leggerezza e durata."
+      },
+      {
+        "slug": "asciugacapelli-con-avvolgicavo",
+        "name": "Asciugacapelli con Avvolgicavo",
+        "categoryNameCanonical": "Asciugacapelli con Avvolgicavo",
+        "description": "Modelli pratici con sistema di avvolgimento del cavo integrato per riporli facilmente."
+      }
+    ]
+  },
+  {
+    "slug": "per-marca",
+    "name": "Per Marca",
+    "categoryNameCanonical": "Per Marca",
+    "description": "Scegli il tuo asciugacapelli tra i marchi più ricercati e affidabili del settore.",
+    "subcategories": [
+      {
+        "slug": "asciugacapelli-dyson",
+        "name": "Asciugacapelli Dyson",
+        "categoryNameCanonical": "Asciugacapelli Dyson",
+        "description": "Scopri i rivoluzionari asciugacapelli Dyson, noti per il design innovativo e la tecnologia di asciugatura rapida e controllata."
+      },
+      {
+        "slug": "asciugacapelli-philips",
+        "name": "Asciugacapelli Philips",
+        "categoryNameCanonical": "Asciugacapelli Philips",
+        "description": "Una vasta gamma di asciugacapelli Philips con tecnologie avanzate per la protezione e la cura dei capelli."
+      },
+      {
+        "slug": "asciugacapelli-braun",
+        "name": "Asciugacapelli Braun",
+        "categoryNameCanonical": "Asciugacapelli Braun",
+        "description": "Affidabilità e tecnologia tedesca con gli asciugacapelli Braun, progettati per uno styling perfetto e capelli sani."
+      },
+      {
+        "slug": "asciugacapelli-xiaomi",
+        "name": "Asciugacapelli Xiaomi",
+        "categoryNameCanonical": "Asciugacapelli Xiaomi",
+        "description": "Asciugacapelli Xiaomi dal design minimalista e con funzioni smart per un'esperienza di asciugatura moderna."
+      },
+      {
+        "slug": "asciugacapelli-babyliss",
+        "name": "Asciugacapelli BaByliss",
+        "categoryNameCanonical": "Asciugacapelli BaByliss",
+        "description": "Asciugacapelli BaByliss, un marchio di riferimento per i professionisti dell'hairstyling e per l'uso domestico."
+      },
+      {
+        "slug": "asciugacapelli-parlux",
+        "name": "Asciugacapelli Parlux",
+        "categoryNameCanonical": "Asciugacapelli Parlux",
+        "description": "La scelta dei parrucchieri: scopri gli asciugacapelli Parlux, sinonimo di potenza, durata e qualità professionale."
+      }
+    ]
+  },
+  {
+    "slug": "per-colore",
+    "name": "Per Colore",
+    "categoryNameCanonical": "Per Colore",
+    "description": "Abbina il tuo asciugacapelli al tuo stile personale scegliendo tra una varietà di colori.",
+    "subcategories": [
+      {
+        "slug": "asciugacapelli-oro",
+        "name": "Asciugacapelli Oro",
+        "categoryNameCanonical": "Asciugacapelli Oro",
+        "description": "Asciugacapelli con finiture dorate o in color oro per un tocco di lusso ed eleganza."
+      },
+      {
+        "slug": "asciugacapelli-nero",
+        "name": "Asciugacapelli Nero",
+        "categoryNameCanonical": "Asciugacapelli Nero",
+        "description": "Un classico intramontabile: trova il tuo asciugacapelli in colore nero, elegante e professionale."
+      },
+      {
+        "slug": "asciugacapelli-bianco",
+        "name": "Asciugacapelli Bianco",
+        "categoryNameCanonical": "Asciugacapelli Bianco",
+        "description": "Asciugacapelli di colore bianco per un look pulito, moderno e minimalista."
+      },
+      {
+        "slug": "asciugacapelli-rosa",
+        "name": "Asciugacapelli Rosa",
+        "categoryNameCanonical": "Asciugacapelli Rosa",
+        "description": "Esprimi la tua personalità con un asciugacapelli rosa, dal rosa pastello al fucsia."
+      }
+    ]
+  },
+  {
+    "slug": "per-uso",
+    "name": "Per Uso",
+    "categoryNameCanonical": "Per Uso",
+    "description": "Trova l'asciugacapelli più adatto alle tue esigenze specifiche, che sia per viaggiare, per lavoro o per un tipo di capello particolare.",
+    "subcategories": [
+      {
+        "slug": "asciugacapelli-da-viaggio",
+        "name": "Asciugacapelli da Viaggio",
+        "categoryNameCanonical": "Asciugacapelli da Viaggio",
+        "description": "Modelli compatti, leggeri e spesso con manico pieghevole e doppio voltaggio, ideali da mettere in valigia."
+      },
+      {
+        "slug": "asciugacapelli-professionale",
+        "name": "Asciugacapelli Professionale",
+        "categoryNameCanonical": "Asciugacapelli Professionale",
+        "description": "Asciugacapelli ad alte prestazioni, con motori potenti e duraturi, progettati per l'uso intensivo nei saloni."
+      },
+      {
+        "slug": "asciugacapelli-per-uso-domestico",
+        "name": "Asciugacapelli per Uso Domestico",
+        "categoryNameCanonical": "Asciugacapelli per Uso Domestico",
+        "description": "Una selezione di asciugacapelli affidabili e facili da usare, perfetti per la routine quotidiana."
+      },
+      {
+        "slug": "asciugacapelli-per-capelli-ricci",
+        "name": "Asciugacapelli per Capelli Ricci",
+        "categoryNameCanonical": "Asciugacapelli per Capelli Ricci",
+        "description": "Asciugacapelli con diffusore e tecnologie specifiche per definire i ricci e combattere l'effetto crespo."
+      },
+      {
+        "slug": "asciugacapelli-per-bambini",
+        "name": "Asciugacapelli per Bambini",
+        "categoryNameCanonical": "Asciugacapelli per Bambini",
+        "description": "Modelli più leggeri, silenziosi e con temperature controllate per un'asciugatura sicura e delicata sui più piccoli."
+      }
+    ]
+  },
+  {
+    "slug": "parti-e-accessori",
+    "name": "Parti e Accessori",
+    "categoryNameCanonical": "Parti e Accessori",
+    "description": "Potenzia il tuo asciugacapelli o trova pezzi di ricambio con la nostra selezione di accessori compatibili.",
+    "subcategories": [
+      {
+        "slug": "diffusori-per-asciugacapelli",
+        "name": "Diffusori per asciugacapelli",
+        "categoryNameCanonical": "Diffusori per asciugacapelli",
+        "description": "Accessori universali o specifici per marca per distribuire il calore in modo uniforme e definire i capelli ricci."
+      },
+      {
+        "slug": "beccucci-per-asciugacapelli",
+        "name": "Beccucci per asciugacapelli",
+        "categoryNameCanonical": "Beccucci per asciugacapelli",
+        "description": "Concentratori d'aria per dirigere il getto e realizzare una piega liscia e precisa."
+      },
+      {
+        "slug": "supporti-da-parete-per-asciugacapelli",
+        "name": "Supporti da Parete per asciugacapelli",
+        "categoryNameCanonical": "Supporti da Parete per asciugacapelli",
+        "description": "Soluzioni pratiche per riporre l'asciugacapelli in bagno in modo ordinato e sicuro."
+      },
+      {
+        "slug": "spazzole-per-asciugacapelli",
+        "name": "Spazzole per asciugacapelli",
+        "categoryNameCanonical": "Spazzole per asciugacapelli",
+        "description": "Accessori a spazzola da montare sull'asciugacapelli per asciugare e mettere in piega contemporaneamente."
+      },
+      {
+        "slug": "accessori-magnetici-per-asciugacapelli",
+        "name": "Accessori Magnetici per asciugacapelli",
+        "categoryNameCanonical": "Accessori Magnetici per asciugacapelli",
+        "description": "Beccucci e diffusori con attacco magnetico per un cambio rapido e sicuro degli accessori."
+      }
+    ]
+  }
+]

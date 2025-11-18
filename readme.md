@@ -38,6 +38,6 @@ git remote -v
 
 
 
-git remote remove origin; git remote add origin git@github.com:Whik59/ecouteurs-de.git; git add .; git commit -m "new template"; git push -u origin main
+git remote remove origin; git remote add origin git@github.com:Whik59/airfryer3-de.git; git add .; git commit -m "new template"; git push -u origin main
 
-python scripts/pipeline.py "kopfhoerer" "de" --language german --min-subcategories 80 --max-subcategories 150 --start-date "2025-11-08T08:00:00Z" --daily-categories 7  --english-keyword "headset" --min-reviews 500
+python scripts/pipeline.py "asciugacapelli" "it" --language italian --min-subcategories 40 --max-subcategories 60   --english-keyword "hair dryer" --min-reviews 500

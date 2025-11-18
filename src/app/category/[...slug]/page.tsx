@@ -16,7 +16,7 @@ import CategoryContentAccordion from '../../../../components/CategoryContentAcco
 import Author from '../../../../components/Author';
 import ProductTestLinks from '../../../../components/ProductTestLinks';
 import { Category, Product } from '../../../../lib/types';
-import { getString, getAmazonSearchUrl } from '../../../../lib/utils';
+import { getString, getAmazonSearchUrl, getLocalizedSiteConfig } from '../../../../lib/utils';
 import { getCategoryContent, CategoryContent } from '../../../../lib/getCategoryContent';
 import { getAuthor } from '../../../../lib/getAuthor';
 import { 
@@ -119,6 +119,21 @@ const CategoryPage: React.FC = () => {
         const currentCategory: Category = await categoryResponse.json();
         
         setCategory(currentCategory);
+        
+        // Update document title with category SEO title
+        if (currentCategory.seo?.title) {
+          const siteConfig = getLocalizedSiteConfig();
+          const siteName = siteConfig.site.name;
+          const title = currentCategory.seo.title.includes('|') 
+            ? currentCategory.seo.title 
+            : `${currentCategory.seo.title} | ${siteName}`;
+          document.title = title;
+        } else if (currentCategory.categoryNameCanonical) {
+          // Fallback to category name if no SEO title
+          const siteConfig = getLocalizedSiteConfig();
+          const siteName = siteConfig.site.name;
+          document.title = `${currentCategory.categoryNameCanonical} - Recensioni e Test 2025 | ${siteName}`;
+        }
 
         // Load products based on category level
         const categoryIdsToLoad: number[] = [];

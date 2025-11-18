@@ -1,0 +1,49 @@
+{
+  "productId": "B0CCPGQQ21",
+  "name": "Bellissima Imetec | Gemini, Asciugacapelli digitale, ultraleggero, manico ruotabile, con tecnologia Gemini Air, controllo digitale del calore, ioni, 3 velocità, 3 temperature, beauty bag, 1400W",
+  "slug": "bellissima-imetec-gemini-asciugacapelli-digitale-u",
+  "description": "",
+  "shortDescription": "Bellissima Imetec | Gemini, Asciugacapelli digitale, ultraleggero, manico ruotabile, con tecnologia ",
+  "price": "59,86",
+  "compareAtPrice": 68,
+  "images": [
+    "https://m.media-amazon.com/images/I/71m5msgngWL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/71Gw+yXPa2L._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/7121G7lY7mL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/81lijPbHEbL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/71HiJcj1nfL._AC_SL1500_.jpg"
+  ],
+  "videos": [
+    "https://m.media-amazon.com/images/S/vse-vms-transcoding-artifact-eu-west-1-prod/fc929fd2-4799-4f27-9ab8-f5a97de89987/default.jobtemplate.hls.m3u8",
+    "https://m.media-amazon.com/images/S/vse-vms-transcoding-artifact-eu-west-1-prod/c4990ff1-b785-4167-be33-d8bb24fcabd9/default.jobtemplate.hls.m3u8"
+  ],
+  "category": "Asciugacapelli tra 30€ e 60€",
+  "tags": [
+    "bellissima",
+    "asciugacapelli tra 30€ e 60€"
+  ],
+  "amazonUrl": "https://amazon.it/dp/B0CCPGQQ21/?tag=clickclickh09-21",
+  "amazonASIN": "B0CCPGQQ21",
+  "affiliateId": "clickclickh09-21",
+  "originalAmazonTitle": "Bellissima Imetec | Gemini, Asciugacapelli digitale, ultraleggero, manico ruotabile, con tecnologia Gemini Air, controllo digitale del calore, ioni, 3 velocità, 3 temperature, beauty bag, 1400W",
+  "amazonPrice": "59,86€",
+  "amazonRating": 4.2,
+  "amazonReviewCount": 30,
+  "brand": "Bellissima",
+  "seo": {
+    "title": "",
+    "description": "",
+    "keywords": []
+  },
+  "reviews": {
+    "averageRating": 4.2,
+    "totalReviews": 30,
+    "breakdown": {
+      "5": 60,
+      "4": 25,
+      "3": 10,
+      "2": 3,
+      "1": 2
+    }
+  }
+}

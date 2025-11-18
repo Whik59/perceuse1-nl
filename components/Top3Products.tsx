@@ -169,9 +169,9 @@ const Top3Products: React.FC<Top3ProductsProps> = ({ title, products }) => {
           <div className="grid grid-cols-1 lg:grid-cols-[1fr_auto] gap-4 lg:gap-6 items-center">
             {/* Left Column - Text Content (Left Aligned) */}
             <div className="space-y-2 text-left">
-              <h2 className="text-xl md:text-2xl lg:text-3xl font-bold text-[#FF8A00] leading-tight">
+              <h1 className="text-xl md:text-2xl lg:text-3xl font-bold text-[#FF8A00] leading-tight">
                 {heroTitle}
-              </h2>
+              </h1>
               <p className="text-sm md:text-base text-[#232F3E] leading-relaxed font-medium">
                 {heroDescription}
               </p>

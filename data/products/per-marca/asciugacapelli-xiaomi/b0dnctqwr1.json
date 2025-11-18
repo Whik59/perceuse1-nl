@@ -1,0 +1,46 @@
+{
+  "productId": "B0DNCTQWR1",
+  "name": "Xiaomi High-speed Ionic Hair Dryer One Size",
+  "slug": "xiaomi-high-speed-ionic-hair-dryer-one-size",
+  "description": "",
+  "shortDescription": "Xiaomi High-speed Ionic Hair Dryer One Size",
+  "price": "59,00",
+  "compareAtPrice": 67,
+  "images": [
+    "https://m.media-amazon.com/images/I/41n1oCG4H9L._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/41hqykNR2mL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/510t+GpISDL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/61jD0CZYRKL._AC_SL1178_.jpg",
+    "https://m.media-amazon.com/images/I/111G1N01iZL._AC_.jpg"
+  ],
+  "videos": [],
+  "category": "Asciugacapelli Xiaomi",
+  "tags": [
+    "visita lo store di xiaomi",
+    "asciugacapelli xiaomi"
+  ],
+  "amazonUrl": "https://amazon.it/dp/B0DNCTQWR1/?tag=clickclickh09-21",
+  "amazonASIN": "B0DNCTQWR1",
+  "affiliateId": "clickclickh09-21",
+  "originalAmazonTitle": "Xiaomi High-speed Ionic Hair Dryer One Size",
+  "amazonPrice": "59,00€",
+  "amazonRating": 4.7,
+  "amazonReviewCount": 41,
+  "brand": "Visita lo Store di XIAOMI",
+  "seo": {
+    "title": "",
+    "description": "",
+    "keywords": []
+  },
+  "reviews": {
+    "averageRating": 4.7,
+    "totalReviews": 41,
+    "breakdown": {
+      "5": 60,
+      "4": 25,
+      "3": 10,
+      "2": 3,
+      "1": 2
+    }
+  }
+}

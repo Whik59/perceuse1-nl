@@ -1,5 +1,5 @@
 import { NextRequest, NextResponse } from 'next/server';
-import { getCategories } from '../../../../../lib/getCategories';
+import { getCategoryBySlug } from '../../../../../lib/getCategories';
 
 export async function GET(
   request: NextRequest,
@@ -10,11 +10,8 @@ export async function GET(
     const slugArray = resolvedParams.slug;
     const fullSlug = slugArray.join('/');
 
-    // Get all categories using the getCategories function
-    const allCategories = await getCategories(true);
-    
-    // Find category by slug (check both main categories and subcategories)
-    const category = allCategories.find((cat) => cat.slug === fullSlug);
+    // Use getCategoryBySlug which loads SEO data from individual files
+    const category = getCategoryBySlug(fullSlug, true);
     
     if (category) {
       return NextResponse.json(category, {

@@ -1,0 +1,43 @@
+{
+  "productId": "B01LL6I0GC",
+  "name": "Parlux 3800 EcoFriendly Ionic & Ceramic Argento - asciugacapelli professionale",
+  "slug": "parlux-3800-ecofriendly-ionic-ceramic-argento-asci",
+  "description": "Asciugacapelli Parlux 3800 Eco Friendly Ionic & Ceramic Argento",
+  "shortDescription": "Parlux 3800 EcoFriendly Ionic & Ceramic Argento - asciugacapelli professionale",
+  "price": "113,00",
+  "compareAtPrice": 129,
+  "images": [
+    "https://m.media-amazon.com/images/I/51HxsGZ7zfL._AC_SL1000_.jpg",
+    "https://m.media-amazon.com/images/I/41EbEBpeD-L._AC_.jpg"
+  ],
+  "videos": [],
+  "category": "Asciugacapelli Parlux",
+  "tags": [
+    "marca: parlux",
+    "asciugacapelli parlux"
+  ],
+  "amazonUrl": "https://amazon.it/dp/B01LL6I0GC/?tag=clickclickh09-21",
+  "amazonASIN": "B01LL6I0GC",
+  "affiliateId": "clickclickh09-21",
+  "originalAmazonTitle": "Parlux 3800 EcoFriendly Ionic & Ceramic Argento - asciugacapelli professionale",
+  "amazonPrice": "113,00€",
+  "amazonRating": 4.6,
+  "amazonReviewCount": 84,
+  "brand": "Marca: Parlux",
+  "seo": {
+    "title": "",
+    "description": "",
+    "keywords": []
+  },
+  "reviews": {
+    "averageRating": 4.6,
+    "totalReviews": 84,
+    "breakdown": {
+      "5": 60,
+      "4": 25,
+      "3": 10,
+      "2": 3,
+      "1": 2
+    }
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "productId": "B091F5M6N3",
+  "name": "PHILIPS PAE BHD30210 Asciugacapelli",
+  "slug": "philips-pae-bhd30210-asciugacapelli",
+  "description": "PHILIPS PAE BHD30210 Asciugacapelli",
+  "shortDescription": "PHILIPS PAE BHD30210 Asciugacapelli",
+  "price": "27,66",
+  "compareAtPrice": 31,
+  "images": [
+    "https://m.media-amazon.com/images/I/619Xxd9oaES._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/716L7Fm2bIS._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/61cmb7cz0AS._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/31Ka+y-r34S._AC_.jpg",
+    "https://m.media-amazon.com/images/I/31UkyAG+nzS._AC_.jpg"
+  ],
+  "videos": [],
+  "category": "Asciugacapelli Philips",
+  "tags": [
+    "visita lo store di philips",
+    "asciugacapelli philips"
+  ],
+  "amazonUrl": "https://amazon.it/dp/B091F5M6N3/?tag=clickclickh09-21",
+  "amazonASIN": "B091F5M6N3",
+  "affiliateId": "clickclickh09-21",
+  "originalAmazonTitle": "PHILIPS PAE BHD30210 Asciugacapelli",
+  "amazonPrice": "27,66€",
+  "amazonRating": 4.4,
+  "amazonReviewCount": 60,
+  "brand": "Visita lo Store di Philips",
+  "seo": {
+    "title": "",
+    "description": "",
+    "keywords": []
+  },
+  "reviews": {
+    "averageRating": 4.4,
+    "totalReviews": 60,
+    "breakdown": {
+      "5": 60,
+      "4": 25,
+      "3": 10,
+      "2": 3,
+      "1": 2
+    }
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "productId": "B0FJFHY3QC",
+  "name": "Dyson Supersonic Origin™ asciugacapelli (Nichel/Rame)",
+  "slug": "dyson-supersonic-origin-asciugacapelli-nichelrame",
+  "description": "",
+  "shortDescription": "Dyson Supersonic Origin™ asciugacapelli (Nichel/Rame)",
+  "price": "369,00",
+  "compareAtPrice": 424,
+  "images": [
+    "https://m.media-amazon.com/images/I/51a3U9J24FL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/71YhGY1BJhL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/41kTIlt6lsL._AC_SL1200_.jpg",
+    "https://m.media-amazon.com/images/I/614oh1DcmqL._AC_SL1300_.jpg",
+    "https://m.media-amazon.com/images/I/61WrkemAdqL._AC_SL1500_.jpg"
+  ],
+  "videos": [],
+  "category": "Asciugacapelli tra 200€ e 400€",
+  "tags": [
+    "dyson",
+    "asciugacapelli tra 200€ e 400€"
+  ],
+  "amazonUrl": "https://amazon.it/dp/B0FJFHY3QC/?tag=clickclickh09-21",
+  "amazonASIN": "B0FJFHY3QC",
+  "affiliateId": "clickclickh09-21",
+  "originalAmazonTitle": "Dyson Supersonic Origin™ asciugacapelli (Nichel/Rame)",
+  "amazonPrice": "369,00€",
+  "amazonRating": 1.0,
+  "amazonReviewCount": 1,
+  "brand": "Dyson",
+  "seo": {
+    "title": "",
+    "description": "",
+    "keywords": []
+  },
+  "reviews": {
+    "averageRating": 1.0,
+    "totalReviews": 1,
+    "breakdown": {
+      "5": 60,
+      "4": 25,
+      "3": 10,
+      "2": 3,
+      "1": 2
+    }
+  }
+}

@@ -576,4 +576,371 @@
         "contact": "contact"
       }
     }
-
+  },
+  "terms": {
+    "title": "Condizioni generali d'uso",
+    "subtitle": "Condizioni di utilizzo dei nostri servizi",
+    "lastUpdated": "Ultimo aggiornamento:",
+    "lastUpdatedDate": "12 settembre 2025",
+    "introduction": "Benvenuto sul nostro sito. Queste condizioni regolano l'uso del sito e dei nostri servizi.",
+    "acceptance": "Accedendo e utilizzando il sito accetti integralmente queste condizioni.",
+    "general": {
+      "title": "Disposizioni generali",
+      "content1": "Le presenti condizioni definiscono le regole di utilizzo del sito e dei servizi offerti. Continuando a navigare accetti tutte le clausole qui riportate.",
+      "content2": "Ci riserviamo il diritto di modificare queste condizioni in qualsiasi momento. Le modifiche entrano in vigore alla pubblicazione sul sito."
+    },
+    "orders": {
+      "title": "Ordini e acquisti",
+      "process": "Tutti gli ordini vengono effettuati tramite Amazon. Cliccando su \"Acquista su Amazon\" verrai reindirizzato al sito Amazon per concludere l'acquisto.",
+      "confirmation": "La conferma d'ordine viene inviata direttamente da Amazon con tutti i dettagli dell'acquisto.",
+      "payment": "I pagamenti sono gestiti in modo sicuro da Amazon. Accettiamo tutti i metodi disponibili sulla piattaforma."
+    },
+    "prices": {
+      "title": "Prezzi e pagamenti",
+      "currency": "Tutti i prezzi sono espressi in euro (€) e includono l'IVA quando prevista. I prezzi possono variare a seconda delle offerte Amazon."
+    },
+    "services": {
+      "title": "I nostri servizi",
+      "description": "Forniamo informazioni dettagliate sui prodotti e ti indirizziamo all'acquisto tramite Amazon."
+    },
+    "userObligations": {
+      "title": "Obblighi dell'utente",
+      "description": "Gli utenti devono fornire informazioni corrette e utilizzare i servizi in modo responsabile."
+    },
+    "liability": {
+      "title": "Limitazione di responsabilità",
+      "description": "Non siamo responsabili dei prodotti acquistati tramite Amazon. Consulta le condizioni Amazon per maggiori informazioni."
+    },
+    "modifications": {
+      "title": "Modifiche",
+      "description": "Possiamo aggiornare queste condizioni in qualsiasi momento. Verifica regolarmente questa pagina."
+    }
+  },
+  "privacy": {
+    "title": "Informativa sulla privacy",
+    "subtitle": "Come proteggiamo e utilizziamo i tuoi dati personali",
+    "lastUpdated": "Ultimo aggiornamento:",
+    "lastUpdatedDate": "12 settembre 2025",
+    "introduction": {
+      "title": "Panoramica",
+      "content1": "Spieghiamo quali dati raccogliamo, perché e come li proteggiamo.",
+      "content2": "Usiamo solo le informazioni necessarie per fornire e migliorare i nostri servizi."
+    },
+    "dataCollection": {
+      "intro": "Dati raccolti",
+      "personalInfo": "Dati forniti direttamente (nome, e-mail, preferenze).",
+      "contactInfo": "Informazioni di contatto per assistenza e comunicazioni.",
+      "paymentInfo": "I pagamenti sono elaborati da Amazon, non conserviamo dati sensibili.",
+      "navigationInfo": "Dati di navigazione (IP, pagine visitate, cookie) per sicurezza e analisi."
+    },
+    "dataUsage": {
+      "intro": "Finalità del trattamento",
+      "orderProcessing": "Gestione degli ordini e reindirizzamento su Amazon.",
+      "customerService": "Supporto clienti e risposte alle richieste.",
+      "marketing": "Invio di comunicazioni promozionali previo consenso.",
+      "improvements": "Miglioramento continuo del sito e dei servizi."
+    },
+    "dataProtection": {
+      "content1": "Adottiamo misure tecniche e organizzative per proteggere i dati.",
+      "content2": "L'accesso è limitato al personale autorizzato."
+    },
+    "userRights": {
+      "title": "Diritti degli utenti",
+      "intro": "Hai il diritto di:",
+      "access": "Accedere ai tuoi dati personali.",
+      "rectification": "Rettificare i dati inesatti.",
+      "deletion": "Richiedere la cancellazione dei dati.",
+      "portability": "Ricevere i tuoi dati in formato portabile.",
+      "opposition": "Opporti o limitare determinati trattamenti."
+    },
+    "cookies": {
+      "content1": "Usiamo cookie tecnici e analitici per una migliore esperienza.",
+      "content2": "Puoi gestire le preferenze tramite banner o browser."
+    },
+    "contact": {
+      "title": "Contatti privacy",
+      "content": "Per qualsiasi richiesta sui dati personali contattaci:",
+      "email": "privacy@{domainName}",
+      "address": "{companyName}, Casella Postale 123, 10115 Berlino, Germania",
+      "responseTime": "Rispondiamo entro 30 giorni."
+    }
+  },
+  "legal": {
+    "mentionsLegales": {
+      "title": "Informazioni legali",
+      "description": "Informazioni legali del sito {domainName}",
+      "editeur": {
+        "title": "Editore del sito",
+        "content": "Il sito è pubblicato da {companyName}, Germania. Registro imprese 12345678, IVA DE123456789."
+      },
+      "hebergeur": {
+        "title": "Hosting",
+        "content": "Hosting fornito da Vercel Inc., 340 S Lemon Ave #4133, Walnut, CA 91789, USA."
+      },
+      "responsable": {
+        "title": "Responsabile della pubblicazione",
+        "content": "Il responsabile è il direttore di {companyName}, contattabile a info@{domainName}."
+      },
+      "propriete": {
+        "title": "Proprietà intellettuale",
+        "content": "Tutti i contenuti sono protetti dal diritto d'autore. È vietata la riproduzione senza autorizzazione."
+      },
+      "liens": {
+        "title": "Link ipertestuali",
+        "content": "Non siamo responsabili dei contenuti presenti sui siti di terzi collegati."
+      },
+      "contact": {
+        "title": "Contatti",
+        "content": "Per richieste legali scrivi a info@{domainName} o a {companyName}, Casella Postale 123, 10115 Berlino."
+      }
+    },
+    "politiqueConfidentialite": {
+      "title": "Informativa sulla privacy",
+      "description": "Informativa del sito {domainName}",
+      "introduction": {
+        "title": "Introduzione",
+        "content": "Descrive come {companyName} raccoglie e protegge i tuoi dati."
+      },
+      "collecte": {
+        "title": "Raccolta dei dati",
+        "content": "Dati forniti volontariamente e dati di navigazione raccolti automaticamente."
+      },
+      "utilisation": {
+        "title": "Utilizzo dei dati",
+        "content": "Per migliorare il sito, fornire servizi e inviare comunicazioni previo consenso."
+      },
+      "cookies": {
+        "title": "Cookie",
+        "content": "I cookie migliorano l'esperienza di navigazione. Puoi gestirli con il banner dedicato."
+      },
+      "droits": {
+        "title": "Diritti",
+        "content": "Puoi esercitare i tuoi diritti scrivendo a info@{domainName}."
+      }
+    },
+    "cgu": {
+      "title": "Termini e condizioni",
+      "description": "Condizioni d'uso del sito {domainName}",
+      "objet": {
+        "title": "Oggetto",
+        "content": "Definisce l'uso del sito {domainName} pubblicato da {companyName}."
+      },
+      "acceptation": {
+        "title": "Accettazione",
+        "content": "Usando il sito dichiari di accettare integralmente queste condizioni."
+      },
+      "services": {
+        "title": "Servizi offerti",
+        "content": "Recensioni e comparazioni di prodotti a scopo informativo."
+      },
+      "responsabilite": {
+        "title": "Responsabilità",
+        "content": "L'utente è responsabile dell'uso delle informazioni. {companyName} non è responsabile di eventuali danni."
+      },
+      "modification": {
+        "title": "Modifiche",
+        "content": "Ci riserviamo il diritto di aggiornare i termini in qualsiasi momento."
+      }
+    },
+    "cookies": {
+      "title": "Cookie policy",
+      "description": "Politica sui cookie del sito {domainName}",
+      "definition": {
+        "title": "Cos'è un cookie?",
+        "content": "Piccolo file di testo salvato sul dispositivo durante la navigazione."
+      },
+      "types": {
+        "title": "Tipi di cookie",
+        "content": "Cookie tecnici, analitici, di preferenza e social media."
+      },
+      "utilisation": {
+        "title": "Uso dei cookie",
+        "content": "Per migliorare l'esperienza, analizzare il traffico e personalizzare i contenuti."
+      },
+      "gestion": {
+        "title": "Gestione",
+        "content": "Puoi accettare o rifiutare i cookie dal banner o dalle impostazioni del browser."
+      },
+      "contact": {
+        "title": "Contatto",
+        "content": "Per domande sui cookie scrivi a info@{domainName}."
+      }
+    },
+    "contact": {
+      "title": "Contatti",
+      "description": "Pagina contatti del sito {domainName}",
+      "information": {
+        "title": "Informazioni generali",
+        "content": "Per qualsiasi domanda o supporto contatta il nostro team."
+      },
+      "contact": {
+        "title": "Contattaci",
+        "content": "E-mail: info@{domainName}\nTelefono: +49 30 123 4567\nIndirizzo: {companyName}, Casella Postale 123, 10115 Berlino"
+      },
+      "horaires": {
+        "title": "Orari di apertura",
+        "content": "Dal lunedì al venerdì, 09:00 - 18:00."
+      },
+      "reponse": {
+        "title": "Tempo di risposta",
+        "content": "Rispondiamo alle e-mail entro 24 ore e alla posta entro 48 ore."
+      }
+    }
+  },
+  "cookies": {
+    "title": "Politica sui cookie",
+    "subtitle": "Informazioni sull'utilizzo dei cookie sul nostro sito",
+    "lastUpdated": "Ultimo aggiornamento:",
+    "lastUpdatedDate": "12 settembre 2025",
+    "introduction": "Utilizziamo cookie per garantire un'esperienza ottimale.",
+    "whatAreCookies": {
+      "title": "Cos'è un cookie?",
+      "description": "File di testo memorizzato sul dispositivo quando visiti il sito."
+    },
+    "typesOfCookies": {
+      "title": "Tipi di cookie utilizzati",
+      "essential": "Cookie essenziali per le funzioni di base del sito.",
+      "analytics": "Cookie analitici per capire come viene utilizzato il sito.",
+      "marketing": "Cookie di marketing per mostrare contenuti pertinenti."
+    },
+    "managingCookies": {
+      "title": "Gestione dei cookie",
+      "description": "Puoi gestire e cancellare i cookie tramite le impostazioni del browser."
+    }
+  },
+  "returns": {
+    "title": "Politica di reso",
+    "subtitle": "Informazioni su resi e rimborsi",
+    "lastUpdated": "Ultimo aggiornamento:",
+    "lastUpdatedDate": "12 settembre 2025",
+    "introduction": "Comprendiamo che potresti dover restituire un prodotto. Ecco come funziona.",
+    "returnPeriod": {
+      "title": "Periodo di reso",
+      "description": "Hai 30 giorni dalla consegna per richiedere un reso."
+    },
+    "returnConditions": {
+      "title": "Condizioni di reso",
+      "description": "Il prodotto deve essere integro, con accessori originali e imballo."
+    },
+    "returnProcess": {
+      "title": "Processo di reso",
+      "description": "Contatta il nostro servizio clienti per avviare la procedura."
+    },
+    "refunds": {
+      "title": "Rimborsi",
+      "description": "I rimborsi vengono emessi dopo il controllo dell'articolo restituito."
+    }
+  },
+  "shipping": {
+    "title": "Informazioni sulla spedizione",
+    "subtitle": "Dettagli su consegna e spedizione",
+    "lastUpdated": "Ultimo aggiornamento:",
+    "lastUpdatedDate": "12 settembre 2025",
+    "introduction": "Scopri come vengono spediti i prodotti e quali sono le tempistiche previste.",
+    "shippingMethods": {
+      "title": "Metodi di spedizione",
+      "description": "Tutti i prodotti vengono spediti tramite Amazon con servizio Standard o Prime."
+    },
+    "deliveryTimes": {
+      "title": "Tempi di consegna",
+      "description": "I tempi variano in base alla destinazione, di norma tra 1 e 3 giorni lavorativi."
+    },
+    "shippingCosts": {
+      "title": "Costi di spedizione",
+      "description": "I costi sono calcolati automaticamente da Amazon in base alla località del cliente."
+    },
+    "tracking": {
+      "title": "Tracciamento",
+      "description": "Riceverai un numero di tracking per seguire il pacco passo dopo passo."
+    }
+  },
+  "warranty": {
+    "title": "Garanzia",
+    "subtitle": "Informazioni sulle garanzie dei prodotti",
+    "lastUpdated": "Ultimo aggiornamento:",
+    "lastUpdatedDate": "12 settembre 2025",
+    "introduction": "Ogni prodotto include la garanzia del produttore e una protezione aggiuntiva.",
+    "manufacturerWarranty": {
+      "title": "Garanzia del produttore",
+      "description": "La maggior parte dei prodotti è coperta da una garanzia standard di 2 anni."
+    },
+    "amazonProtection": {
+      "title": "Garanzia Amazon A-Z",
+      "description": "Gli acquisti sono protetti dalla garanzia A-Z di Amazon per transazioni sicure."
+    },
+    "warrantyCoverage": {
+      "title": "Copertura",
+      "description": "Difetti di fabbrica e problemi tecnici non causati dall'utente sono coperti dalla garanzia."
+    },
+    "warrantyClaims": {
+      "title": "Richieste di garanzia",
+      "description": "Contatta direttamente Amazon o il produttore per richiedere assistenza."
+    }
+  },
+  "about": {
+    "title": "Chi siamo",
+    "subtitle": "Più informazioni sulla nostra azienda",
+    "lastUpdated": "Ultimo aggiornamento:",
+    "lastUpdatedDate": "12 settembre 2025",
+    "introduction": "Siamo specializzati in prodotti di alta qualità per appassionati e professionisti.",
+    "mission": {
+      "title": "La nostra missione",
+      "description": "Offrire accesso alle migliori tecnologie e a un supporto di esperti."
+    },
+    "values": {
+      "title": "I nostri valori",
+      "description": "Semplicità, qualità, supporto personalizzato e fiducia guidano ogni nostra scelta."
+    },
+    "team": {
+      "title": "Il nostro team",
+      "description": "Un team di specialisti di prodotto e assistenza dedicato ai clienti."
+    },
+    "trustSignals": {
+      "amazonPartner": "Partner Amazon ufficiale",
+      "securePayment": "Pagamento 100% sicuro",
+      "fastDelivery": "Consegna rapida",
+      "customerSupport": "Assistenza clienti 24/7"
+    },
+    "trustSignalsTitle": "Perché fidarti di noi?",
+    "trustSignalsSubtitle": "La tua fiducia è il nostro valore più importante",
+    "contact": {
+      "title": "Contattaci",
+      "subtitle": "Siamo qui per aiutarti",
+      "email": "E-mail",
+      "phone": "Telefono",
+      "responseTime": "Tempo di risposta",
+      "button": "Contattaci ora"
+    },
+    "contactTitle": "Contattaci",
+    "contactSubtitle": "Siamo sempre disponibili a supportarti"
+  },
+  "contact": {
+    "title": "Contatti",
+    "subtitle": "Mettiti in contatto con noi",
+    "lastUpdated": "Ultimo aggiornamento:",
+    "lastUpdatedDate": "12 settembre 2025",
+    "introduction": "Hai domande o hai bisogno di supporto? Scrivici o chiamaci.",
+    "responseTime": {
+      "title": "Tempo di risposta",
+      "description": "Rispondiamo a tutte le richieste entro 24 ore."
+    }
+  },
+  "features": {
+    "expertReviews": {
+      "enabled": true,
+      "message": "Recensioni di esperti e test approfonditi"
+    },
+    "priceComparison": {
+      "enabled": true,
+      "message": "Comparazione prezzi in tempo reale"
+    },
+    "buyingGuides": {
+      "enabled": true,
+      "message": "Guide all'acquisto dettagliate"
+    }
+  },
+  "author": {
+    "publishedOn": "Pubblicato il",
+    "updatedOn": "Aggiornato il"
+  }
+}

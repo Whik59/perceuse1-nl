@@ -1,421 +1,373 @@
 {
   "categories": {
-    "title": "Heißluftfritteusen Kategorien",
+    "title": "Categorie asciugacapelli",
     "hero": {
-      "title": "Finden Sie die perfekte Heißluftfritteuse für Ihre Bedürfnisse",
-      "subtitle": "Vergleiche, detaillierte Datenblätter und Top 10 nach Budget, um die beste Heißluftfritteuse zu wählen."
+      "title": "Trova l'asciugacapelli perfetto per il tuo stile",
+      "subtitle": "Consigli degli esperti, test indipendenti e migliori offerte per capelli lisci, mossi o ricci."
     },
-    "subtitle": "Entdecken Sie unsere spezialisierten Heißluftfritteusen Ratgeber",
-    "helpDescription": "Unsere Heißluftfritteusen Experten helfen Ihnen, das richtige Modell für Ihre Bedürfnisse zu finden: Familie, Single, professionelle Nutzung oder kompakte Modelle."
+    "subtitle": "Guide pratiche per asciugacapelli professionali, compatti e con diffusore",
+    "helpDescription": "Ti aiutiamo a scegliere il phon ideale: motori AC o brushless, tecnologie agli ioni, accessori magnetici e kit da viaggio."
   },
-  "siteName": "Airfryer Kaufen Deutschland",
-  "companyName": "Airfryer Kaufen GmbH",
-  "domainName": "kaufen-airfryer.de",
-  "defaultProductCategory": "airfryer",
+  "siteName": "Quale Asciugacapelli",
+  "companyName": "Quale Asciugacapelli Italia SRL",
+  "domainName": "quale-asciugacapelli.it",
+  "defaultProductCategory": "asciugacapelli",
   "navigation": {
-    "about": "Über uns"
+    "about": "Chi siamo"
   },
-  "products": "Heißluftfritteusen",
-  "productNotFound": "Heißluftfritteuse nicht gefunden",
+  "products": "Asciugacapelli",
+  "productNotFound": "Asciugacapelli non trovato",
   "support": {
-    "title": "Kundenservice",
-    "subtitle": "Wir beantworten alle Ihre Fragen zu Heißluftfritteusen, Zubehör und Amazon-Lieferung.",
+    "title": "Assistenza clienti",
+    "subtitle": "Rispondiamo a tutte le domande su asciugacapelli, accessori e spedizioni Amazon.",
     "faq": {
-      "title": "Häufig gestellte Fragen",
-      "categoryTitle": "Häufig gestellte Fragen",
-      "subtitle": "Finden Sie schnell Antworten auf Ihre Fragen zu Heißluftfritteusen, Kapazität, Temperaturbereich, Kochfunktionen und Zubehör.",
-      "contactCta": "Können Sie keine Antwort auf Ihre Frage finden?",
-      "contactTeam": "Kontaktieren Sie unser Team",
-      "sendEmail": "E-Mail senden",
+      "title": "Domande frequenti",
+      "categoryTitle": "FAQ asciugacapelli",
+      "subtitle": "Scopri come scegliere potenza, tecnologie protettive e accessori indispensabili.",
+      "contactCta": "Non trovi la risposta?",
+      "contactTeam": "Scrivi al nostro team",
+      "sendEmail": "Invia un'e-mail",
       "questions": [
         {
           "id": "1",
-          "question": "Wie lange dauert das Garen in einer Heißluftfritteuse?",
-          "answer": "Die Garzeit variiert je nach Modell und Gericht: Einfache Gerichte wie Pommes benötigen 10 bis 15 Minuten, während größere Gerichte wie ein ganzer Hähnchen 30 bis 45 Minuten benötigen können. Die Garzeit hängt von der Temperatur, der Kapazität des Geräts, der Art des Gerichts und der gewünschten Knusprigkeit ab."
+          "question": "Quanti watt deve avere un buon asciugacapelli?",
+          "answer": "Per uso domestico consigliamo almeno 1800 W; per styling intensivo puntare a 2000-2400 W con motore AC o brushless."
         },
         {
           "id": "2",
-          "question": "Brauche ich spezielle Kenntnisse, um eine Heißluftfritteuse zu verwenden?",
-          "answer": "Nein, Heißluftfritteusen sind sehr benutzerfreundlich und erfordern keine speziellen Kenntnisse. Die meisten Modelle verfügen über voreingestellte Programme und einfache Bedienelemente. Lesen Sie die Anleitung, folgen Sie den Rezepten und beginnen Sie mit einfachen Gerichten. Die meisten Modelle sind intuitiv zu bedienen."
+          "question": "La tecnologia agli ioni serve davvero?",
+          "answer": "Riduce l'effetto crespo, mantiene il capello idratato e velocizza l'asciugatura disperdendo le molecole d'acqua."
         },
         {
           "id": "3",
-          "question": "Wie funktioniert die Amazon Prime Lieferung für Heißluftfritteusen?",
-          "answer": "Die meisten unserer Empfehlungen sind Prime-berechtigt. Je nach Ihrer Region erfolgt die Lieferung innerhalb von 24 bis 48 Stunden, mit Echtzeit-Tracking und kostenloser Rücksendung innerhalb von 30 Tagen, falls das Produkt nicht geeignet ist. Heißluftfritteusen werden in sicherer Verpackung geliefert, um das Gerät zu schützen."
+          "question": "Quali accessori sono indispensabili?",
+          "answer": "Concentratore stretto per styling preciso, beccuccio largo per asciugatura rapida e diffusore per ricci definiti."
         },
         {
           "id": "4",
-          "question": "Kann ich eine Heißluftfritteuse zurückgeben, wenn ich nicht zufrieden bin?",
-          "answer": "Ja, Amazon und Partnermarken bieten ein Rückgaberecht von 30 Tagen. Bewahren Sie die Verpackung und alle Zubehörteile auf, prüfen Sie, ob die Heißluftfritteuse nicht beschädigt ist, und folgen Sie dem spezifischen Verfahren in Ihrem Kundenkonto."
+          "question": "Come proteggere i capelli dal calore?",
+          "answer": "Usa un termoprotettore, mantieni il phon a 15 cm e termina con colpo d'aria fredda per sigillare le cuticole."
         },
         {
           "id": "5",
-          "question": "Welche Heißluftfritteuse sollte ich für den Einstieg wählen?",
-          "answer": "Für den Einstieg wählen Sie eine kompakte und benutzerfreundliche Heißluftfritteuse mit voreingestellten Programmen und einfacher Bedienung. Modelle mit digitalem Display und automatischen Timer-Funktionen sind ideal, um zu lernen, während Sie leckere Gerichte zubereiten. Empfohlenes Budget: €50 bis €150."
-        },
-        {
-          "id": "6",
-          "question": "Welches Zubehör ist für eine Heißluftfritteuse unverzichtbar?",
-          "answer": "Das unverzichtbare Zubehör umfasst: zusätzliche Frittierkörbe, Backbleche, Grillroste, Silikonmatten und Reinigungsbürsten. Für fortgeschrittene Nutzung fügen Sie Rezeptbücher, Spezialzubehör für bestimmte Gerichte und Wartungswerkzeuge hinzu."
-        },
-        {
-          "id": "7",
-          "question": "Ist eine Heißluftfritteuse einfach zu bedienen für einen Anfänger?",
-          "answer": "Ja, moderne Heißluftfritteusen sind mit voreingestellten Programmen, digitalen Displays, automatischen Timer-Funktionen und einfachen Bedienelementen ausgestattet. Beginnen Sie mit einfachen Rezepten, folgen Sie der Anleitung und experimentieren Sie schrittweise. Die meisten Modelle sind nach ein paar Anwendungen intuitiv."
-        },
-        {
-          "id": "8",
-          "question": "Welche Vorsichtsmaßnahmen sollte ich beim Verwenden einer Heißluftfritteuse beachten?",
-          "answer": "Stellen Sie die Heißluftfritteuse auf eine stabile, hitzebeständige Oberfläche, lassen Sie ausreichend Abstand zu Wänden und anderen Geräten, überfüllen Sie den Frittierkorb nicht, verwenden Sie hitzebeständige Utensilien, reinigen Sie das Gerät regelmäßig und überprüfen Sie die Temperatur- und Timer-Einstellungen vor dem Start. Lesen Sie immer die Sicherheitshinweise in der Anleitung."
+          "question": "Come pulire il filtro?",
+          "answer": "Rimuovi il filtro una volta al mese, elimina polvere e capelli con un pennellino e rimontalo solo se asciutto."
         }
       ]
     }
   },
   "product": {
-    "alsoLikeSubtitle": "Andere Heißluftfritteusen, die Sie interessieren könnten",
-    "ourShop": "kaufen-airfryer.de",
+    "alsoLikeSubtitle": "Altri asciugacapelli consigliati",
+    "ourShop": "quale-asciugacapelli.it",
     "whyChoose": {
-      "subtitle": "Entdecken Sie die wichtigsten Funktionen und technischen Vorteile dieses Modells"
+      "subtitle": "Scopri perché questo modello è nella nostra Top 10"
     },
     "altTexts": {
-      "ourShop": "Unser Airfryer Shop",
-      "professionalTools": "Premium Heißluftfritteusen",
-      "professionalTools2": "Zubehör für Heißluftfritteusen"
+      "ourShop": "Il nostro shop di asciugacapelli",
+      "professionalTools": "Asciugacapelli professionali",
+      "professionalTools2": "Accessori per styling"
     }
   },
   "topProducts": {
     "hero": {
-      "title": "Bewertungen, Tests: die besten {categoryName}",
-      "description": "Expertenvergleich, detaillierte Bewertungen und verifizierte beste Angebote, um die perfekte Heißluftfritteuse zu wählen."
+      "title": "Test e recensioni: i migliori {categoryName}",
+      "description": "Schede tecniche dettagliate, prove sul campo e offerte verificate per scegliere il phon ideale."
     }
   },
   "hero": {
     "expertise": {
-      "title": "Perfekte Heißluftfritteusen!",
-      "subtitle": "Optimale Leistung, garantierte Qualität und Expertenauswahl für jedes Budget und jeden Einsatzbereich.",
-      "cta": "Entdecken Sie die besten Angebote",
-      "expertSelection": "Expertenauswahl",
-      "verifiedReviews": "Verifizierte Bewertungen",
-      "certifiedExperts": "Zertifizierte Experten"
+      "title": "Capelli lucidi e protetti ogni giorno",
+      "subtitle": "Selezione curata da hairstylist italiani con tecnologie agli ioni, ceramica e controllo termico.",
+      "cta": "Scopri le migliori offerte",
+      "expertSelection": "Scelti dagli esperti",
+      "verifiedReviews": "Recensioni reali",
+      "certifiedExperts": "Consulenti certificati"
     },
     "trust": {
       "rating": "4,9/5",
-      "badge": "★★★★★ Zufriedene Kunden",
-      "reviews": "Mehr als 2.800 verifizierte Bewertungen",
-      "delivery": "Prime Lieferung 24h",
-      "guarantee": "Umfassende Garantie 2 Jahre"
+      "badge": "★★★★★ Clienti soddisfatti",
+      "reviews": "Oltre 3.000 recensioni verificate",
+      "delivery": "Prime 24h garantito",
+      "guarantee": "Garanzia completa 2 anni"
     },
     "features": {
       "quality": {
-        "title": "Präzise Temperaturkontrolle",
-        "description": "Digitale Temperaturregelung, gleichmäßige Hitzeverteilung und intelligente Kochprogramme für perfekte Ergebnisse bei jedem Gericht."
+        "title": "Temperatura intelligente",
+        "description": "Sensori che regolano automaticamente il calore per proteggere la fibra capillare."
       },
       "design": {
-        "title": "Große Kapazität",
-        "description": "Geräumige Frittierkörbe mit hoher Kapazität und energieeffiziente Technologien für die Zubereitung von Mahlzeiten für die ganze Familie."
+        "title": "Peso bilanciato",
+        "description": "Impugnatura ergonomica, cavo pivotante e design compatto per styling precisi."
       },
       "innovation": {
-        "title": "Fortgeschrittene Technologie",
-        "description": "Touchscreen-Display, voreingestellte Kochprogramme, Timer-Funktionen, automatisches Abschalten und intelligente Sensoren für optimale Kochleistung."
+        "title": "Tecnologia agli ioni e ceramica",
+        "description": "Riduce l'elettricità statica e mantiene i capelli morbidi, lucidi e senza crespo."
       },
       "support": {
-        "title": "Experten-Support",
-        "description": "Praktische Ratgeber, technische Beratung und persönliche Unterstützung, um das Beste aus Ihrer Heißluftfritteuse herauszuholen."
+        "title": "Supporto personalizzato",
+        "description": "Stylist dedicati che ti aiutano a scegliere il phon giusto per il tuo tipo di capello."
       }
     }
   },
   "homepage": {
     "hero": {
       "featured": {
-        "title": "Perfekte Heißluftfritteusen!",
-        "subtitle": "Probieren Sie unsere Vergleiche, um die perfekte Heißluftfritteuse zu finden: garantierte Leistung, optimale Kochfunktionen, wettbewerbsfähige Preise.",
-        "loading": "Ihre ausgewählten Heißluftfritteusen werden geladen..."
+        "title": "Gli asciugacapelli più amati del 2025",
+        "subtitle": "Testiamo ogni modello per offrirti solo prodotti potenti, leggeri e sicuri.",
+        "loading": "Carichiamo i migliori asciugacapelli..."
       }
     },
     "intro": {
-      "eyebrow": "Heißluftfritteusen Ratgeber 2025",
-      "title": "Vergleiche, Tests und Beratung, um die perfekte Heißluftfritteuse zu wählen",
-      "description": "Unser Expertenteam analysiert jede Heißluftfritteuse, als würden wir für den eigenen Gebrauch kaufen: Kapazität, Temperaturbereich, Kochfunktionen, Energieeffizienz und Kundenbewertungen. Sie verlassen uns mit einer klaren Auswahl, nützlichen Ratschlägen und praktischen Ratgebern für Ihre Kochabenteuer.",
+      "eyebrow": "Guida asciugacapelli Italia 2025",
+      "title": "Comparativi, test e consigli per capelli impeccabili",
+      "description": "Analizziamo potenza, flusso d'aria, tecnologie protettive e accessori per aiutarti a ottenere risultati da salone.",
       "bullets": [
         {
-          "title": "Neutrale Vergleiche",
-          "description": "Top 10 Rankings nach Budget, Einsatzbereich (Familie, Single, professionell), Kapazität und Premium-Funktionen."
+          "title": "Comparativi imparziali",
+          "description": "Top 10 per budget, tipologia di capello e accessori inclusi."
         },
         {
-          "title": "Tests unter realen Bedingungen",
-          "description": "Messungen von Kochqualität, Garzeit, echter Kapazität, Energieeffizienz und Zuverlässigkeit bei verschiedenen Gerichten."
+          "title": "Test reali",
+          "description": "Misuriamo rumorosità, tempi di asciugatura, peso e durata del motore."
         },
         {
-          "title": "Praktische Ratgeber",
-          "description": "Kauf-Checklisten, technische Ratgeber, Rezepte und Tipps für Ihre ersten Kochversuche ab dem ersten Gebrauch."
+          "title": "Guide styling",
+          "description": "Tutorial per pieghe lisce, mosse e ricce con spiegazioni passo passo."
         }
       ]
     },
     "authority": {
-      "title": "Warum unsere Heißluftfritteusen Bewertungen maßgeblich sind",
-      "description": "Wir decken den gesamten deutschen Heißluftfritteusen Markt ab, von Einsteigermodellen bis hin zu Premium-Profimodellen.",
+      "title": "Perché fidarti di Quale Asciugacapelli",
+      "description": "Collaboriamo con parrucchieri e beauty editor per analizzare l'intero mercato italiano.",
       "stats": [
         {
-          "value": "+150",
-          "label": "Analysierte und aktualisierte Modelle"
+          "value": "+120",
+          "label": "Modelli testati ogni anno"
         },
         {
-          "value": "48 Std",
-          "label": "Tests pro Gerät (Kapazität, Temperaturbereich, Kochqualität, Energieeffizienz)"
+          "value": "36 h",
+          "label": "Test medi per dispositivo"
         },
         {
           "value": "4,9/5",
-          "label": "Leser-Zufriedenheitswert"
+          "label": "Valutazione utenti"
         }
       ],
       "bullets": [
-        "Transparente Methodik: gewichtete Kriterien, Verifizierung von Amazon-Bewertungen und Tests unter realen Bedingungen.",
-        "Tägliche Überwachung von Amazon, MediaMarkt und Fachhändler-Angeboten, um Sie über echte gute Deals zu informieren.",
-        "Exklusive Ratgeber zu Kochtechniken, Nutzungshinweisen und Best Practices für perfekte Ergebnisse."
+        "Metodologia trasparente con criteri ponderati e controllo recensioni.",
+        "Monitoriamo quotidianamente le offerte Amazon e dei principali rivenditori.",
+        "Consigli professionali su trattamenti termoprotettivi e routine post-phon."
       ]
     },
     "faqPreview": {
-      "title": "Häufig gestellte Fragen zu Heißluftfritteusen",
-      "subtitle": "Erhalten Sie vor Ihrer Investition klare und nützliche Antworten.",
+      "title": "Domande frequenti sugli asciugacapelli",
+      "subtitle": "Risposte rapide prima dell'acquisto.",
       "questions": [
         {
-          "question": "Wie wähle ich eine Heißluftfritteuse, die zu meinem Bedarf passt?",
-          "answer": "Identifizieren Sie Ihren Einsatzbereich (Familie, Single, professionell), Ihr Budget und Ihre Erfahrung. Wir empfehlen Heißluftfritteusen mit voreingestellten Programmen und einfacher Bedienung für Anfänger, und leistungsstärkere Modelle mit fortgeschrittenen Kochfunktionen für erfahrene Nutzer."
+          "question": "Quale asciugacapelli scegliere per capelli ricci?",
+          "answer": "Preferisci modelli con diffusore ampio, tecnologia agli ioni e modalità aria tiepida per definire i ricci senza crespo."
         },
         {
-          "question": "Was ist der Unterschied zwischen einem Einsteigermodell und einer professionellen Heißluftfritteuse?",
-          "answer": "Einsteigermodelle sind erschwinglicher, kompakter und für gelegentliche Nutzung geeignet. Professionelle Heißluftfritteusen bieten größere Kapazität, überlegene Temperaturkontrolle, bessere Energieeffizienz und fortgeschrittene Funktionen (Touchscreen, voreingestellte Programme, intelligente Sensoren)."
+          "question": "Esistono asciugacapelli silenziosi?",
+          "answer": "Sì, i phon con motore brushless e design aerodinamico riducono il rumore fino al 30%."
         },
         {
-          "question": "Ist eine Ausbildung erforderlich, um eine Heißluftfritteuse zu verwenden?",
-          "answer": "Nein, keine offizielle Ausbildung ist erforderlich. Es wird jedoch dringend empfohlen, die Anleitung zu lesen, die Sicherheitshinweise zu befolgen und mit einfachen Rezepten zu beginnen. Die meisten Modelle sind benutzerfreundlich und intuitiv zu bedienen."
-        },
-        {
-          "question": "Welches Zubehör sollte ich kaufen, um meine Heißluftfritteuse zu ergänzen?",
-          "answer": "Zusätzliche Frittierkörbe, Backbleche, Grillroste, Silikonmatten und Reinigungsbürsten sind unverzichtbar. Für fortgeschrittene Nutzung fügen Sie Rezeptbücher, Spezialzubehör für bestimmte Gerichte und Wartungswerkzeuge hinzu."
-        },
-        {
-          "question": "Wie pflege ich eine Heißluftfritteuse, um ihre Lebensdauer zu verlängern?",
-          "answer": "Reinigen Sie die Heißluftfritteuse regelmäßig nach jedem Gebrauch, prüfen Sie die Frittierkörbe auf Beschädigungen, überprüfen Sie die Heizelemente, lagern Sie das Gerät an einem trockenen Ort und geschützt vor Feuchtigkeit, und warten Sie das Gerät regelmäßig. Ersetzen Sie beschädigte Teile sofort."
-        },
-        {
-          "question": "Welche Anwendungen sind mit Heißluftfritteusen möglich?",
-          "answer": "Frittieren, Backen, Grillen, Rösten, Aufwärmen, Dehydrieren und vieles mehr. Moderne Heißluftfritteusen bieten außergewöhnliche Vielseitigkeit je nach gewähltem Modell und Zubehör."
-        },
-        {
-          "question": "Verbraucht eine Heißluftfritteuse viel Energie?",
-          "answer": "Der Verbrauch hängt vom Modell und der Nutzung ab. Moderne Heißluftfritteusen sind energieeffizienter als herkömmliche Ölfritteusen und bieten schnelle Garzeiten (5 Minuten bis 30 Minuten je nach Gericht). Die meisten Modelle verbrauchen zwischen 800W und 2000W je nach Größe und Modell."
+          "question": "Come evitare di rovinare i capelli?",
+          "answer": "Mantieni il phon a 15 cm dalla testa, usa il termoprotettore e termina con colpo d'aria fredda."
         }
       ]
     },
     "ctaBanner": {
-      "title": "Bereit, die perfekte Heißluftfritteuse zu finden?",
-      "subtitle": "Zugang zu unseren Vergleichen nach Budget, Einsatzbereich und Funktionen, wöchentlich aktualisiert.",
-      "button": "Heißluftfritteusen Vergleiche ansehen"
+      "title": "Pronta a rivoluzionare la tua routine hair-care?",
+      "subtitle": "Accedi ai migliori asciugacapelli selezionati dagli esperti e disponibili con consegna Prime.",
+      "button": "Scopri i modelli consigliati"
     },
     "whyChoose": {
-      "subtitle": "Warum uns vertrauen, um Ihre Heißluftfritteuse zu wählen",
+      "subtitle": "Vantaggi esclusivi Quale Asciugacapelli",
       "advantage1": {
-        "title": "Getestete Auswahl",
-        "description": "Jede Heißluftfritteuse wird auf Kapazität, Temperaturbereich, Kochqualität und Benutzerfreundlichkeit bewertet."
+        "title": "Selezione testata",
+        "description": "Ogni phon viene provato su capelli lisci, mossi e ricci prima di essere consigliato."
       },
       "advantage3": {
-        "title": "Experten-Support",
-        "description": "Technische Ratgeber, Rezepte und Tipps, um das Beste aus Ihrer Heißluftfritteuse herauszuholen, sicher und effizient."
+        "title": "Supporto esperto",
+        "description": "Ricevi consigli personalizzati da hairstylist certificati."
       },
-      "cta": "Schließen Sie sich mehr als 20.000 zufriedenen Heißluftfritteusen Enthusiasten an"
+      "cta": "Unisciti alla community di beauty lover italiani"
     }
   },
   "categoriesPage": {
     "hero": {
-      "eyebrow": "Erkunden Sie die Heißluftfritteusen Welten",
-      "title": "Alle unsere Heißluftfritteusen Kategorien verglichen und aktualisiert",
-      "description": "Finden Sie auf einen Blick unsere Ratgeber nach Einsatzbereich, Budget, Kapazität oder Funktionen. Jede Kategorie verweist auf einen detaillierten Vergleich, praktische Tests und angepasste Ratgeber, um das Beste aus Ihrer Heißluftfritteuse ab dem ersten Gebrauch herauszuholen.",
+      "eyebrow": "Categorie asciugacapelli",
+      "title": "Tutte le nostre categorie aggiornate",
+      "description": "Trova rapidamente phon compatti, professionali, con diffusore, a bassa temperatura o ionici.",
       "highlights": [
         {
-          "title": "Vergleiche nach Bedarf",
-          "description": "Rankings für Einsteiger, Hobbyisten, Profis oder kleine Budgets."
+          "title": "Per esigenza",
+          "description": "Classifiche dedicate a capelli fini, spessi, ricci o trattati."
         },
         {
-          "title": "Tests im Feld",
-          "description": "Kochqualität, Garzeit, echte Kapazität, Energieeffizienz und Zuverlässigkeit bei verschiedenen Gerichten unter realen Bedingungen gemessen."
+          "title": "Per budget",
+          "description": "Soluzioni sotto i 50€ fino ai modelli premium oltre 300€."
         },
         {
-          "title": "Zugehörige Ratgeber",
-          "description": "Auswahl von sofort einsatzbereiten Ratgebern für jede Kategorie: Techniken, Rezepte, Wartung."
+          "title": "Per accessori",
+          "description": "Kit completi con diffusori, concentratori e bocchette magnetiche."
         }
       ]
     },
     "interlinks": {
-      "title": "Meist konsultierte Heißluftfritteusen Ratgeber"
+      "title": "Guide più consultate"
     },
-    "viewAll": "Alle Unterkategorien ansehen",
+    "viewAll": "Mostra tutte le sottocategorie",
     "overview": {
-      "title": "Wählen Sie die richtige Heißluftfritteusen Kategorie",
-      "description": "Unsere Kategorien sind darauf ausgelegt, einen spezifischen Bedarf zu erfüllen: Familie, Single, professionelle Nutzung oder begrenztes Budget. Klicken Sie auf die Kategorie, die zu Ihnen passt, um Zugang zu den Top 10, Tests und verifizierten Amazon-Angeboten zu erhalten.",
+      "title": "Scegli la categoria giusta",
+      "description": "Ogni categoria include Top 10 aggiornate, pro e contro, migliori offerte Amazon e consigli styling.",
       "bullets": [
-        "Einsatzbereich: von Einsteigermodellen zum Start bis hin zu professionellen Heißluftfritteusen für intensiven Gebrauch.",
-        "Funktionen: Touchscreen, voreingestellte Programme, Temperaturkontrolle, automatisches Abschalten oder kompakte Modelle.",
-        "Budget: von günstigen Heißluftfritteusen unter €50 bis hin zu Premium-Modellen über €500 für professionelle Anwendungen."
+        "Uso domestico quotidiano, viaggio o salone professionale.",
+        "Concentratori di varie dimensioni, diffusori volumizzanti, spazzole liscianti.",
+        "Valutazioni su rumorosità, peso, ergonomia e durata del motore."
       ]
     },
     "faqSection": {
-      "title": "FAQ Heißluftfritteusen Kategorien",
-      "subtitle": "Unsere Expertenantworten, um das Modell zu finden, das zu Ihren Bedürfnissen passt."
+      "title": "FAQ categorie",
+      "subtitle": "Dubbi frequenti su potenza, tecnologie e accessori."
     },
     "metadata": {
-      "title": "Heißluftfritteusen Kategorien - Vergleiche nach Einsatzbereich, Budget und Funktionen",
-      "description": "Sehen Sie alle unsere Heißluftfritteusen Kategorien: Einsteiger, Familie, professionell, kompakt und Premium-Modelle. Zugang zu Tests, Bewertungen und besten Amazon-Angeboten.",
-      "keywords": [
-        "Heißluftfritteusen Kategorien",
-        "Heißluftfritteuse Vergleich nach Einsatzbereich",
-        "Heißluftfritteuse Familie",
-        "beste Heißluftfritteuse Einsteiger",
-        "günstige Heißluftfritteuse",
-        "Heißluftfritteuse Tests 2025"
-      ]
+      "title": "Categorie asciugacapelli 2025",
+      "description": "Confronta phon professionali, compatti da viaggio e modelli con diffusore ionico."
     },
     "faq": [
       {
-        "question": "Welche Heißluftfritteusen Kategorie sollte ich für den Einstieg wählen?",
-        "answer": "Wählen Sie die Kategorie Einsteiger Heißluftfritteusen: Sie sind stabil, einfach zu verwenden, mit benutzerfreundlichen Funktionen (voreingestellte Programme, einfache Bedienung) und oft erschwinglich. Wir listen Modelle mit guten Kochfunktionen und einfacher Reinigung auf, perfekt zum Lernen, während Sie leckere Gerichte zubereiten."
+        "question": "Qual è la differenza tra un phon professionale e uno domestico?",
+        "answer": "I modelli professionali hanno motori AC o brushless, resistono a sessioni lunghe e mantengono un flusso d'aria costante. Quelli domestici sono più leggeri e pensati per utilizzi rapidi."
       },
       {
-        "question": "Welche Heißluftfritteuse sollte ich für professionelle Nutzung priorisieren?",
-        "answer": "Konsultieren Sie unsere Kategorie \"professionelle Heißluftfritteusen\": Dort finden Sie Geräte mit großer Kapazität, präziser Temperaturkontrolle, fortgeschrittenen Kochprogrammen, leistungsstarker Heizleistung und robuster Konstruktion für intensiven Gebrauch und professionelle Anwendungen."
-      },
-      {
-        "question": "Gibt es Heißluftfritteusen, die für schwere Nutzung geeignet sind?",
-        "answer": "Ja, unsere Ratgeber \"professionelle Heißluftfritteusen\" gruppieren Modelle, die für schwere Bedingungen geeignet sind: robuste Konstruktion, überlegene Kochqualität, bessere Energieeffizienz und fortgeschrittene Funktionen. Sie sind geeignet für Restaurants, Catering und professionelle Nutzung."
-      },
-      {
-        "question": "Wie identifiziere ich die richtige Kategorie, wenn ich hauptsächlich Familien-Nutzung möchte?",
-        "answer": "Gehen Sie zu unseren Familien Heißluftfritteusen: Sie bieten gute Leistung, Benutzerfreundlichkeit, voreingestellte Programme, automatische Timer und kompakte Abmessungen für den Heimgebrauch und regelmäßige Nutzung."
+        "question": "Serve davvero il diffusore?",
+        "answer": "Per capelli ricci e mossi il diffusore distribuisce il calore in modo uniforme, preserva il volume naturale e riduce il crespo."
       }
     ]
   },
   "categoryPage": {
     "imageAlt": {
-      "category": "Heißluftfritteusen Kategorie",
-      "guide": "Heißluftfritteusen Kaufratgeber"
+      "category": "Categoria asciugacapelli",
+      "guide": "Guida acquisto asciugacapelli"
     },
     "hero": {
-      "title": "Bewertungen, Tests: die besten {categoryName}",
-      "subtitle": "Expertenvergleich, detaillierte Bewertungen und verifizierte beste Angebote, um die perfekte Heißluftfritteuse zu wählen."
+      "title": "Recensioni e test: i migliori {categoryName}",
+      "subtitle": "Schede tecniche, pro e contro e offerte aggiornate quotidianamente."
     }
   },
   "metadata": {
-    "title": "Heißluftfritteuse kaufen - Vergleich der besten Heißluftfritteusen 2025",
-    "description": "Entdecken Sie die besten Heißluftfritteusen 2025: Tests, Bewertungen, Ratgeber und Amazon-Angebote. Vergleichen Sie Leistung, Kapazität, Temperaturbereich und Preise, um die perfekte Heißluftfritteuse zu finden."
+    "title": "Asciugacapelli - Test, recensioni e migliori offerte 2025",
+    "description": "Scopri i migliori asciugacapelli: potenza, tecnologie protettive, accessori e prezzi aggiornati."
   },
   "about": {
     "hero": {
-      "title": "Über uns",
-      "subtitle": "Ihr vertrauenswürdiger Partner, um eine leistungsstarke und geeignete Heißluftfritteuse zu wählen",
-      "expertise": "Expertenauswahl",
-      "trusted": "Vertraut von Tausenden",
-      "customers": "Zufriedene Kunden"
+      "title": "Chi siamo",
+      "subtitle": "Il punto di riferimento italiano per scegliere l'asciugacapelli perfetto",
+      "expertise": "Esperienza beauty",
+      "trusted": "Affidato da migliaia di clienti",
+      "customers": "Clienti soddisfatti"
     },
-    "introduction": "Wir sind leidenschaftlich für Heißluftfritteusen und gesundes Kochen. Seit mehr als acht Jahren testen wir die besten Heißluftfritteusen auf dem Markt, um Ihnen zu helfen, das Modell zu finden, das zu Ihren Bedürfnissen passt: Familie, Single oder professionelle Nutzung.\n\nUnsere Vergleiche decken alle Bereiche ab: Einsteiger Heißluftfritteusen zum Lernen, Modelle mit hoher Leistung für professionelle Arbeit, Geräte für intensiven Gebrauch und kompakte Optionen für den Heimgebrauch. Wir arbeiten eng mit Amazon zusammen, um aktuelle Preise, zuverlässige Verfügbarkeit und schnelle Lieferung zu gewährleisten.",
-    "mission": "Unsere Mission ist es, den Zugang zu Heißluftfritteusen zu demokratisieren, indem wir Sie zum Modell führen, das zu Ihrem Budget, Ihrem Niveau und Ihren Zielen passt. Wir stellen Transparenz, Unabhängigkeit und persönliche Beratung in den Mittelpunkt jeder Empfehlung.",
-    "missionTitle": "Unsere Mission",
+    "introduction": "Siamo hairstylist, coloristi e beauty tester con una missione: aiutarti a ottenere risultati professionali anche a casa.",
+    "mission": "Rendere accessibili gli asciugacapelli migliori con recensioni trasparenti, prove pratiche e supporto personalizzato.",
+    "missionTitle": "La nostra missione",
     "contactInfo": {
-      "emailLabel": "E-Mail",
-      "emailPlaceholder": "ihre@email.de",
-      "phoneLabel": "Telefon",
-      "responseTimeLabel": "Antwortzeit",
-      "responseTimeValue": "Innerhalb von 24 Stunden",
+      "emailLabel": "E-mail",
+      "emailPlaceholder": "ciao@quale-asciugacapelli.it",
+      "phoneLabel": "Telefono",
+      "responseTimeLabel": "Tempo di risposta",
+      "responseTimeValue": "Entro 24 ore",
       "methods": {
-        "title": "Kontaktmethoden",
-        "phone": "Telefon: +49 30 123 4567",
-        "email": "E-Mail: info@kaufen-airfryer.de",
-        "whatsapp": "WhatsApp: +49 151 234 5678",
-        "hours": "Servicezeiten: Montag bis Freitag, 9:00 - 18:00"
+        "title": "Come contattarci",
+        "phone": "+39 02 1234 5678",
+        "email": "info@quale-asciugacapelli.it",
+        "whatsapp": "+39 351 987 6543",
+        "hours": "Lun-Ven 09:00 - 18:00"
       }
     },
     "whyChooseUs": {
-      "quality": "Nur getestete, bewertete und von unseren Experten genehmigte Heißluftfritteusen",
-      "expertise": "Jahrelange Erfahrung in vergleichenden Tests und Kochtechniken",
-      "customerService": "Reaktionsschneller Kundenservice, um Sie vor und nach dem Kauf zu begleiten",
-      "amazonPartnership": "Amazon-Partner für wettbewerbsfähige Preise und zuverlässigen Service",
-      "localSupport": "Berater mit Sitz in Deutschland, verfügbar auf Deutsch",
-      "trust": "Aktive Gemeinschaft von Enthusiasten, die Feedback und Techniken teilen"
+      "quality": "Selezioniamo solo prodotti testati e realmente disponibili in Italia.",
+      "expertise": "Collaboriamo con parrucchieri e beauty coach certificati.",
+      "customerService": "Supporto continuo prima e dopo l'acquisto.",
+      "amazonPartnership": "Partner Amazon per prezzi competitivi e consegne rapide.",
+      "localSupport": "Team italiano, vicino alle tue esigenze.",
+      "trust": "Community attiva con consigli e tutorial."
     },
-    "whyChooseUsTitle": "Warum uns wählen?",
-    "whyChooseUsSubtitle": "Entdecken Sie, was unsere Heißluftfritteusen Empfehlungen einzigartig macht",
-    "expertise": "Unser Team führt praktische Tests durch und vergleicht Heißluftfritteusen auf Leistung, Kapazität, Temperaturbereich, Kochqualität, Energieeffizienz und Benutzerfreundlichkeit. Wir analysieren Kundenfeedback, messen echte Garzeiten und erstellen klare Vergleichstabellen, um Ihnen Zeit zu sparen.\n\nWir bleiben auf dem Laufenden über Innovationen: Touchscreen-Displays, fortgeschrittene Temperaturkontrolle, voreingestellte Programme, automatisches Abschalten, intelligente Sensoren oder Energieeffizienz. Mit unseren Ratgebern kochen Sie sicher, machen effizient leckere Gerichte und nutzen Ihre Heißluftfritteuse optimal.",
-    "expertiseTitle": "Unsere Expertise",
+    "whyChooseUsTitle": "Perché scegliere Quale Asciugacapelli?",
+    "whyChooseUsSubtitle": "Valori e vantaggi per la tua routine hair-care",
+    "expertise": "Testiamo ogni asciugacapelli misurando temperatura reale, rumorosità, qualità dei materiali e resistenza del motore. Verifichiamo la stabilità degli accessori, la lunghezza del cavo, il peso effettivo e la distribuzione dell'aria. In base ai risultati assegniamo punteggi chiari e consigli pratici.",
+    "expertiseTitle": "La nostra metodologia",
     "values": {
       "quality": {
-        "title": "Qualität",
-        "description": "Wir empfehlen zuverlässige, robuste und einfach zu verwendende Heißluftfritteusen, validiert durch umfassende Tests unter realen Bedingungen."
+        "title": "Qualità",
+        "description": "Raccomandiamo solo asciugacapelli che garantiscono protezione del capello e lunga durata."
       },
       "trust": {
-        "title": "Vertrauen",
-        "description": "Transparenz über unsere Auswahlkriterien, aktuelle Preise und verifizierte Bewertungen für fundierte Entscheidungen."
+        "title": "Trasparenza",
+        "description": "Ogni recensione include misurazioni reali e pro/contro oggettivi."
       },
       "customerFirst": {
-        "title": "Kunde zuerst",
-        "description": "Schritt-für-Schritt Ratgeber, Rezepte und persönliche Unterstützung für perfekte Kochresultate."
+        "title": "Cliente al centro",
+        "description": "Guide e consigli personalizzati per ogni tipo di capello."
       },
       "innovation": {
-        "title": "Innovation",
-        "description": "Verfolgung neuer Heißluftfritteusen Technologien: Touchscreen-Displays, fortgeschrittene Temperaturkontrolle, voreingestellte Programme, automatisches Abschalten, intelligente Sensoren, exklusives Zubehör."
+        "title": "Innovazione",
+        "description": "Monitoriamo le ultime tecnologie: motori brushless, sensori termici e accessori magnetici."
       }
     },
-    "valuesTitle": "Unsere Werte",
-    "valuesSubtitle": "Die Prinzipien, die unsere Heißluftfritteusen Vergleiche leiten"
+    "valuesTitle": "I nostri valori",
+    "valuesSubtitle": "Principi che guidano le nostre recensioni"
   },
   "siteConfig": {
-    "language": "de",
-    "locale": "de-DE",
+    "language": "it",
+    "locale": "it-IT",
     "site": {
-      "name": "Airfryer Kaufen",
-      "description": "Wählen Sie die perfekte Heißluftfritteuse: Vergleiche, Tests, Ratgeber und Zubehör für Ihre Familien- und professionellen Projekte.",
-      "url": "https://kaufen-airfryer.de",
+      "name": "Quale Asciugacapelli",
+      "description": "Confronti, recensioni e offerte sugli asciugacapelli più performanti del 2025.",
+      "url": "https://quale-asciugacapelli.it",
       "logo": "/logo.png",
       "favicon": "/favicon.ico"
     },
     "seo": {
-      "defaultTitle": "Heißluftfritteusen - Vergleiche und Ratgeber zum Kauf einer Heißluftfritteuse",
-      "titleTemplate": "%s | Airfryer Kaufen",
-      "defaultDescription": "Vergleichen Sie die besten Heißluftfritteusen, entdecken Sie unsere Tests, Bewertungen und exklusive Ratgeber, um die Heißluftfritteuse zu wählen, die zu Ihren Bedürfnissen passt.",
+      "defaultTitle": "Asciugacapelli - Test, recensioni e offerte 2025",
+      "titleTemplate": "%s | Quale Asciugacapelli",
+      "defaultDescription": "Scegli l'asciugacapelli ideale con guide italiane, confronti indipendenti e offerte aggiornate.",
       "keywords": [
-        "Heißluftfritteuse",
-        "Heißluftfritteuse kaufen",
-        "Günstige Heißluftfritteuse",
-        "Beste Heißluftfritteuse 2025",
-        "Heißluftfritteuse Einsteiger",
-        "Airfryer",
-        "Heißluftfritteuse mit Touchscreen",
-        "Heißluftfritteuse Zubehör",
-        "Heißluftfritteuse Vergleich"
+        "asciugacapelli",
+        "phon professionale",
+        "asciugacapelli ioni",
+        "miglior asciugacapelli 2025",
+        "phon compatto viaggio",
+        "asciugacapelli diffusore",
+        "asciugacapelli silenzioso",
+        "styling capelli"
       ],
-      "ogImage": "/og-image-airfryer.jpg"
+      "ogImage": "/og-image-hairdryer.jpg"
     },
     "business": {
-      "email": "info@kaufen-airfryer.de",
-      "phone": "+49 30 123 4567",
-      "whatsapp": "+49 151 234 5678",
-      "address": "Friedrichstraße 123, 10117 Berlin, Deutschland",
+      "email": "info@quale-asciugacapelli.it",
+      "phone": "+39 02 1234 5678",
+      "whatsapp": "+39 351 987 6543",
+      "address": "Via Torino 18, 20123 Milano, Italia",
       "socialMedia": {
-        "facebook": "",
-        "instagram": "",
+        "facebook": "https://facebook.com/qualeasciugacapelli",
+        "instagram": "https://instagram.com/qualeasciugacapelli",
         "twitter": ""
       }
     },
     "affiliate": {
-      "amazonTag": "kaufen-airfryer-21",
-      "disclaimer": "Als Amazon-Partner verdienen wir an qualifizierten Verkäufen."
+      "amazonTag": "qualeasciuga-21",
+      "disclaimer": "In qualità di affiliati Amazon guadagniamo da acquisti idonei."
     }
   },
   "author": {
     "id": "author",
-    "name": "Thomas Müller",
-    "title": "Heißluftfritteusen Experte",
-    "bio": "Leidenschaftlich für Heißluftfritteusen und gesundes Kochen seit mehr als 12 Jahren, teste ich Heißluftfritteusen aller Marken – Philips, Ninja, Cosori, Instant Pot oder Tefal. Ich teste jedes Modell mit Dutzenden von Kochversuchen, um ihre Kapazität, Temperaturkontrolle, Kochqualität und Benutzerfreundlichkeit zu bewerten. Über {domainName} teile ich mein ehrliches Feedback, meine Rezepte und meine Techniken, um Ihnen zu helfen, die Heißluftfritteuse zu wählen, die zu Ihren Bedürfnissen passt und perfekte Ergebnisse liefert.",
-    "expertise": "Heißluftfritteusen, Gesunde Küche, Kochen, Familie, Professionelle Nutzung, Zubehör, Kochtechniken",
-    "experience": "12+ Jahre Erfahrung",
-    "image": "author.png"
+    "name": "Giulia Ferri",
+    "title": "Hair stylist & beauty editor",
+    "bio": "Da oltre 10 anni testo asciugacapelli e strumenti di styling per saloni e magazine beauty. Su {domainName} condivido protocolli di prova, tutorial e consigli per scegliere il phon giusto in base al tipo di capello.",
+    "expertise": "Asciugacapelli, styling professionale, hair-care, accessori",
+    "experience": "10+ anni di esperienza",
+    "image": "author-giulia.png"
   }
 }

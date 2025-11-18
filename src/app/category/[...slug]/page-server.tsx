@@ -15,10 +15,16 @@ interface CategoryPageProps {
 // Generate dynamic metadata for category pages
 export async function generateMetadata({ params }: CategoryPageProps): Promise<Metadata> {
   const fullSlug = params.slug.join('/');
+  console.log('🔍 [DEBUG] generateMetadata - fullSlug:', fullSlug);
+  
   const category = getCategoryBySlug(fullSlug);
+  console.log('🔍 [DEBUG] generateMetadata - category found:', !!category);
+  console.log('🔍 [DEBUG] generateMetadata - category.seo:', category?.seo);
+  console.log('🔍 [DEBUG] generateMetadata - category.seo?.title:', category?.seo?.title);
   
   // getCategoryBySlug now filters by publish status
   if (!category || category.publish === false || (category.publishAt && new Date(category.publishAt) > new Date())) {
+    console.log('🔍 [DEBUG] generateMetadata - category not found or not published');
     return {
       title: 'Catégorie non trouvée',
       description: 'La catégorie demandée n\'a pas été trouvée.',
@@ -27,6 +33,9 @@ export async function generateMetadata({ params }: CategoryPageProps): Promise<M
 
   const siteConfig = getLocalizedSiteConfig();
   const seoData = generateCategorySEO(category, siteConfig);
+  
+  console.log('🔍 [DEBUG] generateMetadata - seoData.title:', seoData.title);
+  console.log('🔍 [DEBUG] generateMetadata - seoData.description:', seoData.description);
   
   return {
     title: seoData.title,

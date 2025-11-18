@@ -1,0 +1,46 @@
+{
+  "productId": "B07BPD43FG",
+  "name": "Parlux Alyon Rosa, Asciugacapelli",
+  "slug": "parlux-alyon-rosa-asciugacapelli",
+  "description": "Ergonomico e leggero | Motore k-advance plus: portata d'aria: 84 metri cubi all'ora, 2250 watt | Nuova resistenza garantisce una temperatura uniforme.tecnologia air ionizer",
+  "shortDescription": "Parlux Alyon Rosa, Asciugacapelli",
+  "price": "120,00",
+  "compareAtPrice": 138,
+  "images": [
+    "https://m.media-amazon.com/images/I/51xB6ChpQbL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/614VG7axk+L._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/61BIQX1UuTL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/813bhQP4S9L._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/71S0A9LYNVL._AC_SL1500_.jpg"
+  ],
+  "videos": [],
+  "category": "Asciugacapelli Rosa",
+  "tags": [
+    "marca: parlux",
+    "asciugacapelli rosa"
+  ],
+  "amazonUrl": "https://amazon.it/dp/B07BPD43FG/?tag=clickclickh09-21",
+  "amazonASIN": "B07BPD43FG",
+  "affiliateId": "clickclickh09-21",
+  "originalAmazonTitle": "Parlux Alyon Rosa, Asciugacapelli",
+  "amazonPrice": "120,00€",
+  "amazonRating": 4.7,
+  "amazonReviewCount": 6,
+  "brand": "Marca: Parlux",
+  "seo": {
+    "title": "",
+    "description": "",
+    "keywords": []
+  },
+  "reviews": {
+    "averageRating": 4.7,
+    "totalReviews": 6,
+    "breakdown": {
+      "5": 60,
+      "4": 25,
+      "3": 10,
+      "2": 3,
+      "1": 2
+    }
+  }
+}
