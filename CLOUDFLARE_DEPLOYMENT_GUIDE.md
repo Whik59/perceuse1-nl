@@ -48,10 +48,12 @@ You **MUST** set the build command in the Cloudflare Pages dashboard.
    
    **Build output directory:**
    ```
-   .next/out
+   out
    ```
    
-   ⚠️ **IMPORTANT:** Do NOT use `/.next/out` (with leading slash) - use `.next/out` (without leading slash)!
+   ⚠️ **IMPORTANT:** With `output: 'export'`, Next.js creates `out` in the root directory, NOT `.next/out`!
+   - Use `out` (without leading slash)
+   - If UI shows `/out/` with slashes, that's OK - Cloudflare handles it
    
    **Node.js version:**
    - Select **Node.js 20** (or 18)
@@ -161,6 +163,8 @@ To add a custom domain:
    - `✓ Compiled successfully in X.Xs`
    - `Collecting page data`
    - `Generating static pages`
+   - `✓ Exporting (3/3)`
+   - `✅ Build output directory exists: out`
    - Build exits with code 0
 
    **❌ Bad signs:**
@@ -168,6 +172,8 @@ To add a custom domain:
    - `Failed to compile`
    - `Type error`
    - `Missing generateStaticParams()`
+   - `ERROR: Build output directory "out" does not exist`
+   - `ReferenceError: require is not defined in ES module scope`
    - Build exits with code 1
 
 **If build fails, common causes:**
@@ -176,6 +182,8 @@ To add a custom domain:
 - Missing `dynamic = 'force-static'` in route files
 - Build command errors (check `npm run build` works locally)
 - Node.js version mismatch (should be 18 or 20)
+- Wrong output directory path (should be `out`, NOT `.next/out`)
+- ES module errors in post-build scripts (using `require` in ES module context)
 
 **To fix:**
 1. Run `npm run build` locally first to catch errors

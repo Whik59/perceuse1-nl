@@ -17,22 +17,13 @@ interface ProductPageProps {
 
 // Generate static params for all products
 export async function generateStaticParams() {
-  console.log('🔍 [DEBUG] generateStaticParams (products) - Starting...');
   try {
     const products = getProducts();
-    console.log('🔍 [DEBUG] generateStaticParams (products) - Found', products.length, 'products');
-    
-    const params = products.map((product) => {
-      console.log('🔍 [DEBUG] generateStaticParams (products) - Product:', product.title, 'slug:', product.slug);
-      return {
-        slug: product.slug,
-      };
-    });
-    
-    console.log('🔍 [DEBUG] generateStaticParams (products) - Generated', params.length, 'static params');
-    return params;
+    return products.map((product) => ({
+      slug: product.slug,
+    }));
   } catch (error) {
-    console.error('🔍 [DEBUG] generateStaticParams (products) - Error:', error);
+    console.error('Error generating static params for products:', error);
     return [];
   }
 }
@@ -40,9 +31,20 @@ export async function generateStaticParams() {
 // Generate dynamic metadata for product pages
 export async function generateMetadata({ params }: ProductPageProps): Promise<Metadata> {
   const { slug } = await params;
-  console.log('🔍 [DEBUG] generateMetadata (product) - Slug:', slug);
   
-  const product = getProductBySlug(slug, false, false);
+  // Load product from static API data file
+  let product = null;
+  try {
+    const productPath = path.join(process.cwd(), 'public', 'api-data', 'products', 'by-slug', `${slug}.json`);
+    if (fs.existsSync(productPath)) {
+      const productData = JSON.parse(fs.readFileSync(productPath, 'utf8'));
+      product = productData;
+    } else {
+      product = getProductBySlug(slug, false, false);
+    }
+  } catch (error) {
+    product = getProductBySlug(slug, false, false);
+  }
   
   if (!product) {
     return {
@@ -95,42 +97,44 @@ export const revalidate = 86400;
 const ProductPage = async ({ params }: ProductPageProps) => {
   const { slug } = await params;
   
-  console.log('🔍 [DEBUG] ProductPage - Slug:', slug);
-  
-  const product = getProductBySlug(slug, false, false);
+  // Load product from static API data file
+  let product = null;
+  try {
+    const productPath = path.join(process.cwd(), 'public', 'api-data', 'products', 'by-slug', `${slug}.json`);
+    
+    if (fs.existsSync(productPath)) {
+      const productData = JSON.parse(fs.readFileSync(productPath, 'utf8'));
+      product = productData;
+    } else {
+      // Fallback to getProductBySlug for local development
+      product = getProductBySlug(slug, false, false);
+    }
+  } catch (error) {
+    console.error('Error loading product:', error);
+    // Fallback to getProductBySlug
+    product = getProductBySlug(slug, false, false);
+  }
   
   if (!product) {
-    console.log('🔍 [DEBUG] ProductPage - Product not found for slug:', slug);
     notFound();
   }
   
-  console.log('🔍 [DEBUG] ProductPage - Found product:', product.title, 'ID:', product.productId);
-  
   // Load all categories for navigation
   const categories = await getCategories(true);
-  console.log('🔍 [DEBUG] ProductPage - Loaded', categories.length, 'categories');
-  
+
   // Load product content (MDX) from static files
   let productContent = null;
   try {
-    console.log('🔍 [DEBUG] ProductPage - Loading product content for:', slug);
     productContent = await getStaticMdxContent(slug);
-    if (productContent) {
-      console.log('🔍 [DEBUG] ProductPage - Loaded product content');
-    } else {
-      console.log('🔍 [DEBUG] ProductPage - No product content found');
-    }
   } catch (error) {
-    console.log('🔍 [DEBUG] ProductPage - Error loading product content:', error);
     // Product content is optional, continue without it
   }
-  
+
   // Load related products from static files
   let relatedProducts = [];
   if (product.categoryIds && product.categoryIds.length > 0) {
     try {
       const primaryCategoryId = product.categoryIds[0];
-      console.log('🔍 [DEBUG] ProductPage - Loading related products for category:', primaryCategoryId);
       const relatedPath = path.join(process.cwd(), 'public', 'api-data', 'products', 'by-category', `${primaryCategoryId}.json`);
       
       if (fs.existsSync(relatedPath)) {
@@ -139,12 +143,8 @@ const ProductPage = async ({ params }: ProductPageProps) => {
         relatedProducts = categoryProducts
           .filter((p: any) => p.slug !== product.slug)
           .slice(0, 4);
-        console.log('🔍 [DEBUG] ProductPage - Found', relatedProducts.length, 'related products');
-      } else {
-        console.log('🔍 [DEBUG] ProductPage - Related products file not found at:', relatedPath);
       }
     } catch (error) {
-      console.log('🔍 [DEBUG] ProductPage - Error loading related products:', error);
       // Related products are optional, continue without them
     }
   }
