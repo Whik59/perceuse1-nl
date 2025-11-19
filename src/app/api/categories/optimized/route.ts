@@ -2,6 +2,9 @@ import { NextRequest, NextResponse } from 'next/server';
 import fs from 'fs';
 import path from 'path';
 
+// Disable this route for static export - data is now in /api-data/
+export const dynamic = 'force-static';
+
 // Cache for index file
 let indexCache: any = null;
 let indexCacheTime = 0;

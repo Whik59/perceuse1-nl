@@ -2,6 +2,14 @@ import fs from 'fs';
 import path from 'path';
 import { NextRequest, NextResponse } from 'next/server';
 
+// Disable this route for static export - data is now in /api-data/
+export const dynamic = 'force-static';
+
+// Required for static export
+export async function generateStaticParams() {
+  return [];
+}
+
 export async function GET(
   request: NextRequest,
   { params }: { params: Promise<{ slug: string[] }> }

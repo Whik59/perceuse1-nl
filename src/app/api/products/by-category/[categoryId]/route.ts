@@ -5,7 +5,14 @@ import { memoryCache, CACHE_KEYS } from '../../../../../../lib/cache';
 import { siteConfig } from '../../../../../../lib/config';
 import { parseEuropeanPrice } from '../../../../../../lib/utils';
 
+// Disable this route for static export - data is now in /api-data/
+export const dynamic = 'force-static';
 export const runtime = 'nodejs';
+
+// Required for static export - return empty array to prevent route generation
+export async function generateStaticParams() {
+  return [];
+}
 
 export async function GET(
   request: NextRequest,

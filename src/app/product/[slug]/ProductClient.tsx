@@ -146,9 +146,11 @@ const FeatureStepCard: React.FC<{ step: any }> = ({ step }) => {
 interface ProductClientProps {
   product: Product;
   categories: Category[];
+  productContent?: ProductContent | null;
+  relatedProducts?: Product[];
 }
 
-const ProductClient: React.FC<ProductClientProps> = ({ product, categories }) => {
+const ProductClient: React.FC<ProductClientProps> = ({ product, categories, productContent: initialProductContent, relatedProducts: initialRelatedProducts }) => {
   const [selectedVariations, setSelectedVariations] = useState<Record<string, string>>({});
   const [selectedImageIndex, setSelectedImageIndex] = useState(0);
   const [isAddingToCart, setIsAddingToCart] = useState(false);
@@ -203,6 +205,16 @@ const ProductClient: React.FC<ProductClientProps> = ({ product, categories }) =>
     return () => clearInterval(timer);
   }, []);
 
+  // Initialize with props if provided
+  useEffect(() => {
+    if (initialProductContent) {
+      setProductContent(initialProductContent);
+    }
+    if (initialRelatedProducts) {
+      setRelatedProducts(initialRelatedProducts);
+    }
+  }, [initialProductContent, initialRelatedProducts]);
+
   useEffect(() => {
     const loadProductData = async () => {
       try {
@@ -217,19 +229,21 @@ const ProductClient: React.FC<ProductClientProps> = ({ product, categories }) =>
           setSelectedVariations(defaultVariations);
         }
         
-        // Load product MDX content if available
-        try {
-          const content = await getProductContent(product.slug);
-          setProductContent(content);
-        } catch (error) {
-          console.error('Error loading product content:', error);
+        // Load product MDX content if not provided as prop
+        if (!initialProductContent) {
+          try {
+            const content = await getProductContent(product.slug);
+            setProductContent(content);
+          } catch (error) {
+            console.error('Error loading product content:', error);
+          }
         }
         
-        // Load related products from the same category
-        if (product.categoryIds && product.categoryIds.length > 0) {
+        // Load related products if not provided as prop
+        if (!initialRelatedProducts && product.categoryIds && product.categoryIds.length > 0) {
           try {
             const primaryCategoryId = product.categoryIds[0];
-            const relatedResponse = await fetch(`/api/products/by-category/${primaryCategoryId}`);
+            const relatedResponse = await fetch(`/api-data/products/by-category/${primaryCategoryId}.json`);
             if (relatedResponse.ok) {
               const categoryProducts = await relatedResponse.json();
               // Filter out current product and limit to 4 products
@@ -259,7 +273,7 @@ const ProductClient: React.FC<ProductClientProps> = ({ product, categories }) =>
     };
 
     loadProductData();
-  }, [product, categories]);
+  }, [product, categories, initialProductContent, initialRelatedProducts]);
 
   const handleVariationChange = (variationType: string, value: string) => {
     setSelectedVariations(prev => ({

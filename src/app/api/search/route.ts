@@ -2,6 +2,9 @@ import { NextRequest, NextResponse } from 'next/server';
 import { getProducts } from '../../../../lib/getProducts';
 import { getCategories } from '../../../../lib/getCategories';
 
+// Disable this route for static export - search should be client-side only
+export const dynamic = 'force-static';
+
 export async function GET(request: NextRequest) {
   try {
     const { searchParams } = new URL(request.url);

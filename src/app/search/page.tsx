@@ -40,6 +40,32 @@ const SearchContent: React.FC = () => {
     }
   }, [query]);
 
+  // Load all static data once on mount
+  useEffect(() => {
+    const loadStaticData = async () => {
+      try {
+        // Load all categories and products from static files
+        const [categoriesResponse, productsResponse] = await Promise.all([
+          fetch('/api-data/categories.json'),
+          fetch('/api-data/products-list.json')
+        ]);
+        
+        if (categoriesResponse.ok && productsResponse.ok) {
+          const allCategories = await categoriesResponse.json();
+          const allProducts = await productsResponse.json();
+          
+          // Store in component state for search
+          (window as any).__staticCategories = allCategories;
+          (window as any).__staticProducts = allProducts;
+        }
+      } catch (error) {
+        console.error('Error loading static data:', error);
+      }
+    };
+    
+    loadStaticData();
+  }, []);
+
   const loadCategoryImages = async (categories: Category[]) => {
     const images: Record<number, string> = {};
     
@@ -47,10 +73,10 @@ const SearchContent: React.FC = () => {
       if (!category.categoryId) continue;
       
       try {
-        const response = await fetch(`/api/products/by-category/${category.categoryId}`);
+        const response = await fetch(`/api-data/products/by-category/${category.categoryId}.json`);
         if (response.ok) {
           const products = await response.json();
-          if (products.length > 0 && products[0].imagePaths?.length > 0) {
+          if (Array.isArray(products) && products.length > 0 && products[0].imagePaths?.length > 0) {
             images[category.categoryId] = products[0].imagePaths[0];
           }
         }
@@ -67,13 +93,86 @@ const SearchContent: React.FC = () => {
     
     setIsLoading(true);
     try {
-      const response = await fetch(`/api/search?q=${encodeURIComponent(searchTerm)}&type=${activeTab}`);
-      const data = await response.json();
-      setResults(data);
+      // Get static data from window or fetch if not available
+      let allCategories: Category[] = (window as any).__staticCategories;
+      let allProducts: Product[] = (window as any).__staticProducts;
+      
+      if (!allCategories || !allProducts) {
+        const [categoriesResponse, productsResponse] = await Promise.all([
+          fetch('/api-data/categories.json'),
+          fetch('/api-data/products-list.json')
+        ]);
+        
+        if (categoriesResponse.ok) {
+          allCategories = await categoriesResponse.json();
+          (window as any).__staticCategories = allCategories;
+        }
+        
+        if (productsResponse.ok) {
+          allProducts = await productsResponse.json();
+          (window as any).__staticProducts = allProducts;
+        }
+      }
+      
+      if (!allCategories || !allProducts) {
+        setResults({ categories: [], products: [], suggestions: [] });
+        setIsLoading(false);
+        return;
+      }
+      
+      const searchLower = searchTerm.trim().toLowerCase();
+      
+      // Search categories
+      const matchingCategories = allCategories.filter(category => {
+        const name = category.name.toLowerCase();
+        const slug = category.slug.toLowerCase();
+        const description = category.description?.toLowerCase() || '';
+        return name.includes(searchLower) || slug.includes(searchLower) || description.includes(searchLower);
+      });
+      
+      // Search products
+      const matchingProducts = allProducts.filter(product => {
+        const title = product.title.toLowerCase();
+        const description = product.longDescription?.toLowerCase() || '';
+        const slug = product.slug.toLowerCase();
+        return title.includes(searchLower) || description.includes(searchLower) || slug.includes(searchLower);
+      });
+      
+      // Generate suggestions
+      const suggestions = new Set<string>();
+      matchingCategories.forEach(cat => {
+        if (cat.name.toLowerCase().startsWith(searchLower)) {
+          suggestions.add(cat.name);
+        }
+      });
+      matchingProducts.forEach(prod => {
+        if (prod.title.toLowerCase().startsWith(searchLower)) {
+          suggestions.add(prod.title);
+        }
+      });
+      
+      // Organize results by type
+      let results: SearchResult = {
+        categories: [],
+        products: [],
+        suggestions: []
+      };
+      
+      if (activeTab === 'categories') {
+        results.categories = matchingCategories.slice(0, 10);
+      } else if (activeTab === 'products') {
+        results.products = matchingProducts.slice(0, 20);
+      } else {
+        results.categories = matchingCategories.slice(0, 8);
+        results.products = matchingProducts.slice(0, 15);
+        results.suggestions = Array.from(suggestions).slice(0, 8);
+      }
+      
+      setResults(results);
       
       // Load category images if there are categories
-      if (data.categories && data.categories.length > 0) {
-        await loadCategoryImages(data.categories);
+      if (results.categories && results.categories.length > 0) {
+        await loadCategoryImages(results.categories);
       }
     } catch (error) {
       console.error('Search error:', error);

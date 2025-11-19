@@ -1,7 +1,8 @@
 import { NextResponse } from 'next/server';
 import { getCategories } from '../../../../lib/getCategories';
 
-// Use Node.js runtime (needed for file system)
+// Disable this route for static export - data is now in /api-data/
+export const dynamic = 'force-static';
 export const runtime = 'nodejs';
 
 export async function GET() {

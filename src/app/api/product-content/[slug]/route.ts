@@ -4,6 +4,14 @@ import path from 'path';
 import matter from 'gray-matter';
 import { serialize } from 'next-mdx-remote/serialize';
 
+// Disable this route for static export - data is now in /api-data/
+export const dynamic = 'force-static';
+
+// Required for static export
+export async function generateStaticParams() {
+  return [];
+}
+
 export async function GET(
   request: NextRequest,
   { params }: { params: Promise<{ slug: string }> }

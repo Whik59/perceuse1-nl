@@ -57,14 +57,14 @@ const SubcategoryCards: React.FC<SubcategoryCardsProps> = ({
           let imageUrl = '';
           let hasImage = false;
           
-          // Try to find a product image from this subcategory
+          // Try to find a product image from this subcategory using static data
           try {
-            const response = await fetch(`/api/products/by-category/${subcategory.categoryId}`);
+            const response = await fetch(`/api-data/products/by-category/${subcategory.categoryId}.json`);
             
             if (response.ok) {
               const products = await response.json();
               
-              if (products.length > 0 && products[0].imagePaths?.length > 0) {
+              if (Array.isArray(products) && products.length > 0 && products[0].imagePaths?.length > 0) {
                 imageUrl = products[0].imagePaths[0];
                 hasImage = true;
               }
