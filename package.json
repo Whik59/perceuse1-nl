@@ -5,8 +5,9 @@
   "scripts": {
     "dev": "next dev",
     "export-data": "node scripts/export-static-data.js",
-    "build": "npm run export-data && next build",
-    "build:static": "npm run export-data && next build",
+    "generate-static-api": "node scripts/generate-static-api-data.js",
+    "build": "npm run export-data && npm run generate-static-api && next build",
+    "build:static": "npm run export-data && npm run generate-static-api && next build",
     "start": "next start",
     "lint": "next lint"
   },

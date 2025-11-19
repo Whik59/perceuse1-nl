@@ -1,0 +1,43 @@
+{
+  "productId": "B00S9X61G2",
+  "name": "Home Wasserkocher mit Filter, Aluminium, Blau, 1 Liter",
+  "slug": "home-wasserkocher-mit-filter-aluminium-blau-1-lite",
+  "description": "",
+  "shortDescription": "Home Wasserkocher mit Filter, Aluminium, Blau, 1 Liter",
+  "price": "30,49",
+  "compareAtPrice": 35,
+  "images": [
+    "https://m.media-amazon.com/images/I/716w+9VXnDL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/31h8Q9zrxQL._AC_.jpg"
+  ],
+  "videos": [],
+  "category": "Wasserkocher aus Aluminium",
+  "tags": [
+    "marke: home",
+    "wasserkocher aus aluminium"
+  ],
+  "amazonUrl": "https://amazon.de/dp/B00S9X61G2/?tag=clickclickh0b-21",
+  "amazonASIN": "B00S9X61G2",
+  "affiliateId": "clickclickh0b-21",
+  "originalAmazonTitle": "Home Wasserkocher mit Filter, Aluminium, Blau, 1 Liter",
+  "amazonPrice": "30,49€",
+  "amazonRating": 4.6,
+  "amazonReviewCount": 2,
+  "brand": "Marke: HOME",
+  "seo": {
+    "title": "",
+    "description": "",
+    "keywords": []
+  },
+  "reviews": {
+    "averageRating": 4.6,
+    "totalReviews": 2,
+    "breakdown": {
+      "5": 60,
+      "4": 25,
+      "3": 10,
+      "2": 3,
+      "1": 2
+    }
+  }
+}

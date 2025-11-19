@@ -1,0 +1,14 @@
+# Cloudflare Pages configuration
+# This file is used for deploying API routes as Cloudflare Functions
+# For static site deployment, use Cloudflare Pages dashboard
+
+name = "amazonaffi"
+compatibility_date = "2024-01-01"
+
+# Pages configuration
+pages_build_output_dir = ".next/out"
+
+# Environment variables (set these in Cloudflare Pages dashboard)
+# [vars]
+# NODE_ENV = "production"
+

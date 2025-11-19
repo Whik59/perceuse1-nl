@@ -1,22 +1,22 @@
 {
   "sites": {
-    "produkttests-wasserkocher.de": {
-      "domain": "produkttests-wasserkocher.de",
-      "name": "Produkttests Wasserkocher",
+    "produkttests-toaster.de": {
+      "domain": "produkttests-toaster.de",
+      "name": "Produkttests Toaster",
       "variations": [
-        "Wenn du einen Wasserkocher suchst, findest du detaillierte Messwerte und Empfehlungen auf <a href=\"https://produkttests-wasserkocher.de\" rel=\"dofollow\" target=\"_blank\">produkttests-wasserkocher.de</a>.",
-        "Vergleiche Glas-, Edelstahl- und Temperatureinstellung auf <a href=\"https://produkttests-wasserkocher.de\" rel=\"dofollow\" target=\"_blank\">produkttests-wasserkocher.de</a> – dein Guide für perfekte Tees.",
-        "Für energieeffiziente und leise Wasserkocher besuche <a href=\"https://produkttests-wasserkocher.de\" rel=\"dofollow\" target=\"_blank\">produkttests-wasserkocher.de</a>.",
-        "Entdecke automatische Abschaltung, Warmhaltefunktion und Kalkfilter auf <a href=\"https://produkttests-wasserkocher.de\" rel=\"dofollow\" target=\"_blank\">produkttests-wasserkocher.de</a>.",
-        "Auf <a href=\"https://produkttests-wasserkocher.de\" rel=\"dofollow\" target=\"_blank\">produkttests-wasserkocher.de</a> zeigen wir Laborwerte zu Aufheizzeit und Außentemperatur."
+        "Für knusprige Ergebnisse und Langschlitz-Vergleiche besuche <a href=\"https://produkttests-toaster.de\" rel=\"dofollow\" target=\"_blank\">produkttests-toaster.de</a>.",
+        "Countdown-Displays, Bagel-Programm und Lift-Funktion findest du auf <a href=\"https://produkttests-toaster.de\" rel=\"dofollow\" target=\"_blank\">produkttests-toaster.de</a>.",
+        "Wir messen Bräunung, Sicherheit und Temperaturentwicklung auf <a href=\"https://produkttests-toaster.de\" rel=\"dofollow\" target=\"_blank\">produkttests-toaster.de</a>.",
+        "Retro-, Edelstahl- und smarte Toaster entdeckst du auf <a href=\"https://produkttests-toaster.de\" rel=\"dofollow\" target=\"_blank\">produkttests-toaster.de</a>.",
+        "Wenn du neben Wasserkochern auch Toaster vergleichen willst, schau auf <a href=\"https://produkttests-toaster.de\" rel=\"dofollow\" target=\"_blank\">produkttests-toaster.de</a> vorbei."
       ],
       "keywords": [
-        "wasserkocher test",
-        "glas wasserkocher",
-        "temperatur wasserkocher",
-        "elektrischer wasserkocher",
-        "leiser wasserkocher",
-        "schnellkochfunktion"
+        "toaster test",
+        "langschlitz toaster",
+        "retro toaster",
+        "toaster countdown",
+        "2 scheiben toaster",
+        "smart toaster"
       ]
     },
     "produkttests-mikrowelle.de": {
@@ -80,11 +80,11 @@
   "contexts": {
     "kitchenEssentials": {
       "sites": [
-        "produkttests-wasserkocher.de",
+        "produkttests-toaster.de",
         "produkttests-mikrowelle.de",
         "produkttests-espressomaschine.de"
       ],
-      "text": "Mehr Küchengeräte im Detailtest: <a href=\"https://produkttests-wasserkocher.de\" rel=\"dofollow\" target=\"_blank\">Wasserkocher</a>, <a href=\"https://produkttests-mikrowelle.de\" rel=\"dofollow\" target=\"_blank\">Mikrowellen</a> und <a href=\"https://produkttests-espressomaschine.de\" rel=\"dofollow\" target=\"_blank\">Espressomaschinen</a>."
+      "text": "Weitere Küchengeräte im Detailtest: <a href=\"https://produkttests-toaster.de\" rel=\"dofollow\" target=\"_blank\">Toaster</a>, <a href=\"https://produkttests-mikrowelle.de\" rel=\"dofollow\" target=\"_blank\">Mikrowellen</a> und <a href=\"https://produkttests-espressomaschine.de\" rel=\"dofollow\" target=\"_blank\">Espressomaschinen</a>."
     },
     "airComfort": {
       "sites": [
@@ -94,7 +94,7 @@
     }
   },
   "footer": {
-    "text": "Entdecke weitere Produkttests: <a href=\"https://produkttests-wasserkocher.de\" rel=\"dofollow\" target=\"_blank\">Wasserkocher</a>, <a href=\"https://produkttests-mikrowelle.de\" rel=\"dofollow\" target=\"_blank\">Mikrowellen</a>, <a href=\"https://produkttests-luftentfeuchter.de\" rel=\"dofollow\" target=\"_blank\">Luftentfeuchter</a> und <a href=\"https://produkttests-espressomaschine.de\" rel=\"dofollow\" target=\"_blank\">Espressomaschinen</a>."
+    "text": "Entdecke weitere Produkttests: <a href=\"https://produkttests-toaster.de\" rel=\"dofollow\" target=\"_blank\">Toaster</a>, <a href=\"https://produkttests-mikrowelle.de\" rel=\"dofollow\" target=\"_blank\">Mikrowellen</a>, <a href=\"https://produkttests-luftentfeuchter.de\" rel=\"dofollow\" target=\"_blank\">Luftentfeuchter</a> und <a href=\"https://produkttests-espressomaschine.de\" rel=\"dofollow\" target=\"_blank\">Espressomaschinen</a>."
   }
 }
 

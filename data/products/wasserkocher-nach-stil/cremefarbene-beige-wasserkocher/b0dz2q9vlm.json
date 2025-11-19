@@ -1,0 +1,46 @@
+{
+  "productId": "B0DZ2Q9VLM",
+  "name": "Kamik Mädchen Stormyf Schneestiefel",
+  "slug": "kamik-madchen-stormyf-schneestiefel",
+  "description": "",
+  "shortDescription": "Kamik Mädchen Stormyf Schneestiefel",
+  "price": "64,99",
+  "compareAtPrice": 74,
+  "images": [
+    "https://m.media-amazon.com/images/I/71QlS7IFcUL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/71l9nf+N9kL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/61QZ2yz4IlL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/71JJwz1sDFL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/8196JkhaSrL._AC_SL1500_.jpg"
+  ],
+  "videos": [],
+  "category": "Cremefarbene & Beige Wasserkocher",
+  "tags": [
+    "besuche den kamik-store",
+    "cremefarbene & beige wasserkocher"
+  ],
+  "amazonUrl": "https://amazon.de/dp/B0DZ2Q9VLM/?tag=clickclickh0b-21",
+  "amazonASIN": "B0DZ2Q9VLM",
+  "affiliateId": "clickclickh0b-21",
+  "originalAmazonTitle": "Kamik Mädchen Stormyf Schneestiefel",
+  "amazonPrice": "64,99€",
+  "amazonRating": 4.6,
+  "amazonReviewCount": 6,
+  "brand": "Besuche den Kamik-Store",
+  "seo": {
+    "title": "",
+    "description": "",
+    "keywords": []
+  },
+  "reviews": {
+    "averageRating": 4.6,
+    "totalReviews": 6,
+    "breakdown": {
+      "5": 60,
+      "4": 25,
+      "3": 10,
+      "2": 3,
+      "1": 2
+    }
+  }
+}

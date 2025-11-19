@@ -1,83 +1,83 @@
 {
   "categories": {
-    "title": "Toaster-Kategorien",
+    "title": "Wasserkocher-Kategorien",
     "hero": {
-      "title": "Finde den perfekten Toaster für deine Küche",
-      "subtitle": "Vergleiche kompakte 2-Scheiben-Modelle, Familien-Toaster und smarte Geräte mit Countdown-Anzeige."
+      "title": "Finde den perfekten Wasserkocher für deine Küche",
+      "subtitle": "Vergleiche kompakte Single-Modelle, schnelle Familien-Wasserkocher und Premium-Geräte mit Temperaturvorwahl."
     },
     "subtitle": "Unsere Kategorien helfen dir, Leistung, Funktionen und Budget schnell zu filtern.",
-    "helpDescription": "Wir zeigen dir, welcher Toaster knusprige Ergebnisse liefert, welche Schlitze extra lang sind und welche Modelle Bagel-, Auftau- oder Aufwärmprogramme besitzen."
+    "helpDescription": "Wir zeigen dir, welcher Wasserkocher besonders leise arbeitet, welche Temperaturprogramme Tee-Aromen schonen und welche Modelle Warmhalte- oder Entkalkungsprogramme besitzen."
   },
-  "siteName": "Produkttests Toaster",
-  "companyName": "Produkttests Toaster GmbH",
-  "domainName": "produkttests-toaster.de",
-  "defaultProductCategory": "toaster",
+  "siteName": "Produkttests Wasserkocher",
+  "companyName": "Produkttests Wasserkocher GmbH",
+  "domainName": "produkttests-wasserkocher.de",
+  "defaultProductCategory": "wasserkocher",
   "navigation": {
     "about": "Über uns"
   },
-  "products": "Toaster",
-  "productNotFound": "Toaster nicht gefunden",
+  "products": "Wasserkocher",
+  "productNotFound": "Wasserkocher nicht gefunden",
   "support": {
     "title": "Kundenservice",
-    "subtitle": "Wir beantworten alle Fragen zu Toastern, Zubehör und Amazon-Bestellungen.",
+    "subtitle": "Wir beantworten alle Fragen zu Wasserkochern, Zubehör und Amazon-Bestellungen.",
     "faq": {
       "title": "FAQ",
-      "categoryTitle": "Häufige Fragen zu Toastern",
-      "subtitle": "Tipps zu Hitzeeinstellungen, Krümelschubladen und Pflege.",
+      "categoryTitle": "Häufige Fragen zu Wasserkochern",
+      "subtitle": "Tipps zu Temperaturstufen, Kalkfilter und Pflege.",
       "contactCta": "Keine Antwort gefunden?",
       "contactTeam": "Schreibe unserem Team",
       "sendEmail": "E-Mail senden",
       "questions": [
         {
           "id": "1",
-          "question": "Wie viel Leistung sollte ein guter Toaster haben?",
-          "answer": "Für gleichmäßiges Rösten empfehlen wir 850–1.200 Watt pro Schacht. Extrabreite Modelle profitieren von 1.400 Watt und mehr."
+          "question": "Welche Leistung sollte ein Wasserkocher haben?",
+          "answer": "Für schnelles Aufheizen empfehlen wir 2.000–2.400 Watt. Niedrigere Wattzahlen eignen sich für kleine Haushalte oder leises Erhitzen."
         },
         {
           "id": "2",
-          "question": "Was bringt eine Auftau- oder Aufwärmfunktion?",
-          "answer": "Gefrorene Brote werden schonend erwärmt, ohne außen zu verbrennen. Die Aufwärmfunktion frischt Brötchen in wenigen Sekunden wieder auf."
+          "question": "Brauche ich eine Temperaturvorwahl?",
+          "answer": "Ja, für Kaffee, Tee oder Babyflaschen ist eine stufenweise Temperaturwahl ideal, um Aromen zu schonen."
         },
         {
           "id": "3",
-          "question": "Wie reinige ich meinen Toaster sicher?",
-          "answer": "Ziehe den Stecker, entleere regelmäßig die Krümelschublade und wische das Gehäuse mit einem leicht feuchten Tuch ab."
+          "question": "Wie entkalke ich meinen Wasserkocher?",
+          "answer": "Nutze Zitronensäure oder speziellen Entkalker, lasse ihn kurz einwirken und spüle anschließend gründlich nach."
         },
         {
           "id": "4",
-          "question": "Worin unterscheiden sich Langschlitz- und Doppel-Schlitz-Modelle?",
-          "answer": "Langschlitz-Toaster passen perfekt für Landbrot oder Baguette, während Doppel-Schlitz-Geräte zwei getrennte Bereiche besitzen – ideal für mehrere Esser."
+          "question": "Sind Glas- oder Edelstahl-Wasserkocher besser?",
+          "answer": "Glas sieht hochwertig aus, Edelstahl bleibt robuster und isolierter. Beide sind BPA-frei, sofern hochwertig verarbeitet."
         },
         {
           "id": "5",
-          "question": "Welche Sicherheit sollte ich beachten?",
-          "answer": "Achte auf Überhitzungsschutz, automatische Abschaltung und hitzeisolierte Außenseiten – so bleibt die Küche sicher."
+          "question": "Welche Sicherheitsfunktionen sind wichtig?",
+          "answer": "Automatische Abschaltung, Trockengehschutz und Cool-Touch-Griffe sorgen für mehr Sicherheit in der Küche."
         }
       ]
     }
   },
   "product": {
-    "alsoLikeSubtitle": "Weitere Toaster-Empfehlungen",
-    "ourShop": "produkttests-toaster.de",
+    "alsoLikeSubtitle": "Weitere Wasserkocher-Empfehlungen",
+    "ourShop": "produkttests-wasserkocher.de",
     "whyChoose": {
-      "subtitle": "Darum hat es dieses Modell in unsere Top 10 geschafft"
+      "subtitle": "Darum hat es dieser Wasserkocher in unsere Top 10 geschafft"
     },
     "altTexts": {
-      "ourShop": "Unser Toaster-Vergleich",
-      "professionalTools": "Premium-Toaster im Test",
-      "professionalTools2": "Toaster-Zubehör"
+      "ourShop": "Unser Wasserkocher-Vergleich",
+      "professionalTools": "Premium-Wasserkocher im Test",
+      "professionalTools2": "Wasserkocher-Zubehör"
     }
   },
   "topProducts": {
     "hero": {
       "title": "Test & Vergleich: Die besten {categoryName}",
-      "description": "Mit Röstdauer, Bräunungsstufen, Verarbeitung und Sicherheitsfunktionen auf einen Blick."
+      "description": "Mit Aufheizzeit, Temperaturgenauigkeit, Geräuschlevel und Sicherheitsfunktionen auf einen Blick."
     }
   },
   "hero": {
     "expertise": {
-      "title": "Knuspriger Toast auf Knopfdruck",
-      "subtitle": "Wir messen Bräunungsverteilung, prüfen die Hitzeentwicklung und vergleichen die Bedienung Schritt für Schritt.",
+      "title": "Perfekt temperiertes Wasser in Sekunden",
+      "subtitle": "Wir messen Aufheizzeit, Temperaturgenauigkeit und prüfen Bedienkomfort sowie Sicherheitsfeatures.",
       "cta": "Zu den Tests",
       "expertSelection": "Von Technik-Redakteuren geprüft",
       "verifiedReviews": "Verifizierte Nutzermeinungen",
@@ -92,61 +92,61 @@
     },
     "features": {
       "quality": {
-        "title": "Schnelle Röstdauer",
-        "description": "Wir erfassen die Sekunden bis zur perfekten Scheibe."
+        "title": "Präzise Temperaturkontrolle",
+        "description": "Wir messen, wie exakt der Wasserkocher 40°, 60°, 80° oder 100 °C trifft."
       },
       "design": {
         "title": "Durchdachte Bedienung",
-        "description": "Cool-Touch-Gehäuse, intuitive Drehregler und herausziehbare Krümelschubladen."
+        "description": "Cool-Touch-Gehäuse, intuitive Tasten und entnehmbare Kalkfilter für einfache Reinigung."
       },
       "innovation": {
         "title": "Smarte Extras",
-        "description": "Countdown-Anzeigen, Lift-Funktion, Sensortechnik für gleichmäßige Bräunung."
+        "description": "Temperaturanzeige, Warmhaltefunktion, App-Steuerung oder leise Soft-Opening-Deckel."
       },
       "support": {
         "title": "Persönliche Beratung",
-        "description": "Unser Team hilft dir, Leistung und Budget in Einklang zu bringen."
+        "description": "Unser Team hilft dir, Fassungsvermögen, Material und Sicherheitsfeatures zu wählen."
       }
     }
   },
   "homepage": {
     "hero": {
       "featured": {
-        "title": "Die meistverkauften Toaster 2025",
-        "subtitle": "Wir prüfen jeden Toaster hinsichtlich Bräunung, Sicherheit und Verarbeitung.",
-        "loading": "Wir laden die besten Toaster..."
+        "title": "Die meistverkauften Wasserkocher 2025",
+        "subtitle": "Wir testen Aufheizzeit, Temperaturgenauigkeit, Lautstärke und Sicherheit jedes Modells.",
+        "loading": "Wir laden die besten Wasserkocher..."
       }
     },
     "intro": {
-      "eyebrow": "Toaster-Ratgeber Deutschland 2025",
-      "title": "Vergleich, Tests & Kaufberatung für perfekten Toast",
-      "description": "Wir analysieren Hitzeverteilung, Außentemperatur, Krümelmanagement und Energieverbrauch.",
+      "eyebrow": "Wasserkocher-Ratgeber Deutschland 2025",
+      "title": "Vergleich, Tests & Kaufberatung für perfekt temperiertes Wasser",
+      "description": "Wir messen Aufheizdauer, Energieeffizienz, Materialien und Bedienkomfort, damit du schnell den passenden Wasserkocher findest.",
       "bullets": [
         {
           "title": "Unabhängige Tests",
-          "description": "Wir toasten Weißbrot, Vollkorn & Bagels auf allen Stufen."
+          "description": "Wir prüfen Glas-, Edelstahl- und Kunststoff-Modelle in mehreren Temperaturstufen."
         },
         {
           "title": "Praxisnahe Messwerte",
-          "description": "Bräunungskonsistenz, Lautstärke und Bedienkomfort im Fokus."
+          "description": "Aufheizzeit, Lautstärke, Temperaturgenauigkeit und Außenwandtemperatur im Fokus."
         },
         {
           "title": "Kaufberatung",
-          "description": "Checklisten für Familienküchen, Single-Haushalte und Retro-Liebhaber."
+          "description": "Checklisten für Single-Haushalte, Tee-Liebhaber oder Familien mit Warmhaltebedarf."
         }
       ]
     },
     "authority": {
-      "title": "Warum Produkttests Toaster?",
+      "title": "Warum Produkttests Wasserkocher?",
       "description": "Wir kombinieren Laborwerte mit Erfahrungswerten aus echten Küchen.",
       "stats": [
         {
-          "value": "+80",
-          "label": "Toaster pro Jahr"
+          "value": "+60",
+          "label": "Wasserkocher pro Jahr"
         },
         {
-          "value": "5.000+",
-          "label": "Toastzyklen gemessen"
+          "value": "3.000+",
+          "label": "Aufheizzyklen gemessen"
         },
         {
           "value": "4,9/5",
@@ -156,41 +156,41 @@
       "bullets": [
         "Transparente Bewertungsmatrix mit 12 Kriterien.",
         "Preisradar: wir tracken Amazon-Angebote täglich.",
-        "Exklusive Tipps zur Reinigung und Wartung."
+        "Exklusive Tipps zur Reinigung, Entkalkung und Pflege."
       ]
     },
     "faqPreview": {
-      "title": "Häufige Fragen rund um den Toaster",
+      "title": "Häufige Fragen rund um Wasserkocher",
       "subtitle": "Schnelle Antworten vor dem Kauf.",
       "questions": [
         {
-          "question": "Welche Bräunungsstufe empfiehlt ihr?",
-          "answer": "Wir empfehlen Stufe 3–4 für goldbraune Ergebnisse; dunklere Stufen nur mit kurzer Beobachtung nutzen."
+          "question": "Welche Temperaturstufen brauche ich wirklich?",
+          "answer": "Für Kaffee empfiehlt sich 80–85 °C, für grünen Tee 70–75 °C und für schwarzen Tee 95–100 °C."
         },
         {
-          "question": "Wie vermeide ich verbrannten Toast?",
-          "answer": "Nutze die Lift-Funktion, stelle den Regler niedriger ein und starte lieber einen zweiten Toastdurchgang."
+          "question": "Wie halte ich Wasser länger heiß?",
+          "answer": "Nutze Warmhaltefunktionen oder Thermo-Doppelwände – wir zeigen die besten Modelle mit bis zu 2 Stunden Warmhaltezeit."
         },
         {
-          "question": "Woran erkenne ich hochwertige Heizdrähte?",
-          "answer": "Gleichmäßige Drahtführung, Quarz-Heizelemente und eine gute Reflektorfolie sorgen für identische Bräunung beider Seiten."
+          "question": "Wie leise sind moderne Wasserkocher?",
+          "answer": "Wir messen den Geräuschpegel in dB – besonders leise Modelle bleiben unter 55 dB."
         }
       ]
     },
     "ctaBanner": {
-      "title": "Bereit für knusprige Ergebnisse?",
-      "subtitle": "Unsere Bestenlisten zeigen dir Toaster mit perfekter Bräunung und hoher Sicherheit.",
+      "title": "Bereit für perfekten Tee oder Kaffee?",
+      "subtitle": "Unsere Bestenlisten zeigen dir Wasserkocher mit präzisen Temperaturen und hoher Sicherheit.",
       "button": "Jetzt Tests lesen"
     },
     "whyChoose": {
-      "subtitle": "Deine Vorteile mit Produkttests Toaster",
+      "subtitle": "Deine Vorteile mit Produkttests Wasserkocher",
       "advantage1": {
         "title": "Labor + Praxis",
-        "description": "Wir kombinieren Messgeräte mit Alltagstests am Frühstückstisch."
+        "description": "Wir kombinieren Messgeräte mit Alltagstests in der Küche."
       },
       "advantage3": {
         "title": "Individuelle Empfehlungen",
-        "description": "Filtere nach Familiengröße, Retro-Design oder smarten Displays."
+        "description": "Filtere nach Fassungsvermögen, Materialien oder Temperaturprofilen."
       },
       "cta": "Zum Vergleichsrechner"
     }
@@ -200,9 +200,9 @@
   },
   "categoriesPage": {
     "hero": {
-      "eyebrow": "Unsere Toaster-Kategorien",
-      "title": "Alle Toaster-Klassen im Überblick",
-      "description": "Von Retro-Modellen über Doppel-Langschlitz bis hin zu smarten Premium-Toastern.",
+      "eyebrow": "Unsere Wasserkocher-Kategorien",
+      "title": "Alle Wasserkocher-Klassen im Überblick",
+      "description": "Von kompakten Reise-Wasserkochern bis hin zu Premium-Geräten mit Temperaturwahl.",
       "highlights": [
         {
           "title": "Nach Haushaltsgröße",
@@ -210,7 +210,7 @@
         },
         {
           "title": "Nach Funktionen",
-          "description": "Bagel-Programm, Sandwich-Aufsatz, Countdown-Display oder Lift-Funktion."
+          "description": "Temperaturstufen, Warmhaltefunktion, Kalkfilter oder leise Soft-Opening-Deckel."
         },
         {
           "title": "Nach Budget",
@@ -224,91 +224,91 @@
     "viewAll": "Alle Unterkategorien anzeigen",
     "overview": {
       "title": "So findest du deine Kategorie",
-      "description": "Jede Kategorie enthält die Top 10, Vor- & Nachteile, Bestseller und Preisentwicklung.",
+      "description": "Jede Kategorie enthält Top 10, Vor- & Nachteile, Bestseller und Preisentwicklung.",
       "bullets": [
-        "Filtere nach Schlitzbreite, Material und Leistung.",
-        "Sieh dir unseren Toast-Farbindex mit Echtbildern an.",
+        "Filtere nach Fassungsvermögen, Material und Heizleistung.",
+        "Sieh dir unsere Temperaturdiagramme mit Echtmessungen an.",
         "Vergleiche Garantiezeiten und Ersatzteilverfügbarkeit."
       ]
     },
     "faqSection": {
       "title": "FAQ zu Kategorien",
-      "subtitle": "Antworten zu Röstdauer, Beschichtung und Sicherheit."
+      "subtitle": "Antworten zu Aufheizzeit, Beschichtung und Sicherheit."
     },
     "metadata": {
-      "title": "Toaster-Kategorien 2025",
-      "description": "Vergleiche Kompakt-, Langschlitz- und Premium-Toaster nach Leistung und Features."
+      "title": "Wasserkocher-Kategorien 2025",
+      "description": "Vergleiche kompakte, leise und Premium-Wasserkocher nach Leistung und Features."
     },
     "faq": [
       {
-        "question": "Was unterscheidet Edelstahl- von Kunststoffgehäusen?",
-        "answer": "Edelstahl bleibt langlebiger und hitzebeständig, Kunststoff bleibt außen kühler. Wir messen die Temperatur an der Außenwand."
+        "question": "Was unterscheidet Glas- von Edelstahlgehäusen?",
+        "answer": "Glas zeigt den Kochvorgang und ist BPA-frei, Edelstahl isoliert besser und ist bruchsicher. Wir messen die Außenwandtemperatur."
       },
       {
-        "question": "Lohnt sich ein Toaster mit Display?",
-        "answer": "Displays zeigen die Restzeit exakt an und merken sich Favoriten – ideal für Familien, die wiederholbare Ergebnisse wünschen."
+        "question": "Lohnt sich ein Wasserkocher mit Display?",
+        "answer": "Displays zeigen Zieltemperatur, Restzeit oder Warmhaltephasen – ideal für Tee-Liebhaber und präzise Brührezepte."
       }
     ]
   },
   "categoryPage": {
     "imageAlt": {
-      "category": "Toaster-Kategorie",
-      "guide": "Kaufberatung Toaster"
+      "category": "Wasserkocher-Kategorie",
+      "guide": "Kaufberatung Wasserkocher"
     },
     "hero": {
       "title": "Tests & Kaufberatung: {categoryName}",
-      "subtitle": "Mit Röstergebnis, Bedienkomfort, Reinigung und Preis-Leistungs-Check."
+      "subtitle": "Mit Aufheizzeit, Temperaturprofil, Bedienkomfort und Preis-Leistungs-Check."
     }
   },
   "metadata": {
-    "title": "Produkttests Toaster – Tests, Vergleiche & Angebote 2025",
-    "description": "Finde den besten Toaster für jeden Haushalt: Messwerte, Praxistests und aktuelle Deals."
+    "title": "Produkttests Wasserkocher – Tests, Vergleiche & Angebote 2025",
+    "description": "Finde den besten Wasserkocher für jeden Haushalt: Messwerte, Praxistests und aktuelle Deals."
   },
   "about": {
     "hero": {
       "title": "Wer wir sind",
-      "subtitle": "Dein deutscher Experte für Toaster-Tests",
+      "subtitle": "Dein deutscher Experte für Wasserkocher-Tests",
       "expertise": "Küchentechnik-Profi",
       "trusted": "Vertrauen von tausenden Leser:innen",
       "customers": "Zufriedene Haushalte"
     },
-    "introduction": "Wir sind Küchengeräte-Tester:innen, Baristas und Elektroingenieure mit einer Leidenschaft für knusprige Toasts.",
-    "mission": "Mit transparenten Messungen, verständlichen Empfehlungen und Preisalarm helfen wir dir, den perfekten Toaster zu finden.",
+    "introduction": "Wir sind Küchengeräte-Tester:innen, Baristas und Elektroingenieur:innen mit einer Leidenschaft für perfektes Heißwasser.",
+    "mission": "Mit transparenten Messungen, verständlichen Empfehlungen und Preisalarm helfen wir dir, den perfekten Wasserkocher zu finden.",
     "missionTitle": "Unsere Mission",
     "contactInfo": {
       "emailLabel": "E-Mail",
-      "emailPlaceholder": "hallo@produkttests-toaster.de",
+      "emailPlaceholder": "hallo@produkttests-wasserkocher.de",
       "phoneLabel": "Telefon",
       "responseTimeLabel": "Antwortzeit",
       "responseTimeValue": "innerhalb von 24 Stunden",
       "methods": {
         "title": "Kontaktmöglichkeiten",
         "phone": "+49 30 1234 5678",
-        "email": "service@produkttests-toaster.de",
+        "email": "service@produkttests-wasserkocher.de",
         "whatsapp": "+49 151 2345 6789",
         "hours": "Mo–Fr 9:00–18:00 Uhr"
       }
     },
     "whyChooseUs": {
-      "quality": "Wir testen Toaster mit echten Brotscheiben, Brötchen und Bagels.",
+      "quality": "Wir testen Wasserkocher mit präzisen Temperatursonden und Energie-Messgeräten.",
       "expertise": "Messgeräte für Temperatur, Stromverbrauch und Lautstärke inklusive.",
       "customerService": "Hilfestellung bei Retouren und Garantieabwicklung.",
       "amazonPartnership": "Amazon-Partner für sichere Bestellungen und schnelle Prime-Lieferung.",
       "localSupport": "Team in Berlin – wir kennen deutsche Küchenstandards.",
-      "trust": "Community teilt Bilder, Röstergebnisse und Tipps."
+      "trust": "Community teilt Temperaturdiagramme, Tipps zur Entkalkung und Empfehlungen."
     },
-    "whyChooseUsTitle": "Darum Produkttests Toaster",
+    "whyChooseUsTitle": "Darum Produkttests Wasserkocher",
     "whyChooseUsSubtitle": "Was uns auszeichnet",
-    "expertise": "Wir messen: Röstdauer, Temperatur am Gehäuse, Lautstärke der Hebelmechanik, Kabellänge und Stabilität der Lift-Funktion. Zusätzlich bewerten wir Verarbeitung, Austauschbarkeit der Krümelschublade und Garantie.",
+    "expertise": "Wir messen: Aufheizzeit, Temperatur am Ausguss, Lautstärke beim Kochen, Kabellänge und Handling des Deckels. Zusätzlich bewerten wir Verarbeitung, Kalkfilter und Garantie.",
     "expertiseTitle": "Unsere Testmethodik",
     "values": {
       "quality": {
         "title": "Qualität",
-        "description": "Wir empfehlen nur Toaster mit gleichmäßiger Bräunung und solider Verarbeitung."
+        "description": "Wir empfehlen nur Wasserkocher mit stabiler Verarbeitung, präzisen Temperaturen und sicherer Abschaltung."
       },
       "trust": {
         "title": "Transparenz",
-        "description": "Jedes Gerät erhält nachvollziehbare Messwerte und Bildbelege."
+        "description": "Jedes Gerät erhält nachvollziehbare Messwerte, Fotos und Temperaturkurven."
       },
       "customerFirst": {
         "title": "Leser im Fokus",
@@ -316,7 +316,7 @@
       },
       "innovation": {
         "title": "Innovation",
-        "description": "Wir verfolgen Trends wie smarte Displays, App-Steuerung und neue Beschichtungen."
+        "description": "Wir verfolgen Trends wie smarte Displays, App-Steuerung, Warmhalteprogramme und leise Kochtechnologien."
       }
     },
     "valuesTitle": "Unsere Werte",
@@ -326,41 +326,41 @@
     "language": "de",
     "locale": "de-DE",
     "site": {
-      "name": "Produkttests Toaster",
-      "description": "Unabhängige Tests, Vergleiche und Angebote für Toaster aller Klassen.",
-      "url": "https://produkttests-toaster.de",
+      "name": "Produkttests Wasserkocher",
+      "description": "Unabhängige Tests, Vergleiche und Angebote für Wasserkocher aller Klassen.",
+      "url": "https://produkttests-wasserkocher.de",
       "logo": "/logo.png",
       "favicon": "/favicon.ico"
     },
     "seo": {
-      "defaultTitle": "Toaster Tests & Vergleiche 2025",
-      "titleTemplate": "%s | Produkttests Toaster",
-      "defaultDescription": "Finde den besten Toaster für deine Küche: Messwerte, Praxisberichte und aktuelle Preise.",
+      "defaultTitle": "Wasserkocher Tests & Vergleiche 2025",
+      "titleTemplate": "%s | Produkttests Wasserkocher",
+      "defaultDescription": "Finde den besten Wasserkocher für deine Küche: Messwerte, Praxisberichte und aktuelle Preise.",
       "keywords": [
-        "Toaster Test",
-        "bester Toaster",
-        "Langschlitz Toaster",
-        "2 Scheiben Toaster",
-        "Countdown Toaster",
-        "Retro Toaster",
-        "Toaster mit Bagel Funktion",
-        "smarter Toaster"
+        "Wasserkocher Test",
+        "bester Wasserkocher",
+        "Wasserkocher Temperaturwahl",
+        "leiser Wasserkocher",
+        "Glas Wasserkocher",
+        "Edelstahl Wasserkocher",
+        "Wasserkocher mit Warmhaltefunktion",
+        "schneller Wasserkocher"
       ],
-      "ogImage": "/og-image-toaster.jpg"
+      "ogImage": "/og-image-wasserkocher.jpg"
     },
     "business": {
-      "email": "service@produkttests-toaster.de",
+      "email": "service@produkttests-wasserkocher.de",
       "phone": "+49 30 1234 5678",
       "whatsapp": "+49 151 2345 6789",
       "address": "Giesebrechtstraße 18, 10629 Berlin, Deutschland",
       "socialMedia": {
-        "facebook": "https://facebook.com/produkttests.toaster",
-        "instagram": "https://instagram.com/produkttests.toaster",
+        "facebook": "https://facebook.com/produkttests.wasserkocher",
+        "instagram": "https://instagram.com/produkttests.wasserkocher",
         "twitter": ""
       }
     },
     "affiliate": {
-      "amazonTag": "produktteststoaster-21",
+      "amazonTag": "produkttestswasserkocher-21",
       "disclaimer": "Als Amazon-Partner verdienen wir an qualifizierten Verkäufen."
     }
   },
@@ -368,8 +368,8 @@
     "id": "author",
     "name": "Lena Hoffmann",
     "title": "Küchengeräte-Redakteurin",
-    "bio": "Ich teste seit über 8 Jahren Toaster, Wasserkocher und Kaffeemaschinen für deutsche Food-Magazine. Auf {domainName} teile ich Messwerte, Praxistests und Tipps für perfekten Toast.",
-    "expertise": "Küchengeräte, Elektrotechnik, Frühstücksrezepte",
+    "bio": "Ich teste seit über 8 Jahren Wasserkocher, Kaffeemaschinen und Küchenhelfer für deutsche Food-Magazine. Auf {domainName} teile ich Messwerte, Praxistests und Tipps für perfektes Heißwasser.",
+    "expertise": "Küchengeräte, Elektrotechnik, Tee- & Kaffeezubereitung",
     "experience": "8+ Jahre Erfahrung",
     "image": "author-lena.png"
   }

@@ -1,0 +1,42 @@
+{
+  "productId": "B000NB3R6K",
+  "name": "Casio A164WA-1VES",
+  "slug": "casio-a164wa-1ves",
+  "description": "",
+  "shortDescription": "Casio A164WA-1VES",
+  "price": "35,90",
+  "compareAtPrice": 41,
+  "images": [
+    "https://images-na.ssl-images-amazon.com/images/G/01/x-locale/common/grey-pixel.gif"
+  ],
+  "videos": [],
+  "category": "Retro & Vintage Wasserkocher",
+  "tags": [
+    "besuche den casio-store",
+    "retro & vintage wasserkocher"
+  ],
+  "amazonUrl": "https://amazon.de/dp/B000NB3R6K/?tag=clickclickh0b-21",
+  "amazonASIN": "B000NB3R6K",
+  "affiliateId": "clickclickh0b-21",
+  "originalAmazonTitle": "Casio A164WA-1VES",
+  "amazonPrice": "35,90€",
+  "amazonRating": 4.5,
+  "amazonReviewCount": 4055,
+  "brand": "Besuche den Casio-Store",
+  "seo": {
+    "title": "",
+    "description": "",
+    "keywords": []
+  },
+  "reviews": {
+    "averageRating": 4.5,
+    "totalReviews": 4055,
+    "breakdown": {
+      "5": 60,
+      "4": 25,
+      "3": 10,
+      "2": 3,
+      "1": 2
+    }
+  }
+}

@@ -1,197 +1,191 @@
 [
   {
-    "slug": "toaster-nach-typ",
+    "slug": "wasserkocher-nach-typ",
     "name": "Nach Typ",
     "categoryNameCanonical": "Nach Typ",
-    "description": "Finden Sie den perfekten Toaster-Typ für Ihre Bedürfnisse, von klassischen Modellen bis hin zu multifunktionalen Geräten.",
+    "description": "Wählen Sie den Wasserkocher-Typ, der Ihren Bedürfnissen entspricht, von Standardmodellen bis zu speziellen Reise- oder Teekochern.",
     "subcategories": [
       {
-        "slug": "langschlitz-toaster",
-        "name": "Langschlitz-Toaster",
-        "categoryNameCanonical": "Langschlitz-Toaster",
-        "description": "Ideal für große Brotscheiben, Baguettes oder Bauernbrot. Gleichmäßige Bräunung über die gesamte Länge."
+        "slug": "elektrische-wasserkocher",
+        "name": "Elektrische Wasserkocher",
+        "categoryNameCanonical": "Elektrische Wasserkocher",
+        "description": "Klassische elektrische Wasserkocher für den täglichen Gebrauch zum schnellen Erhitzen von Wasser."
       },
       {
-        "slug": "2-schlitz-toaster",
-        "name": "2-Schlitz-Toaster",
-        "categoryNameCanonical": "2-Schlitz-Toaster",
-        "description": "Der klassische Toaster für kleine Haushalte und Singles. Kompakt und effizient für den täglichen Gebrauch."
+        "slug": "teekocher-mit-siebeinsatz",
+        "name": "Teekocher mit Siebeinsatz",
+        "categoryNameCanonical": "Teekocher mit Siebeinsatz",
+        "description": "Kombinierte Wasser- und Teekocher mit integriertem Teesieb für die perfekte Teezubereitung."
       },
       {
-        "slug": "4-schlitz-toaster",
-        "name": "4-Schlitz-Toaster",
-        "categoryNameCanonical": "4-Schlitz-Toaster",
-        "description": "Perfekt für Familien oder den großen Frühstückshunger. Toasten Sie bis zu vier Scheiben gleichzeitig."
+        "slug": "reise-wasserkocher",
+        "name": "Reise-Wasserkocher",
+        "categoryNameCanonical": "Reise-Wasserkocher",
+        "description": "Kompakte und leichte Wasserkocher, ideal für unterwegs, Camping oder das Büro."
       },
       {
-        "slug": "toaster-mit-backofenfunktion",
-        "name": "Toaster mit Backofenfunktion",
-        "categoryNameCanonical": "Toaster mit Backofenfunktion",
-        "description": "Kombigeräte, die toasten, backen und grillen können. Eine platzsparende Alternative zum herkömmlichen Backofen."
+        "slug": "kabellose-wasserkocher",
+        "name": "Kabellose Wasserkocher",
+        "categoryNameCanonical": "Kabellose Wasserkocher",
+        "description": "Praktische Wasserkocher mit 360°-Basisstation für einfaches Anheben und Abstellen ohne Kabel."
       },
       {
-        "slug": "bagel-toaster",
-        "name": "Bagel-Toaster",
-        "categoryNameCanonical": "Bagel-Toaster",
-        "description": "Spezielle Toaster mit einseitiger Bräunungsfunktion, perfekt für aufgeschnittene Bagels und Brötchen."
+        "slug": "flachkessel-wasserkocher",
+        "name": "Flötenkessel & Wasserkessel",
+        "categoryNameCanonical": "Flötenkessel & Wasserkessel",
+        "description": "Traditionelle Wasserkessel für den Herd, geeignet für Gas, Elektro und Induktion."
       },
       {
-        "slug": "sandwich-toaster",
-        "name": "Sandwich-Toaster",
-        "categoryNameCanonical": "Sandwich-Toaster",
-        "description": "Für die Zubereitung von warmen, knusprigen Sandwiches. Oft mit austauschbaren Platten."
+        "slug": "glas-wasserkocher",
+        "name": "Glas-Wasserkocher",
+        "categoryNameCanonical": "Glas-Wasserkocher",
+        "description": "Moderne Wasserkocher aus Glas, oft mit LED-Beleuchtung, für einen visuellen Akzent in Ihrer Küche."
       },
       {
-        "slug": "camping-toaster",
-        "name": "Camping-Toaster",
-        "categoryNameCanonical": "Camping-Toaster",
-        "description": "Kompakte und oft stromlose Toaster-Aufsätze für den Einsatz auf Gaskochern beim Campen."
+        "slug": "edelstahl-wasserkocher",
+        "name": "Edelstahl-Wasserkocher",
+        "categoryNameCanonical": "Edelstahl-Wasserkocher",
+        "description": "Robuste und langlebige Wasserkocher aus hochwertigem Edelstahl, rostfrei und leicht zu reinigen."
+      },
+      {
+        "slug": "keramik-wasserkocher",
+        "name": "Keramik-Wasserkocher",
+        "categoryNameCanonical": "Keramik-Wasserkocher",
+        "description": "Stilvolle Wasserkocher aus Keramik, die das Wasser lange warm halten und ein besonderes Design bieten."
       }
     ]
   },
   {
-    "slug": "toaster-nach-kapazitaet-groesse",
-    "name": "Nach Kapazität & Größe",
-    "categoryNameCanonical": "Nach Kapazität & Größe",
-    "description": "Wählen Sie die richtige Größe und Kapazität Ihres Toasters, passend für Ihre Küche und Ihre Gewohnheiten.",
+    "slug": "wasserkocher-nach-fassungsvermoegen",
+    "name": "Nach Fassungsvermögen",
+    "categoryNameCanonical": "Nach Fassungsvermögen",
+    "description": "Finden Sie die richtige Größe für Ihren Haushalt. Das Fassungsvermögen ist entscheidend für die Wassermenge, die Sie auf einmal kochen können.",
     "subcategories": [
       {
-        "slug": "toaster-fuer-2-scheiben",
-        "name": "Toaster für 2 Scheiben",
-        "categoryNameCanonical": "Toaster für 2 Scheiben",
-        "description": "Standardgröße für die meisten Haushalte, ideal für den täglichen Bedarf."
+        "slug": "wasserkocher-bis-0-8-liter",
+        "name": "Wasserkocher bis 0,8 Liter",
+        "categoryNameCanonical": "Wasserkocher bis 0,8 Liter",
+        "description": "Kleine und kompakte Wasserkocher, perfekt für Singles, Reisen oder kleine Küchen."
       },
       {
-        "slug": "toaster-fuer-4-scheiben",
-        "name": "Toaster für 4 Scheiben",
-        "categoryNameCanonical": "Toaster für 4 Scheiben",
-        "description": "Hohe Kapazität für Familien, Wohngemeinschaften oder alle, die schnell viele Toasts zubereiten möchten."
+        "slug": "wasserkocher-1-liter",
+        "name": "Wasserkocher 1 Liter",
+        "categoryNameCanonical": "Wasserkocher 1 Liter",
+        "description": "Standardgröße für kleine Haushalte, ideal für die Zubereitung von etwa 4 Tassen."
       },
       {
-        "slug": "xl-toaster",
-        "name": "XL Toaster",
-        "categoryNameCanonical": "XL Toaster",
-        "description": "Große Toaster mit extra langen oder breiten Schlitzen für spezielle Brotsorten."
-      },
-      {
-        "slug": "kompakt-toaster",
-        "name": "Kompakt-Toaster",
-        "categoryNameCanonical": "Kompakt-Toaster",
-        "description": "Platzsparende Modelle, ideal für kleine Küchen, Wohnmobile oder das Büro."
-      },
-      {
-        "slug": "toaster-mit-breiten-schlitzen",
-        "name": "Toaster mit breiten Schlitzen",
-        "categoryNameCanonical": "Toaster mit breiten Schlitzen",
-        "description": "Entwickelt für dicke Brotscheiben, Bagels, Waffeln oder englische Muffins."
+        "slug": "wasserkocher-ueber-1-8-liter",
+        "name": "Wasserkocher über 1,8 Liter",
+        "categoryNameCanonical": "Wasserkocher über 1,8 Liter",
+        "description": "Extra große Wasserkocher für Büros, große Familien oder besondere Anlässe."
       }
     ]
   },
   {
-    "slug": "toaster-nach-material",
+    "slug": "wasserkocher-nach-material",
     "name": "Nach Material",
     "categoryNameCanonical": "Nach Material",
-    "description": "Entdecken Sie Toaster aus verschiedenen Materialien, die zu Ihrem Küchenstil passen.",
+    "description": "Das Material beeinflusst nicht nur das Aussehen, sondern auch die Haltbarkeit und den Geschmack. Wählen Sie zwischen Edelstahl, Glas, Kunststoff und mehr.",
     "subcategories": [
       {
-        "slug": "edelstahl-toaster",
-        "name": "Edelstahl-Toaster",
-        "categoryNameCanonical": "Edelstahl-Toaster",
-        "description": "Robuste, langlebige und hygienische Toaster in modernem Design. Oft mit Cromargan-Veredelung."
+        "slug": "wasserkocher-aus-edelstahl",
+        "name": "Wasserkocher aus Edelstahl",
+        "categoryNameCanonical": "Wasserkocher aus Edelstahl",
+        "description": "Langlebige und hygienische Wasserkocher aus rostfreiem Edelstahl, oft mit gebürsteter oder polierter Oberfläche."
       },
       {
-        "slug": "kunststoff-toaster",
-        "name": "Kunststoff-Toaster",
-        "categoryNameCanonical": "Kunststoff-Toaster",
-        "description": "Leichte und oft farbenfrohe Toaster, deren Gehäuse kühl bleibt (Cool-Touch)."
+        "slug": "wasserkocher-aus-glas",
+        "name": "Wasserkocher aus Glas",
+        "categoryNameCanonical": "Wasserkocher aus Glas",
+        "description": "Elegante Wasserkocher aus Borosilikatglas, die einen klaren Blick auf das kochende Wasser ermöglichen."
       },
       {
-        "slug": "chrom-toaster",
-        "name": "Chrom-Toaster",
-        "categoryNameCanonical": "Chrom-Toaster",
-        "description": "Toaster mit glänzender Chrom-Oberfläche für einen eleganten Retro- oder modernen Look."
+        "slug": "wasserkocher-aus-kunststoff",
+        "name": "Wasserkocher aus Kunststoff",
+        "categoryNameCanonical": "Wasserkocher aus Kunststoff",
+        "description": "Leichte und oft preisgünstige Wasserkocher in vielen verschiedenen Farben und Designs."
       },
       {
-        "slug": "aluminium-toaster",
-        "name": "Aluminium-Toaster",
-        "categoryNameCanonical": "Aluminium-Toaster",
-        "description": "Leichte und dennoch stabile Toaster mit hochwertiger Optik und guter Wärmeleitung."
+        "slug": "wasserkocher-aus-keramik",
+        "name": "Wasserkocher aus Keramik",
+        "categoryNameCanonical": "Wasserkocher aus Keramik",
+        "description": "Dekorative Wasserkocher, die an traditionelle Teekannen erinnern und oft geschmacksneutral sind."
       },
       {
-        "slug": "toaster-mit-bambus-elementen",
-        "name": "Toaster mit Bambus-Elementen",
-        "categoryNameCanonical": "Toaster mit Bambus-Elementen",
-        "description": "Toaster mit Design-Akzenten aus nachhaltigem Bambus für eine natürliche Küchenatmosphäre."
+        "slug": "wasserkocher-aus-aluminium",
+        "name": "Wasserkocher aus Aluminium",
+        "categoryNameCanonical": "Wasserkocher aus Aluminium",
+        "description": "Leichte Wasserkocher, die sich schnell aufheizen. Ideal für Camping oder den mobilen Einsatz."
       },
       {
-        "slug": "glas-toaster",
-        "name": "Glas-Toaster",
-        "categoryNameCanonical": "Glas-Toaster",
-        "description": "Moderne Toaster mit Glaswänden, durch die Sie den Bräunungsvorgang beobachten können."
+        "slug": "wasserkocher-mit-chrom-elementen",
+        "name": "Wasserkocher mit Chrom-Elementen",
+        "categoryNameCanonical": "Wasserkocher mit Chrom-Elementen",
+        "description": "Wasserkocher mit glänzenden Chrom-Akzenten für ein modernes und hochwertiges Erscheinungsbild."
       }
     ]
   },
   {
-    "slug": "toaster-nach-preis",
+    "slug": "wasserkocher-nach-preis",
     "name": "Nach Preis",
     "categoryNameCanonical": "Nach Preis",
-    "description": "Finden Sie einen Toaster, der in Ihr Budget passt. Preisklassen von günstig bis premium.",
+    "description": "Filtern Sie Wasserkocher nach Ihrem Budget. Finden Sie alles von preiswerten Basismodellen bis hin zu Premium-Designgeräten.",
     "subcategories": [
       {
-        "slug": "toaster-unter-30-euro",
-        "name": "Toaster unter 30€",
-        "categoryNameCanonical": "Toaster unter 30€",
-        "description": "Günstige Einsteigermodelle mit Basisfunktionen für preisbewusste Käufer.",
+        "slug": "wasserkocher-unter-30-euro",
+        "name": "Wasserkocher unter 30€",
+        "categoryNameCanonical": "Wasserkocher unter 30€",
+        "description": "Entdecken Sie günstige und funktionale Wasserkocher für den kleinen Geldbeutel.",
         "priceRange": {
           "lowPrice": 0,
           "highPrice": 3000
         }
       },
       {
-        "slug": "toaster-30-50-euro",
-        "name": "Toaster 30€-50€",
-        "categoryNameCanonical": "Toaster 30€-50€",
-        "description": "Solide Mittelklasse-Toaster mit gutem Preis-Leistungs-Verhältnis und zusätzlichen Funktionen.",
+        "slug": "wasserkocher-30-50-euro",
+        "name": "Wasserkocher 30€-50€",
+        "categoryNameCanonical": "Wasserkocher 30€-50€",
+        "description": "Finden Sie Wasserkocher mit gutem Preis-Leistungs-Verhältnis und zusätzlichen Funktionen.",
         "priceRange": {
           "lowPrice": 3000,
           "highPrice": 5000
         }
       },
       {
-        "slug": "toaster-50-75-euro",
-        "name": "Toaster 50€-75€",
-        "categoryNameCanonical": "Toaster 50€-75€",
-        "description": "Hochwertige Modelle von bekannten Marken mit verbesserter Leistung und Design.",
+        "slug": "wasserkocher-50-80-euro",
+        "name": "Wasserkocher 50€-80€",
+        "categoryNameCanonical": "Wasserkocher 50€-80€",
+        "description": "Stöbern Sie in einer Auswahl von Marken-Wasserkochern mit erweiterten Funktionen und hochwertigen Materialien.",
         "priceRange": {
           "lowPrice": 5000,
-          "highPrice": 7500
+          "highPrice": 8000
         }
       },
       {
-        "slug": "toaster-75-150-euro",
-        "name": "Toaster 75€-150€",
-        "categoryNameCanonical": "Toaster 75€-150€",
-        "description": "Premium-Toaster mit erstklassiger Verarbeitung, Design und erweiterten Funktionen.",
+        "slug": "wasserkocher-80-150-euro",
+        "name": "Wasserkocher 80€-150€",
+        "categoryNameCanonical": "Wasserkocher 80€-150€",
+        "description": "Entdecken Sie Premium-Wasserkocher mit präziser Temperatureinstellung und besonderen Designs.",
         "priceRange": {
-          "lowPrice": 7500,
+          "lowPrice": 8000,
           "highPrice": 15000
         }
       },
       {
-        "slug": "toaster-150-250-euro",
-        "name": "Toaster 150€-250€",
-        "categoryNameCanonical": "Toaster 150€-250€",
-        "description": "Design-Ikonen und High-End-Toaster für höchste Ansprüche an Ästhetik und Funktionalität.",
+        "slug": "wasserkocher-150-250-euro",
+        "name": "Wasserkocher 150€-250€",
+        "categoryNameCanonical": "Wasserkocher 150€-250€",
+        "description": "Hochwertige Design-Wasserkocher von Top-Marken für höchste Ansprüche an Funktion und Ästhetik.",
         "priceRange": {
           "lowPrice": 15000,
           "highPrice": 25000
         }
       },
       {
-        "slug": "toaster-ueber-250-euro",
-        "name": "Toaster über 250€",
-        "categoryNameCanonical": "Toaster über 250€",
-        "description": "Exklusive Luxus-Toaster mit professioneller Leistung und außergewöhnlichem Design.",
+        "slug": "wasserkocher-ueber-250-euro",
+        "name": "Wasserkocher über 250€",
+        "categoryNameCanonical": "Wasserkocher über 250€",
+        "description": "Exklusive Luxus-Wasserkocher und High-End-Modelle mit einzigartigen Merkmalen und außergewöhnlichem Design.",
         "priceRange": {
           "lowPrice": 25000,
           "highPrice": null
@@ -200,276 +194,282 @@
     ]
   },
   {
-    "slug": "toaster-nach-funktionen",
+    "slug": "wasserkocher-nach-funktionen",
     "name": "Nach Funktionen",
     "categoryNameCanonical": "Nach Funktionen",
-    "description": "Wählen Sie Ihren Toaster nach spezifischen Funktionen aus, die Ihnen den Alltag erleichtern.",
+    "description": "Wählen Sie Ihren Wasserkocher basierend auf intelligenten und praktischen Funktionen, die den Alltag erleichtern.",
     "subcategories": [
       {
-        "slug": "toaster-mit-broetchenaufsatz",
-        "name": "Toaster mit Brötchenaufsatz",
-        "categoryNameCanonical": "Toaster mit Brötchenaufsatz",
-        "description": "Zum Aufbacken von Brötchen, Croissants und anderen Backwaren."
+        "slug": "wasserkocher-mit-temperatureinstellung",
+        "name": "Wasserkocher mit Temperatureinstellung",
+        "categoryNameCanonical": "Wasserkocher mit Temperatureinstellung",
+        "description": "Perfekt für Tee- und Kaffeeliebhaber. Erhitzen Sie Wasser gradgenau auf die gewünschte Temperatur."
       },
       {
-        "slug": "toaster-mit-auftaufunktion",
-        "name": "Toaster mit Auftaufunktion",
-        "categoryNameCanonical": "Toaster mit Auftaufunktion",
-        "description": "Taut gefrorenes Brot schonend auf und bräunt es anschließend in einem Durchgang."
+        "slug": "wasserkocher-mit-warmhaltefunktion",
+        "name": "Wasserkocher mit Warmhaltefunktion",
+        "categoryNameCanonical": "Wasserkocher mit Warmhaltefunktion",
+        "description": "Hält das Wasser nach dem Kochen für eine bestimmte Zeit auf der gewünschten Temperatur."
       },
       {
-        "slug": "toaster-mit-digitalanzeige",
-        "name": "Toaster mit Digitalanzeige",
-        "categoryNameCanonical": "Toaster mit Digitalanzeige",
-        "description": "Zeigt die verbleibende Röstzeit oder die gewählte Bräunungsstufe an."
+        "slug": "wasserkocher-mit-kalkfilter",
+        "name": "Wasserkocher mit Kalkfilter",
+        "categoryNameCanonical": "Wasserkocher mit Kalkfilter",
+        "description": "Ausgestattet mit einem herausnehmbaren und waschbaren Filter, um Kalkablagerungen im Wasser zu reduzieren."
       },
       {
-        "slug": "smarte-toaster",
-        "name": "Smarte Toaster",
-        "categoryNameCanonical": "Smarte Toaster",
-        "description": "Steuerbar per App oder Sprachassistent wie Alexa für den perfekt getimten Toast."
+        "slug": "wasserkocher-mit-led-beleuchtung",
+        "name": "Wasserkocher mit LED-Beleuchtung",
+        "categoryNameCanonical": "Wasserkocher mit LED-Beleuchtung",
+        "description": "Modelle mit integrierter Beleuchtung, die während des Kochvorgangs für einen stilvollen Effekt sorgt."
       },
       {
-        "slug": "toaster-mit-bagelfunktion",
-        "name": "Toaster mit Bagelfunktion",
-        "categoryNameCanonical": "Toaster mit Bagelfunktion",
-        "description": "Bräunt die Schnittfläche des Bagels, während die Außenseite nur erwärmt wird."
+        "slug": "smart-wasserkocher-mit-app-steuerung",
+        "name": "Smart-Wasserkocher mit App-Steuerung",
+        "categoryNameCanonical": "Smart-Wasserkocher mit App-Steuerung",
+        "description": "Steuern Sie Ihren Wasserkocher bequem per Smartphone-App oder Sprachassistenten wie Alexa."
       },
       {
-        "slug": "toaster-mit-touch-bedienung",
-        "name": "Toaster mit Touch-Bedienung",
-        "categoryNameCanonical": "Toaster mit Touch-Bedienung",
-        "description": "Moderne Toaster mit intuitiven Touch-Bedienelementen statt klassischer Knöpfe."
+        "slug": "wasserkocher-mit-abschaltautomatik",
+        "name": "Wasserkocher mit Abschaltautomatik",
+        "categoryNameCanonical": "Wasserkocher mit Abschaltautomatik",
+        "description": "Sicherheitsfunktion, die das Gerät automatisch ausschaltet, sobald das Wasser kocht."
       },
       {
-        "slug": "toaster-mit-herausnehmbarer-kruemelschublade",
-        "name": "Toaster mit herausnehmbarer Krümelschublade",
-        "categoryNameCanonical": "Toaster mit herausnehmbarer Krümelschublade",
-        "description": "Für eine einfache und schnelle Reinigung des Geräts."
+        "slug": "wasserkocher-akkubetrieben",
+        "name": "Wasserkocher akkubetrieben",
+        "categoryNameCanonical": "Wasserkocher akkubetrieben",
+        "description": "Tragbare, batteriebetriebene Wasserkocher für den Einsatz ohne direkten Stromanschluss."
       },
       {
-        "slug": "toaster-mit-warmhaltefunktion",
-        "name": "Toaster mit Warmhaltefunktion",
-        "categoryNameCanonical": "Toaster mit Warmhaltefunktion",
-        "description": "Hält den fertigen Toast warm, ohne ihn weiter zu bräunen."
+        "slug": "wasserkocher-mit-abnehmbarem-deckel",
+        "name": "Wasserkocher mit abnehmbarem Deckel",
+        "categoryNameCanonical": "Wasserkocher mit abnehmbarem Deckel",
+        "description": "Modelle mit vollständig abnehmbarem Deckel für einfaches Befüllen und Reinigen."
       }
     ]
   },
   {
-    "slug": "toaster-nach-marke",
+    "slug": "wasserkocher-nach-marke",
     "name": "Nach Marke",
     "categoryNameCanonical": "Nach Marke",
-    "description": "Stöbern Sie durch das Toaster-Sortiment der beliebtesten und meistgesuchten Marken.",
+    "description": "Kaufen Sie Wasserkocher von führenden und beliebten Marken. Finden Sie Ihr Lieblingsmodell von Herstellern wie WMF, Smeg, Bosch und vielen mehr.",
     "subcategories": [
       {
-        "slug": "tefal-toaster",
-        "name": "Tefal Toaster",
-        "categoryNameCanonical": "Tefal Toaster",
-        "description": "Entdecken Sie innovative und benutzerfreundliche Toaster von Tefal."
+        "slug": "wmf-wasserkocher",
+        "name": "Wmf Wasserkocher",
+        "categoryNameCanonical": "Wmf Wasserkocher",
+        "description": "Entdecken Sie hochwertige Edelstahl-Wasserkocher von WMF, bekannt für Qualität und Langlebigkeit."
       },
       {
-        "slug": "smeg-toaster",
-        "name": "Smeg Toaster",
-        "categoryNameCanonical": "Smeg Toaster",
-        "description": "Kultige Design-Toaster im Retro-Stil der 50er Jahre in vielen verschiedenen Farben."
+        "slug": "smeg-wasserkocher",
+        "name": "Smeg Wasserkocher",
+        "categoryNameCanonical": "Smeg Wasserkocher",
+        "description": "Kultige Retro-Design-Wasserkocher im 50er-Jahre-Stil in einer Vielzahl von Farben."
       },
       {
-        "slug": "bosch-toaster",
-        "name": "Bosch Toaster",
-        "categoryNameCanonical": "Bosch Toaster",
-        "description": "Zuverlässige und langlebige Toaster mit bewährter Bosch-Qualität."
+        "slug": "bosch-wasserkocher",
+        "name": "Bosch Wasserkocher",
+        "categoryNameCanonical": "Bosch Wasserkocher",
+        "description": "Zuverlässige und innovative Wasserkocher von Bosch für den täglichen Gebrauch."
       },
       {
-        "slug": "philips-toaster",
-        "name": "Philips Toaster",
-        "categoryNameCanonical": "Philips Toaster",
-        "description": "Moderne Toaster mit durchdachten Funktionen für ein perfektes Frühstück."
+        "slug": "lg-wasserkocher",
+        "name": "Lg Wasserkocher",
+        "categoryNameCanonical": "Lg Wasserkocher",
+        "description": "Moderne und technologisch fortschrittliche Wasserkocher von LG."
       },
       {
-        "slug": "lg-toaster",
-        "name": "Lg Toaster",
-        "categoryNameCanonical": "Lg Toaster",
-        "description": "Finden Sie Toaster der Marke LG, bekannt für innovative Elektronik."
+        "slug": "philips-wasserkocher",
+        "name": "Philips Wasserkocher",
+        "categoryNameCanonical": "Philips Wasserkocher",
+        "description": "Finden Sie eine breite Palette an Philips Wasserkochern, von Basismodellen bis zu Geräten mit Temperatureinstellung."
       },
       {
-        "slug": "wmf-toaster",
-        "name": "Wmf Toaster",
-        "categoryNameCanonical": "Wmf Toaster",
-        "description": "Hochwertige Toaster aus Cromargan® Edelstahl für Designliebhaber."
+        "slug": "braun-wasserkocher",
+        "name": "Braun Wasserkocher",
+        "categoryNameCanonical": "Braun Wasserkocher",
+        "description": "Wasserkocher von Braun, die durch ihr zeitloses Design und ihre einfache Handhabung überzeugen."
       },
       {
-        "slug": "braun-toaster",
-        "name": "Braun Toaster",
-        "categoryNameCanonical": "Braun Toaster",
-        "description": "Toaster, die durch zeitloses Design und einfache Bedienung überzeugen."
+        "slug": "alessi-wasserkocher",
+        "name": "Alessi Wasserkocher",
+        "categoryNameCanonical": "Alessi Wasserkocher",
+        "description": "Ikonische Design-Wasserkocher von Alessi, die Funktionalität und Kunst verbinden."
       },
       {
-        "slug": "severin-toaster",
-        "name": "Severin Toaster",
-        "categoryNameCanonical": "Severin Toaster",
-        "description": "Toaster mit einem hervorragenden Preis-Leistungs-Verhältnis aus deutscher Herstellung."
+        "slug": "aeg-wasserkocher",
+        "name": "Aeg Wasserkocher",
+        "categoryNameCanonical": "Aeg Wasserkocher",
+        "description": "Leistungsstarke und elegante Wasserkocher von AEG für die moderne Küche."
       },
       {
-        "slug": "siemens-toaster",
-        "name": "Siemens Toaster",
-        "categoryNameCanonical": "Siemens Toaster",
-        "description": "Leistungsstarke und innovative Toaster für die moderne Küche."
+        "slug": "bodum-wasserkocher",
+        "name": "Bodum Wasserkocher",
+        "categoryNameCanonical": "Bodum Wasserkocher",
+        "description": "Funktionale und stilvolle Wasserkocher von Bodum, oft aus Glas und Edelstahl gefertigt."
+      },
+      {
+        "slug": "clatronic-wasserkocher",
+        "name": "Clatronic Wasserkocher",
+        "categoryNameCanonical": "Clatronic Wasserkocher",
+        "description": "Preiswerte und praktische Wasserkocher von Clatronic in verschiedenen Designs."
+      },
+      {
+        "slug": "cosori-wasserkocher",
+        "name": "Cosori Wasserkocher",
+        "categoryNameCanonical": "Cosori Wasserkocher",
+        "description": "Beliebte Wasserkocher, oft mit präziser Temperatureinstellung für Barista-Qualität."
+      },
+      {
+        "slug": "kitchenaid-wasserkocher",
+        "name": "KitchenAid Wasserkocher",
+        "categoryNameCanonical": "KitchenAid Wasserkocher",
+        "description": "Hochwertige Wasserkocher im unverwechselbaren KitchenAid-Design und passenden Farben."
       }
     ]
   },
   {
-    "slug": "toaster-nach-stil-farbe",
-    "name": "Nach Stil & Farbe",
-    "categoryNameCanonical": "Nach Stil & Farbe",
-    "description": "Finden Sie den Toaster, der perfekt zu Ihrer Kücheneinrichtung passt.",
+    "slug": "wasserkocher-nach-stil",
+    "name": "Nach Stil",
+    "categoryNameCanonical": "Nach Stil",
+    "description": "Finden Sie einen Wasserkocher, der perfekt zu Ihrem Küchenstil passt, von Retro und Vintage bis hin zu modern und minimalistisch.",
     "subcategories": [
       {
-        "slug": "retro-toaster",
-        "name": "Retro Toaster",
-        "categoryNameCanonical": "Retro Toaster",
-        "description": "Toaster im Vintage- und 50er-Jahre-Look als farbenfroher Hingucker in Ihrer Küche."
+        "slug": "retro-vintage-wasserkocher",
+        "name": "Retro & Vintage Wasserkocher",
+        "categoryNameCanonical": "Retro & Vintage Wasserkocher",
+        "description": "Wasserkocher im Stil der 50er und 60er Jahre, oft in Pastellfarben und mit runden Formen."
       },
       {
-        "slug": "design-toaster",
-        "name": "Design Toaster",
-        "categoryNameCanonical": "Design Toaster",
-        "description": "Außergewöhnlich gestaltete Toaster, die Funktionalität mit Ästhetik verbinden."
+        "slug": "design-wasserkocher",
+        "name": "Design Wasserkocher",
+        "categoryNameCanonical": "Design Wasserkocher",
+        "description": "Ausgefallene und ästhetische Wasserkocher, die als Blickfang in Ihrer Küche dienen."
       },
       {
-        "slug": "schwarzer-toaster",
-        "name": "Schwarzer Toaster",
-        "categoryNameCanonical": "Schwarzer Toaster",
-        "description": "Elegante und zeitlose Toaster in Schwarz, matt oder glänzend."
+        "slug": "moderne-wasserkocher",
+        "name": "Moderne Wasserkocher",
+        "categoryNameCanonical": "Moderne Wasserkocher",
+        "description": "Minimalistische und schlichte Designs, oft aus Edelstahl oder Glas, für eine zeitgemäße Küche."
       },
       {
-        "slug": "weisser-toaster",
-        "name": "Weißer Toaster",
-        "categoryNameCanonical": "Weißer Toaster",
-        "description": "Klassische und schlichte Toaster in Weiß für eine helle und saubere Küchenoptik."
+        "slug": "altmodische-wasserkocher",
+        "name": "Altmodische Wasserkocher",
+        "categoryNameCanonical": "Altmodische Wasserkocher",
+        "description": "Klassische und traditionelle Modelle, die an alte Wasserkessel erinnern."
       },
       {
-        "slug": "roter-toaster",
-        "name": "Roter Toaster",
-        "categoryNameCanonical": "Roter Toaster",
-        "description": "Setzen Sie einen kräftigen Farbakzent in Ihrer Küche mit einem Toaster in Rot."
+        "slug": "schwarze-wasserkocher",
+        "name": "Schwarze Wasserkocher",
+        "categoryNameCanonical": "Schwarze Wasserkocher",
+        "description": "Elegante und zeitlose Wasserkocher in matten oder glänzenden Schwarztönen."
       },
       {
-        "slug": "blauer-toaster",
-        "name": "Blauer Toaster",
-        "categoryNameCanonical": "Blauer Toaster",
-        "description": "Toaster in verschiedenen Blautönen, von Pastell bis Marineblau."
+        "slug": "weisse-wasserkocher",
+        "name": "Weiße Wasserkocher",
+        "categoryNameCanonical": "Weiße Wasserkocher",
+        "description": "Helle und freundliche Wasserkocher, die sich nahtlos in jede Kücheneinrichtung einfügen."
       },
       {
-        "slug": "cremefarbener-toaster",
-        "name": "Cremefarbener Toaster",
-        "categoryNameCanonical": "Cremefarbener Toaster",
-        "description": "Toaster in warmen Creme-, Beige- und Elfenbeintönen für eine gemütliche Atmosphäre."
+        "slug": "cremefarbene-beige-wasserkocher",
+        "name": "Cremefarbene & Beige Wasserkocher",
+        "categoryNameCanonical": "Cremefarbene & Beige Wasserkocher",
+        "description": "Wasserkocher in warmen Creme- und Beigetönen für eine gemütliche Atmosphäre."
       },
       {
-        "slug": "gruener-toaster",
-        "name": "Grüner Toaster",
-        "categoryNameCanonical": "Grüner Toaster",
-        "description": "Frische Akzente mit Toastern in Mint-, Salbei- oder Apfelgrün."
-      },
-      {
-        "slug": "rosafarbener-toaster",
-        "name": "Rosafarbener Toaster",
-        "categoryNameCanonical": "Rosafarbener Toaster",
-        "description": "Charmante Toaster in Rosa, Altrosa oder Roségold."
-      },
-      {
-        "slug": "kupferfarbener-toaster",
-        "name": "Kupferfarbener Toaster",
-        "categoryNameCanonical": "Kupferfarbener Toaster",
-        "description": "Edle Toaster im Kupfer-Look für einen Hauch von Luxus in der Küche."
+        "slug": "bunte-wasserkocher",
+        "name": "Bunte Wasserkocher",
+        "categoryNameCanonical": "Bunte Wasserkocher",
+        "description": "Setzen Sie Farbakzente mit Wasserkochern in leuchtenden Farben wie Rot, Blau oder Grün."
       }
     ]
   },
   {
-    "slug": "toaster-nach-verwendung",
+    "slug": "wasserkocher-nach-verwendung",
     "name": "Nach Verwendung",
     "categoryNameCanonical": "Nach Verwendung",
-    "description": "Wählen Sie den passenden Toaster für jeden Anlass und jeden Haushalt.",
+    "description": "Spezielle Wasserkocher für jeden Anlass, egal ob für die Zubereitung von Babynahrung, für den Campingurlaub oder für das Büro.",
     "subcategories": [
       {
-        "slug": "toaster-fuer-die-familie",
-        "name": "Toaster für die Familie",
-        "categoryNameCanonical": "Toaster für die Familie",
-        "description": "4-Schlitz- oder Langschlitz-Toaster, um schnell Frühstück für alle zuzubereiten."
+        "slug": "wasserkocher-fuer-babynahrung",
+        "name": "Wasserkocher für Babynahrung",
+        "categoryNameCanonical": "Wasserkocher für Babynahrung",
+        "description": "Modelle mit präziser Temperatureinstellung (z.B. 40°C), ideal für die Zubereitung von Babyflaschen."
       },
       {
-        "slug": "toaster-fuer-singles",
-        "name": "Toaster für Singles",
-        "categoryNameCanonical": "Toaster für Singles",
-        "description": "Kompakte 2-Schlitz-Toaster, die wenig Platz beanspruchen und energieeffizient sind."
+        "slug": "wasserkocher-fuer-camping-und-auto",
+        "name": "Wasserkocher für Camping & Auto",
+        "categoryNameCanonical": "Wasserkocher für Camping & Auto",
+        "description": "Kompakte Wasserkocher mit 12V-Anschluss oder Akkubetrieb für den mobilen Einsatz."
       },
       {
-        "slug": "toaster-fuer-das-buero",
-        "name": "Toaster für das Büro",
-        "categoryNameCanonical": "Toaster für das Büro",
-        "description": "Robuste und einfach zu bedienende Toaster für die Gemeinschaftsküche im Büro."
+        "slug": "wasserkocher-fuer-das-buero",
+        "name": "Wasserkocher für das Büro",
+        "categoryNameCanonical": "Wasserkocher für das Büro",
+        "description": "Leise und schnelle Wasserkocher, perfekt für eine schnelle Tasse Tee oder Kaffee am Arbeitsplatz."
       },
       {
-        "slug": "toaster-fuer-wohnmobil-und-boot",
-        "name": "Toaster für Wohnmobil und Boot",
-        "categoryNameCanonical": "Toaster für Wohnmobil und Boot",
-        "description": "Kompakte Niedervolt-Toaster (12V) oder manuelle Aufsätze für den mobilen Einsatz."
+        "slug": "wasserkocher-fuer-teeliebhaber",
+        "name": "Wasserkocher für Teeliebhaber",
+        "categoryNameCanonical": "Wasserkocher für Teeliebhaber",
+        "description": "Geräte mit verschiedenen Temperaturstufen für grünen, schwarzen oder weißen Tee."
       },
       {
-        "slug": "toaster-fuer-gastronomie",
-        "name": "Toaster für Gastronomie",
-        "categoryNameCanonical": "Toaster für Gastronomie",
-        "description": "Professionelle Durchlauftoaster oder Hochleistungs-Schlitztoaster für den gewerblichen Gebrauch."
+        "slug": "wasserkocher-fuer-baristas",
+        "name": "Wasserkocher für Baristas",
+        "categoryNameCanonical": "Wasserkocher für Baristas",
+        "description": "Gooseneck-Wasserkocher (Schwanenhals) für präzises Aufgießen von Filterkaffee."
+      },
+      {
+        "slug": "wasserkocher-fuer-die-baustelle",
+        "name": "Wasserkocher für die Baustelle",
+        "categoryNameCanonical": "Wasserkocher für die Baustelle",
+        "description": "Besonders robuste und widerstandsfähige Wasserkocher für den anspruchsvollen Einsatz."
       }
     ]
   },
   {
-    "slug": "toaster-teile-und-zubehoer",
+    "slug": "wasserkocher-teile-und-zubehoer",
     "name": "Teile und Zubehör",
     "categoryNameCanonical": "Teile und Zubehör",
-    "description": "Finden Sie praktisches Zubehör und Ersatzteile, um die Lebensdauer und Funktionalität Ihres Toasters zu erweitern.",
+    "description": "Finden Sie hier Ersatzteile und praktisches Zubehör, um die Lebensdauer und Funktionalität Ihres Wasserkochers zu erhalten.",
     "subcategories": [
       {
-        "slug": "abdeckhauben-fuer-toaster",
-        "name": "Abdeckhauben für Toaster",
-        "categoryNameCanonical": "Abdeckhauben für Toaster",
-        "description": "Schützen Sie Ihren Toaster vor Staub und Schmutz, wenn er nicht in Gebrauch ist."
+        "slug": "entkalker-fuer-wasserkocher",
+        "name": "Entkalker für Wasserkocher",
+        "categoryNameCanonical": "Entkalker für Wasserkocher",
+        "description": "Spezielle Reiniger und Entkalker zur regelmäßigen Pflege und Entfernung von Kalkablagerungen."
       },
       {
-        "slug": "broetchenaufsaetze-fuer-toaster",
-        "name": "Brötchenaufsätze für Toaster",
-        "categoryNameCanonical": "Brötchenaufsätze für Toaster",
-        "description": "Universelle oder markenspezifische Aufsätze zum Aufbacken von Backwaren."
+        "slug": "ersatzfilter-fuer-wasserkocher",
+        "name": "Ersatzfilter für Wasserkocher",
+        "categoryNameCanonical": "Ersatzfilter für Wasserkocher",
+        "description": "Austauschbare Kalkfilter für verschiedene Marken und Modelle zur Sicherstellung der Wasserqualität."
       },
       {
-        "slug": "toaster-zangen",
-        "name": "Toaster-Zangen",
-        "categoryNameCanonical": "Toaster-Zangen",
-        "description": "Praktische Zangen aus Holz oder Bambus zum sicheren Entnehmen kleiner Toastscheiben."
+        "slug": "ersatzdeckel-fuer-wasserkocher",
+        "name": "Ersatzdeckel für Wasserkocher",
+        "categoryNameCanonical": "Ersatzdeckel für Wasserkocher",
+        "description": "Original-Ersatzdeckel, falls der Deckel Ihres Wasserkochers beschädigt wurde."
       },
       {
-        "slug": "toaster-taschen",
-        "name": "Toaster-Taschen",
-        "categoryNameCanonical": "Toaster-Taschen",
-        "description": "Wiederverwendbare Beutel zur Zubereitung von Sandwiches oder zum glutenfreien Toasten."
+        "slug": "basisstationen-fuer-wasserkocher",
+        "name": "Basisstationen für Wasserkocher",
+        "categoryNameCanonical": "Basisstationen für Wasserkocher",
+        "description": "Ersatz-Basisstationen mit Stromanschluss für kabellose Wasserkocher."
       },
       {
-        "slug": "kruemelschubladen-fuer-toaster",
-        "name": "Krümelschubladen für Toaster",
-        "categoryNameCanonical": "Krümelschubladen für Toaster",
-        "description": "Ersatz-Krümelschubladen für eine einfache Reinigung Ihres Toasters."
+        "slug": "abdeckungen-fuer-wasserkocher",
+        "name": "Abdeckungen für Wasserkocher",
+        "categoryNameCanonical": "Abdeckungen für Wasserkocher",
+        "description": "Schutzhüllen und Abdeckungen, um Ihren Wasserkocher vor Staub und Schmutz zu schützen."
       },
       {
-        "slug": "ersatzteile-fuer-toaster",
-        "name": "Ersatzteile für Toaster",
-        "categoryNameCanonical": "Ersatzteile für Toaster",
-        "description": "Finden Sie Ersatzteile wie Heizelemente oder Hebel für Ihr Toaster-Modell."
-      },
-      {
-        "slug": "reiniger-fuer-toaster",
-        "name": "Reiniger für Toaster",
-        "categoryNameCanonical": "Reiniger für Toaster",
-        "description": "Spezialreiniger und Bürsten für die Pflege von Edelstahl- und anderen Oberflächen."
+        "slug": "ablagen-und-untersetzer-fuer-wasserkocher",
+        "name": "Ablagen und Untersetzer für Wasserkocher",
+        "categoryNameCanonical": "Ablagen und Untersetzer für Wasserkocher",
+        "description": "Praktische Ablagen oder hitzebeständige Untersetzer für Ihre Teestation."
       }
     ]
   }

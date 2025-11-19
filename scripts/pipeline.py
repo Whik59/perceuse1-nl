@@ -109,20 +109,12 @@ def main():
     if not args.skip_data_clear:
         data_path = 'data'
         if os.path.exists(data_path):
-            print("🗑️  Clearing data folder...")
+            print("🗑️  Deleting entire data folder...")
             try:
-                # Remove all contents but keep the directory structure
-                for item in os.listdir(data_path):
-                    item_path = os.path.join(data_path, item)
-                    if os.path.isdir(item_path):
-                        shutil.rmtree(item_path)
-                        print(f"  ✅ Removed directory: {item}/")
-                    else:
-                        os.remove(item_path)
-                        print(f"  ✅ Removed file: {item}")
-                print("✅ Data folder cleared successfully")
+                shutil.rmtree(data_path)
+                print("✅ Data folder deleted successfully")
             except Exception as e:
-                print(f"⚠️  Warning: Could not fully clear data folder: {e}")
+                print(f"⚠️  Warning: Could not delete data folder: {e}")
                 print("   Continuing anyway...")
         else:
             print("📁 Data folder does not exist, will be created")

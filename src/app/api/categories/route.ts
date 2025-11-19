@@ -25,7 +25,7 @@ export async function GET() {
       headers: {
         'Cache-Control': 'public, s-maxage=300, stale-while-revalidate=3600', // Reduced from 1 hour to 5 minutes
         'CDN-Cache-Control': 'public, s-maxage=300',
-        'Vercel-CDN-Cache-Control': 'public, s-maxage=300',
+        'Cloudflare-CDN-Cache-Control': 'public, s-maxage=300',
         'X-Categories-Version': version, // Add version header for client-side cache invalidation
       }
     });

@@ -18,7 +18,7 @@ export const siteConfig = {
   // Legal Information
   legal: {
     lastUpdated: process.env.LEGAL_LAST_UPDATED || '15 januari 2024',
-    hostingProvider: process.env.HOSTING_PROVIDER || 'Vercel Inc.',
+    hostingProvider: process.env.HOSTING_PROVIDER || 'Cloudflare, Inc.',
     hostingAddress: process.env.HOSTING_ADDRESS || '340 S Lemon Ave #4133, Walnut, CA 91789, USA'
   },
   

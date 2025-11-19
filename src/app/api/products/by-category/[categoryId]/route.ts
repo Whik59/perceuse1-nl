@@ -178,7 +178,7 @@ export async function GET(
       headers: {
         'Cache-Control': 'public, s-maxage=1800, stale-while-revalidate=3600',
         'CDN-Cache-Control': 'public, s-maxage=3600',
-        'Vercel-CDN-Cache-Control': 'public, s-maxage=3600',
+        'Cloudflare-CDN-Cache-Control': 'public, s-maxage=3600',
       }
     });
   } catch (error) {
