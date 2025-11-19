@@ -139,12 +139,16 @@ To add a custom domain:
 - Build command MUST be set in dashboard
 - Without it, Cloudflare skips the build and looks for `.next/out` which doesn't exist yet
 
-### ❌ Error: "Output directory .next/out not found"
+### ❌ Error: "Output directory not found"
 **Solution:**
 
-**Important:** If Cloudflare Pages UI shows `/.next/out/` with leading/trailing slashes and you can't remove them, that's OK - Cloudflare handles this automatically.
+**Important:** With `output: 'export'`, Next.js creates `out` in the root directory, NOT `.next/out`!
 
-**The real issue:** The build isn't completing successfully, so `.next/out` never gets created.
+**In Cloudflare Pages dashboard:**
+- **Build output directory** should be: `out` (NOT `.next/out`)
+- If UI shows `/out/` with slashes, that's OK - Cloudflare handles it
+
+**The real issue:** The build isn't completing successfully, so `out` never gets created.
 
 **Check your build logs:**
 
