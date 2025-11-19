@@ -152,7 +152,7 @@ const SearchContent: React.FC = () => {
       });
       
       // Organize results by type
-      let results: SearchResult = {
+      const results: SearchResult = {
         categories: [],
         products: [],
         suggestions: []

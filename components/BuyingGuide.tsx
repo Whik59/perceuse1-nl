@@ -23,16 +23,18 @@ interface BuyingGuideProps {
 }
 
 const BuyingGuide: React.FC<BuyingGuideProps> = ({ title, sections }) => {
-  if (!sections || sections.length === 0) {
-    return null;
-  }
+  // Hooks must be called before any early returns
+  const [openSection, setOpenSection] = useState<number | null>(null);
 
   const getIcon = (index: number) => {
     const icons = [CheckCircle, Lightbulb, Target, Shield, TrendingUp];
     return icons[index % icons.length];
   };
 
-  const [openSection, setOpenSection] = useState<number | null>(null);
+  // Early return check after hooks
+  if (!sections || sections.length === 0) {
+    return null;
+  }
 
   const toggleSection = (index: number) => {
     setOpenSection(prev => (prev === index ? null : index));

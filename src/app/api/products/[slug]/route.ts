@@ -43,7 +43,7 @@ export async function GET(
     
     // Load the category-products mapping to find which categories contain this product
     // Use cache to avoid repeated file reads
-    let categoryIds: number[] = [];
+    const categoryIds: number[] = [];
     const categoryMapCacheKey = CACHE_KEYS.CATEGORY_PRODUCTS_MAP;
     let categoryProductsData: Record<string, string[]> = {};
     

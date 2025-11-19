@@ -82,24 +82,17 @@ export const getCategoryBySlug = (slug: string, includeUnpublished = false): Cat
   const cacheKey = CACHE_KEYS.CATEGORY_BY_SLUG(slug);
   const cached = memoryCache.get<Category>(cacheKey);
   if (cached) {
-    console.log('🔍 [DEBUG] getCategoryBySlug - Found in cache');
-    console.log('🔍 [DEBUG] getCategoryBySlug - Cached category.seo:', cached.seo);
-    console.log('🔍 [DEBUG] getCategoryBySlug - Cached category.seo?.title:', cached.seo?.title);
-    
     // If cached category doesn't have SEO data, reload it (cache might be stale)
     if (!cached.seo || !cached.seo.title) {
-      console.log('🔍 [DEBUG] getCategoryBySlug - Cached category missing SEO data, reloading...');
       // Clear cache and continue to reload
       memoryCache.delete(cacheKey);
     } else {
-    // Check publish status if not including unpublished
+      // Check publish status if not including unpublished
       if (!includeUnpublished && !isPublished()) {
-      return null;
+        return null;
+      }
+      return cached;
     }
-    return cached;
-    }
-  } else {
-    console.log('🔍 [DEBUG] getCategoryBySlug - Not in cache, loading fresh');
   }
 
   try {
@@ -148,7 +141,7 @@ export const getCategoryBySlug = (slug: string, includeUnpublished = false): Cat
     });
 
     // Find category by slug
-    let category = categories.find(cat => cat.slug === slug) || null;
+    const category = categories.find(cat => cat.slug === slug) || null;
     
     // Check publish status
     if (category && !includeUnpublished && !isPublished()) {
@@ -159,12 +152,9 @@ export const getCategoryBySlug = (slug: string, includeUnpublished = false): Cat
     if (category) {
       try {
         const categoriesDir = path.join(process.cwd(), 'data', 'categories');
-        console.log('🔍 [DEBUG] getCategoryBySlug - Looking for SEO data in:', categoriesDir);
-        console.log('🔍 [DEBUG] getCategoryBySlug - Category slug:', slug);
         
         if (fs.existsSync(categoriesDir)) {
           const files = fs.readdirSync(categoriesDir);
-          console.log('🔍 [DEBUG] getCategoryBySlug - Found', files.length, 'category JSON files');
           
           for (const file of files) {
             if (file.endsWith('.json')) {
@@ -176,22 +166,14 @@ export const getCategoryBySlug = (slug: string, includeUnpublished = false): Cat
                 const slugParts = slug.split('/');
                 const lastSlug = slugParts[slugParts.length - 1];
                 
-                console.log('🔍 [DEBUG] getCategoryBySlug - Checking file:', file);
-                console.log('🔍 [DEBUG] getCategoryBySlug - File slug:', individualCategoryData.slug);
-                console.log('🔍 [DEBUG] getCategoryBySlug - Looking for slug:', slug, 'or', lastSlug);
-                
                 if (individualCategoryData.slug === slug || 
                     individualCategoryData.slug === lastSlug ||
                     (individualCategoryData.categoryNameCanonical && 
                      individualCategoryData.categoryNameCanonical.toLowerCase().replace(/\s+/g, '-') === lastSlug)) {
                   
-                  console.log('🔍 [DEBUG] getCategoryBySlug - MATCH FOUND in file:', file);
-                  console.log('🔍 [DEBUG] getCategoryBySlug - SEO data:', individualCategoryData.seo);
-                  
                   // Merge SEO data from individual file into category
                   if (individualCategoryData.seo) {
                     category.seo = individualCategoryData.seo;
-                    console.log('🔍 [DEBUG] getCategoryBySlug - SEO title set to:', category.seo.title);
                   }
                   
                   // Also merge other useful fields if they exist
@@ -206,17 +188,14 @@ export const getCategoryBySlug = (slug: string, includeUnpublished = false): Cat
                 }
               } catch (fileError) {
                 // Skip invalid files
-                console.warn('🔍 [DEBUG] getCategoryBySlug - Error reading file:', file, fileError);
                 continue;
               }
             }
           }
-        } else {
-          console.warn('🔍 [DEBUG] getCategoryBySlug - Categories directory does not exist:', categoriesDir);
         }
       } catch (dirError) {
         // If directory doesn't exist or can't be read, just continue without SEO data
-        console.warn('🔍 [DEBUG] getCategoryBySlug - Could not load individual category file:', dirError);
+        // Silently fail - not critical
       }
     }
     

@@ -96,7 +96,7 @@ const ComparisonTable: React.FC<ComparisonTableProps> = ({ title, columns, produ
     
     if (column.toLowerCase().includes('prix')) {
       // Handle different price formats from the data
-      let priceValue = product.price || product.prix || '0';
+      const priceValue = product.price || product.prix || '0';
       
       // If it's already formatted with €, use it as is
       if (typeof priceValue === 'string' && priceValue.includes('€')) {

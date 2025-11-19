@@ -170,15 +170,12 @@ const CountdownTimer: React.FC<{ productIndex: number }> = ({ productIndex }) =>
 };
 
 const Top3Products: React.FC<Top3ProductsProps> = ({ title, products, categorySlug }) => {
-  if (!products || products.length === 0) {
-    return null;
-  }
-
   // Display up to 10 products for richer rankings while keeping the layout manageable
   const MAX_PRODUCTS = 10;
 
+  // All hooks must be called before any early returns
   const limitedProducts = useMemo(
-    () => products.slice(0, MAX_PRODUCTS),
+    () => products?.slice(0, MAX_PRODUCTS) || [],
     [products]
   );
 
@@ -215,6 +212,11 @@ const Top3Products: React.FC<Top3ProductsProps> = ({ title, products, categorySl
   // Use the title and description from the props, or fallback to localized strings
   const heroTitle = title || getString('topProducts.hero.title', { categoryName });
   const heroDescription = getString('topProducts.hero.description') || getString('categoryPage.hero.subtitle') || 'Comparatif expert, avis détaillés et meilleures offres vérifiées pour choisir le produit idéal.';
+
+  // Early return check after all hooks
+  if (!products || products.length === 0) {
+    return null;
+  }
 
   return (
     <div className="bg-white rounded-3xl shadow-xl border border-orange-200/80 overflow-hidden">
