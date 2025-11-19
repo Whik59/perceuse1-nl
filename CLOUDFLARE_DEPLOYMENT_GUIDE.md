@@ -29,20 +29,26 @@ This automatically:
 3. Connect your Git provider (GitHub, GitLab, or Bitbucket)
 4. Select your repository
 
-### Step 2: Configure Build Settings
+### Step 2: Configure Build Settings ⚠️ **IMPORTANT**
 
-**Build command:**
-```
-npm run build
-```
+**⚠️ CRITICAL:** You MUST configure these in the Cloudflare Pages dashboard:
 
-**Output directory:**
-```
-.next/out
-```
+1. After connecting your repo, you'll see **Build configuration**
+2. **Build command:**
+   ```
+   npm run build
+   ```
+3. **Build output directory:**
+   ```
+   .next/out
+   ```
+4. **Node.js version:**
+   - Select **Node.js 20** (or 18)
 
-**Node version:**
-- Select **Node.js 18** or **Node.js 20** (recommended: 20)
+**Why this is important:**
+- The `wrangler.toml` file I updated will help, but Cloudflare Pages dashboard settings take priority
+- If build command is not set in dashboard, Cloudflare will skip the build step
+- This is why you got the error: "No build command specified. Skipping build step."
 
 **Root directory (if needed):**
 - Leave empty if your `package.json` is in the root
