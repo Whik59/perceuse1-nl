@@ -29,26 +29,38 @@ This automatically:
 3. Connect your Git provider (GitHub, GitLab, or Bitbucket)
 4. Select your repository
 
-### Step 2: Configure Build Settings ⚠️ **IMPORTANT**
+### Step 2: Configure Build Settings ⚠️ **CRITICAL - DO THIS NOW**
 
-**⚠️ CRITICAL:** You MUST configure these in the Cloudflare Pages dashboard:
+**🚨 IMPORTANT:** Cloudflare Pages **CANNOT** read build commands from `wrangler.toml`!
+You **MUST** set the build command in the Cloudflare Pages dashboard.
 
-1. After connecting your repo, you'll see **Build configuration**
-2. **Build command:**
+**How to set it:**
+
+1. Go to your Cloudflare Pages project dashboard
+2. Click **Settings** → **Builds & deployments**
+3. Scroll to **Build configuration**
+4. Set these values:
+
+   **Build command:**
    ```
    npm run build
    ```
-3. **Build output directory:**
+   
+   **Build output directory:**
    ```
    .next/out
    ```
-4. **Node.js version:**
+   
+   **Node.js version:**
    - Select **Node.js 20** (or 18)
 
-**Why this is important:**
-- The `wrangler.toml` file I updated will help, but Cloudflare Pages dashboard settings take priority
-- If build command is not set in dashboard, Cloudflare will skip the build step
-- This is why you got the error: "No build command specified. Skipping build step."
+5. Click **Save**
+
+**Why this is critical:**
+- `wrangler.toml` only supports `pages_build_output_dir` (output directory)
+- `wrangler.toml` **does NOT support** build commands
+- If build command is not set in dashboard, you'll get: "No build command specified. Skipping build step."
+- This is why your deployment is failing!
 
 **Root directory (if needed):**
 - Leave empty if your `package.json` is in the root
@@ -108,10 +120,35 @@ To add a custom domain:
 
 ## Troubleshooting
 
+### ❌ Error: "No build command specified. Skipping build step"
+**This means:** Cloudflare Pages cannot find a build command.
+
+**Solution (REQUIRED):**
+1. Go to Cloudflare Pages dashboard → Your project → **Settings** → **Builds & deployments**
+2. Scroll to **Build configuration** section
+3. **Build command:** Enter `npm run build` (this is REQUIRED - cannot be in wrangler.toml!)
+4. **Build output directory:** Enter `.next/out`
+5. **Node.js version:** Select 20 (or 18)
+6. Click **Save**
+7. Go to **Deployments** tab and click **Retry deployment** (or push a new commit)
+
+**Why this happens:**
+- `wrangler.toml` does NOT support build commands
+- Build command MUST be set in dashboard
+- Without it, Cloudflare skips the build and looks for `.next/out` which doesn't exist yet
+
+### ❌ Error: "Output directory .next/out not found"
+**Solution:**
+- This happens when the build command doesn't run
+- Verify build command is set in dashboard (see above)
+- Check build logs to see if `npm run build` actually executed
+- The build must complete successfully to create `.next/out/`
+
 ### Build fails?
 - Check build logs in Cloudflare Dashboard
 - Verify Node version (use 18 or 20)
 - Ensure `package.json` has correct build script
+- Make sure `wrangler.toml` has `pages_build_command = "npm run build"` (I've already added this)
 
 ### Pages not loading?
 - Verify output directory is `.next/out`
