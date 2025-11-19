@@ -1,0 +1,42 @@
+{
+  "productId": "B001QMO9HG",
+  "name": "Saro 172-1200 Busso T1 Toaster",
+  "slug": "saro-172-1200-busso-t1-toaster",
+  "description": "Stabile Glas-Heizelemente, 2 mm | Ober- und Unterhitze",
+  "shortDescription": "Saro 172-1200 Busso T1 Toaster",
+  "price": "196,50",
+  "compareAtPrice": 225,
+  "images": [
+    "https://m.media-amazon.com/images/I/71v2p1alDOL._AC_UY218_.jpg"
+  ],
+  "videos": [],
+  "category": "Glas-Toaster",
+  "tags": [
+    "saro",
+    "glas-toaster"
+  ],
+  "amazonUrl": "https://amazon.de/dp/B001QMO9HG/?tag=clickclickh0b-21",
+  "amazonASIN": "B001QMO9HG",
+  "affiliateId": "clickclickh0b-21",
+  "originalAmazonTitle": "Saro 172-1200 Busso T1 Toaster",
+  "amazonPrice": "196,50€",
+  "amazonRating": 4.7,
+  "amazonReviewCount": 10,
+  "brand": "Saro",
+  "seo": {
+    "title": "",
+    "description": "",
+    "keywords": []
+  },
+  "reviews": {
+    "averageRating": 4.7,
+    "totalReviews": 10,
+    "breakdown": {
+      "5": 60,
+      "4": 25,
+      "3": 10,
+      "2": 3,
+      "1": 2
+    }
+  }
+}

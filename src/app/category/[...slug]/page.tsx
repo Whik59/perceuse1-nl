@@ -271,6 +271,7 @@ const CategoryPage: React.FC = () => {
             <Top3Products
               title={categoryContent.top3Products.title}
               products={categoryContent.top3Products.products}
+              categorySlug={category?.slug}
             />
           </div>
         </div>

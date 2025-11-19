@@ -1,0 +1,44 @@
+{
+  "productId": "B091JBHMD2",
+  "name": "Lymphödem nach Krebs: stile_compresso",
+  "slug": "lymphodem-nach-krebs-stile_compresso",
+  "description": "",
+  "shortDescription": "Lymphödem nach Krebs: stile_compresso",
+  "price": "18,02",
+  "compareAtPrice": 20,
+  "images": [
+    "https://m.media-amazon.com/images/I/61dJ2Hd3FRL._SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/41sjm--0lyL.jpg",
+    "https://m.media-amazon.com/images/I/41zj5OGqRIL.jpg"
+  ],
+  "videos": [],
+  "category": "Design Toaster",
+  "tags": [
+    "lymphödem",
+    "design toaster"
+  ],
+  "amazonUrl": "https://amazon.de/dp/B091JBHMD2/?tag=clickclickh0b-21",
+  "amazonASIN": "B091JBHMD2",
+  "affiliateId": "clickclickh0b-21",
+  "originalAmazonTitle": "Lymphödem nach Krebs: stile_compresso",
+  "amazonPrice": "18,02€",
+  "amazonRating": 5.0,
+  "amazonReviewCount": 5,
+  "brand": "Lymphödem",
+  "seo": {
+    "title": "",
+    "description": "",
+    "keywords": []
+  },
+  "reviews": {
+    "averageRating": 5.0,
+    "totalReviews": 5,
+    "breakdown": {
+      "5": 60,
+      "4": 25,
+      "3": 10,
+      "2": 3,
+      "1": 2
+    }
+  }
+}

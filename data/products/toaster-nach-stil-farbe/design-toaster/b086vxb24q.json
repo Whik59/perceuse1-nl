@@ -1,0 +1,42 @@
+{
+  "productId": "B086VXB24Q",
+  "name": "The Grand Tour",
+  "slug": "the-grand-tour",
+  "description": "",
+  "shortDescription": "The Grand Tour",
+  "price": "8,99",
+  "compareAtPrice": 10,
+  "images": [
+    "https://m.media-amazon.com/images/I/81A2cHbcrsS._AC_UY218_.jpg"
+  ],
+  "videos": [],
+  "category": "Design Toaster",
+  "tags": [
+    "the",
+    "design toaster"
+  ],
+  "amazonUrl": "https://amazon.de/dp/B086VXB24Q/?tag=clickclickh0b-21",
+  "amazonASIN": "B086VXB24Q",
+  "affiliateId": "clickclickh0b-21",
+  "originalAmazonTitle": "The Grand Tour",
+  "amazonPrice": "8,99€",
+  "amazonRating": 0,
+  "amazonReviewCount": 77,
+  "brand": "The",
+  "seo": {
+    "title": "",
+    "description": "",
+    "keywords": []
+  },
+  "reviews": {
+    "averageRating": 0,
+    "totalReviews": 77,
+    "breakdown": {
+      "5": 60,
+      "4": 25,
+      "3": 10,
+      "2": 3,
+      "1": 2
+    }
+  }
+}

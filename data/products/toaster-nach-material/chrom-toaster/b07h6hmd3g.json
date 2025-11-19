@@ -1,0 +1,46 @@
+{
+  "productId": "B07H6HMD3G",
+  "name": "Smeg TSF03SSEU Toaster, Chrome",
+  "slug": "smeg-tsf03sseu-toaster-chrome",
+  "description": "4 extra breite Toastschlitze (36mm) | Automatische Zentrierung der Toastscheiben | 2 Krümelschubladen, herausnehmbar aus Edelstahl",
+  "shortDescription": "Smeg TSF03SSEU Toaster, Chrome",
+  "price": "24,36",
+  "compareAtPrice": 28,
+  "images": [
+    "https://m.media-amazon.com/images/I/51+GdngcJaL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/61CNiBC2o6L._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/61G9bcwc0aL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/31g-2S20xjL._AC_.jpg",
+    "https://m.media-amazon.com/images/I/31CtfRr6bhL._AC_.jpg"
+  ],
+  "videos": [],
+  "category": "Chrom-Toaster",
+  "tags": [
+    "besuche den smeg-store",
+    "chrom-toaster"
+  ],
+  "amazonUrl": "https://amazon.de/dp/B07H6HMD3G/?tag=clickclickh0b-21",
+  "amazonASIN": "B07H6HMD3G",
+  "affiliateId": "clickclickh0b-21",
+  "originalAmazonTitle": "Smeg TSF03SSEU Toaster, Chrome",
+  "amazonPrice": "24,36€",
+  "amazonRating": 4.3,
+  "amazonReviewCount": 18,
+  "brand": "Besuche den Smeg-Store",
+  "seo": {
+    "title": "",
+    "description": "",
+    "keywords": []
+  },
+  "reviews": {
+    "averageRating": 4.3,
+    "totalReviews": 18,
+    "breakdown": {
+      "5": 60,
+      "4": 25,
+      "3": 10,
+      "2": 3,
+      "1": 2
+    }
+  }
+}

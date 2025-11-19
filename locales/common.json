@@ -1,373 +1,376 @@
 {
   "categories": {
-    "title": "Categorie asciugacapelli",
+    "title": "Toaster-Kategorien",
     "hero": {
-      "title": "Trova l'asciugacapelli perfetto per il tuo stile",
-      "subtitle": "Consigli degli esperti, test indipendenti e migliori offerte per capelli lisci, mossi o ricci."
+      "title": "Finde den perfekten Toaster für deine Küche",
+      "subtitle": "Vergleiche kompakte 2-Scheiben-Modelle, Familien-Toaster und smarte Geräte mit Countdown-Anzeige."
     },
-    "subtitle": "Guide pratiche per asciugacapelli professionali, compatti e con diffusore",
-    "helpDescription": "Ti aiutiamo a scegliere il phon ideale: motori AC o brushless, tecnologie agli ioni, accessori magnetici e kit da viaggio."
+    "subtitle": "Unsere Kategorien helfen dir, Leistung, Funktionen und Budget schnell zu filtern.",
+    "helpDescription": "Wir zeigen dir, welcher Toaster knusprige Ergebnisse liefert, welche Schlitze extra lang sind und welche Modelle Bagel-, Auftau- oder Aufwärmprogramme besitzen."
   },
-  "siteName": "Quale Asciugacapelli",
-  "companyName": "Quale Asciugacapelli Italia SRL",
-  "domainName": "quale-asciugacapelli.it",
-  "defaultProductCategory": "asciugacapelli",
+  "siteName": "Produkttests Toaster",
+  "companyName": "Produkttests Toaster GmbH",
+  "domainName": "produkttests-toaster.de",
+  "defaultProductCategory": "toaster",
   "navigation": {
-    "about": "Chi siamo"
+    "about": "Über uns"
   },
-  "products": "Asciugacapelli",
-  "productNotFound": "Asciugacapelli non trovato",
+  "products": "Toaster",
+  "productNotFound": "Toaster nicht gefunden",
   "support": {
-    "title": "Assistenza clienti",
-    "subtitle": "Rispondiamo a tutte le domande su asciugacapelli, accessori e spedizioni Amazon.",
+    "title": "Kundenservice",
+    "subtitle": "Wir beantworten alle Fragen zu Toastern, Zubehör und Amazon-Bestellungen.",
     "faq": {
-      "title": "Domande frequenti",
-      "categoryTitle": "FAQ asciugacapelli",
-      "subtitle": "Scopri come scegliere potenza, tecnologie protettive e accessori indispensabili.",
-      "contactCta": "Non trovi la risposta?",
-      "contactTeam": "Scrivi al nostro team",
-      "sendEmail": "Invia un'e-mail",
+      "title": "FAQ",
+      "categoryTitle": "Häufige Fragen zu Toastern",
+      "subtitle": "Tipps zu Hitzeeinstellungen, Krümelschubladen und Pflege.",
+      "contactCta": "Keine Antwort gefunden?",
+      "contactTeam": "Schreibe unserem Team",
+      "sendEmail": "E-Mail senden",
       "questions": [
         {
           "id": "1",
-          "question": "Quanti watt deve avere un buon asciugacapelli?",
-          "answer": "Per uso domestico consigliamo almeno 1800 W; per styling intensivo puntare a 2000-2400 W con motore AC o brushless."
+          "question": "Wie viel Leistung sollte ein guter Toaster haben?",
+          "answer": "Für gleichmäßiges Rösten empfehlen wir 850–1.200 Watt pro Schacht. Extrabreite Modelle profitieren von 1.400 Watt und mehr."
         },
         {
           "id": "2",
-          "question": "La tecnologia agli ioni serve davvero?",
-          "answer": "Riduce l'effetto crespo, mantiene il capello idratato e velocizza l'asciugatura disperdendo le molecole d'acqua."
+          "question": "Was bringt eine Auftau- oder Aufwärmfunktion?",
+          "answer": "Gefrorene Brote werden schonend erwärmt, ohne außen zu verbrennen. Die Aufwärmfunktion frischt Brötchen in wenigen Sekunden wieder auf."
         },
         {
           "id": "3",
-          "question": "Quali accessori sono indispensabili?",
-          "answer": "Concentratore stretto per styling preciso, beccuccio largo per asciugatura rapida e diffusore per ricci definiti."
+          "question": "Wie reinige ich meinen Toaster sicher?",
+          "answer": "Ziehe den Stecker, entleere regelmäßig die Krümelschublade und wische das Gehäuse mit einem leicht feuchten Tuch ab."
         },
         {
           "id": "4",
-          "question": "Come proteggere i capelli dal calore?",
-          "answer": "Usa un termoprotettore, mantieni il phon a 15 cm e termina con colpo d'aria fredda per sigillare le cuticole."
+          "question": "Worin unterscheiden sich Langschlitz- und Doppel-Schlitz-Modelle?",
+          "answer": "Langschlitz-Toaster passen perfekt für Landbrot oder Baguette, während Doppel-Schlitz-Geräte zwei getrennte Bereiche besitzen – ideal für mehrere Esser."
         },
         {
           "id": "5",
-          "question": "Come pulire il filtro?",
-          "answer": "Rimuovi il filtro una volta al mese, elimina polvere e capelli con un pennellino e rimontalo solo se asciutto."
+          "question": "Welche Sicherheit sollte ich beachten?",
+          "answer": "Achte auf Überhitzungsschutz, automatische Abschaltung und hitzeisolierte Außenseiten – so bleibt die Küche sicher."
         }
       ]
     }
   },
   "product": {
-    "alsoLikeSubtitle": "Altri asciugacapelli consigliati",
-    "ourShop": "quale-asciugacapelli.it",
+    "alsoLikeSubtitle": "Weitere Toaster-Empfehlungen",
+    "ourShop": "produkttests-toaster.de",
     "whyChoose": {
-      "subtitle": "Scopri perché questo modello è nella nostra Top 10"
+      "subtitle": "Darum hat es dieses Modell in unsere Top 10 geschafft"
     },
     "altTexts": {
-      "ourShop": "Il nostro shop di asciugacapelli",
-      "professionalTools": "Asciugacapelli professionali",
-      "professionalTools2": "Accessori per styling"
+      "ourShop": "Unser Toaster-Vergleich",
+      "professionalTools": "Premium-Toaster im Test",
+      "professionalTools2": "Toaster-Zubehör"
     }
   },
   "topProducts": {
     "hero": {
-      "title": "Test e recensioni: i migliori {categoryName}",
-      "description": "Schede tecniche dettagliate, prove sul campo e offerte verificate per scegliere il phon ideale."
+      "title": "Test & Vergleich: Die besten {categoryName}",
+      "description": "Mit Röstdauer, Bräunungsstufen, Verarbeitung und Sicherheitsfunktionen auf einen Blick."
     }
   },
   "hero": {
     "expertise": {
-      "title": "Capelli lucidi e protetti ogni giorno",
-      "subtitle": "Selezione curata da hairstylist italiani con tecnologie agli ioni, ceramica e controllo termico.",
-      "cta": "Scopri le migliori offerte",
-      "expertSelection": "Scelti dagli esperti",
-      "verifiedReviews": "Recensioni reali",
-      "certifiedExperts": "Consulenti certificati"
+      "title": "Knuspriger Toast auf Knopfdruck",
+      "subtitle": "Wir messen Bräunungsverteilung, prüfen die Hitzeentwicklung und vergleichen die Bedienung Schritt für Schritt.",
+      "cta": "Zu den Tests",
+      "expertSelection": "Von Technik-Redakteuren geprüft",
+      "verifiedReviews": "Verifizierte Nutzermeinungen",
+      "certifiedExperts": "Elektrogeräte-Experten"
     },
     "trust": {
       "rating": "4,9/5",
-      "badge": "★★★★★ Clienti soddisfatti",
-      "reviews": "Oltre 3.000 recensioni verificate",
-      "delivery": "Prime 24h garantito",
-      "guarantee": "Garanzia completa 2 anni"
+      "badge": "★★★★★ Nutzer vertrauen uns",
+      "reviews": "Über 1.200 geprüfte Rezensionen",
+      "delivery": "Amazon Prime & schnelle Lieferung",
+      "guarantee": "2 Jahre Gewährleistung"
     },
     "features": {
       "quality": {
-        "title": "Temperatura intelligente",
-        "description": "Sensori che regolano automaticamente il calore per proteggere la fibra capillare."
+        "title": "Schnelle Röstdauer",
+        "description": "Wir erfassen die Sekunden bis zur perfekten Scheibe."
       },
       "design": {
-        "title": "Peso bilanciato",
-        "description": "Impugnatura ergonomica, cavo pivotante e design compatto per styling precisi."
+        "title": "Durchdachte Bedienung",
+        "description": "Cool-Touch-Gehäuse, intuitive Drehregler und herausziehbare Krümelschubladen."
       },
       "innovation": {
-        "title": "Tecnologia agli ioni e ceramica",
-        "description": "Riduce l'elettricità statica e mantiene i capelli morbidi, lucidi e senza crespo."
+        "title": "Smarte Extras",
+        "description": "Countdown-Anzeigen, Lift-Funktion, Sensortechnik für gleichmäßige Bräunung."
       },
       "support": {
-        "title": "Supporto personalizzato",
-        "description": "Stylist dedicati che ti aiutano a scegliere il phon giusto per il tuo tipo di capello."
+        "title": "Persönliche Beratung",
+        "description": "Unser Team hilft dir, Leistung und Budget in Einklang zu bringen."
       }
     }
   },
   "homepage": {
     "hero": {
       "featured": {
-        "title": "Gli asciugacapelli più amati del 2025",
-        "subtitle": "Testiamo ogni modello per offrirti solo prodotti potenti, leggeri e sicuri.",
-        "loading": "Carichiamo i migliori asciugacapelli..."
+        "title": "Die meistverkauften Toaster 2025",
+        "subtitle": "Wir prüfen jeden Toaster hinsichtlich Bräunung, Sicherheit und Verarbeitung.",
+        "loading": "Wir laden die besten Toaster..."
       }
     },
     "intro": {
-      "eyebrow": "Guida asciugacapelli Italia 2025",
-      "title": "Comparativi, test e consigli per capelli impeccabili",
-      "description": "Analizziamo potenza, flusso d'aria, tecnologie protettive e accessori per aiutarti a ottenere risultati da salone.",
+      "eyebrow": "Toaster-Ratgeber Deutschland 2025",
+      "title": "Vergleich, Tests & Kaufberatung für perfekten Toast",
+      "description": "Wir analysieren Hitzeverteilung, Außentemperatur, Krümelmanagement und Energieverbrauch.",
       "bullets": [
         {
-          "title": "Comparativi imparziali",
-          "description": "Top 10 per budget, tipologia di capello e accessori inclusi."
+          "title": "Unabhängige Tests",
+          "description": "Wir toasten Weißbrot, Vollkorn & Bagels auf allen Stufen."
         },
         {
-          "title": "Test reali",
-          "description": "Misuriamo rumorosità, tempi di asciugatura, peso e durata del motore."
+          "title": "Praxisnahe Messwerte",
+          "description": "Bräunungskonsistenz, Lautstärke und Bedienkomfort im Fokus."
         },
         {
-          "title": "Guide styling",
-          "description": "Tutorial per pieghe lisce, mosse e ricce con spiegazioni passo passo."
+          "title": "Kaufberatung",
+          "description": "Checklisten für Familienküchen, Single-Haushalte und Retro-Liebhaber."
         }
       ]
     },
     "authority": {
-      "title": "Perché fidarti di Quale Asciugacapelli",
-      "description": "Collaboriamo con parrucchieri e beauty editor per analizzare l'intero mercato italiano.",
+      "title": "Warum Produkttests Toaster?",
+      "description": "Wir kombinieren Laborwerte mit Erfahrungswerten aus echten Küchen.",
       "stats": [
         {
-          "value": "+120",
-          "label": "Modelli testati ogni anno"
+          "value": "+80",
+          "label": "Toaster pro Jahr"
         },
         {
-          "value": "36 h",
-          "label": "Test medi per dispositivo"
+          "value": "5.000+",
+          "label": "Toastzyklen gemessen"
         },
         {
           "value": "4,9/5",
-          "label": "Valutazione utenti"
+          "label": "Leserzufriedenheit"
         }
       ],
       "bullets": [
-        "Metodologia trasparente con criteri ponderati e controllo recensioni.",
-        "Monitoriamo quotidianamente le offerte Amazon e dei principali rivenditori.",
-        "Consigli professionali su trattamenti termoprotettivi e routine post-phon."
+        "Transparente Bewertungsmatrix mit 12 Kriterien.",
+        "Preisradar: wir tracken Amazon-Angebote täglich.",
+        "Exklusive Tipps zur Reinigung und Wartung."
       ]
     },
     "faqPreview": {
-      "title": "Domande frequenti sugli asciugacapelli",
-      "subtitle": "Risposte rapide prima dell'acquisto.",
+      "title": "Häufige Fragen rund um den Toaster",
+      "subtitle": "Schnelle Antworten vor dem Kauf.",
       "questions": [
         {
-          "question": "Quale asciugacapelli scegliere per capelli ricci?",
-          "answer": "Preferisci modelli con diffusore ampio, tecnologia agli ioni e modalità aria tiepida per definire i ricci senza crespo."
+          "question": "Welche Bräunungsstufe empfiehlt ihr?",
+          "answer": "Wir empfehlen Stufe 3–4 für goldbraune Ergebnisse; dunklere Stufen nur mit kurzer Beobachtung nutzen."
         },
         {
-          "question": "Esistono asciugacapelli silenziosi?",
-          "answer": "Sì, i phon con motore brushless e design aerodinamico riducono il rumore fino al 30%."
+          "question": "Wie vermeide ich verbrannten Toast?",
+          "answer": "Nutze die Lift-Funktion, stelle den Regler niedriger ein und starte lieber einen zweiten Toastdurchgang."
         },
         {
-          "question": "Come evitare di rovinare i capelli?",
-          "answer": "Mantieni il phon a 15 cm dalla testa, usa il termoprotettore e termina con colpo d'aria fredda."
+          "question": "Woran erkenne ich hochwertige Heizdrähte?",
+          "answer": "Gleichmäßige Drahtführung, Quarz-Heizelemente und eine gute Reflektorfolie sorgen für identische Bräunung beider Seiten."
         }
       ]
     },
     "ctaBanner": {
-      "title": "Pronta a rivoluzionare la tua routine hair-care?",
-      "subtitle": "Accedi ai migliori asciugacapelli selezionati dagli esperti e disponibili con consegna Prime.",
-      "button": "Scopri i modelli consigliati"
+      "title": "Bereit für knusprige Ergebnisse?",
+      "subtitle": "Unsere Bestenlisten zeigen dir Toaster mit perfekter Bräunung und hoher Sicherheit.",
+      "button": "Jetzt Tests lesen"
     },
     "whyChoose": {
-      "subtitle": "Vantaggi esclusivi Quale Asciugacapelli",
+      "subtitle": "Deine Vorteile mit Produkttests Toaster",
       "advantage1": {
-        "title": "Selezione testata",
-        "description": "Ogni phon viene provato su capelli lisci, mossi e ricci prima di essere consigliato."
+        "title": "Labor + Praxis",
+        "description": "Wir kombinieren Messgeräte mit Alltagstests am Frühstückstisch."
       },
       "advantage3": {
-        "title": "Supporto esperto",
-        "description": "Ricevi consigli personalizzati da hairstylist certificati."
+        "title": "Individuelle Empfehlungen",
+        "description": "Filtere nach Familiengröße, Retro-Design oder smarten Displays."
       },
-      "cta": "Unisciti alla community di beauty lover italiani"
+      "cta": "Zum Vergleichsrechner"
     }
+  },
+  "interlinksSection": {
+    "title": "Entdecke weitere Produkttests"
   },
   "categoriesPage": {
     "hero": {
-      "eyebrow": "Categorie asciugacapelli",
-      "title": "Tutte le nostre categorie aggiornate",
-      "description": "Trova rapidamente phon compatti, professionali, con diffusore, a bassa temperatura o ionici.",
+      "eyebrow": "Unsere Toaster-Kategorien",
+      "title": "Alle Toaster-Klassen im Überblick",
+      "description": "Von Retro-Modellen über Doppel-Langschlitz bis hin zu smarten Premium-Toastern.",
       "highlights": [
         {
-          "title": "Per esigenza",
-          "description": "Classifiche dedicate a capelli fini, spessi, ricci o trattati."
+          "title": "Nach Haushaltsgröße",
+          "description": "Single, Paar, Familie oder Büro-Küche – wir haben passende Empfehlungen."
         },
         {
-          "title": "Per budget",
-          "description": "Soluzioni sotto i 50€ fino ai modelli premium oltre 300€."
+          "title": "Nach Funktionen",
+          "description": "Bagel-Programm, Sandwich-Aufsatz, Countdown-Display oder Lift-Funktion."
         },
         {
-          "title": "Per accessori",
-          "description": "Kit completi con diffusori, concentratori e bocchette magnetiche."
+          "title": "Nach Budget",
+          "description": "Von unter 30 € bis zu Premium-Modellen über 150 €."
         }
       ]
     },
     "interlinks": {
-      "title": "Guide più consultate"
+      "title": "Beliebte Kaufratgeber"
     },
-    "viewAll": "Mostra tutte le sottocategorie",
+    "viewAll": "Alle Unterkategorien anzeigen",
     "overview": {
-      "title": "Scegli la categoria giusta",
-      "description": "Ogni categoria include Top 10 aggiornate, pro e contro, migliori offerte Amazon e consigli styling.",
+      "title": "So findest du deine Kategorie",
+      "description": "Jede Kategorie enthält die Top 10, Vor- & Nachteile, Bestseller und Preisentwicklung.",
       "bullets": [
-        "Uso domestico quotidiano, viaggio o salone professionale.",
-        "Concentratori di varie dimensioni, diffusori volumizzanti, spazzole liscianti.",
-        "Valutazioni su rumorosità, peso, ergonomia e durata del motore."
+        "Filtere nach Schlitzbreite, Material und Leistung.",
+        "Sieh dir unseren Toast-Farbindex mit Echtbildern an.",
+        "Vergleiche Garantiezeiten und Ersatzteilverfügbarkeit."
       ]
     },
     "faqSection": {
-      "title": "FAQ categorie",
-      "subtitle": "Dubbi frequenti su potenza, tecnologie e accessori."
+      "title": "FAQ zu Kategorien",
+      "subtitle": "Antworten zu Röstdauer, Beschichtung und Sicherheit."
     },
     "metadata": {
-      "title": "Categorie asciugacapelli 2025",
-      "description": "Confronta phon professionali, compatti da viaggio e modelli con diffusore ionico."
+      "title": "Toaster-Kategorien 2025",
+      "description": "Vergleiche Kompakt-, Langschlitz- und Premium-Toaster nach Leistung und Features."
     },
     "faq": [
       {
-        "question": "Qual è la differenza tra un phon professionale e uno domestico?",
-        "answer": "I modelli professionali hanno motori AC o brushless, resistono a sessioni lunghe e mantengono un flusso d'aria costante. Quelli domestici sono più leggeri e pensati per utilizzi rapidi."
+        "question": "Was unterscheidet Edelstahl- von Kunststoffgehäusen?",
+        "answer": "Edelstahl bleibt langlebiger und hitzebeständig, Kunststoff bleibt außen kühler. Wir messen die Temperatur an der Außenwand."
       },
       {
-        "question": "Serve davvero il diffusore?",
-        "answer": "Per capelli ricci e mossi il diffusore distribuisce il calore in modo uniforme, preserva il volume naturale e riduce il crespo."
+        "question": "Lohnt sich ein Toaster mit Display?",
+        "answer": "Displays zeigen die Restzeit exakt an und merken sich Favoriten – ideal für Familien, die wiederholbare Ergebnisse wünschen."
       }
     ]
   },
   "categoryPage": {
     "imageAlt": {
-      "category": "Categoria asciugacapelli",
-      "guide": "Guida acquisto asciugacapelli"
+      "category": "Toaster-Kategorie",
+      "guide": "Kaufberatung Toaster"
     },
     "hero": {
-      "title": "Recensioni e test: i migliori {categoryName}",
-      "subtitle": "Schede tecniche, pro e contro e offerte aggiornate quotidianamente."
+      "title": "Tests & Kaufberatung: {categoryName}",
+      "subtitle": "Mit Röstergebnis, Bedienkomfort, Reinigung und Preis-Leistungs-Check."
     }
   },
   "metadata": {
-    "title": "Asciugacapelli - Test, recensioni e migliori offerte 2025",
-    "description": "Scopri i migliori asciugacapelli: potenza, tecnologie protettive, accessori e prezzi aggiornati."
+    "title": "Produkttests Toaster – Tests, Vergleiche & Angebote 2025",
+    "description": "Finde den besten Toaster für jeden Haushalt: Messwerte, Praxistests und aktuelle Deals."
   },
   "about": {
     "hero": {
-      "title": "Chi siamo",
-      "subtitle": "Il punto di riferimento italiano per scegliere l'asciugacapelli perfetto",
-      "expertise": "Esperienza beauty",
-      "trusted": "Affidato da migliaia di clienti",
-      "customers": "Clienti soddisfatti"
+      "title": "Wer wir sind",
+      "subtitle": "Dein deutscher Experte für Toaster-Tests",
+      "expertise": "Küchentechnik-Profi",
+      "trusted": "Vertrauen von tausenden Leser:innen",
+      "customers": "Zufriedene Haushalte"
     },
-    "introduction": "Siamo hairstylist, coloristi e beauty tester con una missione: aiutarti a ottenere risultati professionali anche a casa.",
-    "mission": "Rendere accessibili gli asciugacapelli migliori con recensioni trasparenti, prove pratiche e supporto personalizzato.",
-    "missionTitle": "La nostra missione",
+    "introduction": "Wir sind Küchengeräte-Tester:innen, Baristas und Elektroingenieure mit einer Leidenschaft für knusprige Toasts.",
+    "mission": "Mit transparenten Messungen, verständlichen Empfehlungen und Preisalarm helfen wir dir, den perfekten Toaster zu finden.",
+    "missionTitle": "Unsere Mission",
     "contactInfo": {
-      "emailLabel": "E-mail",
-      "emailPlaceholder": "ciao@quale-asciugacapelli.it",
-      "phoneLabel": "Telefono",
-      "responseTimeLabel": "Tempo di risposta",
-      "responseTimeValue": "Entro 24 ore",
+      "emailLabel": "E-Mail",
+      "emailPlaceholder": "hallo@produkttests-toaster.de",
+      "phoneLabel": "Telefon",
+      "responseTimeLabel": "Antwortzeit",
+      "responseTimeValue": "innerhalb von 24 Stunden",
       "methods": {
-        "title": "Come contattarci",
-        "phone": "+39 02 1234 5678",
-        "email": "info@quale-asciugacapelli.it",
-        "whatsapp": "+39 351 987 6543",
-        "hours": "Lun-Ven 09:00 - 18:00"
+        "title": "Kontaktmöglichkeiten",
+        "phone": "+49 30 1234 5678",
+        "email": "service@produkttests-toaster.de",
+        "whatsapp": "+49 151 2345 6789",
+        "hours": "Mo–Fr 9:00–18:00 Uhr"
       }
     },
     "whyChooseUs": {
-      "quality": "Selezioniamo solo prodotti testati e realmente disponibili in Italia.",
-      "expertise": "Collaboriamo con parrucchieri e beauty coach certificati.",
-      "customerService": "Supporto continuo prima e dopo l'acquisto.",
-      "amazonPartnership": "Partner Amazon per prezzi competitivi e consegne rapide.",
-      "localSupport": "Team italiano, vicino alle tue esigenze.",
-      "trust": "Community attiva con consigli e tutorial."
+      "quality": "Wir testen Toaster mit echten Brotscheiben, Brötchen und Bagels.",
+      "expertise": "Messgeräte für Temperatur, Stromverbrauch und Lautstärke inklusive.",
+      "customerService": "Hilfestellung bei Retouren und Garantieabwicklung.",
+      "amazonPartnership": "Amazon-Partner für sichere Bestellungen und schnelle Prime-Lieferung.",
+      "localSupport": "Team in Berlin – wir kennen deutsche Küchenstandards.",
+      "trust": "Community teilt Bilder, Röstergebnisse und Tipps."
     },
-    "whyChooseUsTitle": "Perché scegliere Quale Asciugacapelli?",
-    "whyChooseUsSubtitle": "Valori e vantaggi per la tua routine hair-care",
-    "expertise": "Testiamo ogni asciugacapelli misurando temperatura reale, rumorosità, qualità dei materiali e resistenza del motore. Verifichiamo la stabilità degli accessori, la lunghezza del cavo, il peso effettivo e la distribuzione dell'aria. In base ai risultati assegniamo punteggi chiari e consigli pratici.",
-    "expertiseTitle": "La nostra metodologia",
+    "whyChooseUsTitle": "Darum Produkttests Toaster",
+    "whyChooseUsSubtitle": "Was uns auszeichnet",
+    "expertise": "Wir messen: Röstdauer, Temperatur am Gehäuse, Lautstärke der Hebelmechanik, Kabellänge und Stabilität der Lift-Funktion. Zusätzlich bewerten wir Verarbeitung, Austauschbarkeit der Krümelschublade und Garantie.",
+    "expertiseTitle": "Unsere Testmethodik",
     "values": {
       "quality": {
-        "title": "Qualità",
-        "description": "Raccomandiamo solo asciugacapelli che garantiscono protezione del capello e lunga durata."
+        "title": "Qualität",
+        "description": "Wir empfehlen nur Toaster mit gleichmäßiger Bräunung und solider Verarbeitung."
       },
       "trust": {
-        "title": "Trasparenza",
-        "description": "Ogni recensione include misurazioni reali e pro/contro oggettivi."
+        "title": "Transparenz",
+        "description": "Jedes Gerät erhält nachvollziehbare Messwerte und Bildbelege."
       },
       "customerFirst": {
-        "title": "Cliente al centro",
-        "description": "Guide e consigli personalizzati per ogni tipo di capello."
+        "title": "Leser im Fokus",
+        "description": "Personalisierte Empfehlungen je nach Haushalt, Budget und Stil."
       },
       "innovation": {
-        "title": "Innovazione",
-        "description": "Monitoriamo le ultime tecnologie: motori brushless, sensori termici e accessori magnetici."
+        "title": "Innovation",
+        "description": "Wir verfolgen Trends wie smarte Displays, App-Steuerung und neue Beschichtungen."
       }
     },
-    "valuesTitle": "I nostri valori",
-    "valuesSubtitle": "Principi che guidano le nostre recensioni"
+    "valuesTitle": "Unsere Werte",
+    "valuesSubtitle": "Grundsätze für objektive Tests"
   },
   "siteConfig": {
-    "language": "it",
-    "locale": "it-IT",
+    "language": "de",
+    "locale": "de-DE",
     "site": {
-      "name": "Quale Asciugacapelli",
-      "description": "Confronti, recensioni e offerte sugli asciugacapelli più performanti del 2025.",
-      "url": "https://quale-asciugacapelli.it",
+      "name": "Produkttests Toaster",
+      "description": "Unabhängige Tests, Vergleiche und Angebote für Toaster aller Klassen.",
+      "url": "https://produkttests-toaster.de",
       "logo": "/logo.png",
       "favicon": "/favicon.ico"
     },
     "seo": {
-      "defaultTitle": "Asciugacapelli - Test, recensioni e offerte 2025",
-      "titleTemplate": "%s | Quale Asciugacapelli",
-      "defaultDescription": "Scegli l'asciugacapelli ideale con guide italiane, confronti indipendenti e offerte aggiornate.",
+      "defaultTitle": "Toaster Tests & Vergleiche 2025",
+      "titleTemplate": "%s | Produkttests Toaster",
+      "defaultDescription": "Finde den besten Toaster für deine Küche: Messwerte, Praxisberichte und aktuelle Preise.",
       "keywords": [
-        "asciugacapelli",
-        "phon professionale",
-        "asciugacapelli ioni",
-        "miglior asciugacapelli 2025",
-        "phon compatto viaggio",
-        "asciugacapelli diffusore",
-        "asciugacapelli silenzioso",
-        "styling capelli"
+        "Toaster Test",
+        "bester Toaster",
+        "Langschlitz Toaster",
+        "2 Scheiben Toaster",
+        "Countdown Toaster",
+        "Retro Toaster",
+        "Toaster mit Bagel Funktion",
+        "smarter Toaster"
       ],
-      "ogImage": "/og-image-hairdryer.jpg"
+      "ogImage": "/og-image-toaster.jpg"
     },
     "business": {
-      "email": "info@quale-asciugacapelli.it",
-      "phone": "+39 02 1234 5678",
-      "whatsapp": "+39 351 987 6543",
-      "address": "Via Torino 18, 20123 Milano, Italia",
+      "email": "service@produkttests-toaster.de",
+      "phone": "+49 30 1234 5678",
+      "whatsapp": "+49 151 2345 6789",
+      "address": "Giesebrechtstraße 18, 10629 Berlin, Deutschland",
       "socialMedia": {
-        "facebook": "https://facebook.com/qualeasciugacapelli",
-        "instagram": "https://instagram.com/qualeasciugacapelli",
+        "facebook": "https://facebook.com/produkttests.toaster",
+        "instagram": "https://instagram.com/produkttests.toaster",
         "twitter": ""
       }
     },
     "affiliate": {
-      "amazonTag": "qualeasciuga-21",
-      "disclaimer": "In qualità di affiliati Amazon guadagniamo da acquisti idonei."
+      "amazonTag": "produktteststoaster-21",
+      "disclaimer": "Als Amazon-Partner verdienen wir an qualifizierten Verkäufen."
     }
   },
   "author": {
     "id": "author",
-    "name": "Giulia Ferri",
-    "title": "Hair stylist & beauty editor",
-    "bio": "Da oltre 10 anni testo asciugacapelli e strumenti di styling per saloni e magazine beauty. Su {domainName} condivido protocolli di prova, tutorial e consigli per scegliere il phon giusto in base al tipo di capello.",
-    "expertise": "Asciugacapelli, styling professionale, hair-care, accessori",
-    "experience": "10+ anni di esperienza",
-    "image": "author-giulia.png"
+    "name": "Lena Hoffmann",
+    "title": "Küchengeräte-Redakteurin",
+    "bio": "Ich teste seit über 8 Jahren Toaster, Wasserkocher und Kaffeemaschinen für deutsche Food-Magazine. Auf {domainName} teile ich Messwerte, Praxistests und Tipps für perfekten Toast.",
+    "expertise": "Küchengeräte, Elektrotechnik, Frühstücksrezepte",
+    "experience": "8+ Jahre Erfahrung",
+    "image": "author-lena.png"
   }
 }

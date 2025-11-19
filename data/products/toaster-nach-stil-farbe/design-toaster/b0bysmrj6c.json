@@ -1,0 +1,42 @@
+{
+  "productId": "B0BYSMRJ6C",
+  "name": "Shelter - Der Schwarze Schmetterling",
+  "slug": "shelter-der-schwarze-schmetterling",
+  "description": "",
+  "shortDescription": "Shelter - Der Schwarze Schmetterling",
+  "price": "8,99",
+  "compareAtPrice": 10,
+  "images": [
+    "https://m.media-amazon.com/images/I/81uHn47gv1L._AC_UY218_.jpg"
+  ],
+  "videos": [],
+  "category": "Design Toaster",
+  "tags": [
+    "shelter",
+    "design toaster"
+  ],
+  "amazonUrl": "https://amazon.de/dp/B0BYSMRJ6C/?tag=clickclickh0b-21",
+  "amazonASIN": "B0BYSMRJ6C",
+  "affiliateId": "clickclickh0b-21",
+  "originalAmazonTitle": "Shelter - Der Schwarze Schmetterling",
+  "amazonPrice": "8,99€",
+  "amazonRating": 0,
+  "amazonReviewCount": 56,
+  "brand": "Shelter",
+  "seo": {
+    "title": "",
+    "description": "",
+    "keywords": []
+  },
+  "reviews": {
+    "averageRating": 0,
+    "totalReviews": 56,
+    "breakdown": {
+      "5": 60,
+      "4": 25,
+      "3": 10,
+      "2": 3,
+      "1": 2
+    }
+  }
+}

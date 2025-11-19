@@ -439,125 +439,40 @@ Respond ONLY with the title:"""
         return self.get_ai_response(prompt)
     
     def generate_category_synonyms(self, category_name):
-        """Generate synonym variations for a category name to capture all search variations"""
-        category_lower = category_name.lower()
-        
-        # Extract base product keyword (e.g., "drone" from "drone grand")
-        base_keywords = ['drone', 'chaise', 'table', 'airfryer', 'aspirateur', 'blender', 'robot', 'mixeur']
-        base_product = None
-        for base in base_keywords:
-            if base in category_lower:
-                base_product = base
-                break
-        
-        if not base_product:
-            # Try to extract first word as base product
-            words = category_lower.split()
-            if words:
-                base_product = words[0]
-        
-        # French synonym mappings
-        synonyms_map = {
-            # Size variations
-            'grand': ['grande taille', 'grand format', 'large', 'xl', 'xxl'],
-            'petit': ['petite taille', 'petit format', 'mini', 'compact', 'small'],
-            'moyen': ['moyenne taille', 'medium', 'm'],
-            
-            # Material variations
-            'inox': ['acier inoxydable', 'inoxydable', 'stainless steel'],
-            'plastique': ['polycarbonate', 'résine'],
-            'metal': ['métal', 'acier'],
-            
-            # Price variations
-            'pas cher': ['économique', 'budget', 'entrée de gamme', 'bas prix'],
-            'haut de gamme': ['premium', 'luxe', 'luxueux', 'professionnel'],
-            
-            # Feature variations
-            'connecté': ['connectée', 'wifi', 'bluetooth', 'smart'],
-            'automatique': ['auto', 'programmable'],
-        }
-        
-        # Generate variations
-        variations = []
-        
-        # Check if category contains any synonym terms
-        for term, synonyms in synonyms_map.items():
-            if term in category_lower:
-                # Replace term with each synonym to create variations
-                for synonym in synonyms:
-                    variation = category_lower.replace(term, synonym)
-                    if variation != category_lower:
-                        variations.append(f"{base_product} {synonym}" if base_product else variation)
-                # Also add the original term variations
-                for synonym in synonyms:
-                    if synonym not in category_lower:
-                        variations.append(f"{base_product} {synonym}" if base_product else f"{category_lower} {synonym}")
-        
-        # Add common long-tail variations regardless of category content
-        if base_product:
-            variations.extend([
-                f"{base_product} pas cher",
-                f"{base_product} économique",
-                f"{base_product} haut de gamme",
-                f"{base_product} premium",
-                f"meilleur {base_product}",
-                f"comparatif {base_product}",
-                f"avis {base_product}",
-                f"{base_product} prix",
-                f"{base_product} avis",
-                f"test {base_product}",
-            ])
-        
-        return list(set(variations))  # Remove duplicates
+        """
+        Legacy synonym generation injected awkward hard-coded phrases.
+        To keep AI output natural, we intentionally skip auto-generated synonyms.
+        """
+        return []
     
     def enhance_category_keywords(self, category_name):
         """Generate SEO keywords for a category including long-tail variations and synonyms"""
         keywords = self.get_product_keywords()
         
         # Generate synonym variations
-        synonym_variations = self.generate_category_synonyms(category_name)
-        
-        prompt = f"""Generate 15-20 SEO keywords for: {category_name}, including:
+        prompt = f"""Generate 12-15 SEO keywords for die Kategorie "{category_name}".
 
-1. SYNONYM VARIATIONS (CRITICAL - include all ways people search for the same thing):
-   - If category contains "grand", also include: "grande taille", "grand format", "large"
-   - If category contains "petit", also include: "petite taille", "petit format", "mini", "compact"
-   - If category contains "inox", also include: "acier inoxydable", "inoxydable"
-   - If category contains "pas cher", also include: "économique", "budget", "entrée de gamme"
-   - If category contains "haut de gamme", also include: "premium", "luxe", "luxueux"
-   - Include ALL synonym variations to capture different search patterns
+MIX:
+- 6-8 kurze Head-Keywords (1-2 Wörter)
+- 4-6 Long-Tail-Keywords mit Kaufabsicht (z.B. preis, vergleich, test, avis, kaufen)
+- 2-3 Keywords mit Review/Preis-Intent (z.B. \"{category_name.lower()} test\", \"{category_name.lower()} preis\")
 
-2. LONG-TAIL KEYWORDS:
-   - "{category_name.lower()} pas cher", "{category_name.lower()} haut de gamme"
-   - "meilleur {category_name.lower()}", "comparatif {category_name.lower()}"
-   - "avis {category_name.lower()}", "{category_name.lower()} prix"
-   - "{category_name.lower()} test", "{category_name.lower()} avis"
+REGELN:
+- Schreibe natürliche deutsche Keywords (keine Mischung aus mehreren Adjektiven hintereinander)
+- Kein doppeltes Wiederholen derselben Adjektive
+- Keine Sternchen ** oder Sonderformatierung
+- Keine englischen Füllwörter
+- Verwende bei Bedarf Synonyme, aber max. einmal pro Keyword
+- Basierend auf existierenden Keywords: {', '.join(keywords[:3])}
 
-3. SEARCH INTENT KEYWORDS:
-   - Purchase intent: "acheter {category_name.lower()}", "{category_name.lower()} pas cher"
-   - Comparison: "comparatif {category_name.lower()}", "meilleur {category_name.lower()}"
-   - Reviews: "avis {category_name.lower()}", "test {category_name.lower()}"
-
-REQUIREMENTS:
-- Include ALL synonym variations (this is critical for SEO)
-- Include long-tail terms
-- Include purchase, comparison, and review terms
-- Based on existing keywords: {', '.join(keywords[:3])}
-- Minimum 15 keywords, maximum 20 keywords
-
-SYNONYM VARIATIONS TO INCLUDE (if applicable): {', '.join(synonym_variations[:10])}
-
-Format: keyword1, keyword2, keyword3, etc.
-Respond ONLY with the keywords (comma-separated):"""
+Format: keyword1, keyword2, keyword3, ...
+Antwort nur als kommagetrennte Liste:"""
         
         response = self.get_ai_response(prompt)
         # Convert to array
         generated_keywords = [kw.strip() for kw in response.split(',') if kw.strip()]
         
-        # Add synonym variations to ensure they're included
-        all_keywords = list(set(generated_keywords + synonym_variations[:8]))  # Combine and deduplicate
-        
-        return all_keywords[:20]  # Limit to 20 keywords (increased from 12)
+        return generated_keywords[:20]  # Limit to 20 keywords
     
     def generate_category_faq(self, category_name, category_id=None):
         """Generate FAQ for a category based on actual products"""

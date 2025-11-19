@@ -1,0 +1,43 @@
+{
+  "productId": "B0DSL3SQZ2",
+  "name": "Grille pain Philips Serie 3000 HD2511/00 900 W Blanc",
+  "slug": "grille-pain-philips-serie-3000-hd251100-900-w-blan",
+  "description": "",
+  "shortDescription": "Grille pain Philips Serie 3000 HD2511/00 900 W Blanc",
+  "price": "39,51",
+  "compareAtPrice": 45,
+  "images": [
+    "https://m.media-amazon.com/images/I/51H3FpeuGAL._AC_SL1119_.jpg",
+    "https://m.media-amazon.com/images/I/41tLNUAYzTL._AC_.jpg"
+  ],
+  "videos": [],
+  "category": "Philips Toaster",
+  "tags": [
+    "besuche den philips-store",
+    "philips toaster"
+  ],
+  "amazonUrl": "https://amazon.de/dp/B0DSL3SQZ2/?tag=clickclickh0b-21",
+  "amazonASIN": "B0DSL3SQZ2",
+  "affiliateId": "clickclickh0b-21",
+  "originalAmazonTitle": "Grille pain Philips Serie 3000 HD2511/00 900 W Blanc",
+  "amazonPrice": "39,51€",
+  "amazonRating": 0,
+  "amazonReviewCount": 376,
+  "brand": "Besuche den PHILIPS-Store",
+  "seo": {
+    "title": "",
+    "description": "",
+    "keywords": []
+  },
+  "reviews": {
+    "averageRating": 0,
+    "totalReviews": 376,
+    "breakdown": {
+      "5": 60,
+      "4": 25,
+      "3": 10,
+      "2": 3,
+      "1": 2
+    }
+  }
+}

@@ -74,11 +74,6 @@ def main():
     parser.add_argument('--min-reviews', type=int, default=default_min_reviews,
                        help=f'Minimum number of reviews required for product enhancement (default: {default_min_reviews} from env or 800)')
     
-    # Publishing schedule parameters
-    parser.add_argument('--start-date', type=str, help='Start date for publishing in ISO format (e.g., "2025-11-01T08:00:00Z")')
-    parser.add_argument('--daily-categories', type=int, help='Number of categories to publish per day (default: 5)')
-    parser.add_argument('--daily-products', type=int, help='Number of products to publish per day (default: 50)')
-    parser.add_argument('--interval-minutes', type=int, default=0, help='Interval between publications in minutes. Use 0 to publish all daily items at once (default: 0 = once per day)')
     parser.add_argument('--english-keyword', type=str, help='English keyword for hero/logo generation (prevents AI misinterpretation, e.g., "sofa" instead of "canapé")')
     
     args = parser.parse_args()
@@ -276,26 +271,6 @@ def main():
     total_steps += 1
     command = 'python scripts/generate_author_images.py'
     if run_command(command, "Step 10: Generate Author Profile Picture"):
-        success_count += 1
-    else:
-        print("⚠️  Continuing with next step...")
-    
-    # Step 11: Schedule Publishing
-    total_steps += 1
-    command_parts = ['npx tsx scripts/schedule-publish.ts']
-    
-    # Add publishing schedule parameters if provided
-    if args.start_date:
-        command_parts.append(f'--startDate {args.start_date}')
-    if args.daily_categories:
-        command_parts.append(f'--dailyCategories {args.daily_categories}')
-    if args.daily_products:
-        command_parts.append(f'--dailyProducts {args.daily_products}')
-    if args.interval_minutes:
-        command_parts.append(f'--intervalMinutes {args.interval_minutes}')
-    
-    command = ' '.join(command_parts)
-    if run_command(command, "Step 11: Schedule Publishing"):
         success_count += 1
     else:
         print("⚠️  Continuing with next step...")

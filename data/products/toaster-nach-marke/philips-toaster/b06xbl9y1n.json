@@ -1,0 +1,42 @@
+{
+  "productId": "B06XBL9Y1N",
+  "name": "Philips HD2582/90 Daily Collection Toaster",
+  "slug": "philips-hd258290-daily-collection-toaster",
+  "description": "Besonderes Merkmal: Warmhaltung | Wattage: 830,0 Watt",
+  "shortDescription": "Philips HD2582/90 Daily Collection Toaster",
+  "price": "42,42",
+  "compareAtPrice": 48,
+  "images": [
+    "https://m.media-amazon.com/images/I/4153xA8XZaL._AC_UY218_.jpg"
+  ],
+  "videos": [],
+  "category": "Philips Toaster",
+  "tags": [
+    "philips",
+    "philips toaster"
+  ],
+  "amazonUrl": "https://amazon.de/dp/B06XBL9Y1N/?tag=clickclickh0b-21",
+  "amazonASIN": "B06XBL9Y1N",
+  "affiliateId": "clickclickh0b-21",
+  "originalAmazonTitle": "Philips HD2582/90 Daily Collection Toaster",
+  "amazonPrice": "42,42€",
+  "amazonRating": 4.0,
+  "amazonReviewCount": 19,
+  "brand": "Philips",
+  "seo": {
+    "title": "",
+    "description": "",
+    "keywords": []
+  },
+  "reviews": {
+    "averageRating": 4.0,
+    "totalReviews": 19,
+    "breakdown": {
+      "5": 60,
+      "4": 25,
+      "3": 10,
+      "2": 3,
+      "1": 2
+    }
+  }
+}

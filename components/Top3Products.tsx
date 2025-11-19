@@ -22,7 +22,49 @@ interface Top3Product {
 interface Top3ProductsProps {
   title: string;
   products: Top3Product[];
+  categorySlug?: string;
 }
+
+const WEEK_MS = 7 * 24 * 60 * 60 * 1000;
+
+const hashString = (value: string) => {
+  let hash = 0;
+  for (let i = 0; i < value.length; i++) {
+    hash = (hash << 5) - hash + value.charCodeAt(i);
+    hash |= 0; // Convert to 32bit integer
+  }
+  return hash >>> 0;
+};
+
+const createSeed = (categorySlug?: string) => {
+  const weekNumber = Math.floor(Date.now() / WEEK_MS);
+  const slugHash = categorySlug ? hashString(categorySlug) : 0;
+  return (weekNumber + slugHash) >>> 0;
+};
+
+const seededRandom = (seed: number) => {
+  let x = seed || 1;
+  return () => {
+    x += 0x6D2B79F5;
+    let t = Math.imul(x ^ (x >>> 15), 1 | x);
+    t ^= t + Math.imul(t ^ (t >>> 7), 61 | t);
+    return ((t ^ (t >>> 14)) >>> 0) / 4294967296;
+  };
+};
+
+const rotateProductsWeekly = (products: Top3Product[], categorySlug?: string) => {
+  if (!products.length) return [];
+  const seed = createSeed(categorySlug);
+  const random = seededRandom(seed);
+  const shuffled = [...products];
+  
+  for (let i = shuffled.length - 1; i > 0; i--) {
+    const j = Math.floor(random() * (i + 1));
+    [shuffled[i], shuffled[j]] = [shuffled[j], shuffled[i]];
+  }
+
+  return shuffled;
+};
 
 // Helper function to parse price and calculate artificial original price for discount display
 const calculateDiscountPrice = (priceString: string, discountPercent: number) => {
@@ -127,21 +169,34 @@ const CountdownTimer: React.FC<{ productIndex: number }> = ({ productIndex }) =>
   );
 };
 
-const Top3Products: React.FC<Top3ProductsProps> = ({ title, products }) => {
+const Top3Products: React.FC<Top3ProductsProps> = ({ title, products, categorySlug }) => {
   if (!products || products.length === 0) {
     return null;
   }
 
   // Display up to 10 products for richer rankings while keeping the layout manageable
   const MAX_PRODUCTS = 10;
-  const limitedProducts = products.slice(0, MAX_PRODUCTS);
+
+  const limitedProducts = useMemo(
+    () => products.slice(0, MAX_PRODUCTS),
+    [products]
+  );
+
+  // Rotate rankings weekly in a deterministic way for each category
+  const rotatedProducts = useMemo(
+    () => rotateProductsWeekly(limitedProducts, categorySlug || title),
+    [limitedProducts, categorySlug, title]
+  );
   
   // Generate consistent discount for each product (25-35%)
-  const productDiscounts = limitedProducts.map((_, index) => {
-    // Use product index to generate a consistent discount between 25-35
-    const baseDiscount = 25 + (index % 11); // This gives us values between 25-35
+  const productDiscounts = useMemo(
+    () =>
+      rotatedProducts.map((_, index) => {
+        const baseDiscount = 25 + (index % 11);
     return baseDiscount;
-  });
+      }),
+    [rotatedProducts]
+  );
 
   const [openIndex, setOpenIndex] = useState<number | null>(null);
   const toggleCard = (index: number) => {
@@ -198,8 +253,9 @@ const Top3Products: React.FC<Top3ProductsProps> = ({ title, products }) => {
 
       <div id="top-products-grid" className="px-4 py-5 sm:px-5 sm:py-6 lg:px-8">
         <div className="grid gap-5 md:grid-cols-2">
-          {limitedProducts.map((product, index) => {
+          {rotatedProducts.map((product, index) => {
             const discount = productDiscounts[index];
+            const displayRank = index + 1;
             const priceInfo = calculateDiscountPrice(product.price, discount);
 
             return (
@@ -212,7 +268,7 @@ const Top3Products: React.FC<Top3ProductsProps> = ({ title, products }) => {
                     <div className="relative w-10 h-10 sm:w-12 sm:h-12 rounded-full border-4 border-white shadow-md overflow-hidden">
                       <div className="absolute inset-0 bg-gradient-to-br from-orange-500 to-orange-400"></div>
                       <span className="relative z-10 flex items-center justify-center w-full h-full text-lg font-extrabold text-white">
-                        {product.rank}
+                        {displayRank}
                       </span>
                     </div>
                     <h3 className="text-base sm:text-lg font-semibold text-[#E47911] leading-snug underline decoration-[#FF9900] underline-offset-4">

@@ -9,8 +9,9 @@ import { Category } from '../../lib/types';
 import { getString } from '../../lib/utils';
 import commonStrings from '../../locales/common.json';
 
-import { Star, Shield, RefreshCw, Award, ArrowRight } from 'lucide-react';
+import { Star, Shield, RefreshCw, Award, ArrowRight, ExternalLink } from 'lucide-react';
 import Author from '../../components/Author';
+import { getInterlinkSites, getInterlinkText } from '../../lib/utils';
 
 interface HomeClientProps {
   categories: Category[];
@@ -248,6 +249,32 @@ const HomeClient: React.FC<HomeClientProps> = ({ categories }) => {
           </div>
         </section>
       )}
+      
+      {/* Interlinks Section - SEO External Links */}
+      <section className="py-12 bg-slate-50 border-t border-slate-100">
+        <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div className="rounded-2xl border border-slate-200 bg-white p-6 md:p-8 shadow-sm">
+            <div className="flex items-center gap-2 mb-4">
+              <ExternalLink className="w-5 h-5 text-slate-600" />
+              <h3 className="text-lg font-semibold text-slate-900">
+                {getString('interlinksSection.title')}
+              </h3>
+            </div>
+            <div className="space-y-3 text-slate-700 leading-relaxed">
+              {getInterlinkSites().map((site, index) => {
+                const interlinkText = getInterlinkText(site.domain);
+                return (
+                  <div 
+                    key={site.domain}
+                    className="text-sm md:text-base"
+                    dangerouslySetInnerHTML={{ __html: interlinkText }}
+                  />
+                );
+              })}
+            </div>
+          </div>
+        </div>
+      </section>
       
       {/* Author Section */}
       <section className="py-16 bg-gray-50">

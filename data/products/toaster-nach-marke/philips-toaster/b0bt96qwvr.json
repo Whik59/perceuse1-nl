@@ -1,0 +1,42 @@
+{
+  "productId": "B0BT96QWVR",
+  "name": "Philips Home HD2581/10 Toaster Grau",
+  "slug": "philips-home-hd258110-toaster-grau",
+  "description": "Art.-Nr. HD2581/10",
+  "shortDescription": "Philips Home HD2581/10 Toaster Grau",
+  "price": "24,99",
+  "compareAtPrice": 28,
+  "images": [
+    "https://m.media-amazon.com/images/I/511vD-ML++L._AC_UY218_.jpg"
+  ],
+  "videos": [],
+  "category": "Philips Toaster",
+  "tags": [
+    "philips",
+    "philips toaster"
+  ],
+  "amazonUrl": "https://amazon.de/dp/B0BT96QWVR/?tag=clickclickh0b-21",
+  "amazonASIN": "B0BT96QWVR",
+  "affiliateId": "clickclickh0b-21",
+  "originalAmazonTitle": "Philips Home HD2581/10 Toaster Grau",
+  "amazonPrice": "24,99€",
+  "amazonRating": 4.2,
+  "amazonReviewCount": 45,
+  "brand": "Philips",
+  "seo": {
+    "title": "",
+    "description": "",
+    "keywords": []
+  },
+  "reviews": {
+    "averageRating": 4.2,
+    "totalReviews": 45,
+    "breakdown": {
+      "5": 60,
+      "4": 25,
+      "3": 10,
+      "2": 3,
+      "1": 2
+    }
+  }
+}

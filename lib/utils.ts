@@ -5,6 +5,7 @@ import { siteConfig, getDynamicString } from './config'
 // Import localized strings from both common.json (product-specific) and general.json (generic)
 import commonStrings from '../locales/common.json'
 import generalStrings from '../locales/general.json'
+import interlinkStrings from '../locales/interlink.json'
 
 // Merge both string objects, with common taking precedence over general for overlapping keys
 // We need to do a deep merge to properly combine nested objects
@@ -495,3 +496,31 @@ export const getAmazonSearchUrl = (
   
   return url;
 };
+
+/**
+ * Get interlink text for external sites
+ * Returns a random variation of interlink text for SEO purposes
+ */
+export function getInterlinkText(siteDomain?: string): string {
+  const sites = (interlinkStrings as any)?.sites || {};
+  
+  // If specific site requested, return random variation for that site
+  if (siteDomain && sites[siteDomain]) {
+    const variations = sites[siteDomain].variations || [];
+    if (variations.length > 0) {
+      const randomIndex = Math.floor(Math.random() * variations.length);
+      return variations[randomIndex];
+    }
+  }
+  
+  // Otherwise, return footer text with all sites
+  return (interlinkStrings as any)?.footer?.text || '';
+}
+
+/**
+ * Get all interlink sites
+ */
+export function getInterlinkSites(): Array<{ domain: string; name: string; variations: string[] }> {
+  const sites = (interlinkStrings as any)?.sites || {};
+  return Object.values(sites) as Array<{ domain: string; name: string; variations: string[] }>;
+}

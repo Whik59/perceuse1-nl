@@ -1,357 +1,475 @@
 [
   {
-    "slug": "per-tipo",
-    "name": "Per Tipo",
-    "categoryNameCanonical": "Per Tipo",
-    "description": "Scegli l'asciugacapelli in base alla sua tipologia e design funzionale, dal modello tradizionale a quello a spazzola per lo styling.",
+    "slug": "toaster-nach-typ",
+    "name": "Nach Typ",
+    "categoryNameCanonical": "Nach Typ",
+    "description": "Finden Sie den perfekten Toaster-Typ für Ihre Bedürfnisse, von klassischen Modellen bis hin zu multifunktionalen Geräten.",
     "subcategories": [
       {
-        "slug": "asciugacapelli-tradizionale",
-        "name": "Asciugacapelli Tradizionale",
-        "categoryNameCanonical": "Asciugacapelli Tradizionale",
-        "description": "I classici asciugacapelli a pistola, versatili e adatti a tutti i tipi di capelli."
+        "slug": "langschlitz-toaster",
+        "name": "Langschlitz-Toaster",
+        "categoryNameCanonical": "Langschlitz-Toaster",
+        "description": "Ideal für große Brotscheiben, Baguettes oder Bauernbrot. Gleichmäßige Bräunung über die gesamte Länge."
       },
       {
-        "slug": "asciugacapelli-a-spazzola",
-        "name": "Asciugacapelli a Spazzola",
-        "categoryNameCanonical": "Asciugacapelli a Spazzola",
-        "description": "Modelli che combinano asciugatura e styling in un unico gesto, ideali per creare volume e pieghe lisce."
+        "slug": "2-schlitz-toaster",
+        "name": "2-Schlitz-Toaster",
+        "categoryNameCanonical": "2-Schlitz-Toaster",
+        "description": "Der klassische Toaster für kleine Haushalte und Singles. Kompakt und effizient für den täglichen Gebrauch."
       },
       {
-        "slug": "asciugacapelli-a-casco",
-        "name": "Asciugacapelli a Casco",
-        "categoryNameCanonical": "Asciugacapelli a Casco",
-        "description": "Per un'asciugatura uniforme e trattamenti specifici, come quelli usati nei saloni professionali."
+        "slug": "4-schlitz-toaster",
+        "name": "4-Schlitz-Toaster",
+        "categoryNameCanonical": "4-Schlitz-Toaster",
+        "description": "Perfekt für Familien oder den großen Frühstückshunger. Toasten Sie bis zu vier Scheiben gleichzeitig."
       },
       {
-        "slug": "asciugacapelli-ciclonico",
-        "name": "Asciugacapelli Ciclonico",
-        "categoryNameCanonical": "Asciugacapelli Ciclonico",
-        "description": "Asciugacapelli con tecnologia ciclonica per un flusso d'aria potente e un'asciugatura ultra-rapida."
+        "slug": "toaster-mit-backofenfunktion",
+        "name": "Toaster mit Backofenfunktion",
+        "categoryNameCanonical": "Toaster mit Backofenfunktion",
+        "description": "Kombigeräte, die toasten, backen und grillen können. Eine platzsparende Alternative zum herkömmlichen Backofen."
+      },
+      {
+        "slug": "bagel-toaster",
+        "name": "Bagel-Toaster",
+        "categoryNameCanonical": "Bagel-Toaster",
+        "description": "Spezielle Toaster mit einseitiger Bräunungsfunktion, perfekt für aufgeschnittene Bagels und Brötchen."
+      },
+      {
+        "slug": "sandwich-toaster",
+        "name": "Sandwich-Toaster",
+        "categoryNameCanonical": "Sandwich-Toaster",
+        "description": "Für die Zubereitung von warmen, knusprigen Sandwiches. Oft mit austauschbaren Platten."
+      },
+      {
+        "slug": "camping-toaster",
+        "name": "Camping-Toaster",
+        "categoryNameCanonical": "Camping-Toaster",
+        "description": "Kompakte und oft stromlose Toaster-Aufsätze für den Einsatz auf Gaskochern beim Campen."
       }
     ]
   },
   {
-    "slug": "per-potenza",
-    "name": "Per Potenza",
-    "categoryNameCanonical": "Per Potenza",
-    "description": "Filtra gli asciugacapelli in base alla potenza del motore espressa in Watt, per un'asciugatura più o meno rapida.",
+    "slug": "toaster-nach-kapazitaet-groesse",
+    "name": "Nach Kapazität & Größe",
+    "categoryNameCanonical": "Nach Kapazität & Größe",
+    "description": "Wählen Sie die richtige Größe und Kapazität Ihres Toasters, passend für Ihre Küche und Ihre Gewohnheiten.",
     "subcategories": [
       {
-        "slug": "asciugacapelli-sotto-i-1800w",
-        "name": "Asciugacapelli sotto i 1800W",
-        "categoryNameCanonical": "Asciugacapelli sotto i 1800W",
-        "description": "Modelli a bassa potenza, ideali per capelli fini, corti o per l'uso in viaggio."
+        "slug": "toaster-fuer-2-scheiben",
+        "name": "Toaster für 2 Scheiben",
+        "categoryNameCanonical": "Toaster für 2 Scheiben",
+        "description": "Standardgröße für die meisten Haushalte, ideal für den täglichen Bedarf."
       },
       {
-        "slug": "asciugacapelli-tra-1800w-e-2200w",
-        "name": "Asciugacapelli tra 1800W e 2200W",
-        "categoryNameCanonical": "Asciugacapelli tra 1800W e 2200W",
-        "description": "La fascia di potenza più comune, offre un ottimo equilibrio tra velocità di asciugatura e delicatezza."
+        "slug": "toaster-fuer-4-scheiben",
+        "name": "Toaster für 4 Scheiben",
+        "categoryNameCanonical": "Toaster für 4 Scheiben",
+        "description": "Hohe Kapazität für Familien, Wohngemeinschaften oder alle, die schnell viele Toasts zubereiten möchten."
       },
       {
-        "slug": "asciugacapelli-tra-2200w-e-2400w",
-        "name": "Asciugacapelli tra 2200W e 2400W",
-        "categoryNameCanonical": "Asciugacapelli tra 2200W e 2400W",
-        "description": "Asciugacapelli potenti per un'asciugatura rapida, adatti a capelli spessi e lunghi."
+        "slug": "xl-toaster",
+        "name": "XL Toaster",
+        "categoryNameCanonical": "XL Toaster",
+        "description": "Große Toaster mit extra langen oder breiten Schlitzen für spezielle Brotsorten."
       },
       {
-        "slug": "asciugacapelli-oltre-i-2400w",
-        "name": "Asciugacapelli oltre i 2400W",
-        "categoryNameCanonical": "Asciugacapelli oltre i 2400W",
-        "description": "Modelli ad altissime prestazioni di livello professionale per un'asciugatura ultra-veloce."
+        "slug": "kompakt-toaster",
+        "name": "Kompakt-Toaster",
+        "categoryNameCanonical": "Kompakt-Toaster",
+        "description": "Platzsparende Modelle, ideal für kleine Küchen, Wohnmobile oder das Büro."
+      },
+      {
+        "slug": "toaster-mit-breiten-schlitzen",
+        "name": "Toaster mit breiten Schlitzen",
+        "categoryNameCanonical": "Toaster mit breiten Schlitzen",
+        "description": "Entwickelt für dicke Brotscheiben, Bagels, Waffeln oder englische Muffins."
       }
     ]
   },
   {
-    "slug": "per-materiale",
-    "name": "Per Materiale",
-    "categoryNameCanonical": "Per Materiale",
-    "description": "Seleziona l'asciugacapelli in base ai materiali dei componenti riscaldanti, per benefici specifici sui capelli.",
+    "slug": "toaster-nach-material",
+    "name": "Nach Material",
+    "categoryNameCanonical": "Nach Material",
+    "description": "Entdecken Sie Toaster aus verschiedenen Materialien, die zu Ihrem Küchenstil passen.",
     "subcategories": [
       {
-        "slug": "asciugacapelli-in-ceramica",
-        "name": "Asciugacapelli in Ceramica",
-        "categoryNameCanonical": "Asciugacapelli in Ceramica",
-        "description": "Emettono un calore a infrarossi delicato e uniforme che protegge i capelli dal surriscaldamento."
+        "slug": "edelstahl-toaster",
+        "name": "Edelstahl-Toaster",
+        "categoryNameCanonical": "Edelstahl-Toaster",
+        "description": "Robuste, langlebige und hygienische Toaster in modernem Design. Oft mit Cromargan-Veredelung."
       },
       {
-        "slug": "asciugacapelli-con-tormalina",
-        "name": "Asciugacapelli con Tormalina",
-        "categoryNameCanonical": "Asciugacapelli con Tormalina",
-        "description": "La tormalina emette ioni negativi e calore a infrarossi, riducendo l'effetto crespo e aumentando la lucentezza."
+        "slug": "kunststoff-toaster",
+        "name": "Kunststoff-Toaster",
+        "categoryNameCanonical": "Kunststoff-Toaster",
+        "description": "Leichte und oft farbenfrohe Toaster, deren Gehäuse kühl bleibt (Cool-Touch)."
       },
       {
-        "slug": "asciugacapelli-con-cheratina",
-        "name": "Asciugacapelli con Cheratina",
-        "categoryNameCanonical": "Asciugacapelli con Cheratina",
-        "description": "Modelli con griglie infuse di cheratina per capelli più sani, forti e luminosi durante l'asciugatura."
+        "slug": "chrom-toaster",
+        "name": "Chrom-Toaster",
+        "categoryNameCanonical": "Chrom-Toaster",
+        "description": "Toaster mit glänzender Chrom-Oberfläche für einen eleganten Retro- oder modernen Look."
+      },
+      {
+        "slug": "aluminium-toaster",
+        "name": "Aluminium-Toaster",
+        "categoryNameCanonical": "Aluminium-Toaster",
+        "description": "Leichte und dennoch stabile Toaster mit hochwertiger Optik und guter Wärmeleitung."
+      },
+      {
+        "slug": "toaster-mit-bambus-elementen",
+        "name": "Toaster mit Bambus-Elementen",
+        "categoryNameCanonical": "Toaster mit Bambus-Elementen",
+        "description": "Toaster mit Design-Akzenten aus nachhaltigem Bambus für eine natürliche Küchenatmosphäre."
+      },
+      {
+        "slug": "glas-toaster",
+        "name": "Glas-Toaster",
+        "categoryNameCanonical": "Glas-Toaster",
+        "description": "Moderne Toaster mit Glaswänden, durch die Sie den Bräunungsvorgang beobachten können."
       }
     ]
   },
   {
-    "slug": "per-prezzo",
-    "name": "Per Prezzo",
-    "categoryNameCanonical": "Per Prezzo",
-    "description": "Trova l'asciugacapelli perfetto per il tuo budget, con fasce di prezzo che vanno dai modelli economici a quelli premium.",
+    "slug": "toaster-nach-preis",
+    "name": "Nach Preis",
+    "categoryNameCanonical": "Nach Preis",
+    "description": "Finden Sie einen Toaster, der in Ihr Budget passt. Preisklassen von günstig bis premium.",
     "subcategories": [
       {
-        "slug": "asciugacapelli-sotto-i-30-euro",
-        "name": "Asciugacapelli sotto i 30€",
-        "categoryNameCanonical": "Asciugacapelli sotto i 30€",
-        "description": "Scopri la nostra selezione di asciugacapelli economici e funzionali.",
+        "slug": "toaster-unter-30-euro",
+        "name": "Toaster unter 30€",
+        "categoryNameCanonical": "Toaster unter 30€",
+        "description": "Günstige Einsteigermodelle mit Basisfunktionen für preisbewusste Käufer.",
         "priceRange": {
           "lowPrice": 0,
           "highPrice": 3000
         }
       },
       {
-        "slug": "asciugacapelli-tra-30-e-60-euro",
-        "name": "Asciugacapelli tra 30€ e 60€",
-        "categoryNameCanonical": "Asciugacapelli tra 30€ e 60€",
-        "description": "Asciugacapelli di fascia media con un eccellente rapporto qualità-prezzo.",
+        "slug": "toaster-30-50-euro",
+        "name": "Toaster 30€-50€",
+        "categoryNameCanonical": "Toaster 30€-50€",
+        "description": "Solide Mittelklasse-Toaster mit gutem Preis-Leistungs-Verhältnis und zusätzlichen Funktionen.",
         "priceRange": {
           "lowPrice": 3000,
-          "highPrice": 6000
+          "highPrice": 5000
         }
       },
       {
-        "slug": "asciugacapelli-tra-60-e-100-euro",
-        "name": "Asciugacapelli tra 60€ e 100€",
-        "categoryNameCanonical": "Asciugacapelli tra 60€ e 100€",
-        "description": "Modelli semi-professionali con tecnologie avanzate per la cura dei capelli.",
+        "slug": "toaster-50-75-euro",
+        "name": "Toaster 50€-75€",
+        "categoryNameCanonical": "Toaster 50€-75€",
+        "description": "Hochwertige Modelle von bekannten Marken mit verbesserter Leistung und Design.",
         "priceRange": {
-          "lowPrice": 6000,
-          "highPrice": 10000
+          "lowPrice": 5000,
+          "highPrice": 7500
         }
       },
       {
-        "slug": "asciugacapelli-tra-100-e-200-euro",
-        "name": "Asciugacapelli tra 100€ e 200€",
-        "categoryNameCanonical": "Asciugacapelli tra 100€ e 200€",
-        "description": "Asciugacapelli professionali e di marchi rinomati per prestazioni superiori.",
+        "slug": "toaster-75-150-euro",
+        "name": "Toaster 75€-150€",
+        "categoryNameCanonical": "Toaster 75€-150€",
+        "description": "Premium-Toaster mit erstklassiger Verarbeitung, Design und erweiterten Funktionen.",
         "priceRange": {
-          "lowPrice": 10000,
-          "highPrice": 20000
+          "lowPrice": 7500,
+          "highPrice": 15000
         }
       },
       {
-        "slug": "asciugacapelli-tra-200-e-400-euro",
-        "name": "Asciugacapelli tra 200€ e 400€",
-        "categoryNameCanonical": "Asciugacapelli tra 200€ e 400€",
-        "description": "Asciugacapelli di fascia alta con design e tecnologie all'avanguardia.",
+        "slug": "toaster-150-250-euro",
+        "name": "Toaster 150€-250€",
+        "categoryNameCanonical": "Toaster 150€-250€",
+        "description": "Design-Ikonen und High-End-Toaster für höchste Ansprüche an Ästhetik und Funktionalität.",
         "priceRange": {
-          "lowPrice": 20000,
-          "highPrice": 40000
+          "lowPrice": 15000,
+          "highPrice": 25000
         }
       },
       {
-        "slug": "asciugacapelli-oltre-i-400-euro",
-        "name": "Asciugacapelli oltre i 400€",
-        "categoryNameCanonical": "Asciugacapelli oltre i 400€",
-        "description": "La selezione premium di asciugacapelli, inclusi i modelli più iconici e innovativi sul mercato."
+        "slug": "toaster-ueber-250-euro",
+        "name": "Toaster über 250€",
+        "categoryNameCanonical": "Toaster über 250€",
+        "description": "Exklusive Luxus-Toaster mit professioneller Leistung und außergewöhnlichem Design.",
+        "priceRange": {
+          "lowPrice": 25000,
+          "highPrice": null
+        }
       }
     ]
   },
   {
-    "slug": "per-caratteristiche",
-    "name": "Per Caratteristiche",
-    "categoryNameCanonical": "Per Caratteristiche",
-    "description": "Cerca l'asciugacapelli con le funzionalità specifiche che desideri, come la tecnologia ionica o il motore brushless.",
+    "slug": "toaster-nach-funktionen",
+    "name": "Nach Funktionen",
+    "categoryNameCanonical": "Nach Funktionen",
+    "description": "Wählen Sie Ihren Toaster nach spezifischen Funktionen aus, die Ihnen den Alltag erleichtern.",
     "subcategories": [
       {
-        "slug": "asciugacapelli-ionico",
-        "name": "Asciugacapelli Ionico",
-        "categoryNameCanonical": "Asciugacapelli Ionico",
-        "description": "Con tecnologia a ioni negativi per ridurre l'elettricità statica e l'effetto crespo."
+        "slug": "toaster-mit-broetchenaufsatz",
+        "name": "Toaster mit Brötchenaufsatz",
+        "categoryNameCanonical": "Toaster mit Brötchenaufsatz",
+        "description": "Zum Aufbacken von Brötchen, Croissants und anderen Backwaren."
       },
       {
-        "slug": "asciugacapelli-con-diffusore",
-        "name": "Asciugacapelli con Diffusore",
-        "categoryNameCanonical": "Asciugacapelli con Diffusore",
-        "description": "Ideali per capelli ricci e mossi, per definire le onde e aggiungere volume senza spettinare."
+        "slug": "toaster-mit-auftaufunktion",
+        "name": "Toaster mit Auftaufunktion",
+        "categoryNameCanonical": "Toaster mit Auftaufunktion",
+        "description": "Taut gefrorenes Brot schonend auf und bräunt es anschließend in einem Durchgang."
       },
       {
-        "slug": "asciugacapelli-compatto",
-        "name": "Asciugacapelli Compatto",
-        "categoryNameCanonical": "Asciugacapelli Compatto",
-        "description": "Modelli leggeri e di dimensioni ridotte, perfetti da portare in viaggio o in palestra."
+        "slug": "toaster-mit-digitalanzeige",
+        "name": "Toaster mit Digitalanzeige",
+        "categoryNameCanonical": "Toaster mit Digitalanzeige",
+        "description": "Zeigt die verbleibende Röstzeit oder die gewählte Bräunungsstufe an."
       },
       {
-        "slug": "asciugacapelli-senza-fili",
-        "name": "Asciugacapelli Senza Fili",
-        "categoryNameCanonical": "Asciugacapelli Senza Fili",
-        "description": "Asciugacapelli a batteria ricaricabile per la massima libertà di movimento."
+        "slug": "smarte-toaster",
+        "name": "Smarte Toaster",
+        "categoryNameCanonical": "Smarte Toaster",
+        "description": "Steuerbar per App oder Sprachassistent wie Alexa für den perfekt getimten Toast."
       },
       {
-        "slug": "asciugacapelli-con-motore-ac",
-        "name": "Asciugacapelli con Motore AC",
-        "categoryNameCanonical": "Asciugacapelli con Motore AC",
-        "description": "Con motore a corrente alternata, più duraturo e potente, tipico dei modelli professionali."
+        "slug": "toaster-mit-bagelfunktion",
+        "name": "Toaster mit Bagelfunktion",
+        "categoryNameCanonical": "Toaster mit Bagelfunktion",
+        "description": "Bräunt die Schnittfläche des Bagels, während die Außenseite nur erwärmt wird."
       },
       {
-        "slug": "asciugacapelli-brushless",
-        "name": "Asciugacapelli Brushless",
-        "categoryNameCanonical": "Asciugacapelli Brushless",
-        "description": "Asciugacapelli con motore digitale senza spazzole, per una maggiore efficienza, leggerezza e durata."
+        "slug": "toaster-mit-touch-bedienung",
+        "name": "Toaster mit Touch-Bedienung",
+        "categoryNameCanonical": "Toaster mit Touch-Bedienung",
+        "description": "Moderne Toaster mit intuitiven Touch-Bedienelementen statt klassischer Knöpfe."
       },
       {
-        "slug": "asciugacapelli-con-avvolgicavo",
-        "name": "Asciugacapelli con Avvolgicavo",
-        "categoryNameCanonical": "Asciugacapelli con Avvolgicavo",
-        "description": "Modelli pratici con sistema di avvolgimento del cavo integrato per riporli facilmente."
+        "slug": "toaster-mit-herausnehmbarer-kruemelschublade",
+        "name": "Toaster mit herausnehmbarer Krümelschublade",
+        "categoryNameCanonical": "Toaster mit herausnehmbarer Krümelschublade",
+        "description": "Für eine einfache und schnelle Reinigung des Geräts."
+      },
+      {
+        "slug": "toaster-mit-warmhaltefunktion",
+        "name": "Toaster mit Warmhaltefunktion",
+        "categoryNameCanonical": "Toaster mit Warmhaltefunktion",
+        "description": "Hält den fertigen Toast warm, ohne ihn weiter zu bräunen."
       }
     ]
   },
   {
-    "slug": "per-marca",
-    "name": "Per Marca",
-    "categoryNameCanonical": "Per Marca",
-    "description": "Scegli il tuo asciugacapelli tra i marchi più ricercati e affidabili del settore.",
+    "slug": "toaster-nach-marke",
+    "name": "Nach Marke",
+    "categoryNameCanonical": "Nach Marke",
+    "description": "Stöbern Sie durch das Toaster-Sortiment der beliebtesten und meistgesuchten Marken.",
     "subcategories": [
       {
-        "slug": "asciugacapelli-dyson",
-        "name": "Asciugacapelli Dyson",
-        "categoryNameCanonical": "Asciugacapelli Dyson",
-        "description": "Scopri i rivoluzionari asciugacapelli Dyson, noti per il design innovativo e la tecnologia di asciugatura rapida e controllata."
+        "slug": "tefal-toaster",
+        "name": "Tefal Toaster",
+        "categoryNameCanonical": "Tefal Toaster",
+        "description": "Entdecken Sie innovative und benutzerfreundliche Toaster von Tefal."
       },
       {
-        "slug": "asciugacapelli-philips",
-        "name": "Asciugacapelli Philips",
-        "categoryNameCanonical": "Asciugacapelli Philips",
-        "description": "Una vasta gamma di asciugacapelli Philips con tecnologie avanzate per la protezione e la cura dei capelli."
+        "slug": "smeg-toaster",
+        "name": "Smeg Toaster",
+        "categoryNameCanonical": "Smeg Toaster",
+        "description": "Kultige Design-Toaster im Retro-Stil der 50er Jahre in vielen verschiedenen Farben."
       },
       {
-        "slug": "asciugacapelli-braun",
-        "name": "Asciugacapelli Braun",
-        "categoryNameCanonical": "Asciugacapelli Braun",
-        "description": "Affidabilità e tecnologia tedesca con gli asciugacapelli Braun, progettati per uno styling perfetto e capelli sani."
+        "slug": "bosch-toaster",
+        "name": "Bosch Toaster",
+        "categoryNameCanonical": "Bosch Toaster",
+        "description": "Zuverlässige und langlebige Toaster mit bewährter Bosch-Qualität."
       },
       {
-        "slug": "asciugacapelli-xiaomi",
-        "name": "Asciugacapelli Xiaomi",
-        "categoryNameCanonical": "Asciugacapelli Xiaomi",
-        "description": "Asciugacapelli Xiaomi dal design minimalista e con funzioni smart per un'esperienza di asciugatura moderna."
+        "slug": "philips-toaster",
+        "name": "Philips Toaster",
+        "categoryNameCanonical": "Philips Toaster",
+        "description": "Moderne Toaster mit durchdachten Funktionen für ein perfektes Frühstück."
       },
       {
-        "slug": "asciugacapelli-babyliss",
-        "name": "Asciugacapelli BaByliss",
-        "categoryNameCanonical": "Asciugacapelli BaByliss",
-        "description": "Asciugacapelli BaByliss, un marchio di riferimento per i professionisti dell'hairstyling e per l'uso domestico."
+        "slug": "lg-toaster",
+        "name": "Lg Toaster",
+        "categoryNameCanonical": "Lg Toaster",
+        "description": "Finden Sie Toaster der Marke LG, bekannt für innovative Elektronik."
       },
       {
-        "slug": "asciugacapelli-parlux",
-        "name": "Asciugacapelli Parlux",
-        "categoryNameCanonical": "Asciugacapelli Parlux",
-        "description": "La scelta dei parrucchieri: scopri gli asciugacapelli Parlux, sinonimo di potenza, durata e qualità professionale."
+        "slug": "wmf-toaster",
+        "name": "Wmf Toaster",
+        "categoryNameCanonical": "Wmf Toaster",
+        "description": "Hochwertige Toaster aus Cromargan® Edelstahl für Designliebhaber."
+      },
+      {
+        "slug": "braun-toaster",
+        "name": "Braun Toaster",
+        "categoryNameCanonical": "Braun Toaster",
+        "description": "Toaster, die durch zeitloses Design und einfache Bedienung überzeugen."
+      },
+      {
+        "slug": "severin-toaster",
+        "name": "Severin Toaster",
+        "categoryNameCanonical": "Severin Toaster",
+        "description": "Toaster mit einem hervorragenden Preis-Leistungs-Verhältnis aus deutscher Herstellung."
+      },
+      {
+        "slug": "siemens-toaster",
+        "name": "Siemens Toaster",
+        "categoryNameCanonical": "Siemens Toaster",
+        "description": "Leistungsstarke und innovative Toaster für die moderne Küche."
       }
     ]
   },
   {
-    "slug": "per-colore",
-    "name": "Per Colore",
-    "categoryNameCanonical": "Per Colore",
-    "description": "Abbina il tuo asciugacapelli al tuo stile personale scegliendo tra una varietà di colori.",
+    "slug": "toaster-nach-stil-farbe",
+    "name": "Nach Stil & Farbe",
+    "categoryNameCanonical": "Nach Stil & Farbe",
+    "description": "Finden Sie den Toaster, der perfekt zu Ihrer Kücheneinrichtung passt.",
     "subcategories": [
       {
-        "slug": "asciugacapelli-oro",
-        "name": "Asciugacapelli Oro",
-        "categoryNameCanonical": "Asciugacapelli Oro",
-        "description": "Asciugacapelli con finiture dorate o in color oro per un tocco di lusso ed eleganza."
+        "slug": "retro-toaster",
+        "name": "Retro Toaster",
+        "categoryNameCanonical": "Retro Toaster",
+        "description": "Toaster im Vintage- und 50er-Jahre-Look als farbenfroher Hingucker in Ihrer Küche."
       },
       {
-        "slug": "asciugacapelli-nero",
-        "name": "Asciugacapelli Nero",
-        "categoryNameCanonical": "Asciugacapelli Nero",
-        "description": "Un classico intramontabile: trova il tuo asciugacapelli in colore nero, elegante e professionale."
+        "slug": "design-toaster",
+        "name": "Design Toaster",
+        "categoryNameCanonical": "Design Toaster",
+        "description": "Außergewöhnlich gestaltete Toaster, die Funktionalität mit Ästhetik verbinden."
       },
       {
-        "slug": "asciugacapelli-bianco",
-        "name": "Asciugacapelli Bianco",
-        "categoryNameCanonical": "Asciugacapelli Bianco",
-        "description": "Asciugacapelli di colore bianco per un look pulito, moderno e minimalista."
+        "slug": "schwarzer-toaster",
+        "name": "Schwarzer Toaster",
+        "categoryNameCanonical": "Schwarzer Toaster",
+        "description": "Elegante und zeitlose Toaster in Schwarz, matt oder glänzend."
       },
       {
-        "slug": "asciugacapelli-rosa",
-        "name": "Asciugacapelli Rosa",
-        "categoryNameCanonical": "Asciugacapelli Rosa",
-        "description": "Esprimi la tua personalità con un asciugacapelli rosa, dal rosa pastello al fucsia."
+        "slug": "weisser-toaster",
+        "name": "Weißer Toaster",
+        "categoryNameCanonical": "Weißer Toaster",
+        "description": "Klassische und schlichte Toaster in Weiß für eine helle und saubere Küchenoptik."
+      },
+      {
+        "slug": "roter-toaster",
+        "name": "Roter Toaster",
+        "categoryNameCanonical": "Roter Toaster",
+        "description": "Setzen Sie einen kräftigen Farbakzent in Ihrer Küche mit einem Toaster in Rot."
+      },
+      {
+        "slug": "blauer-toaster",
+        "name": "Blauer Toaster",
+        "categoryNameCanonical": "Blauer Toaster",
+        "description": "Toaster in verschiedenen Blautönen, von Pastell bis Marineblau."
+      },
+      {
+        "slug": "cremefarbener-toaster",
+        "name": "Cremefarbener Toaster",
+        "categoryNameCanonical": "Cremefarbener Toaster",
+        "description": "Toaster in warmen Creme-, Beige- und Elfenbeintönen für eine gemütliche Atmosphäre."
+      },
+      {
+        "slug": "gruener-toaster",
+        "name": "Grüner Toaster",
+        "categoryNameCanonical": "Grüner Toaster",
+        "description": "Frische Akzente mit Toastern in Mint-, Salbei- oder Apfelgrün."
+      },
+      {
+        "slug": "rosafarbener-toaster",
+        "name": "Rosafarbener Toaster",
+        "categoryNameCanonical": "Rosafarbener Toaster",
+        "description": "Charmante Toaster in Rosa, Altrosa oder Roségold."
+      },
+      {
+        "slug": "kupferfarbener-toaster",
+        "name": "Kupferfarbener Toaster",
+        "categoryNameCanonical": "Kupferfarbener Toaster",
+        "description": "Edle Toaster im Kupfer-Look für einen Hauch von Luxus in der Küche."
       }
     ]
   },
   {
-    "slug": "per-uso",
-    "name": "Per Uso",
-    "categoryNameCanonical": "Per Uso",
-    "description": "Trova l'asciugacapelli più adatto alle tue esigenze specifiche, che sia per viaggiare, per lavoro o per un tipo di capello particolare.",
+    "slug": "toaster-nach-verwendung",
+    "name": "Nach Verwendung",
+    "categoryNameCanonical": "Nach Verwendung",
+    "description": "Wählen Sie den passenden Toaster für jeden Anlass und jeden Haushalt.",
     "subcategories": [
       {
-        "slug": "asciugacapelli-da-viaggio",
-        "name": "Asciugacapelli da Viaggio",
-        "categoryNameCanonical": "Asciugacapelli da Viaggio",
-        "description": "Modelli compatti, leggeri e spesso con manico pieghevole e doppio voltaggio, ideali da mettere in valigia."
+        "slug": "toaster-fuer-die-familie",
+        "name": "Toaster für die Familie",
+        "categoryNameCanonical": "Toaster für die Familie",
+        "description": "4-Schlitz- oder Langschlitz-Toaster, um schnell Frühstück für alle zuzubereiten."
       },
       {
-        "slug": "asciugacapelli-professionale",
-        "name": "Asciugacapelli Professionale",
-        "categoryNameCanonical": "Asciugacapelli Professionale",
-        "description": "Asciugacapelli ad alte prestazioni, con motori potenti e duraturi, progettati per l'uso intensivo nei saloni."
+        "slug": "toaster-fuer-singles",
+        "name": "Toaster für Singles",
+        "categoryNameCanonical": "Toaster für Singles",
+        "description": "Kompakte 2-Schlitz-Toaster, die wenig Platz beanspruchen und energieeffizient sind."
       },
       {
-        "slug": "asciugacapelli-per-uso-domestico",
-        "name": "Asciugacapelli per Uso Domestico",
-        "categoryNameCanonical": "Asciugacapelli per Uso Domestico",
-        "description": "Una selezione di asciugacapelli affidabili e facili da usare, perfetti per la routine quotidiana."
+        "slug": "toaster-fuer-das-buero",
+        "name": "Toaster für das Büro",
+        "categoryNameCanonical": "Toaster für das Büro",
+        "description": "Robuste und einfach zu bedienende Toaster für die Gemeinschaftsküche im Büro."
       },
       {
-        "slug": "asciugacapelli-per-capelli-ricci",
-        "name": "Asciugacapelli per Capelli Ricci",
-        "categoryNameCanonical": "Asciugacapelli per Capelli Ricci",
-        "description": "Asciugacapelli con diffusore e tecnologie specifiche per definire i ricci e combattere l'effetto crespo."
+        "slug": "toaster-fuer-wohnmobil-und-boot",
+        "name": "Toaster für Wohnmobil und Boot",
+        "categoryNameCanonical": "Toaster für Wohnmobil und Boot",
+        "description": "Kompakte Niedervolt-Toaster (12V) oder manuelle Aufsätze für den mobilen Einsatz."
       },
       {
-        "slug": "asciugacapelli-per-bambini",
-        "name": "Asciugacapelli per Bambini",
-        "categoryNameCanonical": "Asciugacapelli per Bambini",
-        "description": "Modelli più leggeri, silenziosi e con temperature controllate per un'asciugatura sicura e delicata sui più piccoli."
+        "slug": "toaster-fuer-gastronomie",
+        "name": "Toaster für Gastronomie",
+        "categoryNameCanonical": "Toaster für Gastronomie",
+        "description": "Professionelle Durchlauftoaster oder Hochleistungs-Schlitztoaster für den gewerblichen Gebrauch."
       }
     ]
   },
   {
-    "slug": "parti-e-accessori",
-    "name": "Parti e Accessori",
-    "categoryNameCanonical": "Parti e Accessori",
-    "description": "Potenzia il tuo asciugacapelli o trova pezzi di ricambio con la nostra selezione di accessori compatibili.",
+    "slug": "toaster-teile-und-zubehoer",
+    "name": "Teile und Zubehör",
+    "categoryNameCanonical": "Teile und Zubehör",
+    "description": "Finden Sie praktisches Zubehör und Ersatzteile, um die Lebensdauer und Funktionalität Ihres Toasters zu erweitern.",
     "subcategories": [
       {
-        "slug": "diffusori-per-asciugacapelli",
-        "name": "Diffusori per asciugacapelli",
-        "categoryNameCanonical": "Diffusori per asciugacapelli",
-        "description": "Accessori universali o specifici per marca per distribuire il calore in modo uniforme e definire i capelli ricci."
+        "slug": "abdeckhauben-fuer-toaster",
+        "name": "Abdeckhauben für Toaster",
+        "categoryNameCanonical": "Abdeckhauben für Toaster",
+        "description": "Schützen Sie Ihren Toaster vor Staub und Schmutz, wenn er nicht in Gebrauch ist."
       },
       {
-        "slug": "beccucci-per-asciugacapelli",
-        "name": "Beccucci per asciugacapelli",
-        "categoryNameCanonical": "Beccucci per asciugacapelli",
-        "description": "Concentratori d'aria per dirigere il getto e realizzare una piega liscia e precisa."
+        "slug": "broetchenaufsaetze-fuer-toaster",
+        "name": "Brötchenaufsätze für Toaster",
+        "categoryNameCanonical": "Brötchenaufsätze für Toaster",
+        "description": "Universelle oder markenspezifische Aufsätze zum Aufbacken von Backwaren."
       },
       {
-        "slug": "supporti-da-parete-per-asciugacapelli",
-        "name": "Supporti da Parete per asciugacapelli",
-        "categoryNameCanonical": "Supporti da Parete per asciugacapelli",
-        "description": "Soluzioni pratiche per riporre l'asciugacapelli in bagno in modo ordinato e sicuro."
+        "slug": "toaster-zangen",
+        "name": "Toaster-Zangen",
+        "categoryNameCanonical": "Toaster-Zangen",
+        "description": "Praktische Zangen aus Holz oder Bambus zum sicheren Entnehmen kleiner Toastscheiben."
       },
       {
-        "slug": "spazzole-per-asciugacapelli",
-        "name": "Spazzole per asciugacapelli",
-        "categoryNameCanonical": "Spazzole per asciugacapelli",
-        "description": "Accessori a spazzola da montare sull'asciugacapelli per asciugare e mettere in piega contemporaneamente."
+        "slug": "toaster-taschen",
+        "name": "Toaster-Taschen",
+        "categoryNameCanonical": "Toaster-Taschen",
+        "description": "Wiederverwendbare Beutel zur Zubereitung von Sandwiches oder zum glutenfreien Toasten."
       },
       {
-        "slug": "accessori-magnetici-per-asciugacapelli",
-        "name": "Accessori Magnetici per asciugacapelli",
-        "categoryNameCanonical": "Accessori Magnetici per asciugacapelli",
-        "description": "Beccucci e diffusori con attacco magnetico per un cambio rapido e sicuro degli accessori."
+        "slug": "kruemelschubladen-fuer-toaster",
+        "name": "Krümelschubladen für Toaster",
+        "categoryNameCanonical": "Krümelschubladen für Toaster",
+        "description": "Ersatz-Krümelschubladen für eine einfache Reinigung Ihres Toasters."
+      },
+      {
+        "slug": "ersatzteile-fuer-toaster",
+        "name": "Ersatzteile für Toaster",
+        "categoryNameCanonical": "Ersatzteile für Toaster",
+        "description": "Finden Sie Ersatzteile wie Heizelemente oder Hebel für Ihr Toaster-Modell."
+      },
+      {
+        "slug": "reiniger-fuer-toaster",
+        "name": "Reiniger für Toaster",
+        "categoryNameCanonical": "Reiniger für Toaster",
+        "description": "Spezialreiniger und Bürsten für die Pflege von Edelstahl- und anderen Oberflächen."
       }
     ]
   }

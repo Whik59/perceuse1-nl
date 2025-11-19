@@ -1,0 +1,42 @@
+{
+  "productId": "B0CKZZRMLC",
+  "name": "Der Gefangene von Alcatraz [dt./OV]",
+  "slug": "der-gefangene-von-alcatraz-dtov",
+  "description": "",
+  "shortDescription": "Der Gefangene von Alcatraz [dt./OV]",
+  "price": "3,99",
+  "compareAtPrice": 4,
+  "images": [
+    "https://m.media-amazon.com/images/I/8196JswdMaL._AC_UL320_.jpg"
+  ],
+  "videos": [],
+  "category": "Toaster für 2 Scheiben",
+  "tags": [
+    "cat",
+    "toaster für 2 scheiben"
+  ],
+  "amazonUrl": "https://amazon.de/dp/B0CKZZRMLC/?tag=clickclickh0b-21",
+  "amazonASIN": "B0CKZZRMLC",
+  "affiliateId": "clickclickh0b-21",
+  "originalAmazonTitle": "Der Gefangene von Alcatraz [dt./OV]",
+  "amazonPrice": "3,99€",
+  "amazonRating": 4.7,
+  "amazonReviewCount": 81,
+  "brand": "Cat",
+  "seo": {
+    "title": "",
+    "description": "",
+    "keywords": []
+  },
+  "reviews": {
+    "averageRating": 4.7,
+    "totalReviews": 81,
+    "breakdown": {
+      "5": 60,
+      "4": 25,
+      "3": 10,
+      "2": 3,
+      "1": 2
+    }
+  }
+}
