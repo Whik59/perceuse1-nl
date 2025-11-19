@@ -51,6 +51,8 @@ You **MUST** set the build command in the Cloudflare Pages dashboard.
    .next/out
    ```
    
+   ⚠️ **IMPORTANT:** Do NOT use `/.next/out` (with leading slash) - use `.next/out` (without leading slash)!
+   
    **Node.js version:**
    - Select **Node.js 20** (or 18)
 
@@ -139,10 +141,43 @@ To add a custom domain:
 
 ### ❌ Error: "Output directory .next/out not found"
 **Solution:**
-- This happens when the build command doesn't run
-- Verify build command is set in dashboard (see above)
-- Check build logs to see if `npm run build` actually executed
-- The build must complete successfully to create `.next/out/`
+
+**Important:** If Cloudflare Pages UI shows `/.next/out/` with leading/trailing slashes and you can't remove them, that's OK - Cloudflare handles this automatically.
+
+**The real issue:** The build isn't completing successfully, so `.next/out` never gets created.
+
+**Check your build logs:**
+
+1. Go to Cloudflare Pages dashboard → Your project → **Deployments** tab
+2. Click on the failed deployment to see build logs
+3. Look for these indicators:
+
+   **✅ Good signs:**
+   - `Creating an optimized production build`
+   - `✓ Compiled successfully in X.Xs`
+   - `Collecting page data`
+   - `Generating static pages`
+   - Build exits with code 0
+
+   **❌ Bad signs:**
+   - `Build error occurred`
+   - `Failed to compile`
+   - `Type error`
+   - `Missing generateStaticParams()`
+   - Build exits with code 1
+
+**If build fails, common causes:**
+- TypeScript errors (run `npx tsc --noEmit` locally to check)
+- Missing `generateStaticParams()` in dynamic routes
+- Missing `dynamic = 'force-static'` in route files
+- Build command errors (check `npm run build` works locally)
+- Node.js version mismatch (should be 18 or 20)
+
+**To fix:**
+1. Run `npm run build` locally first to catch errors
+2. Fix any build errors
+3. Commit and push fixes
+4. Cloudflare will rebuild automatically
 
 ### Build fails?
 - Check build logs in Cloudflare Dashboard

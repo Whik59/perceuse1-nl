@@ -28,6 +28,21 @@ function restoreRouteFiles(dir) {
   }
 }
 
+// Verify build output directory exists
+const outputDir = path.join(process.cwd(), '.next', 'out');
+if (fs.existsSync(outputDir)) {
+  const files = fs.readdirSync(outputDir);
+  console.log(`✅ Build output directory exists: .next/out`);
+  console.log(`📁 Contains ${files.length} items`);
+  if (files.length > 0) {
+    console.log(`   First few items: ${files.slice(0, 5).join(', ')}`);
+  }
+} else {
+  console.error('❌ ERROR: Build output directory .next/out does not exist!');
+  console.error('   This means the build did not complete successfully.');
+  process.exit(1);
+}
+
 try {
   console.log('📦 Restoring API route files after build...');
   restoreRouteFiles(apiDir);
