@@ -1,0 +1,46 @@
+{
+  "productId": "B0FPZQD57L",
+  "name": "Bestseller",
+  "slug": "bestseller",
+  "description": "【🎮 23 Leistungsstarke Emulatoren & 20.000+ Spiele】Diese Retro Spielkonsole vereint 23 beliebte Emulatoren und über 20.000 klassische Spiele in einem Gerät. Keine Downloads, kein Internet – einfach anschließen und sofort loslegen! Die Spiele sind sorgfältig ausgewählt, ohne endlose Wiederholungen wie bei 40.000+ Versionen. | 【🕹️ Verbesserte Controller mit Schalter & Haupt-/Nebensteuerung】Ausgestattet mit zwei 2,4GHz Wireless Controllern der neuen Generation. Jeder Controller verfügt über einen Ein-/Ausschalter, um Energie zu sparen und die Verbindung stabil zu halten. Die Controller können flexibel als Haupt- oder Nebensteuerung verwendet werden – perfekt für Zwei-Spieler-Duelle! | 【📺 4K HDMI-Ausgang – Kompatibel mit TV & Projektor】Die Retro Konsole unterstützt 4K HDMI-Ausgabe mit klarer 1080P-Bildqualität. Sie kann nicht nur an Fernseher, sondern auch an Projektoren angeschlossen werden – für ein echtes Großbild-Gaming-Erlebnis zu Hause. | 【⚡ Plug & Play, Kein Netzwerk Erforderlich】Einfach den HDMI-Stick einstecken, mit USB mit Strom versorgen, TV auf HDMI-Kanal schalten – fertig! Kein WLAN, keine Updates, kein Konto nötig. Spielen Sie jederzeit ohne komplizierte Einrichtung. | 【🎁 Ideales Geschenk für Familie & Freunde】Perfekt für nostalgische Erwachsene und Retro-Gamer. Ob Geburtstag, Weihnachten oder Familienabend – diese Retro Konsole bringt Generationen zusammen und sorgt für stundenlangen Spielspaß.",
+  "shortDescription": "Bestseller",
+  "price": "43,99",
+  "compareAtPrice": 50,
+  "images": [
+    "https://m.media-amazon.com/images/I/71NssKpY4SL._SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/71eo6-FGoIL._SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/81vf54OpQ2L._SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/71Krt54rUSL._SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/714Lvhi+XGL._SL1500_.jpg"
+  ],
+  "videos": [],
+  "category": "Retro & Vintage Wasserkocher",
+  "tags": [
+    "marke: astekid",
+    "retro & vintage wasserkocher"
+  ],
+  "amazonUrl": "https://amazon.de/dp/B0FPZQD57L/?tag=clickclickh0b-21",
+  "amazonASIN": "B0FPZQD57L",
+  "affiliateId": "clickclickh0b-21",
+  "originalAmazonTitle": "Bestseller",
+  "amazonPrice": "43,99€",
+  "amazonRating": 4.7,
+  "amazonReviewCount": 18,
+  "brand": "Marke: ASTEKID",
+  "seo": {
+    "title": "",
+    "description": "",
+    "keywords": []
+  },
+  "reviews": {
+    "averageRating": 4.7,
+    "totalReviews": 18,
+    "breakdown": {
+      "5": 60,
+      "4": 25,
+      "3": 10,
+      "2": 3,
+      "1": 2
+    }
+  }
+}

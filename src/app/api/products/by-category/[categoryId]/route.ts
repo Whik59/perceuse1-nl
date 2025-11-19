@@ -10,7 +10,7 @@ export const dynamic = 'force-static';
 export const runtime = 'nodejs';
 
 // Required for static export - return empty array to prevent route generation
-export async function generateStaticParams() {
+export async function generateStaticParams(): Promise<Array<{ categoryId: string }>> {
   return [];
 }
 

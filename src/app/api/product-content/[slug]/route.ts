@@ -8,7 +8,7 @@ import { serialize } from 'next-mdx-remote/serialize';
 export const dynamic = 'force-static';
 
 // Required for static export
-export async function generateStaticParams() {
+export async function generateStaticParams(): Promise<Array<{ slug: string }>> {
   return [];
 }
 

@@ -6,7 +6,9 @@
     "dev": "next dev",
     "export-data": "node scripts/export-static-data.js",
     "generate-static-api": "node scripts/generate-static-api-data.js",
+    "prebuild": "node scripts/pre-build.js",
     "build": "npm run export-data && npm run generate-static-api && next build",
+    "postbuild": "node scripts/post-build.js",
     "build:static": "npm run export-data && npm run generate-static-api && next build",
     "start": "next start",
     "lint": "next lint"

@@ -29,7 +29,7 @@ export default function Error({
         <h1 className="text-4xl font-bold text-red-800 mb-4">Something went wrong!</h1>
         <h2 className="text-xl font-semibold text-red-700 mb-4">Application Error</h2>
         <p className="text-red-600 mb-8 leading-relaxed">
-          We encountered an unexpected error. Don't worry, our team has been notified and is working to fix it.
+          We encountered an unexpected error. Don&apos;t worry, our team has been notified and is working to fix it.
         </p>
         
         {/* Action Buttons */}

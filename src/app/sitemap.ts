@@ -3,6 +3,9 @@ import { getCategories } from '../../lib/getCategories';
 import { getLocalizedSiteConfig } from '../../lib/utils';
 import { MetadataRoute } from 'next';
 
+// Required for static export
+export const dynamic = 'force-static';
+
 // Get BASE_URL from common.json siteConfig
 const getBaseUrl = () => {
   const siteConfig = getLocalizedSiteConfig();

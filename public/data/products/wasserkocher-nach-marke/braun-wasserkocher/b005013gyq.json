@@ -1,0 +1,42 @@
+{
+  "productId": "B005013GYQ",
+  "name": "Braun WK 300 AquaExpress Wasserkocher schwarz",
+  "slug": "braun-wk-300-aquaexpress-wasserkocher-schwarz",
+  "description": "Expresskochsystem: 200 ml Wasser kocht in 45 Sekunden | 1,6 l Fassungsvermögen | 2200 Watt Heizungsleistung | Verdecktes Heizelement, 360°C Sockel / autom. Ausschalten, einfache Bedienung | Herausnehmbarer Kalkfilter / Farbe: schwarz",
+  "shortDescription": "Braun WK 300 AquaExpress Wasserkocher schwarz",
+  "price": "36,54",
+  "compareAtPrice": 42,
+  "images": [
+    "https://m.media-amazon.com/images/I/517YiJcx99L._AC_UY218_.jpg"
+  ],
+  "videos": [],
+  "category": "Braun Wasserkocher",
+  "tags": [
+    "braun",
+    "braun wasserkocher"
+  ],
+  "amazonUrl": "https://amazon.de/dp/B005013GYQ/?tag=clickclickh0b-21",
+  "amazonASIN": "B005013GYQ",
+  "affiliateId": "clickclickh0b-21",
+  "originalAmazonTitle": "Braun WK 300 AquaExpress Wasserkocher schwarz",
+  "amazonPrice": "36,54€",
+  "amazonRating": 4.1,
+  "amazonReviewCount": 1339,
+  "brand": "Braun",
+  "seo": {
+    "title": "",
+    "description": "",
+    "keywords": []
+  },
+  "reviews": {
+    "averageRating": 4.1,
+    "totalReviews": 1339,
+    "breakdown": {
+      "5": 60,
+      "4": 25,
+      "3": 10,
+      "2": 3,
+      "1": 2
+    }
+  }
+}

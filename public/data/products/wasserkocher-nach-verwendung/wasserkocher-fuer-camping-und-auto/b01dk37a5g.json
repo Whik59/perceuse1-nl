@@ -1,0 +1,42 @@
+{
+  "productId": "B01DK37A5G",
+  "name": "Bestseller",
+  "slug": "bestseller",
+  "description": "CARPOINT Wasserkocher für das Auto | Wählen Sie bitte Ihr Fahrzeug in der Auswahlliste, um die Kompatibilität mit dem Produkt zu überprüfen.",
+  "shortDescription": "Bestseller",
+  "price": "28,99",
+  "compareAtPrice": 33,
+  "images": [
+    "https://images-na.ssl-images-amazon.com/images/G/01/x-locale/common/grey-pixel.gif"
+  ],
+  "videos": [],
+  "category": "Wasserkocher für Camping & Auto",
+  "tags": [
+    "besuche den carpoint-store",
+    "wasserkocher für camping & auto"
+  ],
+  "amazonUrl": "https://amazon.de/dp/B01DK37A5G/?tag=clickclickh0b-21",
+  "amazonASIN": "B01DK37A5G",
+  "affiliateId": "clickclickh0b-21",
+  "originalAmazonTitle": "Bestseller",
+  "amazonPrice": "28,99€",
+  "amazonRating": 3.6,
+  "amazonReviewCount": 1462,
+  "brand": "Besuche den Carpoint-Store",
+  "seo": {
+    "title": "",
+    "description": "",
+    "keywords": []
+  },
+  "reviews": {
+    "averageRating": 3.6,
+    "totalReviews": 1462,
+    "breakdown": {
+      "5": 60,
+      "4": 25,
+      "3": 10,
+      "2": 3,
+      "1": 2
+    }
+  }
+}

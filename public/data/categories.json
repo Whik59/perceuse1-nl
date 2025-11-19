@@ -1,357 +1,475 @@
 [
   {
-    "slug": "per-tipo",
-    "name": "Per Tipo",
-    "categoryNameCanonical": "Per Tipo",
-    "description": "Scegli l'asciugacapelli in base alla sua tipologia e design funzionale, dal modello tradizionale a quello a spazzola per lo styling.",
+    "slug": "wasserkocher-nach-typ",
+    "name": "Nach Typ",
+    "categoryNameCanonical": "Nach Typ",
+    "description": "Wählen Sie den Wasserkocher-Typ, der Ihren Bedürfnissen entspricht, von Standardmodellen bis zu speziellen Reise- oder Teekochern.",
     "subcategories": [
       {
-        "slug": "asciugacapelli-tradizionale",
-        "name": "Asciugacapelli Tradizionale",
-        "categoryNameCanonical": "Asciugacapelli Tradizionale",
-        "description": "I classici asciugacapelli a pistola, versatili e adatti a tutti i tipi di capelli."
+        "slug": "elektrische-wasserkocher",
+        "name": "Elektrische Wasserkocher",
+        "categoryNameCanonical": "Elektrische Wasserkocher",
+        "description": "Klassische elektrische Wasserkocher für den täglichen Gebrauch zum schnellen Erhitzen von Wasser."
       },
       {
-        "slug": "asciugacapelli-a-spazzola",
-        "name": "Asciugacapelli a Spazzola",
-        "categoryNameCanonical": "Asciugacapelli a Spazzola",
-        "description": "Modelli che combinano asciugatura e styling in un unico gesto, ideali per creare volume e pieghe lisce."
+        "slug": "teekocher-mit-siebeinsatz",
+        "name": "Teekocher mit Siebeinsatz",
+        "categoryNameCanonical": "Teekocher mit Siebeinsatz",
+        "description": "Kombinierte Wasser- und Teekocher mit integriertem Teesieb für die perfekte Teezubereitung."
       },
       {
-        "slug": "asciugacapelli-a-casco",
-        "name": "Asciugacapelli a Casco",
-        "categoryNameCanonical": "Asciugacapelli a Casco",
-        "description": "Per un'asciugatura uniforme e trattamenti specifici, come quelli usati nei saloni professionali."
+        "slug": "reise-wasserkocher",
+        "name": "Reise-Wasserkocher",
+        "categoryNameCanonical": "Reise-Wasserkocher",
+        "description": "Kompakte und leichte Wasserkocher, ideal für unterwegs, Camping oder das Büro."
       },
       {
-        "slug": "asciugacapelli-ciclonico",
-        "name": "Asciugacapelli Ciclonico",
-        "categoryNameCanonical": "Asciugacapelli Ciclonico",
-        "description": "Asciugacapelli con tecnologia ciclonica per un flusso d'aria potente e un'asciugatura ultra-rapida."
+        "slug": "kabellose-wasserkocher",
+        "name": "Kabellose Wasserkocher",
+        "categoryNameCanonical": "Kabellose Wasserkocher",
+        "description": "Praktische Wasserkocher mit 360°-Basisstation für einfaches Anheben und Abstellen ohne Kabel."
+      },
+      {
+        "slug": "flachkessel-wasserkocher",
+        "name": "Flötenkessel & Wasserkessel",
+        "categoryNameCanonical": "Flötenkessel & Wasserkessel",
+        "description": "Traditionelle Wasserkessel für den Herd, geeignet für Gas, Elektro und Induktion."
+      },
+      {
+        "slug": "glas-wasserkocher",
+        "name": "Glas-Wasserkocher",
+        "categoryNameCanonical": "Glas-Wasserkocher",
+        "description": "Moderne Wasserkocher aus Glas, oft mit LED-Beleuchtung, für einen visuellen Akzent in Ihrer Küche."
+      },
+      {
+        "slug": "edelstahl-wasserkocher",
+        "name": "Edelstahl-Wasserkocher",
+        "categoryNameCanonical": "Edelstahl-Wasserkocher",
+        "description": "Robuste und langlebige Wasserkocher aus hochwertigem Edelstahl, rostfrei und leicht zu reinigen."
+      },
+      {
+        "slug": "keramik-wasserkocher",
+        "name": "Keramik-Wasserkocher",
+        "categoryNameCanonical": "Keramik-Wasserkocher",
+        "description": "Stilvolle Wasserkocher aus Keramik, die das Wasser lange warm halten und ein besonderes Design bieten."
       }
     ]
   },
   {
-    "slug": "per-potenza",
-    "name": "Per Potenza",
-    "categoryNameCanonical": "Per Potenza",
-    "description": "Filtra gli asciugacapelli in base alla potenza del motore espressa in Watt, per un'asciugatura più o meno rapida.",
+    "slug": "wasserkocher-nach-fassungsvermoegen",
+    "name": "Nach Fassungsvermögen",
+    "categoryNameCanonical": "Nach Fassungsvermögen",
+    "description": "Finden Sie die richtige Größe für Ihren Haushalt. Das Fassungsvermögen ist entscheidend für die Wassermenge, die Sie auf einmal kochen können.",
     "subcategories": [
       {
-        "slug": "asciugacapelli-sotto-i-1800w",
-        "name": "Asciugacapelli sotto i 1800W",
-        "categoryNameCanonical": "Asciugacapelli sotto i 1800W",
-        "description": "Modelli a bassa potenza, ideali per capelli fini, corti o per l'uso in viaggio."
+        "slug": "wasserkocher-bis-0-8-liter",
+        "name": "Wasserkocher bis 0,8 Liter",
+        "categoryNameCanonical": "Wasserkocher bis 0,8 Liter",
+        "description": "Kleine und kompakte Wasserkocher, perfekt für Singles, Reisen oder kleine Küchen."
       },
       {
-        "slug": "asciugacapelli-tra-1800w-e-2200w",
-        "name": "Asciugacapelli tra 1800W e 2200W",
-        "categoryNameCanonical": "Asciugacapelli tra 1800W e 2200W",
-        "description": "La fascia di potenza più comune, offre un ottimo equilibrio tra velocità di asciugatura e delicatezza."
+        "slug": "wasserkocher-1-liter",
+        "name": "Wasserkocher 1 Liter",
+        "categoryNameCanonical": "Wasserkocher 1 Liter",
+        "description": "Standardgröße für kleine Haushalte, ideal für die Zubereitung von etwa 4 Tassen."
       },
       {
-        "slug": "asciugacapelli-tra-2200w-e-2400w",
-        "name": "Asciugacapelli tra 2200W e 2400W",
-        "categoryNameCanonical": "Asciugacapelli tra 2200W e 2400W",
-        "description": "Asciugacapelli potenti per un'asciugatura rapida, adatti a capelli spessi e lunghi."
-      },
-      {
-        "slug": "asciugacapelli-oltre-i-2400w",
-        "name": "Asciugacapelli oltre i 2400W",
-        "categoryNameCanonical": "Asciugacapelli oltre i 2400W",
-        "description": "Modelli ad altissime prestazioni di livello professionale per un'asciugatura ultra-veloce."
+        "slug": "wasserkocher-ueber-1-8-liter",
+        "name": "Wasserkocher über 1,8 Liter",
+        "categoryNameCanonical": "Wasserkocher über 1,8 Liter",
+        "description": "Extra große Wasserkocher für Büros, große Familien oder besondere Anlässe."
       }
     ]
   },
   {
-    "slug": "per-materiale",
-    "name": "Per Materiale",
-    "categoryNameCanonical": "Per Materiale",
-    "description": "Seleziona l'asciugacapelli in base ai materiali dei componenti riscaldanti, per benefici specifici sui capelli.",
+    "slug": "wasserkocher-nach-material",
+    "name": "Nach Material",
+    "categoryNameCanonical": "Nach Material",
+    "description": "Das Material beeinflusst nicht nur das Aussehen, sondern auch die Haltbarkeit und den Geschmack. Wählen Sie zwischen Edelstahl, Glas, Kunststoff und mehr.",
     "subcategories": [
       {
-        "slug": "asciugacapelli-in-ceramica",
-        "name": "Asciugacapelli in Ceramica",
-        "categoryNameCanonical": "Asciugacapelli in Ceramica",
-        "description": "Emettono un calore a infrarossi delicato e uniforme che protegge i capelli dal surriscaldamento."
+        "slug": "wasserkocher-aus-edelstahl",
+        "name": "Wasserkocher aus Edelstahl",
+        "categoryNameCanonical": "Wasserkocher aus Edelstahl",
+        "description": "Langlebige und hygienische Wasserkocher aus rostfreiem Edelstahl, oft mit gebürsteter oder polierter Oberfläche."
       },
       {
-        "slug": "asciugacapelli-con-tormalina",
-        "name": "Asciugacapelli con Tormalina",
-        "categoryNameCanonical": "Asciugacapelli con Tormalina",
-        "description": "La tormalina emette ioni negativi e calore a infrarossi, riducendo l'effetto crespo e aumentando la lucentezza."
+        "slug": "wasserkocher-aus-glas",
+        "name": "Wasserkocher aus Glas",
+        "categoryNameCanonical": "Wasserkocher aus Glas",
+        "description": "Elegante Wasserkocher aus Borosilikatglas, die einen klaren Blick auf das kochende Wasser ermöglichen."
       },
       {
-        "slug": "asciugacapelli-con-cheratina",
-        "name": "Asciugacapelli con Cheratina",
-        "categoryNameCanonical": "Asciugacapelli con Cheratina",
-        "description": "Modelli con griglie infuse di cheratina per capelli più sani, forti e luminosi durante l'asciugatura."
+        "slug": "wasserkocher-aus-kunststoff",
+        "name": "Wasserkocher aus Kunststoff",
+        "categoryNameCanonical": "Wasserkocher aus Kunststoff",
+        "description": "Leichte und oft preisgünstige Wasserkocher in vielen verschiedenen Farben und Designs."
+      },
+      {
+        "slug": "wasserkocher-aus-keramik",
+        "name": "Wasserkocher aus Keramik",
+        "categoryNameCanonical": "Wasserkocher aus Keramik",
+        "description": "Dekorative Wasserkocher, die an traditionelle Teekannen erinnern und oft geschmacksneutral sind."
+      },
+      {
+        "slug": "wasserkocher-aus-aluminium",
+        "name": "Wasserkocher aus Aluminium",
+        "categoryNameCanonical": "Wasserkocher aus Aluminium",
+        "description": "Leichte Wasserkocher, die sich schnell aufheizen. Ideal für Camping oder den mobilen Einsatz."
+      },
+      {
+        "slug": "wasserkocher-mit-chrom-elementen",
+        "name": "Wasserkocher mit Chrom-Elementen",
+        "categoryNameCanonical": "Wasserkocher mit Chrom-Elementen",
+        "description": "Wasserkocher mit glänzenden Chrom-Akzenten für ein modernes und hochwertiges Erscheinungsbild."
       }
     ]
   },
   {
-    "slug": "per-prezzo",
-    "name": "Per Prezzo",
-    "categoryNameCanonical": "Per Prezzo",
-    "description": "Trova l'asciugacapelli perfetto per il tuo budget, con fasce di prezzo che vanno dai modelli economici a quelli premium.",
+    "slug": "wasserkocher-nach-preis",
+    "name": "Nach Preis",
+    "categoryNameCanonical": "Nach Preis",
+    "description": "Filtern Sie Wasserkocher nach Ihrem Budget. Finden Sie alles von preiswerten Basismodellen bis hin zu Premium-Designgeräten.",
     "subcategories": [
       {
-        "slug": "asciugacapelli-sotto-i-30-euro",
-        "name": "Asciugacapelli sotto i 30€",
-        "categoryNameCanonical": "Asciugacapelli sotto i 30€",
-        "description": "Scopri la nostra selezione di asciugacapelli economici e funzionali.",
+        "slug": "wasserkocher-unter-30-euro",
+        "name": "Wasserkocher unter 30€",
+        "categoryNameCanonical": "Wasserkocher unter 30€",
+        "description": "Entdecken Sie günstige und funktionale Wasserkocher für den kleinen Geldbeutel.",
         "priceRange": {
           "lowPrice": 0,
           "highPrice": 3000
         }
       },
       {
-        "slug": "asciugacapelli-tra-30-e-60-euro",
-        "name": "Asciugacapelli tra 30€ e 60€",
-        "categoryNameCanonical": "Asciugacapelli tra 30€ e 60€",
-        "description": "Asciugacapelli di fascia media con un eccellente rapporto qualità-prezzo.",
+        "slug": "wasserkocher-30-50-euro",
+        "name": "Wasserkocher 30€-50€",
+        "categoryNameCanonical": "Wasserkocher 30€-50€",
+        "description": "Finden Sie Wasserkocher mit gutem Preis-Leistungs-Verhältnis und zusätzlichen Funktionen.",
         "priceRange": {
           "lowPrice": 3000,
-          "highPrice": 6000
+          "highPrice": 5000
         }
       },
       {
-        "slug": "asciugacapelli-tra-60-e-100-euro",
-        "name": "Asciugacapelli tra 60€ e 100€",
-        "categoryNameCanonical": "Asciugacapelli tra 60€ e 100€",
-        "description": "Modelli semi-professionali con tecnologie avanzate per la cura dei capelli.",
+        "slug": "wasserkocher-50-80-euro",
+        "name": "Wasserkocher 50€-80€",
+        "categoryNameCanonical": "Wasserkocher 50€-80€",
+        "description": "Stöbern Sie in einer Auswahl von Marken-Wasserkochern mit erweiterten Funktionen und hochwertigen Materialien.",
         "priceRange": {
-          "lowPrice": 6000,
-          "highPrice": 10000
+          "lowPrice": 5000,
+          "highPrice": 8000
         }
       },
       {
-        "slug": "asciugacapelli-tra-100-e-200-euro",
-        "name": "Asciugacapelli tra 100€ e 200€",
-        "categoryNameCanonical": "Asciugacapelli tra 100€ e 200€",
-        "description": "Asciugacapelli professionali e di marchi rinomati per prestazioni superiori.",
+        "slug": "wasserkocher-80-150-euro",
+        "name": "Wasserkocher 80€-150€",
+        "categoryNameCanonical": "Wasserkocher 80€-150€",
+        "description": "Entdecken Sie Premium-Wasserkocher mit präziser Temperatureinstellung und besonderen Designs.",
         "priceRange": {
-          "lowPrice": 10000,
-          "highPrice": 20000
+          "lowPrice": 8000,
+          "highPrice": 15000
         }
       },
       {
-        "slug": "asciugacapelli-tra-200-e-400-euro",
-        "name": "Asciugacapelli tra 200€ e 400€",
-        "categoryNameCanonical": "Asciugacapelli tra 200€ e 400€",
-        "description": "Asciugacapelli di fascia alta con design e tecnologie all'avanguardia.",
+        "slug": "wasserkocher-150-250-euro",
+        "name": "Wasserkocher 150€-250€",
+        "categoryNameCanonical": "Wasserkocher 150€-250€",
+        "description": "Hochwertige Design-Wasserkocher von Top-Marken für höchste Ansprüche an Funktion und Ästhetik.",
         "priceRange": {
-          "lowPrice": 20000,
-          "highPrice": 40000
+          "lowPrice": 15000,
+          "highPrice": 25000
         }
       },
       {
-        "slug": "asciugacapelli-oltre-i-400-euro",
-        "name": "Asciugacapelli oltre i 400€",
-        "categoryNameCanonical": "Asciugacapelli oltre i 400€",
-        "description": "La selezione premium di asciugacapelli, inclusi i modelli più iconici e innovativi sul mercato."
+        "slug": "wasserkocher-ueber-250-euro",
+        "name": "Wasserkocher über 250€",
+        "categoryNameCanonical": "Wasserkocher über 250€",
+        "description": "Exklusive Luxus-Wasserkocher und High-End-Modelle mit einzigartigen Merkmalen und außergewöhnlichem Design.",
+        "priceRange": {
+          "lowPrice": 25000,
+          "highPrice": null
+        }
       }
     ]
   },
   {
-    "slug": "per-caratteristiche",
-    "name": "Per Caratteristiche",
-    "categoryNameCanonical": "Per Caratteristiche",
-    "description": "Cerca l'asciugacapelli con le funzionalità specifiche che desideri, come la tecnologia ionica o il motore brushless.",
+    "slug": "wasserkocher-nach-funktionen",
+    "name": "Nach Funktionen",
+    "categoryNameCanonical": "Nach Funktionen",
+    "description": "Wählen Sie Ihren Wasserkocher basierend auf intelligenten und praktischen Funktionen, die den Alltag erleichtern.",
     "subcategories": [
       {
-        "slug": "asciugacapelli-ionico",
-        "name": "Asciugacapelli Ionico",
-        "categoryNameCanonical": "Asciugacapelli Ionico",
-        "description": "Con tecnologia a ioni negativi per ridurre l'elettricità statica e l'effetto crespo."
+        "slug": "wasserkocher-mit-temperatureinstellung",
+        "name": "Wasserkocher mit Temperatureinstellung",
+        "categoryNameCanonical": "Wasserkocher mit Temperatureinstellung",
+        "description": "Perfekt für Tee- und Kaffeeliebhaber. Erhitzen Sie Wasser gradgenau auf die gewünschte Temperatur."
       },
       {
-        "slug": "asciugacapelli-con-diffusore",
-        "name": "Asciugacapelli con Diffusore",
-        "categoryNameCanonical": "Asciugacapelli con Diffusore",
-        "description": "Ideali per capelli ricci e mossi, per definire le onde e aggiungere volume senza spettinare."
+        "slug": "wasserkocher-mit-warmhaltefunktion",
+        "name": "Wasserkocher mit Warmhaltefunktion",
+        "categoryNameCanonical": "Wasserkocher mit Warmhaltefunktion",
+        "description": "Hält das Wasser nach dem Kochen für eine bestimmte Zeit auf der gewünschten Temperatur."
       },
       {
-        "slug": "asciugacapelli-compatto",
-        "name": "Asciugacapelli Compatto",
-        "categoryNameCanonical": "Asciugacapelli Compatto",
-        "description": "Modelli leggeri e di dimensioni ridotte, perfetti da portare in viaggio o in palestra."
+        "slug": "wasserkocher-mit-kalkfilter",
+        "name": "Wasserkocher mit Kalkfilter",
+        "categoryNameCanonical": "Wasserkocher mit Kalkfilter",
+        "description": "Ausgestattet mit einem herausnehmbaren und waschbaren Filter, um Kalkablagerungen im Wasser zu reduzieren."
       },
       {
-        "slug": "asciugacapelli-senza-fili",
-        "name": "Asciugacapelli Senza Fili",
-        "categoryNameCanonical": "Asciugacapelli Senza Fili",
-        "description": "Asciugacapelli a batteria ricaricabile per la massima libertà di movimento."
+        "slug": "wasserkocher-mit-led-beleuchtung",
+        "name": "Wasserkocher mit LED-Beleuchtung",
+        "categoryNameCanonical": "Wasserkocher mit LED-Beleuchtung",
+        "description": "Modelle mit integrierter Beleuchtung, die während des Kochvorgangs für einen stilvollen Effekt sorgt."
       },
       {
-        "slug": "asciugacapelli-con-motore-ac",
-        "name": "Asciugacapelli con Motore AC",
-        "categoryNameCanonical": "Asciugacapelli con Motore AC",
-        "description": "Con motore a corrente alternata, più duraturo e potente, tipico dei modelli professionali."
+        "slug": "smart-wasserkocher-mit-app-steuerung",
+        "name": "Smart-Wasserkocher mit App-Steuerung",
+        "categoryNameCanonical": "Smart-Wasserkocher mit App-Steuerung",
+        "description": "Steuern Sie Ihren Wasserkocher bequem per Smartphone-App oder Sprachassistenten wie Alexa."
       },
       {
-        "slug": "asciugacapelli-brushless",
-        "name": "Asciugacapelli Brushless",
-        "categoryNameCanonical": "Asciugacapelli Brushless",
-        "description": "Asciugacapelli con motore digitale senza spazzole, per una maggiore efficienza, leggerezza e durata."
+        "slug": "wasserkocher-mit-abschaltautomatik",
+        "name": "Wasserkocher mit Abschaltautomatik",
+        "categoryNameCanonical": "Wasserkocher mit Abschaltautomatik",
+        "description": "Sicherheitsfunktion, die das Gerät automatisch ausschaltet, sobald das Wasser kocht."
       },
       {
-        "slug": "asciugacapelli-con-avvolgicavo",
-        "name": "Asciugacapelli con Avvolgicavo",
-        "categoryNameCanonical": "Asciugacapelli con Avvolgicavo",
-        "description": "Modelli pratici con sistema di avvolgimento del cavo integrato per riporli facilmente."
+        "slug": "wasserkocher-akkubetrieben",
+        "name": "Wasserkocher akkubetrieben",
+        "categoryNameCanonical": "Wasserkocher akkubetrieben",
+        "description": "Tragbare, batteriebetriebene Wasserkocher für den Einsatz ohne direkten Stromanschluss."
+      },
+      {
+        "slug": "wasserkocher-mit-abnehmbarem-deckel",
+        "name": "Wasserkocher mit abnehmbarem Deckel",
+        "categoryNameCanonical": "Wasserkocher mit abnehmbarem Deckel",
+        "description": "Modelle mit vollständig abnehmbarem Deckel für einfaches Befüllen und Reinigen."
       }
     ]
   },
   {
-    "slug": "per-marca",
-    "name": "Per Marca",
-    "categoryNameCanonical": "Per Marca",
-    "description": "Scegli il tuo asciugacapelli tra i marchi più ricercati e affidabili del settore.",
+    "slug": "wasserkocher-nach-marke",
+    "name": "Nach Marke",
+    "categoryNameCanonical": "Nach Marke",
+    "description": "Kaufen Sie Wasserkocher von führenden und beliebten Marken. Finden Sie Ihr Lieblingsmodell von Herstellern wie WMF, Smeg, Bosch und vielen mehr.",
     "subcategories": [
       {
-        "slug": "asciugacapelli-dyson",
-        "name": "Asciugacapelli Dyson",
-        "categoryNameCanonical": "Asciugacapelli Dyson",
-        "description": "Scopri i rivoluzionari asciugacapelli Dyson, noti per il design innovativo e la tecnologia di asciugatura rapida e controllata."
+        "slug": "wmf-wasserkocher",
+        "name": "Wmf Wasserkocher",
+        "categoryNameCanonical": "Wmf Wasserkocher",
+        "description": "Entdecken Sie hochwertige Edelstahl-Wasserkocher von WMF, bekannt für Qualität und Langlebigkeit."
       },
       {
-        "slug": "asciugacapelli-philips",
-        "name": "Asciugacapelli Philips",
-        "categoryNameCanonical": "Asciugacapelli Philips",
-        "description": "Una vasta gamma di asciugacapelli Philips con tecnologie avanzate per la protezione e la cura dei capelli."
+        "slug": "smeg-wasserkocher",
+        "name": "Smeg Wasserkocher",
+        "categoryNameCanonical": "Smeg Wasserkocher",
+        "description": "Kultige Retro-Design-Wasserkocher im 50er-Jahre-Stil in einer Vielzahl von Farben."
       },
       {
-        "slug": "asciugacapelli-braun",
-        "name": "Asciugacapelli Braun",
-        "categoryNameCanonical": "Asciugacapelli Braun",
-        "description": "Affidabilità e tecnologia tedesca con gli asciugacapelli Braun, progettati per uno styling perfetto e capelli sani."
+        "slug": "bosch-wasserkocher",
+        "name": "Bosch Wasserkocher",
+        "categoryNameCanonical": "Bosch Wasserkocher",
+        "description": "Zuverlässige und innovative Wasserkocher von Bosch für den täglichen Gebrauch."
       },
       {
-        "slug": "asciugacapelli-xiaomi",
-        "name": "Asciugacapelli Xiaomi",
-        "categoryNameCanonical": "Asciugacapelli Xiaomi",
-        "description": "Asciugacapelli Xiaomi dal design minimalista e con funzioni smart per un'esperienza di asciugatura moderna."
+        "slug": "lg-wasserkocher",
+        "name": "Lg Wasserkocher",
+        "categoryNameCanonical": "Lg Wasserkocher",
+        "description": "Moderne und technologisch fortschrittliche Wasserkocher von LG."
       },
       {
-        "slug": "asciugacapelli-babyliss",
-        "name": "Asciugacapelli BaByliss",
-        "categoryNameCanonical": "Asciugacapelli BaByliss",
-        "description": "Asciugacapelli BaByliss, un marchio di riferimento per i professionisti dell'hairstyling e per l'uso domestico."
+        "slug": "philips-wasserkocher",
+        "name": "Philips Wasserkocher",
+        "categoryNameCanonical": "Philips Wasserkocher",
+        "description": "Finden Sie eine breite Palette an Philips Wasserkochern, von Basismodellen bis zu Geräten mit Temperatureinstellung."
       },
       {
-        "slug": "asciugacapelli-parlux",
-        "name": "Asciugacapelli Parlux",
-        "categoryNameCanonical": "Asciugacapelli Parlux",
-        "description": "La scelta dei parrucchieri: scopri gli asciugacapelli Parlux, sinonimo di potenza, durata e qualità professionale."
+        "slug": "braun-wasserkocher",
+        "name": "Braun Wasserkocher",
+        "categoryNameCanonical": "Braun Wasserkocher",
+        "description": "Wasserkocher von Braun, die durch ihr zeitloses Design und ihre einfache Handhabung überzeugen."
+      },
+      {
+        "slug": "alessi-wasserkocher",
+        "name": "Alessi Wasserkocher",
+        "categoryNameCanonical": "Alessi Wasserkocher",
+        "description": "Ikonische Design-Wasserkocher von Alessi, die Funktionalität und Kunst verbinden."
+      },
+      {
+        "slug": "aeg-wasserkocher",
+        "name": "Aeg Wasserkocher",
+        "categoryNameCanonical": "Aeg Wasserkocher",
+        "description": "Leistungsstarke und elegante Wasserkocher von AEG für die moderne Küche."
+      },
+      {
+        "slug": "bodum-wasserkocher",
+        "name": "Bodum Wasserkocher",
+        "categoryNameCanonical": "Bodum Wasserkocher",
+        "description": "Funktionale und stilvolle Wasserkocher von Bodum, oft aus Glas und Edelstahl gefertigt."
+      },
+      {
+        "slug": "clatronic-wasserkocher",
+        "name": "Clatronic Wasserkocher",
+        "categoryNameCanonical": "Clatronic Wasserkocher",
+        "description": "Preiswerte und praktische Wasserkocher von Clatronic in verschiedenen Designs."
+      },
+      {
+        "slug": "cosori-wasserkocher",
+        "name": "Cosori Wasserkocher",
+        "categoryNameCanonical": "Cosori Wasserkocher",
+        "description": "Beliebte Wasserkocher, oft mit präziser Temperatureinstellung für Barista-Qualität."
+      },
+      {
+        "slug": "kitchenaid-wasserkocher",
+        "name": "KitchenAid Wasserkocher",
+        "categoryNameCanonical": "KitchenAid Wasserkocher",
+        "description": "Hochwertige Wasserkocher im unverwechselbaren KitchenAid-Design und passenden Farben."
       }
     ]
   },
   {
-    "slug": "per-colore",
-    "name": "Per Colore",
-    "categoryNameCanonical": "Per Colore",
-    "description": "Abbina il tuo asciugacapelli al tuo stile personale scegliendo tra una varietà di colori.",
+    "slug": "wasserkocher-nach-stil",
+    "name": "Nach Stil",
+    "categoryNameCanonical": "Nach Stil",
+    "description": "Finden Sie einen Wasserkocher, der perfekt zu Ihrem Küchenstil passt, von Retro und Vintage bis hin zu modern und minimalistisch.",
     "subcategories": [
       {
-        "slug": "asciugacapelli-oro",
-        "name": "Asciugacapelli Oro",
-        "categoryNameCanonical": "Asciugacapelli Oro",
-        "description": "Asciugacapelli con finiture dorate o in color oro per un tocco di lusso ed eleganza."
+        "slug": "retro-vintage-wasserkocher",
+        "name": "Retro & Vintage Wasserkocher",
+        "categoryNameCanonical": "Retro & Vintage Wasserkocher",
+        "description": "Wasserkocher im Stil der 50er und 60er Jahre, oft in Pastellfarben und mit runden Formen."
       },
       {
-        "slug": "asciugacapelli-nero",
-        "name": "Asciugacapelli Nero",
-        "categoryNameCanonical": "Asciugacapelli Nero",
-        "description": "Un classico intramontabile: trova il tuo asciugacapelli in colore nero, elegante e professionale."
+        "slug": "design-wasserkocher",
+        "name": "Design Wasserkocher",
+        "categoryNameCanonical": "Design Wasserkocher",
+        "description": "Ausgefallene und ästhetische Wasserkocher, die als Blickfang in Ihrer Küche dienen."
       },
       {
-        "slug": "asciugacapelli-bianco",
-        "name": "Asciugacapelli Bianco",
-        "categoryNameCanonical": "Asciugacapelli Bianco",
-        "description": "Asciugacapelli di colore bianco per un look pulito, moderno e minimalista."
+        "slug": "moderne-wasserkocher",
+        "name": "Moderne Wasserkocher",
+        "categoryNameCanonical": "Moderne Wasserkocher",
+        "description": "Minimalistische und schlichte Designs, oft aus Edelstahl oder Glas, für eine zeitgemäße Küche."
       },
       {
-        "slug": "asciugacapelli-rosa",
-        "name": "Asciugacapelli Rosa",
-        "categoryNameCanonical": "Asciugacapelli Rosa",
-        "description": "Esprimi la tua personalità con un asciugacapelli rosa, dal rosa pastello al fucsia."
+        "slug": "altmodische-wasserkocher",
+        "name": "Altmodische Wasserkocher",
+        "categoryNameCanonical": "Altmodische Wasserkocher",
+        "description": "Klassische und traditionelle Modelle, die an alte Wasserkessel erinnern."
+      },
+      {
+        "slug": "schwarze-wasserkocher",
+        "name": "Schwarze Wasserkocher",
+        "categoryNameCanonical": "Schwarze Wasserkocher",
+        "description": "Elegante und zeitlose Wasserkocher in matten oder glänzenden Schwarztönen."
+      },
+      {
+        "slug": "weisse-wasserkocher",
+        "name": "Weiße Wasserkocher",
+        "categoryNameCanonical": "Weiße Wasserkocher",
+        "description": "Helle und freundliche Wasserkocher, die sich nahtlos in jede Kücheneinrichtung einfügen."
+      },
+      {
+        "slug": "cremefarbene-beige-wasserkocher",
+        "name": "Cremefarbene & Beige Wasserkocher",
+        "categoryNameCanonical": "Cremefarbene & Beige Wasserkocher",
+        "description": "Wasserkocher in warmen Creme- und Beigetönen für eine gemütliche Atmosphäre."
+      },
+      {
+        "slug": "bunte-wasserkocher",
+        "name": "Bunte Wasserkocher",
+        "categoryNameCanonical": "Bunte Wasserkocher",
+        "description": "Setzen Sie Farbakzente mit Wasserkochern in leuchtenden Farben wie Rot, Blau oder Grün."
       }
     ]
   },
   {
-    "slug": "per-uso",
-    "name": "Per Uso",
-    "categoryNameCanonical": "Per Uso",
-    "description": "Trova l'asciugacapelli più adatto alle tue esigenze specifiche, che sia per viaggiare, per lavoro o per un tipo di capello particolare.",
+    "slug": "wasserkocher-nach-verwendung",
+    "name": "Nach Verwendung",
+    "categoryNameCanonical": "Nach Verwendung",
+    "description": "Spezielle Wasserkocher für jeden Anlass, egal ob für die Zubereitung von Babynahrung, für den Campingurlaub oder für das Büro.",
     "subcategories": [
       {
-        "slug": "asciugacapelli-da-viaggio",
-        "name": "Asciugacapelli da Viaggio",
-        "categoryNameCanonical": "Asciugacapelli da Viaggio",
-        "description": "Modelli compatti, leggeri e spesso con manico pieghevole e doppio voltaggio, ideali da mettere in valigia."
+        "slug": "wasserkocher-fuer-babynahrung",
+        "name": "Wasserkocher für Babynahrung",
+        "categoryNameCanonical": "Wasserkocher für Babynahrung",
+        "description": "Modelle mit präziser Temperatureinstellung (z.B. 40°C), ideal für die Zubereitung von Babyflaschen."
       },
       {
-        "slug": "asciugacapelli-professionale",
-        "name": "Asciugacapelli Professionale",
-        "categoryNameCanonical": "Asciugacapelli Professionale",
-        "description": "Asciugacapelli ad alte prestazioni, con motori potenti e duraturi, progettati per l'uso intensivo nei saloni."
+        "slug": "wasserkocher-fuer-camping-und-auto",
+        "name": "Wasserkocher für Camping & Auto",
+        "categoryNameCanonical": "Wasserkocher für Camping & Auto",
+        "description": "Kompakte Wasserkocher mit 12V-Anschluss oder Akkubetrieb für den mobilen Einsatz."
       },
       {
-        "slug": "asciugacapelli-per-uso-domestico",
-        "name": "Asciugacapelli per Uso Domestico",
-        "categoryNameCanonical": "Asciugacapelli per Uso Domestico",
-        "description": "Una selezione di asciugacapelli affidabili e facili da usare, perfetti per la routine quotidiana."
+        "slug": "wasserkocher-fuer-das-buero",
+        "name": "Wasserkocher für das Büro",
+        "categoryNameCanonical": "Wasserkocher für das Büro",
+        "description": "Leise und schnelle Wasserkocher, perfekt für eine schnelle Tasse Tee oder Kaffee am Arbeitsplatz."
       },
       {
-        "slug": "asciugacapelli-per-capelli-ricci",
-        "name": "Asciugacapelli per Capelli Ricci",
-        "categoryNameCanonical": "Asciugacapelli per Capelli Ricci",
-        "description": "Asciugacapelli con diffusore e tecnologie specifiche per definire i ricci e combattere l'effetto crespo."
+        "slug": "wasserkocher-fuer-teeliebhaber",
+        "name": "Wasserkocher für Teeliebhaber",
+        "categoryNameCanonical": "Wasserkocher für Teeliebhaber",
+        "description": "Geräte mit verschiedenen Temperaturstufen für grünen, schwarzen oder weißen Tee."
       },
       {
-        "slug": "asciugacapelli-per-bambini",
-        "name": "Asciugacapelli per Bambini",
-        "categoryNameCanonical": "Asciugacapelli per Bambini",
-        "description": "Modelli più leggeri, silenziosi e con temperature controllate per un'asciugatura sicura e delicata sui più piccoli."
+        "slug": "wasserkocher-fuer-baristas",
+        "name": "Wasserkocher für Baristas",
+        "categoryNameCanonical": "Wasserkocher für Baristas",
+        "description": "Gooseneck-Wasserkocher (Schwanenhals) für präzises Aufgießen von Filterkaffee."
+      },
+      {
+        "slug": "wasserkocher-fuer-die-baustelle",
+        "name": "Wasserkocher für die Baustelle",
+        "categoryNameCanonical": "Wasserkocher für die Baustelle",
+        "description": "Besonders robuste und widerstandsfähige Wasserkocher für den anspruchsvollen Einsatz."
       }
     ]
   },
   {
-    "slug": "parti-e-accessori",
-    "name": "Parti e Accessori",
-    "categoryNameCanonical": "Parti e Accessori",
-    "description": "Potenzia il tuo asciugacapelli o trova pezzi di ricambio con la nostra selezione di accessori compatibili.",
+    "slug": "wasserkocher-teile-und-zubehoer",
+    "name": "Teile und Zubehör",
+    "categoryNameCanonical": "Teile und Zubehör",
+    "description": "Finden Sie hier Ersatzteile und praktisches Zubehör, um die Lebensdauer und Funktionalität Ihres Wasserkochers zu erhalten.",
     "subcategories": [
       {
-        "slug": "diffusori-per-asciugacapelli",
-        "name": "Diffusori per asciugacapelli",
-        "categoryNameCanonical": "Diffusori per asciugacapelli",
-        "description": "Accessori universali o specifici per marca per distribuire il calore in modo uniforme e definire i capelli ricci."
+        "slug": "entkalker-fuer-wasserkocher",
+        "name": "Entkalker für Wasserkocher",
+        "categoryNameCanonical": "Entkalker für Wasserkocher",
+        "description": "Spezielle Reiniger und Entkalker zur regelmäßigen Pflege und Entfernung von Kalkablagerungen."
       },
       {
-        "slug": "beccucci-per-asciugacapelli",
-        "name": "Beccucci per asciugacapelli",
-        "categoryNameCanonical": "Beccucci per asciugacapelli",
-        "description": "Concentratori d'aria per dirigere il getto e realizzare una piega liscia e precisa."
+        "slug": "ersatzfilter-fuer-wasserkocher",
+        "name": "Ersatzfilter für Wasserkocher",
+        "categoryNameCanonical": "Ersatzfilter für Wasserkocher",
+        "description": "Austauschbare Kalkfilter für verschiedene Marken und Modelle zur Sicherstellung der Wasserqualität."
       },
       {
-        "slug": "supporti-da-parete-per-asciugacapelli",
-        "name": "Supporti da Parete per asciugacapelli",
-        "categoryNameCanonical": "Supporti da Parete per asciugacapelli",
-        "description": "Soluzioni pratiche per riporre l'asciugacapelli in bagno in modo ordinato e sicuro."
+        "slug": "ersatzdeckel-fuer-wasserkocher",
+        "name": "Ersatzdeckel für Wasserkocher",
+        "categoryNameCanonical": "Ersatzdeckel für Wasserkocher",
+        "description": "Original-Ersatzdeckel, falls der Deckel Ihres Wasserkochers beschädigt wurde."
       },
       {
-        "slug": "spazzole-per-asciugacapelli",
-        "name": "Spazzole per asciugacapelli",
-        "categoryNameCanonical": "Spazzole per asciugacapelli",
-        "description": "Accessori a spazzola da montare sull'asciugacapelli per asciugare e mettere in piega contemporaneamente."
+        "slug": "basisstationen-fuer-wasserkocher",
+        "name": "Basisstationen für Wasserkocher",
+        "categoryNameCanonical": "Basisstationen für Wasserkocher",
+        "description": "Ersatz-Basisstationen mit Stromanschluss für kabellose Wasserkocher."
       },
       {
-        "slug": "accessori-magnetici-per-asciugacapelli",
-        "name": "Accessori Magnetici per asciugacapelli",
-        "categoryNameCanonical": "Accessori Magnetici per asciugacapelli",
-        "description": "Beccucci e diffusori con attacco magnetico per un cambio rapido e sicuro degli accessori."
+        "slug": "abdeckungen-fuer-wasserkocher",
+        "name": "Abdeckungen für Wasserkocher",
+        "categoryNameCanonical": "Abdeckungen für Wasserkocher",
+        "description": "Schutzhüllen und Abdeckungen, um Ihren Wasserkocher vor Staub und Schmutz zu schützen."
+      },
+      {
+        "slug": "ablagen-und-untersetzer-fuer-wasserkocher",
+        "name": "Ablagen und Untersetzer für Wasserkocher",
+        "categoryNameCanonical": "Ablagen und Untersetzer für Wasserkocher",
+        "description": "Praktische Ablagen oder hitzebeständige Untersetzer für Ihre Teestation."
       }
     ]
   }

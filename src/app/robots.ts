@@ -1,6 +1,9 @@
 import { MetadataRoute } from 'next';
 import { getLocalizedSiteConfig } from '../../lib/utils';
 
+// Required for static export
+export const dynamic = 'force-static';
+
 // Get BASE_URL from common.json siteConfig
 const getBaseUrl = () => {
   const siteConfig = getLocalizedSiteConfig();
