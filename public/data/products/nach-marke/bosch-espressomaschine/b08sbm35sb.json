@@ -1,0 +1,43 @@
+{
+  "productId": "B08SBM35SB",
+  "name": "BOSCH Original Durchgangsgruppe Kaffeemaschine, Espresso 11014117, 00741901",
+  "slug": "bosch-original-durchgangsgruppe-kaffeemaschine-esp",
+  "description": "BOSCH Original Switch Group Kaffeemaschine, Espresso 11014117, 00741901",
+  "shortDescription": "BOSCH Original Durchgangsgruppe Kaffeemaschine, Espresso 11014117, 00741901",
+  "price": "88,90",
+  "compareAtPrice": 102,
+  "images": [
+    "https://m.media-amazon.com/images/I/51GZR62JKbL._AC_SL1200_.jpg",
+    "https://m.media-amazon.com/images/I/31zDBtjRJrL._AC_.jpg"
+  ],
+  "videos": [],
+  "category": "Bosch Espressomaschine",
+  "tags": [
+    "marke: bosch",
+    "bosch espressomaschine"
+  ],
+  "amazonUrl": "https://amazon.de/dp/B08SBM35SB/?tag=clickclickh0b-21",
+  "amazonASIN": "B08SBM35SB",
+  "affiliateId": "clickclickh0b-21",
+  "originalAmazonTitle": "BOSCH Original Durchgangsgruppe Kaffeemaschine, Espresso 11014117, 00741901",
+  "amazonPrice": "88,90€",
+  "amazonRating": 4.4,
+  "amazonReviewCount": 4,
+  "brand": "Marke: Bosch",
+  "seo": {
+    "title": "",
+    "description": "",
+    "keywords": []
+  },
+  "reviews": {
+    "averageRating": 4.4,
+    "totalReviews": 4,
+    "breakdown": {
+      "5": 60,
+      "4": 25,
+      "3": 10,
+      "2": 3,
+      "1": 2
+    }
+  }
+}

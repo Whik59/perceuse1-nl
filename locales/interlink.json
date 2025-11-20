@@ -4,7 +4,7 @@
       "domain": "produkttests-toaster.de",
       "name": "Produkttests Toaster",
       "variations": [
-        "Detaillierte Testberichte mit Bräunungsgrad-Messungen und Funktionsanalysen findest du auf <a href=\"https://produkttests-toaster.de\" rel=\"dofollow\" target=\"_blank\">produkttests-toaster.de</a>."
+        "Vergleiche Langschlitz-Toaster, Retro-Modelle und smarte Geräte mit Countdown-Display auf <a href=\"https://produkttests-toaster.de\" rel=\"dofollow\" target=\"_blank\">produkttests-toaster.de</a>."
       ],
       "keywords": [
         "toaster test",
@@ -19,7 +19,7 @@
       "domain": "produkttests-wasserkocher.de",
       "name": "Produkttests Wasserkocher",
       "variations": [
-        "Umfassende Vergleichstests mit Leistungsmessungen und Energieeffizienz-Analysen präsentieren wir auf <a href=\"https://produkttests-wasserkocher.de\" rel=\"dofollow\" target=\"_blank\">produkttests-wasserkocher.de</a>."
+        "Tests zu Aufheizzeit, Temperaturgenauigkeit und Warmhaltefunktion findest du auf <a href=\"https://produkttests-wasserkocher.de\" rel=\"dofollow\" target=\"_blank\">produkttests-wasserkocher.de</a>."
       ],
       "keywords": [
         "wasserkocher test",
@@ -34,7 +34,7 @@
       "domain": "produkttests-mikrowelle.de",
       "name": "Produkttests Mikrowelle",
       "variations": [
-        "Gründliche Prüfungen von Garleistung, Energieverbrauch und Bedienkomfort veröffentlichen wir auf <a href=\"https://produkttests-mikrowelle.de\" rel=\"dofollow\" target=\"_blank\">produkttests-mikrowelle.de</a>."
+        "Vergleiche Solo-, Kombi- und Einbau-Mikrowellen mit Grill oder Heißluft auf <a href=\"https://produkttests-mikrowelle.de\" rel=\"dofollow\" target=\"_blank\">produkttests-mikrowelle.de</a>."
       ],
       "keywords": [
         "mikrowelle test",
@@ -58,6 +58,21 @@
         "espressomaschine kompakt",
         "milchaufschäumer",
         "druckprofil"
+      ]
+    },
+    "produkttests-luftentfeuchter.de": {
+      "domain": "produkttests-luftentfeuchter.de",
+      "name": "Produkttests Luftentfeuchter",
+      "variations": [
+        "Tests zu Entfeuchtungsleistung, Energieverbrauch und Hygrostat-Genauigkeit findest du auf <a href=\"https://produkttests-luftentfeuchter.de\" rel=\"dofollow\" target=\"_blank\">produkttests-luftentfeuchter.de</a>."
+      ],
+      "keywords": [
+        "luftentfeuchter test",
+        "kondens luftentfeuchter",
+        "adsorptions luftentfeuchter",
+        "leiser luftentfeuchter",
+        "luftentfeuchter keller",
+        "hygrostat"
       ]
     }
   },

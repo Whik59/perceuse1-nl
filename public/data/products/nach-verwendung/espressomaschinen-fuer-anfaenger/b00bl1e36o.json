@@ -1,0 +1,43 @@
+{
+  "productId": "B00BL1E36O",
+  "name": "Faszination Espressomaschine",
+  "slug": "faszination-espressomaschine",
+  "description": "",
+  "shortDescription": "Faszination Espressomaschine",
+  "price": "4,99",
+  "compareAtPrice": 5,
+  "images": [
+    "https://m.media-amazon.com/images/I/81qpOhimY5L._SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/51PFUdBbc0L.jpg"
+  ],
+  "videos": [],
+  "category": "Espressomaschinen für Anfänger",
+  "tags": [
+    "faszination",
+    "espressomaschinen für anfänger"
+  ],
+  "amazonUrl": "https://amazon.de/dp/B00BL1E36O/?tag=clickclickh0b-21",
+  "amazonASIN": "B00BL1E36O",
+  "affiliateId": "clickclickh0b-21",
+  "originalAmazonTitle": "Faszination Espressomaschine",
+  "amazonPrice": "4,99€",
+  "amazonRating": 4.3,
+  "amazonReviewCount": 160,
+  "brand": "Faszination",
+  "seo": {
+    "title": "",
+    "description": "",
+    "keywords": []
+  },
+  "reviews": {
+    "averageRating": 4.3,
+    "totalReviews": 160,
+    "breakdown": {
+      "5": 60,
+      "4": 25,
+      "3": 10,
+      "2": 3,
+      "1": 2
+    }
+  }
+}

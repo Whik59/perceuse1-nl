@@ -1,0 +1,46 @@
+{
+  "productId": "B002BLCOXM",
+  "name": "Bialetti Dichtung und Filter, 2 Tassen",
+  "slug": "bialetti-dichtung-und-filter-2-tassen",
+  "description": "Erstazteile für Mokka | Originale Produkte",
+  "shortDescription": "Bialetti Dichtung und Filter, 2 Tassen",
+  "price": "9,11",
+  "compareAtPrice": 10,
+  "images": [
+    "https://m.media-amazon.com/images/I/81dl12+fVBL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/51p7QGzmkxL._AC_SL1000_.jpg",
+    "https://m.media-amazon.com/images/I/71663AbtWxL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/61QU-hYMxaL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/41Xy6m0P2iL._AC_.jpg"
+  ],
+  "videos": [],
+  "category": "Espressomaschinen für 1-2 Tassen",
+  "tags": [
+    "besuche den bialetti-store",
+    "espressomaschinen für 1-2 tassen"
+  ],
+  "amazonUrl": "https://amazon.de/dp/B002BLCOXM/?tag=clickclickh0b-21",
+  "amazonASIN": "B002BLCOXM",
+  "affiliateId": "clickclickh0b-21",
+  "originalAmazonTitle": "Bialetti Dichtung und Filter, 2 Tassen",
+  "amazonPrice": "9,11€",
+  "amazonRating": 4.6,
+  "amazonReviewCount": 9,
+  "brand": "Besuche den Bialetti-Store",
+  "seo": {
+    "title": "",
+    "description": "",
+    "keywords": []
+  },
+  "reviews": {
+    "averageRating": 4.6,
+    "totalReviews": 9,
+    "breakdown": {
+      "5": 60,
+      "4": 25,
+      "3": 10,
+      "2": 3,
+      "1": 2
+    }
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "productId": "B06X3Z9MF3",
+  "name": "Bestseller",
+  "slug": "bestseller",
+  "description": "SCHMALES DESIGN: Die Espressomaschine ist lediglich 15 cm breit und passt mit ihrem kompakten Design im Matt-Look nicht nur perfekt in jede Küche, sondern sieht auch besonders elegant aus | THERMOBLOCK-HEIZSYSTEM: Bereiten Sie Espresso mit immer genau der richtigen Temperatur zu – in nur 40 Sekunden ist die Kaffeemaschine betriebsbereit, um für unvergesslichen Kaffee-Genuss zu sorgen | PRAKTISCHE FEATURES: Mit einem Druck von 15 bar wird ein aromatischer Espresso mit nussfarbener Crema gebrüht, wobei die höhenverstellbare Tassenabstellfläche für Gläser bis 12 cm ausreicht | EINSTELLBARES CAPPUCCINO-SYSTEM: Die regulierbare Milchschaumdüse ermöglicht müheloses Zubereiten von cremigem Milchschaum für einen perfekten Cappuccino oder Caffè Latte | FLEXIBLER SIEBTRÄGERHALTER: Mit Einsätzen für 1 oder 2 Tassen sowie Kaffeepads können Sie immer Ihre liebste Kaffeemischung oder Ihr bevorzugtes Pad genießen",
+  "shortDescription": "Bestseller",
+  "price": "131,00",
+  "compareAtPrice": 150,
+  "images": [
+    "https://m.media-amazon.com/images/I/61ZhjaVsE5L._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/716I4M4nYRL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/71zUXfc9wjL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/71h1sd7+kpL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/61qDGpaBcrL._AC_SL1500_.jpg"
+  ],
+  "videos": [
+    "https://m.media-amazon.com/images/S/aplus-media/vc/17919584-bb25-4528-b727-6f2331672fb1.mp4"
+  ],
+  "category": "Siebträgermaschinen",
+  "tags": [
+    "besuche den de'longhi-store",
+    "siebträgermaschinen"
+  ],
+  "amazonUrl": "https://amazon.de/dp/B06X3Z9MF3/?tag=clickclickh0b-21",
+  "amazonASIN": "B06X3Z9MF3",
+  "affiliateId": "clickclickh0b-21",
+  "originalAmazonTitle": "Bestseller",
+  "amazonPrice": "131,00€",
+  "amazonRating": 4.2,
+  "amazonReviewCount": 43,
+  "brand": "Besuche den De'Longhi-Store",
+  "seo": {
+    "title": "",
+    "description": "",
+    "keywords": []
+  },
+  "reviews": {
+    "averageRating": 4.2,
+    "totalReviews": 43,
+    "breakdown": {
+      "5": 60,
+      "4": 25,
+      "3": 10,
+      "2": 3,
+      "1": 2
+    }
+  }
+}

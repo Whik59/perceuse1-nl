@@ -1,0 +1,43 @@
+{
+  "productId": "B0CCNHQG3T",
+  "name": "Der Zweite Brest-Litovsk: Eine alternative Geschichte",
+  "slug": "der-zweite-brest-litovsk-eine-alternative-geschich",
+  "description": "",
+  "shortDescription": "Der Zweite Brest-Litovsk: Eine alternative Geschichte",
+  "price": "9,99",
+  "compareAtPrice": 11,
+  "images": [
+    "https://m.media-amazon.com/images/I/81zxLFojmUL._SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/51pLdC2-sbL.jpg"
+  ],
+  "videos": [],
+  "category": "Espressomaschinen für Anfänger",
+  "tags": [
+    "der",
+    "espressomaschinen für anfänger"
+  ],
+  "amazonUrl": "https://amazon.de/dp/B0CCNHQG3T/?tag=clickclickh0b-21",
+  "amazonASIN": "B0CCNHQG3T",
+  "affiliateId": "clickclickh0b-21",
+  "originalAmazonTitle": "Der Zweite Brest-Litovsk: Eine alternative Geschichte",
+  "amazonPrice": "9,99€",
+  "amazonRating": 2.5,
+  "amazonReviewCount": 14,
+  "brand": "Der",
+  "seo": {
+    "title": "",
+    "description": "",
+    "keywords": []
+  },
+  "reviews": {
+    "averageRating": 2.5,
+    "totalReviews": 14,
+    "breakdown": {
+      "5": 60,
+      "4": 25,
+      "3": 10,
+      "2": 3,
+      "1": 2
+    }
+  }
+}

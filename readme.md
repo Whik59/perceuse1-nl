@@ -19,7 +19,7 @@ python scripts/ai-product-enhancer.py --language dutch --mode ultra-fast --worke
 
 
 
-python scripts/ai_category_enhancer.py --language french --all
+python scripts/ai_category_enhancer.py --language german --all
 
 python scripts/generate_logo.py "canapé" "france" --english-keyword "sofa"
 
@@ -38,6 +38,14 @@ git remote -v
 
 
 
-git remote remove origin; git remote add origin git@github.com:Whik59/airfryer3-de.git; git add .; git commit -m "new template"; git push -u origin main
+git remote remove origin; git remote add origin git@github.com:Whik59/espressomaschine-de.git; git add .; git commit -m "cloudflare template changes folder"; git push -u origin main
 
-python scripts/pipeline.py "asciugacapelli" "it" --language italian --min-subcategories 40 --max-subcategories 60   --english-keyword "hair dryer" --min-reviews 500
+python scripts/pipeline.py "espressomaschine" "de" --language german --min-subcategories 70 --max-subcategories 90   --english-keyword "expresso machines" --min-reviews 800
+
+
+python urlsitemap.py "https://produkttests-espressomachine.de/sitemap.xml"
+
+
+
+
+

@@ -1,0 +1,46 @@
+{
+  "productId": "B00400OMU0",
+  "name": "Bestseller",
+  "slug": "bestseller",
+  "description": "EINFACHE BEDIENUNG: Die De'Longhi Kaffeemaschine verfügt über Direktwahltasten sowie einen praktischen Drehregler, über den Sie die Kaffeestärke und Menge einstellen können | HOCHWERTIGES MAHLWERK: Das 13-stufige Kegelmahlwerk kann individuell eingestellt werden, es passen 250 g Kaffeebohnen in den Behälter – der Vollautomat eignet auch für die Nutzung mit Kaffeepulver | LEICHTE REINIGUNG: Die kompakte Brühgruppe ist wartungsarm, lässt sich vollständig aus der Kaffeemaschine herausnehmen und ermöglicht so eine einfache Reinigung des Maschineninnenraums | BARISTA-STYLE: Die spezielle Aufschäumdüse ermöglicht ein perfektes Milchschaum Ergebnis für einen cremigen Cappuccino oder Latte Macchiato | INDIVIDUELL: Speichern Sie Ihre persönlichen Vorlieben von Aroma, Kaffee- und Milchmenge für alle Getränke",
+  "shortDescription": "Bestseller",
+  "price": "309,00",
+  "compareAtPrice": 355,
+  "images": [
+    "https://m.media-amazon.com/images/I/61qybt8k81L._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/71EWUF3SWsL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/71Ugg0ekjGL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/71W4RPlcoQL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/61cez4YVRuL._AC_SL1500_.jpg"
+  ],
+  "videos": [],
+  "category": "Kaffeevollautomaten",
+  "tags": [
+    "besuche den de'longhi-store",
+    "kaffeevollautomaten"
+  ],
+  "amazonUrl": "https://amazon.de/dp/B00400OMU0/?tag=clickclickh0b-21",
+  "amazonASIN": "B00400OMU0",
+  "affiliateId": "clickclickh0b-21",
+  "originalAmazonTitle": "Bestseller",
+  "amazonPrice": "309,00€",
+  "amazonRating": 4.4,
+  "amazonReviewCount": 59,
+  "brand": "Besuche den De'Longhi-Store",
+  "seo": {
+    "title": "",
+    "description": "",
+    "keywords": []
+  },
+  "reviews": {
+    "averageRating": 4.4,
+    "totalReviews": 59,
+    "breakdown": {
+      "5": 60,
+      "4": 25,
+      "3": 10,
+      "2": 3,
+      "1": 2
+    }
+  }
+}

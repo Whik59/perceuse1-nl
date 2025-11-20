@@ -1,0 +1,46 @@
+{
+  "productId": "B07J6JLW11",
+  "name": "Bestseller",
+  "slug": "bestseller",
+  "description": "Edelstahl-Schlagmesser: frisch und fein gemahlene Kaffee- oder Espressobohnen für perfektes Aroma | Sicherheitsfunktion: mahlt nur, wenn der Deckel angebracht und der Sicherheitsschalter gedrückt ist | Elektrische Kaffeemühle für 75g Bohnen: ausreichend für eine ganze Kanne Kaffee",
+  "shortDescription": "Bestseller",
+  "price": "13,29",
+  "compareAtPrice": 15,
+  "images": [
+    "https://m.media-amazon.com/images/I/617JtNrViTL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/71Jvi-8aRKL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/71DFBifiYiL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/71YM6pxY8dL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/71DQuDvdTLL._AC_SL1500_.jpg"
+  ],
+  "videos": [],
+  "category": "Bosch Espressomaschine",
+  "tags": [
+    "besuche den bosch-store",
+    "bosch espressomaschine"
+  ],
+  "amazonUrl": "https://amazon.de/dp/B07J6JLW11/?tag=clickclickh0b-21",
+  "amazonASIN": "B07J6JLW11",
+  "affiliateId": "clickclickh0b-21",
+  "originalAmazonTitle": "Bestseller",
+  "amazonPrice": "13,29€",
+  "amazonRating": 4.6,
+  "amazonReviewCount": 22,
+  "brand": "Besuche den Bosch-Store",
+  "seo": {
+    "title": "",
+    "description": "",
+    "keywords": []
+  },
+  "reviews": {
+    "averageRating": 4.6,
+    "totalReviews": 22,
+    "breakdown": {
+      "5": 60,
+      "4": 25,
+      "3": 10,
+      "2": 3,
+      "1": 2
+    }
+  }
+}

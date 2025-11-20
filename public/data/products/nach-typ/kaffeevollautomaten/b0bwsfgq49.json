@@ -1,0 +1,46 @@
+{
+  "productId": "B0BWSFGQ49",
+  "name": "Bestseller",
+  "slug": "bestseller",
+  "description": "MAHLWERK: Jede Tasse Kaffee en Genuss, da die Maschine die Bohnen direkt vor dem Aufbrühen mahlt. Ausgestattet mit einem Bohnenbehälter und einem Fach vor vorgemahlenes Kaffeepulver | EINFACHE BEDIENUNG: Dank 4 Direktwahltasten und einem Drehregler ist die Bedienung des Kaffeevollautomaten ein Kinderspiel. Zudem verfügt der Kaffeevollautomat über die 2-Tassen-Funktion für doppelten Espresso. | BARISTA-STYLE: Die spezielle Aufschäumdüse ermöglicht ein perfektes Milchschaum Ergebnis für einen cremigen Cappuccino oder Latte Macchiato | LEICHTE REINIGUNG: Die kompakte Brühgruppe ist wartungsarm, lässt sich vollständig aus der Kaffeemaschine herausnehmen und ermöglicht so eine einfache Reinigung des Maschineninnenraums | TEMPERATURKONTROLLE: Das De'Longhi Thermoblock System brüht deinen Kaffee mit der idealen Temperatur auf, indem es die für jedes Getränk erforderliche Wassermenge erhitzt",
+  "shortDescription": "Bestseller",
+  "price": "239,99",
+  "compareAtPrice": 275,
+  "images": [
+    "https://m.media-amazon.com/images/I/61iWgO9CU9L._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/61H9knnI9KL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/71cwz8HEBHL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/71QErk24gvL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/71I-c37l6ML._AC_SL1500_.jpg"
+  ],
+  "videos": [],
+  "category": "Kaffeevollautomaten",
+  "tags": [
+    "besuche den de'longhi-store",
+    "kaffeevollautomaten"
+  ],
+  "amazonUrl": "https://amazon.de/dp/B0BWSFGQ49/?tag=clickclickh0b-21",
+  "amazonASIN": "B0BWSFGQ49",
+  "affiliateId": "clickclickh0b-21",
+  "originalAmazonTitle": "Bestseller",
+  "amazonPrice": "239,99€",
+  "amazonRating": 4.4,
+  "amazonReviewCount": 59,
+  "brand": "Besuche den De'Longhi-Store",
+  "seo": {
+    "title": "",
+    "description": "",
+    "keywords": []
+  },
+  "reviews": {
+    "averageRating": 4.4,
+    "totalReviews": 59,
+    "breakdown": {
+      "5": 60,
+      "4": 25,
+      "3": 10,
+      "2": 3,
+      "1": 2
+    }
+  }
+}

@@ -1,357 +1,318 @@
 [
   {
-    "slug": "nach-technologie",
-    "name": "Nach Technologie",
-    "categoryNameCanonical": "Nach Technologie",
-    "description": "Wählen Sie einen Luftentfeuchter basierend auf der zugrundeliegenden Technologie, von Kompressor- bis zu Adsorptionstrocknern.",
+    "slug": "nach-typ",
+    "name": "Nach Typ",
+    "categoryNameCanonical": "Nach Typ",
+    "description": "Finden Sie die perfekte Espressomaschine nach Maschinentyp, von traditionellen Siebträgern bis hin zu vollautomatischen Systemen.",
     "subcategories": [
       {
-        "slug": "kondensationstrockner-kompressor",
-        "name": "Kondensationstrockner (Kompressor)",
-        "categoryNameCanonical": "Kondensationstrockner (Kompressor)",
-        "description": "Leistungsstarke Geräte, ideal für beheizte Wohnräume, Keller und zur Wäschetrocknung."
+        "slug": "siebtraegermaschinen",
+        "name": "Siebträgermaschinen",
+        "categoryNameCanonical": "Siebträgermaschinen",
+        "description": "Für den authentischen Barista-Genuss zu Hause mit manueller Kontrolle über den Brühvorgang."
       },
       {
-        "slug": "adsorptionstrockner",
-        "name": "Adsorptionstrockner",
-        "categoryNameCanonical": "Adsorptionstrockner",
-        "description": "Effektiv auch bei niedrigen Temperaturen, perfekt für unbeheizte Räume, Garagen und Boote."
+        "slug": "kaffeevollautomaten",
+        "name": "Kaffeevollautomaten",
+        "categoryNameCanonical": "Kaffeevollautomaten",
+        "description": "Espressomaschinen, die auf Knopfdruck frische Bohnen mahlen, brühen und Milch aufschäumen."
       },
       {
-        "slug": "peltier-luftentfeuchter-thermoelektrisch",
-        "name": "Peltier-Luftentfeuchter (Thermoelektrisch)",
-        "categoryNameCanonical": "Peltier-Luftentfeuchter (Thermoelektrisch)",
-        "description": "Kompakte, leise und energieeffiziente Geräte für kleine Räume wie Schränke, Bäder oder Speisekammern."
+        "slug": "kapselmaschinen",
+        "name": "Kapselmaschinen",
+        "categoryNameCanonical": "Kapselmaschinen",
+        "description": "Schnelle und einfache Zubereitung von Espresso und anderen Kaffeespezialitäten mit Kaffeekapseln."
       },
       {
-        "slug": "hygroskopische-luftentfeuchter-granulat",
-        "name": "Hygroskopische Luftentfeuchter (Granulat)",
-        "categoryNameCanonical": "Hygroskopische Luftentfeuchter (Granulat)",
-        "description": "Stromlose Entfeuchter mit Salzgranulat-Tabs oder -Beuteln für Autos, Wohnwagen und kleine, geschlossene Bereiche."
+        "slug": "padmaschinen-ese",
+        "name": "Padmaschinen (ESE)",
+        "categoryNameCanonical": "Padmaschinen (ESE)",
+        "description": "Praktische Espressomaschinen für die Verwendung mit E.S.E. (Easy Serving Espresso) Pads."
+      },
+      {
+        "slug": "manuelle-hebelmaschinen",
+        "name": "Manuelle & Hebelmaschinen",
+        "categoryNameCanonical": "Manuelle & Hebelmaschinen",
+        "description": "Traditionelle Espressomaschinen mit Hebelbedienung für Puristen und Kaffeeliebhaber."
+      },
+      {
+        "slug": "einbau-espressomaschinen",
+        "name": "Einbau-Espressomaschinen",
+        "categoryNameCanonical": "Einbau-Espressomaschinen",
+        "description": "In die Küchenzeile integrierbare Espressomaschinen für ein nahtloses und modernes Design."
+      },
+      {
+        "slug": "reise-espressomaschinen",
+        "name": "Reise-Espressomaschinen",
+        "categoryNameCanonical": "Reise-Espressomaschinen",
+        "description": "Kompakte und tragbare Espressomaschinen für den perfekten Kaffee unterwegs, im Auto oder beim Camping."
       }
     ],
     "level": 0,
     "parentCategoryId": null
   },
   {
-    "slug": "kondensationstrockner-kompressor",
-    "name": "Kondensationstrockner (Kompressor)",
-    "categoryNameCanonical": "Kondensationstrockner (Kompressor)",
-    "description": "Leistungsstarke Geräte, ideal für beheizte Wohnräume, Keller und zur Wäschetrocknung.",
+    "slug": "siebtraegermaschinen",
+    "name": "Siebträgermaschinen",
+    "categoryNameCanonical": "Siebträgermaschinen",
+    "description": "Für den authentischen Barista-Genuss zu Hause mit manueller Kontrolle über den Brühvorgang.",
     "level": 1
   },
   {
-    "slug": "adsorptionstrockner",
-    "name": "Adsorptionstrockner",
-    "categoryNameCanonical": "Adsorptionstrockner",
-    "description": "Effektiv auch bei niedrigen Temperaturen, perfekt für unbeheizte Räume, Garagen und Boote.",
+    "slug": "kaffeevollautomaten",
+    "name": "Kaffeevollautomaten",
+    "categoryNameCanonical": "Kaffeevollautomaten",
+    "description": "Espressomaschinen, die auf Knopfdruck frische Bohnen mahlen, brühen und Milch aufschäumen.",
     "level": 1
   },
   {
-    "slug": "peltier-luftentfeuchter-thermoelektrisch",
-    "name": "Peltier-Luftentfeuchter (Thermoelektrisch)",
-    "categoryNameCanonical": "Peltier-Luftentfeuchter (Thermoelektrisch)",
-    "description": "Kompakte, leise und energieeffiziente Geräte für kleine Räume wie Schränke, Bäder oder Speisekammern.",
+    "slug": "kapselmaschinen",
+    "name": "Kapselmaschinen",
+    "categoryNameCanonical": "Kapselmaschinen",
+    "description": "Schnelle und einfache Zubereitung von Espresso und anderen Kaffeespezialitäten mit Kaffeekapseln.",
     "level": 1
   },
   {
-    "slug": "hygroskopische-luftentfeuchter-granulat",
-    "name": "Hygroskopische Luftentfeuchter (Granulat)",
-    "categoryNameCanonical": "Hygroskopische Luftentfeuchter (Granulat)",
-    "description": "Stromlose Entfeuchter mit Salzgranulat-Tabs oder -Beuteln für Autos, Wohnwagen und kleine, geschlossene Bereiche.",
+    "slug": "padmaschinen-ese",
+    "name": "Padmaschinen (ESE)",
+    "categoryNameCanonical": "Padmaschinen (ESE)",
+    "description": "Praktische Espressomaschinen für die Verwendung mit E.S.E. (Easy Serving Espresso) Pads.",
     "level": 1
   },
   {
-    "slug": "nach-bauart",
-    "name": "Nach Bauart",
-    "categoryNameCanonical": "Nach Bauart",
-    "description": "Finden Sie die passende Bauform für Ihre Bedürfnisse, von mobilen Allroundern bis hin zu speziellen Kombigeräten.",
+    "slug": "manuelle-hebelmaschinen",
+    "name": "Manuelle & Hebelmaschinen",
+    "categoryNameCanonical": "Manuelle & Hebelmaschinen",
+    "description": "Traditionelle Espressomaschinen mit Hebelbedienung für Puristen und Kaffeeliebhaber.",
+    "level": 1
+  },
+  {
+    "slug": "einbau-espressomaschinen",
+    "name": "Einbau-Espressomaschinen",
+    "categoryNameCanonical": "Einbau-Espressomaschinen",
+    "description": "In die Küchenzeile integrierbare Espressomaschinen für ein nahtloses und modernes Design.",
+    "level": 1
+  },
+  {
+    "slug": "reise-espressomaschinen",
+    "name": "Reise-Espressomaschinen",
+    "categoryNameCanonical": "Reise-Espressomaschinen",
+    "description": "Kompakte und tragbare Espressomaschinen für den perfekten Kaffee unterwegs, im Auto oder beim Camping.",
+    "level": 1
+  },
+  {
+    "slug": "nach-kapazitaet",
+    "name": "Nach Kapazität",
+    "categoryNameCanonical": "Nach Kapazität",
+    "description": "Wählen Sie Ihre Espressomaschine basierend auf der Größe des Wassertanks oder des Bohnenbehälters.",
     "subcategories": [
       {
-        "slug": "mobile-luftentfeuchter",
-        "name": "Mobile Luftentfeuchter",
-        "categoryNameCanonical": "Mobile Luftentfeuchter",
-        "description": "Flexible und tragbare Geräte mit Rollen oder Griffen für den Einsatz in verschiedenen Räumen."
+        "slug": "espressomaschinen-bis-1l-wassertank",
+        "name": "Espressomaschinen bis 1L Wassertank",
+        "categoryNameCanonical": "Espressomaschinen bis 1L Wassertank",
+        "description": "Kompakte Modelle, ideal für kleine Haushalte oder begrenzten Platz."
       },
       {
-        "slug": "bautrockner",
-        "name": "Bautrockner",
-        "categoryNameCanonical": "Bautrockner",
-        "description": "Robuste und leistungsstarke Geräte zur professionellen Trocknung von Neubauten, nach Wasserschäden oder für große Keller."
+        "slug": "espressomaschinen-1l-bis-1-8l-wassertank",
+        "name": "Espressomaschinen 1L bis 1.8L Wassertank",
+        "categoryNameCanonical": "Espressomaschinen 1L bis 1.8L Wassertank",
+        "description": "Standardgröße für die meisten Haushalte, bietet einen guten Kompromiss zwischen Größe und Kapazität."
       },
       {
-        "slug": "mini-luftentfeuchter",
-        "name": "Mini-Luftentfeuchter",
-        "categoryNameCanonical": "Mini-Luftentfeuchter",
-        "description": "Kleine, platzsparende Geräte für den Schreibtisch, Kleiderschränke oder Badezimmer."
+        "slug": "espressomaschinen-ueber-1-8l-wassertank",
+        "name": "Espressomaschinen über 1.8L Wassertank",
+        "categoryNameCanonical": "Espressomaschinen über 1.8L Wassertank",
+        "description": "Große Kapazität für Büros, Familien oder Vieltrinker, reduziert die Notwendigkeit des Nachfüllens."
       },
       {
-        "slug": "schrankentfeuchter-boxen-beutel",
-        "name": "Schrankentfeuchter (Boxen & Beutel)",
-        "categoryNameCanonical": "Schrankentfeuchter (Boxen & Beutel)",
-        "description": "Passive Entfeuchter auf Granulatbasis zum Aufhängen oder Aufstellen in Schränken und Schubladen."
+        "slug": "espressomaschinen-fuer-1-2-tassen",
+        "name": "Espressomaschinen für 1-2 Tassen",
+        "categoryNameCanonical": "Espressomaschinen für 1-2 Tassen",
+        "description": "Perfekt für Einzelpersonen oder Paare, die nur wenige Tassen pro Tag genießen."
       },
       {
-        "slug": "kombigeraete-entfeuchter-luftreiniger",
-        "name": "Kombigeräte (Entfeuchter & Luftreiniger)",
-        "categoryNameCanonical": "Kombigeräte (Entfeuchter & Luftreiniger)",
-        "description": "2-in-1-Lösungen, die die Luftfeuchtigkeit regulieren und gleichzeitig Staub, Pollen und Allergene filtern."
+        "slug": "espressomaschinen-fuer-doppelten-espresso",
+        "name": "Espressomaschinen für doppelten Espresso",
+        "categoryNameCanonical": "Espressomaschinen für doppelten Espresso",
+        "description": "Modelle, die problemlos einen doppelten Espresso in einer oder zwei Tassen zubereiten können."
       },
       {
-        "slug": "wandmontage-luftentfeuchter",
-        "name": "Wandmontage-Luftentfeuchter",
-        "categoryNameCanonical": "Wandmontage-Luftentfeuchter",
-        "description": "Platzsparende Geräte zur festen Installation an der Wand, ideal für Schwimmbäder oder Waschküchen."
+        "slug": "espressomaschinen-mit-grossem-bohnenbehaelter",
+        "name": "Espressomaschinen mit großem Bohnenbehälter",
+        "categoryNameCanonical": "Espressomaschinen mit großem Bohnenbehälter",
+        "description": "Vollautomaten und Siebträger mit integriertem Mahlwerk und großem Vorratsbehälter für Kaffeebohnen."
       }
     ],
     "level": 0,
     "parentCategoryId": null
   },
   {
-    "slug": "mobile-luftentfeuchter",
-    "name": "Mobile Luftentfeuchter",
-    "categoryNameCanonical": "Mobile Luftentfeuchter",
-    "description": "Flexible und tragbare Geräte mit Rollen oder Griffen für den Einsatz in verschiedenen Räumen.",
+    "slug": "espressomaschinen-bis-1l-wassertank",
+    "name": "Espressomaschinen bis 1L Wassertank",
+    "categoryNameCanonical": "Espressomaschinen bis 1L Wassertank",
+    "description": "Kompakte Modelle, ideal für kleine Haushalte oder begrenzten Platz.",
     "level": 1
   },
   {
-    "slug": "bautrockner",
-    "name": "Bautrockner",
-    "categoryNameCanonical": "Bautrockner",
-    "description": "Robuste und leistungsstarke Geräte zur professionellen Trocknung von Neubauten, nach Wasserschäden oder für große Keller.",
+    "slug": "espressomaschinen-1l-bis-1-8l-wassertank",
+    "name": "Espressomaschinen 1L bis 1.8L Wassertank",
+    "categoryNameCanonical": "Espressomaschinen 1L bis 1.8L Wassertank",
+    "description": "Standardgröße für die meisten Haushalte, bietet einen guten Kompromiss zwischen Größe und Kapazität.",
     "level": 1
   },
   {
-    "slug": "mini-luftentfeuchter",
-    "name": "Mini-Luftentfeuchter",
-    "categoryNameCanonical": "Mini-Luftentfeuchter",
-    "description": "Kleine, platzsparende Geräte für den Schreibtisch, Kleiderschränke oder Badezimmer.",
+    "slug": "espressomaschinen-ueber-1-8l-wassertank",
+    "name": "Espressomaschinen über 1.8L Wassertank",
+    "categoryNameCanonical": "Espressomaschinen über 1.8L Wassertank",
+    "description": "Große Kapazität für Büros, Familien oder Vieltrinker, reduziert die Notwendigkeit des Nachfüllens.",
     "level": 1
   },
   {
-    "slug": "schrankentfeuchter-boxen-beutel",
-    "name": "Schrankentfeuchter (Boxen & Beutel)",
-    "categoryNameCanonical": "Schrankentfeuchter (Boxen & Beutel)",
-    "description": "Passive Entfeuchter auf Granulatbasis zum Aufhängen oder Aufstellen in Schränken und Schubladen.",
+    "slug": "espressomaschinen-fuer-1-2-tassen",
+    "name": "Espressomaschinen für 1-2 Tassen",
+    "categoryNameCanonical": "Espressomaschinen für 1-2 Tassen",
+    "description": "Perfekt für Einzelpersonen oder Paare, die nur wenige Tassen pro Tag genießen.",
     "level": 1
   },
   {
-    "slug": "kombigeraete-entfeuchter-luftreiniger",
-    "name": "Kombigeräte (Entfeuchter & Luftreiniger)",
-    "categoryNameCanonical": "Kombigeräte (Entfeuchter & Luftreiniger)",
-    "description": "2-in-1-Lösungen, die die Luftfeuchtigkeit regulieren und gleichzeitig Staub, Pollen und Allergene filtern.",
+    "slug": "espressomaschinen-fuer-doppelten-espresso",
+    "name": "Espressomaschinen für doppelten Espresso",
+    "categoryNameCanonical": "Espressomaschinen für doppelten Espresso",
+    "description": "Modelle, die problemlos einen doppelten Espresso in einer oder zwei Tassen zubereiten können.",
     "level": 1
   },
   {
-    "slug": "wandmontage-luftentfeuchter",
-    "name": "Wandmontage-Luftentfeuchter",
-    "categoryNameCanonical": "Wandmontage-Luftentfeuchter",
-    "description": "Platzsparende Geräte zur festen Installation an der Wand, ideal für Schwimmbäder oder Waschküchen.",
+    "slug": "espressomaschinen-mit-grossem-bohnenbehaelter",
+    "name": "Espressomaschinen mit großem Bohnenbehälter",
+    "categoryNameCanonical": "Espressomaschinen mit großem Bohnenbehälter",
+    "description": "Vollautomaten und Siebträger mit integriertem Mahlwerk und großem Vorratsbehälter für Kaffeebohnen.",
     "level": 1
   },
   {
-    "slug": "nach-kapazitaet-raumgroesse",
-    "name": "Nach Kapazität & Raumgröße",
-    "categoryNameCanonical": "Nach Kapazität & Raumgröße",
-    "description": "Filtern Sie nach Entfeuchtungsleistung pro Tag oder der empfohlenen Raumgröße in Quadratmetern.",
+    "slug": "nach-material",
+    "name": "Nach Material",
+    "categoryNameCanonical": "Nach Material",
+    "description": "Filtern Sie Espressomaschinen nach dem Gehäusematerial wie Edelstahl, Aluminium oder Chrom.",
     "subcategories": [
       {
-        "slug": "fuer-kleine-raeume-bis-15-qm",
-        "name": "Für kleine Räume (bis 15 m²)",
-        "categoryNameCanonical": "Für kleine Räume (bis 15 m²)",
-        "description": "Kompakte Luftentfeuchter für Badezimmer, kleine Schlafzimmer oder Büros."
+        "slug": "edelstahl-espressomaschinen",
+        "name": "Edelstahl Espressomaschinen",
+        "categoryNameCanonical": "Edelstahl Espressomaschinen",
+        "description": "Robuste, langlebige und hygienische Espressomaschinen mit einem klassischen, professionellen Look."
       },
       {
-        "slug": "fuer-mittelgrosse-raeume-15-30-qm",
-        "name": "Für mittelgroße Räume (15-30 m²)",
-        "categoryNameCanonical": "Für mittelgroße Räume (15-30 m²)",
-        "description": "Allrounder für Wohnzimmer, größere Schlafzimmer oder Hobbyräume."
+        "slug": "aluminium-espressomaschinen",
+        "name": "Aluminium Espressomaschinen",
+        "categoryNameCanonical": "Aluminium Espressomaschinen",
+        "description": "Leichte und dennoch stabile Espressomaschinen, oft in modernen Designs erhältlich."
       },
       {
-        "slug": "fuer-grosse-raeume-30-50-qm",
-        "name": "Für große Räume (30-50 m²)",
-        "categoryNameCanonical": "Für große Räume (30-50 m²)",
-        "description": "Leistungsstarke Geräte für offene Wohnbereiche, große Keller oder kleine Wohnungen."
+        "slug": "chrom-espressomaschinen",
+        "name": "Chrom Espressomaschinen",
+        "categoryNameCanonical": "Chrom Espressomaschinen",
+        "description": "Espressomaschinen mit hochglanzpolierter Chromoberfläche für einen eleganten Retro-Look."
       },
       {
-        "slug": "fuer-sehr-grosse-raeume-ueber-50-qm",
-        "name": "Für sehr große Räume (über 50 m²)",
-        "categoryNameCanonical": "Für sehr große Räume (über 50 m²)",
-        "description": "Hochleistungsentfeuchter für Werkstätten, Lagerhallen oder ganze Etagen."
-      },
-      {
-        "slug": "entfeuchtungsleistung-bis-10l-24h",
-        "name": "Entfeuchtungsleistung bis 10L/24h",
-        "categoryNameCanonical": "Entfeuchtungsleistung bis 10L/24h",
-        "description": "Geräte mit einer Entfeuchtungskapazität von bis zu 10 Litern pro Tag."
-      },
-      {
-        "slug": "entfeuchtungsleistung-10-20l-24h",
-        "name": "Entfeuchtungsleistung 10-20L/24h",
-        "categoryNameCanonical": "Entfeuchtungsleistung 10-20L/24h",
-        "description": "Standardleistung für die meisten Wohnräume, effektiv bei normaler bis hoher Luftfeuchtigkeit."
-      },
-      {
-        "slug": "entfeuchtungsleistung-ueber-20l-24h",
-        "name": "Entfeuchtungsleistung über 20L/24h",
-        "categoryNameCanonical": "Entfeuchtungsleistung über 20L/24h",
-        "description": "Starke Geräte für anspruchsvolle Aufgaben wie Wäschetrocknung oder feuchte Keller."
-      },
-      {
-        "slug": "wassertank-bis-2-liter",
-        "name": "Wassertank bis 2 Liter",
-        "categoryNameCanonical": "Wassertank bis 2 Liter",
-        "description": "Kleine und kompakte Geräte, die häufigeres Entleeren erfordern."
-      },
-      {
-        "slug": "wassertank-2-5-liter",
-        "name": "Wassertank 2-5 Liter",
-        "categoryNameCanonical": "Wassertank 2-5 Liter",
-        "description": "Standardgröße für die meisten Haushaltsgeräte mit ausgewogener Leistung und Entleerungsintervall."
-      },
-      {
-        "slug": "wassertank-ueber-5-liter",
-        "name": "Wassertank über 5 Liter",
-        "categoryNameCanonical": "Wassertank über 5 Liter",
-        "description": "Große Tanks für langen, unterbrechungsfreien Betrieb, oft bei Bautrocknern zu finden."
+        "slug": "kunststoff-espressomaschinen",
+        "name": "Kunststoff Espressomaschinen",
+        "categoryNameCanonical": "Kunststoff Espressomaschinen",
+        "description": "Preisgünstigere und oft in verschiedenen Farben erhältliche Espressomaschinen."
       }
     ],
     "level": 0,
     "parentCategoryId": null
   },
   {
-    "slug": "fuer-kleine-raeume-bis-15-qm",
-    "name": "Für kleine Räume (bis 15 m²)",
-    "categoryNameCanonical": "Für kleine Räume (bis 15 m²)",
-    "description": "Kompakte Luftentfeuchter für Badezimmer, kleine Schlafzimmer oder Büros.",
+    "slug": "edelstahl-espressomaschinen",
+    "name": "Edelstahl Espressomaschinen",
+    "categoryNameCanonical": "Edelstahl Espressomaschinen",
+    "description": "Robuste, langlebige und hygienische Espressomaschinen mit einem klassischen, professionellen Look.",
     "level": 1
   },
   {
-    "slug": "fuer-mittelgrosse-raeume-15-30-qm",
-    "name": "Für mittelgroße Räume (15-30 m²)",
-    "categoryNameCanonical": "Für mittelgroße Räume (15-30 m²)",
-    "description": "Allrounder für Wohnzimmer, größere Schlafzimmer oder Hobbyräume.",
+    "slug": "aluminium-espressomaschinen",
+    "name": "Aluminium Espressomaschinen",
+    "categoryNameCanonical": "Aluminium Espressomaschinen",
+    "description": "Leichte und dennoch stabile Espressomaschinen, oft in modernen Designs erhältlich.",
     "level": 1
   },
   {
-    "slug": "fuer-grosse-raeume-30-50-qm",
-    "name": "Für große Räume (30-50 m²)",
-    "categoryNameCanonical": "Für große Räume (30-50 m²)",
-    "description": "Leistungsstarke Geräte für offene Wohnbereiche, große Keller oder kleine Wohnungen.",
+    "slug": "chrom-espressomaschinen",
+    "name": "Chrom Espressomaschinen",
+    "categoryNameCanonical": "Chrom Espressomaschinen",
+    "description": "Espressomaschinen mit hochglanzpolierter Chromoberfläche für einen eleganten Retro-Look.",
     "level": 1
   },
   {
-    "slug": "fuer-sehr-grosse-raeume-ueber-50-qm",
-    "name": "Für sehr große Räume (über 50 m²)",
-    "categoryNameCanonical": "Für sehr große Räume (über 50 m²)",
-    "description": "Hochleistungsentfeuchter für Werkstätten, Lagerhallen oder ganze Etagen.",
-    "level": 1
-  },
-  {
-    "slug": "entfeuchtungsleistung-bis-10l-24h",
-    "name": "Entfeuchtungsleistung bis 10L/24h",
-    "categoryNameCanonical": "Entfeuchtungsleistung bis 10L/24h",
-    "description": "Geräte mit einer Entfeuchtungskapazität von bis zu 10 Litern pro Tag.",
-    "level": 1
-  },
-  {
-    "slug": "entfeuchtungsleistung-10-20l-24h",
-    "name": "Entfeuchtungsleistung 10-20L/24h",
-    "categoryNameCanonical": "Entfeuchtungsleistung 10-20L/24h",
-    "description": "Standardleistung für die meisten Wohnräume, effektiv bei normaler bis hoher Luftfeuchtigkeit.",
-    "level": 1
-  },
-  {
-    "slug": "entfeuchtungsleistung-ueber-20l-24h",
-    "name": "Entfeuchtungsleistung über 20L/24h",
-    "categoryNameCanonical": "Entfeuchtungsleistung über 20L/24h",
-    "description": "Starke Geräte für anspruchsvolle Aufgaben wie Wäschetrocknung oder feuchte Keller.",
-    "level": 1
-  },
-  {
-    "slug": "wassertank-bis-2-liter",
-    "name": "Wassertank bis 2 Liter",
-    "categoryNameCanonical": "Wassertank bis 2 Liter",
-    "description": "Kleine und kompakte Geräte, die häufigeres Entleeren erfordern.",
-    "level": 1
-  },
-  {
-    "slug": "wassertank-2-5-liter",
-    "name": "Wassertank 2-5 Liter",
-    "categoryNameCanonical": "Wassertank 2-5 Liter",
-    "description": "Standardgröße für die meisten Haushaltsgeräte mit ausgewogener Leistung und Entleerungsintervall.",
-    "level": 1
-  },
-  {
-    "slug": "wassertank-ueber-5-liter",
-    "name": "Wassertank über 5 Liter",
-    "categoryNameCanonical": "Wassertank über 5 Liter",
-    "description": "Große Tanks für langen, unterbrechungsfreien Betrieb, oft bei Bautrocknern zu finden.",
+    "slug": "kunststoff-espressomaschinen",
+    "name": "Kunststoff Espressomaschinen",
+    "categoryNameCanonical": "Kunststoff Espressomaschinen",
+    "description": "Preisgünstigere und oft in verschiedenen Farben erhältliche Espressomaschinen.",
     "level": 1
   },
   {
     "slug": "nach-preis",
     "name": "Nach Preis",
     "categoryNameCanonical": "Nach Preis",
-    "description": "Finden Sie den passenden Luftentfeuchter für Ihr Budget in verschiedenen Preisklassen.",
+    "description": "Finden Sie eine Espressomaschine, die zu Ihrem Budget passt, von Einsteigermodellen bis hin zu Premiumgeräten.",
     "subcategories": [
       {
-        "slug": "luftentfeuchter-unter-50-euro",
-        "name": "Luftentfeuchter unter 50€",
-        "categoryNameCanonical": "Luftentfeuchter unter 50€",
-        "description": "Entdecken Sie günstige Einstiegsmodelle und chemische Luftentfeuchter auf Granulatbasis.",
+        "slug": "espressomaschine-unter-100-euro",
+        "name": "Espressomaschine unter 100€",
+        "categoryNameCanonical": "Espressomaschine unter 100€",
+        "description": "Entdecken Sie günstige Einsteigermodelle und einfache Espressokocher.",
         "priceRange": {
           "lowPrice": 0,
-          "highPrice": 5000
-        }
-      },
-      {
-        "slug": "luftentfeuchter-50-100-euro",
-        "name": "Luftentfeuchter 50€-100€",
-        "categoryNameCanonical": "Luftentfeuchter 50€-100€",
-        "description": "Finden Sie kompakte Peltier-Entfeuchter und kleinere Kondensationsgeräte für einzelne Räume.",
-        "priceRange": {
-          "lowPrice": 5000,
           "highPrice": 10000
         }
       },
       {
-        "slug": "luftentfeuchter-100-200-euro",
-        "name": "Luftentfeuchter 100€-200€",
-        "categoryNameCanonical": "Luftentfeuchter 100€-200€",
-        "description": "Die beliebteste Preisklasse für leistungsstarke und vielseitige Luftentfeuchter für den Hausgebrauch.",
+        "slug": "espressomaschine-100-euro-250-euro",
+        "name": "Espressomaschine 100€-250€",
+        "categoryNameCanonical": "Espressomaschine 100€-250€",
+        "description": "Solide Siebträgermaschinen und Kapselsysteme im mittleren Preissegment.",
         "priceRange": {
           "lowPrice": 10000,
-          "highPrice": 20000
+          "highPrice": 25000
         }
       },
       {
-        "slug": "luftentfeuchter-200-400-euro",
-        "name": "Luftentfeuchter 200€-400€",
-        "categoryNameCanonical": "Luftentfeuchter 200€-400€",
-        "description": "Hochwertige Geräte mit starker Leistung, Smart-Funktionen und für große Räume.",
+        "slug": "espressomaschine-250-euro-500-euro",
+        "name": "Espressomaschine 250€-500€",
+        "categoryNameCanonical": "Espressomaschine 250€-500€",
+        "description": "Hochwertige Siebträger und kompakte Kaffeevollautomaten für anspruchsvolle Genießer.",
         "priceRange": {
-          "lowPrice": 20000,
-          "highPrice": 40000
+          "lowPrice": 25000,
+          "highPrice": 50000
         }
       },
       {
-        "slug": "luftentfeuchter-400-700-euro",
-        "name": "Luftentfeuchter 400€-700€",
-        "categoryNameCanonical": "Luftentfeuchter 400€-700€",
-        "description": "Premium-Modelle und semiprofessionelle Adsorptionstrockner für anspruchsvolle Bedingungen.",
+        "slug": "espressomaschine-500-euro-1000-euro",
+        "name": "Espressomaschine 500€-1000€",
+        "categoryNameCanonical": "Espressomaschine 500€-1000€",
+        "description": "Premium-Kaffeevollautomaten und semiprofessionelle Siebträgermaschinen.",
         "priceRange": {
-          "lowPrice": 40000,
-          "highPrice": 70000
+          "lowPrice": 50000,
+          "highPrice": 100000
         }
       },
       {
-        "slug": "luftentfeuchter-ueber-700-euro",
-        "name": "Luftentfeuchter über 700€",
-        "categoryNameCanonical": "Luftentfeuchter über 700€",
-        "description": "Professionelle Bautrockner und Industrie-Luftentfeuchter für maximale Leistung.",
+        "slug": "espressomaschine-1000-euro-2000-euro",
+        "name": "Espressomaschine 1000€-2000€",
+        "categoryNameCanonical": "Espressomaschine 1000€-2000€",
+        "description": "High-End-Geräte mit Dualboiler, PID-Steuerung und professionellen Features.",
         "priceRange": {
-          "lowPrice": 70000,
+          "lowPrice": 100000,
+          "highPrice": 200000
+        }
+      },
+      {
+        "slug": "espressomaschine-ueber-2000-euro",
+        "name": "Espressomaschine über 2000€",
+        "categoryNameCanonical": "Espressomaschine über 2000€",
+        "description": "Luxus- und Gastronomie-Espressomaschinen für höchste Ansprüche und gewerblichen Einsatz.",
+        "priceRange": {
+          "lowPrice": 200000,
           "highPrice": null
         }
       }
@@ -360,67 +321,67 @@
     "parentCategoryId": null
   },
   {
-    "slug": "luftentfeuchter-unter-50-euro",
-    "name": "Luftentfeuchter unter 50€",
-    "categoryNameCanonical": "Luftentfeuchter unter 50€",
-    "description": "Entdecken Sie günstige Einstiegsmodelle und chemische Luftentfeuchter auf Granulatbasis.",
+    "slug": "espressomaschine-unter-100-euro",
+    "name": "Espressomaschine unter 100€",
+    "categoryNameCanonical": "Espressomaschine unter 100€",
+    "description": "Entdecken Sie günstige Einsteigermodelle und einfache Espressokocher.",
     "priceRange": {
       "lowPrice": 0,
-      "highPrice": 5000
-    },
-    "level": 1
-  },
-  {
-    "slug": "luftentfeuchter-50-100-euro",
-    "name": "Luftentfeuchter 50€-100€",
-    "categoryNameCanonical": "Luftentfeuchter 50€-100€",
-    "description": "Finden Sie kompakte Peltier-Entfeuchter und kleinere Kondensationsgeräte für einzelne Räume.",
-    "priceRange": {
-      "lowPrice": 5000,
       "highPrice": 10000
     },
     "level": 1
   },
   {
-    "slug": "luftentfeuchter-100-200-euro",
-    "name": "Luftentfeuchter 100€-200€",
-    "categoryNameCanonical": "Luftentfeuchter 100€-200€",
-    "description": "Die beliebteste Preisklasse für leistungsstarke und vielseitige Luftentfeuchter für den Hausgebrauch.",
+    "slug": "espressomaschine-100-euro-250-euro",
+    "name": "Espressomaschine 100€-250€",
+    "categoryNameCanonical": "Espressomaschine 100€-250€",
+    "description": "Solide Siebträgermaschinen und Kapselsysteme im mittleren Preissegment.",
     "priceRange": {
       "lowPrice": 10000,
-      "highPrice": 20000
+      "highPrice": 25000
     },
     "level": 1
   },
   {
-    "slug": "luftentfeuchter-200-400-euro",
-    "name": "Luftentfeuchter 200€-400€",
-    "categoryNameCanonical": "Luftentfeuchter 200€-400€",
-    "description": "Hochwertige Geräte mit starker Leistung, Smart-Funktionen und für große Räume.",
+    "slug": "espressomaschine-250-euro-500-euro",
+    "name": "Espressomaschine 250€-500€",
+    "categoryNameCanonical": "Espressomaschine 250€-500€",
+    "description": "Hochwertige Siebträger und kompakte Kaffeevollautomaten für anspruchsvolle Genießer.",
     "priceRange": {
-      "lowPrice": 20000,
-      "highPrice": 40000
+      "lowPrice": 25000,
+      "highPrice": 50000
     },
     "level": 1
   },
   {
-    "slug": "luftentfeuchter-400-700-euro",
-    "name": "Luftentfeuchter 400€-700€",
-    "categoryNameCanonical": "Luftentfeuchter 400€-700€",
-    "description": "Premium-Modelle und semiprofessionelle Adsorptionstrockner für anspruchsvolle Bedingungen.",
+    "slug": "espressomaschine-500-euro-1000-euro",
+    "name": "Espressomaschine 500€-1000€",
+    "categoryNameCanonical": "Espressomaschine 500€-1000€",
+    "description": "Premium-Kaffeevollautomaten und semiprofessionelle Siebträgermaschinen.",
     "priceRange": {
-      "lowPrice": 40000,
-      "highPrice": 70000
+      "lowPrice": 50000,
+      "highPrice": 100000
     },
     "level": 1
   },
   {
-    "slug": "luftentfeuchter-ueber-700-euro",
-    "name": "Luftentfeuchter über 700€",
-    "categoryNameCanonical": "Luftentfeuchter über 700€",
-    "description": "Professionelle Bautrockner und Industrie-Luftentfeuchter für maximale Leistung.",
+    "slug": "espressomaschine-1000-euro-2000-euro",
+    "name": "Espressomaschine 1000€-2000€",
+    "categoryNameCanonical": "Espressomaschine 1000€-2000€",
+    "description": "High-End-Geräte mit Dualboiler, PID-Steuerung und professionellen Features.",
     "priceRange": {
-      "lowPrice": 70000,
+      "lowPrice": 100000,
+      "highPrice": 200000
+    },
+    "level": 1
+  },
+  {
+    "slug": "espressomaschine-ueber-2000-euro",
+    "name": "Espressomaschine über 2000€",
+    "categoryNameCanonical": "Espressomaschine über 2000€",
+    "description": "Luxus- und Gastronomie-Espressomaschinen für höchste Ansprüche und gewerblichen Einsatz.",
+    "priceRange": {
+      "lowPrice": 200000,
       "highPrice": null
     },
     "level": 1
@@ -429,635 +390,583 @@
     "slug": "nach-funktionen",
     "name": "Nach Funktionen",
     "categoryNameCanonical": "Nach Funktionen",
-    "description": "Suchen Sie gezielt nach Luftentfeuchtern mit smarten Eigenschaften, speziellen Modi oder Komfortfunktionen.",
+    "description": "Wählen Sie Ihre Espressomaschine nach spezifischen Merkmalen wie integriertem Mahlwerk oder Touch-Display.",
     "subcategories": [
       {
-        "slug": "smarte-luftentfeuchter-wlan-app",
-        "name": "Smarte Luftentfeuchter (WLAN & App-Steuerung)",
-        "categoryNameCanonical": "Smarte Luftentfeuchter (WLAN & App-Steuerung)",
-        "description": "Steuern und überwachen Sie Ihren Luftentfeuchter bequem per Smartphone-App, auch von unterwegs."
+        "slug": "espressomaschinen-mit-integriertem-mahlwerk",
+        "name": "Espressomaschinen mit integriertem Mahlwerk",
+        "categoryNameCanonical": "Espressomaschinen mit integriertem Mahlwerk",
+        "description": "Genießen Sie maximal frischen Espresso mit Maschinen, die die Bohnen direkt vor dem Brühen mahlen."
       },
       {
-        "slug": "mit-digitalem-display-hygrostat",
-        "name": "Mit digitalem Display & Hygrostat",
-        "categoryNameCanonical": "Mit digitalem Display & Hygrostat",
-        "description": "Geräte mit präziser Steuerung zur Einstellung der gewünschten Zielluftfeuchtigkeit."
+        "slug": "espressomaschinen-mit-milchaufschaeumer",
+        "name": "Espressomaschinen mit Milchaufschäumer",
+        "categoryNameCanonical": "Espressomaschinen mit Milchaufschäumer",
+        "description": "Für die Zubereitung von Cappuccino, Latte Macchiato und anderen Milchkaffeespezialitäten."
       },
       {
-        "slug": "mit-timer-zeitsteuerung",
-        "name": "Mit Timer & Zeitsteuerung",
-        "categoryNameCanonical": "Mit Timer & Zeitsteuerung",
-        "description": "Programmieren Sie die Betriebszeiten Ihres Geräts für mehr Komfort und Energieeffizienz."
+        "slug": "espressomaschinen-mit-touch-display",
+        "name": "Espressomaschinen mit Touch-Display",
+        "categoryNameCanonical": "Espressomaschinen mit Touch-Display",
+        "description": "Moderne Maschinen mit intuitiver Bedienung über ein Touchscreen-Display."
       },
       {
-        "slug": "mit-automatischer-abschaltung-auto-off",
-        "name": "Mit automatischer Abschaltung (Auto-Off)",
-        "categoryNameCanonical": "Mit automatischer Abschaltung (Auto-Off)",
-        "description": "Sichere Geräte, die sich automatisch abschalten, wenn der Wassertank voll ist."
+        "slug": "programmierbare-espressomaschinen",
+        "name": "Programmierbare Espressomaschinen",
+        "categoryNameCanonical": "Programmierbare Espressomaschinen",
+        "description": "Speichern Sie Ihre Lieblingseinstellungen für Kaffeemenge, Temperatur und Stärke."
       },
       {
-        "slug": "mit-permanentem-wasserablauf-schlauchanschluss",
-        "name": "Mit permanentem Wasserablauf (Schlauchanschluss)",
-        "categoryNameCanonical": "Mit permanentem Wasserablauf (Schlauchanschluss)",
-        "description": "Für den Dauerbetrieb ohne Entleeren des Tanks, ideal für Keller oder Ferienwohnungen."
+        "slug": "digitale-espressomaschinen",
+        "name": "Digitale Espressomaschinen",
+        "categoryNameCanonical": "Digitale Espressomaschinen",
+        "description": "Geräte mit digitaler Anzeige für präzise Kontrolle über den Brühvorgang."
       },
       {
-        "slug": "mit-waeschetrocknungsfunktion",
-        "name": "Mit Wäschetrocknungsfunktion",
-        "categoryNameCanonical": "Mit Wäschetrocknungsfunktion",
-        "description": "Spezielle Modi mit starkem Luftstrom zur schnellen und schonenden Trocknung von Wäsche in Innenräumen."
+        "slug": "analoge-espressomaschinen",
+        "name": "Analoge Espressomaschinen",
+        "categoryNameCanonical": "Analoge Espressomaschinen",
+        "description": "Klassische Maschinen mit analogen Manometern und Schaltern für ein traditionelles Erlebnis."
       },
       {
-        "slug": "besonders-leise-luftentfeuchter",
-        "name": "Besonders leise Luftentfeuchter",
-        "categoryNameCanonical": "Besonders leise Luftentfeuchter",
-        "description": "Geräuscharme Modelle für den ungestörten Einsatz im Schlafzimmer oder Büro."
-      },
-      {
-        "slug": "akkubetriebene-kabellose-luftentfeuchter",
-        "name": "Akkubetriebene & kabellose Luftentfeuchter",
-        "categoryNameCanonical": "Akkubetriebene & kabellose Luftentfeuchter",
-        "description": "Kleine, wiederaufladbare Entfeuchter für den flexiblen Einsatz in Schränken, Autos oder Safes."
-      },
-      {
-        "slug": "mit-luftreinigungsfunktion-hepa-filter",
-        "name": "Mit Luftreinigungsfunktion (HEPA-Filter)",
-        "categoryNameCanonical": "Mit Luftreinigungsfunktion (HEPA-Filter)",
-        "description": "Geräte, die zusätzlich die Luft von Allergenen, Staub und Schadstoffen reinigen."
-      },
-      {
-        "slug": "mit-auto-restart-funktion",
-        "name": "Mit Auto-Restart-Funktion",
-        "categoryNameCanonical": "Mit Auto-Restart-Funktion",
-        "description": "Praktische Funktion, die das Gerät nach einem Stromausfall mit den letzten Einstellungen neu startet."
-      },
-      {
-        "slug": "mit-frostschutz-abtauautomatik",
-        "name": "Mit Frostschutz & Abtauautomatik",
-        "categoryNameCanonical": "Mit Frostschutz & Abtauautomatik",
-        "description": "Wichtig für den Betrieb bei kühlen Temperaturen, um ein Vereisen des Geräts zu verhindern."
+        "slug": "espressomaschinen-mit-dualboiler",
+        "name": "Espressomaschinen mit Dualboiler",
+        "categoryNameCanonical": "Espressomaschinen mit Dualboiler",
+        "description": "High-End-Maschinen, die gleichzeitig Espresso brühen und Milch aufschäumen können."
       }
     ],
     "level": 0,
     "parentCategoryId": null
   },
   {
-    "slug": "smarte-luftentfeuchter-wlan-app",
-    "name": "Smarte Luftentfeuchter (WLAN & App-Steuerung)",
-    "categoryNameCanonical": "Smarte Luftentfeuchter (WLAN & App-Steuerung)",
-    "description": "Steuern und überwachen Sie Ihren Luftentfeuchter bequem per Smartphone-App, auch von unterwegs.",
+    "slug": "espressomaschinen-mit-integriertem-mahlwerk",
+    "name": "Espressomaschinen mit integriertem Mahlwerk",
+    "categoryNameCanonical": "Espressomaschinen mit integriertem Mahlwerk",
+    "description": "Genießen Sie maximal frischen Espresso mit Maschinen, die die Bohnen direkt vor dem Brühen mahlen.",
     "level": 1
   },
   {
-    "slug": "mit-digitalem-display-hygrostat",
-    "name": "Mit digitalem Display & Hygrostat",
-    "categoryNameCanonical": "Mit digitalem Display & Hygrostat",
-    "description": "Geräte mit präziser Steuerung zur Einstellung der gewünschten Zielluftfeuchtigkeit.",
+    "slug": "espressomaschinen-mit-milchaufschaeumer",
+    "name": "Espressomaschinen mit Milchaufschäumer",
+    "categoryNameCanonical": "Espressomaschinen mit Milchaufschäumer",
+    "description": "Für die Zubereitung von Cappuccino, Latte Macchiato und anderen Milchkaffeespezialitäten.",
     "level": 1
   },
   {
-    "slug": "mit-timer-zeitsteuerung",
-    "name": "Mit Timer & Zeitsteuerung",
-    "categoryNameCanonical": "Mit Timer & Zeitsteuerung",
-    "description": "Programmieren Sie die Betriebszeiten Ihres Geräts für mehr Komfort und Energieeffizienz.",
+    "slug": "espressomaschinen-mit-touch-display",
+    "name": "Espressomaschinen mit Touch-Display",
+    "categoryNameCanonical": "Espressomaschinen mit Touch-Display",
+    "description": "Moderne Maschinen mit intuitiver Bedienung über ein Touchscreen-Display.",
     "level": 1
   },
   {
-    "slug": "mit-automatischer-abschaltung-auto-off",
-    "name": "Mit automatischer Abschaltung (Auto-Off)",
-    "categoryNameCanonical": "Mit automatischer Abschaltung (Auto-Off)",
-    "description": "Sichere Geräte, die sich automatisch abschalten, wenn der Wassertank voll ist.",
+    "slug": "programmierbare-espressomaschinen",
+    "name": "Programmierbare Espressomaschinen",
+    "categoryNameCanonical": "Programmierbare Espressomaschinen",
+    "description": "Speichern Sie Ihre Lieblingseinstellungen für Kaffeemenge, Temperatur und Stärke.",
     "level": 1
   },
   {
-    "slug": "mit-permanentem-wasserablauf-schlauchanschluss",
-    "name": "Mit permanentem Wasserablauf (Schlauchanschluss)",
-    "categoryNameCanonical": "Mit permanentem Wasserablauf (Schlauchanschluss)",
-    "description": "Für den Dauerbetrieb ohne Entleeren des Tanks, ideal für Keller oder Ferienwohnungen.",
+    "slug": "digitale-espressomaschinen",
+    "name": "Digitale Espressomaschinen",
+    "categoryNameCanonical": "Digitale Espressomaschinen",
+    "description": "Geräte mit digitaler Anzeige für präzise Kontrolle über den Brühvorgang.",
     "level": 1
   },
   {
-    "slug": "mit-waeschetrocknungsfunktion",
-    "name": "Mit Wäschetrocknungsfunktion",
-    "categoryNameCanonical": "Mit Wäschetrocknungsfunktion",
-    "description": "Spezielle Modi mit starkem Luftstrom zur schnellen und schonenden Trocknung von Wäsche in Innenräumen.",
+    "slug": "analoge-espressomaschinen",
+    "name": "Analoge Espressomaschinen",
+    "categoryNameCanonical": "Analoge Espressomaschinen",
+    "description": "Klassische Maschinen mit analogen Manometern und Schaltern für ein traditionelles Erlebnis.",
     "level": 1
   },
   {
-    "slug": "besonders-leise-luftentfeuchter",
-    "name": "Besonders leise Luftentfeuchter",
-    "categoryNameCanonical": "Besonders leise Luftentfeuchter",
-    "description": "Geräuscharme Modelle für den ungestörten Einsatz im Schlafzimmer oder Büro.",
-    "level": 1
-  },
-  {
-    "slug": "akkubetriebene-kabellose-luftentfeuchter",
-    "name": "Akkubetriebene & kabellose Luftentfeuchter",
-    "categoryNameCanonical": "Akkubetriebene & kabellose Luftentfeuchter",
-    "description": "Kleine, wiederaufladbare Entfeuchter für den flexiblen Einsatz in Schränken, Autos oder Safes.",
-    "level": 1
-  },
-  {
-    "slug": "mit-luftreinigungsfunktion-hepa-filter",
-    "name": "Mit Luftreinigungsfunktion (HEPA-Filter)",
-    "categoryNameCanonical": "Mit Luftreinigungsfunktion (HEPA-Filter)",
-    "description": "Geräte, die zusätzlich die Luft von Allergenen, Staub und Schadstoffen reinigen.",
-    "level": 1
-  },
-  {
-    "slug": "mit-auto-restart-funktion",
-    "name": "Mit Auto-Restart-Funktion",
-    "categoryNameCanonical": "Mit Auto-Restart-Funktion",
-    "description": "Praktische Funktion, die das Gerät nach einem Stromausfall mit den letzten Einstellungen neu startet.",
-    "level": 1
-  },
-  {
-    "slug": "mit-frostschutz-abtauautomatik",
-    "name": "Mit Frostschutz & Abtauautomatik",
-    "categoryNameCanonical": "Mit Frostschutz & Abtauautomatik",
-    "description": "Wichtig für den Betrieb bei kühlen Temperaturen, um ein Vereisen des Geräts zu verhindern.",
+    "slug": "espressomaschinen-mit-dualboiler",
+    "name": "Espressomaschinen mit Dualboiler",
+    "categoryNameCanonical": "Espressomaschinen mit Dualboiler",
+    "description": "High-End-Maschinen, die gleichzeitig Espresso brühen und Milch aufschäumen können.",
     "level": 1
   },
   {
     "slug": "nach-marke",
     "name": "Nach Marke",
     "categoryNameCanonical": "Nach Marke",
-    "description": "Stöbern Sie durch das Sortiment an Luftentfeuchtern von führenden und beliebten Herstellern.",
+    "description": "Entdecken Sie Espressomaschinen von führenden und beliebten Herstellern.",
     "subcategories": [
       {
-        "slug": "philips-luftentfeuchter",
-        "name": "Philips Luftentfeuchter",
-        "categoryNameCanonical": "Philips Luftentfeuchter",
-        "description": "Entdecken Sie hochwertige Kombigeräte von Philips, die Entfeuchtung und Luftreinigung vereinen."
+        "slug": "philips-espressomaschine",
+        "name": "Philips Espressomaschine",
+        "categoryNameCanonical": "Philips Espressomaschine",
+        "description": "Entdecken Sie die Vielfalt der Philips Kaffeevollautomaten und Espressomaschinen."
       },
       {
-        "slug": "bosch-luftentfeuchter",
-        "name": "Bosch Luftentfeuchter",
-        "categoryNameCanonical": "Bosch Luftentfeuchter",
-        "description": "Finden Sie robuste und zuverlässige Bautrockner und professionelle Entfeuchter von Bosch."
+        "slug": "ninja-espressomaschine",
+        "name": "Ninja Espressomaschine",
+        "categoryNameCanonical": "Ninja Espressomaschine",
+        "description": "Innovative Kaffeemaschinen von Ninja für vielseitigen Kaffeegenuss."
       },
       {
-        "slug": "comfee-luftentfeuchter",
-        "name": "Comfee Luftentfeuchter",
-        "categoryNameCanonical": "Comfee Luftentfeuchter",
-        "description": "Beliebte und preiswerte Luftentfeuchter für den Hausgebrauch mit gutem Preis-Leistungs-Verhältnis."
+        "slug": "bosch-espressomaschine",
+        "name": "Bosch Espressomaschine",
+        "categoryNameCanonical": "Bosch Espressomaschine",
+        "description": "Zuverlässige und hochwertige Kaffeevollautomaten und Espressomaschinen von Bosch."
       },
       {
-        "slug": "trotec-luftentfeuchter",
-        "name": "Trotec Luftentfeuchter",
-        "categoryNameCanonical": "Trotec Luftentfeuchter",
-        "description": "Große Auswahl vom Spezialisten, von kompakten Heimgeräten bis zu professionellen Bautrocknern."
+        "slug": "wmf-espressomaschine",
+        "name": "Wmf Espressomaschine",
+        "categoryNameCanonical": "Wmf Espressomaschine",
+        "description": "Premium-Espressomaschinen und Kaffeevollautomaten in elegantem Design von WMF."
       },
       {
-        "slug": "beurer-luftentfeuchter",
-        "name": "Beurer Luftentfeuchter",
-        "categoryNameCanonical": "Beurer Luftentfeuchter",
-        "description": "Gesundheits- und Wohlfühlgeräte von Beurer, oft in Kombination mit Luftreinigungsfunktionen."
+        "slug": "delonghi-espressomaschine",
+        "name": "De'Longhi Espressomaschine",
+        "categoryNameCanonical": "De'Longhi Espressomaschine",
+        "description": "Italienische Kaffeekultur mit den beliebten Siebträgermaschinen und Vollautomaten von De'Longhi."
       },
       {
-        "slug": "suntec-wellness-luftentfeuchter",
-        "name": "Suntec Wellness Luftentfeuchter",
-        "categoryNameCanonical": "Suntec Wellness Luftentfeuchter",
-        "description": "Vielseitige Klimageräte der 'DryFix'-Serie für ein angenehmes Raumklima."
+        "slug": "gaggia-espressomaschine",
+        "name": "Gaggia Espressomaschine",
+        "categoryNameCanonical": "Gaggia Espressomaschine",
+        "description": "Tradition und Innovation von Gaggia, einem der Pioniere der Espressomaschine."
       },
       {
-        "slug": "aktobis-luftentfeuchter",
-        "name": "Aktobis (WDH) Luftentfeuchter",
-        "categoryNameCanonical": "Aktobis (WDH) Luftentfeuchter",
-        "description": "Leistungsstarke und langlebige Geräte, bekannt für ihre hohe Qualität und Effizienz."
+        "slug": "breville-espressomaschine",
+        "name": "Breville Espressomaschine",
+        "categoryNameCanonical": "Breville Espressomaschine",
+        "description": "Professionelle Ergebnisse für zu Hause mit den hochwertigen Siebträgermaschinen von Breville."
       },
       {
-        "slug": "probreeze-luftentfeuchter",
-        "name": "ProBreeze Luftentfeuchter",
-        "categoryNameCanonical": "ProBreeze Luftentfeuchter",
-        "description": "Führende Marke für kompakte und energieeffiziente Peltier- und Kompressor-Luftentfeuchter."
+        "slug": "gastroback-espressomaschine",
+        "name": "Gastroback Espressomaschine",
+        "categoryNameCanonical": "Gastroback Espressomaschine",
+        "description": "Semiprofessionelle Espressomaschinen für ambitionierte Heim-Baristas."
       },
       {
-        "slug": "ceresit-luftentfeuchter",
-        "name": "Ceresit Luftentfeuchter (Stop Feuchtigkeit)",
-        "categoryNameCanonical": "Ceresit Luftentfeuchter (Stop Feuchtigkeit)",
-        "description": "Bekannte chemische Raumentfeuchter mit Power-Tabs zur stromlosen Feuchtigkeitskontrolle."
+        "slug": "ecm-espressomaschine",
+        "name": "ECM Espressomaschine",
+        "categoryNameCanonical": "ECM Espressomaschine",
+        "description": "Handgefertigte High-End-Siebträgermaschinen aus Deutschland für höchste Ansprüche."
       },
       {
-        "slug": "uhu-luftentfeuchter",
-        "name": "UHU Luftentfeuchter",
-        "categoryNameCanonical": "UHU Luftentfeuchter",
-        "description": "Zuverlässige und effektive Granulat-Entfeuchter für kleine bis mittelgroße Räume."
+        "slug": "ascaso-espressomaschine",
+        "name": "Ascaso Espressomaschine",
+        "categoryNameCanonical": "Ascaso Espressomaschine",
+        "description": "Designorientierte und farbenfrohe Espressomaschinen aus Barcelona."
+      },
+      {
+        "slug": "ariete-espressomaschine",
+        "name": "Ariete Espressomaschine",
+        "categoryNameCanonical": "Ariete Espressomaschine",
+        "description": "Espressomaschinen im markanten Retro-Design von der italienischen Marke Ariete."
+      },
+      {
+        "slug": "bialetti-espressomaschine",
+        "name": "Bialetti Espressomaschine",
+        "categoryNameCanonical": "Bialetti Espressomaschine",
+        "description": "Klassische Espressokocher und elektrische Mokkamaschinen vom Erfinder der Moka Express."
       }
     ],
     "level": 0,
     "parentCategoryId": null
   },
   {
-    "slug": "philips-luftentfeuchter",
-    "name": "Philips Luftentfeuchter",
-    "categoryNameCanonical": "Philips Luftentfeuchter",
-    "description": "Entdecken Sie hochwertige Kombigeräte von Philips, die Entfeuchtung und Luftreinigung vereinen.",
+    "slug": "philips-espressomaschine",
+    "name": "Philips Espressomaschine",
+    "categoryNameCanonical": "Philips Espressomaschine",
+    "description": "Entdecken Sie die Vielfalt der Philips Kaffeevollautomaten und Espressomaschinen.",
     "level": 1
   },
   {
-    "slug": "bosch-luftentfeuchter",
-    "name": "Bosch Luftentfeuchter",
-    "categoryNameCanonical": "Bosch Luftentfeuchter",
-    "description": "Finden Sie robuste und zuverlässige Bautrockner und professionelle Entfeuchter von Bosch.",
+    "slug": "ninja-espressomaschine",
+    "name": "Ninja Espressomaschine",
+    "categoryNameCanonical": "Ninja Espressomaschine",
+    "description": "Innovative Kaffeemaschinen von Ninja für vielseitigen Kaffeegenuss.",
     "level": 1
   },
   {
-    "slug": "comfee-luftentfeuchter",
-    "name": "Comfee Luftentfeuchter",
-    "categoryNameCanonical": "Comfee Luftentfeuchter",
-    "description": "Beliebte und preiswerte Luftentfeuchter für den Hausgebrauch mit gutem Preis-Leistungs-Verhältnis.",
+    "slug": "bosch-espressomaschine",
+    "name": "Bosch Espressomaschine",
+    "categoryNameCanonical": "Bosch Espressomaschine",
+    "description": "Zuverlässige und hochwertige Kaffeevollautomaten und Espressomaschinen von Bosch.",
     "level": 1
   },
   {
-    "slug": "trotec-luftentfeuchter",
-    "name": "Trotec Luftentfeuchter",
-    "categoryNameCanonical": "Trotec Luftentfeuchter",
-    "description": "Große Auswahl vom Spezialisten, von kompakten Heimgeräten bis zu professionellen Bautrocknern.",
+    "slug": "wmf-espressomaschine",
+    "name": "Wmf Espressomaschine",
+    "categoryNameCanonical": "Wmf Espressomaschine",
+    "description": "Premium-Espressomaschinen und Kaffeevollautomaten in elegantem Design von WMF.",
     "level": 1
   },
   {
-    "slug": "beurer-luftentfeuchter",
-    "name": "Beurer Luftentfeuchter",
-    "categoryNameCanonical": "Beurer Luftentfeuchter",
-    "description": "Gesundheits- und Wohlfühlgeräte von Beurer, oft in Kombination mit Luftreinigungsfunktionen.",
+    "slug": "delonghi-espressomaschine",
+    "name": "De'Longhi Espressomaschine",
+    "categoryNameCanonical": "De'Longhi Espressomaschine",
+    "description": "Italienische Kaffeekultur mit den beliebten Siebträgermaschinen und Vollautomaten von De'Longhi.",
     "level": 1
   },
   {
-    "slug": "suntec-wellness-luftentfeuchter",
-    "name": "Suntec Wellness Luftentfeuchter",
-    "categoryNameCanonical": "Suntec Wellness Luftentfeuchter",
-    "description": "Vielseitige Klimageräte der 'DryFix'-Serie für ein angenehmes Raumklima.",
+    "slug": "gaggia-espressomaschine",
+    "name": "Gaggia Espressomaschine",
+    "categoryNameCanonical": "Gaggia Espressomaschine",
+    "description": "Tradition und Innovation von Gaggia, einem der Pioniere der Espressomaschine.",
     "level": 1
   },
   {
-    "slug": "aktobis-luftentfeuchter",
-    "name": "Aktobis (WDH) Luftentfeuchter",
-    "categoryNameCanonical": "Aktobis (WDH) Luftentfeuchter",
-    "description": "Leistungsstarke und langlebige Geräte, bekannt für ihre hohe Qualität und Effizienz.",
+    "slug": "breville-espressomaschine",
+    "name": "Breville Espressomaschine",
+    "categoryNameCanonical": "Breville Espressomaschine",
+    "description": "Professionelle Ergebnisse für zu Hause mit den hochwertigen Siebträgermaschinen von Breville.",
     "level": 1
   },
   {
-    "slug": "probreeze-luftentfeuchter",
-    "name": "ProBreeze Luftentfeuchter",
-    "categoryNameCanonical": "ProBreeze Luftentfeuchter",
-    "description": "Führende Marke für kompakte und energieeffiziente Peltier- und Kompressor-Luftentfeuchter.",
+    "slug": "gastroback-espressomaschine",
+    "name": "Gastroback Espressomaschine",
+    "categoryNameCanonical": "Gastroback Espressomaschine",
+    "description": "Semiprofessionelle Espressomaschinen für ambitionierte Heim-Baristas.",
     "level": 1
   },
   {
-    "slug": "ceresit-luftentfeuchter",
-    "name": "Ceresit Luftentfeuchter (Stop Feuchtigkeit)",
-    "categoryNameCanonical": "Ceresit Luftentfeuchter (Stop Feuchtigkeit)",
-    "description": "Bekannte chemische Raumentfeuchter mit Power-Tabs zur stromlosen Feuchtigkeitskontrolle.",
+    "slug": "ecm-espressomaschine",
+    "name": "ECM Espressomaschine",
+    "categoryNameCanonical": "ECM Espressomaschine",
+    "description": "Handgefertigte High-End-Siebträgermaschinen aus Deutschland für höchste Ansprüche.",
     "level": 1
   },
   {
-    "slug": "uhu-luftentfeuchter",
-    "name": "UHU Luftentfeuchter",
-    "categoryNameCanonical": "UHU Luftentfeuchter",
-    "description": "Zuverlässige und effektive Granulat-Entfeuchter für kleine bis mittelgroße Räume.",
+    "slug": "ascaso-espressomaschine",
+    "name": "Ascaso Espressomaschine",
+    "categoryNameCanonical": "Ascaso Espressomaschine",
+    "description": "Designorientierte und farbenfrohe Espressomaschinen aus Barcelona.",
     "level": 1
   },
   {
-    "slug": "nach-farbe",
-    "name": "Nach Farbe",
-    "categoryNameCanonical": "Nach Farbe",
-    "description": "Wählen Sie ein Design, das zu Ihrer Einrichtung passt. Finden Sie Luftentfeuchter in verschiedenen Farben.",
+    "slug": "ariete-espressomaschine",
+    "name": "Ariete Espressomaschine",
+    "categoryNameCanonical": "Ariete Espressomaschine",
+    "description": "Espressomaschinen im markanten Retro-Design von der italienischen Marke Ariete.",
+    "level": 1
+  },
+  {
+    "slug": "bialetti-espressomaschine",
+    "name": "Bialetti Espressomaschine",
+    "categoryNameCanonical": "Bialetti Espressomaschine",
+    "description": "Klassische Espressokocher und elektrische Mokkamaschinen vom Erfinder der Moka Express.",
+    "level": 1
+  },
+  {
+    "slug": "nach-stil",
+    "name": "Nach Stil",
+    "categoryNameCanonical": "Nach Stil",
+    "description": "Finden Sie eine Espressomaschine, die perfekt zu Ihrem Einrichtungsstil und Ihrer Lieblingsfarbe passt.",
     "subcategories": [
       {
-        "slug": "weisse-luftentfeuchter",
-        "name": "Weiße Luftentfeuchter",
-        "categoryNameCanonical": "Weiße Luftentfeuchter",
-        "description": "Klassische und unauffällige weiße Geräte, die sich in jede Umgebung einfügen."
+        "slug": "schwarze-espressomaschinen",
+        "name": "Schwarze Espressomaschinen",
+        "categoryNameCanonical": "Schwarze Espressomaschinen",
+        "description": "Zeitlos elegante schwarze Espressomaschinen, die in jede Küche passen."
       },
       {
-        "slug": "schwarze-luftentfeuchter",
-        "name": "Schwarze Luftentfeuchter",
-        "categoryNameCanonical": "Schwarze Luftentfeuchter",
-        "description": "Moderne und elegante schwarze Modelle als stilvoller Akzent in Ihrem Zuhause."
+        "slug": "weisse-espressomaschinen",
+        "name": "Weiße Espressomaschinen",
+        "categoryNameCanonical": "Weiße Espressomaschinen",
+        "description": "Moderne und helle Espressomaschinen in Weiß für ein klares Küchendesign."
       },
       {
-        "slug": "graue-anthrazit-luftentfeuchter",
-        "name": "Graue & Anthrazit Luftentfeuchter",
-        "categoryNameCanonical": "Graue & Anthrazit Luftentfeuchter",
-        "description": "Zeitlose und schlichte Geräte in Grau- oder Anthrazittönen."
+        "slug": "rote-espressomaschinen",
+        "name": "Rote Espressomaschinen",
+        "categoryNameCanonical": "Rote Espressomaschinen",
+        "description": "Setzen Sie ein farbliches Statement mit einer Espressomaschine in kräftigem Rot."
       },
       {
-        "slug": "silberne-luftentfeuchter",
-        "name": "Silberne Luftentfeuchter",
-        "categoryNameCanonical": "Silberne Luftentfeuchter",
-        "description": "Luftentfeuchter mit silbernen Akzenten oder Gehäusen für einen technischen Look."
+        "slug": "beige-espressomaschinen",
+        "name": "Beige Espressomaschinen",
+        "categoryNameCanonical": "Beige Espressomaschinen",
+        "description": "Espressomaschinen in sanften Beigetönen für eine warme und gemütliche Atmosphäre."
       },
       {
-        "slug": "blaue-luftentfeuchter",
-        "name": "Blaue Luftentfeuchter",
-        "categoryNameCanonical": "Blaue Luftentfeuchter",
-        "description": "Finden Sie Geräte mit blauen Designelementen oder Anzeigen."
+        "slug": "cremefarbene-espressomaschinen",
+        "name": "Cremefarbene Espressomaschinen",
+        "categoryNameCanonical": "Cremefarbene Espressomaschinen",
+        "description": "Elegante Espressomaschinen in Cremefarben, oft im Vintage- oder Retro-Stil."
+      },
+      {
+        "slug": "blaue-espressomaschinen",
+        "name": "Blaue Espressomaschinen",
+        "categoryNameCanonical": "Blaue Espressomaschinen",
+        "description": "Einzigartige Espressomaschinen in verschiedenen Blautönen als Blickfang in Ihrer Küche."
       }
     ],
     "level": 0,
     "parentCategoryId": null
   },
   {
-    "slug": "weisse-luftentfeuchter",
-    "name": "Weiße Luftentfeuchter",
-    "categoryNameCanonical": "Weiße Luftentfeuchter",
-    "description": "Klassische und unauffällige weiße Geräte, die sich in jede Umgebung einfügen.",
+    "slug": "schwarze-espressomaschinen",
+    "name": "Schwarze Espressomaschinen",
+    "categoryNameCanonical": "Schwarze Espressomaschinen",
+    "description": "Zeitlos elegante schwarze Espressomaschinen, die in jede Küche passen.",
     "level": 1
   },
   {
-    "slug": "schwarze-luftentfeuchter",
-    "name": "Schwarze Luftentfeuchter",
-    "categoryNameCanonical": "Schwarze Luftentfeuchter",
-    "description": "Moderne und elegante schwarze Modelle als stilvoller Akzent in Ihrem Zuhause.",
+    "slug": "weisse-espressomaschinen",
+    "name": "Weiße Espressomaschinen",
+    "categoryNameCanonical": "Weiße Espressomaschinen",
+    "description": "Moderne und helle Espressomaschinen in Weiß für ein klares Küchendesign.",
     "level": 1
   },
   {
-    "slug": "graue-anthrazit-luftentfeuchter",
-    "name": "Graue & Anthrazit Luftentfeuchter",
-    "categoryNameCanonical": "Graue & Anthrazit Luftentfeuchter",
-    "description": "Zeitlose und schlichte Geräte in Grau- oder Anthrazittönen.",
+    "slug": "rote-espressomaschinen",
+    "name": "Rote Espressomaschinen",
+    "categoryNameCanonical": "Rote Espressomaschinen",
+    "description": "Setzen Sie ein farbliches Statement mit einer Espressomaschine in kräftigem Rot.",
     "level": 1
   },
   {
-    "slug": "silberne-luftentfeuchter",
-    "name": "Silberne Luftentfeuchter",
-    "categoryNameCanonical": "Silberne Luftentfeuchter",
-    "description": "Luftentfeuchter mit silbernen Akzenten oder Gehäusen für einen technischen Look.",
+    "slug": "beige-espressomaschinen",
+    "name": "Beige Espressomaschinen",
+    "categoryNameCanonical": "Beige Espressomaschinen",
+    "description": "Espressomaschinen in sanften Beigetönen für eine warme und gemütliche Atmosphäre.",
     "level": 1
   },
   {
-    "slug": "blaue-luftentfeuchter",
-    "name": "Blaue Luftentfeuchter",
-    "categoryNameCanonical": "Blaue Luftentfeuchter",
-    "description": "Finden Sie Geräte mit blauen Designelementen oder Anzeigen.",
+    "slug": "cremefarbene-espressomaschinen",
+    "name": "Cremefarbene Espressomaschinen",
+    "categoryNameCanonical": "Cremefarbene Espressomaschinen",
+    "description": "Elegante Espressomaschinen in Cremefarben, oft im Vintage- oder Retro-Stil.",
     "level": 1
   },
   {
-    "slug": "nach-anwendungsbereich",
-    "name": "Nach Anwendungsbereich",
-    "categoryNameCanonical": "Nach Anwendungsbereich",
-    "description": "Finden Sie den idealen Luftentfeuchter für einen bestimmten Raum oder ein spezifisches Problem wie Schimmel.",
+    "slug": "blaue-espressomaschinen",
+    "name": "Blaue Espressomaschinen",
+    "categoryNameCanonical": "Blaue Espressomaschinen",
+    "description": "Einzigartige Espressomaschinen in verschiedenen Blautönen als Blickfang in Ihrer Küche.",
+    "level": 1
+  },
+  {
+    "slug": "nach-verwendung",
+    "name": "Nach Verwendung",
+    "categoryNameCanonical": "Nach Verwendung",
+    "description": "Suchen Sie eine Espressomaschine für einen bestimmten Zweck, ob für zu Hause, das Büro oder die Gastronomie.",
     "subcategories": [
       {
-        "slug": "luftentfeuchter-fuers-badezimmer",
-        "name": "Luftentfeuchter fürs Badezimmer",
-        "categoryNameCanonical": "Luftentfeuchter fürs Badezimmer",
-        "description": "Kompakte und schimmelresistente Geräte zur schnellen Trocknung nach dem Duschen oder Baden."
+        "slug": "espressomaschinen-fuer-zuhause",
+        "name": "Espressomaschinen für Zuhause",
+        "categoryNameCanonical": "Espressomaschinen für Zuhause",
+        "description": "Eine große Auswahl an Maschinen, die für den täglichen Gebrauch im Haushalt konzipiert sind."
       },
       {
-        "slug": "luftentfeuchter-fuer-den-keller",
-        "name": "Luftentfeuchter für den Keller",
-        "categoryNameCanonical": "Luftentfeuchter für den Keller",
-        "description": "Leistungsstarke Geräte, oft mit Schlauchanschluss, zur Bekämpfung von Kellerfeuchte und Modergeruch."
+        "slug": "professionelle-espressomaschinen",
+        "name": "Professionelle Espressomaschinen",
+        "categoryNameCanonical": "Professionelle Espressomaschinen",
+        "description": "Leistungsstarke Maschinen für Baristas und anspruchsvolle Kaffeeliebhaber."
       },
       {
-        "slug": "luftentfeuchter-fuers-schlafzimmer",
-        "name": "Luftentfeuchter fürs Schlafzimmer",
-        "categoryNameCanonical": "Luftentfeuchter fürs Schlafzimmer",
-        "description": "Besonders leise Modelle für ein gesundes und angenehmes Schlafklima."
+        "slug": "gastronomie-espressomaschinen",
+        "name": "Gastronomie Espressomaschinen",
+        "categoryNameCanonical": "Gastronomie Espressomaschinen",
+        "description": "Robuste und leistungsfähige Maschinen für den Einsatz in Cafés, Bars und Restaurants."
       },
       {
-        "slug": "luftentfeuchter-fuer-wohnraeume",
-        "name": "Luftentfeuchter für Wohnräume",
-        "categoryNameCanonical": "Luftentfeuchter für Wohnräume",
-        "description": "Effiziente und stilvolle Geräte zur Regulierung der Luftfeuchtigkeit in Wohn- und Esszimmern."
+        "slug": "espressomaschinen-fuer-das-buero",
+        "name": "Espressomaschinen für das Büro",
+        "categoryNameCanonical": "Espressomaschinen für das Büro",
+        "description": "Zuverlässige und einfach zu bedienende Maschinen für die Kaffeepause mit den Kollegen."
       },
       {
-        "slug": "luftentfeuchter-fuer-garage-werkstatt",
-        "name": "Luftentfeuchter für Garage & Werkstatt",
-        "categoryNameCanonical": "Luftentfeuchter für Garage & Werkstatt",
-        "description": "Robuste Entfeuchter zum Schutz von Werkzeugen und Materialien vor Rost und Feuchtigkeit."
+        "slug": "camping-espressomaschinen",
+        "name": "Camping Espressomaschinen",
+        "categoryNameCanonical": "Camping Espressomaschinen",
+        "description": "Tragbare und oft stromunabhängige Lösungen für frischen Espresso beim Campen und Outdoor-Aktivitäten."
       },
       {
-        "slug": "luftentfeuchter-fuer-auto-wohnmobil-camper",
-        "name": "Luftentfeuchter für Auto, Wohnmobil & Camper",
-        "categoryNameCanonical": "Luftentfeuchter für Auto, Wohnmobil & Camper",
-        "description": "Kleine, oft stromlose Granulat-Kissen oder akkubetriebene Mini-Geräte gegen beschlagene Scheiben."
+        "slug": "espressomaschinen-fuer-das-auto",
+        "name": "Espressomaschinen für das Auto",
+        "categoryNameCanonical": "Espressomaschinen für das Auto",
+        "description": "Kompakte 12V-Espressomaschinen, die über den Zigarettenanzünder betrieben werden können."
       },
       {
-        "slug": "luftentfeuchter-fuer-die-baustelle",
-        "name": "Luftentfeuchter für die Baustelle",
-        "categoryNameCanonical": "Luftentfeuchter für die Baustelle",
-        "description": "Professionelle Bautrockner zur Beschleunigung von Trocknungsprozessen bei Bau- und Renovierungsarbeiten."
-      },
-      {
-        "slug": "luftentfeuchter-fuer-boote-yachten",
-        "name": "Luftentfeuchter für Boote & Yachten",
-        "categoryNameCanonical": "Luftentfeuchter für Boote & Yachten",
-        "description": "Kompakte Adsorptionstrockner, die auch bei Kälte effektiv gegen Feuchtigkeit und Schimmel an Bord wirken."
-      },
-      {
-        "slug": "luftentfeuchter-fuer-schraenke-kleine-raeume",
-        "name": "Luftentfeuchter für Schränke & kleine Räume",
-        "categoryNameCanonical": "Luftentfeuchter für Schränke & kleine Räume",
-        "description": "Passive Granulat-Boxen oder wiederverwendbare Kissen zur Vermeidung von Modergeruch in Kleiderschränken."
-      },
-      {
-        "slug": "luftentfeuchter-gegen-schimmel",
-        "name": "Luftentfeuchter gegen Schimmel",
-        "categoryNameCanonical": "Luftentfeuchter gegen Schimmel",
-        "description": "Finden Sie Geräte zur effektiven Senkung der Luftfeuchtigkeit und zur Vorbeugung von Schimmelbildung."
-      },
-      {
-        "slug": "luftentfeuchter-fuer-allergiker-asthma",
-        "name": "Luftentfeuchter für Allergiker & Asthma",
-        "categoryNameCanonical": "Luftentfeuchter für Allergiker & Asthma",
-        "description": "Geräte, oft mit HEPA-Filtern, die das Wachstum von Milben und Schimmelpilzen reduzieren."
+        "slug": "espressomaschinen-fuer-anfaenger",
+        "name": "Espressomaschinen für Anfänger",
+        "categoryNameCanonical": "Espressomaschinen für Anfänger",
+        "description": "Einfach zu bedienende und preiswerte Modelle für den Einstieg in die Welt des Espressos."
       }
     ],
     "level": 0,
     "parentCategoryId": null
   },
   {
-    "slug": "luftentfeuchter-fuers-badezimmer",
-    "name": "Luftentfeuchter fürs Badezimmer",
-    "categoryNameCanonical": "Luftentfeuchter fürs Badezimmer",
-    "description": "Kompakte und schimmelresistente Geräte zur schnellen Trocknung nach dem Duschen oder Baden.",
+    "slug": "espressomaschinen-fuer-zuhause",
+    "name": "Espressomaschinen für Zuhause",
+    "categoryNameCanonical": "Espressomaschinen für Zuhause",
+    "description": "Eine große Auswahl an Maschinen, die für den täglichen Gebrauch im Haushalt konzipiert sind.",
     "level": 1
   },
   {
-    "slug": "luftentfeuchter-fuer-den-keller",
-    "name": "Luftentfeuchter für den Keller",
-    "categoryNameCanonical": "Luftentfeuchter für den Keller",
-    "description": "Leistungsstarke Geräte, oft mit Schlauchanschluss, zur Bekämpfung von Kellerfeuchte und Modergeruch.",
+    "slug": "professionelle-espressomaschinen",
+    "name": "Professionelle Espressomaschinen",
+    "categoryNameCanonical": "Professionelle Espressomaschinen",
+    "description": "Leistungsstarke Maschinen für Baristas und anspruchsvolle Kaffeeliebhaber.",
     "level": 1
   },
   {
-    "slug": "luftentfeuchter-fuers-schlafzimmer",
-    "name": "Luftentfeuchter fürs Schlafzimmer",
-    "categoryNameCanonical": "Luftentfeuchter fürs Schlafzimmer",
-    "description": "Besonders leise Modelle für ein gesundes und angenehmes Schlafklima.",
+    "slug": "gastronomie-espressomaschinen",
+    "name": "Gastronomie Espressomaschinen",
+    "categoryNameCanonical": "Gastronomie Espressomaschinen",
+    "description": "Robuste und leistungsfähige Maschinen für den Einsatz in Cafés, Bars und Restaurants.",
     "level": 1
   },
   {
-    "slug": "luftentfeuchter-fuer-wohnraeume",
-    "name": "Luftentfeuchter für Wohnräume",
-    "categoryNameCanonical": "Luftentfeuchter für Wohnräume",
-    "description": "Effiziente und stilvolle Geräte zur Regulierung der Luftfeuchtigkeit in Wohn- und Esszimmern.",
+    "slug": "espressomaschinen-fuer-das-buero",
+    "name": "Espressomaschinen für das Büro",
+    "categoryNameCanonical": "Espressomaschinen für das Büro",
+    "description": "Zuverlässige und einfach zu bedienende Maschinen für die Kaffeepause mit den Kollegen.",
     "level": 1
   },
   {
-    "slug": "luftentfeuchter-fuer-garage-werkstatt",
-    "name": "Luftentfeuchter für Garage & Werkstatt",
-    "categoryNameCanonical": "Luftentfeuchter für Garage & Werkstatt",
-    "description": "Robuste Entfeuchter zum Schutz von Werkzeugen und Materialien vor Rost und Feuchtigkeit.",
+    "slug": "camping-espressomaschinen",
+    "name": "Camping Espressomaschinen",
+    "categoryNameCanonical": "Camping Espressomaschinen",
+    "description": "Tragbare und oft stromunabhängige Lösungen für frischen Espresso beim Campen und Outdoor-Aktivitäten.",
     "level": 1
   },
   {
-    "slug": "luftentfeuchter-fuer-auto-wohnmobil-camper",
-    "name": "Luftentfeuchter für Auto, Wohnmobil & Camper",
-    "categoryNameCanonical": "Luftentfeuchter für Auto, Wohnmobil & Camper",
-    "description": "Kleine, oft stromlose Granulat-Kissen oder akkubetriebene Mini-Geräte gegen beschlagene Scheiben.",
+    "slug": "espressomaschinen-fuer-das-auto",
+    "name": "Espressomaschinen für das Auto",
+    "categoryNameCanonical": "Espressomaschinen für das Auto",
+    "description": "Kompakte 12V-Espressomaschinen, die über den Zigarettenanzünder betrieben werden können.",
     "level": 1
   },
   {
-    "slug": "luftentfeuchter-fuer-die-baustelle",
-    "name": "Luftentfeuchter für die Baustelle",
-    "categoryNameCanonical": "Luftentfeuchter für die Baustelle",
-    "description": "Professionelle Bautrockner zur Beschleunigung von Trocknungsprozessen bei Bau- und Renovierungsarbeiten.",
-    "level": 1
-  },
-  {
-    "slug": "luftentfeuchter-fuer-boote-yachten",
-    "name": "Luftentfeuchter für Boote & Yachten",
-    "categoryNameCanonical": "Luftentfeuchter für Boote & Yachten",
-    "description": "Kompakte Adsorptionstrockner, die auch bei Kälte effektiv gegen Feuchtigkeit und Schimmel an Bord wirken.",
-    "level": 1
-  },
-  {
-    "slug": "luftentfeuchter-fuer-schraenke-kleine-raeume",
-    "name": "Luftentfeuchter für Schränke & kleine Räume",
-    "categoryNameCanonical": "Luftentfeuchter für Schränke & kleine Räume",
-    "description": "Passive Granulat-Boxen oder wiederverwendbare Kissen zur Vermeidung von Modergeruch in Kleiderschränken.",
-    "level": 1
-  },
-  {
-    "slug": "luftentfeuchter-gegen-schimmel",
-    "name": "Luftentfeuchter gegen Schimmel",
-    "categoryNameCanonical": "Luftentfeuchter gegen Schimmel",
-    "description": "Finden Sie Geräte zur effektiven Senkung der Luftfeuchtigkeit und zur Vorbeugung von Schimmelbildung.",
-    "level": 1
-  },
-  {
-    "slug": "luftentfeuchter-fuer-allergiker-asthma",
-    "name": "Luftentfeuchter für Allergiker & Asthma",
-    "categoryNameCanonical": "Luftentfeuchter für Allergiker & Asthma",
-    "description": "Geräte, oft mit HEPA-Filtern, die das Wachstum von Milben und Schimmelpilzen reduzieren.",
+    "slug": "espressomaschinen-fuer-anfaenger",
+    "name": "Espressomaschinen für Anfänger",
+    "categoryNameCanonical": "Espressomaschinen für Anfänger",
+    "description": "Einfach zu bedienende und preiswerte Modelle für den Einstieg in die Welt des Espressos.",
     "level": 1
   },
   {
     "slug": "teile-und-zubehoer",
     "name": "Teile und Zubehör",
     "categoryNameCanonical": "Teile und Zubehör",
-    "description": "Finden Sie Ersatzteile, Filter, Schläuche und weiteres Zubehör für Ihren Luftentfeuchter.",
+    "description": "Finden Sie alles, was Sie für Ihre Espressomaschine benötigen, von Ersatzteilen bis hin zu nützlichem Zubehör.",
     "subcategories": [
       {
-        "slug": "ersatzfilter-fuer-luftentfeuchter",
-        "name": "Ersatzfilter für Luftentfeuchter",
-        "categoryNameCanonical": "Ersatzfilter für Luftentfeuchter",
-        "description": "Staub-, HEPA- und Aktivkohlefilter für verschiedene Modelle zur Aufrechterhaltung der Leistung."
+        "slug": "abklopfbehaelter-fuer-espressomaschine",
+        "name": "Abklopfbehälter für Espressomaschine",
+        "categoryNameCanonical": "Abklopfbehälter für Espressomaschine",
+        "description": "Spezielle Behälter zum sauberen und einfachen Entsorgen des Kaffeepucks aus dem Siebträger."
       },
       {
-        "slug": "hepa-filter-fuer-luftentfeuchter",
-        "name": "HEPA-Filter für Luftentfeuchter",
-        "categoryNameCanonical": "HEPA-Filter für Luftentfeuchter",
-        "description": "Hochleistungsfilter für Kombigeräte zur Entfernung von Allergenen und Feinstaub."
+        "slug": "ersatzteile-fuer-espressomaschine",
+        "name": "Ersatzteile für Espressomaschine",
+        "categoryNameCanonical": "Ersatzteile für Espressomaschine",
+        "description": "Finden Sie passende Ersatzteile wie Brühgruppen, Pumpen oder Heizelemente."
       },
       {
-        "slug": "aktivkohlefilter-fuer-luftentfeuchter",
-        "name": "Aktivkohlefilter für Luftentfeuchter",
-        "categoryNameCanonical": "Aktivkohlefilter für Luftentfeuchter",
-        "description": "Spezialfilter zur Neutralisierung von Gerüchen, Gasen und Dämpfen."
+        "slug": "reinigungszubehoer-fuer-espressomaschine",
+        "name": "Reinigungszubehör für Espressomaschine",
+        "categoryNameCanonical": "Reinigungszubehör für Espressomaschine",
+        "description": "Bürsten, Blindsiebe und Reinigungstücher zur Pflege Ihrer Maschine."
       },
       {
-        "slug": "ablaufschlaeuche-fuer-luftentfeuchter",
-        "name": "Ablaufschläuche für Luftentfeuchter",
-        "categoryNameCanonical": "Ablaufschläuche für Luftentfeuchter",
-        "description": "Schläuche in verschiedenen Längen für den Anschluss an den permanenten Wasserablauf."
+        "slug": "entkalker-reiniger-fuer-espressomaschine",
+        "name": "Entkalker & Reiniger für Espressomaschine",
+        "categoryNameCanonical": "Entkalker & Reiniger für Espressomaschine",
+        "description": "Spezielle Entkalkungsmittel und Kaffeefettlöser für eine lange Lebensdauer Ihrer Maschine."
       },
       {
-        "slug": "kondensatpumpen-fuer-luftentfeuchter",
-        "name": "Kondensatpumpen für Luftentfeuchter",
-        "categoryNameCanonical": "Kondensatpumpen für Luftentfeuchter",
-        "description": "Pumpen zum Abtransport des Kondenswassers über größere Höhen oder Distanzen."
+        "slug": "filter-siebe-fuer-espressomaschine",
+        "name": "Filter & Siebe für Espressomaschine",
+        "categoryNameCanonical": "Filter & Siebe für Espressomaschine",
+        "description": "Wasserfilter zur Verbesserung des Geschmacks und verschiedene Siebeinsätze für Ihren Siebträger."
       },
       {
-        "slug": "nachfuellbeutel-tabs-fuer-luftentfeuchter",
-        "name": "Nachfüllbeutel & Tabs für Luftentfeuchter",
-        "categoryNameCanonical": "Nachfüllbeutel & Tabs für Luftentfeuchter",
-        "description": "Ersatz-Tabs und -Beutel für chemische Raumentfeuchter von Marken wie Ceresit oder UHU."
+        "slug": "dichtungen-fuer-espressomaschine",
+        "name": "Dichtungen für Espressomaschine",
+        "categoryNameCanonical": "Dichtungen für Espressomaschine",
+        "description": "Wichtige Verschleißteile wie Brühkopfdichtungen und O-Ringe für verschiedene Modelle."
       },
       {
-        "slug": "nachfuellgranulat-fuer-luftentfeuchter",
-        "name": "Nachfüllgranulat für Luftentfeuchter",
-        "categoryNameCanonical": "Nachfüllgranulat für Luftentfeuchter",
-        "description": "Salzkristalle und Granulat zum Nachfüllen von wiederverwendbaren Entfeuchter-Boxen."
+        "slug": "tamper-und-zubehoer-fuer-espressomaschine",
+        "name": "Tamper und Zubehör für Espressomaschine",
+        "categoryNameCanonical": "Tamper und Zubehör für Espressomaschine",
+        "description": "Tamper, Leveler, Dosiertrichter und Tampermatten für die perfekte Kaffeezubereitung."
       },
       {
-        "slug": "ersatz-wassertanks-fuer-luftentfeuchter",
-        "name": "Ersatz-Wassertanks für Luftentfeuchter",
-        "categoryNameCanonical": "Ersatz-Wassertanks für Luftentfeuchter",
-        "description": "Original-Wassertanks als Ersatzteil für verschiedene Luftentfeuchter-Modelle."
+        "slug": "milchkaennchen-fuer-espressomaschine",
+        "name": "Milchkännchen für Espressomaschine",
+        "categoryNameCanonical": "Milchkännchen für Espressomaschine",
+        "description": "Edelstahlkännchen in verschiedenen Größen für das perfekte Aufschäumen von Milch und Latte Art."
+      },
+      {
+        "slug": "tassen-und-becher-fuer-espressomaschine",
+        "name": "Tassen und Becher für Espressomaschine",
+        "categoryNameCanonical": "Tassen und Becher für Espressomaschine",
+        "description": "Stilvolle Espresso- und Cappuccinotassen, oft aus dickwandigem Porzellan."
       }
     ],
     "level": 0,
     "parentCategoryId": null
   },
   {
-    "slug": "ersatzfilter-fuer-luftentfeuchter",
-    "name": "Ersatzfilter für Luftentfeuchter",
-    "categoryNameCanonical": "Ersatzfilter für Luftentfeuchter",
-    "description": "Staub-, HEPA- und Aktivkohlefilter für verschiedene Modelle zur Aufrechterhaltung der Leistung.",
+    "slug": "abklopfbehaelter-fuer-espressomaschine",
+    "name": "Abklopfbehälter für Espressomaschine",
+    "categoryNameCanonical": "Abklopfbehälter für Espressomaschine",
+    "description": "Spezielle Behälter zum sauberen und einfachen Entsorgen des Kaffeepucks aus dem Siebträger.",
     "level": 1
   },
   {
-    "slug": "hepa-filter-fuer-luftentfeuchter",
-    "name": "HEPA-Filter für Luftentfeuchter",
-    "categoryNameCanonical": "HEPA-Filter für Luftentfeuchter",
-    "description": "Hochleistungsfilter für Kombigeräte zur Entfernung von Allergenen und Feinstaub.",
+    "slug": "ersatzteile-fuer-espressomaschine",
+    "name": "Ersatzteile für Espressomaschine",
+    "categoryNameCanonical": "Ersatzteile für Espressomaschine",
+    "description": "Finden Sie passende Ersatzteile wie Brühgruppen, Pumpen oder Heizelemente.",
     "level": 1
   },
   {
-    "slug": "aktivkohlefilter-fuer-luftentfeuchter",
-    "name": "Aktivkohlefilter für Luftentfeuchter",
-    "categoryNameCanonical": "Aktivkohlefilter für Luftentfeuchter",
-    "description": "Spezialfilter zur Neutralisierung von Gerüchen, Gasen und Dämpfen.",
+    "slug": "reinigungszubehoer-fuer-espressomaschine",
+    "name": "Reinigungszubehör für Espressomaschine",
+    "categoryNameCanonical": "Reinigungszubehör für Espressomaschine",
+    "description": "Bürsten, Blindsiebe und Reinigungstücher zur Pflege Ihrer Maschine.",
     "level": 1
   },
   {
-    "slug": "ablaufschlaeuche-fuer-luftentfeuchter",
-    "name": "Ablaufschläuche für Luftentfeuchter",
-    "categoryNameCanonical": "Ablaufschläuche für Luftentfeuchter",
-    "description": "Schläuche in verschiedenen Längen für den Anschluss an den permanenten Wasserablauf.",
+    "slug": "entkalker-reiniger-fuer-espressomaschine",
+    "name": "Entkalker & Reiniger für Espressomaschine",
+    "categoryNameCanonical": "Entkalker & Reiniger für Espressomaschine",
+    "description": "Spezielle Entkalkungsmittel und Kaffeefettlöser für eine lange Lebensdauer Ihrer Maschine.",
     "level": 1
   },
   {
-    "slug": "kondensatpumpen-fuer-luftentfeuchter",
-    "name": "Kondensatpumpen für Luftentfeuchter",
-    "categoryNameCanonical": "Kondensatpumpen für Luftentfeuchter",
-    "description": "Pumpen zum Abtransport des Kondenswassers über größere Höhen oder Distanzen.",
+    "slug": "filter-siebe-fuer-espressomaschine",
+    "name": "Filter & Siebe für Espressomaschine",
+    "categoryNameCanonical": "Filter & Siebe für Espressomaschine",
+    "description": "Wasserfilter zur Verbesserung des Geschmacks und verschiedene Siebeinsätze für Ihren Siebträger.",
     "level": 1
   },
   {
-    "slug": "nachfuellbeutel-tabs-fuer-luftentfeuchter",
-    "name": "Nachfüllbeutel & Tabs für Luftentfeuchter",
-    "categoryNameCanonical": "Nachfüllbeutel & Tabs für Luftentfeuchter",
-    "description": "Ersatz-Tabs und -Beutel für chemische Raumentfeuchter von Marken wie Ceresit oder UHU.",
+    "slug": "dichtungen-fuer-espressomaschine",
+    "name": "Dichtungen für Espressomaschine",
+    "categoryNameCanonical": "Dichtungen für Espressomaschine",
+    "description": "Wichtige Verschleißteile wie Brühkopfdichtungen und O-Ringe für verschiedene Modelle.",
     "level": 1
   },
   {
-    "slug": "nachfuellgranulat-fuer-luftentfeuchter",
-    "name": "Nachfüllgranulat für Luftentfeuchter",
-    "categoryNameCanonical": "Nachfüllgranulat für Luftentfeuchter",
-    "description": "Salzkristalle und Granulat zum Nachfüllen von wiederverwendbaren Entfeuchter-Boxen.",
+    "slug": "tamper-und-zubehoer-fuer-espressomaschine",
+    "name": "Tamper und Zubehör für Espressomaschine",
+    "categoryNameCanonical": "Tamper und Zubehör für Espressomaschine",
+    "description": "Tamper, Leveler, Dosiertrichter und Tampermatten für die perfekte Kaffeezubereitung.",
     "level": 1
   },
   {
-    "slug": "ersatz-wassertanks-fuer-luftentfeuchter",
-    "name": "Ersatz-Wassertanks für Luftentfeuchter",
-    "categoryNameCanonical": "Ersatz-Wassertanks für Luftentfeuchter",
-    "description": "Original-Wassertanks als Ersatzteil für verschiedene Luftentfeuchter-Modelle.",
+    "slug": "milchkaennchen-fuer-espressomaschine",
+    "name": "Milchkännchen für Espressomaschine",
+    "categoryNameCanonical": "Milchkännchen für Espressomaschine",
+    "description": "Edelstahlkännchen in verschiedenen Größen für das perfekte Aufschäumen von Milch und Latte Art.",
+    "level": 1
+  },
+  {
+    "slug": "tassen-und-becher-fuer-espressomaschine",
+    "name": "Tassen und Becher für Espressomaschine",
+    "categoryNameCanonical": "Tassen und Becher für Espressomaschine",
+    "description": "Stilvolle Espresso- und Cappuccinotassen, oft aus dickwandigem Porzellan.",
     "level": 1
   }
 ]

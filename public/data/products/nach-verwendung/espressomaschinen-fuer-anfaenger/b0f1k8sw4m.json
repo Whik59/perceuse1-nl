@@ -1,0 +1,44 @@
+{
+  "productId": "B0F1K8SW4M",
+  "name": "Espresso Perfekt: Vom Anbau bis zur perfekten Extraktion",
+  "slug": "espresso-perfekt-vom-anbau-bis-zur-perfekten-extra",
+  "description": "",
+  "shortDescription": "Espresso Perfekt: Vom Anbau bis zur perfekten Extraktion",
+  "price": "24,90",
+  "compareAtPrice": 28,
+  "images": [
+    "https://m.media-amazon.com/images/I/61A1MvyCRBL._SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/41Nrfjskm9L.jpg",
+    "https://m.media-amazon.com/images/I/61eQlmlN2UL.jpg"
+  ],
+  "videos": [],
+  "category": "Espressomaschinen für Anfänger",
+  "tags": [
+    "espresso",
+    "espressomaschinen für anfänger"
+  ],
+  "amazonUrl": "https://amazon.de/dp/B0F1K8SW4M/?tag=clickclickh0b-21",
+  "amazonASIN": "B0F1K8SW4M",
+  "affiliateId": "clickclickh0b-21",
+  "originalAmazonTitle": "Espresso Perfekt: Vom Anbau bis zur perfekten Extraktion",
+  "amazonPrice": "24,90€",
+  "amazonRating": 5.0,
+  "amazonReviewCount": 1,
+  "brand": "Espresso",
+  "seo": {
+    "title": "",
+    "description": "",
+    "keywords": []
+  },
+  "reviews": {
+    "averageRating": 5.0,
+    "totalReviews": 1,
+    "breakdown": {
+      "5": 60,
+      "4": 25,
+      "3": 10,
+      "2": 3,
+      "1": 2
+    }
+  }
+}

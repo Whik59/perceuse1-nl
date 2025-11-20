@@ -1,0 +1,43 @@
+{
+  "productId": "3132459364",
+  "name": "Integrative Manuelle Therapie",
+  "slug": "integrative-manuelle-therapie",
+  "description": "",
+  "shortDescription": "Integrative Manuelle Therapie",
+  "price": "100,00",
+  "compareAtPrice": 114,
+  "images": [
+    "https://m.media-amazon.com/images/I/71uBHR-YrzL._SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/41WjF5aISOL.jpg"
+  ],
+  "videos": [],
+  "category": "Manuelle & Hebelmaschinen",
+  "tags": [
+    "integrative",
+    "manuelle & hebelmaschinen"
+  ],
+  "amazonUrl": "https://amazon.de/dp/3132459364/?tag=clickclickh0b-21",
+  "amazonASIN": "3132459364",
+  "affiliateId": "clickclickh0b-21",
+  "originalAmazonTitle": "Integrative Manuelle Therapie",
+  "amazonPrice": "100,00€",
+  "amazonRating": 0,
+  "amazonReviewCount": 47,
+  "brand": "Integrative",
+  "seo": {
+    "title": "",
+    "description": "",
+    "keywords": []
+  },
+  "reviews": {
+    "averageRating": 0,
+    "totalReviews": 47,
+    "breakdown": {
+      "5": 60,
+      "4": 25,
+      "3": 10,
+      "2": 3,
+      "1": 2
+    }
+  }
+}

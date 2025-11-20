@@ -1,0 +1,48 @@
+{
+  "productId": "B06X3ZWVZ7",
+  "name": "Bestseller",
+  "slug": "bestseller",
+  "description": "SEHR KOMPAKTES DESIGN: Die Espresso Maschine ist nur 15 cm breit | THERMOBLOCK-HEIZSYSTEM: Immer die richtige Temperatur für geschmackvollen Espresso, Kaffee oder Cappuccino | HEIZT SCHNELL AUF: In 40 Sekunden ist die Kaffeemaschine betriebsbereit | FLEXIBLER SIEBTRÄGERHALTER: Mit Einsätzen für 1 oder 2 Tassen sowie für Kaffeepads – das Sieb ist herausnehmbar | EINSTELLBARE MILCHAUFSCHÄUMDÜSE: Für die Zubereitung von cremigem Milchschaum, heißer Milch oder Heißwasser für Tee",
+  "shortDescription": "Bestseller",
+  "price": "133,90",
+  "compareAtPrice": 153,
+  "images": [
+    "https://m.media-amazon.com/images/I/612V9C5wbwL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/61kGIqPZc8L._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/71zUXfc9wjL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/719P-QX0laL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/61JKs+Rb2SL._AC_SL1500_.jpg"
+  ],
+  "videos": [
+    "https://m.media-amazon.com/images/S/aplus-media/vc/17919584-bb25-4528-b727-6f2331672fb1.mp4"
+  ],
+  "category": "Weiße Espressomaschinen",
+  "tags": [
+    "besuche den de'longhi-store",
+    "weiße espressomaschinen"
+  ],
+  "amazonUrl": "https://amazon.de/dp/B06X3ZWVZ7/?tag=clickclickh0b-21",
+  "amazonASIN": "B06X3ZWVZ7",
+  "affiliateId": "clickclickh0b-21",
+  "originalAmazonTitle": "Bestseller",
+  "amazonPrice": "133,90€",
+  "amazonRating": 4.2,
+  "amazonReviewCount": 43,
+  "brand": "Besuche den De'Longhi-Store",
+  "seo": {
+    "title": "",
+    "description": "",
+    "keywords": []
+  },
+  "reviews": {
+    "averageRating": 4.2,
+    "totalReviews": 43,
+    "breakdown": {
+      "5": 60,
+      "4": 25,
+      "3": 10,
+      "2": 3,
+      "1": 2
+    }
+  }
+}
