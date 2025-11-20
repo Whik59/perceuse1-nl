@@ -1,318 +1,725 @@
 [
   {
-    "slug": "wasserkocher-nach-typ",
+    "slug": "nach-typ",
     "name": "Nach Typ",
     "categoryNameCanonical": "Nach Typ",
-    "description": "Wählen Sie den Wasserkocher-Typ, der Ihren Bedürfnissen entspricht, von Standardmodellen bis zu speziellen Reise- oder Teekochern.",
+    "description": "Finden Sie die perfekte Mikrowelle basierend auf dem Gerätetyp und den Hauptfunktionen, von einfachen Solo-Geräten bis hin zu multifunktionalen Kombi-Modellen.",
     "subcategories": [
       {
-        "slug": "elektrische-wasserkocher",
-        "name": "Elektrische Wasserkocher",
-        "categoryNameCanonical": "Elektrische Wasserkocher",
-        "description": "Klassische elektrische Wasserkocher für den täglichen Gebrauch zum schnellen Erhitzen von Wasser."
+        "slug": "solo-mikrowelle",
+        "name": "Solo-Mikrowelle",
+        "categoryNameCanonical": "Solo-Mikrowelle",
+        "description": "Einfache Mikrowellengeräte zum Erhitzen, Auftauen und Garen von Speisen."
       },
       {
-        "slug": "teekocher-mit-siebeinsatz",
-        "name": "Teekocher mit Siebeinsatz",
-        "categoryNameCanonical": "Teekocher mit Siebeinsatz",
-        "description": "Kombinierte Wasser- und Teekocher mit integriertem Teesieb für die perfekte Teezubereitung."
+        "slug": "kombi-mikrowelle",
+        "name": "Kombi-Mikrowelle",
+        "categoryNameCanonical": "Kombi-Mikrowelle",
+        "description": "Multifunktionale Geräte, die Mikrowelle, Grill und Heißluft in einem vereinen."
       },
       {
-        "slug": "reise-wasserkocher",
-        "name": "Reise-Wasserkocher",
-        "categoryNameCanonical": "Reise-Wasserkocher",
-        "description": "Kompakte und leichte Wasserkocher, ideal für unterwegs, Camping oder das Büro."
+        "slug": "mikrowelle-mit-grill",
+        "name": "Mikrowelle mit Grill",
+        "categoryNameCanonical": "Mikrowelle mit Grill",
+        "description": "Mikrowellen mit integrierter Grillfunktion für knusprige Ergebnisse."
       },
       {
-        "slug": "kabellose-wasserkocher",
-        "name": "Kabellose Wasserkocher",
-        "categoryNameCanonical": "Kabellose Wasserkocher",
-        "description": "Praktische Wasserkocher mit 360°-Basisstation für einfaches Anheben und Abstellen ohne Kabel."
+        "slug": "mikrowelle-mit-heissluft",
+        "name": "Mikrowelle mit Heißluft",
+        "categoryNameCanonical": "Mikrowelle mit Heißluft",
+        "description": "Geräte mit Heißluftfunktion, die als kleiner Backofenersatz dienen können."
       },
       {
-        "slug": "flachkessel-wasserkocher",
-        "name": "Flötenkessel & Wasserkessel",
-        "categoryNameCanonical": "Flötenkessel & Wasserkessel",
-        "description": "Traditionelle Wasserkessel für den Herd, geeignet für Gas, Elektro und Induktion."
+        "slug": "mikrowelle-mit-dampfgarer",
+        "name": "Mikrowelle mit Dampfgarer",
+        "categoryNameCanonical": "Mikrowelle mit Dampfgarer",
+        "description": "Mikrowellen mit Dampfgarfunktion für schonendes und gesundes Garen."
       },
       {
-        "slug": "glas-wasserkocher",
-        "name": "Glas-Wasserkocher",
-        "categoryNameCanonical": "Glas-Wasserkocher",
-        "description": "Moderne Wasserkocher aus Glas, oft mit LED-Beleuchtung, für einen visuellen Akzent in Ihrer Küche."
+        "slug": "einbau-mikrowelle",
+        "name": "Einbau-Mikrowelle",
+        "categoryNameCanonical": "Einbau-Mikrowelle",
+        "description": "Mikrowellen, die für die Integration in Küchenschränke konzipiert sind."
       },
       {
-        "slug": "edelstahl-wasserkocher",
-        "name": "Edelstahl-Wasserkocher",
-        "categoryNameCanonical": "Edelstahl-Wasserkocher",
-        "description": "Robuste und langlebige Wasserkocher aus hochwertigem Edelstahl, rostfrei und leicht zu reinigen."
+        "slug": "unterbau-mikrowelle",
+        "name": "Unterbau-Mikrowelle",
+        "categoryNameCanonical": "Unterbau-Mikrowelle",
+        "description": "Platzsparende Modelle zur Montage unter einem Hängeschrank."
       },
       {
-        "slug": "keramik-wasserkocher",
-        "name": "Keramik-Wasserkocher",
-        "categoryNameCanonical": "Keramik-Wasserkocher",
-        "description": "Stilvolle Wasserkocher aus Keramik, die das Wasser lange warm halten und ein besonderes Design bieten."
+        "slug": "freistehende-mikrowelle",
+        "name": "Freistehende Mikrowelle",
+        "categoryNameCanonical": "Freistehende Mikrowelle",
+        "description": "Flexible Mikrowellengeräte, die frei auf der Arbeitsplatte platziert werden können."
       }
     ],
     "level": 0,
     "parentCategoryId": null
   },
   {
-    "slug": "elektrische-wasserkocher",
-    "name": "Elektrische Wasserkocher",
-    "categoryNameCanonical": "Elektrische Wasserkocher",
-    "description": "Klassische elektrische Wasserkocher für den täglichen Gebrauch zum schnellen Erhitzen von Wasser.",
+    "slug": "solo-mikrowelle",
+    "name": "Solo-Mikrowelle",
+    "categoryNameCanonical": "Solo-Mikrowelle",
+    "description": "Einfache Mikrowellengeräte zum Erhitzen, Auftauen und Garen von Speisen.",
     "level": 1
   },
   {
-    "slug": "teekocher-mit-siebeinsatz",
-    "name": "Teekocher mit Siebeinsatz",
-    "categoryNameCanonical": "Teekocher mit Siebeinsatz",
-    "description": "Kombinierte Wasser- und Teekocher mit integriertem Teesieb für die perfekte Teezubereitung.",
+    "slug": "kombi-mikrowelle",
+    "name": "Kombi-Mikrowelle",
+    "categoryNameCanonical": "Kombi-Mikrowelle",
+    "description": "Multifunktionale Geräte, die Mikrowelle, Grill und Heißluft in einem vereinen.",
     "level": 1
   },
   {
-    "slug": "reise-wasserkocher",
-    "name": "Reise-Wasserkocher",
-    "categoryNameCanonical": "Reise-Wasserkocher",
-    "description": "Kompakte und leichte Wasserkocher, ideal für unterwegs, Camping oder das Büro.",
+    "slug": "mikrowelle-mit-grill",
+    "name": "Mikrowelle mit Grill",
+    "categoryNameCanonical": "Mikrowelle mit Grill",
+    "description": "Mikrowellen mit integrierter Grillfunktion für knusprige Ergebnisse.",
     "level": 1
   },
   {
-    "slug": "kabellose-wasserkocher",
-    "name": "Kabellose Wasserkocher",
-    "categoryNameCanonical": "Kabellose Wasserkocher",
-    "description": "Praktische Wasserkocher mit 360°-Basisstation für einfaches Anheben und Abstellen ohne Kabel.",
+    "slug": "mikrowelle-mit-heissluft",
+    "name": "Mikrowelle mit Heißluft",
+    "categoryNameCanonical": "Mikrowelle mit Heißluft",
+    "description": "Geräte mit Heißluftfunktion, die als kleiner Backofenersatz dienen können.",
     "level": 1
   },
   {
-    "slug": "flachkessel-wasserkocher",
-    "name": "Flötenkessel & Wasserkessel",
-    "categoryNameCanonical": "Flötenkessel & Wasserkessel",
-    "description": "Traditionelle Wasserkessel für den Herd, geeignet für Gas, Elektro und Induktion.",
+    "slug": "mikrowelle-mit-dampfgarer",
+    "name": "Mikrowelle mit Dampfgarer",
+    "categoryNameCanonical": "Mikrowelle mit Dampfgarer",
+    "description": "Mikrowellen mit Dampfgarfunktion für schonendes und gesundes Garen.",
     "level": 1
   },
   {
-    "slug": "glas-wasserkocher",
-    "name": "Glas-Wasserkocher",
-    "categoryNameCanonical": "Glas-Wasserkocher",
-    "description": "Moderne Wasserkocher aus Glas, oft mit LED-Beleuchtung, für einen visuellen Akzent in Ihrer Küche.",
+    "slug": "einbau-mikrowelle",
+    "name": "Einbau-Mikrowelle",
+    "categoryNameCanonical": "Einbau-Mikrowelle",
+    "description": "Mikrowellen, die für die Integration in Küchenschränke konzipiert sind.",
     "level": 1
   },
   {
-    "slug": "edelstahl-wasserkocher",
-    "name": "Edelstahl-Wasserkocher",
-    "categoryNameCanonical": "Edelstahl-Wasserkocher",
-    "description": "Robuste und langlebige Wasserkocher aus hochwertigem Edelstahl, rostfrei und leicht zu reinigen.",
+    "slug": "unterbau-mikrowelle",
+    "name": "Unterbau-Mikrowelle",
+    "categoryNameCanonical": "Unterbau-Mikrowelle",
+    "description": "Platzsparende Modelle zur Montage unter einem Hängeschrank.",
     "level": 1
   },
   {
-    "slug": "keramik-wasserkocher",
-    "name": "Keramik-Wasserkocher",
-    "categoryNameCanonical": "Keramik-Wasserkocher",
-    "description": "Stilvolle Wasserkocher aus Keramik, die das Wasser lange warm halten und ein besonderes Design bieten.",
+    "slug": "freistehende-mikrowelle",
+    "name": "Freistehende Mikrowelle",
+    "categoryNameCanonical": "Freistehende Mikrowelle",
+    "description": "Flexible Mikrowellengeräte, die frei auf der Arbeitsplatte platziert werden können.",
     "level": 1
   },
   {
-    "slug": "wasserkocher-nach-fassungsvermoegen",
+    "slug": "nach-fassungsvermoegen",
     "name": "Nach Fassungsvermögen",
     "categoryNameCanonical": "Nach Fassungsvermögen",
-    "description": "Finden Sie die richtige Größe für Ihren Haushalt. Das Fassungsvermögen ist entscheidend für die Wassermenge, die Sie auf einmal kochen können.",
+    "description": "Wählen Sie Ihre Mikrowelle nach dem Garraumvolumen aus, passend für die Größe Ihres Haushalts und Ihre Kochgewohnheiten.",
     "subcategories": [
       {
-        "slug": "wasserkocher-bis-0-8-liter",
-        "name": "Wasserkocher bis 0,8 Liter",
-        "categoryNameCanonical": "Wasserkocher bis 0,8 Liter",
-        "description": "Kleine und kompakte Wasserkocher, perfekt für Singles, Reisen oder kleine Küchen."
+        "slug": "mikrowelle-unter-20-liter",
+        "name": "Mikrowelle unter 20 Liter",
+        "categoryNameCanonical": "Mikrowelle unter 20 Liter",
+        "description": "Kompakte Mikrowellen, ideal für kleine Küchen, Singles und Paare."
       },
       {
-        "slug": "wasserkocher-1-liter",
-        "name": "Wasserkocher 1 Liter",
-        "categoryNameCanonical": "Wasserkocher 1 Liter",
-        "description": "Standardgröße für kleine Haushalte, ideal für die Zubereitung von etwa 4 Tassen."
+        "slug": "mikrowelle-20-25-liter",
+        "name": "Mikrowelle 20-25 Liter",
+        "categoryNameCanonical": "Mikrowelle 20-25 Liter",
+        "description": "Standardgröße, passend für die meisten Haushalte und gängige Tellergrößen."
       },
       {
-        "slug": "wasserkocher-ueber-1-8-liter",
-        "name": "Wasserkocher über 1,8 Liter",
-        "categoryNameCanonical": "Wasserkocher über 1,8 Liter",
-        "description": "Extra große Wasserkocher für Büros, große Familien oder besondere Anlässe."
+        "slug": "mikrowelle-26-30-liter",
+        "name": "Mikrowelle 26-30 Liter",
+        "categoryNameCanonical": "Mikrowelle 26-30 Liter",
+        "description": "Große Mikrowellen für Familien oder zum Zubereiten größerer Gerichte."
+      },
+      {
+        "slug": "mikrowelle-ueber-30-liter",
+        "name": "Mikrowelle über 30 Liter",
+        "categoryNameCanonical": "Mikrowelle über 30 Liter",
+        "description": "Sehr große Modelle mit maximalem Fassungsvermögen für große Mengen oder sperriges Geschirr."
+      },
+      {
+        "slug": "mikrowelle-ohne-drehteller",
+        "name": "Mikrowelle ohne Drehteller",
+        "categoryNameCanonical": "Mikrowelle ohne Drehteller",
+        "description": "Modelle mit flachem Keramikboden für mehr nutzbaren Garraum und eckiges Geschirr."
       }
     ],
     "level": 0,
     "parentCategoryId": null
   },
   {
-    "slug": "wasserkocher-bis-0-8-liter",
-    "name": "Wasserkocher bis 0,8 Liter",
-    "categoryNameCanonical": "Wasserkocher bis 0,8 Liter",
-    "description": "Kleine und kompakte Wasserkocher, perfekt für Singles, Reisen oder kleine Küchen.",
+    "slug": "mikrowelle-unter-20-liter",
+    "name": "Mikrowelle unter 20 Liter",
+    "categoryNameCanonical": "Mikrowelle unter 20 Liter",
+    "description": "Kompakte Mikrowellen, ideal für kleine Küchen, Singles und Paare.",
     "level": 1
   },
   {
-    "slug": "wasserkocher-1-liter",
-    "name": "Wasserkocher 1 Liter",
-    "categoryNameCanonical": "Wasserkocher 1 Liter",
-    "description": "Standardgröße für kleine Haushalte, ideal für die Zubereitung von etwa 4 Tassen.",
+    "slug": "mikrowelle-20-25-liter",
+    "name": "Mikrowelle 20-25 Liter",
+    "categoryNameCanonical": "Mikrowelle 20-25 Liter",
+    "description": "Standardgröße, passend für die meisten Haushalte und gängige Tellergrößen.",
     "level": 1
   },
   {
-    "slug": "wasserkocher-ueber-1-8-liter",
-    "name": "Wasserkocher über 1,8 Liter",
-    "categoryNameCanonical": "Wasserkocher über 1,8 Liter",
-    "description": "Extra große Wasserkocher für Büros, große Familien oder besondere Anlässe.",
+    "slug": "mikrowelle-26-30-liter",
+    "name": "Mikrowelle 26-30 Liter",
+    "categoryNameCanonical": "Mikrowelle 26-30 Liter",
+    "description": "Große Mikrowellen für Familien oder zum Zubereiten größerer Gerichte.",
     "level": 1
   },
   {
-    "slug": "wasserkocher-nach-material",
-    "name": "Nach Material",
-    "categoryNameCanonical": "Nach Material",
-    "description": "Das Material beeinflusst nicht nur das Aussehen, sondern auch die Haltbarkeit und den Geschmack. Wählen Sie zwischen Edelstahl, Glas, Kunststoff und mehr.",
+    "slug": "mikrowelle-ueber-30-liter",
+    "name": "Mikrowelle über 30 Liter",
+    "categoryNameCanonical": "Mikrowelle über 30 Liter",
+    "description": "Sehr große Modelle mit maximalem Fassungsvermögen für große Mengen oder sperriges Geschirr.",
+    "level": 1
+  },
+  {
+    "slug": "mikrowelle-ohne-drehteller",
+    "name": "Mikrowelle ohne Drehteller",
+    "categoryNameCanonical": "Mikrowelle ohne Drehteller",
+    "description": "Modelle mit flachem Keramikboden für mehr nutzbaren Garraum und eckiges Geschirr.",
+    "level": 1
+  },
+  {
+    "slug": "nach-funktionen",
+    "name": "Nach Funktionen",
+    "categoryNameCanonical": "Nach Funktionen",
+    "description": "Filtern Sie Mikrowellen nach speziellen technischen Merkmalen und intelligenten Funktionen, die das Kochen erleichtern.",
     "subcategories": [
       {
-        "slug": "wasserkocher-aus-edelstahl",
-        "name": "Wasserkocher aus Edelstahl",
-        "categoryNameCanonical": "Wasserkocher aus Edelstahl",
-        "description": "Langlebige und hygienische Wasserkocher aus rostfreiem Edelstahl, oft mit gebürsteter oder polierter Oberfläche."
+        "slug": "digitale-mikrowelle",
+        "name": "Digitale Mikrowelle",
+        "categoryNameCanonical": "Digitale Mikrowelle",
+        "description": "Mikrowellen mit digitalem Display für präzise Einstellungen und moderne Optik."
       },
       {
-        "slug": "wasserkocher-aus-glas",
-        "name": "Wasserkocher aus Glas",
-        "categoryNameCanonical": "Wasserkocher aus Glas",
-        "description": "Elegante Wasserkocher aus Borosilikatglas, die einen klaren Blick auf das kochende Wasser ermöglichen."
+        "slug": "analoge-mikrowelle",
+        "name": "Analoge Mikrowelle",
+        "categoryNameCanonical": "Analoge Mikrowelle",
+        "description": "Einfach zu bedienende Modelle mit mechanischen Drehreglern für Zeit und Leistung."
       },
       {
-        "slug": "wasserkocher-aus-kunststoff",
-        "name": "Wasserkocher aus Kunststoff",
-        "categoryNameCanonical": "Wasserkocher aus Kunststoff",
-        "description": "Leichte und oft preisgünstige Wasserkocher in vielen verschiedenen Farben und Designs."
+        "slug": "smarte-mikrowelle-alexa-kompatibel",
+        "name": "Smarte Mikrowelle (Alexa kompatibel)",
+        "categoryNameCanonical": "Smarte Mikrowelle (Alexa kompatibel)",
+        "description": "Intelligente Mikrowellen, die per App oder Sprachbefehl (z.B. mit Alexa) gesteuert werden können."
       },
       {
-        "slug": "wasserkocher-aus-keramik",
-        "name": "Wasserkocher aus Keramik",
-        "categoryNameCanonical": "Wasserkocher aus Keramik",
-        "description": "Dekorative Wasserkocher, die an traditionelle Teekannen erinnern und oft geschmacksneutral sind."
+        "slug": "mikrowelle-mit-inverter-technologie",
+        "name": "Mikrowelle mit Inverter-Technologie",
+        "categoryNameCanonical": "Mikrowelle mit Inverter-Technologie",
+        "description": "Geräte für eine gleichmäßige und schonende Erwärmung der Speisen."
       },
       {
-        "slug": "wasserkocher-aus-aluminium",
-        "name": "Wasserkocher aus Aluminium",
-        "categoryNameCanonical": "Wasserkocher aus Aluminium",
-        "description": "Leichte Wasserkocher, die sich schnell aufheizen. Ideal für Camping oder den mobilen Einsatz."
+        "slug": "mikrowelle-mit-crisp-funktion",
+        "name": "Mikrowelle mit Crisp-Funktion",
+        "categoryNameCanonical": "Mikrowelle mit Crisp-Funktion",
+        "description": "Für besonders knusprige Ergebnisse bei Pizza, Pommes oder Aufläufen."
       },
       {
-        "slug": "wasserkocher-mit-chrom-elementen",
-        "name": "Wasserkocher mit Chrom-Elementen",
-        "categoryNameCanonical": "Wasserkocher mit Chrom-Elementen",
-        "description": "Wasserkocher mit glänzenden Chrom-Akzenten für ein modernes und hochwertiges Erscheinungsbild."
+        "slug": "mikrowelle-mit-automatikprogrammen",
+        "name": "Mikrowelle mit Automatikprogrammen",
+        "categoryNameCanonical": "Mikrowelle mit Automatikprogrammen",
+        "description": "Modelle mit voreingestellten Programmen für verschiedene Gerichte und Lebensmittel."
+      },
+      {
+        "slug": "mikrowelle-mit-auftaufunktion",
+        "name": "Mikrowelle mit Auftaufunktion",
+        "categoryNameCanonical": "Mikrowelle mit Auftaufunktion",
+        "description": "Spezielle Programme für schnelles und gleichmäßiges Auftauen nach Gewicht oder Zeit."
+      },
+      {
+        "slug": "mikrowelle-mit-airfryer",
+        "name": "Mikrowelle mit Airfryer",
+        "categoryNameCanonical": "Mikrowelle mit Airfryer",
+        "description": "Kombigeräte mit Heißluft-Fritteusen-Funktion für fettarmes Frittieren."
       }
     ],
     "level": 0,
     "parentCategoryId": null
   },
   {
-    "slug": "wasserkocher-aus-edelstahl",
-    "name": "Wasserkocher aus Edelstahl",
-    "categoryNameCanonical": "Wasserkocher aus Edelstahl",
-    "description": "Langlebige und hygienische Wasserkocher aus rostfreiem Edelstahl, oft mit gebürsteter oder polierter Oberfläche.",
+    "slug": "digitale-mikrowelle",
+    "name": "Digitale Mikrowelle",
+    "categoryNameCanonical": "Digitale Mikrowelle",
+    "description": "Mikrowellen mit digitalem Display für präzise Einstellungen und moderne Optik.",
     "level": 1
   },
   {
-    "slug": "wasserkocher-aus-glas",
-    "name": "Wasserkocher aus Glas",
-    "categoryNameCanonical": "Wasserkocher aus Glas",
-    "description": "Elegante Wasserkocher aus Borosilikatglas, die einen klaren Blick auf das kochende Wasser ermöglichen.",
+    "slug": "analoge-mikrowelle",
+    "name": "Analoge Mikrowelle",
+    "categoryNameCanonical": "Analoge Mikrowelle",
+    "description": "Einfach zu bedienende Modelle mit mechanischen Drehreglern für Zeit und Leistung.",
     "level": 1
   },
   {
-    "slug": "wasserkocher-aus-kunststoff",
-    "name": "Wasserkocher aus Kunststoff",
-    "categoryNameCanonical": "Wasserkocher aus Kunststoff",
-    "description": "Leichte und oft preisgünstige Wasserkocher in vielen verschiedenen Farben und Designs.",
+    "slug": "smarte-mikrowelle-alexa-kompatibel",
+    "name": "Smarte Mikrowelle (Alexa kompatibel)",
+    "categoryNameCanonical": "Smarte Mikrowelle (Alexa kompatibel)",
+    "description": "Intelligente Mikrowellen, die per App oder Sprachbefehl (z.B. mit Alexa) gesteuert werden können.",
     "level": 1
   },
   {
-    "slug": "wasserkocher-aus-keramik",
-    "name": "Wasserkocher aus Keramik",
-    "categoryNameCanonical": "Wasserkocher aus Keramik",
-    "description": "Dekorative Wasserkocher, die an traditionelle Teekannen erinnern und oft geschmacksneutral sind.",
+    "slug": "mikrowelle-mit-inverter-technologie",
+    "name": "Mikrowelle mit Inverter-Technologie",
+    "categoryNameCanonical": "Mikrowelle mit Inverter-Technologie",
+    "description": "Geräte für eine gleichmäßige und schonende Erwärmung der Speisen.",
     "level": 1
   },
   {
-    "slug": "wasserkocher-aus-aluminium",
-    "name": "Wasserkocher aus Aluminium",
-    "categoryNameCanonical": "Wasserkocher aus Aluminium",
-    "description": "Leichte Wasserkocher, die sich schnell aufheizen. Ideal für Camping oder den mobilen Einsatz.",
+    "slug": "mikrowelle-mit-crisp-funktion",
+    "name": "Mikrowelle mit Crisp-Funktion",
+    "categoryNameCanonical": "Mikrowelle mit Crisp-Funktion",
+    "description": "Für besonders knusprige Ergebnisse bei Pizza, Pommes oder Aufläufen.",
     "level": 1
   },
   {
-    "slug": "wasserkocher-mit-chrom-elementen",
-    "name": "Wasserkocher mit Chrom-Elementen",
-    "categoryNameCanonical": "Wasserkocher mit Chrom-Elementen",
-    "description": "Wasserkocher mit glänzenden Chrom-Akzenten für ein modernes und hochwertiges Erscheinungsbild.",
+    "slug": "mikrowelle-mit-automatikprogrammen",
+    "name": "Mikrowelle mit Automatikprogrammen",
+    "categoryNameCanonical": "Mikrowelle mit Automatikprogrammen",
+    "description": "Modelle mit voreingestellten Programmen für verschiedene Gerichte und Lebensmittel.",
     "level": 1
   },
   {
-    "slug": "wasserkocher-nach-preis",
+    "slug": "mikrowelle-mit-auftaufunktion",
+    "name": "Mikrowelle mit Auftaufunktion",
+    "categoryNameCanonical": "Mikrowelle mit Auftaufunktion",
+    "description": "Spezielle Programme für schnelles und gleichmäßiges Auftauen nach Gewicht oder Zeit.",
+    "level": 1
+  },
+  {
+    "slug": "mikrowelle-mit-airfryer",
+    "name": "Mikrowelle mit Airfryer",
+    "categoryNameCanonical": "Mikrowelle mit Airfryer",
+    "description": "Kombigeräte mit Heißluft-Fritteusen-Funktion für fettarmes Frittieren.",
+    "level": 1
+  },
+  {
+    "slug": "nach-marke",
+    "name": "Nach Marke",
+    "categoryNameCanonical": "Nach Marke",
+    "description": "Entdecken Sie Mikrowellen von führenden und beliebten Herstellern, sortiert nach Suchhäufigkeit.",
+    "subcategories": [
+      {
+        "slug": "lg-mikrowelle",
+        "name": "Lg Mikrowelle",
+        "categoryNameCanonical": "Lg Mikrowelle",
+        "description": "Entdecken Sie innovative Mikrowellen von Lg, bekannt für Smart Inverter Technologie."
+      },
+      {
+        "slug": "panasonic-mikrowelle",
+        "name": "Panasonic Mikrowelle",
+        "categoryNameCanonical": "Panasonic Mikrowelle",
+        "description": "Hochwertige Mikrowellen von Panasonic, oft mit Inverter-Technologie und Dampffunktion."
+      },
+      {
+        "slug": "samsung-mikrowelle",
+        "name": "Samsung Mikrowelle",
+        "categoryNameCanonical": "Samsung Mikrowelle",
+        "description": "Stilvolle und leistungsstarke Mikrowellen von Samsung, viele mit Keramik-Emaille-Innenraum."
+      },
+      {
+        "slug": "bosch-mikrowelle",
+        "name": "Bosch Mikrowelle",
+        "categoryNameCanonical": "Bosch Mikrowelle",
+        "description": "Zuverlässige und langlebige Mikrowellen von Bosch, verfügbar als Einbau- und Standgeräte."
+      },
+      {
+        "slug": "siemens-mikrowelle",
+        "name": "Siemens Mikrowelle",
+        "categoryNameCanonical": "Siemens Mikrowelle",
+        "description": "Finden Sie hochwertige Einbau- und freistehende Mikrowellen von Siemens."
+      },
+      {
+        "slug": "philips-mikrowelle",
+        "name": "Philips Mikrowelle",
+        "categoryNameCanonical": "Philips Mikrowelle",
+        "description": "Entdecken Sie die Auswahl an Mikrowellengeräten von Philips."
+      },
+      {
+        "slug": "severin-mikrowelle",
+        "name": "Severin Mikrowelle",
+        "categoryNameCanonical": "Severin Mikrowelle",
+        "description": "Preiswerte und funktionale Mikrowellen von Severin, ideal für jeden Haushalt."
+      },
+      {
+        "slug": "aeg-mikrowelle",
+        "name": "AEG Mikrowelle",
+        "categoryNameCanonical": "AEG Mikrowelle",
+        "description": "Leistungsstarke und designorientierte Mikrowellen von AEG."
+      },
+      {
+        "slug": "bauknecht-mikrowelle",
+        "name": "Bauknecht Mikrowelle",
+        "categoryNameCanonical": "Bauknecht Mikrowelle",
+        "description": "Mikrowellen von Bauknecht, bekannt für ihre Crisp-Funktion und Qualität."
+      },
+      {
+        "slug": "beko-mikrowelle",
+        "name": "Beko Mikrowelle",
+        "categoryNameCanonical": "Beko Mikrowelle",
+        "description": "Funktionale Mikrowellen von Beko mit einem guten Preis-Leistungs-Verhältnis."
+      },
+      {
+        "slug": "comfee-mikrowelle",
+        "name": "Comfee Mikrowelle",
+        "categoryNameCanonical": "Comfee Mikrowelle",
+        "description": "Kompakte und oft im Retro-Design gehaltene Mikrowellen von Comfee."
+      },
+      {
+        "slug": "clatronic-mikrowelle",
+        "name": "Clatronic Mikrowelle",
+        "categoryNameCanonical": "Clatronic Mikrowelle",
+        "description": "Günstige und einfache Mikrowellengeräte von Clatronic."
+      }
+    ],
+    "level": 0,
+    "parentCategoryId": null
+  },
+  {
+    "slug": "lg-mikrowelle",
+    "name": "Lg Mikrowelle",
+    "categoryNameCanonical": "Lg Mikrowelle",
+    "description": "Entdecken Sie innovative Mikrowellen von Lg, bekannt für Smart Inverter Technologie.",
+    "level": 1
+  },
+  {
+    "slug": "panasonic-mikrowelle",
+    "name": "Panasonic Mikrowelle",
+    "categoryNameCanonical": "Panasonic Mikrowelle",
+    "description": "Hochwertige Mikrowellen von Panasonic, oft mit Inverter-Technologie und Dampffunktion.",
+    "level": 1
+  },
+  {
+    "slug": "samsung-mikrowelle",
+    "name": "Samsung Mikrowelle",
+    "categoryNameCanonical": "Samsung Mikrowelle",
+    "description": "Stilvolle und leistungsstarke Mikrowellen von Samsung, viele mit Keramik-Emaille-Innenraum.",
+    "level": 1
+  },
+  {
+    "slug": "bosch-mikrowelle",
+    "name": "Bosch Mikrowelle",
+    "categoryNameCanonical": "Bosch Mikrowelle",
+    "description": "Zuverlässige und langlebige Mikrowellen von Bosch, verfügbar als Einbau- und Standgeräte.",
+    "level": 1
+  },
+  {
+    "slug": "siemens-mikrowelle",
+    "name": "Siemens Mikrowelle",
+    "categoryNameCanonical": "Siemens Mikrowelle",
+    "description": "Finden Sie hochwertige Einbau- und freistehende Mikrowellen von Siemens.",
+    "level": 1
+  },
+  {
+    "slug": "philips-mikrowelle",
+    "name": "Philips Mikrowelle",
+    "categoryNameCanonical": "Philips Mikrowelle",
+    "description": "Entdecken Sie die Auswahl an Mikrowellengeräten von Philips.",
+    "level": 1
+  },
+  {
+    "slug": "severin-mikrowelle",
+    "name": "Severin Mikrowelle",
+    "categoryNameCanonical": "Severin Mikrowelle",
+    "description": "Preiswerte und funktionale Mikrowellen von Severin, ideal für jeden Haushalt.",
+    "level": 1
+  },
+  {
+    "slug": "aeg-mikrowelle",
+    "name": "AEG Mikrowelle",
+    "categoryNameCanonical": "AEG Mikrowelle",
+    "description": "Leistungsstarke und designorientierte Mikrowellen von AEG.",
+    "level": 1
+  },
+  {
+    "slug": "bauknecht-mikrowelle",
+    "name": "Bauknecht Mikrowelle",
+    "categoryNameCanonical": "Bauknecht Mikrowelle",
+    "description": "Mikrowellen von Bauknecht, bekannt für ihre Crisp-Funktion und Qualität.",
+    "level": 1
+  },
+  {
+    "slug": "beko-mikrowelle",
+    "name": "Beko Mikrowelle",
+    "categoryNameCanonical": "Beko Mikrowelle",
+    "description": "Funktionale Mikrowellen von Beko mit einem guten Preis-Leistungs-Verhältnis.",
+    "level": 1
+  },
+  {
+    "slug": "comfee-mikrowelle",
+    "name": "Comfee Mikrowelle",
+    "categoryNameCanonical": "Comfee Mikrowelle",
+    "description": "Kompakte und oft im Retro-Design gehaltene Mikrowellen von Comfee.",
+    "level": 1
+  },
+  {
+    "slug": "clatronic-mikrowelle",
+    "name": "Clatronic Mikrowelle",
+    "categoryNameCanonical": "Clatronic Mikrowelle",
+    "description": "Günstige und einfache Mikrowellengeräte von Clatronic.",
+    "level": 1
+  },
+  {
+    "slug": "nach-stil",
+    "name": "Nach Stil",
+    "categoryNameCanonical": "Nach Stil",
+    "description": "Wählen Sie eine Mikrowelle, die perfekt zum Design und Stil Ihrer Küche passt.",
+    "subcategories": [
+      {
+        "slug": "retro-mikrowelle",
+        "name": "Retro Mikrowelle",
+        "categoryNameCanonical": "Retro Mikrowelle",
+        "description": "Mikrowellen im Vintage- oder altmodischen Design, oft in Pastellfarben."
+      },
+      {
+        "slug": "moderne-mikrowelle",
+        "name": "Moderne Mikrowelle",
+        "categoryNameCanonical": "Moderne Mikrowelle",
+        "description": "Geräte mit klaren Linien, digitalen Anzeigen und minimalistischem Design."
+      },
+      {
+        "slug": "schwarze-mikrowelle",
+        "name": "Schwarze Mikrowelle",
+        "categoryNameCanonical": "Schwarze Mikrowelle",
+        "description": "Elegante schwarze Mikrowellen, die zu vielen modernen Küchen passen."
+      },
+      {
+        "slug": "weisse-mikrowelle",
+        "name": "Weiße Mikrowelle",
+        "categoryNameCanonical": "Weiße Mikrowelle",
+        "description": "Klassische weiße Mikrowellen für einen sauberen und hellen Look."
+      },
+      {
+        "slug": "edelstahl-mikrowelle",
+        "name": "Edelstahl Mikrowelle",
+        "categoryNameCanonical": "Edelstahl Mikrowelle",
+        "description": "Robuste und stilvolle Mikrowellen mit Edelstahlfront oder -gehäuse."
+      },
+      {
+        "slug": "rote-mikrowelle",
+        "name": "Rote Mikrowelle",
+        "categoryNameCanonical": "Rote Mikrowelle",
+        "description": "Setzen Sie einen Farbakzent in Ihrer Küche mit einer roten Mikrowelle."
+      },
+      {
+        "slug": "cremefarbene-mikrowelle",
+        "name": "Cremefarbene Mikrowelle",
+        "categoryNameCanonical": "Cremefarbene Mikrowelle",
+        "description": "Mikrowellen in Creme, Beige oder Altrosa für einen warmen und gemütlichen Stil."
+      },
+      {
+        "slug": "silberne-mikrowelle",
+        "name": "Silberne Mikrowelle",
+        "categoryNameCanonical": "Silberne Mikrowelle",
+        "description": "Vielseitige silberfarbene Mikrowellen, die zu vielen Geräten passen."
+      }
+    ],
+    "level": 0,
+    "parentCategoryId": null
+  },
+  {
+    "slug": "retro-mikrowelle",
+    "name": "Retro Mikrowelle",
+    "categoryNameCanonical": "Retro Mikrowelle",
+    "description": "Mikrowellen im Vintage- oder altmodischen Design, oft in Pastellfarben.",
+    "level": 1
+  },
+  {
+    "slug": "moderne-mikrowelle",
+    "name": "Moderne Mikrowelle",
+    "categoryNameCanonical": "Moderne Mikrowelle",
+    "description": "Geräte mit klaren Linien, digitalen Anzeigen und minimalistischem Design.",
+    "level": 1
+  },
+  {
+    "slug": "schwarze-mikrowelle",
+    "name": "Schwarze Mikrowelle",
+    "categoryNameCanonical": "Schwarze Mikrowelle",
+    "description": "Elegante schwarze Mikrowellen, die zu vielen modernen Küchen passen.",
+    "level": 1
+  },
+  {
+    "slug": "weisse-mikrowelle",
+    "name": "Weiße Mikrowelle",
+    "categoryNameCanonical": "Weiße Mikrowelle",
+    "description": "Klassische weiße Mikrowellen für einen sauberen und hellen Look.",
+    "level": 1
+  },
+  {
+    "slug": "edelstahl-mikrowelle",
+    "name": "Edelstahl Mikrowelle",
+    "categoryNameCanonical": "Edelstahl Mikrowelle",
+    "description": "Robuste und stilvolle Mikrowellen mit Edelstahlfront oder -gehäuse.",
+    "level": 1
+  },
+  {
+    "slug": "rote-mikrowelle",
+    "name": "Rote Mikrowelle",
+    "categoryNameCanonical": "Rote Mikrowelle",
+    "description": "Setzen Sie einen Farbakzent in Ihrer Küche mit einer roten Mikrowelle.",
+    "level": 1
+  },
+  {
+    "slug": "cremefarbene-mikrowelle",
+    "name": "Cremefarbene Mikrowelle",
+    "categoryNameCanonical": "Cremefarbene Mikrowelle",
+    "description": "Mikrowellen in Creme, Beige oder Altrosa für einen warmen und gemütlichen Stil.",
+    "level": 1
+  },
+  {
+    "slug": "silberne-mikrowelle",
+    "name": "Silberne Mikrowelle",
+    "categoryNameCanonical": "Silberne Mikrowelle",
+    "description": "Vielseitige silberfarbene Mikrowellen, die zu vielen Geräten passen.",
+    "level": 1
+  },
+  {
+    "slug": "nach-verwendung",
+    "name": "Nach Verwendung",
+    "categoryNameCanonical": "Nach Verwendung",
+    "description": "Finden Sie die passende Mikrowelle für spezifische Einsatzorte und Bedürfnisse, von zu Hause bis unterwegs.",
+    "subcategories": [
+      {
+        "slug": "mikrowelle-fuer-den-haushalt",
+        "name": "Mikrowelle für den Haushalt",
+        "categoryNameCanonical": "Mikrowelle für den Haushalt",
+        "description": "Standardmikrowellen für den täglichen Gebrauch in der heimischen Küche."
+      },
+      {
+        "slug": "mikrowelle-fuer-das-buero",
+        "name": "Mikrowelle für das Büro",
+        "categoryNameCanonical": "Mikrowelle für das Büro",
+        "description": "Kompakte und einfach zu bedienende Modelle für die Kaffeeküche im Büro."
+      },
+      {
+        "slug": "camping-mikrowelle",
+        "name": "Camping Mikrowelle",
+        "categoryNameCanonical": "Camping Mikrowelle",
+        "description": "Kleine und leichte Mikrowellen, ideal für Wohnmobil, Wohnwagen oder Campingplatz."
+      },
+      {
+        "slug": "mikrowelle-fuer-senioren",
+        "name": "Mikrowelle für Senioren",
+        "categoryNameCanonical": "Mikrowelle für Senioren",
+        "description": "Besonders einfach zu bedienende Geräte mit großen Tasten und klaren Anzeigen."
+      },
+      {
+        "slug": "mikrowelle-fuer-lkw",
+        "name": "Mikrowelle für LKW",
+        "categoryNameCanonical": "Mikrowelle für LKW",
+        "description": "Kompakte 24V-Mikrowellen für den Einsatz in Lastkraftwagen."
+      }
+    ],
+    "level": 0,
+    "parentCategoryId": null
+  },
+  {
+    "slug": "mikrowelle-fuer-den-haushalt",
+    "name": "Mikrowelle für den Haushalt",
+    "categoryNameCanonical": "Mikrowelle für den Haushalt",
+    "description": "Standardmikrowellen für den täglichen Gebrauch in der heimischen Küche.",
+    "level": 1
+  },
+  {
+    "slug": "mikrowelle-fuer-das-buero",
+    "name": "Mikrowelle für das Büro",
+    "categoryNameCanonical": "Mikrowelle für das Büro",
+    "description": "Kompakte und einfach zu bedienende Modelle für die Kaffeeküche im Büro.",
+    "level": 1
+  },
+  {
+    "slug": "camping-mikrowelle",
+    "name": "Camping Mikrowelle",
+    "categoryNameCanonical": "Camping Mikrowelle",
+    "description": "Kleine und leichte Mikrowellen, ideal für Wohnmobil, Wohnwagen oder Campingplatz.",
+    "level": 1
+  },
+  {
+    "slug": "mikrowelle-fuer-senioren",
+    "name": "Mikrowelle für Senioren",
+    "categoryNameCanonical": "Mikrowelle für Senioren",
+    "description": "Besonders einfach zu bedienende Geräte mit großen Tasten und klaren Anzeigen.",
+    "level": 1
+  },
+  {
+    "slug": "mikrowelle-fuer-lkw",
+    "name": "Mikrowelle für LKW",
+    "categoryNameCanonical": "Mikrowelle für LKW",
+    "description": "Kompakte 24V-Mikrowellen für den Einsatz in Lastkraftwagen.",
+    "level": 1
+  },
+  {
+    "slug": "nach-preis",
     "name": "Nach Preis",
     "categoryNameCanonical": "Nach Preis",
-    "description": "Filtern Sie Wasserkocher nach Ihrem Budget. Finden Sie alles von preiswerten Basismodellen bis hin zu Premium-Designgeräten.",
+    "description": "Finden Sie Mikrowellen in Ihrer gewünschten Preisklasse, von günstigen Einsteigermodellen bis hin zu Premium-Geräten.",
     "subcategories": [
       {
-        "slug": "wasserkocher-unter-30-euro",
-        "name": "Wasserkocher unter 30€",
-        "categoryNameCanonical": "Wasserkocher unter 30€",
-        "description": "Entdecken Sie günstige und funktionale Wasserkocher für den kleinen Geldbeutel.",
+        "slug": "mikrowelle-unter-75",
+        "name": "Mikrowelle unter 75€",
+        "categoryNameCanonical": "Mikrowelle unter 75€",
+        "description": "Günstige Solo-Mikrowellen und einfache Modelle für das kleine Budget.",
         "priceRange": {
           "lowPrice": 0,
-          "highPrice": 3000
+          "highPrice": 7500
         }
       },
       {
-        "slug": "wasserkocher-30-50-euro",
-        "name": "Wasserkocher 30€-50€",
-        "categoryNameCanonical": "Wasserkocher 30€-50€",
-        "description": "Finden Sie Wasserkocher mit gutem Preis-Leistungs-Verhältnis und zusätzlichen Funktionen.",
+        "slug": "mikrowelle-75-125",
+        "name": "Mikrowelle 75€-125€",
+        "categoryNameCanonical": "Mikrowelle 75€-125€",
+        "description": "Solide Mikrowellen im mittleren Preissegment, oft mit Grillfunktion.",
         "priceRange": {
-          "lowPrice": 3000,
-          "highPrice": 5000
+          "lowPrice": 7500,
+          "highPrice": 12500
         }
       },
       {
-        "slug": "wasserkocher-50-80-euro",
-        "name": "Wasserkocher 50€-80€",
-        "categoryNameCanonical": "Wasserkocher 50€-80€",
-        "description": "Stöbern Sie in einer Auswahl von Marken-Wasserkochern mit erweiterten Funktionen und hochwertigen Materialien.",
+        "slug": "mikrowelle-125-200",
+        "name": "Mikrowelle 125€-200€",
+        "categoryNameCanonical": "Mikrowelle 125€-200€",
+        "description": "Hochwertige Kombi-Mikrowellen mit Grill und Heißluft.",
         "priceRange": {
-          "lowPrice": 5000,
-          "highPrice": 8000
+          "lowPrice": 12500,
+          "highPrice": 20000
         }
       },
       {
-        "slug": "wasserkocher-80-150-euro",
-        "name": "Wasserkocher 80€-150€",
-        "categoryNameCanonical": "Wasserkocher 80€-150€",
-        "description": "Entdecken Sie Premium-Wasserkocher mit präziser Temperatureinstellung und besonderen Designs.",
+        "slug": "mikrowelle-200-350",
+        "name": "Mikrowelle 200€-350€",
+        "categoryNameCanonical": "Mikrowelle 200€-350€",
+        "description": "Markengeräte mit erweiterten Funktionen wie Inverter-Technologie oder Crisp.",
         "priceRange": {
-          "lowPrice": 8000,
-          "highPrice": 15000
+          "lowPrice": 20000,
+          "highPrice": 35000
         }
       },
       {
-        "slug": "wasserkocher-150-250-euro",
-        "name": "Wasserkocher 150€-250€",
-        "categoryNameCanonical": "Wasserkocher 150€-250€",
-        "description": "Hochwertige Design-Wasserkocher von Top-Marken für höchste Ansprüche an Funktion und Ästhetik.",
+        "slug": "mikrowelle-350-500",
+        "name": "Mikrowelle 350€-500€",
+        "categoryNameCanonical": "Mikrowelle 350€-500€",
+        "description": "Premium-Standgeräte und gute Einbau-Mikrowellen.",
         "priceRange": {
-          "lowPrice": 15000,
-          "highPrice": 25000
+          "lowPrice": 35000,
+          "highPrice": 50000
         }
       },
       {
-        "slug": "wasserkocher-ueber-250-euro",
-        "name": "Wasserkocher über 250€",
-        "categoryNameCanonical": "Wasserkocher über 250€",
-        "description": "Exklusive Luxus-Wasserkocher und High-End-Modelle mit einzigartigen Merkmalen und außergewöhnlichem Design.",
+        "slug": "mikrowelle-ueber-500",
+        "name": "Mikrowelle über 500€",
+        "categoryNameCanonical": "Mikrowelle über 500€",
+        "description": "High-End Einbau-Kombigeräte mit umfangreicher Ausstattung.",
         "priceRange": {
-          "lowPrice": 25000,
+          "lowPrice": 50000,
           "highPrice": null
         }
       }
@@ -321,639 +728,183 @@
     "parentCategoryId": null
   },
   {
-    "slug": "wasserkocher-unter-30-euro",
-    "name": "Wasserkocher unter 30€",
-    "categoryNameCanonical": "Wasserkocher unter 30€",
-    "description": "Entdecken Sie günstige und funktionale Wasserkocher für den kleinen Geldbeutel.",
+    "slug": "mikrowelle-unter-75",
+    "name": "Mikrowelle unter 75€",
+    "categoryNameCanonical": "Mikrowelle unter 75€",
+    "description": "Günstige Solo-Mikrowellen und einfache Modelle für das kleine Budget.",
     "priceRange": {
       "lowPrice": 0,
-      "highPrice": 3000
+      "highPrice": 7500
     },
     "level": 1
   },
   {
-    "slug": "wasserkocher-30-50-euro",
-    "name": "Wasserkocher 30€-50€",
-    "categoryNameCanonical": "Wasserkocher 30€-50€",
-    "description": "Finden Sie Wasserkocher mit gutem Preis-Leistungs-Verhältnis und zusätzlichen Funktionen.",
+    "slug": "mikrowelle-75-125",
+    "name": "Mikrowelle 75€-125€",
+    "categoryNameCanonical": "Mikrowelle 75€-125€",
+    "description": "Solide Mikrowellen im mittleren Preissegment, oft mit Grillfunktion.",
     "priceRange": {
-      "lowPrice": 3000,
-      "highPrice": 5000
+      "lowPrice": 7500,
+      "highPrice": 12500
     },
     "level": 1
   },
   {
-    "slug": "wasserkocher-50-80-euro",
-    "name": "Wasserkocher 50€-80€",
-    "categoryNameCanonical": "Wasserkocher 50€-80€",
-    "description": "Stöbern Sie in einer Auswahl von Marken-Wasserkochern mit erweiterten Funktionen und hochwertigen Materialien.",
+    "slug": "mikrowelle-125-200",
+    "name": "Mikrowelle 125€-200€",
+    "categoryNameCanonical": "Mikrowelle 125€-200€",
+    "description": "Hochwertige Kombi-Mikrowellen mit Grill und Heißluft.",
     "priceRange": {
-      "lowPrice": 5000,
-      "highPrice": 8000
+      "lowPrice": 12500,
+      "highPrice": 20000
     },
     "level": 1
   },
   {
-    "slug": "wasserkocher-80-150-euro",
-    "name": "Wasserkocher 80€-150€",
-    "categoryNameCanonical": "Wasserkocher 80€-150€",
-    "description": "Entdecken Sie Premium-Wasserkocher mit präziser Temperatureinstellung und besonderen Designs.",
+    "slug": "mikrowelle-200-350",
+    "name": "Mikrowelle 200€-350€",
+    "categoryNameCanonical": "Mikrowelle 200€-350€",
+    "description": "Markengeräte mit erweiterten Funktionen wie Inverter-Technologie oder Crisp.",
     "priceRange": {
-      "lowPrice": 8000,
-      "highPrice": 15000
+      "lowPrice": 20000,
+      "highPrice": 35000
     },
     "level": 1
   },
   {
-    "slug": "wasserkocher-150-250-euro",
-    "name": "Wasserkocher 150€-250€",
-    "categoryNameCanonical": "Wasserkocher 150€-250€",
-    "description": "Hochwertige Design-Wasserkocher von Top-Marken für höchste Ansprüche an Funktion und Ästhetik.",
+    "slug": "mikrowelle-350-500",
+    "name": "Mikrowelle 350€-500€",
+    "categoryNameCanonical": "Mikrowelle 350€-500€",
+    "description": "Premium-Standgeräte und gute Einbau-Mikrowellen.",
     "priceRange": {
-      "lowPrice": 15000,
-      "highPrice": 25000
+      "lowPrice": 35000,
+      "highPrice": 50000
     },
     "level": 1
   },
   {
-    "slug": "wasserkocher-ueber-250-euro",
-    "name": "Wasserkocher über 250€",
-    "categoryNameCanonical": "Wasserkocher über 250€",
-    "description": "Exklusive Luxus-Wasserkocher und High-End-Modelle mit einzigartigen Merkmalen und außergewöhnlichem Design.",
+    "slug": "mikrowelle-ueber-500",
+    "name": "Mikrowelle über 500€",
+    "categoryNameCanonical": "Mikrowelle über 500€",
+    "description": "High-End Einbau-Kombigeräte mit umfangreicher Ausstattung.",
     "priceRange": {
-      "lowPrice": 25000,
+      "lowPrice": 50000,
       "highPrice": null
     },
     "level": 1
   },
   {
-    "slug": "wasserkocher-nach-funktionen",
-    "name": "Nach Funktionen",
-    "categoryNameCanonical": "Nach Funktionen",
-    "description": "Wählen Sie Ihren Wasserkocher basierend auf intelligenten und praktischen Funktionen, die den Alltag erleichtern.",
-    "subcategories": [
-      {
-        "slug": "wasserkocher-mit-temperatureinstellung",
-        "name": "Wasserkocher mit Temperatureinstellung",
-        "categoryNameCanonical": "Wasserkocher mit Temperatureinstellung",
-        "description": "Perfekt für Tee- und Kaffeeliebhaber. Erhitzen Sie Wasser gradgenau auf die gewünschte Temperatur."
-      },
-      {
-        "slug": "wasserkocher-mit-warmhaltefunktion",
-        "name": "Wasserkocher mit Warmhaltefunktion",
-        "categoryNameCanonical": "Wasserkocher mit Warmhaltefunktion",
-        "description": "Hält das Wasser nach dem Kochen für eine bestimmte Zeit auf der gewünschten Temperatur."
-      },
-      {
-        "slug": "wasserkocher-mit-kalkfilter",
-        "name": "Wasserkocher mit Kalkfilter",
-        "categoryNameCanonical": "Wasserkocher mit Kalkfilter",
-        "description": "Ausgestattet mit einem herausnehmbaren und waschbaren Filter, um Kalkablagerungen im Wasser zu reduzieren."
-      },
-      {
-        "slug": "wasserkocher-mit-led-beleuchtung",
-        "name": "Wasserkocher mit LED-Beleuchtung",
-        "categoryNameCanonical": "Wasserkocher mit LED-Beleuchtung",
-        "description": "Modelle mit integrierter Beleuchtung, die während des Kochvorgangs für einen stilvollen Effekt sorgt."
-      },
-      {
-        "slug": "smart-wasserkocher-mit-app-steuerung",
-        "name": "Smart-Wasserkocher mit App-Steuerung",
-        "categoryNameCanonical": "Smart-Wasserkocher mit App-Steuerung",
-        "description": "Steuern Sie Ihren Wasserkocher bequem per Smartphone-App oder Sprachassistenten wie Alexa."
-      },
-      {
-        "slug": "wasserkocher-mit-abschaltautomatik",
-        "name": "Wasserkocher mit Abschaltautomatik",
-        "categoryNameCanonical": "Wasserkocher mit Abschaltautomatik",
-        "description": "Sicherheitsfunktion, die das Gerät automatisch ausschaltet, sobald das Wasser kocht."
-      },
-      {
-        "slug": "wasserkocher-akkubetrieben",
-        "name": "Wasserkocher akkubetrieben",
-        "categoryNameCanonical": "Wasserkocher akkubetrieben",
-        "description": "Tragbare, batteriebetriebene Wasserkocher für den Einsatz ohne direkten Stromanschluss."
-      },
-      {
-        "slug": "wasserkocher-mit-abnehmbarem-deckel",
-        "name": "Wasserkocher mit abnehmbarem Deckel",
-        "categoryNameCanonical": "Wasserkocher mit abnehmbarem Deckel",
-        "description": "Modelle mit vollständig abnehmbarem Deckel für einfaches Befüllen und Reinigen."
-      }
-    ],
-    "level": 0,
-    "parentCategoryId": null
-  },
-  {
-    "slug": "wasserkocher-mit-temperatureinstellung",
-    "name": "Wasserkocher mit Temperatureinstellung",
-    "categoryNameCanonical": "Wasserkocher mit Temperatureinstellung",
-    "description": "Perfekt für Tee- und Kaffeeliebhaber. Erhitzen Sie Wasser gradgenau auf die gewünschte Temperatur.",
-    "level": 1
-  },
-  {
-    "slug": "wasserkocher-mit-warmhaltefunktion",
-    "name": "Wasserkocher mit Warmhaltefunktion",
-    "categoryNameCanonical": "Wasserkocher mit Warmhaltefunktion",
-    "description": "Hält das Wasser nach dem Kochen für eine bestimmte Zeit auf der gewünschten Temperatur.",
-    "level": 1
-  },
-  {
-    "slug": "wasserkocher-mit-kalkfilter",
-    "name": "Wasserkocher mit Kalkfilter",
-    "categoryNameCanonical": "Wasserkocher mit Kalkfilter",
-    "description": "Ausgestattet mit einem herausnehmbaren und waschbaren Filter, um Kalkablagerungen im Wasser zu reduzieren.",
-    "level": 1
-  },
-  {
-    "slug": "wasserkocher-mit-led-beleuchtung",
-    "name": "Wasserkocher mit LED-Beleuchtung",
-    "categoryNameCanonical": "Wasserkocher mit LED-Beleuchtung",
-    "description": "Modelle mit integrierter Beleuchtung, die während des Kochvorgangs für einen stilvollen Effekt sorgt.",
-    "level": 1
-  },
-  {
-    "slug": "smart-wasserkocher-mit-app-steuerung",
-    "name": "Smart-Wasserkocher mit App-Steuerung",
-    "categoryNameCanonical": "Smart-Wasserkocher mit App-Steuerung",
-    "description": "Steuern Sie Ihren Wasserkocher bequem per Smartphone-App oder Sprachassistenten wie Alexa.",
-    "level": 1
-  },
-  {
-    "slug": "wasserkocher-mit-abschaltautomatik",
-    "name": "Wasserkocher mit Abschaltautomatik",
-    "categoryNameCanonical": "Wasserkocher mit Abschaltautomatik",
-    "description": "Sicherheitsfunktion, die das Gerät automatisch ausschaltet, sobald das Wasser kocht.",
-    "level": 1
-  },
-  {
-    "slug": "wasserkocher-akkubetrieben",
-    "name": "Wasserkocher akkubetrieben",
-    "categoryNameCanonical": "Wasserkocher akkubetrieben",
-    "description": "Tragbare, batteriebetriebene Wasserkocher für den Einsatz ohne direkten Stromanschluss.",
-    "level": 1
-  },
-  {
-    "slug": "wasserkocher-mit-abnehmbarem-deckel",
-    "name": "Wasserkocher mit abnehmbarem Deckel",
-    "categoryNameCanonical": "Wasserkocher mit abnehmbarem Deckel",
-    "description": "Modelle mit vollständig abnehmbarem Deckel für einfaches Befüllen und Reinigen.",
-    "level": 1
-  },
-  {
-    "slug": "wasserkocher-nach-marke",
-    "name": "Nach Marke",
-    "categoryNameCanonical": "Nach Marke",
-    "description": "Kaufen Sie Wasserkocher von führenden und beliebten Marken. Finden Sie Ihr Lieblingsmodell von Herstellern wie WMF, Smeg, Bosch und vielen mehr.",
-    "subcategories": [
-      {
-        "slug": "wmf-wasserkocher",
-        "name": "Wmf Wasserkocher",
-        "categoryNameCanonical": "Wmf Wasserkocher",
-        "description": "Entdecken Sie hochwertige Edelstahl-Wasserkocher von WMF, bekannt für Qualität und Langlebigkeit."
-      },
-      {
-        "slug": "smeg-wasserkocher",
-        "name": "Smeg Wasserkocher",
-        "categoryNameCanonical": "Smeg Wasserkocher",
-        "description": "Kultige Retro-Design-Wasserkocher im 50er-Jahre-Stil in einer Vielzahl von Farben."
-      },
-      {
-        "slug": "bosch-wasserkocher",
-        "name": "Bosch Wasserkocher",
-        "categoryNameCanonical": "Bosch Wasserkocher",
-        "description": "Zuverlässige und innovative Wasserkocher von Bosch für den täglichen Gebrauch."
-      },
-      {
-        "slug": "lg-wasserkocher",
-        "name": "Lg Wasserkocher",
-        "categoryNameCanonical": "Lg Wasserkocher",
-        "description": "Moderne und technologisch fortschrittliche Wasserkocher von LG."
-      },
-      {
-        "slug": "philips-wasserkocher",
-        "name": "Philips Wasserkocher",
-        "categoryNameCanonical": "Philips Wasserkocher",
-        "description": "Finden Sie eine breite Palette an Philips Wasserkochern, von Basismodellen bis zu Geräten mit Temperatureinstellung."
-      },
-      {
-        "slug": "braun-wasserkocher",
-        "name": "Braun Wasserkocher",
-        "categoryNameCanonical": "Braun Wasserkocher",
-        "description": "Wasserkocher von Braun, die durch ihr zeitloses Design und ihre einfache Handhabung überzeugen."
-      },
-      {
-        "slug": "alessi-wasserkocher",
-        "name": "Alessi Wasserkocher",
-        "categoryNameCanonical": "Alessi Wasserkocher",
-        "description": "Ikonische Design-Wasserkocher von Alessi, die Funktionalität und Kunst verbinden."
-      },
-      {
-        "slug": "aeg-wasserkocher",
-        "name": "Aeg Wasserkocher",
-        "categoryNameCanonical": "Aeg Wasserkocher",
-        "description": "Leistungsstarke und elegante Wasserkocher von AEG für die moderne Küche."
-      },
-      {
-        "slug": "bodum-wasserkocher",
-        "name": "Bodum Wasserkocher",
-        "categoryNameCanonical": "Bodum Wasserkocher",
-        "description": "Funktionale und stilvolle Wasserkocher von Bodum, oft aus Glas und Edelstahl gefertigt."
-      },
-      {
-        "slug": "clatronic-wasserkocher",
-        "name": "Clatronic Wasserkocher",
-        "categoryNameCanonical": "Clatronic Wasserkocher",
-        "description": "Preiswerte und praktische Wasserkocher von Clatronic in verschiedenen Designs."
-      },
-      {
-        "slug": "cosori-wasserkocher",
-        "name": "Cosori Wasserkocher",
-        "categoryNameCanonical": "Cosori Wasserkocher",
-        "description": "Beliebte Wasserkocher, oft mit präziser Temperatureinstellung für Barista-Qualität."
-      },
-      {
-        "slug": "kitchenaid-wasserkocher",
-        "name": "KitchenAid Wasserkocher",
-        "categoryNameCanonical": "KitchenAid Wasserkocher",
-        "description": "Hochwertige Wasserkocher im unverwechselbaren KitchenAid-Design und passenden Farben."
-      }
-    ],
-    "level": 0,
-    "parentCategoryId": null
-  },
-  {
-    "slug": "wmf-wasserkocher",
-    "name": "Wmf Wasserkocher",
-    "categoryNameCanonical": "Wmf Wasserkocher",
-    "description": "Entdecken Sie hochwertige Edelstahl-Wasserkocher von WMF, bekannt für Qualität und Langlebigkeit.",
-    "level": 1
-  },
-  {
-    "slug": "smeg-wasserkocher",
-    "name": "Smeg Wasserkocher",
-    "categoryNameCanonical": "Smeg Wasserkocher",
-    "description": "Kultige Retro-Design-Wasserkocher im 50er-Jahre-Stil in einer Vielzahl von Farben.",
-    "level": 1
-  },
-  {
-    "slug": "bosch-wasserkocher",
-    "name": "Bosch Wasserkocher",
-    "categoryNameCanonical": "Bosch Wasserkocher",
-    "description": "Zuverlässige und innovative Wasserkocher von Bosch für den täglichen Gebrauch.",
-    "level": 1
-  },
-  {
-    "slug": "lg-wasserkocher",
-    "name": "Lg Wasserkocher",
-    "categoryNameCanonical": "Lg Wasserkocher",
-    "description": "Moderne und technologisch fortschrittliche Wasserkocher von LG.",
-    "level": 1
-  },
-  {
-    "slug": "philips-wasserkocher",
-    "name": "Philips Wasserkocher",
-    "categoryNameCanonical": "Philips Wasserkocher",
-    "description": "Finden Sie eine breite Palette an Philips Wasserkochern, von Basismodellen bis zu Geräten mit Temperatureinstellung.",
-    "level": 1
-  },
-  {
-    "slug": "braun-wasserkocher",
-    "name": "Braun Wasserkocher",
-    "categoryNameCanonical": "Braun Wasserkocher",
-    "description": "Wasserkocher von Braun, die durch ihr zeitloses Design und ihre einfache Handhabung überzeugen.",
-    "level": 1
-  },
-  {
-    "slug": "alessi-wasserkocher",
-    "name": "Alessi Wasserkocher",
-    "categoryNameCanonical": "Alessi Wasserkocher",
-    "description": "Ikonische Design-Wasserkocher von Alessi, die Funktionalität und Kunst verbinden.",
-    "level": 1
-  },
-  {
-    "slug": "aeg-wasserkocher",
-    "name": "Aeg Wasserkocher",
-    "categoryNameCanonical": "Aeg Wasserkocher",
-    "description": "Leistungsstarke und elegante Wasserkocher von AEG für die moderne Küche.",
-    "level": 1
-  },
-  {
-    "slug": "bodum-wasserkocher",
-    "name": "Bodum Wasserkocher",
-    "categoryNameCanonical": "Bodum Wasserkocher",
-    "description": "Funktionale und stilvolle Wasserkocher von Bodum, oft aus Glas und Edelstahl gefertigt.",
-    "level": 1
-  },
-  {
-    "slug": "clatronic-wasserkocher",
-    "name": "Clatronic Wasserkocher",
-    "categoryNameCanonical": "Clatronic Wasserkocher",
-    "description": "Preiswerte und praktische Wasserkocher von Clatronic in verschiedenen Designs.",
-    "level": 1
-  },
-  {
-    "slug": "cosori-wasserkocher",
-    "name": "Cosori Wasserkocher",
-    "categoryNameCanonical": "Cosori Wasserkocher",
-    "description": "Beliebte Wasserkocher, oft mit präziser Temperatureinstellung für Barista-Qualität.",
-    "level": 1
-  },
-  {
-    "slug": "kitchenaid-wasserkocher",
-    "name": "KitchenAid Wasserkocher",
-    "categoryNameCanonical": "KitchenAid Wasserkocher",
-    "description": "Hochwertige Wasserkocher im unverwechselbaren KitchenAid-Design und passenden Farben.",
-    "level": 1
-  },
-  {
-    "slug": "wasserkocher-nach-stil",
-    "name": "Nach Stil",
-    "categoryNameCanonical": "Nach Stil",
-    "description": "Finden Sie einen Wasserkocher, der perfekt zu Ihrem Küchenstil passt, von Retro und Vintage bis hin zu modern und minimalistisch.",
-    "subcategories": [
-      {
-        "slug": "retro-vintage-wasserkocher",
-        "name": "Retro & Vintage Wasserkocher",
-        "categoryNameCanonical": "Retro & Vintage Wasserkocher",
-        "description": "Wasserkocher im Stil der 50er und 60er Jahre, oft in Pastellfarben und mit runden Formen."
-      },
-      {
-        "slug": "design-wasserkocher",
-        "name": "Design Wasserkocher",
-        "categoryNameCanonical": "Design Wasserkocher",
-        "description": "Ausgefallene und ästhetische Wasserkocher, die als Blickfang in Ihrer Küche dienen."
-      },
-      {
-        "slug": "moderne-wasserkocher",
-        "name": "Moderne Wasserkocher",
-        "categoryNameCanonical": "Moderne Wasserkocher",
-        "description": "Minimalistische und schlichte Designs, oft aus Edelstahl oder Glas, für eine zeitgemäße Küche."
-      },
-      {
-        "slug": "altmodische-wasserkocher",
-        "name": "Altmodische Wasserkocher",
-        "categoryNameCanonical": "Altmodische Wasserkocher",
-        "description": "Klassische und traditionelle Modelle, die an alte Wasserkessel erinnern."
-      },
-      {
-        "slug": "schwarze-wasserkocher",
-        "name": "Schwarze Wasserkocher",
-        "categoryNameCanonical": "Schwarze Wasserkocher",
-        "description": "Elegante und zeitlose Wasserkocher in matten oder glänzenden Schwarztönen."
-      },
-      {
-        "slug": "weisse-wasserkocher",
-        "name": "Weiße Wasserkocher",
-        "categoryNameCanonical": "Weiße Wasserkocher",
-        "description": "Helle und freundliche Wasserkocher, die sich nahtlos in jede Kücheneinrichtung einfügen."
-      },
-      {
-        "slug": "cremefarbene-beige-wasserkocher",
-        "name": "Cremefarbene & Beige Wasserkocher",
-        "categoryNameCanonical": "Cremefarbene & Beige Wasserkocher",
-        "description": "Wasserkocher in warmen Creme- und Beigetönen für eine gemütliche Atmosphäre."
-      },
-      {
-        "slug": "bunte-wasserkocher",
-        "name": "Bunte Wasserkocher",
-        "categoryNameCanonical": "Bunte Wasserkocher",
-        "description": "Setzen Sie Farbakzente mit Wasserkochern in leuchtenden Farben wie Rot, Blau oder Grün."
-      }
-    ],
-    "level": 0,
-    "parentCategoryId": null
-  },
-  {
-    "slug": "retro-vintage-wasserkocher",
-    "name": "Retro & Vintage Wasserkocher",
-    "categoryNameCanonical": "Retro & Vintage Wasserkocher",
-    "description": "Wasserkocher im Stil der 50er und 60er Jahre, oft in Pastellfarben und mit runden Formen.",
-    "level": 1
-  },
-  {
-    "slug": "design-wasserkocher",
-    "name": "Design Wasserkocher",
-    "categoryNameCanonical": "Design Wasserkocher",
-    "description": "Ausgefallene und ästhetische Wasserkocher, die als Blickfang in Ihrer Küche dienen.",
-    "level": 1
-  },
-  {
-    "slug": "moderne-wasserkocher",
-    "name": "Moderne Wasserkocher",
-    "categoryNameCanonical": "Moderne Wasserkocher",
-    "description": "Minimalistische und schlichte Designs, oft aus Edelstahl oder Glas, für eine zeitgemäße Küche.",
-    "level": 1
-  },
-  {
-    "slug": "altmodische-wasserkocher",
-    "name": "Altmodische Wasserkocher",
-    "categoryNameCanonical": "Altmodische Wasserkocher",
-    "description": "Klassische und traditionelle Modelle, die an alte Wasserkessel erinnern.",
-    "level": 1
-  },
-  {
-    "slug": "schwarze-wasserkocher",
-    "name": "Schwarze Wasserkocher",
-    "categoryNameCanonical": "Schwarze Wasserkocher",
-    "description": "Elegante und zeitlose Wasserkocher in matten oder glänzenden Schwarztönen.",
-    "level": 1
-  },
-  {
-    "slug": "weisse-wasserkocher",
-    "name": "Weiße Wasserkocher",
-    "categoryNameCanonical": "Weiße Wasserkocher",
-    "description": "Helle und freundliche Wasserkocher, die sich nahtlos in jede Kücheneinrichtung einfügen.",
-    "level": 1
-  },
-  {
-    "slug": "cremefarbene-beige-wasserkocher",
-    "name": "Cremefarbene & Beige Wasserkocher",
-    "categoryNameCanonical": "Cremefarbene & Beige Wasserkocher",
-    "description": "Wasserkocher in warmen Creme- und Beigetönen für eine gemütliche Atmosphäre.",
-    "level": 1
-  },
-  {
-    "slug": "bunte-wasserkocher",
-    "name": "Bunte Wasserkocher",
-    "categoryNameCanonical": "Bunte Wasserkocher",
-    "description": "Setzen Sie Farbakzente mit Wasserkochern in leuchtenden Farben wie Rot, Blau oder Grün.",
-    "level": 1
-  },
-  {
-    "slug": "wasserkocher-nach-verwendung",
-    "name": "Nach Verwendung",
-    "categoryNameCanonical": "Nach Verwendung",
-    "description": "Spezielle Wasserkocher für jeden Anlass, egal ob für die Zubereitung von Babynahrung, für den Campingurlaub oder für das Büro.",
-    "subcategories": [
-      {
-        "slug": "wasserkocher-fuer-babynahrung",
-        "name": "Wasserkocher für Babynahrung",
-        "categoryNameCanonical": "Wasserkocher für Babynahrung",
-        "description": "Modelle mit präziser Temperatureinstellung (z.B. 40°C), ideal für die Zubereitung von Babyflaschen."
-      },
-      {
-        "slug": "wasserkocher-fuer-camping-und-auto",
-        "name": "Wasserkocher für Camping & Auto",
-        "categoryNameCanonical": "Wasserkocher für Camping & Auto",
-        "description": "Kompakte Wasserkocher mit 12V-Anschluss oder Akkubetrieb für den mobilen Einsatz."
-      },
-      {
-        "slug": "wasserkocher-fuer-das-buero",
-        "name": "Wasserkocher für das Büro",
-        "categoryNameCanonical": "Wasserkocher für das Büro",
-        "description": "Leise und schnelle Wasserkocher, perfekt für eine schnelle Tasse Tee oder Kaffee am Arbeitsplatz."
-      },
-      {
-        "slug": "wasserkocher-fuer-teeliebhaber",
-        "name": "Wasserkocher für Teeliebhaber",
-        "categoryNameCanonical": "Wasserkocher für Teeliebhaber",
-        "description": "Geräte mit verschiedenen Temperaturstufen für grünen, schwarzen oder weißen Tee."
-      },
-      {
-        "slug": "wasserkocher-fuer-baristas",
-        "name": "Wasserkocher für Baristas",
-        "categoryNameCanonical": "Wasserkocher für Baristas",
-        "description": "Gooseneck-Wasserkocher (Schwanenhals) für präzises Aufgießen von Filterkaffee."
-      },
-      {
-        "slug": "wasserkocher-fuer-die-baustelle",
-        "name": "Wasserkocher für die Baustelle",
-        "categoryNameCanonical": "Wasserkocher für die Baustelle",
-        "description": "Besonders robuste und widerstandsfähige Wasserkocher für den anspruchsvollen Einsatz."
-      }
-    ],
-    "level": 0,
-    "parentCategoryId": null
-  },
-  {
-    "slug": "wasserkocher-fuer-babynahrung",
-    "name": "Wasserkocher für Babynahrung",
-    "categoryNameCanonical": "Wasserkocher für Babynahrung",
-    "description": "Modelle mit präziser Temperatureinstellung (z.B. 40°C), ideal für die Zubereitung von Babyflaschen.",
-    "level": 1
-  },
-  {
-    "slug": "wasserkocher-fuer-camping-und-auto",
-    "name": "Wasserkocher für Camping & Auto",
-    "categoryNameCanonical": "Wasserkocher für Camping & Auto",
-    "description": "Kompakte Wasserkocher mit 12V-Anschluss oder Akkubetrieb für den mobilen Einsatz.",
-    "level": 1
-  },
-  {
-    "slug": "wasserkocher-fuer-das-buero",
-    "name": "Wasserkocher für das Büro",
-    "categoryNameCanonical": "Wasserkocher für das Büro",
-    "description": "Leise und schnelle Wasserkocher, perfekt für eine schnelle Tasse Tee oder Kaffee am Arbeitsplatz.",
-    "level": 1
-  },
-  {
-    "slug": "wasserkocher-fuer-teeliebhaber",
-    "name": "Wasserkocher für Teeliebhaber",
-    "categoryNameCanonical": "Wasserkocher für Teeliebhaber",
-    "description": "Geräte mit verschiedenen Temperaturstufen für grünen, schwarzen oder weißen Tee.",
-    "level": 1
-  },
-  {
-    "slug": "wasserkocher-fuer-baristas",
-    "name": "Wasserkocher für Baristas",
-    "categoryNameCanonical": "Wasserkocher für Baristas",
-    "description": "Gooseneck-Wasserkocher (Schwanenhals) für präzises Aufgießen von Filterkaffee.",
-    "level": 1
-  },
-  {
-    "slug": "wasserkocher-fuer-die-baustelle",
-    "name": "Wasserkocher für die Baustelle",
-    "categoryNameCanonical": "Wasserkocher für die Baustelle",
-    "description": "Besonders robuste und widerstandsfähige Wasserkocher für den anspruchsvollen Einsatz.",
-    "level": 1
-  },
-  {
-    "slug": "wasserkocher-teile-und-zubehoer",
+    "slug": "teile-und-zubehoer",
     "name": "Teile und Zubehör",
     "categoryNameCanonical": "Teile und Zubehör",
-    "description": "Finden Sie hier Ersatzteile und praktisches Zubehör, um die Lebensdauer und Funktionalität Ihres Wasserkochers zu erhalten.",
+    "description": "Hier finden Sie Ersatzteile und praktisches Zubehör, um die Funktionalität Ihrer Mikrowelle zu erhalten und zu erweitern.",
     "subcategories": [
       {
-        "slug": "entkalker-fuer-wasserkocher",
-        "name": "Entkalker für Wasserkocher",
-        "categoryNameCanonical": "Entkalker für Wasserkocher",
-        "description": "Spezielle Reiniger und Entkalker zur regelmäßigen Pflege und Entfernung von Kalkablagerungen."
+        "slug": "abdeckhauben-fuer-mikrowelle",
+        "name": "Abdeckhauben für Mikrowelle",
+        "categoryNameCanonical": "Abdeckhauben für Mikrowelle",
+        "description": "Praktische Hauben zum Abdecken von Speisen, um Spritzer im Garraum zu vermeiden."
       },
       {
-        "slug": "ersatzfilter-fuer-wasserkocher",
-        "name": "Ersatzfilter für Wasserkocher",
-        "categoryNameCanonical": "Ersatzfilter für Wasserkocher",
-        "description": "Austauschbare Kalkfilter für verschiedene Marken und Modelle zur Sicherstellung der Wasserqualität."
+        "slug": "drehteller-fuer-mikrowelle",
+        "name": "Drehteller für Mikrowelle",
+        "categoryNameCanonical": "Drehteller für Mikrowelle",
+        "description": "Ersatz-Glasdrehteller in verschiedenen Größen für alle gängigen Modelle."
       },
       {
-        "slug": "ersatzdeckel-fuer-wasserkocher",
-        "name": "Ersatzdeckel für Wasserkocher",
-        "categoryNameCanonical": "Ersatzdeckel für Wasserkocher",
-        "description": "Original-Ersatzdeckel, falls der Deckel Ihres Wasserkochers beschädigt wurde."
+        "slug": "halterungen-und-regale-fuer-mikrowelle",
+        "name": "Halterungen und Regale für Mikrowelle",
+        "categoryNameCanonical": "Halterungen und Regale für Mikrowelle",
+        "description": "Wandhalterungen und Regale zur platzsparenden Aufbewahrung Ihrer Mikrowelle."
       },
       {
-        "slug": "basisstationen-fuer-wasserkocher",
-        "name": "Basisstationen für Wasserkocher",
-        "categoryNameCanonical": "Basisstationen für Wasserkocher",
-        "description": "Ersatz-Basisstationen mit Stromanschluss für kabellose Wasserkocher."
+        "slug": "mikrowellengeschirr",
+        "name": "Mikrowellengeschirr",
+        "categoryNameCanonical": "Mikrowellengeschirr",
+        "description": "Behälter, Teller und Töpfe, die speziell für die Verwendung in der Mikrowelle geeignet sind."
       },
       {
-        "slug": "abdeckungen-fuer-wasserkocher",
-        "name": "Abdeckungen für Wasserkocher",
-        "categoryNameCanonical": "Abdeckungen für Wasserkocher",
-        "description": "Schutzhüllen und Abdeckungen, um Ihren Wasserkocher vor Staub und Schmutz zu schützen."
+        "slug": "ersatzlampen-fuer-mikrowelle",
+        "name": "Ersatzlampen für Mikrowelle",
+        "categoryNameCanonical": "Ersatzlampen für Mikrowelle",
+        "description": "Spezielle Glühbirnen zur Ausleuchtung des Innenraums Ihrer Mikrowelle."
       },
       {
-        "slug": "ablagen-und-untersetzer-fuer-wasserkocher",
-        "name": "Ablagen und Untersetzer für Wasserkocher",
-        "categoryNameCanonical": "Ablagen und Untersetzer für Wasserkocher",
-        "description": "Praktische Ablagen oder hitzebeständige Untersetzer für Ihre Teestation."
+        "slug": "rollenringe-fuer-mikrowelle",
+        "name": "Rollenringe für Mikrowelle",
+        "categoryNameCanonical": "Rollenringe für Mikrowelle",
+        "description": "Ersatz-Drehringe und Rollenführungen für den Mikrowellen-Drehteller."
+      },
+      {
+        "slug": "reiniger-fuer-mikrowelle",
+        "name": "Reiniger für Mikrowelle",
+        "categoryNameCanonical": "Reiniger für Mikrowelle",
+        "description": "Spezialreiniger und Dampfreiniger für eine einfache und hygienische Säuberung."
+      },
+      {
+        "slug": "backbleche-und-roste-fuer-mikrowelle",
+        "name": "Backbleche und Roste für Mikrowelle",
+        "categoryNameCanonical": "Backbleche und Roste für Mikrowelle",
+        "description": "Zusätzliche Roste und Crisp-Platten für Kombigeräte mit Grill- oder Heißluftfunktion."
       }
     ],
     "level": 0,
     "parentCategoryId": null
   },
   {
-    "slug": "entkalker-fuer-wasserkocher",
-    "name": "Entkalker für Wasserkocher",
-    "categoryNameCanonical": "Entkalker für Wasserkocher",
-    "description": "Spezielle Reiniger und Entkalker zur regelmäßigen Pflege und Entfernung von Kalkablagerungen.",
+    "slug": "abdeckhauben-fuer-mikrowelle",
+    "name": "Abdeckhauben für Mikrowelle",
+    "categoryNameCanonical": "Abdeckhauben für Mikrowelle",
+    "description": "Praktische Hauben zum Abdecken von Speisen, um Spritzer im Garraum zu vermeiden.",
     "level": 1
   },
   {
-    "slug": "ersatzfilter-fuer-wasserkocher",
-    "name": "Ersatzfilter für Wasserkocher",
-    "categoryNameCanonical": "Ersatzfilter für Wasserkocher",
-    "description": "Austauschbare Kalkfilter für verschiedene Marken und Modelle zur Sicherstellung der Wasserqualität.",
+    "slug": "drehteller-fuer-mikrowelle",
+    "name": "Drehteller für Mikrowelle",
+    "categoryNameCanonical": "Drehteller für Mikrowelle",
+    "description": "Ersatz-Glasdrehteller in verschiedenen Größen für alle gängigen Modelle.",
     "level": 1
   },
   {
-    "slug": "ersatzdeckel-fuer-wasserkocher",
-    "name": "Ersatzdeckel für Wasserkocher",
-    "categoryNameCanonical": "Ersatzdeckel für Wasserkocher",
-    "description": "Original-Ersatzdeckel, falls der Deckel Ihres Wasserkochers beschädigt wurde.",
+    "slug": "halterungen-und-regale-fuer-mikrowelle",
+    "name": "Halterungen und Regale für Mikrowelle",
+    "categoryNameCanonical": "Halterungen und Regale für Mikrowelle",
+    "description": "Wandhalterungen und Regale zur platzsparenden Aufbewahrung Ihrer Mikrowelle.",
     "level": 1
   },
   {
-    "slug": "basisstationen-fuer-wasserkocher",
-    "name": "Basisstationen für Wasserkocher",
-    "categoryNameCanonical": "Basisstationen für Wasserkocher",
-    "description": "Ersatz-Basisstationen mit Stromanschluss für kabellose Wasserkocher.",
+    "slug": "mikrowellengeschirr",
+    "name": "Mikrowellengeschirr",
+    "categoryNameCanonical": "Mikrowellengeschirr",
+    "description": "Behälter, Teller und Töpfe, die speziell für die Verwendung in der Mikrowelle geeignet sind.",
     "level": 1
   },
   {
-    "slug": "abdeckungen-fuer-wasserkocher",
-    "name": "Abdeckungen für Wasserkocher",
-    "categoryNameCanonical": "Abdeckungen für Wasserkocher",
-    "description": "Schutzhüllen und Abdeckungen, um Ihren Wasserkocher vor Staub und Schmutz zu schützen.",
+    "slug": "ersatzlampen-fuer-mikrowelle",
+    "name": "Ersatzlampen für Mikrowelle",
+    "categoryNameCanonical": "Ersatzlampen für Mikrowelle",
+    "description": "Spezielle Glühbirnen zur Ausleuchtung des Innenraums Ihrer Mikrowelle.",
     "level": 1
   },
   {
-    "slug": "ablagen-und-untersetzer-fuer-wasserkocher",
-    "name": "Ablagen und Untersetzer für Wasserkocher",
-    "categoryNameCanonical": "Ablagen und Untersetzer für Wasserkocher",
-    "description": "Praktische Ablagen oder hitzebeständige Untersetzer für Ihre Teestation.",
+    "slug": "rollenringe-fuer-mikrowelle",
+    "name": "Rollenringe für Mikrowelle",
+    "categoryNameCanonical": "Rollenringe für Mikrowelle",
+    "description": "Ersatz-Drehringe und Rollenführungen für den Mikrowellen-Drehteller.",
+    "level": 1
+  },
+  {
+    "slug": "reiniger-fuer-mikrowelle",
+    "name": "Reiniger für Mikrowelle",
+    "categoryNameCanonical": "Reiniger für Mikrowelle",
+    "description": "Spezialreiniger und Dampfreiniger für eine einfache und hygienische Säuberung.",
+    "level": 1
+  },
+  {
+    "slug": "backbleche-und-roste-fuer-mikrowelle",
+    "name": "Backbleche und Roste für Mikrowelle",
+    "categoryNameCanonical": "Backbleche und Roste für Mikrowelle",
+    "description": "Zusätzliche Roste und Crisp-Platten für Kombigeräte mit Grill- oder Heißluftfunktion.",
     "level": 1
   }
 ]

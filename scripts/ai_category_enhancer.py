@@ -1062,12 +1062,12 @@ Respond ONLY with the HTML:"""
         return enhanced_category
 
     def _post_process_content(self, html_content):
-        """Sanitize generated HTML content (e.g., simplify Sources externes list items)."""
+        """Sanitize generated HTML content (e.g., simplify sources list items)."""
         if not html_content:
             return html_content
 
         try:
-            # Ensure Sources externes list items only contain the link (remove extra descriptions)
+            # Ensure sources list items only contain the link (remove extra descriptions)
             pattern = re.compile(r'(<li>\s*<a[^>]*>.*?</a))(?:\s*[:\-–]?[^<]*)</li>', re.IGNORECASE | re.DOTALL)
             cleaned_content = pattern.sub(lambda m: f"{m.group(1)}</li>", html_content)
             return cleaned_content
@@ -1168,7 +1168,7 @@ REQUIREMENTS:
 - Content: SEO-optimized HTML (500-600 words) with proper H2, H3 structure, lists, benefits, and natural keyword integration
 - CRITICAL: Naturally include synonym variations in the content (e.g., mention both "grand" and "grande taille" if applicable)
 - CRITICAL: Use synonym variations in headings and body text to capture all search variations
-- Add a concluding "<h3>Sources externes</h3>" section in the HTML with bullet links to the external sources you provide
+- Add a concluding "<h3>External sources</h3>" section in the HTML (translate the heading into {language_name}) with bullet links to the external sources you provide
 - CRITICAL: Include long-tail keywords naturally throughout the content
 - CRITICAL: Use proper heading hierarchy: H2 for main sections, H3 for subsections
 - CRITICAL: NO comparison tables, NO product links in content

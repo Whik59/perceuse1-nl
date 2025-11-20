@@ -78,27 +78,72 @@ const CategoryPage = async ({ params }: CategoryPageProps) => {
     }
   }
   
+  console.log('🔍 [DEBUG] CategoryPage - Category IDs to load:', categoryIdsToLoad);
+  
   const categoryProducts = allProducts.filter(product => 
     product.categoryIds?.some(catId => categoryIdsToLoad.includes(catId))
   );
   console.log('🔍 [DEBUG] CategoryPage - Found', categoryProducts.length, 'products for category');
+  if (categoryProducts.length === 0) {
+    console.log('🔍 [DEBUG] CategoryPage - No products matched. Sample product data:', allProducts[0] ? {
+      slug: allProducts[0].slug,
+      categoryIds: allProducts[0].categoryIds,
+    } : 'No products available.');
+  } else {
+    console.log('🔍 [DEBUG] CategoryPage - First product sample:', {
+      slug: categoryProducts[0].slug,
+      categoryIds: categoryProducts[0].categoryIds,
+    });
+  }
   
   // Load category content from static files
   let categoryContent: CategoryContent | null = null;
   try {
     console.log('🔍 [DEBUG] CategoryPage - Loading category content for:', fullSlug);
-    const contentPath = path.join(process.cwd(), 'public', 'api-data', 'category-content', `${fullSlug}.json`);
     
-    if (fs.existsSync(contentPath)) {
-      const contentData = JSON.parse(fs.readFileSync(contentPath, 'utf8'));
-      if (contentData?.content) {
-        categoryContent = contentData.content;
-        console.log('🔍 [DEBUG] CategoryPage - Loaded category content, has top3Products:', !!categoryContent?.top3Products);
-      } else {
-        console.log('🔍 [DEBUG] CategoryPage - Category content file exists but has no content field');
-      }
+    // Try public/api-data/category-content first (for static export)
+    const publicContentPath = path.join(process.cwd(), 'public', 'api-data', 'category-content', `${fullSlug}.json`);
+    console.log('🔍 [DEBUG] CategoryPage - Looking for content file at:', publicContentPath);
+    
+    let contentData = null;
+    if (fs.existsSync(publicContentPath)) {
+      contentData = JSON.parse(fs.readFileSync(publicContentPath, 'utf8'));
+      console.log('🔍 [DEBUG] CategoryPage - Found content in public/api-data');
     } else {
-      console.log('🔍 [DEBUG] CategoryPage - Category content file not found at:', contentPath);
+      // Fallback: Try data/categories/<id>.json (for localhost)
+      if (category.categoryId) {
+        const dataContentPath = path.join(process.cwd(), 'data', 'categories', `${category.categoryId}.json`);
+        console.log('🔍 [DEBUG] CategoryPage - Trying fallback path:', dataContentPath);
+        
+        if (fs.existsSync(dataContentPath)) {
+          const categoryData = JSON.parse(fs.readFileSync(dataContentPath, 'utf8'));
+          // Format as expected by CategoryPage
+          contentData = {
+            content: {
+              slug: categoryData.slug,
+              title: categoryData.seo?.title || categoryData.categoryNameCanonical || categoryData.name || '',
+              description: categoryData.description || '',
+              keywords: categoryData.seo?.keywords || [],
+              seoTitle: categoryData.seo?.title || categoryData.categoryNameCanonical || categoryData.name || '',
+              source: categoryData.content,
+              faq: categoryData.faq || [],
+              top3Products: categoryData.top3Products || null,
+              subcategoryComparison: categoryData.subcategoryComparison || null,
+              buyingGuide: categoryData.buyingGuide || null,
+              comparisonTable: categoryData.comparisonTable || null,
+              internalLinks: categoryData.internalLinks || []
+            }
+          };
+          console.log('🔍 [DEBUG] CategoryPage - Found content in data/categories');
+        }
+      }
+    }
+    
+    if (contentData?.content) {
+      categoryContent = contentData.content;
+      console.log('🔍 [DEBUG] CategoryPage - Loaded category content, has top3Products:', !!categoryContent?.top3Products);
+    } else {
+      console.log('🔍 [DEBUG] CategoryPage - Category content not found or has no content field');
     }
   } catch (error) {
     console.log('🔍 [DEBUG] CategoryPage - Error loading category content:', error);

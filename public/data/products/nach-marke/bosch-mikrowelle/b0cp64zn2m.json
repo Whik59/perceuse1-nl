@@ -1,0 +1,43 @@
+{
+  "productId": "B0CP64ZN2M",
+  "name": "BOSCH Micro-ondes solo BFL7221W1",
+  "slug": "bosch-micro-ondes-solo-bfl7221w1",
+  "description": "Einbaumikrowelle | TFT-Farbdisplay mit Touchscreen und digitalem Kontrollring",
+  "shortDescription": "BOSCH Micro-ondes solo BFL7221W1",
+  "price": "503,23",
+  "compareAtPrice": 578,
+  "images": [
+    "https://m.media-amazon.com/images/I/51QfTrWlaHL._AC_SL1100_.jpg",
+    "https://m.media-amazon.com/images/I/21t0VGnSQGL._AC_.jpg"
+  ],
+  "videos": [],
+  "category": "Bosch Mikrowelle",
+  "tags": [
+    "marke: bosch",
+    "bosch mikrowelle"
+  ],
+  "amazonUrl": "https://amazon.de/dp/B0CP64ZN2M/?tag=clickclickh0b-21",
+  "amazonASIN": "B0CP64ZN2M",
+  "affiliateId": "clickclickh0b-21",
+  "originalAmazonTitle": "BOSCH Micro-ondes solo BFL7221W1",
+  "amazonPrice": "503,23€",
+  "amazonRating": 2.9,
+  "amazonReviewCount": 2,
+  "brand": "Marke: Bosch",
+  "seo": {
+    "title": "",
+    "description": "",
+    "keywords": []
+  },
+  "reviews": {
+    "averageRating": 2.9,
+    "totalReviews": 2,
+    "breakdown": {
+      "5": 60,
+      "4": 25,
+      "3": 10,
+      "2": 3,
+      "1": 2
+    }
+  }
+}

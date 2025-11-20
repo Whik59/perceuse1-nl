@@ -160,11 +160,83 @@ function generateProductsList() {
   }
 }
 
+// Generate category content files (for category pages)
+function generateCategoryContent() {
+  try {
+    const categoriesDir = path.join(process.cwd(), 'data', 'categories');
+    const contentOutputDir = path.join(OUTPUT_DIR, 'category-content');
+    
+    if (!fs.existsSync(categoriesDir)) {
+      console.log('⚠️  Categories directory not found');
+      return;
+    }
+    
+    // Ensure output directory exists
+    if (!fs.existsSync(contentOutputDir)) {
+      fs.mkdirSync(contentOutputDir, { recursive: true });
+    }
+    
+    let fileCount = 0;
+    const files = fs.readdirSync(categoriesDir);
+    
+    files.forEach(file => {
+      if (file.endsWith('.json')) {
+        try {
+          const filePath = path.join(categoriesDir, file);
+          const categoryData = JSON.parse(fs.readFileSync(filePath, 'utf8'));
+          
+          // Only generate if category has content
+          if (categoryData.slug && categoryData.content) {
+            // Create nested directory structure if slug has slashes
+            const slugParts = categoryData.slug.split('/');
+            const fileName = slugParts.pop() + '.json';
+            const subDir = slugParts.length > 0 ? path.join(contentOutputDir, ...slugParts) : contentOutputDir;
+            
+            // Ensure subdirectory exists
+            if (!fs.existsSync(subDir)) {
+              fs.mkdirSync(subDir, { recursive: true });
+            }
+            
+            // Format content as expected by CategoryPage
+            const contentData = {
+              content: {
+                slug: categoryData.slug,
+                title: categoryData.seo?.title || categoryData.categoryNameCanonical || categoryData.name || '',
+                description: categoryData.description || '',
+                keywords: categoryData.seo?.keywords || [],
+                seoTitle: categoryData.seo?.title || categoryData.categoryNameCanonical || categoryData.name || '',
+                source: categoryData.content,
+                faq: categoryData.faq || [],
+                top3Products: categoryData.top3Products || null,
+                subcategoryComparison: categoryData.subcategoryComparison || null,
+                buyingGuide: categoryData.buyingGuide || null,
+                comparisonTable: categoryData.comparisonTable || null,
+                internalLinks: categoryData.internalLinks || []
+              }
+            };
+            
+            const outputPath = path.join(subDir, fileName);
+            fs.writeFileSync(outputPath, JSON.stringify(contentData, null, 2));
+            fileCount++;
+          }
+        } catch (e) {
+          console.warn(`⚠️  Skipping invalid category file: ${file}`, e.message);
+        }
+      }
+    });
+    
+    console.log(`✅ Generated ${fileCount} category-content files`);
+  } catch (error) {
+    console.error('❌ Error generating category content:', error);
+  }
+}
+
 // Main execution
 console.log('🚀 Generating static API data files...\n');
 generateCategoriesData();
 generateCategorySlugMap();
 generateProductsList();
+generateCategoryContent();
 console.log('\n✅ Static API data generation complete!');
 console.log(`📁 Output directory: ${OUTPUT_DIR}`);
 

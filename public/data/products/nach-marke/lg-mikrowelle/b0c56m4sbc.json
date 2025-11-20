@@ -1,0 +1,45 @@
+{
+  "productId": "B0C56M4SBC",
+  "name": "LG Mikrowelle 3750W1A003V Hochrost (Durchmesser 26,8 cm, Höhe 8) LG",
+  "slug": "lg-mikrowelle-3750w1a003v-hochrost-durchmesser-268",
+  "description": "",
+  "shortDescription": "LG Mikrowelle 3750W1A003V Hochrost (Durchmesser 26,8 cm, Höhe 8) LG",
+  "price": "30,36",
+  "compareAtPrice": 34,
+  "images": [
+    "https://m.media-amazon.com/images/I/61PPIWwSfqL._AC_SL1200_.jpg",
+    "https://m.media-amazon.com/images/I/51GZSD9hdsL._AC_SL1200_.jpg",
+    "https://m.media-amazon.com/images/I/51gIgoKaaXL._AC_.jpg",
+    "https://m.media-amazon.com/images/I/41z-EfXduxL._AC_.jpg"
+  ],
+  "videos": [],
+  "category": "Lg Mikrowelle",
+  "tags": [
+    "besuche den lg-store",
+    "lg mikrowelle"
+  ],
+  "amazonUrl": "https://amazon.de/dp/B0C56M4SBC/?tag=clickclickh0b-21",
+  "amazonASIN": "B0C56M4SBC",
+  "affiliateId": "clickclickh0b-21",
+  "originalAmazonTitle": "LG Mikrowelle 3750W1A003V Hochrost (Durchmesser 26,8 cm, Höhe 8) LG",
+  "amazonPrice": "30,36€",
+  "amazonRating": 4.3,
+  "amazonReviewCount": 35,
+  "brand": "Besuche den LG-Store",
+  "seo": {
+    "title": "",
+    "description": "",
+    "keywords": []
+  },
+  "reviews": {
+    "averageRating": 4.3,
+    "totalReviews": 35,
+    "breakdown": {
+      "5": 60,
+      "4": 25,
+      "3": 10,
+      "2": 3,
+      "1": 2
+    }
+  }
+}

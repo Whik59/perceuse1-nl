@@ -1,0 +1,45 @@
+{
+  "productId": "B00A1BKQCU",
+  "name": "Camp 4 Mikrowelle 12v/230v, schwarz, 70440",
+  "slug": "camp-4-mikrowelle-12v230v-schwarz-70440",
+  "description": "12 Volt / 230 Volt",
+  "shortDescription": "Camp 4 Mikrowelle 12v/230v, schwarz, 70440",
+  "price": "464,75",
+  "compareAtPrice": 534,
+  "images": [
+    "https://m.media-amazon.com/images/I/61fnNOpOP3L._AC_SL1000_.jpg",
+    "https://m.media-amazon.com/images/I/61O3bdYPkiL._AC_SL1000_.jpg",
+    "https://m.media-amazon.com/images/I/41qidtB1BkL._AC_.jpg",
+    "https://m.media-amazon.com/images/I/51mvEiuF1xL._AC_.jpg"
+  ],
+  "videos": [],
+  "category": "Camping Mikrowelle",
+  "tags": [
+    "marke: camp4",
+    "camping mikrowelle"
+  ],
+  "amazonUrl": "https://amazon.de/dp/B00A1BKQCU/?tag=clickclickh0b-21",
+  "amazonASIN": "B00A1BKQCU",
+  "affiliateId": "clickclickh0b-21",
+  "originalAmazonTitle": "Camp 4 Mikrowelle 12v/230v, schwarz, 70440",
+  "amazonPrice": "464,75€",
+  "amazonRating": 2.5,
+  "amazonReviewCount": 13,
+  "brand": "Marke: Camp4",
+  "seo": {
+    "title": "",
+    "description": "",
+    "keywords": []
+  },
+  "reviews": {
+    "averageRating": 2.5,
+    "totalReviews": 13,
+    "breakdown": {
+      "5": 60,
+      "4": 25,
+      "3": 10,
+      "2": 3,
+      "1": 2
+    }
+  }
+}

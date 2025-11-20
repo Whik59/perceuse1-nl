@@ -1,0 +1,45 @@
+{
+  "productId": "B09MJ76FRQ",
+  "name": "BEKO BMGB25333X",
+  "slug": "beko-bmgb25333x",
+  "description": "Hochwertiges material | Flexible Gestaltung",
+  "shortDescription": "BEKO BMGB25333X",
+  "price": "281,71",
+  "compareAtPrice": 323,
+  "images": [
+    "https://m.media-amazon.com/images/I/41V19b4na0L._AC_SL1000_.jpg",
+    "https://m.media-amazon.com/images/I/31yoUN+i0TL._AC_.jpg",
+    "https://m.media-amazon.com/images/I/11G0twuYuUL._AC_.jpg",
+    "https://m.media-amazon.com/images/I/41-pZwXFVAL._AC_.jpg"
+  ],
+  "videos": [],
+  "category": "Beko Mikrowelle",
+  "tags": [
+    "besuche den beko-store",
+    "beko mikrowelle"
+  ],
+  "amazonUrl": "https://amazon.de/dp/B09MJ76FRQ/?tag=clickclickh0b-21",
+  "amazonASIN": "B09MJ76FRQ",
+  "affiliateId": "clickclickh0b-21",
+  "originalAmazonTitle": "BEKO BMGB25333X",
+  "amazonPrice": "281,71€",
+  "amazonRating": 5.0,
+  "amazonReviewCount": 6,
+  "brand": "Besuche den Beko-Store",
+  "seo": {
+    "title": "",
+    "description": "",
+    "keywords": []
+  },
+  "reviews": {
+    "averageRating": 5.0,
+    "totalReviews": 6,
+    "breakdown": {
+      "5": 60,
+      "4": 25,
+      "3": 10,
+      "2": 3,
+      "1": 2
+    }
+  }
+}

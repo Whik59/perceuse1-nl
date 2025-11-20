@@ -244,6 +244,33 @@ def main():
     favicon_command = 'python scripts/generate_favicon.py --source public/logo.png --output public/favicon.ico'
     if not run_command(favicon_command, "Post-Logo: Generate favicon from logo"):
         print("⚠️  Continuing despite favicon generation failure...")
+
+    # Refresh public data/api-data exports
+    public_dirs = [
+        os.path.join('public', 'data'),
+        os.path.join('public', 'api-data')
+    ]
+    for directory in public_dirs:
+        if os.path.exists(directory):
+            print(f"🗑️  Removing {directory} before re-exporting data...")
+            try:
+                shutil.rmtree(directory)
+                print(f"✅ Removed {directory}")
+            except Exception as e:
+                print(f"⚠️  Warning: Could not remove {directory}: {e}")
+                print("   Continuing anyway...")
+
+    if run_command('npm run export-data', "Post-Step: Export static data to public/data"):
+        success_count += 1
+    else:
+        print("⚠️  Data export failed, continuing...")
+    total_steps += 1
+
+    if run_command('npm run generate-static-api', "Post-Step: Generate static API data"):
+        success_count += 1
+    else:
+        print("⚠️  Static API generation failed, continuing...")
+    total_steps += 1
     
     # Step 9: Generate About Us Hero Image
     total_steps += 1
