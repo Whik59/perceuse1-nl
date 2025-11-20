@@ -1,0 +1,46 @@
+{
+  "productId": "B0000AUSTK",
+  "name": "Coghlans Campingtoaster",
+  "slug": "coghlans-campingtoaster",
+  "description": "Grundplatte aus nicht legiertem Eisen | beschichtet mit Mineralöl (Petroleumdestilat) als Rostschutz Dieses brennt bei erster Benutzung ab Halterung aus verchromtem Eisendraht",
+  "shortDescription": "Coghlans Campingtoaster",
+  "price": "9,10",
+  "compareAtPrice": 10,
+  "images": [
+    "https://m.media-amazon.com/images/I/71fej3pEDSL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/81pYxxDxPeL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/813FKEKd+NL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/819SMaMPF0L._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/41IbbXezBzL._AC_.jpg"
+  ],
+  "videos": [],
+  "category": "Toaster für Camping & Reisen",
+  "tags": [
+    "marke: coghlan",
+    "toaster für camping & reisen"
+  ],
+  "amazonUrl": "https://amazon.de/dp/B0000AUSTK/?tag=clickclickh0b-21",
+  "amazonASIN": "B0000AUSTK",
+  "affiliateId": "clickclickh0b-21",
+  "originalAmazonTitle": "Coghlans Campingtoaster",
+  "amazonPrice": "9,10€",
+  "amazonRating": 4.2,
+  "amazonReviewCount": 4,
+  "brand": "Marke: Coghlan",
+  "seo": {
+    "title": "",
+    "description": "",
+    "keywords": []
+  },
+  "reviews": {
+    "averageRating": 4.2,
+    "totalReviews": 4,
+    "breakdown": {
+      "5": 60,
+      "4": 25,
+      "3": 10,
+      "2": 3,
+      "1": 2
+    }
+  }
+}

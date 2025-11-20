@@ -1,0 +1,48 @@
+{
+  "productId": "B09BDQ6JWD",
+  "name": "Bestseller",
+  "slug": "bestseller",
+  "description": "Frühstück jetzt noch besser: Entdecken Sie den Philips Eco Conscious Edition Wasserkocher mit leistungsstarkem, flachem Heizelement – hergestellt mit Bio-Kunststoff auf Altspeiseöl* | 1,7 Liter Fassungsvermögen: mehr als 7 Tassen bei maximaler Befüllung | Nachhaltig hergestellt: vollständig wiederverwertbar und mit Bio-Kunststoff aus Altspeiseöl* hergestellt | Elegante Kontrollleuchte: Eine elegante eingebaute Lichtanzeige im Ein-/Ausschalter leuchtet auf, wenn der Wasserkocher eingeschaltet wird | Kabellos und komfortabel: Der Wasserkocher lässt sich für bequemes Eingießen mühelos von der 360°-Pirouettenbasis abheben",
+  "shortDescription": "Bestseller",
+  "price": "44,90",
+  "compareAtPrice": 51,
+  "images": [
+    "https://m.media-amazon.com/images/I/61oGtN3rOmL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/81E8LILFiZL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/61omfDZKFtL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/7149cx-H+4L._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/71oX4hNo5NL._AC_SL1500_.jpg"
+  ],
+  "videos": [
+    "https://m.media-amazon.com/images/S/vse-vms-transcoding-artifact-eu-west-1-prod/936df37c-f37b-47e2-8090-a22b87ab1225/default.jobtemplate.hls.m3u8"
+  ],
+  "category": "Toaster in Beige / Creme",
+  "tags": [
+    "besuche den philips-store",
+    "toaster in beige / creme"
+  ],
+  "amazonUrl": "https://amazon.de/dp/B09BDQ6JWD/?tag=clickclickh0b-21",
+  "amazonASIN": "B09BDQ6JWD",
+  "affiliateId": "clickclickh0b-21",
+  "originalAmazonTitle": "Bestseller",
+  "amazonPrice": "44,90€",
+  "amazonRating": 4.5,
+  "amazonReviewCount": 55,
+  "brand": "Besuche den PHILIPS-Store",
+  "seo": {
+    "title": "",
+    "description": "",
+    "keywords": []
+  },
+  "reviews": {
+    "averageRating": 4.5,
+    "totalReviews": 55,
+    "breakdown": {
+      "5": 60,
+      "4": 25,
+      "3": 10,
+      "2": 3,
+      "1": 2
+    }
+  }
+}

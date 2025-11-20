@@ -1,87 +1,87 @@
 {
   "categories": {
-    "title": "Espressomaschinen-Kategorien",
+    "title": "Toaster-Kategorien",
     "hero": {
-      "title": "Finde die perfekte Espressomaschine für deine Küche",
-      "subtitle": "Vergleiche kompakte Siebträger, Vollautomaten sowie Premium-Modelle mit Milchsystem."
+      "title": "Finde den perfekten Toaster für deine Küche",
+      "subtitle": "Vergleiche kompakte 2-Scheiben-Toaster, Langschlitz-Modelle sowie Premium-Geräte mit Bagel-Programm."
     },
-    "subtitle": "Unsere Kategorien helfen dir, Druck, Funktionen und Budget im Espressomaschinen-Markt zu filtern.",
-    "helpDescription": "Wir zeigen dir, welche Espressomaschinen perfekte Crema erzeugen, besonders schnell aufheizen oder smarte Automatikprogramme besitzen."
+    "subtitle": "Unsere Kategorien helfen dir, Leistung, Funktionen und Budget im Toaster-Markt zu filtern.",
+    "helpDescription": "Wir zeigen dir, welche Toaster besonders gleichmäßig bräunen, Countdown-Displays besitzen oder smarte Automatikprogramme haben."
   },
-  "siteName": "Produkttests Espressomaschine",
-  "companyName": "Produkttests Espressomaschine GmbH",
-  "domainName": "produkttests-espressomaschine.de",
-  "defaultProductCategory": "espressomaschine",
+  "siteName": "Produkttests Toaster",
+  "companyName": "Produkttests Toaster GmbH",
+  "domainName": "produkttests-toaster.de",
+  "defaultProductCategory": "toaster",
   "navigation": {
     "about": "Über uns"
   },
-  "products": "Espressomaschinen",
-  "productNotFound": "Espressomaschine nicht gefunden",
+  "products": "Toaster",
+  "productNotFound": "Toaster nicht gefunden",
   "support": {
     "title": "Kundenservice",
-      "subtitle": "Wir beantworten alle Fragen zu Espressomaschinen, Zubehör und Amazon-Bestellungen.",
+      "subtitle": "Wir beantworten alle Fragen zu Toastern, Zubehör und Amazon-Bestellungen.",
     "faq": {
         "title": "FAQ",
-        "categoryTitle": "Häufige Fragen zu Espressomaschinen",
-        "subtitle": "Tipps zu Druck, Brühtemperatur, Milchsystem und Reinigung.",
+        "categoryTitle": "Häufige Fragen zu Toastern",
+        "subtitle": "Tipps zu Bräunungsgrad, Leistung, Sicherheit und Reinigung.",
       "contactCta": "Keine Antwort gefunden?",
       "contactTeam": "Schreibe unserem Team",
       "sendEmail": "E-Mail senden",
       "questions": [
         {
           "id": "1",
-          "question": "Welcher Druck ist optimal für Espresso?",
-          "answer": "Für perfekten Espresso empfehlen wir 9–15 Bar. Siebträger erreichen meist 15 Bar, Vollautomaten arbeiten oft mit 9–12 Bar für schonende Extraktion."
+          "question": "Welche Leistung sollte ein Toaster haben?",
+          "answer": "Für schnelles und gleichmäßiges Bräunen empfehlen wir 1.000–1.500 Watt. Höhere Leistung bedeutet kürzere Bräunungszeit."
         },
         {
           "id": "2",
-          "question": "Brauche ich ein integriertes Milchsystem?",
-          "answer": "Ja, wenn du regelmäßig Cappuccino oder Latte Macchiato trinkst. Ein Milchaufschäumer oder integriertes Milchsystem erleichtert die Zubereitung erheblich."
+          "question": "Brauche ich einen Langschlitz-Toaster?",
+          "answer": "Ja, wenn du häufig Bagels, Croissants oder größere Brotscheiben toasten willst. Langschlitz-Toaster bieten mehr Flexibilität."
         },
         {
           "id": "3",
-          "question": "Wie reinige ich meine Espressomaschine richtig?",
-          "answer": "Spüle nach jedem Gebrauch, entkalke monatlich mit Zitronensäure oder speziellem Entkalker und reinige das Milchsystem täglich mit heißem Wasser."
+          "question": "Wie reinige ich meinen Toaster richtig?",
+          "answer": "Leere die Krümelschublade regelmäßig, reinige die Heizdrähte vorsichtig mit einem weichen Pinsel und wische das Gehäuse mit einem feuchten Tuch ab."
         },
         {
           "id": "4",
-          "question": "Sind Siebträger- oder Vollautomaten besser?",
-          "answer": "Siebträger bieten mehr Kontrolle und bessere Crema, erfordern aber mehr Handarbeit. Vollautomaten sind bequemer und schneller, ideal für den Alltag."
+          "question": "Sind 2-Scheiben- oder 4-Scheiben-Toaster besser?",
+          "answer": "2-Scheiben-Toaster sind kompakt und günstig, ideal für kleine Haushalte. 4-Scheiben-Modelle sparen Zeit bei größeren Familien."
         },
         {
           "id": "5",
           "question": "Welche Sicherheitsfunktionen sind wichtig?",
-          "answer": "Automatische Abschaltung, Überhitzungsschutz, Druckventil und Cool-Touch-Gehäuse sorgen für sichere Nutzung."
+          "answer": "Automatische Abschaltung, Cool-Touch-Gehäuse, Kippschutz und ausziehbare Krümelschublade sorgen für sichere Nutzung."
         }
       ]
     }
   },
   "product": {
-    "alsoLikeSubtitle": "Weitere Espressomaschinen-Empfehlungen",
-    "ourShop": "produkttests-espressomaschine.de",
+    "alsoLikeSubtitle": "Weitere Toaster-Empfehlungen",
+    "ourShop": "produkttests-toaster.de",
     "whyChoose": {
-      "subtitle": "Darum hat es diese Espressomaschine in unsere Top 10 geschafft"
+      "subtitle": "Darum hat es dieser Toaster in unsere Top 10 geschafft"
     },
     "altTexts": {
-      "ourShop": "Unser Espressomaschinen-Vergleich",
-      "professionalTools": "Premium-Espressomaschinen im Test",
-      "professionalTools2": "Espressomaschinen-Zubehör"
+      "ourShop": "Unser Toaster-Vergleich",
+      "professionalTools": "Premium-Toaster im Test",
+      "professionalTools2": "Toaster-Zubehör"
     }
   },
   "topProducts": {
     "hero": {
       "title": "Test & Vergleich: Die besten {categoryName}",
-      "description": "Mit Druckstabilität, Brühtemperatur, Crema-Qualität und Sicherheitsmerkmalen auf einen Blick."
+      "description": "Mit Bräunungsgrad, Leistung, Sicherheitsfunktionen und Bedienkomfort auf einen Blick."
     }
   },
   "hero": {
     "expertise": {
-      "title": "Perfekter Espresso in Sekunden",
-      "subtitle": "Wir messen Aufheizzeit, Druckstabilität und prüfen Crema-Qualität sowie Bedienkomfort.",
+      "title": "Perfekt gebräuntes Toast in Minuten",
+      "subtitle": "Wir messen Bräunungszeit, Gleichmäßigkeit und prüfen Sicherheitsfeatures sowie Bedienkomfort.",
       "cta": "Zu den Tests",
       "expertSelection": "Von Technik-Redakteuren geprüft",
       "verifiedReviews": "Verifizierte Nutzermeinungen",
-      "certifiedExperts": "Kaffee-Experten"
+      "certifiedExperts": "Küchengeräte-Experten"
     },
     "trust": {
       "rating": "4,9/5",
@@ -92,61 +92,61 @@
     },
     "features": {
       "quality": {
-        "title": "Perfekte Crema",
-        "description": "Wir prüfen, wie konsistent und aromatisch die Crema bei verschiedenen Druck- und Temperaturprofilen ausfällt."
+        "title": "Gleichmäßige Bräunung",
+        "description": "Wir prüfen, wie gleichmäßig und konsistent Brot, Brötchen und Bagels auf beiden Seiten gebräunt werden."
       },
       "design": {
         "title": "Durchdachte Bedienung",
-        "description": "Intuitive Displays, programmierbare Tassenmengen und Milchsysteme für perfekte Latte Art."
+        "description": "Intuitive Drehregler, Countdown-Displays und programmierbare Bräunungsstufen für perfekte Ergebnisse."
       },
       "innovation": {
         "title": "Smarte Extras",
-        "description": "App-Steuerung, WLAN-Anbindung, automatische Reinigung und personalisierte Kaffeeprofile."
+        "description": "Bagel-Programm, Auftaufunktion, Lift-an-Look und automatische Abschaltung für mehr Komfort."
       },
       "support": {
         "title": "Persönliche Beratung",
-        "description": "Unser Team hilft dir, Druck, Brühtemperatur und Milchsystem passend zu wählen."
+        "description": "Unser Team hilft dir, Leistung, Scheibenanzahl und Funktionen passend zu wählen."
       }
     }
   },
   "homepage": {
     "hero": {
       "featured": {
-        "title": "Die meistverkauften Espressomaschinen 2025",
-        "subtitle": "Wir testen Druckstabilität, Brühtemperatur, Crema-Qualität und Sicherheitsfunktionen jedes Modells.",
-        "loading": "Wir laden die besten Espressomaschinen..."
+        "title": "Die meistverkauften Toaster 2025",
+        "subtitle": "Wir testen Bräunungsgrad, Leistung, Sicherheitsfunktionen und Bedienkomfort jedes Modells.",
+        "loading": "Wir laden die besten Toaster..."
       }
     },
     "intro": {
-      "eyebrow": "Espressomaschinen-Ratgeber Deutschland 2025",
-      "title": "Vergleich, Tests & Kaufberatung für perfekten Espresso",
-      "description": "Wir messen Aufheizzeit, Druckstabilität, Brühtemperatur und Bedienkomfort, damit du schnell die passende Espressomaschine findest.",
+      "eyebrow": "Toaster-Ratgeber Deutschland 2025",
+      "title": "Vergleich, Tests & Kaufberatung für perfekt gebräuntes Toast",
+      "description": "Wir messen Bräunungszeit, Gleichmäßigkeit, Leistung und Bedienkomfort, damit du schnell den passenden Toaster findest.",
       "bullets": [
         {
           "title": "Unabhängige Tests",
-          "description": "Wir prüfen Siebträger, Vollautomaten und Kapselmaschinen in verschiedenen Preisklassen."
+          "description": "Wir prüfen 2-Scheiben-, 4-Scheiben- und Langschlitz-Toaster in verschiedenen Preisklassen."
         },
         {
           "title": "Praxisnahe Messwerte",
-          "description": "Crema-Qualität, Aufheizzeit, Druckstabilität und Milchaufschäumung im Fokus."
+          "description": "Bräunungsgrad, Gleichmäßigkeit, Aufheizzeit und Sicherheitsfeatures im Fokus."
         },
         {
           "title": "Kaufberatung",
-          "description": "Checklisten für Einsteiger, Barista-Enthusiasten oder Familien mit hohem Kaffeebedarf."
+          "description": "Checklisten für Singles, Familien oder Büro-Küchen mit unterschiedlichem Toastbedarf."
         }
       ]
     },
     "authority": {
-      "title": "Warum Produkttests Espressomaschine?",
+      "title": "Warum Produkttests Toaster?",
       "description": "Wir kombinieren Laborwerte mit Erfahrungswerten aus echten Küchen.",
       "stats": [
         {
-          "value": "+60",
-          "label": "Espressomaschinen pro Jahr"
+          "value": "+50",
+          "label": "Toaster pro Jahr"
         },
         {
-          "value": "3.000+",
-          "label": "Espresso-Tests durchgeführt"
+          "value": "2.500+",
+          "label": "Bräunungstests durchgeführt"
         },
         {
           "value": "4,9/5",
@@ -156,41 +156,41 @@
       "bullets": [
         "Transparente Bewertungsmatrix mit 12 Kriterien.",
         "Preisradar: wir tracken Amazon-Angebote täglich.",
-        "Exklusive Tipps zur Reinigung, Entkalkung und Wartung."
+        "Exklusive Tipps zur Reinigung, Pflege und Wartung."
       ]
     },
     "faqPreview": {
-        "title": "Häufige Fragen rund um Espressomaschinen",
+        "title": "Häufige Fragen rund um Toaster",
         "subtitle": "Schnelle Antworten vor dem Kauf.",
       "questions": [
         {
-          "question": "Welcher Druck ist optimal für Espresso?",
-          "answer": "Für perfekten Espresso empfehlen wir 9–15 Bar. Siebträger erreichen meist 15 Bar, Vollautomaten arbeiten oft mit 9–12 Bar für schonende Extraktion."
+          "question": "Welche Leistung sollte ein Toaster haben?",
+          "answer": "Für schnelles und gleichmäßiges Bräunen empfehlen wir 1.000–1.500 Watt. Höhere Leistung bedeutet kürzere Bräunungszeit."
         },
         {
-          "question": "Wie schnell heizt eine Espressomaschine auf?",
-          "answer": "Wir messen die Aufheizzeit – moderne Siebträger brauchen 30–60 Sekunden, Vollautomaten 1–3 Minuten bis zur optimalen Brühtemperatur."
+          "question": "Wie gleichmäßig bräunt ein guter Toaster?",
+          "answer": "Wir messen die Bräunungsgleichmäßigkeit – hochwertige Modelle bräunen beide Seiten gleichmäßig ohne helle oder dunkle Stellen."
         },
         {
-          "question": "Brauche ich ein integriertes Milchsystem?",
-          "answer": "Ja, wenn du regelmäßig Cappuccino oder Latte Macchiato trinkst. Ein Milchaufschäumer oder integriertes Milchsystem erleichtert die Zubereitung erheblich."
+          "question": "Brauche ich einen Langschlitz-Toaster?",
+          "answer": "Ja, wenn du häufig Bagels, Croissants oder größere Brotscheiben toasten willst. Langschlitz-Toaster bieten mehr Flexibilität."
         }
       ]
     },
     "ctaBanner": {
-      "title": "Bereit für perfekten Espresso?",
-      "subtitle": "Unsere Bestenlisten zeigen dir Espressomaschinen mit präziser Drucksteuerung und perfekter Crema.",
+      "title": "Bereit für perfekt gebräuntes Toast?",
+      "subtitle": "Unsere Bestenlisten zeigen dir Toaster mit präziser Bräunungssteuerung und gleichmäßigen Ergebnissen.",
       "button": "Jetzt Tests lesen"
     },
     "whyChoose": {
-      "subtitle": "Deine Vorteile mit Produkttests Espressomaschine",
+      "subtitle": "Deine Vorteile mit Produkttests Toaster",
       "advantage1": {
         "title": "Labor + Praxis",
         "description": "Wir kombinieren Messgeräte mit Alltagstests in der Küche."
       },
       "advantage3": {
         "title": "Individuelle Empfehlungen",
-        "description": "Filtere nach Druck, Brühtemperatur oder Milchsystem."
+        "description": "Filtere nach Leistung, Scheibenanzahl oder Funktionen."
       },
       "cta": "Zum Vergleichsrechner"
     }
@@ -200,21 +200,21 @@
   },
   "categoriesPage": {
     "hero": {
-      "eyebrow": "Unsere Espressomaschinen-Kategorien",
-      "title": "Alle Espressomaschinen-Klassen im Überblick",
-      "description": "Von kompakten Siebträgern bis hin zu Premium-Vollautomaten mit Milchsystem.",
+      "eyebrow": "Unsere Toaster-Kategorien",
+      "title": "Alle Toaster-Klassen im Überblick",
+      "description": "Von kompakten 2-Scheiben-Toastern bis hin zu Premium-Modellen mit Bagel-Programm.",
       "highlights": [
         {
           "title": "Nach Typ",
-          "description": "Siebträger, Vollautomaten, Kapselmaschinen oder Pad-Maschinen – wir haben passende Empfehlungen."
+          "description": "2-Scheiben-, 4-Scheiben- oder Langschlitz-Toaster – wir haben passende Empfehlungen."
         },
         {
           "title": "Nach Funktionen",
-          "description": "Milchsystem, Drucksteuerung, App-Anbindung oder automatische Reinigung."
+          "description": "Bagel-Programm, Auftaufunktion, Countdown-Display oder Lift-an-Look."
         },
         {
           "title": "Nach Budget",
-          "description": "Von unter 200 € bis zu Premium-Modellen über 1.000 €."
+          "description": "Von unter 30 € bis zu Premium-Modellen über 150 €."
         }
       ]
     },
@@ -226,97 +226,97 @@
       "title": "So findest du deine Kategorie",
       "description": "Jede Kategorie enthält Top 10, Vor- & Nachteile, Bestseller und Preisentwicklung.",
       "bullets": [
-        "Filtere nach Druck, Brühtemperatur und Milchsystem.",
-        "Sieh dir unsere Crema-Diagramme mit Echtmessungen an.",
+        "Filtere nach Leistung, Scheibenanzahl und Funktionen.",
+        "Sieh dir unsere Bräunungsdiagramme mit Echtmessungen an.",
         "Vergleiche Garantiezeiten und Ersatzteilverfügbarkeit."
       ]
     },
     "faqSection": {
       "title": "FAQ zu Kategorien",
-      "subtitle": "Antworten zu Druck, Brühtemperatur, Crema-Qualität und Sicherheit."
+      "subtitle": "Antworten zu Bräunungsgrad, Leistung, Sicherheit und Bedienkomfort."
     },
     "metadata": {
-      "title": "Espressomaschinen-Kategorien 2025",
-      "description": "Vergleiche Siebträger, Vollautomaten und Kapselmaschinen nach Leistung und Features."
+      "title": "Toaster-Kategorien 2025",
+      "description": "Vergleiche 2-Scheiben-, 4-Scheiben- und Langschlitz-Toaster nach Leistung und Features."
     },
     "faq": [
       {
-        "question": "Was unterscheidet Siebträger- von Vollautomaten?",
-        "answer": "Siebträger bieten mehr Kontrolle und bessere Crema, erfordern aber mehr Handarbeit. Vollautomaten sind bequemer und schneller, ideal für den Alltag."
+        "question": "Was unterscheidet 2-Scheiben- von 4-Scheiben-Toastern?",
+        "answer": "2-Scheiben-Toaster sind kompakt und günstig, ideal für kleine Haushalte. 4-Scheiben-Modelle sparen Zeit bei größeren Familien."
       },
       {
-        "question": "Lohnt sich eine Espressomaschine mit Milchsystem?",
-        "answer": "Ja, ein integriertes Milchsystem erleichtert die Zubereitung von Cappuccino und Latte Macchiato erheblich und spart Zeit im Alltag."
+        "question": "Lohnt sich ein Toaster mit Bagel-Programm?",
+        "answer": "Ja, ein Bagel-Programm bräunt nur die Schnittseite und schont die Außenseite – ideal für Bagels und Croissants."
       }
     ]
   },
   "categoryPage": {
     "imageAlt": {
-      "category": "Espressomaschinen-Kategorie",
-      "guide": "Kaufberatung Espressomaschinen"
+      "category": "Toaster-Kategorie",
+      "guide": "Kaufberatung Toaster"
     },
     "hero": {
       "title": "Tests & Kaufberatung: {categoryName}",
-      "subtitle": "Mit Druckstabilität, Brühtemperatur, Bedienkomfort und Preis-Leistungs-Check."
+      "subtitle": "Mit Bräunungsgrad, Leistung, Bedienkomfort und Preis-Leistungs-Check."
     }
   },
   "metadata": {
-    "title": "Produkttests Espressomaschine – Tests, Vergleiche & Angebote 2025",
-    "description": "Finde die beste Espressomaschine für jeden Haushalt: Messwerte, Praxistests und aktuelle Deals."
+    "title": "Produkttests Toaster – Tests, Vergleiche & Angebote 2025",
+    "description": "Finde den besten Toaster für jeden Haushalt: Messwerte, Praxistests und aktuelle Deals."
   },
   "about": {
     "hero": {
       "title": "Wer wir sind",
-      "subtitle": "Dein deutscher Experte für Espressomaschinen-Tests",
-      "expertise": "Kaffee-Experte",
+      "subtitle": "Dein deutscher Experte für Toaster-Tests",
+      "expertise": "Küchengeräte-Profi",
       "trusted": "Vertrauen von tausenden Leser:innen",
       "customers": "Zufriedene Haushalte"
     },
-    "introduction": "Wir sind Kaffee-Experten, Baristas und Elektroingenieur:innen mit einer Leidenschaft für perfekten Espresso.",
-    "mission": "Mit transparenten Messungen, verständlichen Empfehlungen und Preisalarm helfen wir dir, die perfekte Espressomaschine zu finden.",
+    "introduction": "Wir sind Küchengeräte-Tester:innen, Food-Redakteur:innen und Elektroingenieur:innen mit einer Leidenschaft für perfekt gebräuntes Toast.",
+    "mission": "Mit transparenten Messungen, verständlichen Empfehlungen und Preisalarm helfen wir dir, den perfekten Toaster zu finden.",
     "missionTitle": "Unsere Mission",
     "contactInfo": {
       "emailLabel": "E-Mail",
-      "emailPlaceholder": "hallo@produkttests-espressomaschine.de",
+      "emailPlaceholder": "hallo@produkttests-toaster.de",
       "phoneLabel": "Telefon",
       "responseTimeLabel": "Antwortzeit",
       "responseTimeValue": "innerhalb von 24 Stunden",
       "methods": {
         "title": "Kontaktmöglichkeiten",
         "phone": "+49 30 1234 5678",
-        "email": "service@produkttests-espressomaschine.de",
+        "email": "service@produkttests-toaster.de",
         "whatsapp": "+49 151 2345 6789",
         "hours": "Mo–Fr 9:00–18:00 Uhr"
       }
     },
     "whyChooseUs": {
-      "quality": "Wir testen Espressomaschinen mit Messgeräten für Druckstabilität, Brühtemperatur und Crema-Qualität.",
-      "expertise": "Druckmesser für Bar-Werte, Temperatursonden für Brühtemperatur und Crema-Analyse inklusive.",
+      "quality": "Wir testen Toaster mit Messgeräten für Bräunungsgrad, Gleichmäßigkeit und Leistung.",
+      "expertise": "Bräunungsmessgeräte, Temperatursonden und Zeitmessung inklusive.",
       "customerService": "Hilfestellung bei Retouren und Garantieabwicklung.",
       "amazonPartnership": "Amazon-Partner für sichere Bestellungen und schnelle Prime-Lieferung.",
-      "localSupport": "Team in Berlin – wir kennen deutsche Kaffeestandards.",
-      "trust": "Community teilt Rezepte, Reinigungstipps und Barista-Erfahrungen."
+      "localSupport": "Team in Berlin – wir kennen deutsche Küchenstandards.",
+      "trust": "Community teilt Erfahrungen, Reinigungstipps und Toast-Rezepte."
     },
-    "whyChooseUsTitle": "Darum Produkttests Espressomaschine",
+    "whyChooseUsTitle": "Darum Produkttests Toaster",
     "whyChooseUsSubtitle": "Was uns auszeichnet",
-    "expertise": "Wir messen: Aufheizzeit, Druckstabilität, Brühtemperatur, Crema-Qualität und Bedienlogik. Zusätzlich bewerten wir Milchaufschäumung, Reinigungsaufwand und Garantie.",
+    "expertise": "Wir messen: Bräunungszeit, Gleichmäßigkeit, Leistung, Sicherheitsfeatures und Bedienlogik. Zusätzlich bewerten wir Countdown-Genauigkeit, Reinigungsaufwand und Garantie.",
     "expertiseTitle": "Unsere Testmethodik",
     "values": {
       "quality": {
         "title": "Qualität",
-        "description": "Wir empfehlen nur Espressomaschinen mit stabiler Verarbeitung, perfekter Crema und sicherer Abschaltung."
+        "description": "Wir empfehlen nur Toaster mit stabiler Verarbeitung, gleichmäßiger Bräunung und sicherer Abschaltung."
       },
       "trust": {
         "title": "Transparenz",
-        "description": "Jedes Gerät erhält nachvollziehbare Messwerte, Fotos und Crema-Profile."
+        "description": "Jedes Gerät erhält nachvollziehbare Messwerte, Fotos und Bräunungsprofile."
       },
       "customerFirst": {
         "title": "Leser im Fokus",
-        "description": "Personalisierte Empfehlungen je nach Kaffeebedarf, Budget und Nutzungszweck."
+        "description": "Personalisierte Empfehlungen je nach Haushaltsgröße, Budget und Nutzungszweck."
       },
       "innovation": {
         "title": "Innovation",
-        "description": "Wir verfolgen Trends wie App-Steuerung, WLAN-Anbindung, Smart-Home-Integration und personalisierte Kaffeeprofile."
+        "description": "Wir verfolgen Trends wie Bagel-Programme, Countdown-Displays, Lift-an-Look und automatische Abschaltung."
       }
     },
     "valuesTitle": "Unsere Werte",
@@ -326,27 +326,27 @@
     "language": "de",
     "locale": "de-DE",
     "site": {
-      "name": "Produkttests Espressomaschine",
-      "description": "Unabhängige Tests, Vergleiche und Angebote für Espressomaschinen aller Klassen.",
-      "url": "https://produkttests-espressomaschine.de",
+      "name": "Produkttests Toaster",
+      "description": "Unabhängige Tests, Vergleiche und Angebote für Toaster aller Klassen.",
+      "url": "https://produkttests-toaster.de",
       "logo": "/logo.png",
       "favicon": "/favicon.ico"
     },
     "seo": {
-      "defaultTitle": "Espressomaschinen Tests & Vergleiche 2025",
-      "titleTemplate": "%s | Produkttests Espressomaschine",
-      "defaultDescription": "Finde die beste Espressomaschine für deine Küche: Messwerte, Praxisberichte und aktuelle Preise.",
+      "defaultTitle": "Toaster Tests & Vergleiche 2025",
+      "titleTemplate": "%s | Produkttests Toaster",
+      "defaultDescription": "Finde den besten Toaster für deine Küche: Messwerte, Praxisberichte und aktuelle Preise.",
       "keywords": [
-        "Espressomaschine Test",
-        "beste Espressomaschine",
-        "Espressomaschine mit Milchsystem",
-        "Siebträger",
-        "Kaffeevollautomat",
-        "Espressomaschine kompakt",
-        "Milchaufschäumer",
-        "Druckprofil"
+        "Toaster Test",
+        "bester Toaster",
+        "Langschlitz Toaster",
+        "Retro Toaster",
+        "Toaster Countdown",
+        "2 Scheiben Toaster",
+        "Smart Toaster",
+        "Bagel Toaster"
       ],
-      "ogImage": "/og-image-espressomaschine.jpg"
+      "ogImage": "/og-image-toaster.jpg"
     },
     "business": {
       "email": "service@produkttests-espressomaschine.de",
@@ -354,22 +354,22 @@
       "whatsapp": "+49 151 2345 6789",
       "address": "Giesebrechtstraße 18, 10629 Berlin, Deutschland",
       "socialMedia": {
-        "facebook": "https://facebook.com/produkttests.espressomaschine",
-        "instagram": "https://instagram.com/produkttests.espressomaschine",
+        "facebook": "https://facebook.com/produkttests.toaster",
+        "instagram": "https://instagram.com/produkttests.toaster",
         "twitter": ""
       }
     },
     "affiliate": {
-      "amazonTag": "produkttestsespressomaschine-21",
+      "amazonTag": "produktteststoaster-21",
       "disclaimer": "Als Amazon-Partner verdienen wir an qualifizierten Verkäufen."
     }
   },
   "author": {
     "id": "author",
     "name": "Lena Hoffmann",
-    "title": "Kaffee-Redakteurin",
-    "bio": "Ich teste seit über 8 Jahren Espressomaschinen, Kaffeemaschinen und Küchenhelfer für deutsche Food-Magazine. Auf {domainName} teile ich Messwerte, Praxistests und Tipps für perfekten Espresso.",
-    "expertise": "Kaffee, Elektrotechnik, Barista-Techniken",
+    "title": "Küchengeräte-Redakteurin",
+    "bio": "Ich teste seit über 8 Jahren Toaster, Küchengeräte und Küchenhelfer für deutsche Food-Magazine. Auf {domainName} teile ich Messwerte, Praxistests und Tipps für perfekt gebräuntes Toast.",
+    "expertise": "Küchengeräte, Elektrotechnik, Food-Technologie",
     "experience": "8+ Jahre Erfahrung",
     "image": "author-lena.png"
   }

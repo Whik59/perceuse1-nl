@@ -1,0 +1,42 @@
+{
+  "productId": "B0D1YJ9SQC",
+  "name": "BOSCH TAT2M127 Toaster",
+  "slug": "bosch-tat2m127-toaster",
+  "description": "Toaster der Marke. BOSCH | Farbe: mehrfarbig | Maße: 25 x 19 x 34,5 cm | Referenz: S9173704 | Wenn Sie Qualität zum besten Preis wollen, suchen Sie nicht weiter",
+  "shortDescription": "BOSCH TAT2M127 Toaster",
+  "price": "56,47",
+  "compareAtPrice": 64,
+  "images": [
+    "https://m.media-amazon.com/images/I/51pP5grZinL._AC_UY218_.jpg"
+  ],
+  "videos": [],
+  "category": "Bosch Toaster",
+  "tags": [
+    "marke: bosch",
+    "bosch toaster"
+  ],
+  "amazonUrl": "https://amazon.de/dp/B0D1YJ9SQC/?tag=clickclickh0b-21",
+  "amazonASIN": "B0D1YJ9SQC",
+  "affiliateId": "clickclickh0b-21",
+  "originalAmazonTitle": "BOSCH TAT2M127 Toaster",
+  "amazonPrice": "56,47€",
+  "amazonRating": 4.1,
+  "amazonReviewCount": 7,
+  "brand": "Marke: Bosch",
+  "seo": {
+    "title": "",
+    "description": "",
+    "keywords": []
+  },
+  "reviews": {
+    "averageRating": 4.1,
+    "totalReviews": 7,
+    "breakdown": {
+      "5": 60,
+      "4": 25,
+      "3": 10,
+      "2": 3,
+      "1": 2
+    }
+  }
+}

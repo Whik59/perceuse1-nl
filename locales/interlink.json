@@ -19,7 +19,7 @@
       "domain": "produkttests-wasserkocher.de",
       "name": "Produkttests Wasserkocher",
       "variations": [
-        "Tests zu Aufheizzeit, Temperaturgenauigkeit und Warmhaltefunktion findest du auf <a href=\"https://produkttests-wasserkocher.de\" rel=\"dofollow\" target=\"_blank\">produkttests-wasserkocher.de</a>."
+        "Vergleiche Glas-, Edelstahl- und Kunststoff-Wasserkocher mit Temperaturvorwahl auf <a href=\"https://produkttests-wasserkocher.de\" rel=\"dofollow\" target=\"_blank\">produkttests-wasserkocher.de</a>."
       ],
       "keywords": [
         "wasserkocher test",
@@ -34,7 +34,7 @@
       "domain": "produkttests-mikrowelle.de",
       "name": "Produkttests Mikrowelle",
       "variations": [
-        "Vergleiche Solo-, Kombi- und Einbau-Mikrowellen mit Grill oder Heißluft auf <a href=\"https://produkttests-mikrowelle.de\" rel=\"dofollow\" target=\"_blank\">produkttests-mikrowelle.de</a>."
+        "Tests zu Garleistung, Inverter-Technologie und Automatikprogrammen findest du auf <a href=\"https://produkttests-mikrowelle.de\" rel=\"dofollow\" target=\"_blank\">produkttests-mikrowelle.de</a>."
       ],
       "keywords": [
         "mikrowelle test",
@@ -49,7 +49,7 @@
       "domain": "produkttests-espressomaschine.de",
       "name": "Produkttests Espressomaschine",
       "variations": [
-        "Professionelle Tests von Kaffeequalität, Brühdruck und Automatisierungsfunktionen dokumentieren wir auf <a href=\"https://produkttests-espressomaschine.de\" rel=\"dofollow\" target=\"_blank\">produkttests-espressomaschine.de</a>."
+        "Vergleiche Siebträger, Vollautomaten und Kapselmaschinen mit Milchsystem auf <a href=\"https://produkttests-espressomaschine.de\" rel=\"dofollow\" target=\"_blank\">produkttests-espressomaschine.de</a>."
       ],
       "keywords": [
         "espressomaschine test",
@@ -64,7 +64,7 @@
       "domain": "produkttests-luftentfeuchter.de",
       "name": "Produkttests Luftentfeuchter",
       "variations": [
-        "Tests zu Entfeuchtungsleistung, Energieverbrauch und Hygrostat-Genauigkeit findest du auf <a href=\"https://produkttests-luftentfeuchter.de\" rel=\"dofollow\" target=\"_blank\">produkttests-luftentfeuchter.de</a>."
+        "Vergleiche Kondensations- und Adsorptions-Luftentfeuchter mit App-Steuerung auf <a href=\"https://produkttests-luftentfeuchter.de\" rel=\"dofollow\" target=\"_blank\">produkttests-luftentfeuchter.de</a>."
       ],
       "keywords": [
         "luftentfeuchter test",
@@ -82,13 +82,14 @@
         "produkttests-toaster.de",
         "produkttests-wasserkocher.de",
         "produkttests-mikrowelle.de",
-        "produkttests-espressomaschine.de"
+        "produkttests-espressomaschine.de",
+        "produkttests-luftentfeuchter.de"
       ],
-      "text": "Weitere Küchengeräte im Detailtest: <a href=\"https://produkttests-toaster.de\" rel=\"dofollow\" target=\"_blank\">Toaster</a>, <a href=\"https://produkttests-wasserkocher.de\" rel=\"dofollow\" target=\"_blank\">Wasserkocher</a>, <a href=\"https://produkttests-mikrowelle.de\" rel=\"dofollow\" target=\"_blank\">Mikrowellen</a> und <a href=\"https://produkttests-espressomaschine.de\" rel=\"dofollow\" target=\"_blank\">Espressomaschinen</a>."
+      "text": "Weitere Produkttests im Detail: <a href=\"https://produkttests-toaster.de\" rel=\"dofollow\" target=\"_blank\">Toaster</a>, <a href=\"https://produkttests-wasserkocher.de\" rel=\"dofollow\" target=\"_blank\">Wasserkocher</a>, <a href=\"https://produkttests-mikrowelle.de\" rel=\"dofollow\" target=\"_blank\">Mikrowellen</a>, <a href=\"https://produkttests-espressomaschine.de\" rel=\"dofollow\" target=\"_blank\">Espressomaschinen</a> und <a href=\"https://produkttests-luftentfeuchter.de\" rel=\"dofollow\" target=\"_blank\">Luftentfeuchter</a>."
     }
   },
   "footer": {
-    "text": "Entdecke weitere Produkttests: <a href=\"https://produkttests-toaster.de\" rel=\"dofollow\" target=\"_blank\">Toaster</a>, <a href=\"https://produkttests-wasserkocher.de\" rel=\"dofollow\" target=\"_blank\">Wasserkocher</a>, <a href=\"https://produkttests-mikrowelle.de\" rel=\"dofollow\" target=\"_blank\">Mikrowellen</a> und <a href=\"https://produkttests-espressomaschine.de\" rel=\"dofollow\" target=\"_blank\">Espressomaschinen</a>."
+    "text": "Entdecke weitere Produkttests: <a href=\"https://produkttests-toaster.de\" rel=\"dofollow\" target=\"_blank\">Toaster</a>, <a href=\"https://produkttests-wasserkocher.de\" rel=\"dofollow\" target=\"_blank\">Wasserkocher</a>, <a href=\"https://produkttests-mikrowelle.de\" rel=\"dofollow\" target=\"_blank\">Mikrowellen</a>, <a href=\"https://produkttests-espressomaschine.de\" rel=\"dofollow\" target=\"_blank\">Espressomaschinen</a> und <a href=\"https://produkttests-luftentfeuchter.de\" rel=\"dofollow\" target=\"_blank\">Luftentfeuchter</a>."
   }
 }
 

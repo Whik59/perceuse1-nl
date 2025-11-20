@@ -1,318 +1,357 @@
 [
   {
-    "slug": "nach-typ",
+    "slug": "toaster-nach-typ",
     "name": "Nach Typ",
     "categoryNameCanonical": "Nach Typ",
-    "description": "Finden Sie die perfekte Espressomaschine nach Maschinentyp, von traditionellen Siebträgern bis hin zu vollautomatischen Systemen.",
+    "description": "Finden Sie den perfekten Toaster basierend auf Bauart und primärer Funktion, von klassischen Modellen bis hin zu multifunktionalen Geräten.",
     "subcategories": [
       {
-        "slug": "siebtraegermaschinen",
-        "name": "Siebträgermaschinen",
-        "categoryNameCanonical": "Siebträgermaschinen",
-        "description": "Für den authentischen Barista-Genuss zu Hause mit manueller Kontrolle über den Brühvorgang."
+        "slug": "langschlitz-toaster",
+        "name": "Langschlitz-Toaster",
+        "categoryNameCanonical": "Langschlitz-Toaster",
+        "description": "Ideal für große Brotscheiben, Bauernbrot oder Baguettes, mit einem oder zwei langen Schlitzen."
       },
       {
-        "slug": "kaffeevollautomaten",
-        "name": "Kaffeevollautomaten",
-        "categoryNameCanonical": "Kaffeevollautomaten",
-        "description": "Espressomaschinen, die auf Knopfdruck frische Bohnen mahlen, brühen und Milch aufschäumen."
+        "slug": "2-schlitz-toaster",
+        "name": "2-Schlitz-Toaster",
+        "categoryNameCanonical": "2-Schlitz-Toaster",
+        "description": "Klassische und kompakte Toaster mit zwei Schlitzen, perfekt für Singles und kleine Haushalte."
       },
       {
-        "slug": "kapselmaschinen",
-        "name": "Kapselmaschinen",
-        "categoryNameCanonical": "Kapselmaschinen",
-        "description": "Schnelle und einfache Zubereitung von Espresso und anderen Kaffeespezialitäten mit Kaffeekapseln."
+        "slug": "4-schlitz-toaster",
+        "name": "4-Schlitz-Toaster",
+        "categoryNameCanonical": "4-Schlitz-Toaster",
+        "description": "Toaster mit vier Schlitzen für Familien oder den großen Frühstückshunger, um mehrere Scheiben gleichzeitig zu toasten."
       },
       {
-        "slug": "padmaschinen-ese",
-        "name": "Padmaschinen (ESE)",
-        "categoryNameCanonical": "Padmaschinen (ESE)",
-        "description": "Praktische Espressomaschinen für die Verwendung mit E.S.E. (Easy Serving Espresso) Pads."
+        "slug": "sandwich-toaster",
+        "name": "Sandwich-Toaster",
+        "categoryNameCanonical": "Sandwich-Toaster",
+        "description": "Spezialisierte Toaster mit Einsätzen oder Zangen zum Zubereiten von warmen, getoasteten Sandwiches."
       },
       {
-        "slug": "manuelle-hebelmaschinen",
-        "name": "Manuelle & Hebelmaschinen",
-        "categoryNameCanonical": "Manuelle & Hebelmaschinen",
-        "description": "Traditionelle Espressomaschinen mit Hebelbedienung für Puristen und Kaffeeliebhaber."
+        "slug": "toaster-mit-display",
+        "name": "Toaster mit Display",
+        "categoryNameCanonical": "Toaster mit Display",
+        "description": "Moderne Toaster mit digitalem Display für eine präzise Steuerung des Bräunungsgrads und Countdown-Anzeige."
       },
       {
-        "slug": "einbau-espressomaschinen",
-        "name": "Einbau-Espressomaschinen",
-        "categoryNameCanonical": "Einbau-Espressomaschinen",
-        "description": "In die Küchenzeile integrierbare Espressomaschinen für ein nahtloses und modernes Design."
+        "slug": "smarte-toaster",
+        "name": "Smarte Toaster",
+        "categoryNameCanonical": "Smarte Toaster",
+        "description": "Intelligente Toaster, die per App oder Sprachassistent (z.B. Alexa) gesteuert werden können."
       },
       {
-        "slug": "reise-espressomaschinen",
-        "name": "Reise-Espressomaschinen",
-        "categoryNameCanonical": "Reise-Espressomaschinen",
-        "description": "Kompakte und tragbare Espressomaschinen für den perfekten Kaffee unterwegs, im Auto oder beim Camping."
+        "slug": "kombigeraete-toaster-und-backofen",
+        "name": "Kombigeräte (Toaster & Backofen)",
+        "categoryNameCanonical": "Kombigeräte (Toaster & Backofen)",
+        "description": "Multifunktionale Geräte, die die Funktionen eines Toasters und eines Mini-Backofens vereinen."
       }
     ],
     "level": 0,
     "parentCategoryId": null
   },
   {
-    "slug": "siebtraegermaschinen",
-    "name": "Siebträgermaschinen",
-    "categoryNameCanonical": "Siebträgermaschinen",
-    "description": "Für den authentischen Barista-Genuss zu Hause mit manueller Kontrolle über den Brühvorgang.",
+    "slug": "langschlitz-toaster",
+    "name": "Langschlitz-Toaster",
+    "categoryNameCanonical": "Langschlitz-Toaster",
+    "description": "Ideal für große Brotscheiben, Bauernbrot oder Baguettes, mit einem oder zwei langen Schlitzen.",
     "level": 1
   },
   {
-    "slug": "kaffeevollautomaten",
-    "name": "Kaffeevollautomaten",
-    "categoryNameCanonical": "Kaffeevollautomaten",
-    "description": "Espressomaschinen, die auf Knopfdruck frische Bohnen mahlen, brühen und Milch aufschäumen.",
+    "slug": "2-schlitz-toaster",
+    "name": "2-Schlitz-Toaster",
+    "categoryNameCanonical": "2-Schlitz-Toaster",
+    "description": "Klassische und kompakte Toaster mit zwei Schlitzen, perfekt für Singles und kleine Haushalte.",
     "level": 1
   },
   {
-    "slug": "kapselmaschinen",
-    "name": "Kapselmaschinen",
-    "categoryNameCanonical": "Kapselmaschinen",
-    "description": "Schnelle und einfache Zubereitung von Espresso und anderen Kaffeespezialitäten mit Kaffeekapseln.",
+    "slug": "4-schlitz-toaster",
+    "name": "4-Schlitz-Toaster",
+    "categoryNameCanonical": "4-Schlitz-Toaster",
+    "description": "Toaster mit vier Schlitzen für Familien oder den großen Frühstückshunger, um mehrere Scheiben gleichzeitig zu toasten.",
     "level": 1
   },
   {
-    "slug": "padmaschinen-ese",
-    "name": "Padmaschinen (ESE)",
-    "categoryNameCanonical": "Padmaschinen (ESE)",
-    "description": "Praktische Espressomaschinen für die Verwendung mit E.S.E. (Easy Serving Espresso) Pads.",
+    "slug": "sandwich-toaster",
+    "name": "Sandwich-Toaster",
+    "categoryNameCanonical": "Sandwich-Toaster",
+    "description": "Spezialisierte Toaster mit Einsätzen oder Zangen zum Zubereiten von warmen, getoasteten Sandwiches.",
     "level": 1
   },
   {
-    "slug": "manuelle-hebelmaschinen",
-    "name": "Manuelle & Hebelmaschinen",
-    "categoryNameCanonical": "Manuelle & Hebelmaschinen",
-    "description": "Traditionelle Espressomaschinen mit Hebelbedienung für Puristen und Kaffeeliebhaber.",
+    "slug": "toaster-mit-display",
+    "name": "Toaster mit Display",
+    "categoryNameCanonical": "Toaster mit Display",
+    "description": "Moderne Toaster mit digitalem Display für eine präzise Steuerung des Bräunungsgrads und Countdown-Anzeige.",
     "level": 1
   },
   {
-    "slug": "einbau-espressomaschinen",
-    "name": "Einbau-Espressomaschinen",
-    "categoryNameCanonical": "Einbau-Espressomaschinen",
-    "description": "In die Küchenzeile integrierbare Espressomaschinen für ein nahtloses und modernes Design.",
+    "slug": "smarte-toaster",
+    "name": "Smarte Toaster",
+    "categoryNameCanonical": "Smarte Toaster",
+    "description": "Intelligente Toaster, die per App oder Sprachassistent (z.B. Alexa) gesteuert werden können.",
     "level": 1
   },
   {
-    "slug": "reise-espressomaschinen",
-    "name": "Reise-Espressomaschinen",
-    "categoryNameCanonical": "Reise-Espressomaschinen",
-    "description": "Kompakte und tragbare Espressomaschinen für den perfekten Kaffee unterwegs, im Auto oder beim Camping.",
+    "slug": "kombigeraete-toaster-und-backofen",
+    "name": "Kombigeräte (Toaster & Backofen)",
+    "categoryNameCanonical": "Kombigeräte (Toaster & Backofen)",
+    "description": "Multifunktionale Geräte, die die Funktionen eines Toasters und eines Mini-Backofens vereinen.",
     "level": 1
   },
   {
-    "slug": "nach-kapazitaet",
+    "slug": "toaster-nach-kapazitaet",
     "name": "Nach Kapazität",
     "categoryNameCanonical": "Nach Kapazität",
-    "description": "Wählen Sie Ihre Espressomaschine basierend auf der Größe des Wassertanks oder des Bohnenbehälters.",
+    "description": "Wählen Sie die richtige Größe und Kapazität Ihres Toasters, passend zur Anzahl der Scheiben und zur Art des Brotes.",
     "subcategories": [
       {
-        "slug": "espressomaschinen-bis-1l-wassertank",
-        "name": "Espressomaschinen bis 1L Wassertank",
-        "categoryNameCanonical": "Espressomaschinen bis 1L Wassertank",
-        "description": "Kompakte Modelle, ideal für kleine Haushalte oder begrenzten Platz."
+        "slug": "toaster-fuer-2-scheiben",
+        "name": "Toaster für 2 Scheiben",
+        "categoryNameCanonical": "Toaster für 2 Scheiben",
+        "description": "Der Standard für die meisten Haushalte, ideal für das tägliche Frühstück."
       },
       {
-        "slug": "espressomaschinen-1l-bis-1-8l-wassertank",
-        "name": "Espressomaschinen 1L bis 1.8L Wassertank",
-        "categoryNameCanonical": "Espressomaschinen 1L bis 1.8L Wassertank",
-        "description": "Standardgröße für die meisten Haushalte, bietet einen guten Kompromiss zwischen Größe und Kapazität."
+        "slug": "toaster-fuer-4-scheiben",
+        "name": "Toaster für 4 Scheiben",
+        "categoryNameCanonical": "Toaster für 4 Scheiben",
+        "description": "Perfekt für Familien und alle, die schnell mehrere Toasts zubereiten möchten."
       },
       {
-        "slug": "espressomaschinen-ueber-1-8l-wassertank",
-        "name": "Espressomaschinen über 1.8L Wassertank",
-        "categoryNameCanonical": "Espressomaschinen über 1.8L Wassertank",
-        "description": "Große Kapazität für Büros, Familien oder Vieltrinker, reduziert die Notwendigkeit des Nachfüllens."
+        "slug": "toaster-fuer-1-lange-scheibe",
+        "name": "Toaster für 1 lange Scheibe",
+        "categoryNameCanonical": "Toaster für 1 lange Scheibe",
+        "description": "Langschlitz-Modelle, die eine durchgehende, große Brotscheibe aufnehmen können."
       },
       {
-        "slug": "espressomaschinen-fuer-1-2-tassen",
-        "name": "Espressomaschinen für 1-2 Tassen",
-        "categoryNameCanonical": "Espressomaschinen für 1-2 Tassen",
-        "description": "Perfekt für Einzelpersonen oder Paare, die nur wenige Tassen pro Tag genießen."
+        "slug": "toaster-fuer-extra-breite-schlitze",
+        "name": "Toaster für extra breite Schlitze",
+        "categoryNameCanonical": "Toaster für extra breite Schlitze",
+        "description": "Ideal für dicke Brotscheiben, Bagels oder Brötchenhälften."
       },
       {
-        "slug": "espressomaschinen-fuer-doppelten-espresso",
-        "name": "Espressomaschinen für doppelten Espresso",
-        "categoryNameCanonical": "Espressomaschinen für doppelten Espresso",
-        "description": "Modelle, die problemlos einen doppelten Espresso in einer oder zwei Tassen zubereiten können."
+        "slug": "kompakt-toaster",
+        "name": "Kompakt-Toaster",
+        "categoryNameCanonical": "Kompakt-Toaster",
+        "description": "Platzsparende Toaster, die sich ideal für kleine Küchen oder für Reisen eignen."
       },
       {
-        "slug": "espressomaschinen-mit-grossem-bohnenbehaelter",
-        "name": "Espressomaschinen mit großem Bohnenbehälter",
-        "categoryNameCanonical": "Espressomaschinen mit großem Bohnenbehälter",
-        "description": "Vollautomaten und Siebträger mit integriertem Mahlwerk und großem Vorratsbehälter für Kaffeebohnen."
+        "slug": "xl-toaster",
+        "name": "XL Toaster",
+        "categoryNameCanonical": "XL Toaster",
+        "description": "Große Toaster mit hoher Kapazität oder besonders großen Schlitzen für spezielle Anforderungen."
       }
     ],
     "level": 0,
     "parentCategoryId": null
   },
   {
-    "slug": "espressomaschinen-bis-1l-wassertank",
-    "name": "Espressomaschinen bis 1L Wassertank",
-    "categoryNameCanonical": "Espressomaschinen bis 1L Wassertank",
-    "description": "Kompakte Modelle, ideal für kleine Haushalte oder begrenzten Platz.",
+    "slug": "toaster-fuer-2-scheiben",
+    "name": "Toaster für 2 Scheiben",
+    "categoryNameCanonical": "Toaster für 2 Scheiben",
+    "description": "Der Standard für die meisten Haushalte, ideal für das tägliche Frühstück.",
     "level": 1
   },
   {
-    "slug": "espressomaschinen-1l-bis-1-8l-wassertank",
-    "name": "Espressomaschinen 1L bis 1.8L Wassertank",
-    "categoryNameCanonical": "Espressomaschinen 1L bis 1.8L Wassertank",
-    "description": "Standardgröße für die meisten Haushalte, bietet einen guten Kompromiss zwischen Größe und Kapazität.",
+    "slug": "toaster-fuer-4-scheiben",
+    "name": "Toaster für 4 Scheiben",
+    "categoryNameCanonical": "Toaster für 4 Scheiben",
+    "description": "Perfekt für Familien und alle, die schnell mehrere Toasts zubereiten möchten.",
     "level": 1
   },
   {
-    "slug": "espressomaschinen-ueber-1-8l-wassertank",
-    "name": "Espressomaschinen über 1.8L Wassertank",
-    "categoryNameCanonical": "Espressomaschinen über 1.8L Wassertank",
-    "description": "Große Kapazität für Büros, Familien oder Vieltrinker, reduziert die Notwendigkeit des Nachfüllens.",
+    "slug": "toaster-fuer-1-lange-scheibe",
+    "name": "Toaster für 1 lange Scheibe",
+    "categoryNameCanonical": "Toaster für 1 lange Scheibe",
+    "description": "Langschlitz-Modelle, die eine durchgehende, große Brotscheibe aufnehmen können.",
     "level": 1
   },
   {
-    "slug": "espressomaschinen-fuer-1-2-tassen",
-    "name": "Espressomaschinen für 1-2 Tassen",
-    "categoryNameCanonical": "Espressomaschinen für 1-2 Tassen",
-    "description": "Perfekt für Einzelpersonen oder Paare, die nur wenige Tassen pro Tag genießen.",
+    "slug": "toaster-fuer-extra-breite-schlitze",
+    "name": "Toaster für extra breite Schlitze",
+    "categoryNameCanonical": "Toaster für extra breite Schlitze",
+    "description": "Ideal für dicke Brotscheiben, Bagels oder Brötchenhälften.",
     "level": 1
   },
   {
-    "slug": "espressomaschinen-fuer-doppelten-espresso",
-    "name": "Espressomaschinen für doppelten Espresso",
-    "categoryNameCanonical": "Espressomaschinen für doppelten Espresso",
-    "description": "Modelle, die problemlos einen doppelten Espresso in einer oder zwei Tassen zubereiten können.",
+    "slug": "kompakt-toaster",
+    "name": "Kompakt-Toaster",
+    "categoryNameCanonical": "Kompakt-Toaster",
+    "description": "Platzsparende Toaster, die sich ideal für kleine Küchen oder für Reisen eignen.",
     "level": 1
   },
   {
-    "slug": "espressomaschinen-mit-grossem-bohnenbehaelter",
-    "name": "Espressomaschinen mit großem Bohnenbehälter",
-    "categoryNameCanonical": "Espressomaschinen mit großem Bohnenbehälter",
-    "description": "Vollautomaten und Siebträger mit integriertem Mahlwerk und großem Vorratsbehälter für Kaffeebohnen.",
+    "slug": "xl-toaster",
+    "name": "XL Toaster",
+    "categoryNameCanonical": "XL Toaster",
+    "description": "Große Toaster mit hoher Kapazität oder besonders großen Schlitzen für spezielle Anforderungen.",
     "level": 1
   },
   {
-    "slug": "nach-material",
+    "slug": "toaster-nach-material",
     "name": "Nach Material",
     "categoryNameCanonical": "Nach Material",
-    "description": "Filtern Sie Espressomaschinen nach dem Gehäusematerial wie Edelstahl, Aluminium oder Chrom.",
+    "description": "Entdecken Sie Toaster aus verschiedenen Materialien, die zu Ihrem Küchenstil und Ihren Qualitätsansprüchen passen.",
     "subcategories": [
       {
-        "slug": "edelstahl-espressomaschinen",
-        "name": "Edelstahl Espressomaschinen",
-        "categoryNameCanonical": "Edelstahl Espressomaschinen",
-        "description": "Robuste, langlebige und hygienische Espressomaschinen mit einem klassischen, professionellen Look."
+        "slug": "edelstahl-toaster",
+        "name": "Edelstahl-Toaster",
+        "categoryNameCanonical": "Edelstahl-Toaster",
+        "description": "Robuste, langlebige und hygienische Toaster in modernem oder klassischem Edelstahl-Look."
       },
       {
-        "slug": "aluminium-espressomaschinen",
-        "name": "Aluminium Espressomaschinen",
-        "categoryNameCanonical": "Aluminium Espressomaschinen",
-        "description": "Leichte und dennoch stabile Espressomaschinen, oft in modernen Designs erhältlich."
+        "slug": "cromargan-toaster",
+        "name": "Cromargan Toaster",
+        "categoryNameCanonical": "Cromargan Toaster",
+        "description": "Hochwertige Toaster aus dem patentierten Cromargan® Edelstahl von WMF, besonders widerstandsfähig und elegant."
       },
       {
-        "slug": "chrom-espressomaschinen",
-        "name": "Chrom Espressomaschinen",
-        "categoryNameCanonical": "Chrom Espressomaschinen",
-        "description": "Espressomaschinen mit hochglanzpolierter Chromoberfläche für einen eleganten Retro-Look."
+        "slug": "kunststoff-toaster",
+        "name": "Kunststoff-Toaster",
+        "categoryNameCanonical": "Kunststoff-Toaster",
+        "description": "Leichte Toaster in einer Vielzahl von Farben und Formen, oft mit Cool-Touch-Gehäuse."
       },
       {
-        "slug": "kunststoff-espressomaschinen",
-        "name": "Kunststoff Espressomaschinen",
-        "categoryNameCanonical": "Kunststoff Espressomaschinen",
-        "description": "Preisgünstigere und oft in verschiedenen Farben erhältliche Espressomaschinen."
+        "slug": "chrom-toaster",
+        "name": "Chrom-Toaster",
+        "categoryNameCanonical": "Chrom-Toaster",
+        "description": "Toaster mit einer hochglänzenden Chromoberfläche für einen auffälligen Retro- oder Design-Look."
+      },
+      {
+        "slug": "aluminium-toaster",
+        "name": "Aluminium-Toaster",
+        "categoryNameCanonical": "Aluminium-Toaster",
+        "description": "Leichte und dennoch stabile Toaster aus gebürstetem oder lackiertem Aluminium."
+      },
+      {
+        "slug": "glas-toaster",
+        "name": "Glas-Toaster",
+        "categoryNameCanonical": "Glas-Toaster",
+        "description": "Moderne Toaster mit Glaselementen, die es ermöglichen, den Bräunungsvorgang zu beobachten."
+      },
+      {
+        "slug": "toaster-mit-holz-elementen",
+        "name": "Toaster mit Holz-Elementen",
+        "categoryNameCanonical": "Toaster mit Holz-Elementen",
+        "description": "Toaster mit Akzenten aus Holz oder Bambus für eine natürliche und warme Optik."
       }
     ],
     "level": 0,
     "parentCategoryId": null
   },
   {
-    "slug": "edelstahl-espressomaschinen",
-    "name": "Edelstahl Espressomaschinen",
-    "categoryNameCanonical": "Edelstahl Espressomaschinen",
-    "description": "Robuste, langlebige und hygienische Espressomaschinen mit einem klassischen, professionellen Look.",
+    "slug": "edelstahl-toaster",
+    "name": "Edelstahl-Toaster",
+    "categoryNameCanonical": "Edelstahl-Toaster",
+    "description": "Robuste, langlebige und hygienische Toaster in modernem oder klassischem Edelstahl-Look.",
     "level": 1
   },
   {
-    "slug": "aluminium-espressomaschinen",
-    "name": "Aluminium Espressomaschinen",
-    "categoryNameCanonical": "Aluminium Espressomaschinen",
-    "description": "Leichte und dennoch stabile Espressomaschinen, oft in modernen Designs erhältlich.",
+    "slug": "cromargan-toaster",
+    "name": "Cromargan Toaster",
+    "categoryNameCanonical": "Cromargan Toaster",
+    "description": "Hochwertige Toaster aus dem patentierten Cromargan® Edelstahl von WMF, besonders widerstandsfähig und elegant.",
     "level": 1
   },
   {
-    "slug": "chrom-espressomaschinen",
-    "name": "Chrom Espressomaschinen",
-    "categoryNameCanonical": "Chrom Espressomaschinen",
-    "description": "Espressomaschinen mit hochglanzpolierter Chromoberfläche für einen eleganten Retro-Look.",
+    "slug": "kunststoff-toaster",
+    "name": "Kunststoff-Toaster",
+    "categoryNameCanonical": "Kunststoff-Toaster",
+    "description": "Leichte Toaster in einer Vielzahl von Farben und Formen, oft mit Cool-Touch-Gehäuse.",
     "level": 1
   },
   {
-    "slug": "kunststoff-espressomaschinen",
-    "name": "Kunststoff Espressomaschinen",
-    "categoryNameCanonical": "Kunststoff Espressomaschinen",
-    "description": "Preisgünstigere und oft in verschiedenen Farben erhältliche Espressomaschinen.",
+    "slug": "chrom-toaster",
+    "name": "Chrom-Toaster",
+    "categoryNameCanonical": "Chrom-Toaster",
+    "description": "Toaster mit einer hochglänzenden Chromoberfläche für einen auffälligen Retro- oder Design-Look.",
     "level": 1
   },
   {
-    "slug": "nach-preis",
+    "slug": "aluminium-toaster",
+    "name": "Aluminium-Toaster",
+    "categoryNameCanonical": "Aluminium-Toaster",
+    "description": "Leichte und dennoch stabile Toaster aus gebürstetem oder lackiertem Aluminium.",
+    "level": 1
+  },
+  {
+    "slug": "glas-toaster",
+    "name": "Glas-Toaster",
+    "categoryNameCanonical": "Glas-Toaster",
+    "description": "Moderne Toaster mit Glaselementen, die es ermöglichen, den Bräunungsvorgang zu beobachten.",
+    "level": 1
+  },
+  {
+    "slug": "toaster-mit-holz-elementen",
+    "name": "Toaster mit Holz-Elementen",
+    "categoryNameCanonical": "Toaster mit Holz-Elementen",
+    "description": "Toaster mit Akzenten aus Holz oder Bambus für eine natürliche und warme Optik.",
+    "level": 1
+  },
+  {
+    "slug": "toaster-nach-preis",
     "name": "Nach Preis",
     "categoryNameCanonical": "Nach Preis",
-    "description": "Finden Sie eine Espressomaschine, die zu Ihrem Budget passt, von Einsteigermodellen bis hin zu Premiumgeräten.",
+    "description": "Filtern Sie Toaster nach Ihrem Budget. Wir bieten eine breite Auswahl in allen Preisklassen.",
     "subcategories": [
       {
-        "slug": "espressomaschine-unter-100-euro",
-        "name": "Espressomaschine unter 100€",
-        "categoryNameCanonical": "Espressomaschine unter 100€",
-        "description": "Entdecken Sie günstige Einsteigermodelle und einfache Espressokocher.",
+        "slug": "toaster-unter-30-euro",
+        "name": "Toaster unter 30€",
+        "categoryNameCanonical": "Toaster unter 30€",
+        "description": "Günstige und funktionale Toaster für preisbewusste Käufer und den Einstieg.",
         "priceRange": {
           "lowPrice": 0,
+          "highPrice": 3000
+        }
+      },
+      {
+        "slug": "toaster-30-euro-50-euro",
+        "name": "Toaster 30€-50€",
+        "categoryNameCanonical": "Toaster 30€-50€",
+        "description": "Toaster im mittleren Preissegment mit einem hervorragenden Preis-Leistungs-Verhältnis.",
+        "priceRange": {
+          "lowPrice": 3000,
+          "highPrice": 5000
+        }
+      },
+      {
+        "slug": "toaster-50-euro-75-euro",
+        "name": "Toaster 50€-75€",
+        "categoryNameCanonical": "Toaster 50€-75€",
+        "description": "Hochwertige Modelle von bekannten Marken mit zusätzlichen Funktionen und besserer Verarbeitung.",
+        "priceRange": {
+          "lowPrice": 5000,
+          "highPrice": 7500
+        }
+      },
+      {
+        "slug": "toaster-75-euro-100-euro",
+        "name": "Toaster 75€-100€",
+        "categoryNameCanonical": "Toaster 75€-100€",
+        "description": "Toaster für anspruchsvolle Nutzer, oft mit speziellem Design oder Premium-Funktionen.",
+        "priceRange": {
+          "lowPrice": 7500,
           "highPrice": 10000
         }
       },
       {
-        "slug": "espressomaschine-100-euro-250-euro",
-        "name": "Espressomaschine 100€-250€",
-        "categoryNameCanonical": "Espressomaschine 100€-250€",
-        "description": "Solide Siebträgermaschinen und Kapselsysteme im mittleren Preissegment.",
+        "slug": "toaster-100-euro-150-euro",
+        "name": "Toaster 100€-150€",
+        "categoryNameCanonical": "Toaster 100€-150€",
+        "description": "Premium-Toaster und Design-Ikonen, die Leistung und Ästhetik vereinen.",
         "priceRange": {
           "lowPrice": 10000,
-          "highPrice": 25000
+          "highPrice": 15000
         }
       },
       {
-        "slug": "espressomaschine-250-euro-500-euro",
-        "name": "Espressomaschine 250€-500€",
-        "categoryNameCanonical": "Espressomaschine 250€-500€",
-        "description": "Hochwertige Siebträger und kompakte Kaffeevollautomaten für anspruchsvolle Genießer.",
+        "slug": "toaster-ueber-150-euro",
+        "name": "Toaster über 150€",
+        "categoryNameCanonical": "Toaster über 150€",
+        "description": "Absolute High-End- und Luxus-Toaster für Designliebhaber und höchste Qualitätsansprüche.",
         "priceRange": {
-          "lowPrice": 25000,
-          "highPrice": 50000
-        }
-      },
-      {
-        "slug": "espressomaschine-500-euro-1000-euro",
-        "name": "Espressomaschine 500€-1000€",
-        "categoryNameCanonical": "Espressomaschine 500€-1000€",
-        "description": "Premium-Kaffeevollautomaten und semiprofessionelle Siebträgermaschinen.",
-        "priceRange": {
-          "lowPrice": 50000,
-          "highPrice": 100000
-        }
-      },
-      {
-        "slug": "espressomaschine-1000-euro-2000-euro",
-        "name": "Espressomaschine 1000€-2000€",
-        "categoryNameCanonical": "Espressomaschine 1000€-2000€",
-        "description": "High-End-Geräte mit Dualboiler, PID-Steuerung und professionellen Features.",
-        "priceRange": {
-          "lowPrice": 100000,
-          "highPrice": 200000
-        }
-      },
-      {
-        "slug": "espressomaschine-ueber-2000-euro",
-        "name": "Espressomaschine über 2000€",
-        "categoryNameCanonical": "Espressomaschine über 2000€",
-        "description": "Luxus- und Gastronomie-Espressomaschinen für höchste Ansprüche und gewerblichen Einsatz.",
-        "priceRange": {
-          "lowPrice": 200000,
+          "lowPrice": 15000,
           "highPrice": null
         }
       }
@@ -321,652 +360,652 @@
     "parentCategoryId": null
   },
   {
-    "slug": "espressomaschine-unter-100-euro",
-    "name": "Espressomaschine unter 100€",
-    "categoryNameCanonical": "Espressomaschine unter 100€",
-    "description": "Entdecken Sie günstige Einsteigermodelle und einfache Espressokocher.",
+    "slug": "toaster-unter-30-euro",
+    "name": "Toaster unter 30€",
+    "categoryNameCanonical": "Toaster unter 30€",
+    "description": "Günstige und funktionale Toaster für preisbewusste Käufer und den Einstieg.",
     "priceRange": {
       "lowPrice": 0,
+      "highPrice": 3000
+    },
+    "level": 1
+  },
+  {
+    "slug": "toaster-30-euro-50-euro",
+    "name": "Toaster 30€-50€",
+    "categoryNameCanonical": "Toaster 30€-50€",
+    "description": "Toaster im mittleren Preissegment mit einem hervorragenden Preis-Leistungs-Verhältnis.",
+    "priceRange": {
+      "lowPrice": 3000,
+      "highPrice": 5000
+    },
+    "level": 1
+  },
+  {
+    "slug": "toaster-50-euro-75-euro",
+    "name": "Toaster 50€-75€",
+    "categoryNameCanonical": "Toaster 50€-75€",
+    "description": "Hochwertige Modelle von bekannten Marken mit zusätzlichen Funktionen und besserer Verarbeitung.",
+    "priceRange": {
+      "lowPrice": 5000,
+      "highPrice": 7500
+    },
+    "level": 1
+  },
+  {
+    "slug": "toaster-75-euro-100-euro",
+    "name": "Toaster 75€-100€",
+    "categoryNameCanonical": "Toaster 75€-100€",
+    "description": "Toaster für anspruchsvolle Nutzer, oft mit speziellem Design oder Premium-Funktionen.",
+    "priceRange": {
+      "lowPrice": 7500,
       "highPrice": 10000
     },
     "level": 1
   },
   {
-    "slug": "espressomaschine-100-euro-250-euro",
-    "name": "Espressomaschine 100€-250€",
-    "categoryNameCanonical": "Espressomaschine 100€-250€",
-    "description": "Solide Siebträgermaschinen und Kapselsysteme im mittleren Preissegment.",
+    "slug": "toaster-100-euro-150-euro",
+    "name": "Toaster 100€-150€",
+    "categoryNameCanonical": "Toaster 100€-150€",
+    "description": "Premium-Toaster und Design-Ikonen, die Leistung und Ästhetik vereinen.",
     "priceRange": {
       "lowPrice": 10000,
-      "highPrice": 25000
+      "highPrice": 15000
     },
     "level": 1
   },
   {
-    "slug": "espressomaschine-250-euro-500-euro",
-    "name": "Espressomaschine 250€-500€",
-    "categoryNameCanonical": "Espressomaschine 250€-500€",
-    "description": "Hochwertige Siebträger und kompakte Kaffeevollautomaten für anspruchsvolle Genießer.",
+    "slug": "toaster-ueber-150-euro",
+    "name": "Toaster über 150€",
+    "categoryNameCanonical": "Toaster über 150€",
+    "description": "Absolute High-End- und Luxus-Toaster für Designliebhaber und höchste Qualitätsansprüche.",
     "priceRange": {
-      "lowPrice": 25000,
-      "highPrice": 50000
-    },
-    "level": 1
-  },
-  {
-    "slug": "espressomaschine-500-euro-1000-euro",
-    "name": "Espressomaschine 500€-1000€",
-    "categoryNameCanonical": "Espressomaschine 500€-1000€",
-    "description": "Premium-Kaffeevollautomaten und semiprofessionelle Siebträgermaschinen.",
-    "priceRange": {
-      "lowPrice": 50000,
-      "highPrice": 100000
-    },
-    "level": 1
-  },
-  {
-    "slug": "espressomaschine-1000-euro-2000-euro",
-    "name": "Espressomaschine 1000€-2000€",
-    "categoryNameCanonical": "Espressomaschine 1000€-2000€",
-    "description": "High-End-Geräte mit Dualboiler, PID-Steuerung und professionellen Features.",
-    "priceRange": {
-      "lowPrice": 100000,
-      "highPrice": 200000
-    },
-    "level": 1
-  },
-  {
-    "slug": "espressomaschine-ueber-2000-euro",
-    "name": "Espressomaschine über 2000€",
-    "categoryNameCanonical": "Espressomaschine über 2000€",
-    "description": "Luxus- und Gastronomie-Espressomaschinen für höchste Ansprüche und gewerblichen Einsatz.",
-    "priceRange": {
-      "lowPrice": 200000,
+      "lowPrice": 15000,
       "highPrice": null
     },
     "level": 1
   },
   {
-    "slug": "nach-funktionen",
+    "slug": "toaster-nach-funktionen",
     "name": "Nach Funktionen",
     "categoryNameCanonical": "Nach Funktionen",
-    "description": "Wählen Sie Ihre Espressomaschine nach spezifischen Merkmalen wie integriertem Mahlwerk oder Touch-Display.",
+    "description": "Wählen Sie Ihren Toaster anhand praktischer Zusatzfunktionen, die den Alltag erleichtern.",
     "subcategories": [
       {
-        "slug": "espressomaschinen-mit-integriertem-mahlwerk",
-        "name": "Espressomaschinen mit integriertem Mahlwerk",
-        "categoryNameCanonical": "Espressomaschinen mit integriertem Mahlwerk",
-        "description": "Genießen Sie maximal frischen Espresso mit Maschinen, die die Bohnen direkt vor dem Brühen mahlen."
+        "slug": "toaster-mit-broetchenaufsatz",
+        "name": "Toaster mit Brötchenaufsatz",
+        "categoryNameCanonical": "Toaster mit Brötchenaufsatz",
+        "description": "Toaster mit integriertem oder abnehmbarem Aufsatz zum Aufbacken von Brötchen, Croissants und anderem Gebäck."
       },
       {
-        "slug": "espressomaschinen-mit-milchaufschaeumer",
-        "name": "Espressomaschinen mit Milchaufschäumer",
-        "categoryNameCanonical": "Espressomaschinen mit Milchaufschäumer",
-        "description": "Für die Zubereitung von Cappuccino, Latte Macchiato und anderen Milchkaffeespezialitäten."
+        "slug": "toaster-mit-bagel-funktion",
+        "name": "Toaster mit Bagel-Funktion",
+        "categoryNameCanonical": "Toaster mit Bagel-Funktion",
+        "description": "Spezialfunktion, die Bagels innen toastet und außen nur wärmt, für das perfekte Ergebnis."
       },
       {
-        "slug": "espressomaschinen-mit-touch-display",
-        "name": "Espressomaschinen mit Touch-Display",
-        "categoryNameCanonical": "Espressomaschinen mit Touch-Display",
-        "description": "Moderne Maschinen mit intuitiver Bedienung über ein Touchscreen-Display."
+        "slug": "toaster-mit-auftaufunktion",
+        "name": "Toaster mit Auftaufunktion",
+        "categoryNameCanonical": "Toaster mit Auftaufunktion",
+        "description": "Taut gefrorenes Brot schonend auf und bräunt es anschließend in einem einzigen Durchgang."
       },
       {
-        "slug": "programmierbare-espressomaschinen",
-        "name": "Programmierbare Espressomaschinen",
-        "categoryNameCanonical": "Programmierbare Espressomaschinen",
-        "description": "Speichern Sie Ihre Lieblingseinstellungen für Kaffeemenge, Temperatur und Stärke."
+        "slug": "toaster-mit-warmhaltefunktion",
+        "name": "Toaster mit Warmhaltefunktion",
+        "categoryNameCanonical": "Toaster mit Warmhaltefunktion",
+        "description": "Hält den fertigen Toast warm, ohne ihn weiter zu bräunen oder austrocknen zu lassen."
       },
       {
-        "slug": "digitale-espressomaschinen",
-        "name": "Digitale Espressomaschinen",
-        "categoryNameCanonical": "Digitale Espressomaschinen",
-        "description": "Geräte mit digitaler Anzeige für präzise Kontrolle über den Brühvorgang."
+        "slug": "toaster-mit-countdown-timer",
+        "name": "Toaster mit Countdown-Timer",
+        "categoryNameCanonical": "Toaster mit Countdown-Timer",
+        "description": "Zeigt die verbleibende Röstzeit an, sodass Sie genau wissen, wann Ihr Toast fertig ist."
       },
       {
-        "slug": "analoge-espressomaschinen",
-        "name": "Analoge Espressomaschinen",
-        "categoryNameCanonical": "Analoge Espressomaschinen",
-        "description": "Klassische Maschinen mit analogen Manometern und Schaltern für ein traditionelles Erlebnis."
+        "slug": "toaster-mit-touch-bedienung",
+        "name": "Toaster mit Touch-Bedienung",
+        "categoryNameCanonical": "Toaster mit Touch-Bedienung",
+        "description": "Moderne Toaster mit intuitiven Touch-Bedienelementen statt klassischen Knöpfen und Hebeln."
       },
       {
-        "slug": "espressomaschinen-mit-dualboiler",
-        "name": "Espressomaschinen mit Dualboiler",
-        "categoryNameCanonical": "Espressomaschinen mit Dualboiler",
-        "description": "High-End-Maschinen, die gleichzeitig Espresso brühen und Milch aufschäumen können."
+        "slug": "toaster-mit-kruemelschublade",
+        "name": "Toaster mit Krümelschublade",
+        "categoryNameCanonical": "Toaster mit Krümelschublade",
+        "description": "Für eine einfache und saubere Reinigung. Finden Sie Modelle mit leicht entnehmbarer Krümelschublade."
       }
     ],
     "level": 0,
     "parentCategoryId": null
   },
   {
-    "slug": "espressomaschinen-mit-integriertem-mahlwerk",
-    "name": "Espressomaschinen mit integriertem Mahlwerk",
-    "categoryNameCanonical": "Espressomaschinen mit integriertem Mahlwerk",
-    "description": "Genießen Sie maximal frischen Espresso mit Maschinen, die die Bohnen direkt vor dem Brühen mahlen.",
+    "slug": "toaster-mit-broetchenaufsatz",
+    "name": "Toaster mit Brötchenaufsatz",
+    "categoryNameCanonical": "Toaster mit Brötchenaufsatz",
+    "description": "Toaster mit integriertem oder abnehmbarem Aufsatz zum Aufbacken von Brötchen, Croissants und anderem Gebäck.",
     "level": 1
   },
   {
-    "slug": "espressomaschinen-mit-milchaufschaeumer",
-    "name": "Espressomaschinen mit Milchaufschäumer",
-    "categoryNameCanonical": "Espressomaschinen mit Milchaufschäumer",
-    "description": "Für die Zubereitung von Cappuccino, Latte Macchiato und anderen Milchkaffeespezialitäten.",
+    "slug": "toaster-mit-bagel-funktion",
+    "name": "Toaster mit Bagel-Funktion",
+    "categoryNameCanonical": "Toaster mit Bagel-Funktion",
+    "description": "Spezialfunktion, die Bagels innen toastet und außen nur wärmt, für das perfekte Ergebnis.",
     "level": 1
   },
   {
-    "slug": "espressomaschinen-mit-touch-display",
-    "name": "Espressomaschinen mit Touch-Display",
-    "categoryNameCanonical": "Espressomaschinen mit Touch-Display",
-    "description": "Moderne Maschinen mit intuitiver Bedienung über ein Touchscreen-Display.",
+    "slug": "toaster-mit-auftaufunktion",
+    "name": "Toaster mit Auftaufunktion",
+    "categoryNameCanonical": "Toaster mit Auftaufunktion",
+    "description": "Taut gefrorenes Brot schonend auf und bräunt es anschließend in einem einzigen Durchgang.",
     "level": 1
   },
   {
-    "slug": "programmierbare-espressomaschinen",
-    "name": "Programmierbare Espressomaschinen",
-    "categoryNameCanonical": "Programmierbare Espressomaschinen",
-    "description": "Speichern Sie Ihre Lieblingseinstellungen für Kaffeemenge, Temperatur und Stärke.",
+    "slug": "toaster-mit-warmhaltefunktion",
+    "name": "Toaster mit Warmhaltefunktion",
+    "categoryNameCanonical": "Toaster mit Warmhaltefunktion",
+    "description": "Hält den fertigen Toast warm, ohne ihn weiter zu bräunen oder austrocknen zu lassen.",
     "level": 1
   },
   {
-    "slug": "digitale-espressomaschinen",
-    "name": "Digitale Espressomaschinen",
-    "categoryNameCanonical": "Digitale Espressomaschinen",
-    "description": "Geräte mit digitaler Anzeige für präzise Kontrolle über den Brühvorgang.",
+    "slug": "toaster-mit-countdown-timer",
+    "name": "Toaster mit Countdown-Timer",
+    "categoryNameCanonical": "Toaster mit Countdown-Timer",
+    "description": "Zeigt die verbleibende Röstzeit an, sodass Sie genau wissen, wann Ihr Toast fertig ist.",
     "level": 1
   },
   {
-    "slug": "analoge-espressomaschinen",
-    "name": "Analoge Espressomaschinen",
-    "categoryNameCanonical": "Analoge Espressomaschinen",
-    "description": "Klassische Maschinen mit analogen Manometern und Schaltern für ein traditionelles Erlebnis.",
+    "slug": "toaster-mit-touch-bedienung",
+    "name": "Toaster mit Touch-Bedienung",
+    "categoryNameCanonical": "Toaster mit Touch-Bedienung",
+    "description": "Moderne Toaster mit intuitiven Touch-Bedienelementen statt klassischen Knöpfen und Hebeln.",
     "level": 1
   },
   {
-    "slug": "espressomaschinen-mit-dualboiler",
-    "name": "Espressomaschinen mit Dualboiler",
-    "categoryNameCanonical": "Espressomaschinen mit Dualboiler",
-    "description": "High-End-Maschinen, die gleichzeitig Espresso brühen und Milch aufschäumen können.",
+    "slug": "toaster-mit-kruemelschublade",
+    "name": "Toaster mit Krümelschublade",
+    "categoryNameCanonical": "Toaster mit Krümelschublade",
+    "description": "Für eine einfache und saubere Reinigung. Finden Sie Modelle mit leicht entnehmbarer Krümelschublade.",
     "level": 1
   },
   {
-    "slug": "nach-marke",
+    "slug": "toaster-nach-marke",
     "name": "Nach Marke",
     "categoryNameCanonical": "Nach Marke",
-    "description": "Entdecken Sie Espressomaschinen von führenden und beliebten Herstellern.",
+    "description": "Kaufen Sie Toaster Ihrer Lieblingsmarken. Hier finden Sie eine Auswahl der beliebtesten und meistgesuchten Hersteller.",
     "subcategories": [
       {
-        "slug": "philips-espressomaschine",
-        "name": "Philips Espressomaschine",
-        "categoryNameCanonical": "Philips Espressomaschine",
-        "description": "Entdecken Sie die Vielfalt der Philips Kaffeevollautomaten und Espressomaschinen."
+        "slug": "tefal-toaster",
+        "name": "Tefal Toaster",
+        "categoryNameCanonical": "Tefal Toaster",
+        "description": "Entdecken Sie die innovativen und zuverlässigen Toaster von Tefal."
       },
       {
-        "slug": "ninja-espressomaschine",
-        "name": "Ninja Espressomaschine",
-        "categoryNameCanonical": "Ninja Espressomaschine",
-        "description": "Innovative Kaffeemaschinen von Ninja für vielseitigen Kaffeegenuss."
+        "slug": "smeg-toaster",
+        "name": "Smeg Toaster",
+        "categoryNameCanonical": "Smeg Toaster",
+        "description": "Kultige Toaster im Retro-Design der 50er Jahre, ein Highlight in jeder Küche."
       },
       {
-        "slug": "bosch-espressomaschine",
-        "name": "Bosch Espressomaschine",
-        "categoryNameCanonical": "Bosch Espressomaschine",
-        "description": "Zuverlässige und hochwertige Kaffeevollautomaten und Espressomaschinen von Bosch."
+        "slug": "bosch-toaster",
+        "name": "Bosch Toaster",
+        "categoryNameCanonical": "Bosch Toaster",
+        "description": "Toaster von Bosch überzeugen durch Qualität, Langlebigkeit und innovative Technik."
       },
       {
-        "slug": "wmf-espressomaschine",
-        "name": "Wmf Espressomaschine",
-        "categoryNameCanonical": "Wmf Espressomaschine",
-        "description": "Premium-Espressomaschinen und Kaffeevollautomaten in elegantem Design von WMF."
+        "slug": "philips-toaster",
+        "name": "Philips Toaster",
+        "categoryNameCanonical": "Philips Toaster",
+        "description": "Finden Sie den passenden Philips Toaster für gleichmäßig gebräunten Toast, jeden Tag."
       },
       {
-        "slug": "delonghi-espressomaschine",
-        "name": "De'Longhi Espressomaschine",
-        "categoryNameCanonical": "De'Longhi Espressomaschine",
-        "description": "Italienische Kaffeekultur mit den beliebten Siebträgermaschinen und Vollautomaten von De'Longhi."
+        "slug": "wmf-toaster",
+        "name": "WMF Toaster",
+        "categoryNameCanonical": "WMF Toaster",
+        "description": "Elegante Toaster aus Cromargan® Edelstahl für höchste Ansprüche an Design und Funktion."
       },
       {
-        "slug": "gaggia-espressomaschine",
-        "name": "Gaggia Espressomaschine",
-        "categoryNameCanonical": "Gaggia Espressomaschine",
-        "description": "Tradition und Innovation von Gaggia, einem der Pioniere der Espressomaschine."
+        "slug": "braun-toaster",
+        "name": "Braun Toaster",
+        "categoryNameCanonical": "Braun Toaster",
+        "description": "Toaster von Braun stehen für zeitloses Design und intuitive Bedienung."
       },
       {
-        "slug": "breville-espressomaschine",
-        "name": "Breville Espressomaschine",
-        "categoryNameCanonical": "Breville Espressomaschine",
-        "description": "Professionelle Ergebnisse für zu Hause mit den hochwertigen Siebträgermaschinen von Breville."
+        "slug": "severin-toaster",
+        "name": "Severin Toaster",
+        "categoryNameCanonical": "Severin Toaster",
+        "description": "Qualität aus dem Sauerland: Entdecken Sie die vielfältige Auswahl an Severin Toastern."
       },
       {
-        "slug": "gastroback-espressomaschine",
-        "name": "Gastroback Espressomaschine",
-        "categoryNameCanonical": "Gastroback Espressomaschine",
-        "description": "Semiprofessionelle Espressomaschinen für ambitionierte Heim-Baristas."
+        "slug": "siemens-toaster",
+        "name": "Siemens Toaster",
+        "categoryNameCanonical": "Siemens Toaster",
+        "description": "Siemens Toaster bieten moderne Technologie und elegantes Design für Ihre Küche."
       },
       {
-        "slug": "ecm-espressomaschine",
-        "name": "ECM Espressomaschine",
-        "categoryNameCanonical": "ECM Espressomaschine",
-        "description": "Handgefertigte High-End-Siebträgermaschinen aus Deutschland für höchste Ansprüche."
+        "slug": "delonghi-toaster",
+        "name": "De'Longhi Toaster",
+        "categoryNameCanonical": "De'Longhi Toaster",
+        "description": "Italienisches Design trifft auf Funktionalität: Entdecken Sie die Design-Toaster von De'Longhi."
       },
       {
-        "slug": "ascaso-espressomaschine",
-        "name": "Ascaso Espressomaschine",
-        "categoryNameCanonical": "Ascaso Espressomaschine",
-        "description": "Designorientierte und farbenfrohe Espressomaschinen aus Barcelona."
+        "slug": "aeg-toaster",
+        "name": "AEG Toaster",
+        "categoryNameCanonical": "AEG Toaster",
+        "description": "Toaster von AEG, die perfekt in Form und Funktion sind."
       },
       {
-        "slug": "ariete-espressomaschine",
-        "name": "Ariete Espressomaschine",
-        "categoryNameCanonical": "Ariete Espressomaschine",
-        "description": "Espressomaschinen im markanten Retro-Design von der italienischen Marke Ariete."
+        "slug": "kitchenaid-toaster",
+        "name": "KitchenAid Toaster",
+        "categoryNameCanonical": "KitchenAid Toaster",
+        "description": "Premium-Toaster von KitchenAid, bekannt für ihr ikonisches Design und ihre Robustheit."
       },
       {
-        "slug": "bialetti-espressomaschine",
-        "name": "Bialetti Espressomaschine",
-        "categoryNameCanonical": "Bialetti Espressomaschine",
-        "description": "Klassische Espressokocher und elektrische Mokkamaschinen vom Erfinder der Moka Express."
+        "slug": "lg-toaster",
+        "name": "LG Toaster",
+        "categoryNameCanonical": "LG Toaster",
+        "description": "Entdecken Sie innovative Toaster von LG mit modernster Technologie."
       }
     ],
     "level": 0,
     "parentCategoryId": null
   },
   {
-    "slug": "philips-espressomaschine",
-    "name": "Philips Espressomaschine",
-    "categoryNameCanonical": "Philips Espressomaschine",
-    "description": "Entdecken Sie die Vielfalt der Philips Kaffeevollautomaten und Espressomaschinen.",
+    "slug": "tefal-toaster",
+    "name": "Tefal Toaster",
+    "categoryNameCanonical": "Tefal Toaster",
+    "description": "Entdecken Sie die innovativen und zuverlässigen Toaster von Tefal.",
     "level": 1
   },
   {
-    "slug": "ninja-espressomaschine",
-    "name": "Ninja Espressomaschine",
-    "categoryNameCanonical": "Ninja Espressomaschine",
-    "description": "Innovative Kaffeemaschinen von Ninja für vielseitigen Kaffeegenuss.",
+    "slug": "smeg-toaster",
+    "name": "Smeg Toaster",
+    "categoryNameCanonical": "Smeg Toaster",
+    "description": "Kultige Toaster im Retro-Design der 50er Jahre, ein Highlight in jeder Küche.",
     "level": 1
   },
   {
-    "slug": "bosch-espressomaschine",
-    "name": "Bosch Espressomaschine",
-    "categoryNameCanonical": "Bosch Espressomaschine",
-    "description": "Zuverlässige und hochwertige Kaffeevollautomaten und Espressomaschinen von Bosch.",
+    "slug": "bosch-toaster",
+    "name": "Bosch Toaster",
+    "categoryNameCanonical": "Bosch Toaster",
+    "description": "Toaster von Bosch überzeugen durch Qualität, Langlebigkeit und innovative Technik.",
     "level": 1
   },
   {
-    "slug": "wmf-espressomaschine",
-    "name": "Wmf Espressomaschine",
-    "categoryNameCanonical": "Wmf Espressomaschine",
-    "description": "Premium-Espressomaschinen und Kaffeevollautomaten in elegantem Design von WMF.",
+    "slug": "philips-toaster",
+    "name": "Philips Toaster",
+    "categoryNameCanonical": "Philips Toaster",
+    "description": "Finden Sie den passenden Philips Toaster für gleichmäßig gebräunten Toast, jeden Tag.",
     "level": 1
   },
   {
-    "slug": "delonghi-espressomaschine",
-    "name": "De'Longhi Espressomaschine",
-    "categoryNameCanonical": "De'Longhi Espressomaschine",
-    "description": "Italienische Kaffeekultur mit den beliebten Siebträgermaschinen und Vollautomaten von De'Longhi.",
+    "slug": "wmf-toaster",
+    "name": "WMF Toaster",
+    "categoryNameCanonical": "WMF Toaster",
+    "description": "Elegante Toaster aus Cromargan® Edelstahl für höchste Ansprüche an Design und Funktion.",
     "level": 1
   },
   {
-    "slug": "gaggia-espressomaschine",
-    "name": "Gaggia Espressomaschine",
-    "categoryNameCanonical": "Gaggia Espressomaschine",
-    "description": "Tradition und Innovation von Gaggia, einem der Pioniere der Espressomaschine.",
+    "slug": "braun-toaster",
+    "name": "Braun Toaster",
+    "categoryNameCanonical": "Braun Toaster",
+    "description": "Toaster von Braun stehen für zeitloses Design und intuitive Bedienung.",
     "level": 1
   },
   {
-    "slug": "breville-espressomaschine",
-    "name": "Breville Espressomaschine",
-    "categoryNameCanonical": "Breville Espressomaschine",
-    "description": "Professionelle Ergebnisse für zu Hause mit den hochwertigen Siebträgermaschinen von Breville.",
+    "slug": "severin-toaster",
+    "name": "Severin Toaster",
+    "categoryNameCanonical": "Severin Toaster",
+    "description": "Qualität aus dem Sauerland: Entdecken Sie die vielfältige Auswahl an Severin Toastern.",
     "level": 1
   },
   {
-    "slug": "gastroback-espressomaschine",
-    "name": "Gastroback Espressomaschine",
-    "categoryNameCanonical": "Gastroback Espressomaschine",
-    "description": "Semiprofessionelle Espressomaschinen für ambitionierte Heim-Baristas.",
+    "slug": "siemens-toaster",
+    "name": "Siemens Toaster",
+    "categoryNameCanonical": "Siemens Toaster",
+    "description": "Siemens Toaster bieten moderne Technologie und elegantes Design für Ihre Küche.",
     "level": 1
   },
   {
-    "slug": "ecm-espressomaschine",
-    "name": "ECM Espressomaschine",
-    "categoryNameCanonical": "ECM Espressomaschine",
-    "description": "Handgefertigte High-End-Siebträgermaschinen aus Deutschland für höchste Ansprüche.",
+    "slug": "delonghi-toaster",
+    "name": "De'Longhi Toaster",
+    "categoryNameCanonical": "De'Longhi Toaster",
+    "description": "Italienisches Design trifft auf Funktionalität: Entdecken Sie die Design-Toaster von De'Longhi.",
     "level": 1
   },
   {
-    "slug": "ascaso-espressomaschine",
-    "name": "Ascaso Espressomaschine",
-    "categoryNameCanonical": "Ascaso Espressomaschine",
-    "description": "Designorientierte und farbenfrohe Espressomaschinen aus Barcelona.",
+    "slug": "aeg-toaster",
+    "name": "AEG Toaster",
+    "categoryNameCanonical": "AEG Toaster",
+    "description": "Toaster von AEG, die perfekt in Form und Funktion sind.",
     "level": 1
   },
   {
-    "slug": "ariete-espressomaschine",
-    "name": "Ariete Espressomaschine",
-    "categoryNameCanonical": "Ariete Espressomaschine",
-    "description": "Espressomaschinen im markanten Retro-Design von der italienischen Marke Ariete.",
+    "slug": "kitchenaid-toaster",
+    "name": "KitchenAid Toaster",
+    "categoryNameCanonical": "KitchenAid Toaster",
+    "description": "Premium-Toaster von KitchenAid, bekannt für ihr ikonisches Design und ihre Robustheit.",
     "level": 1
   },
   {
-    "slug": "bialetti-espressomaschine",
-    "name": "Bialetti Espressomaschine",
-    "categoryNameCanonical": "Bialetti Espressomaschine",
-    "description": "Klassische Espressokocher und elektrische Mokkamaschinen vom Erfinder der Moka Express.",
+    "slug": "lg-toaster",
+    "name": "LG Toaster",
+    "categoryNameCanonical": "LG Toaster",
+    "description": "Entdecken Sie innovative Toaster von LG mit modernster Technologie.",
     "level": 1
   },
   {
-    "slug": "nach-stil",
+    "slug": "toaster-nach-stil",
     "name": "Nach Stil",
     "categoryNameCanonical": "Nach Stil",
-    "description": "Finden Sie eine Espressomaschine, die perfekt zu Ihrem Einrichtungsstil und Ihrer Lieblingsfarbe passt.",
+    "description": "Finden Sie einen Toaster, der nicht nur funktional ist, sondern auch perfekt zu Ihrem Einrichtungsstil passt.",
     "subcategories": [
       {
-        "slug": "schwarze-espressomaschinen",
-        "name": "Schwarze Espressomaschinen",
-        "categoryNameCanonical": "Schwarze Espressomaschinen",
-        "description": "Zeitlos elegante schwarze Espressomaschinen, die in jede Küche passen."
+        "slug": "retro-toaster",
+        "name": "Retro Toaster",
+        "categoryNameCanonical": "Retro Toaster",
+        "description": "Toaster im Vintage- und Retro-Look der 50er und 60er Jahre, oft in Pastellfarben oder mit Chrom-Details."
       },
       {
-        "slug": "weisse-espressomaschinen",
-        "name": "Weiße Espressomaschinen",
-        "categoryNameCanonical": "Weiße Espressomaschinen",
-        "description": "Moderne und helle Espressomaschinen in Weiß für ein klares Küchendesign."
+        "slug": "design-toaster",
+        "name": "Design Toaster",
+        "categoryNameCanonical": "Design Toaster",
+        "description": "Moderne Toaster mit einzigartigem Design, die ein Statement in Ihrer Küche setzen."
       },
       {
-        "slug": "rote-espressomaschinen",
-        "name": "Rote Espressomaschinen",
-        "categoryNameCanonical": "Rote Espressomaschinen",
-        "description": "Setzen Sie ein farbliches Statement mit einer Espressomaschine in kräftigem Rot."
+        "slug": "toaster-in-schwarz",
+        "name": "Toaster in Schwarz",
+        "categoryNameCanonical": "Toaster in Schwarz",
+        "description": "Elegante und zeitlose Toaster in matten oder glänzenden Schwarztönen."
       },
       {
-        "slug": "beige-espressomaschinen",
-        "name": "Beige Espressomaschinen",
-        "categoryNameCanonical": "Beige Espressomaschinen",
-        "description": "Espressomaschinen in sanften Beigetönen für eine warme und gemütliche Atmosphäre."
+        "slug": "toaster-in-weiss",
+        "name": "Toaster in Weiß",
+        "categoryNameCanonical": "Toaster in Weiß",
+        "description": "Klassische und minimalistische Toaster in Weiß, passend zu jeder Kücheneinrichtung."
       },
       {
-        "slug": "cremefarbene-espressomaschinen",
-        "name": "Cremefarbene Espressomaschinen",
-        "categoryNameCanonical": "Cremefarbene Espressomaschinen",
-        "description": "Elegante Espressomaschinen in Cremefarben, oft im Vintage- oder Retro-Stil."
+        "slug": "toaster-in-beige-creme",
+        "name": "Toaster in Beige / Creme",
+        "categoryNameCanonical": "Toaster in Beige / Creme",
+        "description": "Toaster in warmen Beige- und Cremetönen für eine gemütliche Atmosphäre."
       },
       {
-        "slug": "blaue-espressomaschinen",
-        "name": "Blaue Espressomaschinen",
-        "categoryNameCanonical": "Blaue Espressomaschinen",
-        "description": "Einzigartige Espressomaschinen in verschiedenen Blautönen als Blickfang in Ihrer Küche."
+        "slug": "toaster-in-rot",
+        "name": "Toaster in Rot",
+        "categoryNameCanonical": "Toaster in Rot",
+        "description": "Setzen Sie einen Farbakzent mit einem auffälligen Toaster in Rot."
+      },
+      {
+        "slug": "toaster-in-blau",
+        "name": "Toaster in Blau",
+        "categoryNameCanonical": "Toaster in Blau",
+        "description": "Entdecken Sie Toaster in verschiedenen Blautönen, von Pastell bis Marineblau."
+      },
+      {
+        "slug": "toaster-in-gruen",
+        "name": "Toaster in Grün",
+        "categoryNameCanonical": "Toaster in Grün",
+        "description": "Frische Akzente für Ihre Küche mit Toastern in Apfelgrün, Mintgrün oder Salbeigrün."
+      },
+      {
+        "slug": "kupferfarbener-toaster",
+        "name": "Kupferfarbener Toaster",
+        "categoryNameCanonical": "Kupferfarbener Toaster",
+        "description": "Trendige Toaster im Kupfer-Look für eine moderne und edle Küchenausstattung."
+      },
+      {
+        "slug": "bunter-toaster",
+        "name": "Bunter Toaster",
+        "categoryNameCanonical": "Bunter Toaster",
+        "description": "Für alle, die es farbenfroh mögen: Toaster mit Mustern oder in mehreren Farben."
       }
     ],
     "level": 0,
     "parentCategoryId": null
   },
   {
-    "slug": "schwarze-espressomaschinen",
-    "name": "Schwarze Espressomaschinen",
-    "categoryNameCanonical": "Schwarze Espressomaschinen",
-    "description": "Zeitlos elegante schwarze Espressomaschinen, die in jede Küche passen.",
+    "slug": "retro-toaster",
+    "name": "Retro Toaster",
+    "categoryNameCanonical": "Retro Toaster",
+    "description": "Toaster im Vintage- und Retro-Look der 50er und 60er Jahre, oft in Pastellfarben oder mit Chrom-Details.",
     "level": 1
   },
   {
-    "slug": "weisse-espressomaschinen",
-    "name": "Weiße Espressomaschinen",
-    "categoryNameCanonical": "Weiße Espressomaschinen",
-    "description": "Moderne und helle Espressomaschinen in Weiß für ein klares Küchendesign.",
+    "slug": "design-toaster",
+    "name": "Design Toaster",
+    "categoryNameCanonical": "Design Toaster",
+    "description": "Moderne Toaster mit einzigartigem Design, die ein Statement in Ihrer Küche setzen.",
     "level": 1
   },
   {
-    "slug": "rote-espressomaschinen",
-    "name": "Rote Espressomaschinen",
-    "categoryNameCanonical": "Rote Espressomaschinen",
-    "description": "Setzen Sie ein farbliches Statement mit einer Espressomaschine in kräftigem Rot.",
+    "slug": "toaster-in-schwarz",
+    "name": "Toaster in Schwarz",
+    "categoryNameCanonical": "Toaster in Schwarz",
+    "description": "Elegante und zeitlose Toaster in matten oder glänzenden Schwarztönen.",
     "level": 1
   },
   {
-    "slug": "beige-espressomaschinen",
-    "name": "Beige Espressomaschinen",
-    "categoryNameCanonical": "Beige Espressomaschinen",
-    "description": "Espressomaschinen in sanften Beigetönen für eine warme und gemütliche Atmosphäre.",
+    "slug": "toaster-in-weiss",
+    "name": "Toaster in Weiß",
+    "categoryNameCanonical": "Toaster in Weiß",
+    "description": "Klassische und minimalistische Toaster in Weiß, passend zu jeder Kücheneinrichtung.",
     "level": 1
   },
   {
-    "slug": "cremefarbene-espressomaschinen",
-    "name": "Cremefarbene Espressomaschinen",
-    "categoryNameCanonical": "Cremefarbene Espressomaschinen",
-    "description": "Elegante Espressomaschinen in Cremefarben, oft im Vintage- oder Retro-Stil.",
+    "slug": "toaster-in-beige-creme",
+    "name": "Toaster in Beige / Creme",
+    "categoryNameCanonical": "Toaster in Beige / Creme",
+    "description": "Toaster in warmen Beige- und Cremetönen für eine gemütliche Atmosphäre.",
     "level": 1
   },
   {
-    "slug": "blaue-espressomaschinen",
-    "name": "Blaue Espressomaschinen",
-    "categoryNameCanonical": "Blaue Espressomaschinen",
-    "description": "Einzigartige Espressomaschinen in verschiedenen Blautönen als Blickfang in Ihrer Küche.",
+    "slug": "toaster-in-rot",
+    "name": "Toaster in Rot",
+    "categoryNameCanonical": "Toaster in Rot",
+    "description": "Setzen Sie einen Farbakzent mit einem auffälligen Toaster in Rot.",
     "level": 1
   },
   {
-    "slug": "nach-verwendung",
+    "slug": "toaster-in-blau",
+    "name": "Toaster in Blau",
+    "categoryNameCanonical": "Toaster in Blau",
+    "description": "Entdecken Sie Toaster in verschiedenen Blautönen, von Pastell bis Marineblau.",
+    "level": 1
+  },
+  {
+    "slug": "toaster-in-gruen",
+    "name": "Toaster in Grün",
+    "categoryNameCanonical": "Toaster in Grün",
+    "description": "Frische Akzente für Ihre Küche mit Toastern in Apfelgrün, Mintgrün oder Salbeigrün.",
+    "level": 1
+  },
+  {
+    "slug": "kupferfarbener-toaster",
+    "name": "Kupferfarbener Toaster",
+    "categoryNameCanonical": "Kupferfarbener Toaster",
+    "description": "Trendige Toaster im Kupfer-Look für eine moderne und edle Küchenausstattung.",
+    "level": 1
+  },
+  {
+    "slug": "bunter-toaster",
+    "name": "Bunter Toaster",
+    "categoryNameCanonical": "Bunter Toaster",
+    "description": "Für alle, die es farbenfroh mögen: Toaster mit Mustern oder in mehreren Farben.",
+    "level": 1
+  },
+  {
+    "slug": "toaster-nach-verwendung",
     "name": "Nach Verwendung",
     "categoryNameCanonical": "Nach Verwendung",
-    "description": "Suchen Sie eine Espressomaschine für einen bestimmten Zweck, ob für zu Hause, das Büro oder die Gastronomie.",
+    "description": "Finden Sie den idealen Toaster für Ihren spezifischen Anwendungsbereich, ob für die Familie, für unterwegs oder das Büro.",
     "subcategories": [
       {
-        "slug": "espressomaschinen-fuer-zuhause",
-        "name": "Espressomaschinen für Zuhause",
-        "categoryNameCanonical": "Espressomaschinen für Zuhause",
-        "description": "Eine große Auswahl an Maschinen, die für den täglichen Gebrauch im Haushalt konzipiert sind."
+        "slug": "toaster-fuer-die-familie",
+        "name": "Toaster für die Familie",
+        "categoryNameCanonical": "Toaster für die Familie",
+        "description": "Geräumige 4-Schlitz- oder Langschlitz-Toaster, die den morgendlichen Ansturm bewältigen."
       },
       {
-        "slug": "professionelle-espressomaschinen",
-        "name": "Professionelle Espressomaschinen",
-        "categoryNameCanonical": "Professionelle Espressomaschinen",
-        "description": "Leistungsstarke Maschinen für Baristas und anspruchsvolle Kaffeeliebhaber."
+        "slug": "toaster-fuer-singles-und-paare",
+        "name": "Toaster für Singles & Paare",
+        "categoryNameCanonical": "Toaster für Singles & Paare",
+        "description": "Kompakte 2-Schlitz-Toaster, die wenig Platz beanspruchen und für den täglichen Bedarf ausreichen."
       },
       {
-        "slug": "gastronomie-espressomaschinen",
-        "name": "Gastronomie Espressomaschinen",
-        "categoryNameCanonical": "Gastronomie Espressomaschinen",
-        "description": "Robuste und leistungsfähige Maschinen für den Einsatz in Cafés, Bars und Restaurants."
+        "slug": "toaster-fuer-camping-und-reisen",
+        "name": "Toaster für Camping & Reisen",
+        "categoryNameCanonical": "Toaster für Camping & Reisen",
+        "description": "Kleine, leichte und robuste Toaster, ideal für den Einsatz im Wohnmobil, Wohnwagen oder auf dem Campingplatz."
       },
       {
-        "slug": "espressomaschinen-fuer-das-buero",
-        "name": "Espressomaschinen für das Büro",
-        "categoryNameCanonical": "Espressomaschinen für das Büro",
-        "description": "Zuverlässige und einfach zu bedienende Maschinen für die Kaffeepause mit den Kollegen."
+        "slug": "toaster-fuer-das-buero",
+        "name": "Toaster für das Büro",
+        "categoryNameCanonical": "Toaster für das Büro",
+        "description": "Zuverlässige und einfach zu bedienende Toaster für die Gemeinschaftsküche im Büro."
       },
       {
-        "slug": "camping-espressomaschinen",
-        "name": "Camping Espressomaschinen",
-        "categoryNameCanonical": "Camping Espressomaschinen",
-        "description": "Tragbare und oft stromunabhängige Lösungen für frischen Espresso beim Campen und Outdoor-Aktivitäten."
+        "slug": "toaster-fuer-bagel-liebhaber",
+        "name": "Toaster für Bagel-Liebhaber",
+        "categoryNameCanonical": "Toaster für Bagel-Liebhaber",
+        "description": "Modelle mit extra breiten Schlitzen und spezieller Bagel-Funktion."
       },
       {
-        "slug": "espressomaschinen-fuer-das-auto",
-        "name": "Espressomaschinen für das Auto",
-        "categoryNameCanonical": "Espressomaschinen für das Auto",
-        "description": "Kompakte 12V-Espressomaschinen, die über den Zigarettenanzünder betrieben werden können."
-      },
-      {
-        "slug": "espressomaschinen-fuer-anfaenger",
-        "name": "Espressomaschinen für Anfänger",
-        "categoryNameCanonical": "Espressomaschinen für Anfänger",
-        "description": "Einfach zu bedienende und preiswerte Modelle für den Einstieg in die Welt des Espressos."
+        "slug": "toaster-fuer-design-enthusiasten",
+        "name": "Toaster für Design-Enthusiasten",
+        "categoryNameCanonical": "Toaster für Design-Enthusiasten",
+        "description": "Stilvolle Toaster, die Funktionalität mit außergewöhnlicher Ästhetik verbinden."
       }
     ],
     "level": 0,
     "parentCategoryId": null
   },
   {
-    "slug": "espressomaschinen-fuer-zuhause",
-    "name": "Espressomaschinen für Zuhause",
-    "categoryNameCanonical": "Espressomaschinen für Zuhause",
-    "description": "Eine große Auswahl an Maschinen, die für den täglichen Gebrauch im Haushalt konzipiert sind.",
+    "slug": "toaster-fuer-die-familie",
+    "name": "Toaster für die Familie",
+    "categoryNameCanonical": "Toaster für die Familie",
+    "description": "Geräumige 4-Schlitz- oder Langschlitz-Toaster, die den morgendlichen Ansturm bewältigen.",
     "level": 1
   },
   {
-    "slug": "professionelle-espressomaschinen",
-    "name": "Professionelle Espressomaschinen",
-    "categoryNameCanonical": "Professionelle Espressomaschinen",
-    "description": "Leistungsstarke Maschinen für Baristas und anspruchsvolle Kaffeeliebhaber.",
+    "slug": "toaster-fuer-singles-und-paare",
+    "name": "Toaster für Singles & Paare",
+    "categoryNameCanonical": "Toaster für Singles & Paare",
+    "description": "Kompakte 2-Schlitz-Toaster, die wenig Platz beanspruchen und für den täglichen Bedarf ausreichen.",
     "level": 1
   },
   {
-    "slug": "gastronomie-espressomaschinen",
-    "name": "Gastronomie Espressomaschinen",
-    "categoryNameCanonical": "Gastronomie Espressomaschinen",
-    "description": "Robuste und leistungsfähige Maschinen für den Einsatz in Cafés, Bars und Restaurants.",
+    "slug": "toaster-fuer-camping-und-reisen",
+    "name": "Toaster für Camping & Reisen",
+    "categoryNameCanonical": "Toaster für Camping & Reisen",
+    "description": "Kleine, leichte und robuste Toaster, ideal für den Einsatz im Wohnmobil, Wohnwagen oder auf dem Campingplatz.",
     "level": 1
   },
   {
-    "slug": "espressomaschinen-fuer-das-buero",
-    "name": "Espressomaschinen für das Büro",
-    "categoryNameCanonical": "Espressomaschinen für das Büro",
-    "description": "Zuverlässige und einfach zu bedienende Maschinen für die Kaffeepause mit den Kollegen.",
+    "slug": "toaster-fuer-das-buero",
+    "name": "Toaster für das Büro",
+    "categoryNameCanonical": "Toaster für das Büro",
+    "description": "Zuverlässige und einfach zu bedienende Toaster für die Gemeinschaftsküche im Büro.",
     "level": 1
   },
   {
-    "slug": "camping-espressomaschinen",
-    "name": "Camping Espressomaschinen",
-    "categoryNameCanonical": "Camping Espressomaschinen",
-    "description": "Tragbare und oft stromunabhängige Lösungen für frischen Espresso beim Campen und Outdoor-Aktivitäten.",
+    "slug": "toaster-fuer-bagel-liebhaber",
+    "name": "Toaster für Bagel-Liebhaber",
+    "categoryNameCanonical": "Toaster für Bagel-Liebhaber",
+    "description": "Modelle mit extra breiten Schlitzen und spezieller Bagel-Funktion.",
     "level": 1
   },
   {
-    "slug": "espressomaschinen-fuer-das-auto",
-    "name": "Espressomaschinen für das Auto",
-    "categoryNameCanonical": "Espressomaschinen für das Auto",
-    "description": "Kompakte 12V-Espressomaschinen, die über den Zigarettenanzünder betrieben werden können.",
+    "slug": "toaster-fuer-design-enthusiasten",
+    "name": "Toaster für Design-Enthusiasten",
+    "categoryNameCanonical": "Toaster für Design-Enthusiasten",
+    "description": "Stilvolle Toaster, die Funktionalität mit außergewöhnlicher Ästhetik verbinden.",
     "level": 1
   },
   {
-    "slug": "espressomaschinen-fuer-anfaenger",
-    "name": "Espressomaschinen für Anfänger",
-    "categoryNameCanonical": "Espressomaschinen für Anfänger",
-    "description": "Einfach zu bedienende und preiswerte Modelle für den Einstieg in die Welt des Espressos.",
-    "level": 1
-  },
-  {
-    "slug": "teile-und-zubehoer",
+    "slug": "toaster-teile-und-zubehoer",
     "name": "Teile und Zubehör",
     "categoryNameCanonical": "Teile und Zubehör",
-    "description": "Finden Sie alles, was Sie für Ihre Espressomaschine benötigen, von Ersatzteilen bis hin zu nützlichem Zubehör.",
+    "description": "Hier finden Sie nützliches Zubehör und Ersatzteile, um die Funktionalität Ihres Toasters zu erweitern oder ihn zu reparieren.",
     "subcategories": [
       {
-        "slug": "abklopfbehaelter-fuer-espressomaschine",
-        "name": "Abklopfbehälter für Espressomaschine",
-        "categoryNameCanonical": "Abklopfbehälter für Espressomaschine",
-        "description": "Spezielle Behälter zum sauberen und einfachen Entsorgen des Kaffeepucks aus dem Siebträger."
+        "slug": "abdeckhauben-fuer-toaster",
+        "name": "Abdeckhauben für Toaster",
+        "categoryNameCanonical": "Abdeckhauben für Toaster",
+        "description": "Schützen Sie Ihren Toaster vor Staub und Schmutz, wenn er nicht in Gebrauch ist."
       },
       {
-        "slug": "ersatzteile-fuer-espressomaschine",
-        "name": "Ersatzteile für Espressomaschine",
-        "categoryNameCanonical": "Ersatzteile für Espressomaschine",
-        "description": "Finden Sie passende Ersatzteile wie Brühgruppen, Pumpen oder Heizelemente."
+        "slug": "broetchenaufsaetze-fuer-toaster",
+        "name": "Brötchenaufsätze für Toaster",
+        "categoryNameCanonical": "Brötchenaufsätze für Toaster",
+        "description": "Separate Aufsätze zum Nachrüsten, um Brötchen und Croissants aufzuwärmen."
       },
       {
-        "slug": "reinigungszubehoer-fuer-espressomaschine",
-        "name": "Reinigungszubehör für Espressomaschine",
-        "categoryNameCanonical": "Reinigungszubehör für Espressomaschine",
-        "description": "Bürsten, Blindsiebe und Reinigungstücher zur Pflege Ihrer Maschine."
+        "slug": "sandwich-zangen-fuer-toaster",
+        "name": "Sandwich-Zangen für Toaster",
+        "categoryNameCanonical": "Sandwich-Zangen für Toaster",
+        "description": "Praktische Zangen, um Sandwiches einfach und sicher im Toaster zuzubereiten und zu entnehmen."
       },
       {
-        "slug": "entkalker-reiniger-fuer-espressomaschine",
-        "name": "Entkalker & Reiniger für Espressomaschine",
-        "categoryNameCanonical": "Entkalker & Reiniger für Espressomaschine",
-        "description": "Spezielle Entkalkungsmittel und Kaffeefettlöser für eine lange Lebensdauer Ihrer Maschine."
+        "slug": "toaster-beutel",
+        "name": "Toaster-Beutel",
+        "categoryNameCanonical": "Toaster-Beutel",
+        "description": "Wiederverwendbare Beutel zum Zubereiten von gegrillten Käsesandwiches, ohne den Toaster zu verschmutzen."
       },
       {
-        "slug": "filter-siebe-fuer-espressomaschine",
-        "name": "Filter & Siebe für Espressomaschine",
-        "categoryNameCanonical": "Filter & Siebe für Espressomaschine",
-        "description": "Wasserfilter zur Verbesserung des Geschmacks und verschiedene Siebeinsätze für Ihren Siebträger."
+        "slug": "ablagen-fuer-toaster",
+        "name": "Ablagen für Toaster",
+        "categoryNameCanonical": "Ablagen für Toaster",
+        "description": "Zusätzliche Gitter oder Ablagen, die auf oder neben dem Toaster platziert werden können."
       },
       {
-        "slug": "dichtungen-fuer-espressomaschine",
-        "name": "Dichtungen für Espressomaschine",
-        "categoryNameCanonical": "Dichtungen für Espressomaschine",
-        "description": "Wichtige Verschleißteile wie Brühkopfdichtungen und O-Ringe für verschiedene Modelle."
-      },
-      {
-        "slug": "tamper-und-zubehoer-fuer-espressomaschine",
-        "name": "Tamper und Zubehör für Espressomaschine",
-        "categoryNameCanonical": "Tamper und Zubehör für Espressomaschine",
-        "description": "Tamper, Leveler, Dosiertrichter und Tampermatten für die perfekte Kaffeezubereitung."
-      },
-      {
-        "slug": "milchkaennchen-fuer-espressomaschine",
-        "name": "Milchkännchen für Espressomaschine",
-        "categoryNameCanonical": "Milchkännchen für Espressomaschine",
-        "description": "Edelstahlkännchen in verschiedenen Größen für das perfekte Aufschäumen von Milch und Latte Art."
-      },
-      {
-        "slug": "tassen-und-becher-fuer-espressomaschine",
-        "name": "Tassen und Becher für Espressomaschine",
-        "categoryNameCanonical": "Tassen und Becher für Espressomaschine",
-        "description": "Stilvolle Espresso- und Cappuccinotassen, oft aus dickwandigem Porzellan."
+        "slug": "ersatz-kruemelschubladen-fuer-toaster",
+        "name": "Ersatz-Krümelschubladen für Toaster",
+        "categoryNameCanonical": "Ersatz-Krümelschubladen für Toaster",
+        "description": "Finden Sie die passende Ersatz-Krümelschublade für Ihr Toastermodell."
       }
     ],
     "level": 0,
     "parentCategoryId": null
   },
   {
-    "slug": "abklopfbehaelter-fuer-espressomaschine",
-    "name": "Abklopfbehälter für Espressomaschine",
-    "categoryNameCanonical": "Abklopfbehälter für Espressomaschine",
-    "description": "Spezielle Behälter zum sauberen und einfachen Entsorgen des Kaffeepucks aus dem Siebträger.",
+    "slug": "abdeckhauben-fuer-toaster",
+    "name": "Abdeckhauben für Toaster",
+    "categoryNameCanonical": "Abdeckhauben für Toaster",
+    "description": "Schützen Sie Ihren Toaster vor Staub und Schmutz, wenn er nicht in Gebrauch ist.",
     "level": 1
   },
   {
-    "slug": "ersatzteile-fuer-espressomaschine",
-    "name": "Ersatzteile für Espressomaschine",
-    "categoryNameCanonical": "Ersatzteile für Espressomaschine",
-    "description": "Finden Sie passende Ersatzteile wie Brühgruppen, Pumpen oder Heizelemente.",
+    "slug": "broetchenaufsaetze-fuer-toaster",
+    "name": "Brötchenaufsätze für Toaster",
+    "categoryNameCanonical": "Brötchenaufsätze für Toaster",
+    "description": "Separate Aufsätze zum Nachrüsten, um Brötchen und Croissants aufzuwärmen.",
     "level": 1
   },
   {
-    "slug": "reinigungszubehoer-fuer-espressomaschine",
-    "name": "Reinigungszubehör für Espressomaschine",
-    "categoryNameCanonical": "Reinigungszubehör für Espressomaschine",
-    "description": "Bürsten, Blindsiebe und Reinigungstücher zur Pflege Ihrer Maschine.",
+    "slug": "sandwich-zangen-fuer-toaster",
+    "name": "Sandwich-Zangen für Toaster",
+    "categoryNameCanonical": "Sandwich-Zangen für Toaster",
+    "description": "Praktische Zangen, um Sandwiches einfach und sicher im Toaster zuzubereiten und zu entnehmen.",
     "level": 1
   },
   {
-    "slug": "entkalker-reiniger-fuer-espressomaschine",
-    "name": "Entkalker & Reiniger für Espressomaschine",
-    "categoryNameCanonical": "Entkalker & Reiniger für Espressomaschine",
-    "description": "Spezielle Entkalkungsmittel und Kaffeefettlöser für eine lange Lebensdauer Ihrer Maschine.",
+    "slug": "toaster-beutel",
+    "name": "Toaster-Beutel",
+    "categoryNameCanonical": "Toaster-Beutel",
+    "description": "Wiederverwendbare Beutel zum Zubereiten von gegrillten Käsesandwiches, ohne den Toaster zu verschmutzen.",
     "level": 1
   },
   {
-    "slug": "filter-siebe-fuer-espressomaschine",
-    "name": "Filter & Siebe für Espressomaschine",
-    "categoryNameCanonical": "Filter & Siebe für Espressomaschine",
-    "description": "Wasserfilter zur Verbesserung des Geschmacks und verschiedene Siebeinsätze für Ihren Siebträger.",
+    "slug": "ablagen-fuer-toaster",
+    "name": "Ablagen für Toaster",
+    "categoryNameCanonical": "Ablagen für Toaster",
+    "description": "Zusätzliche Gitter oder Ablagen, die auf oder neben dem Toaster platziert werden können.",
     "level": 1
   },
   {
-    "slug": "dichtungen-fuer-espressomaschine",
-    "name": "Dichtungen für Espressomaschine",
-    "categoryNameCanonical": "Dichtungen für Espressomaschine",
-    "description": "Wichtige Verschleißteile wie Brühkopfdichtungen und O-Ringe für verschiedene Modelle.",
-    "level": 1
-  },
-  {
-    "slug": "tamper-und-zubehoer-fuer-espressomaschine",
-    "name": "Tamper und Zubehör für Espressomaschine",
-    "categoryNameCanonical": "Tamper und Zubehör für Espressomaschine",
-    "description": "Tamper, Leveler, Dosiertrichter und Tampermatten für die perfekte Kaffeezubereitung.",
-    "level": 1
-  },
-  {
-    "slug": "milchkaennchen-fuer-espressomaschine",
-    "name": "Milchkännchen für Espressomaschine",
-    "categoryNameCanonical": "Milchkännchen für Espressomaschine",
-    "description": "Edelstahlkännchen in verschiedenen Größen für das perfekte Aufschäumen von Milch und Latte Art.",
-    "level": 1
-  },
-  {
-    "slug": "tassen-und-becher-fuer-espressomaschine",
-    "name": "Tassen und Becher für Espressomaschine",
-    "categoryNameCanonical": "Tassen und Becher für Espressomaschine",
-    "description": "Stilvolle Espresso- und Cappuccinotassen, oft aus dickwandigem Porzellan.",
+    "slug": "ersatz-kruemelschubladen-fuer-toaster",
+    "name": "Ersatz-Krümelschubladen für Toaster",
+    "categoryNameCanonical": "Ersatz-Krümelschubladen für Toaster",
+    "description": "Finden Sie die passende Ersatz-Krümelschublade für Ihr Toastermodell.",
     "level": 1
   }
 ]
