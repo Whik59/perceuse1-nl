@@ -1,0 +1,46 @@
+{
+  "productId": "B00008WV6K",
+  "name": "Küchenprofi Tea-Boy Pinguin mit Timer",
+  "slug": "kuchenprofi-tea-boy-pinguin-mit-timer",
+  "description": "Für den perfekten Tee-Genuss | Material: Kunststoff.",
+  "shortDescription": "Küchenprofi Tea-Boy Pinguin mit Timer",
+  "price": "29,00",
+  "compareAtPrice": 33,
+  "images": [
+    "https://m.media-amazon.com/images/I/61XZBq-lMzL._SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/91eZE7cK9GL._SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/81uFxzIjTtL._SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/51S3eSNcsnL._SL1000_.jpg",
+    "https://m.media-amazon.com/images/I/61ygd6WA0qL._SL1500_.jpg"
+  ],
+  "videos": [],
+  "category": "Mit Timer & Zeitsteuerung",
+  "tags": [
+    "besuche den küchenprofi-store",
+    "mit timer & zeitsteuerung"
+  ],
+  "amazonUrl": "https://amazon.de/dp/B00008WV6K/?tag=clickclickh0b-21",
+  "amazonASIN": "B00008WV6K",
+  "affiliateId": "clickclickh0b-21",
+  "originalAmazonTitle": "Küchenprofi Tea-Boy Pinguin mit Timer",
+  "amazonPrice": "29,00€",
+  "amazonRating": 4.1,
+  "amazonReviewCount": 1,
+  "brand": "Besuche den Küchenprofi-Store",
+  "seo": {
+    "title": "",
+    "description": "",
+    "keywords": []
+  },
+  "reviews": {
+    "averageRating": 4.1,
+    "totalReviews": 1,
+    "breakdown": {
+      "5": 60,
+      "4": 25,
+      "3": 10,
+      "2": 3,
+      "1": 2
+    }
+  }
+}

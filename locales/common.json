@@ -1,87 +1,87 @@
 {
   "categories": {
-    "title": "Mikrowellen-Kategorien",
+    "title": "Luftentfeuchter-Kategorien",
     "hero": {
-      "title": "Finde die perfekte Mikrowelle für deine Küche",
-      "subtitle": "Vergleiche kompakte Solo-Geräte, Kombi-Mikrowellen mit Grill sowie Premium-Modelle mit Heißluft."
+      "title": "Finde den perfekten Luftentfeuchter für deine Räume",
+      "subtitle": "Vergleiche kompakte Kondensationsgeräte, Adsorptions-Luftentfeuchter sowie Premium-Modelle mit App-Steuerung."
     },
-    "subtitle": "Unsere Kategorien helfen dir, Leistung, Funktionen und Budget im Mikrowellen-Markt zu filtern.",
-    "helpDescription": "Wir zeigen dir, welche Mikrowellen schonend auftauen, besonders schnell aufheizen oder smarte Automatikprogramme besitzen."
+    "subtitle": "Unsere Kategorien helfen dir, Entfeuchtungsleistung, Funktionen und Budget im Luftentfeuchter-Markt zu filtern.",
+    "helpDescription": "Wir zeigen dir, welche Luftentfeuchter besonders leise arbeiten, energieeffizient sind oder smarte Hygrostat-Funktionen besitzen."
   },
-  "siteName": "Produkttests Mikrowelle",
-  "companyName": "Produkttests Mikrowelle GmbH",
-  "domainName": "produkttests-mikrowelle.de",
-  "defaultProductCategory": "mikrowelle",
+  "siteName": "Produkttests Luftentfeuchter",
+  "companyName": "Produkttests Luftentfeuchter GmbH",
+  "domainName": "produkttests-luftentfeuchter.de",
+  "defaultProductCategory": "luftentfeuchter",
   "navigation": {
     "about": "Über uns"
   },
-  "products": "Mikrowellen",
-  "productNotFound": "Mikrowelle nicht gefunden",
+  "products": "Luftentfeuchter",
+  "productNotFound": "Luftentfeuchter nicht gefunden",
   "support": {
     "title": "Kundenservice",
-      "subtitle": "Wir beantworten alle Fragen zu Mikrowellen, Zubehör und Amazon-Bestellungen.",
+      "subtitle": "Wir beantworten alle Fragen zu Luftentfeuchtern, Zubehör und Amazon-Bestellungen.",
     "faq": {
         "title": "FAQ",
-        "categoryTitle": "Häufige Fragen zu Mikrowellen",
-        "subtitle": "Tipps zu Leistung, Volumen, Grillfunktion und Pflege.",
+        "categoryTitle": "Häufige Fragen zu Luftentfeuchtern",
+        "subtitle": "Tipps zu Entfeuchtungsleistung, Raumgröße, Hygrostat und Wartung.",
       "contactCta": "Keine Antwort gefunden?",
       "contactTeam": "Schreibe unserem Team",
       "sendEmail": "E-Mail senden",
       "questions": [
         {
           "id": "1",
-          "question": "Welche Wattzahl ist sinnvoll?",
-          "answer": "Für schnelles Erwärmen empfehlen wir 900–1.200 Watt. Niedrigere Leistungen eignen sich für Single-Haushalte oder schonendes Auftauen."
+          "question": "Welche Entfeuchtungsleistung brauche ich?",
+          "answer": "Für Räume bis 20 m² reichen 10–12 Liter/Tag. Größere Räume oder Keller benötigen 20–30 Liter/Tag. Wir helfen dir bei der Berechnung."
         },
         {
           "id": "2",
-          "question": "Brauche ich Heißluft oder Grillfunktion?",
-          "answer": "Grill und Heißluft sorgen für knusprige Oberflächen. Ideal, wenn du Pizza, Aufläufe oder Gratins direkt in der Mikrowelle fertigstellen willst."
+          "question": "Brauche ich einen Hygrostat?",
+          "answer": "Ja, ein Hygrostat misst die Luftfeuchtigkeit und schaltet automatisch ab, sobald die gewünschte Feuchtigkeit erreicht ist. Das spart Energie."
         },
         {
           "id": "3",
-          "question": "Wie reinige ich meine Mikrowelle richtig?",
-          "answer": "Stelle eine Schale mit Wasser und Zitronensaft hinein, erhitze sie einige Minuten und wische das kondensierte Kondenswasser samt Schmutz einfach aus."
+          "question": "Wie reinige ich meinen Luftentfeuchter richtig?",
+          "answer": "Leere den Wassertank regelmäßig, reinige den Filter alle 2–3 Wochen mit lauwarmem Wasser und tausche ihn jährlich aus."
         },
         {
           "id": "4",
-          "question": "Sind Solo- oder Kombi-Mikrowellen besser?",
-          "answer": "Solo-Geräte sind günstig und schnell, Kombi-Modelle bieten Grill und Heißluft für mehr Vielseitigkeit. Wähle nach Kochgewohnheit."
+          "question": "Sind Kondensations- oder Adsorptions-Luftentfeuchter besser?",
+          "answer": "Kondensationsgeräte sind energieeffizienter für normale Räume. Adsorptionsgeräte eignen sich für sehr kalte Räume unter 10°C."
         },
         {
           "id": "5",
           "question": "Welche Sicherheitsfunktionen sind wichtig?",
-          "answer": "Kindersicherung, Türsensoren, automatische Abschaltung und gute Wärmeisolierung sorgen für sichere Nutzung."
+          "answer": "Automatische Abschaltung bei vollem Tank, Überhitzungsschutz und Kippschutz sorgen für sichere Nutzung."
         }
       ]
     }
   },
   "product": {
-    "alsoLikeSubtitle": "Weitere Mikrowellen-Empfehlungen",
-    "ourShop": "produkttests-mikrowelle.de",
+    "alsoLikeSubtitle": "Weitere Luftentfeuchter-Empfehlungen",
+    "ourShop": "produkttests-luftentfeuchter.de",
     "whyChoose": {
-      "subtitle": "Darum hat es diese Mikrowelle in unsere Top 10 geschafft"
+      "subtitle": "Darum hat es dieser Luftentfeuchter in unsere Top 10 geschafft"
     },
     "altTexts": {
-      "ourShop": "Unser Mikrowellen-Vergleich",
-      "professionalTools": "Premium-Mikrowellen im Test",
-      "professionalTools2": "Mikrowellen-Zubehör"
+      "ourShop": "Unser Luftentfeuchter-Vergleich",
+      "professionalTools": "Premium-Luftentfeuchter im Test",
+      "professionalTools2": "Luftentfeuchter-Zubehör"
     }
   },
   "topProducts": {
     "hero": {
       "title": "Test & Vergleich: Die besten {categoryName}",
-      "description": "Mit Garraumgröße, Leistungsprofil, Automatikprogrammen und Sicherheitsmerkmalen auf einen Blick."
+      "description": "Mit Entfeuchtungsleistung, Energieeffizienz, Lautstärke und Sicherheitsmerkmalen auf einen Blick."
     }
   },
   "hero": {
     "expertise": {
-      "title": "Perfekte Mikrowellen-Ergebnisse in Minuten",
-      "subtitle": "Wir messen Erwärmungszeit, Hitzeverteilung und prüfen Bedienkomfort sowie Sicherheitsfeatures.",
+      "title": "Perfektes Raumklima in Stunden",
+      "subtitle": "Wir messen Entfeuchtungsleistung, Energieverbrauch und prüfen Bedienkomfort sowie Lautstärke.",
       "cta": "Zu den Tests",
       "expertSelection": "Von Technik-Redakteuren geprüft",
       "verifiedReviews": "Verifizierte Nutzermeinungen",
-      "certifiedExperts": "Haushaltsgeräte-Experten"
+      "certifiedExperts": "Klimageräte-Experten"
     },
     "trust": {
       "rating": "4,9/5",
@@ -92,61 +92,61 @@
     },
     "features": {
       "quality": {
-        "title": "Gleichmäßige Hitzeverteilung",
-        "description": "Wir prüfen, wie homogen Suppen, Tellergerichte und Getränke erhitzt werden."
+        "title": "Effiziente Entfeuchtung",
+        "description": "Wir prüfen, wie schnell und gleichmäßig die Luftfeuchtigkeit in verschiedenen Raumgrößen reduziert wird."
       },
       "design": {
         "title": "Durchdachte Bedienung",
-        "description": "Intuitive Tasten, Drehregler oder Touch-Displays inklusive Favoritenprogrammen."
+        "description": "Intuitive Displays, Hygrostat-Einstellung und Timer-Funktionen für automatische Betriebszeiten."
       },
       "innovation": {
         "title": "Smarte Extras",
-        "description": "Automatikprogramme, Sensorsteuerung, Heißluft, Grill oder WLAN-Anbindung."
+        "description": "App-Steuerung, WLAN-Anbindung, automatische Abschaltung und Luftqualitätsmessung."
       },
       "support": {
         "title": "Persönliche Beratung",
-        "description": "Unser Team hilft dir, Garraumgröße, Leistung und Kombi-Funktionen passend zu wählen."
+        "description": "Unser Team hilft dir, Entfeuchtungsleistung, Tankgröße und Funktionen passend zu wählen."
       }
     }
   },
   "homepage": {
     "hero": {
       "featured": {
-        "title": "Die meistverkauften Mikrowellen 2025",
-        "subtitle": "Wir testen Erwärmungsdauer, Energieeffizienz, Lautstärke und Sicherheitsfunktionen jedes Modells.",
-        "loading": "Wir laden die besten Mikrowellen..."
+        "title": "Die meistverkauften Luftentfeuchter 2025",
+        "subtitle": "Wir testen Entfeuchtungsleistung, Energieeffizienz, Lautstärke und Sicherheitsfunktionen jedes Modells.",
+        "loading": "Wir laden die besten Luftentfeuchter..."
       }
     },
     "intro": {
-      "eyebrow": "Mikrowellen-Ratgeber Deutschland 2025",
-      "title": "Vergleich, Tests & Kaufberatung für schnelles Kochen & Auftauen",
-      "description": "Wir messen Erwärmungsdauer, gleichmäßige Hitze, Energieverbrauch und Bedienkomfort, damit du schnell die passende Mikrowelle findest.",
+      "eyebrow": "Luftentfeuchter-Ratgeber Deutschland 2025",
+      "title": "Vergleich, Tests & Kaufberatung für optimales Raumklima",
+      "description": "Wir messen Entfeuchtungsleistung, Energieverbrauch, Lautstärke und Bedienkomfort, damit du schnell den passenden Luftentfeuchter findest.",
       "bullets": [
         {
           "title": "Unabhängige Tests",
-          "description": "Wir prüfen Solo-, Grill- und Kombi-Mikrowellen in mehreren Leistungsstufen."
+          "description": "Wir prüfen Kondensations- und Adsorptions-Luftentfeuchter in verschiedenen Raumgrößen."
         },
         {
           "title": "Praxisnahe Messwerte",
-          "description": "Auftau-Ergebnisse, Erwärmungszeit, Lautstärke und Türtemperatur im Fokus."
+          "description": "Entfeuchtungsrate, Energieverbrauch, Lautstärke und Tankkapazität im Fokus."
         },
         {
           "title": "Kaufberatung",
-          "description": "Checklisten für Single-Haushalte, Meal-Prep-Fans oder Familien mit Kombi-Bedarf."
+          "description": "Checklisten für Keller, Wohnräume, Badezimmer oder große Räume."
         }
       ]
     },
     "authority": {
-      "title": "Warum Produkttests Mikrowelle?",
-      "description": "Wir kombinieren Laborwerte mit Erfahrungswerten aus echten Küchen.",
+      "title": "Warum Produkttests Luftentfeuchter?",
+      "description": "Wir kombinieren Laborwerte mit Erfahrungswerten aus echten Räumen.",
       "stats": [
         {
-          "value": "+60",
-          "label": "Mikrowellen pro Jahr"
+          "value": "+50",
+          "label": "Luftentfeuchter pro Jahr"
         },
         {
-          "value": "3.000+",
-          "label": "Erwärmungstests durchgeführt"
+          "value": "2.500+",
+          "label": "Entfeuchtungstests durchgeführt"
         },
         {
           "value": "4,9/5",
@@ -156,41 +156,41 @@
       "bullets": [
         "Transparente Bewertungsmatrix mit 12 Kriterien.",
         "Preisradar: wir tracken Amazon-Angebote täglich.",
-        "Exklusive Tipps zur Reinigung, Entkalkung und Pflege."
+        "Exklusive Tipps zur Reinigung, Filterwechsel und Wartung."
       ]
     },
     "faqPreview": {
-        "title": "Häufige Fragen rund um Mikrowellen",
+        "title": "Häufige Fragen rund um Luftentfeuchter",
         "subtitle": "Schnelle Antworten vor dem Kauf.",
       "questions": [
         {
-          "question": "Welche Programme brauche ich wirklich?",
-          "answer": "Automatikprogramme für Auftauen, Pizza, Gemüse und Getränke sparen Zeit – nutze sie, wenn du häufig ähnliche Gerichte zubereitest."
+          "question": "Welche Entfeuchtungsleistung brauche ich?",
+          "answer": "Für Räume bis 20 m² reichen 10–12 Liter/Tag. Größere Räume oder Keller benötigen 20–30 Liter/Tag für effektive Entfeuchtung."
         },
         {
-          "question": "Wie vermeide ich kalte Stellen im Essen?",
-          "answer": "Modelle mit Inverter-Technik oder 3D-Wellenführung erwärmen gleichmäßiger. Zwischendurch umrühren hilft ebenfalls."
+          "question": "Wie laut sind Luftentfeuchter?",
+          "answer": "Wir messen den Geräuschpegel in dB – besonders leise Modelle bleiben unter 40 dB, ideal für Wohnräume und Schlafzimmer."
         },
         {
-          "question": "Wie laut sind moderne Mikrowellen?",
-          "answer": "Wir messen den Geräuschpegel in dB – besonders leise Modelle bleiben unter 55 dB, selbst bei Heißluft oder Grill."
+          "question": "Wie energieeffizient sind moderne Luftentfeuchter?",
+          "answer": "Moderne Geräte mit Kompressor-Technologie verbrauchen deutlich weniger Strom als ältere Modelle. Wir testen den Verbrauch in kWh."
         }
       ]
     },
     "ctaBanner": {
-      "title": "Bereit für schnelles Kochen & Auftauen?",
-      "subtitle": "Unsere Bestenlisten zeigen dir Mikrowellen mit präzisen Automatikprogrammen und hoher Sicherheit.",
+      "title": "Bereit für optimales Raumklima?",
+      "subtitle": "Unsere Bestenlisten zeigen dir Luftentfeuchter mit präziser Hygrostat-Steuerung und hoher Energieeffizienz.",
       "button": "Jetzt Tests lesen"
     },
     "whyChoose": {
-      "subtitle": "Deine Vorteile mit Produkttests Mikrowelle",
+      "subtitle": "Deine Vorteile mit Produkttests Luftentfeuchter",
       "advantage1": {
         "title": "Labor + Praxis",
-        "description": "Wir kombinieren Messgeräte mit Alltagstests in der Küche."
+        "description": "Wir kombinieren Messgeräte mit Alltagstests in verschiedenen Räumen."
       },
       "advantage3": {
         "title": "Individuelle Empfehlungen",
-        "description": "Filtere nach Volumen, Leistung oder Kombi-Funktionen."
+        "description": "Filtere nach Entfeuchtungsleistung, Raumgröße oder Smart-Funktionen."
       },
       "cta": "Zum Vergleichsrechner"
     }
@@ -200,21 +200,21 @@
   },
   "categoriesPage": {
     "hero": {
-      "eyebrow": "Unsere Mikrowellen-Kategorien",
-      "title": "Alle Mikrowellen-Klassen im Überblick",
-      "description": "Von kompakten Solo-Mikrowellen bis hin zu Kombi-Geräten mit Heißluft und Grill.",
+      "eyebrow": "Unsere Luftentfeuchter-Kategorien",
+      "title": "Alle Luftentfeuchter-Klassen im Überblick",
+      "description": "Von kompakten Kondensationsgeräten bis hin zu Premium-Modellen mit App-Steuerung.",
       "highlights": [
         {
-          "title": "Nach Haushaltsgröße",
-          "description": "Single, Paar, Familie oder Büro-Küche – wir haben passende Empfehlungen."
+          "title": "Nach Raumgröße",
+          "description": "Keller, Wohnzimmer, Badezimmer oder große Räume – wir haben passende Empfehlungen."
         },
         {
           "title": "Nach Funktionen",
-          "description": "Auftauprogramme, Grill, Heißluft oder Dampffunktion."
+          "description": "Hygrostat, Timer, App-Steuerung oder Luftqualitätsmessung."
         },
         {
           "title": "Nach Budget",
-          "description": "Von unter 80 € bis zu Premium-Modellen über 300 €."
+          "description": "Von unter 100 € bis zu Premium-Modellen über 400 €."
         }
       ]
     },
@@ -226,97 +226,97 @@
       "title": "So findest du deine Kategorie",
       "description": "Jede Kategorie enthält Top 10, Vor- & Nachteile, Bestseller und Preisentwicklung.",
       "bullets": [
-        "Filtere nach Garraumvolumen, Leistung und Kombi-Funktionen.",
-        "Sieh dir unsere Hitzeverteilungsdiagramme mit Echtmessungen an.",
+        "Filtere nach Entfeuchtungsleistung, Tankgröße und Smart-Funktionen.",
+        "Sieh dir unsere Entfeuchtungsdiagramme mit Echtmessungen an.",
         "Vergleiche Garantiezeiten und Ersatzteilverfügbarkeit."
       ]
     },
     "faqSection": {
       "title": "FAQ zu Kategorien",
-      "subtitle": "Antworten zu Leistung, Beschichtung, Auftauen und Sicherheit."
+      "subtitle": "Antworten zu Entfeuchtungsleistung, Energieverbrauch, Lautstärke und Sicherheit."
     },
     "metadata": {
-      "title": "Mikrowellen-Kategorien 2025",
-      "description": "Vergleiche Solo-, Grill- und Kombi-Mikrowellen nach Leistung und Features."
+      "title": "Luftentfeuchter-Kategorien 2025",
+      "description": "Vergleiche Kondensations- und Adsorptions-Luftentfeuchter nach Leistung und Features."
     },
     "faq": [
       {
-        "question": "Was unterscheidet Solo- von Kombi-Mikrowellen?",
-        "answer": "Solo-Geräte erwärmen Speisen schnell, Kombi-Modelle bieten zusätzliche Grill- oder Heißluftfunktionen für knusprige Ergebnisse. Wir testen beide Varianten."
+        "question": "Was unterscheidet Kondensations- von Adsorptions-Luftentfeuchtern?",
+        "answer": "Kondensationsgeräte sind energieeffizienter für normale Räume. Adsorptionsgeräte eignen sich für sehr kalte Räume unter 10°C."
       },
       {
-        "question": "Lohnt sich eine Mikrowelle mit Display?",
-        "answer": "Displays zeigen Restzeit, Temperatur oder Automatikprogramme – ideal für präzises Garen und wiederkehrende Rezepte."
+        "question": "Lohnt sich ein Luftentfeuchter mit Hygrostat?",
+        "answer": "Ja, ein Hygrostat misst die Luftfeuchtigkeit und schaltet automatisch ab, sobald die gewünschte Feuchtigkeit erreicht ist – das spart Energie."
       }
     ]
   },
   "categoryPage": {
     "imageAlt": {
-      "category": "Mikrowellen-Kategorie",
-      "guide": "Kaufberatung Mikrowellen"
+      "category": "Luftentfeuchter-Kategorie",
+      "guide": "Kaufberatung Luftentfeuchter"
     },
     "hero": {
       "title": "Tests & Kaufberatung: {categoryName}",
-      "subtitle": "Mit Leistung, Hitzeverteilung, Bedienkomfort und Preis-Leistungs-Check."
+      "subtitle": "Mit Entfeuchtungsleistung, Energieverbrauch, Bedienkomfort und Preis-Leistungs-Check."
     }
   },
   "metadata": {
-    "title": "Produkttests Mikrowelle – Tests, Vergleiche & Angebote 2025",
-    "description": "Finde die beste Mikrowelle für jeden Haushalt: Messwerte, Praxistests und aktuelle Deals."
+    "title": "Produkttests Luftentfeuchter – Tests, Vergleiche & Angebote 2025",
+    "description": "Finde den besten Luftentfeuchter für jeden Raum: Messwerte, Praxistests und aktuelle Deals."
   },
   "about": {
     "hero": {
       "title": "Wer wir sind",
-      "subtitle": "Dein deutscher Experte für Mikrowellen-Tests",
-      "expertise": "Küchentechnik-Profi",
+      "subtitle": "Dein deutscher Experte für Luftentfeuchter-Tests",
+      "expertise": "Klimageräte-Profi",
       "trusted": "Vertrauen von tausenden Leser:innen",
       "customers": "Zufriedene Haushalte"
     },
-    "introduction": "Wir sind Küchengeräte-Tester:innen, Food-Redakteur:innen und Elektroingenieur:innen mit einer Leidenschaft für effizientes Kochen.",
-    "mission": "Mit transparenten Messungen, verständlichen Empfehlungen und Preisalarm helfen wir dir, die perfekte Mikrowelle zu finden.",
+    "introduction": "Wir sind Klimageräte-Tester:innen, Raumklima-Experten und Elektroingenieur:innen mit einer Leidenschaft für optimales Raumklima.",
+    "mission": "Mit transparenten Messungen, verständlichen Empfehlungen und Preisalarm helfen wir dir, den perfekten Luftentfeuchter zu finden.",
     "missionTitle": "Unsere Mission",
     "contactInfo": {
       "emailLabel": "E-Mail",
-      "emailPlaceholder": "hallo@produkttests-wasserkocher.de",
+      "emailPlaceholder": "hallo@produkttests-luftentfeuchter.de",
       "phoneLabel": "Telefon",
       "responseTimeLabel": "Antwortzeit",
       "responseTimeValue": "innerhalb von 24 Stunden",
       "methods": {
         "title": "Kontaktmöglichkeiten",
         "phone": "+49 30 1234 5678",
-        "email": "service@produkttests-mikrowelle.de",
+        "email": "service@produkttests-luftentfeuchter.de",
         "whatsapp": "+49 151 2345 6789",
         "hours": "Mo–Fr 9:00–18:00 Uhr"
       }
     },
     "whyChooseUs": {
-      "quality": "Wir testen Mikrowellen mit Messgeräten für Hitzeverteilung, Energieverbrauch und Restwärme.",
-      "expertise": "Sensoren für Leistung, Lautstärke und Türtemperatur inklusive.",
+      "quality": "Wir testen Luftentfeuchter mit Messgeräten für Entfeuchtungsleistung, Energieverbrauch und Lautstärke.",
+      "expertise": "Hygrometer für Feuchtigkeitsmessung, Stromzähler für Verbrauch und Schallpegelmesser inklusive.",
       "customerService": "Hilfestellung bei Retouren und Garantieabwicklung.",
       "amazonPartnership": "Amazon-Partner für sichere Bestellungen und schnelle Prime-Lieferung.",
-      "localSupport": "Team in Berlin – wir kennen deutsche Küchenstandards.",
-      "trust": "Community teilt Rezepte, Reinigungstipps und Erfahrungswerte."
+      "localSupport": "Team in Berlin – wir kennen deutsche Raumklima-Standards.",
+      "trust": "Community teilt Erfahrungen, Wartungstipps und Raumklima-Lösungen."
     },
-    "whyChooseUsTitle": "Darum Produkttests Mikrowelle",
+    "whyChooseUsTitle": "Darum Produkttests Luftentfeuchter",
     "whyChooseUsSubtitle": "Was uns auszeichnet",
-    "expertise": "Wir messen: Erwärmungszeit, Hitzezonen, Lautstärke beim Garen, Bedienlogik und Verarbeitung. Zusätzlich bewerten wir Automatikprogramme, Inverter-Technik und Garantie.",
+    "expertise": "Wir messen: Entfeuchtungsleistung, Energieverbrauch, Lautstärke, Bedienlogik und Verarbeitung. Zusätzlich bewerten wir Hygrostat-Genauigkeit, Filterqualität und Garantie.",
     "expertiseTitle": "Unsere Testmethodik",
     "values": {
       "quality": {
         "title": "Qualität",
-        "description": "Wir empfehlen nur Mikrowellen mit stabiler Verarbeitung, gleichmäßiger Hitze und sicherer Abschaltung."
+        "description": "Wir empfehlen nur Luftentfeuchter mit stabiler Verarbeitung, effizienter Entfeuchtung und sicherer Abschaltung."
       },
       "trust": {
         "title": "Transparenz",
-        "description": "Jedes Gerät erhält nachvollziehbare Messwerte, Fotos und Hitzeprofile."
+        "description": "Jedes Gerät erhält nachvollziehbare Messwerte, Fotos und Entfeuchtungsprofile."
       },
       "customerFirst": {
         "title": "Leser im Fokus",
-        "description": "Personalisierte Empfehlungen je nach Haushalt, Budget und Kochstil."
+        "description": "Personalisierte Empfehlungen je nach Raumgröße, Budget und Nutzungszweck."
       },
       "innovation": {
         "title": "Innovation",
-        "description": "Wir verfolgen Trends wie Inverter-Technik, Sensorgaren, Smart-Home und Hybrid-Öfen."
+        "description": "Wir verfolgen Trends wie App-Steuerung, WLAN-Anbindung, Smart-Home-Integration und Luftqualitätsmessung."
       }
     },
     "valuesTitle": "Unsere Werte",
@@ -326,27 +326,27 @@
     "language": "de",
     "locale": "de-DE",
     "site": {
-      "name": "Produkttests Mikrowelle",
-      "description": "Unabhängige Tests, Vergleiche und Angebote für Mikrowellen aller Klassen.",
-      "url": "https://produkttests-mikrowelle.de",
+      "name": "Produkttests Luftentfeuchter",
+      "description": "Unabhängige Tests, Vergleiche und Angebote für Luftentfeuchter aller Klassen.",
+      "url": "https://produkttests-luftentfeuchter.de",
       "logo": "/logo.png",
       "favicon": "/favicon.ico"
     },
     "seo": {
-      "defaultTitle": "Mikrowellen Tests & Vergleiche 2025",
-      "titleTemplate": "%s | Produkttests Mikrowelle",
-      "defaultDescription": "Finde die beste Mikrowelle für deine Küche: Messwerte, Praxisberichte und aktuelle Preise.",
+      "defaultTitle": "Luftentfeuchter Tests & Vergleiche 2025",
+      "titleTemplate": "%s | Produkttests Luftentfeuchter",
+      "defaultDescription": "Finde den besten Luftentfeuchter für deine Räume: Messwerte, Praxisberichte und aktuelle Preise.",
       "keywords": [
-        "Mikrowelle Test",
-        "beste Mikrowelle",
-        "Mikrowelle mit Grill",
-        "leise Mikrowelle",
-        "Mikrowelle mit Heißluft",
-        "Inverter Mikrowelle",
-        "Mikrowelle 25 Liter",
-        "schnelle Mikrowelle"
+        "Luftentfeuchter Test",
+        "bester Luftentfeuchter",
+        "Luftentfeuchter mit Hygrostat",
+        "leiser Luftentfeuchter",
+        "Luftentfeuchter für Keller",
+        "Kondensations Luftentfeuchter",
+        "Luftentfeuchter 20 Liter",
+        "energiesparender Luftentfeuchter"
       ],
-      "ogImage": "/og-image-mikrowelle.jpg"
+      "ogImage": "/og-image-luftentfeuchter.jpg"
     },
     "business": {
       "email": "service@produkttests-mikrowelle.de",
@@ -354,22 +354,22 @@
       "whatsapp": "+49 151 2345 6789",
       "address": "Giesebrechtstraße 18, 10629 Berlin, Deutschland",
       "socialMedia": {
-        "facebook": "https://facebook.com/produkttests.mikrowelle",
-        "instagram": "https://instagram.com/produkttests.mikrowelle",
+        "facebook": "https://facebook.com/produkttests.luftentfeuchter",
+        "instagram": "https://instagram.com/produkttests.luftentfeuchter",
         "twitter": ""
       }
     },
     "affiliate": {
-      "amazonTag": "produkttestsmikrowelle-21",
+      "amazonTag": "produkttestsluftentfeuchter-21",
       "disclaimer": "Als Amazon-Partner verdienen wir an qualifizierten Verkäufen."
     }
   },
   "author": {
     "id": "author",
     "name": "Lena Hoffmann",
-    "title": "Küchengeräte-Redakteurin",
-    "bio": "Ich teste seit über 8 Jahren Mikrowellen, Heißluftöfen und Küchenhelfer für deutsche Food-Magazine. Auf {domainName} teile ich Messwerte, Praxistests und Tipps für effizientes Kochen.",
-    "expertise": "Küchengeräte, Elektrotechnik, Meal Prep",
+    "title": "Klimageräte-Redakteurin",
+    "bio": "Ich teste seit über 8 Jahren Luftentfeuchter, Klimageräte und Raumklima-Lösungen für deutsche Wohnmagazine. Auf {domainName} teile ich Messwerte, Praxistests und Tipps für optimales Raumklima.",
+    "expertise": "Klimageräte, Elektrotechnik, Raumklima",
     "experience": "8+ Jahre Erfahrung",
     "image": "author-lena.png"
   }

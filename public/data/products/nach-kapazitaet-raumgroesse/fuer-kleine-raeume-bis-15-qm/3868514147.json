@@ -1,0 +1,43 @@
+{
+  "productId": "3868514147",
+  "name": "Kleine Räume - viele Möglichkeiten: Tolle Ideen für platzsparendes Wohnen",
+  "slug": "kleine-raume-viele-moglichkeiten-tolle-ideen-fur-p",
+  "description": "",
+  "shortDescription": "Kleine Räume - viele Möglichkeiten: Tolle Ideen für platzsparendes Wohnen",
+  "price": "24,90",
+  "compareAtPrice": 28,
+  "images": [
+    "https://m.media-amazon.com/images/I/91SjbJ-LT-L._SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/61aZVyxW3eL.jpg"
+  ],
+  "videos": [],
+  "category": "Für kleine Räume (bis 15 m²)",
+  "tags": [
+    "kleine",
+    "für kleine räume (bis 15 m²)"
+  ],
+  "amazonUrl": "https://amazon.de/dp/3868514147/?tag=clickclickh0b-21",
+  "amazonASIN": "3868514147",
+  "affiliateId": "clickclickh0b-21",
+  "originalAmazonTitle": "Kleine Räume - viele Möglichkeiten: Tolle Ideen für platzsparendes Wohnen",
+  "amazonPrice": "24,90€",
+  "amazonRating": 4.0,
+  "amazonReviewCount": 34,
+  "brand": "Kleine",
+  "seo": {
+    "title": "",
+    "description": "",
+    "keywords": []
+  },
+  "reviews": {
+    "averageRating": 4.0,
+    "totalReviews": 34,
+    "breakdown": {
+      "5": 60,
+      "4": 25,
+      "3": 10,
+      "2": 3,
+      "1": 2
+    }
+  }
+}

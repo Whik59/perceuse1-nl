@@ -1,0 +1,43 @@
+{
+  "productId": "B00AMZCJDY",
+  "name": "Trotec Adsorptionstrockner TTR 250",
+  "slug": "trotec-adsorptionstrockner-ttr-250",
+  "description": "Robuste Qualitätsentfeuchter „made in Germany“ | Hohe Entfeuchtungsleistung auch bei niedrigen Temperaturen | Zuverlässige Silicagel-Sorptionsrotoren in waschbarer und mechanisch hochstabiler Ausführung | Korrosionsbeständiges Edelstahlgehäuse | Integrierte Wärmerückgewinnung sowie Betriebsstundenzähler",
+  "shortDescription": "Trotec Adsorptionstrockner TTR 250",
+  "price": "2,20",
+  "compareAtPrice": 2,
+  "images": [
+    "https://m.media-amazon.com/images/I/51f8mBnyfwL._AC_SL1000_.jpg",
+    "https://m.media-amazon.com/images/I/31pCkgnfwIL._AC_.jpg"
+  ],
+  "videos": [],
+  "category": "Trotec Luftentfeuchter",
+  "tags": [
+    "besuche den trotec-store",
+    "trotec luftentfeuchter"
+  ],
+  "amazonUrl": "https://amazon.de/dp/B00AMZCJDY/?tag=clickclickh0b-21",
+  "amazonASIN": "B00AMZCJDY",
+  "affiliateId": "clickclickh0b-21",
+  "originalAmazonTitle": "Trotec Adsorptionstrockner TTR 250",
+  "amazonPrice": "2,20€",
+  "amazonRating": 5.0,
+  "amazonReviewCount": 1,
+  "brand": "Besuche den TROTEC-Store",
+  "seo": {
+    "title": "",
+    "description": "",
+    "keywords": []
+  },
+  "reviews": {
+    "averageRating": 5.0,
+    "totalReviews": 1,
+    "breakdown": {
+      "5": 60,
+      "4": 25,
+      "3": 10,
+      "2": 3,
+      "1": 2
+    }
+  }
+}

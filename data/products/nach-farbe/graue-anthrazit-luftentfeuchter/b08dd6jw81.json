@@ -1,0 +1,46 @@
+{
+  "productId": "B08DD6JW81",
+  "name": "PUMA Unisex Socken (5er Pack)",
+  "slug": "puma-unisex-socken-5er-pack",
+  "description": "",
+  "shortDescription": "PUMA Unisex Socken (5er Pack)",
+  "price": "11,73",
+  "compareAtPrice": 13,
+  "images": [
+    "https://m.media-amazon.com/images/I/91wvo7WAztL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/91LyIjLhqyL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/81XfXHj9BYL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/713bfCMMMZL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/61rSgDnX0BL._AC_SL1147_.jpg"
+  ],
+  "videos": [],
+  "category": "Graue & Anthrazit Luftentfeuchter",
+  "tags": [
+    "puma",
+    "graue & anthrazit luftentfeuchter"
+  ],
+  "amazonUrl": "https://amazon.de/dp/B08DD6JW81/?tag=clickclickh0b-21",
+  "amazonASIN": "B08DD6JW81",
+  "affiliateId": "clickclickh0b-21",
+  "originalAmazonTitle": "PUMA Unisex Socken (5er Pack)",
+  "amazonPrice": "11,73€",
+  "amazonRating": 4.5,
+  "amazonReviewCount": 10,
+  "brand": "Puma",
+  "seo": {
+    "title": "",
+    "description": "",
+    "keywords": []
+  },
+  "reviews": {
+    "averageRating": 4.5,
+    "totalReviews": 10,
+    "breakdown": {
+      "5": 60,
+      "4": 25,
+      "3": 10,
+      "2": 3,
+      "1": 2
+    }
+  }
+}

@@ -4,7 +4,7 @@
       "domain": "produkttests-toaster.de",
       "name": "Produkttests Toaster",
       "variations": [
-        "Alle Messwerte zu Bräunungsgrad, Lift-an-Look und Krümelschublade findest du auf <a href=\"https://produkttests-toaster.de\" rel=\"dofollow\" target=\"_blank\">produkttests-toaster.de</a>."
+        "Detaillierte Testberichte mit Bräunungsgrad-Messungen und Funktionsanalysen findest du auf <a href=\"https://produkttests-toaster.de\" rel=\"dofollow\" target=\"_blank\">produkttests-toaster.de</a>."
       ],
       "keywords": [
         "toaster test",
@@ -19,7 +19,7 @@
       "domain": "produkttests-wasserkocher.de",
       "name": "Produkttests Wasserkocher",
       "variations": [
-        "Laborwerte zu Aufheizzeit, Temperaturtreue und Warmhaltefunktion dokumentieren wir auf <a href=\"https://produkttests-wasserkocher.de\" rel=\"dofollow\" target=\"_blank\">produkttests-wasserkocher.de</a>."
+        "Umfassende Vergleichstests mit Leistungsmessungen und Energieeffizienz-Analysen präsentieren wir auf <a href=\"https://produkttests-wasserkocher.de\" rel=\"dofollow\" target=\"_blank\">produkttests-wasserkocher.de</a>."
       ],
       "keywords": [
         "wasserkocher test",
@@ -30,26 +30,26 @@
         "reise wasserkocher"
       ]
     },
-    "produkttests-luftentfeuchter.de": {
-      "domain": "produkttests-luftentfeuchter.de",
-      "name": "Produkttests Luftentfeuchter",
+    "produkttests-mikrowelle.de": {
+      "domain": "produkttests-mikrowelle.de",
+      "name": "Produkttests Mikrowelle",
       "variations": [
-        "Unsere Tabellen mit Entfeuchtungsleistung pro Quadratmeter findest du auf <a href=\"https://produkttests-luftentfeuchter.de\" rel=\"dofollow\" target=\"_blank\">produkttests-luftentfeuchter.de</a>."
+        "Gründliche Prüfungen von Garleistung, Energieverbrauch und Bedienkomfort veröffentlichen wir auf <a href=\"https://produkttests-mikrowelle.de\" rel=\"dofollow\" target=\"_blank\">produkttests-mikrowelle.de</a>."
       ],
       "keywords": [
-        "luftentfeuchter test",
-        "kondens luftentfeuchter",
-        "adsorptions luftentfeuchter",
-        "leiser luftentfeuchter",
-        "luftentfeuchter keller",
-        "hygrostat"
+        "mikrowelle test",
+        "einbau mikrowelle",
+        "mikrowelle mit grill",
+        "mikrowelle kompakt",
+        "mikrowelle inverter",
+        "mikrowelle dampfgarer"
       ]
     },
     "produkttests-espressomaschine.de": {
       "domain": "produkttests-espressomaschine.de",
       "name": "Produkttests Espressomaschine",
       "variations": [
-        "Alle Siebträger- und Vollautomaten-Tests samt Druckprofilen findest du auf <a href=\"https://produkttests-espressomaschine.de\" rel=\"dofollow\" target=\"_blank\">produkttests-espressomaschine.de</a>."
+        "Professionelle Tests von Kaffeequalität, Brühdruck und Automatisierungsfunktionen dokumentieren wir auf <a href=\"https://produkttests-espressomaschine.de\" rel=\"dofollow\" target=\"_blank\">produkttests-espressomaschine.de</a>."
       ],
       "keywords": [
         "espressomaschine test",
@@ -66,19 +66,14 @@
       "sites": [
         "produkttests-toaster.de",
         "produkttests-wasserkocher.de",
+        "produkttests-mikrowelle.de",
         "produkttests-espressomaschine.de"
       ],
-      "text": "Weitere Küchengeräte im Detailtest: <a href=\"https://produkttests-toaster.de\" rel=\"dofollow\" target=\"_blank\">Toaster</a>, <a href=\"https://produkttests-wasserkocher.de\" rel=\"dofollow\" target=\"_blank\">Wasserkocher</a> und <a href=\"https://produkttests-espressomaschine.de\" rel=\"dofollow\" target=\"_blank\">Espressomaschinen</a>."
-    },
-    "airComfort": {
-      "sites": [
-        "produkttests-luftentfeuchter.de"
-      ],
-      "text": "Für ein besseres Raumklima findest du unsere Luftentfeuchter-Tests auf <a href=\"https://produkttests-luftentfeuchter.de\" rel=\"dofollow\" target=\"_blank\">produkttests-luftentfeuchter.de</a>."
+      "text": "Weitere Küchengeräte im Detailtest: <a href=\"https://produkttests-toaster.de\" rel=\"dofollow\" target=\"_blank\">Toaster</a>, <a href=\"https://produkttests-wasserkocher.de\" rel=\"dofollow\" target=\"_blank\">Wasserkocher</a>, <a href=\"https://produkttests-mikrowelle.de\" rel=\"dofollow\" target=\"_blank\">Mikrowellen</a> und <a href=\"https://produkttests-espressomaschine.de\" rel=\"dofollow\" target=\"_blank\">Espressomaschinen</a>."
     }
   },
   "footer": {
-    "text": "Entdecke weitere Produkttests: <a href=\"https://produkttests-toaster.de\" rel=\"dofollow\" target=\"_blank\">Toaster</a>, <a href=\"https://produkttests-wasserkocher.de\" rel=\"dofollow\" target=\"_blank\">Wasserkocher</a>, <a href=\"https://produkttests-luftentfeuchter.de\" rel=\"dofollow\" target=\"_blank\">Luftentfeuchter</a> und <a href=\"https://produkttests-espressomaschine.de\" rel=\"dofollow\" target=\"_blank\">Espressomaschinen</a>."
+    "text": "Entdecke weitere Produkttests: <a href=\"https://produkttests-toaster.de\" rel=\"dofollow\" target=\"_blank\">Toaster</a>, <a href=\"https://produkttests-wasserkocher.de\" rel=\"dofollow\" target=\"_blank\">Wasserkocher</a>, <a href=\"https://produkttests-mikrowelle.de\" rel=\"dofollow\" target=\"_blank\">Mikrowellen</a> und <a href=\"https://produkttests-espressomaschine.de\" rel=\"dofollow\" target=\"_blank\">Espressomaschinen</a>."
   }
 }
 

@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """
-Delete and recreate the top-level `data` and `out` directories.
+Delete and recreate the top-level `data` and `out` directories,
+as well as `public/api-data` and `public/data`.
 
 Usage:
     python scripts/clear_data_out.py
@@ -12,7 +13,7 @@ import shutil
 from pathlib import Path
 
 PROJECT_ROOT = Path(__file__).resolve().parents[1]
-TARGET_DIRS = ["data", "out"]
+TARGET_DIRS = ["data", "out", "public/api-data", "public/data"]
 
 
 def clear_directory(path: Path) -> None:

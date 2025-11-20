@@ -1,0 +1,45 @@
+{
+  "productId": "B00GY4XWU6",
+  "name": "MANNOL Antifreeze AF12+ (-40) Longlife 10 L",
+  "slug": "mannol-antifreeze-af12-40-longlife-10-l",
+  "description": "",
+  "shortDescription": "MANNOL Antifreeze AF12+ (-40) Longlife 10 L",
+  "price": "59,90",
+  "compareAtPrice": 68,
+  "images": [
+    "https://m.media-amazon.com/images/I/71w44ZLhQJL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/81HQMPdc9qL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/41uPmErdNOL._AC_.jpg",
+    "https://m.media-amazon.com/images/I/51E3r+jaBnL._AC_.jpg"
+  ],
+  "videos": [],
+  "category": "Mit Frostschutz & Abtauautomatik",
+  "tags": [
+    "besuche den mannol-store",
+    "mit frostschutz & abtauautomatik"
+  ],
+  "amazonUrl": "https://amazon.de/dp/B00GY4XWU6/?tag=clickclickh0b-21",
+  "amazonASIN": "B00GY4XWU6",
+  "affiliateId": "clickclickh0b-21",
+  "originalAmazonTitle": "MANNOL Antifreeze AF12+ (-40) Longlife 10 L",
+  "amazonPrice": "59,90€",
+  "amazonRating": 4.8,
+  "amazonReviewCount": 4,
+  "brand": "Besuche den MANNOL-Store",
+  "seo": {
+    "title": "",
+    "description": "",
+    "keywords": []
+  },
+  "reviews": {
+    "averageRating": 4.8,
+    "totalReviews": 4,
+    "breakdown": {
+      "5": 60,
+      "4": 25,
+      "3": 10,
+      "2": 3,
+      "1": 2
+    }
+  }
+}
