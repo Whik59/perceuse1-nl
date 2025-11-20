@@ -1,87 +1,87 @@
 {
   "categories": {
-    "title": "Wasserkocher-Kategorien",
+    "title": "Mikrowellen-Kategorien",
     "hero": {
-      "title": "Finde den perfekten Wasserkocher für deine Küche",
-      "subtitle": "Vergleiche kompakte Single-Modelle, schnelle Familien-Wasserkocher und Premium-Geräte mit Temperaturvorwahl."
+      "title": "Finde die perfekte Mikrowelle für deine Küche",
+      "subtitle": "Vergleiche kompakte Solo-Geräte, Kombi-Mikrowellen mit Grill sowie Premium-Modelle mit Heißluft."
     },
-    "subtitle": "Unsere Kategorien helfen dir, Leistung, Funktionen und Budget schnell zu filtern.",
-    "helpDescription": "Wir zeigen dir, welcher Wasserkocher besonders leise arbeitet, welche Temperaturprogramme Tee-Aromen schonen und welche Modelle Warmhalte- oder Entkalkungsprogramme besitzen."
+    "subtitle": "Unsere Kategorien helfen dir, Leistung, Funktionen und Budget im Mikrowellen-Markt zu filtern.",
+    "helpDescription": "Wir zeigen dir, welche Mikrowellen schonend auftauen, besonders schnell aufheizen oder smarte Automatikprogramme besitzen."
   },
-  "siteName": "Produkttests Wasserkocher",
-  "companyName": "Produkttests Wasserkocher GmbH",
-  "domainName": "produkttests-wasserkocher.de",
-  "defaultProductCategory": "wasserkocher",
+  "siteName": "Produkttests Mikrowelle",
+  "companyName": "Produkttests Mikrowelle GmbH",
+  "domainName": "produkttests-mikrowelle.de",
+  "defaultProductCategory": "mikrowelle",
   "navigation": {
     "about": "Über uns"
   },
-  "products": "Wasserkocher",
-  "productNotFound": "Wasserkocher nicht gefunden",
+  "products": "Mikrowellen",
+  "productNotFound": "Mikrowelle nicht gefunden",
   "support": {
     "title": "Kundenservice",
-    "subtitle": "Wir beantworten alle Fragen zu Wasserkochern, Zubehör und Amazon-Bestellungen.",
+      "subtitle": "Wir beantworten alle Fragen zu Mikrowellen, Zubehör und Amazon-Bestellungen.",
     "faq": {
-      "title": "FAQ",
-      "categoryTitle": "Häufige Fragen zu Wasserkochern",
-      "subtitle": "Tipps zu Temperaturstufen, Kalkfilter und Pflege.",
+        "title": "FAQ",
+        "categoryTitle": "Häufige Fragen zu Mikrowellen",
+        "subtitle": "Tipps zu Leistung, Volumen, Grillfunktion und Pflege.",
       "contactCta": "Keine Antwort gefunden?",
       "contactTeam": "Schreibe unserem Team",
       "sendEmail": "E-Mail senden",
       "questions": [
         {
           "id": "1",
-          "question": "Welche Leistung sollte ein Wasserkocher haben?",
-          "answer": "Für schnelles Aufheizen empfehlen wir 2.000–2.400 Watt. Niedrigere Wattzahlen eignen sich für kleine Haushalte oder leises Erhitzen."
+          "question": "Welche Wattzahl ist sinnvoll?",
+          "answer": "Für schnelles Erwärmen empfehlen wir 900–1.200 Watt. Niedrigere Leistungen eignen sich für Single-Haushalte oder schonendes Auftauen."
         },
         {
           "id": "2",
-          "question": "Brauche ich eine Temperaturvorwahl?",
-          "answer": "Ja, für Kaffee, Tee oder Babyflaschen ist eine stufenweise Temperaturwahl ideal, um Aromen zu schonen."
+          "question": "Brauche ich Heißluft oder Grillfunktion?",
+          "answer": "Grill und Heißluft sorgen für knusprige Oberflächen. Ideal, wenn du Pizza, Aufläufe oder Gratins direkt in der Mikrowelle fertigstellen willst."
         },
         {
           "id": "3",
-          "question": "Wie entkalke ich meinen Wasserkocher?",
-          "answer": "Nutze Zitronensäure oder speziellen Entkalker, lasse ihn kurz einwirken und spüle anschließend gründlich nach."
+          "question": "Wie reinige ich meine Mikrowelle richtig?",
+          "answer": "Stelle eine Schale mit Wasser und Zitronensaft hinein, erhitze sie einige Minuten und wische das kondensierte Kondenswasser samt Schmutz einfach aus."
         },
         {
           "id": "4",
-          "question": "Sind Glas- oder Edelstahl-Wasserkocher besser?",
-          "answer": "Glas sieht hochwertig aus, Edelstahl bleibt robuster und isolierter. Beide sind BPA-frei, sofern hochwertig verarbeitet."
+          "question": "Sind Solo- oder Kombi-Mikrowellen besser?",
+          "answer": "Solo-Geräte sind günstig und schnell, Kombi-Modelle bieten Grill und Heißluft für mehr Vielseitigkeit. Wähle nach Kochgewohnheit."
         },
         {
           "id": "5",
           "question": "Welche Sicherheitsfunktionen sind wichtig?",
-          "answer": "Automatische Abschaltung, Trockengehschutz und Cool-Touch-Griffe sorgen für mehr Sicherheit in der Küche."
+          "answer": "Kindersicherung, Türsensoren, automatische Abschaltung und gute Wärmeisolierung sorgen für sichere Nutzung."
         }
       ]
     }
   },
   "product": {
-    "alsoLikeSubtitle": "Weitere Wasserkocher-Empfehlungen",
-    "ourShop": "produkttests-wasserkocher.de",
+    "alsoLikeSubtitle": "Weitere Mikrowellen-Empfehlungen",
+    "ourShop": "produkttests-mikrowelle.de",
     "whyChoose": {
-      "subtitle": "Darum hat es dieser Wasserkocher in unsere Top 10 geschafft"
+      "subtitle": "Darum hat es diese Mikrowelle in unsere Top 10 geschafft"
     },
     "altTexts": {
-      "ourShop": "Unser Wasserkocher-Vergleich",
-      "professionalTools": "Premium-Wasserkocher im Test",
-      "professionalTools2": "Wasserkocher-Zubehör"
+      "ourShop": "Unser Mikrowellen-Vergleich",
+      "professionalTools": "Premium-Mikrowellen im Test",
+      "professionalTools2": "Mikrowellen-Zubehör"
     }
   },
   "topProducts": {
     "hero": {
       "title": "Test & Vergleich: Die besten {categoryName}",
-      "description": "Mit Aufheizzeit, Temperaturgenauigkeit, Geräuschlevel und Sicherheitsfunktionen auf einen Blick."
+      "description": "Mit Garraumgröße, Leistungsprofil, Automatikprogrammen und Sicherheitsmerkmalen auf einen Blick."
     }
   },
   "hero": {
     "expertise": {
-      "title": "Perfekt temperiertes Wasser in Sekunden",
-      "subtitle": "Wir messen Aufheizzeit, Temperaturgenauigkeit und prüfen Bedienkomfort sowie Sicherheitsfeatures.",
+      "title": "Perfekte Mikrowellen-Ergebnisse in Minuten",
+      "subtitle": "Wir messen Erwärmungszeit, Hitzeverteilung und prüfen Bedienkomfort sowie Sicherheitsfeatures.",
       "cta": "Zu den Tests",
       "expertSelection": "Von Technik-Redakteuren geprüft",
       "verifiedReviews": "Verifizierte Nutzermeinungen",
-      "certifiedExperts": "Elektrogeräte-Experten"
+      "certifiedExperts": "Haushaltsgeräte-Experten"
     },
     "trust": {
       "rating": "4,9/5",
@@ -92,61 +92,61 @@
     },
     "features": {
       "quality": {
-        "title": "Präzise Temperaturkontrolle",
-        "description": "Wir messen, wie exakt der Wasserkocher 40°, 60°, 80° oder 100 °C trifft."
+        "title": "Gleichmäßige Hitzeverteilung",
+        "description": "Wir prüfen, wie homogen Suppen, Tellergerichte und Getränke erhitzt werden."
       },
       "design": {
         "title": "Durchdachte Bedienung",
-        "description": "Cool-Touch-Gehäuse, intuitive Tasten und entnehmbare Kalkfilter für einfache Reinigung."
+        "description": "Intuitive Tasten, Drehregler oder Touch-Displays inklusive Favoritenprogrammen."
       },
       "innovation": {
         "title": "Smarte Extras",
-        "description": "Temperaturanzeige, Warmhaltefunktion, App-Steuerung oder leise Soft-Opening-Deckel."
+        "description": "Automatikprogramme, Sensorsteuerung, Heißluft, Grill oder WLAN-Anbindung."
       },
       "support": {
         "title": "Persönliche Beratung",
-        "description": "Unser Team hilft dir, Fassungsvermögen, Material und Sicherheitsfeatures zu wählen."
+        "description": "Unser Team hilft dir, Garraumgröße, Leistung und Kombi-Funktionen passend zu wählen."
       }
     }
   },
   "homepage": {
     "hero": {
       "featured": {
-        "title": "Die meistverkauften Wasserkocher 2025",
-        "subtitle": "Wir testen Aufheizzeit, Temperaturgenauigkeit, Lautstärke und Sicherheit jedes Modells.",
-        "loading": "Wir laden die besten Wasserkocher..."
+        "title": "Die meistverkauften Mikrowellen 2025",
+        "subtitle": "Wir testen Erwärmungsdauer, Energieeffizienz, Lautstärke und Sicherheitsfunktionen jedes Modells.",
+        "loading": "Wir laden die besten Mikrowellen..."
       }
     },
     "intro": {
-      "eyebrow": "Wasserkocher-Ratgeber Deutschland 2025",
-      "title": "Vergleich, Tests & Kaufberatung für perfekt temperiertes Wasser",
-      "description": "Wir messen Aufheizdauer, Energieeffizienz, Materialien und Bedienkomfort, damit du schnell den passenden Wasserkocher findest.",
+      "eyebrow": "Mikrowellen-Ratgeber Deutschland 2025",
+      "title": "Vergleich, Tests & Kaufberatung für schnelles Kochen & Auftauen",
+      "description": "Wir messen Erwärmungsdauer, gleichmäßige Hitze, Energieverbrauch und Bedienkomfort, damit du schnell die passende Mikrowelle findest.",
       "bullets": [
         {
           "title": "Unabhängige Tests",
-          "description": "Wir prüfen Glas-, Edelstahl- und Kunststoff-Modelle in mehreren Temperaturstufen."
+          "description": "Wir prüfen Solo-, Grill- und Kombi-Mikrowellen in mehreren Leistungsstufen."
         },
         {
           "title": "Praxisnahe Messwerte",
-          "description": "Aufheizzeit, Lautstärke, Temperaturgenauigkeit und Außenwandtemperatur im Fokus."
+          "description": "Auftau-Ergebnisse, Erwärmungszeit, Lautstärke und Türtemperatur im Fokus."
         },
         {
           "title": "Kaufberatung",
-          "description": "Checklisten für Single-Haushalte, Tee-Liebhaber oder Familien mit Warmhaltebedarf."
+          "description": "Checklisten für Single-Haushalte, Meal-Prep-Fans oder Familien mit Kombi-Bedarf."
         }
       ]
     },
     "authority": {
-      "title": "Warum Produkttests Wasserkocher?",
+      "title": "Warum Produkttests Mikrowelle?",
       "description": "Wir kombinieren Laborwerte mit Erfahrungswerten aus echten Küchen.",
       "stats": [
         {
           "value": "+60",
-          "label": "Wasserkocher pro Jahr"
+          "label": "Mikrowellen pro Jahr"
         },
         {
           "value": "3.000+",
-          "label": "Aufheizzyklen gemessen"
+          "label": "Erwärmungstests durchgeführt"
         },
         {
           "value": "4,9/5",
@@ -160,37 +160,37 @@
       ]
     },
     "faqPreview": {
-      "title": "Häufige Fragen rund um Wasserkocher",
-      "subtitle": "Schnelle Antworten vor dem Kauf.",
+        "title": "Häufige Fragen rund um Mikrowellen",
+        "subtitle": "Schnelle Antworten vor dem Kauf.",
       "questions": [
         {
-          "question": "Welche Temperaturstufen brauche ich wirklich?",
-          "answer": "Für Kaffee empfiehlt sich 80–85 °C, für grünen Tee 70–75 °C und für schwarzen Tee 95–100 °C."
+          "question": "Welche Programme brauche ich wirklich?",
+          "answer": "Automatikprogramme für Auftauen, Pizza, Gemüse und Getränke sparen Zeit – nutze sie, wenn du häufig ähnliche Gerichte zubereitest."
         },
         {
-          "question": "Wie halte ich Wasser länger heiß?",
-          "answer": "Nutze Warmhaltefunktionen oder Thermo-Doppelwände – wir zeigen die besten Modelle mit bis zu 2 Stunden Warmhaltezeit."
+          "question": "Wie vermeide ich kalte Stellen im Essen?",
+          "answer": "Modelle mit Inverter-Technik oder 3D-Wellenführung erwärmen gleichmäßiger. Zwischendurch umrühren hilft ebenfalls."
         },
         {
-          "question": "Wie leise sind moderne Wasserkocher?",
-          "answer": "Wir messen den Geräuschpegel in dB – besonders leise Modelle bleiben unter 55 dB."
+          "question": "Wie laut sind moderne Mikrowellen?",
+          "answer": "Wir messen den Geräuschpegel in dB – besonders leise Modelle bleiben unter 55 dB, selbst bei Heißluft oder Grill."
         }
       ]
     },
     "ctaBanner": {
-      "title": "Bereit für perfekten Tee oder Kaffee?",
-      "subtitle": "Unsere Bestenlisten zeigen dir Wasserkocher mit präzisen Temperaturen und hoher Sicherheit.",
+      "title": "Bereit für schnelles Kochen & Auftauen?",
+      "subtitle": "Unsere Bestenlisten zeigen dir Mikrowellen mit präzisen Automatikprogrammen und hoher Sicherheit.",
       "button": "Jetzt Tests lesen"
     },
     "whyChoose": {
-      "subtitle": "Deine Vorteile mit Produkttests Wasserkocher",
+      "subtitle": "Deine Vorteile mit Produkttests Mikrowelle",
       "advantage1": {
         "title": "Labor + Praxis",
         "description": "Wir kombinieren Messgeräte mit Alltagstests in der Küche."
       },
       "advantage3": {
         "title": "Individuelle Empfehlungen",
-        "description": "Filtere nach Fassungsvermögen, Materialien oder Temperaturprofilen."
+        "description": "Filtere nach Volumen, Leistung oder Kombi-Funktionen."
       },
       "cta": "Zum Vergleichsrechner"
     }
@@ -200,9 +200,9 @@
   },
   "categoriesPage": {
     "hero": {
-      "eyebrow": "Unsere Wasserkocher-Kategorien",
-      "title": "Alle Wasserkocher-Klassen im Überblick",
-      "description": "Von kompakten Reise-Wasserkochern bis hin zu Premium-Geräten mit Temperaturwahl.",
+      "eyebrow": "Unsere Mikrowellen-Kategorien",
+      "title": "Alle Mikrowellen-Klassen im Überblick",
+      "description": "Von kompakten Solo-Mikrowellen bis hin zu Kombi-Geräten mit Heißluft und Grill.",
       "highlights": [
         {
           "title": "Nach Haushaltsgröße",
@@ -210,11 +210,11 @@
         },
         {
           "title": "Nach Funktionen",
-          "description": "Temperaturstufen, Warmhaltefunktion, Kalkfilter oder leise Soft-Opening-Deckel."
+          "description": "Auftauprogramme, Grill, Heißluft oder Dampffunktion."
         },
         {
           "title": "Nach Budget",
-          "description": "Von unter 30 € bis zu Premium-Modellen über 150 €."
+          "description": "Von unter 80 € bis zu Premium-Modellen über 300 €."
         }
       ]
     },
@@ -226,54 +226,54 @@
       "title": "So findest du deine Kategorie",
       "description": "Jede Kategorie enthält Top 10, Vor- & Nachteile, Bestseller und Preisentwicklung.",
       "bullets": [
-        "Filtere nach Fassungsvermögen, Material und Heizleistung.",
-        "Sieh dir unsere Temperaturdiagramme mit Echtmessungen an.",
+        "Filtere nach Garraumvolumen, Leistung und Kombi-Funktionen.",
+        "Sieh dir unsere Hitzeverteilungsdiagramme mit Echtmessungen an.",
         "Vergleiche Garantiezeiten und Ersatzteilverfügbarkeit."
       ]
     },
     "faqSection": {
       "title": "FAQ zu Kategorien",
-      "subtitle": "Antworten zu Aufheizzeit, Beschichtung und Sicherheit."
+      "subtitle": "Antworten zu Leistung, Beschichtung, Auftauen und Sicherheit."
     },
     "metadata": {
-      "title": "Wasserkocher-Kategorien 2025",
-      "description": "Vergleiche kompakte, leise und Premium-Wasserkocher nach Leistung und Features."
+      "title": "Mikrowellen-Kategorien 2025",
+      "description": "Vergleiche Solo-, Grill- und Kombi-Mikrowellen nach Leistung und Features."
     },
     "faq": [
       {
-        "question": "Was unterscheidet Glas- von Edelstahlgehäusen?",
-        "answer": "Glas zeigt den Kochvorgang und ist BPA-frei, Edelstahl isoliert besser und ist bruchsicher. Wir messen die Außenwandtemperatur."
+        "question": "Was unterscheidet Solo- von Kombi-Mikrowellen?",
+        "answer": "Solo-Geräte erwärmen Speisen schnell, Kombi-Modelle bieten zusätzliche Grill- oder Heißluftfunktionen für knusprige Ergebnisse. Wir testen beide Varianten."
       },
       {
-        "question": "Lohnt sich ein Wasserkocher mit Display?",
-        "answer": "Displays zeigen Zieltemperatur, Restzeit oder Warmhaltephasen – ideal für Tee-Liebhaber und präzise Brührezepte."
+        "question": "Lohnt sich eine Mikrowelle mit Display?",
+        "answer": "Displays zeigen Restzeit, Temperatur oder Automatikprogramme – ideal für präzises Garen und wiederkehrende Rezepte."
       }
     ]
   },
   "categoryPage": {
     "imageAlt": {
-      "category": "Wasserkocher-Kategorie",
-      "guide": "Kaufberatung Wasserkocher"
+      "category": "Mikrowellen-Kategorie",
+      "guide": "Kaufberatung Mikrowellen"
     },
     "hero": {
       "title": "Tests & Kaufberatung: {categoryName}",
-      "subtitle": "Mit Aufheizzeit, Temperaturprofil, Bedienkomfort und Preis-Leistungs-Check."
+      "subtitle": "Mit Leistung, Hitzeverteilung, Bedienkomfort und Preis-Leistungs-Check."
     }
   },
   "metadata": {
-    "title": "Produkttests Wasserkocher – Tests, Vergleiche & Angebote 2025",
-    "description": "Finde den besten Wasserkocher für jeden Haushalt: Messwerte, Praxistests und aktuelle Deals."
+    "title": "Produkttests Mikrowelle – Tests, Vergleiche & Angebote 2025",
+    "description": "Finde die beste Mikrowelle für jeden Haushalt: Messwerte, Praxistests und aktuelle Deals."
   },
   "about": {
     "hero": {
       "title": "Wer wir sind",
-      "subtitle": "Dein deutscher Experte für Wasserkocher-Tests",
+      "subtitle": "Dein deutscher Experte für Mikrowellen-Tests",
       "expertise": "Küchentechnik-Profi",
       "trusted": "Vertrauen von tausenden Leser:innen",
       "customers": "Zufriedene Haushalte"
     },
-    "introduction": "Wir sind Küchengeräte-Tester:innen, Baristas und Elektroingenieur:innen mit einer Leidenschaft für perfektes Heißwasser.",
-    "mission": "Mit transparenten Messungen, verständlichen Empfehlungen und Preisalarm helfen wir dir, den perfekten Wasserkocher zu finden.",
+    "introduction": "Wir sind Küchengeräte-Tester:innen, Food-Redakteur:innen und Elektroingenieur:innen mit einer Leidenschaft für effizientes Kochen.",
+    "mission": "Mit transparenten Messungen, verständlichen Empfehlungen und Preisalarm helfen wir dir, die perfekte Mikrowelle zu finden.",
     "missionTitle": "Unsere Mission",
     "contactInfo": {
       "emailLabel": "E-Mail",
@@ -284,39 +284,39 @@
       "methods": {
         "title": "Kontaktmöglichkeiten",
         "phone": "+49 30 1234 5678",
-        "email": "service@produkttests-wasserkocher.de",
+        "email": "service@produkttests-mikrowelle.de",
         "whatsapp": "+49 151 2345 6789",
         "hours": "Mo–Fr 9:00–18:00 Uhr"
       }
     },
     "whyChooseUs": {
-      "quality": "Wir testen Wasserkocher mit präzisen Temperatursonden und Energie-Messgeräten.",
-      "expertise": "Messgeräte für Temperatur, Stromverbrauch und Lautstärke inklusive.",
+      "quality": "Wir testen Mikrowellen mit Messgeräten für Hitzeverteilung, Energieverbrauch und Restwärme.",
+      "expertise": "Sensoren für Leistung, Lautstärke und Türtemperatur inklusive.",
       "customerService": "Hilfestellung bei Retouren und Garantieabwicklung.",
       "amazonPartnership": "Amazon-Partner für sichere Bestellungen und schnelle Prime-Lieferung.",
       "localSupport": "Team in Berlin – wir kennen deutsche Küchenstandards.",
-      "trust": "Community teilt Temperaturdiagramme, Tipps zur Entkalkung und Empfehlungen."
+      "trust": "Community teilt Rezepte, Reinigungstipps und Erfahrungswerte."
     },
-    "whyChooseUsTitle": "Darum Produkttests Wasserkocher",
+    "whyChooseUsTitle": "Darum Produkttests Mikrowelle",
     "whyChooseUsSubtitle": "Was uns auszeichnet",
-    "expertise": "Wir messen: Aufheizzeit, Temperatur am Ausguss, Lautstärke beim Kochen, Kabellänge und Handling des Deckels. Zusätzlich bewerten wir Verarbeitung, Kalkfilter und Garantie.",
+    "expertise": "Wir messen: Erwärmungszeit, Hitzezonen, Lautstärke beim Garen, Bedienlogik und Verarbeitung. Zusätzlich bewerten wir Automatikprogramme, Inverter-Technik und Garantie.",
     "expertiseTitle": "Unsere Testmethodik",
     "values": {
       "quality": {
         "title": "Qualität",
-        "description": "Wir empfehlen nur Wasserkocher mit stabiler Verarbeitung, präzisen Temperaturen und sicherer Abschaltung."
+        "description": "Wir empfehlen nur Mikrowellen mit stabiler Verarbeitung, gleichmäßiger Hitze und sicherer Abschaltung."
       },
       "trust": {
         "title": "Transparenz",
-        "description": "Jedes Gerät erhält nachvollziehbare Messwerte, Fotos und Temperaturkurven."
+        "description": "Jedes Gerät erhält nachvollziehbare Messwerte, Fotos und Hitzeprofile."
       },
       "customerFirst": {
         "title": "Leser im Fokus",
-        "description": "Personalisierte Empfehlungen je nach Haushalt, Budget und Stil."
+        "description": "Personalisierte Empfehlungen je nach Haushalt, Budget und Kochstil."
       },
       "innovation": {
         "title": "Innovation",
-        "description": "Wir verfolgen Trends wie smarte Displays, App-Steuerung, Warmhalteprogramme und leise Kochtechnologien."
+        "description": "Wir verfolgen Trends wie Inverter-Technik, Sensorgaren, Smart-Home und Hybrid-Öfen."
       }
     },
     "valuesTitle": "Unsere Werte",
@@ -326,41 +326,41 @@
     "language": "de",
     "locale": "de-DE",
     "site": {
-      "name": "Produkttests Wasserkocher",
-      "description": "Unabhängige Tests, Vergleiche und Angebote für Wasserkocher aller Klassen.",
-      "url": "https://produkttests-wasserkocher.de",
+      "name": "Produkttests Mikrowelle",
+      "description": "Unabhängige Tests, Vergleiche und Angebote für Mikrowellen aller Klassen.",
+      "url": "https://produkttests-mikrowelle.de",
       "logo": "/logo.png",
       "favicon": "/favicon.ico"
     },
     "seo": {
-      "defaultTitle": "Wasserkocher Tests & Vergleiche 2025",
-      "titleTemplate": "%s | Produkttests Wasserkocher",
-      "defaultDescription": "Finde den besten Wasserkocher für deine Küche: Messwerte, Praxisberichte und aktuelle Preise.",
+      "defaultTitle": "Mikrowellen Tests & Vergleiche 2025",
+      "titleTemplate": "%s | Produkttests Mikrowelle",
+      "defaultDescription": "Finde die beste Mikrowelle für deine Küche: Messwerte, Praxisberichte und aktuelle Preise.",
       "keywords": [
-        "Wasserkocher Test",
-        "bester Wasserkocher",
-        "Wasserkocher Temperaturwahl",
-        "leiser Wasserkocher",
-        "Glas Wasserkocher",
-        "Edelstahl Wasserkocher",
-        "Wasserkocher mit Warmhaltefunktion",
-        "schneller Wasserkocher"
+        "Mikrowelle Test",
+        "beste Mikrowelle",
+        "Mikrowelle mit Grill",
+        "leise Mikrowelle",
+        "Mikrowelle mit Heißluft",
+        "Inverter Mikrowelle",
+        "Mikrowelle 25 Liter",
+        "schnelle Mikrowelle"
       ],
-      "ogImage": "/og-image-wasserkocher.jpg"
+      "ogImage": "/og-image-mikrowelle.jpg"
     },
     "business": {
-      "email": "service@produkttests-wasserkocher.de",
+      "email": "service@produkttests-mikrowelle.de",
       "phone": "+49 30 1234 5678",
       "whatsapp": "+49 151 2345 6789",
       "address": "Giesebrechtstraße 18, 10629 Berlin, Deutschland",
       "socialMedia": {
-        "facebook": "https://facebook.com/produkttests.wasserkocher",
-        "instagram": "https://instagram.com/produkttests.wasserkocher",
+        "facebook": "https://facebook.com/produkttests.mikrowelle",
+        "instagram": "https://instagram.com/produkttests.mikrowelle",
         "twitter": ""
       }
     },
     "affiliate": {
-      "amazonTag": "produkttestswasserkocher-21",
+      "amazonTag": "produkttestsmikrowelle-21",
       "disclaimer": "Als Amazon-Partner verdienen wir an qualifizierten Verkäufen."
     }
   },
@@ -368,8 +368,8 @@
     "id": "author",
     "name": "Lena Hoffmann",
     "title": "Küchengeräte-Redakteurin",
-    "bio": "Ich teste seit über 8 Jahren Wasserkocher, Kaffeemaschinen und Küchenhelfer für deutsche Food-Magazine. Auf {domainName} teile ich Messwerte, Praxistests und Tipps für perfektes Heißwasser.",
-    "expertise": "Küchengeräte, Elektrotechnik, Tee- & Kaffeezubereitung",
+    "bio": "Ich teste seit über 8 Jahren Mikrowellen, Heißluftöfen und Küchenhelfer für deutsche Food-Magazine. Auf {domainName} teile ich Messwerte, Praxistests und Tipps für effizientes Kochen.",
+    "expertise": "Küchengeräte, Elektrotechnik, Meal Prep",
     "experience": "8+ Jahre Erfahrung",
     "image": "author-lena.png"
   }

@@ -572,7 +572,7 @@ class AmazonScraper:
                             'parentId': main_cat['categoryId'],
                             'targetKeywords': target_keywords,
                             'needs_products': True,
-                            'recommended_products': 20,  # 20 products per subcategory
+                            'recommended_products': 12,  # 12 products per subcategory
                             'description': subcat['description']
                         }
                         
@@ -590,7 +590,7 @@ class AmazonScraper:
             subcategories_only = [c for c in categories if c['level'] == 1]
             safe_print(f"[OK] Loaded {len(categories)} categories:")
             safe_print(f"  - {len([c for c in categories if c['level'] == 0])} main categories (organizational only - NO products)")
-            safe_print(f"  - {len(subcategories_only)} subcategories (20 products each)")
+            safe_print(f"  - {len(subcategories_only)} subcategories (12 products each)")
             safe_print(f"[INFO] Only subcategories will be scraped for products")
             return categories
             
@@ -1650,7 +1650,7 @@ class AmazonScraper:
         
         # Use targetKeywords from the category structure
         target_keywords = category.get('targetKeywords', [])
-        recommended_products = category.get('recommended_products', 20)  # Default: 20 products per subcategory
+        recommended_products = category.get('recommended_products', 12)  # Default: 12 products per subcategory
         
         # Get priceRange if this is a price subcategory
         price_range = category.get('priceRange')
@@ -2153,8 +2153,8 @@ class AmazonScraper:
                     expected_per_category = "0"  # Main categories have no products
                     target_total = 0
                 else:
-                    expected_per_category = "20"  # Subcategories have 20 products each
-                    target_total = level_categories * 20
+                    expected_per_category = "12"  # Subcategories have 12 products each
+                    target_total = level_categories * 12
                 stats['products_by_level'][level_name] = {
                     'total_products': level_products,
                     'categories': level_categories,
@@ -2808,12 +2808,12 @@ if __name__ == "__main__":
     safe_print(f"[OK] Loaded {len(scraper.categories)} categories")
     main_cats = len([c for c in scraper.categories if c['level'] == 0])
     sub_cats = len([c for c in scraper.categories if c['level'] == 1])
-    safe_print(f"[HIERARCHICAL] Structure: {main_cats} main categories (organizational only - NO products) + {sub_cats} subcategories (20 products each)")
+    safe_print(f"[HIERARCHICAL] Structure: {main_cats} main categories (organizational only - NO products) + {sub_cats} subcategories (12 products each)")
     safe_print(f"[TARGET] Quality filters: DISABLED - scraping all products regardless of rating/price")
     safe_print(f"[INFO] Only subcategories will be scraped - main categories are organizational only")
     
     # Calculate expected totals (only subcategories)
-    expected_total = sub_cats * 20  # 20 products per subcategory
+    expected_total = sub_cats * 12  # 12 products per subcategory
     safe_print(f"[TARGET] Expected total products: {expected_total} (from {sub_cats} subcategories only)")
     
     # Handle test single mode

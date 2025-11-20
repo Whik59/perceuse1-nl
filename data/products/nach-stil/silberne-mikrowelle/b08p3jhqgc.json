@@ -1,0 +1,46 @@
+{
+  "productId": "B08P3JHQGC",
+  "name": "Silva Homeline MW 21.1 Mikrowelle, 700W, weiß",
+  "slug": "silva-homeline-mw-211-mikrowelle-700w-weiß",
+  "description": "Hochwertiges Material | Flexible Gestaltung",
+  "shortDescription": "Silva Homeline MW 21.1 Mikrowelle, 700W, weiß",
+  "price": "59,99",
+  "compareAtPrice": 68,
+  "images": [
+    "https://m.media-amazon.com/images/I/81+dASjB5WL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/61cfIw1Cu8L._AC_SL1358_.jpg",
+    "https://m.media-amazon.com/images/I/71wi0SE0-UL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/4166MlotgrL._AC_.jpg",
+    "https://m.media-amazon.com/images/I/413OWzsPSFL._AC_.jpg"
+  ],
+  "videos": [],
+  "category": "Silberne Mikrowelle",
+  "tags": [
+    "marke: silva schneider",
+    "silberne mikrowelle"
+  ],
+  "amazonUrl": "https://amazon.de/dp/B08P3JHQGC/?tag=clickclickh0b-21",
+  "amazonASIN": "B08P3JHQGC",
+  "affiliateId": "clickclickh0b-21",
+  "originalAmazonTitle": "Silva Homeline MW 21.1 Mikrowelle, 700W, weiß",
+  "amazonPrice": "59,99€",
+  "amazonRating": 2.3,
+  "amazonReviewCount": 2,
+  "brand": "Marke: Silva Schneider",
+  "seo": {
+    "title": "",
+    "description": "",
+    "keywords": []
+  },
+  "reviews": {
+    "averageRating": 2.3,
+    "totalReviews": 2,
+    "breakdown": {
+      "5": 60,
+      "4": 25,
+      "3": 10,
+      "2": 3,
+      "1": 2
+    }
+  }
+}

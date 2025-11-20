@@ -1,0 +1,46 @@
+{
+  "productId": "B00NRCHWTU",
+  "name": "Beko BMGB25333BG",
+  "slug": "beko-bmgb25333bg",
+  "description": "Beko 8847893200 Mikrowelle (Einbau) / 40,0 cm / Kindersicherung; Garraum: Edelstahl, schwarz | Hochwertige Material | Hochwertige Abmessungen",
+  "shortDescription": "Beko BMGB25333BG",
+  "price": "360,37",
+  "compareAtPrice": 414,
+  "images": [
+    "https://m.media-amazon.com/images/I/417NTRFPb5L._AC_SL1280_.jpg",
+    "https://m.media-amazon.com/images/I/3157XAFqGdL._AC_SL1280_.jpg",
+    "https://m.media-amazon.com/images/I/51FpQNtfiVL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/21yTXlCpBIL._AC_.jpg",
+    "https://m.media-amazon.com/images/I/212WYz2GrkL._AC_.jpg"
+  ],
+  "videos": [],
+  "category": "Beko Mikrowelle",
+  "tags": [
+    "besuche den beko-store",
+    "beko mikrowelle"
+  ],
+  "amazonUrl": "https://amazon.de/dp/B00NRCHWTU/?tag=clickclickh0b-21",
+  "amazonASIN": "B00NRCHWTU",
+  "affiliateId": "clickclickh0b-21",
+  "originalAmazonTitle": "Beko BMGB25333BG",
+  "amazonPrice": "360,37€",
+  "amazonRating": 5.0,
+  "amazonReviewCount": 3,
+  "brand": "Besuche den Beko-Store",
+  "seo": {
+    "title": "",
+    "description": "",
+    "keywords": []
+  },
+  "reviews": {
+    "averageRating": 5.0,
+    "totalReviews": 3,
+    "breakdown": {
+      "5": 60,
+      "4": 25,
+      "3": 10,
+      "2": 3,
+      "1": 2
+    }
+  }
+}

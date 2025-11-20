@@ -105,22 +105,14 @@ def main():
         os.chdir('..')
         print("📁 Changed to project root directory")
     
-    # Clear data folder before starting (unless skipped)
+    # Clear data/out folders via helper script (unless skipped)
     if not args.skip_data_clear:
-        data_path = 'data'
-        if os.path.exists(data_path):
-            print("🗑️  Deleting entire data folder...")
-            try:
-                shutil.rmtree(data_path)
-                print("✅ Data folder deleted successfully")
-            except Exception as e:
-                print(f"⚠️  Warning: Could not delete data folder: {e}")
-                print("   Continuing anyway...")
-        else:
-            print("📁 Data folder does not exist, will be created")
+        clear_command = 'python scripts/clear_data_out.py'
+        if not run_command(clear_command, "Pre-Step: Clear data & out directories"):
+            print("⚠️  Continuing despite cleanup failure...")
     else:
-        print("⏭️  Skipping data folder clearing (preserving existing data)")
-    
+        print("⏭️  Skipping data/out clearing (preserving existing data)")
+
     # Ensure data directory exists
     if not os.path.exists('data'):
         os.makedirs('data')
@@ -247,6 +239,11 @@ def main():
         success_count += 1
     else:
         print("⚠️  Continuing with next step...")
+
+    # Sync favicon from latest logo asset
+    favicon_command = 'python scripts/generate_favicon.py --source public/logo.png --output public/favicon.ico'
+    if not run_command(favicon_command, "Post-Logo: Generate favicon from logo"):
+        print("⚠️  Continuing despite favicon generation failure...")
     
     # Step 9: Generate About Us Hero Image
     total_steps += 1

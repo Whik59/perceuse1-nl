@@ -1,0 +1,46 @@
+{
+  "productId": "B08L1R6JVT",
+  "name": "Whirlpool WMD44MB Einbau-Mikrowelle (31 Liter)",
+  "slug": "whirlpool-wmd44mb-einbau-mikrowelle-31-liter",
+  "description": "Mikrowelle mit Grill",
+  "shortDescription": "Whirlpool WMD44MB Einbau-Mikrowelle (31 Liter)",
+  "price": "570,58",
+  "compareAtPrice": 656,
+  "images": [
+    "https://m.media-amazon.com/images/I/61VwOK2opsL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/61ZxJZytS5L._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/71G-T3kyipL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/71m2uHZO2fL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/61Le3qoVTDL._AC_SL1500_.jpg"
+  ],
+  "videos": [],
+  "category": "Mikrowelle über 500€",
+  "tags": [
+    "marke: whirlpool",
+    "mikrowelle über 500€"
+  ],
+  "amazonUrl": "https://amazon.de/dp/B08L1R6JVT/?tag=clickclickh0b-21",
+  "amazonASIN": "B08L1R6JVT",
+  "affiliateId": "clickclickh0b-21",
+  "originalAmazonTitle": "Whirlpool WMD44MB Einbau-Mikrowelle (31 Liter)",
+  "amazonPrice": "570,58€",
+  "amazonRating": 0,
+  "amazonReviewCount": 46,
+  "brand": "Marke: Whirlpool",
+  "seo": {
+    "title": "",
+    "description": "",
+    "keywords": []
+  },
+  "reviews": {
+    "averageRating": 0,
+    "totalReviews": 46,
+    "breakdown": {
+      "5": 60,
+      "4": 25,
+      "3": 10,
+      "2": 3,
+      "1": 2
+    }
+  }
+}
