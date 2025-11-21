@@ -1,376 +1,376 @@
 {
   "categories": {
-    "title": "Catégories de perceuses",
+    "title": "Boormachine Categorieën",
     "hero": {
-      "title": "Trouvez la perceuse parfaite pour vos travaux",
-      "subtitle": "Comparez les perceuses visseuses, les modèles à percussion ainsi que les machines professionnelles avec variateur de vitesse."
+      "title": "Vind de perfecte boormachine voor jouw klussen",
+      "subtitle": "Vergelijk accuboormachines, klopboormachines en professionele machines met snelheidsregeling."
     },
-    "subtitle": "Nos catégories vous aident à filtrer la puissance, les fonctionnalités et le budget sur le marché des perceuses.",
-    "helpDescription": "Nous vous montrons quelles perceuses offrent le meilleur couple, possèdent des batteries longue durée ou des systèmes anti-vibration avancés."
+    "subtitle": "Onze categorieën helpen je om vermogen, functies en budget te filteren op de boormachine markt.",
+    "helpDescription": "We laten je zien welke boormachines het beste koppel bieden, lange accuduur hebben of geavanceerde trillingsdempingssystemen bezitten."
   },
-  "siteName": "Acheter Perceuse",
-  "companyName": "Acheter Perceuse SARL",
-  "domainName": "acheter-perceuse.fr",
-  "defaultProductCategory": "perceuse",
+  "siteName": "Boormachine Kopen",
+  "companyName": "Boormachine Kopen BV",
+  "domainName": "boormachine-kopen.nl",
+  "defaultProductCategory": "boormachine",
   "navigation": {
-    "about": "À propos"
+    "about": "Over ons"
   },
-  "products": "Perceuses",
-  "productNotFound": "Perceuse non trouvée",
+  "products": "Boormachines",
+  "productNotFound": "Boormachine niet gevonden",
   "support": {
-    "title": "Service client",
-    "subtitle": "Nous répondons à toutes vos questions sur les perceuses, les accessoires et les commandes Amazon.",
+    "title": "Klantenservice",
+    "subtitle": "We beantwoorden al je vragen over boormachines, accessoires en Amazon-bestellingen.",
     "faq": {
       "title": "FAQ",
-      "categoryTitle": "Questions fréquentes sur les perceuses",
-      "subtitle": "Conseils sur la puissance, le couple, la sécurité et l'entretien.",
-      "contactCta": "Aucune réponse trouvée ?",
-      "contactTeam": "Écrivez à notre équipe",
-      "sendEmail": "Envoyer un e-mail",
+      "categoryTitle": "Veelgestelde vragen over boormachines",
+      "subtitle": "Tips over vermogen, koppel, veiligheid en onderhoud.",
+      "contactCta": "Geen antwoord gevonden?",
+      "contactTeam": "Schrijf ons team",
+      "sendEmail": "E-mail versturen",
       "questions": [
         {
           "id": "1",
-          "question": "Quelle puissance doit avoir une perceuse ?",
-          "answer": "Pour percer efficacement dans différents matériaux, nous recommandons 18-20 volts pour les modèles sans fil. Les perceuses filaires offrent généralement plus de puissance."
+          "question": "Welk vermogen moet een boormachine hebben?",
+          "answer": "Voor effectief boren in verschillende materialen raden we 18-20 volt aan voor accumodellen. Netstroomboormachines bieden meestal meer vermogen."
         },
         {
           "id": "2",
-          "question": "Ai-je besoin d'une perceuse à percussion ?",
-          "answer": "Oui, si vous percez souvent dans la pierre, le béton ou la brique. La fonction percussion facilite grandement le perçage dans les matériaux durs."
+          "question": "Heb ik een klopboormachine nodig?",
+          "answer": "Ja, als je vaak in steen, beton of baksteen boort. De klopfunctie maakt boren in harde materialen veel gemakkelijker."
         },
         {
           "id": "3",
-          "question": "Comment entretenir ma perceuse correctement ?",
-          "answer": "Nettoyez régulièrement le mandrin, lubrifiez les parties mobiles, vérifiez l'état des batteries et stockez l'outil dans un endroit sec."
+          "question": "Hoe onderhoud ik mijn boormachine correct?",
+          "answer": "Maak regelmatig de boorkop schoon, smeer bewegende onderdelen, controleer de accustatus en bewaar het gereedschap op een droge plek."
         },
         {
           "id": "4",
-          "question": "Les perceuses sans fil ou filaires sont-elles meilleures ?",
-          "answer": "Les perceuses sans fil offrent plus de mobilité et sont idéales pour les travaux en hauteur. Les modèles filaires offrent une puissance constante et sont plus économiques."
+          "question": "Zijn accuboormachines of netstroomboormachines beter?",
+          "answer": "Accuboormachines bieden meer mobiliteit en zijn ideaal voor werk op hoogte. Netstroommodellen bieden constant vermogen en zijn zuiniger."
         },
         {
           "id": "5",
-          "question": "Quelles fonctionnalités de sécurité sont importantes ?",
-          "answer": "Le frein de sécurité, la protection contre les surcharges, l'éclairage LED et la poignée anti-vibration assurent une utilisation sûre."
+          "question": "Welke veiligheidsfuncties zijn belangrijk?",
+          "answer": "Veiligheidsrem, overbelastingsbeveiliging, LED-verlichting en trillingsarme handgreep zorgen voor veilig gebruik."
         }
       ]
     }
   },
   "product": {
-    "alsoLikeSubtitle": "Autres recommandations de perceuses",
-    "ourShop": "acheter-perceuse.fr",
+    "alsoLikeSubtitle": "Andere boormachine aanbevelingen",
+    "ourShop": "boormachine-kopen.nl",
     "whyChoose": {
-      "subtitle": "Pourquoi cette perceuse fait partie de notre Top 10"
+      "subtitle": "Waarom deze boormachine in onze Top 10 staat"
     },
     "altTexts": {
-      "ourShop": "Notre comparatif de perceuses",
-      "professionalTools": "Perceuses premium en test",
-      "professionalTools2": "Accessoires pour perceuses"
+      "ourShop": "Onze boormachine vergelijking",
+      "professionalTools": "Premium boormachines in test",
+      "professionalTools2": "Boormachine accessoires"
     }
   },
   "topProducts": {
     "hero": {
-      "title": "Test & Comparatif : Les meilleures {categoryName}",
-      "description": "Avec puissance, couple, fonctionnalités de sécurité et ergonomie en un coup d'œil."
+      "title": "Test & Vergelijking: De beste {categoryName}",
+      "description": "Met vermogen, koppel, veiligheidsfuncties en ergonomie in één oogopslag."
     }
   },
   "hero": {
     "expertise": {
-      "title": "Perçage précis en quelques minutes",
-      "subtitle": "Nous mesurons la vitesse de perçage, le couple et vérifions les fonctionnalités de sécurité ainsi que l'ergonomie.",
-      "cta": "Voir les tests",
-      "expertSelection": "Vérifié par des rédacteurs techniques",
-      "verifiedReviews": "Avis utilisateurs vérifiés",
-      "certifiedExperts": "Experts en outils électroportatifs"
+      "title": "Precisie boren in enkele minuten",
+      "subtitle": "We meten boorsnelheid, koppel en controleren veiligheidsfuncties en ergonomie.",
+      "cta": "Bekijk de tests",
+      "expertSelection": "Gecontroleerd door technische redacteuren",
+      "verifiedReviews": "Geverifieerde gebruikersbeoordelingen",
+      "certifiedExperts": "Experts in elektrisch gereedschap"
     },
     "trust": {
       "rating": "4,9/5",
-      "badge": "★★★★★ Les utilisateurs nous font confiance",
-      "reviews": "Plus de 1 200 avis vérifiés",
-      "delivery": "Amazon Prime & livraison rapide",
-      "guarantee": "2 ans de garantie"
+      "badge": "★★★★★ Gebruikers vertrouwen ons",
+      "reviews": "Meer dan 1.200 geverifieerde beoordelingen",
+      "delivery": "Amazon Prime & snelle levering",
+      "guarantee": "2 jaar garantie"
     },
     "features": {
       "quality": {
-        "title": "Couple élevé et précision",
-        "description": "Nous vérifions la capacité de perçage dans différents matériaux, la précision et la stabilité lors du vissage."
+        "title": "Hoog koppel en precisie",
+        "description": "We controleren boorcapaciteit in verschillende materialen, precisie en stabiliteit bij schroeven."
       },
       "design": {
-        "title": "Ergonomie soignée",
-        "description": "Poignées confortables, variateur de vitesse progressif et éclairage LED pour des résultats parfaits."
+        "title": "Zorgvuldige ergonomie",
+        "description": "Comfortabele handgrepen, progressieve snelheidsregeling en LED-verlichting voor perfecte resultaten."
       },
       "innovation": {
-        "title": "Fonctionnalités intelligentes",
-        "description": "Fonction percussion, mode visseuse, batterie longue durée et système anti-vibration pour plus de confort."
+        "title": "Slimme functies",
+        "description": "Klopfunctie, schroefstand, lange accuduur en trillingsdempingssysteem voor meer comfort."
       },
       "support": {
-        "title": "Conseil personnalisé",
-        "description": "Notre équipe vous aide à choisir la puissance, le type et les fonctionnalités adaptés à vos besoins."
+        "title": "Persoonlijk advies",
+        "description": "Ons team helpt je bij het kiezen van vermogen, type en functies die bij jouw behoeften passen."
       }
     }
   },
   "homepage": {
     "hero": {
       "featured": {
-        "title": "Les perceuses les plus vendues 2025",
-        "subtitle": "Nous testons la puissance, le couple, les fonctionnalités de sécurité et l'ergonomie de chaque modèle.",
-        "loading": "Chargement des meilleures perceuses..."
+        "title": "De meest verkochte boormachines 2025",
+        "subtitle": "We testen vermogen, koppel, veiligheidsfuncties en ergonomie van elk model.",
+        "loading": "Laden van de beste boormachines..."
       }
     },
     "intro": {
-      "eyebrow": "Guide des perceuses France 2025",
-      "title": "Comparatif, tests & conseils d'achat pour un perçage professionnel",
-      "description": "Nous mesurons la vitesse de perçage, le couple, la puissance et l'ergonomie, pour que vous trouviez rapidement la perceuse adaptée.",
+      "eyebrow": "Boormachine Gids Nederland 2025",
+      "title": "Vergelijking, tests & koopadvies voor professioneel boren",
+      "description": "We meten boorsnelheid, koppel, vermogen en ergonomie, zodat je snel de juiste boormachine vindt.",
       "bullets": [
         {
-          "title": "Tests indépendants",
-          "description": "Nous testons les perceuses visseuses, à percussion et sans fil dans différentes gammes de prix."
+          "title": "Onafhankelijke tests",
+          "description": "We testen accuboormachines, klopboormachines en netstroomboormachines in verschillende prijsklassen."
         },
         {
-          "title": "Mesures pratiques",
-          "description": "Puissance, couple, autonomie de batterie et fonctionnalités de sécurité au centre de nos tests."
+          "title": "Praktische metingen",
+          "description": "Vermogen, koppel, accuduur en veiligheidsfuncties staan centraal in onze tests."
         },
         {
-          "title": "Conseils d'achat",
-          "description": "Checklists pour bricoleurs occasionnels, professionnels ou ateliers avec différents besoins de perçage."
+          "title": "Koopadvies",
+          "description": "Checklists voor doe-het-zelvers, professionals of werkplaatsen met verschillende boorbehoeften."
         }
       ]
     },
     "authority": {
-      "title": "Pourquoi Acheter Perceuse ?",
-      "description": "Nous combinons les valeurs de laboratoire avec l'expérience réelle sur le terrain.",
+      "title": "Waarom Boormachine Kopen?",
+      "description": "We combineren laboratoriumwaarden met echte praktijkervaring.",
       "stats": [
         {
           "value": "+60",
-          "label": "Perceuses testées par an"
+          "label": "Boormachines per jaar getest"
         },
         {
           "value": "3.000+",
-          "label": "Tests de perçage réalisés"
+          "label": "Boortests uitgevoerd"
         },
         {
           "value": "4,9/5",
-          "label": "Satisfaction des lecteurs"
+          "label": "Lezerstevredenheid"
         }
       ],
       "bullets": [
-        "Matrice d'évaluation transparente avec 12 critères.",
-        "Radar des prix : nous suivons les offres Amazon quotidiennement.",
-        "Conseils exclusifs sur l'entretien, la maintenance et le stockage."
+        "Transparante beoordelingsmatrix met 12 criteria.",
+        "Prijsradar: we volgen Amazon-aanbiedingen dagelijks.",
+        "Exclusieve tips over onderhoud, service en opslag."
       ]
     },
     "faqPreview": {
-      "title": "Questions fréquentes sur les perceuses",
-      "subtitle": "Réponses rapides avant l'achat.",
+      "title": "Veelgestelde vragen over boormachines",
+      "subtitle": "Snelle antwoorden voor aankoop.",
       "questions": [
         {
-          "question": "Quelle puissance doit avoir une perceuse ?",
-          "answer": "Pour percer efficacement dans différents matériaux, nous recommandons 18-20 volts pour les modèles sans fil. Les perceuses filaires offrent généralement plus de puissance."
+          "question": "Welk vermogen moet een boormachine hebben?",
+          "answer": "Voor effectief boren in verschillende materialen raden we 18-20 volt aan voor accumodellen. Netstroomboormachines bieden meestal meer vermogen."
         },
         {
-          "question": "Quel couple pour une bonne perceuse ?",
-          "answer": "Nous mesurons le couple de serrage – les modèles haut de gamme offrent un couple élevé pour visser efficacement même dans les matériaux durs."
+          "question": "Welk koppel voor een goede boormachine?",
+          "answer": "We meten het aandraaikoppel – hoogwaardige modellen bieden hoog koppel voor effectief schroeven, zelfs in harde materialen."
         },
         {
-          "question": "Ai-je besoin d'une perceuse à percussion ?",
-          "answer": "Oui, si vous percez souvent dans la pierre, le béton ou la brique. La fonction percussion facilite grandement le perçage dans les matériaux durs."
+          "question": "Heb ik een klopboormachine nodig?",
+          "answer": "Ja, als je vaak in steen, beton of baksteen boort. De klopfunctie maakt boren in harde materialen veel gemakkelijker."
         }
       ]
     },
     "ctaBanner": {
-      "title": "Prêt pour un perçage professionnel ?",
-      "subtitle": "Nos classements vous montrent les perceuses avec un contrôle précis de la vitesse et des résultats constants.",
-      "button": "Lire les tests maintenant"
+      "title": "Klaar voor professioneel boren?",
+      "subtitle": "Onze ranglijsten tonen boormachines met nauwkeurige snelheidsregeling en consistente resultaten.",
+      "button": "Lees nu de tests"
     },
     "whyChoose": {
-      "subtitle": "Vos avantages avec Acheter Perceuse",
+      "subtitle": "Jouw voordelen met Boormachine Kopen",
       "advantage1": {
-        "title": "Laboratoire + Terrain",
-        "description": "Nous combinons les instruments de mesure avec les tests pratiques en atelier."
+        "title": "Laboratorium + Praktijk",
+        "description": "We combineren meetinstrumenten met praktijktests in de werkplaats."
       },
       "advantage3": {
-        "title": "Recommandations personnalisées",
-        "description": "Filtrez par puissance, type ou fonctionnalités."
+        "title": "Persoonlijke aanbevelingen",
+        "description": "Filter op vermogen, type of functies."
       },
-      "cta": "Aller au comparateur"
+      "cta": "Naar de vergelijker"
     }
   },
   "interlinksSection": {
-    "title": "Découvrez d'autres tests de produits"
+    "title": "Ontdek andere producttests"
   },
   "categoriesPage": {
     "hero": {
-      "eyebrow": "Nos catégories de perceuses",
-      "title": "Toutes les classes de perceuses en un coup d'œil",
-      "description": "Des perceuses visseuses compactes aux modèles premium avec fonction percussion.",
+      "eyebrow": "Onze boormachine categorieën",
+      "title": "Alle boormachine klassen in één oogopslag",
+      "description": "Van compacte accuboormachines tot premium modellen met klopfunctie.",
       "highlights": [
         {
-          "title": "Par type",
-          "description": "Perceuses visseuses, à percussion ou sans fil – nous avons les recommandations adaptées."
+          "title": "Op type",
+          "description": "Accuboormachines, klopboormachines of netstroomboormachines – we hebben passende aanbevelingen."
         },
         {
-          "title": "Par fonctionnalités",
-          "description": "Fonction percussion, mode visseuse, variateur de vitesse ou éclairage LED."
+          "title": "Op functies",
+          "description": "Klopfunctie, schroefstand, snelheidsregeling of LED-verlichting."
         },
         {
-          "title": "Par budget",
-          "description": "De moins de 50 € aux modèles premium à plus de 300 €."
+          "title": "Op budget",
+          "description": "Van minder dan 50 € tot premium modellen boven 300 €."
         }
       ]
     },
     "interlinks": {
-      "title": "Guides d'achat populaires"
+      "title": "Populaire koopgidsen"
     },
-    "viewAll": "Afficher toutes les sous-catégories",
+    "viewAll": "Alle subcategorieën weergeven",
     "overview": {
-      "title": "Comment trouver votre catégorie",
-      "description": "Chaque catégorie contient un Top 10, avantages & inconvénients, best-sellers et évolution des prix.",
+      "title": "Hoe je je categorie vindt",
+      "description": "Elke categorie bevat een Top 10, voor- & nadelen, bestsellers en prijsontwikkeling.",
       "bullets": [
-        "Filtrez par puissance, type et fonctionnalités.",
-        "Consultez nos diagrammes de couple avec mesures réelles.",
-        "Comparez les durées de garantie et la disponibilité des pièces détachées."
+        "Filter op vermogen, type en functies.",
+        "Bekijk onze koppeldiagrammen met echte metingen.",
+        "Vergelijk garantieperiodes en beschikbaarheid van reserveonderdelen."
       ]
     },
     "faqSection": {
-      "title": "FAQ sur les catégories",
-      "subtitle": "Réponses sur la puissance, le couple, la sécurité et l'ergonomie."
+      "title": "FAQ over categorieën",
+      "subtitle": "Antwoorden over vermogen, koppel, veiligheid en ergonomie."
     },
     "metadata": {
-      "title": "Catégories de perceuses 2025",
-      "description": "Comparez les perceuses visseuses, à percussion et sans fil selon la puissance et les fonctionnalités."
+      "title": "Boormachine Categorieën 2025",
+      "description": "Vergelijk accuboormachines, klopboormachines en netstroomboormachines op vermogen en functies."
     },
     "faq": [
       {
-        "question": "Quelle est la différence entre une perceuse visseuse et une perceuse à percussion ?",
-        "answer": "Les perceuses visseuses sont polyvalentes et idéales pour le bricolage général. Les modèles à percussion sont spécialisés pour percer dans la pierre et le béton."
+        "question": "Wat is het verschil tussen een accuboormachine en een klopboormachine?",
+        "answer": "Accuboormachines zijn veelzijdig en ideaal voor algemeen kluswerk. Klopboormachines zijn gespecialiseerd voor boren in steen en beton."
       },
       {
-        "question": "Cela vaut-il la peine d'acheter une perceuse avec variateur de vitesse ?",
-        "answer": "Oui, un variateur de vitesse permet un contrôle précis de la vitesse de rotation – idéal pour adapter la vitesse au matériau à percer."
+        "question": "Is het de moeite waard om een boormachine met snelheidsregeling te kopen?",
+        "answer": "Ja, snelheidsregeling biedt nauwkeurige controle over de boorsnelheid – ideaal om de snelheid aan te passen aan het te boren materiaal."
       }
     ]
   },
   "categoryPage": {
     "imageAlt": {
-      "category": "Catégorie de perceuses",
-      "guide": "Guide d'achat perceuses"
+      "category": "Boormachine categorie",
+      "guide": "Koopgids boormachines"
     },
     "hero": {
-      "title": "Tests & Conseils d'achat : {categoryName}",
-      "subtitle": "Avec puissance, couple, ergonomie et rapport qualité-prix."
+      "title": "Tests & Koopadvies: {categoryName}",
+      "subtitle": "Met vermogen, koppel, ergonomie en prijs-kwaliteitverhouding."
     }
   },
   "metadata": {
-    "title": "Acheter Perceuse – Tests, Comparatifs & Offres 2025",
-    "description": "Trouvez la meilleure perceuse pour chaque usage : mesures, tests pratiques et offres actuelles."
+    "title": "Boormachine Kopen – Tests, Vergelijkingen & Aanbiedingen 2025",
+    "description": "Vind de beste boormachine voor elk gebruik: metingen, praktijktests en actuele aanbiedingen."
   },
   "about": {
     "hero": {
-      "title": "Qui sommes-nous",
-      "subtitle": "Votre expert français pour les tests de perceuses",
-      "expertise": "Expert en outils électroportatifs",
-      "trusted": "Confiance de milliers de lecteurs",
-      "customers": "Clients satisfaits"
+      "title": "Wie zijn wij",
+      "subtitle": "Jouw Nederlandse expert voor boormachine tests",
+      "expertise": "Expert in elektrisch gereedschap",
+      "trusted": "Vertrouwen van duizenden lezers",
+      "customers": "Tevreden klanten"
     },
-    "introduction": "Nous sommes des testeurs d'outils, des rédacteurs techniques et des ingénieurs électriques passionnés par les outils de bricolage professionnels.",
-    "mission": "Avec des mesures transparentes, des recommandations compréhensibles et une alerte prix, nous vous aidons à trouver la perceuse parfaite.",
-    "missionTitle": "Notre mission",
+    "introduction": "We zijn gereedschapstesters, technische redacteuren en elektrotechnisch ingenieurs met een passie voor professioneel klusgereedschap.",
+    "mission": "Met transparante metingen, begrijpelijke aanbevelingen en prijsalarm helpen we je de perfecte boormachine te vinden.",
+    "missionTitle": "Onze missie",
     "contactInfo": {
       "emailLabel": "E-mail",
-      "emailPlaceholder": "bonjour@acheter-perceuse.fr",
-      "phoneLabel": "Téléphone",
-      "responseTimeLabel": "Temps de réponse",
-      "responseTimeValue": "sous 24 heures",
+      "emailPlaceholder": "hallo@boormachine-kopen.nl",
+      "phoneLabel": "Telefoon",
+      "responseTimeLabel": "Reactietijd",
+      "responseTimeValue": "binnen 24 uur",
       "methods": {
-        "title": "Moyens de contact",
-        "phone": "+33 1 23 45 67 89",
-        "email": "service@acheter-perceuse.fr",
-        "whatsapp": "+33 6 12 34 56 78",
-        "hours": "Lun–Ven 9h00–18h00"
+        "title": "Contactmogelijkheden",
+        "phone": "+31 20 123 4567",
+        "email": "service@boormachine-kopen.nl",
+        "whatsapp": "+31 6 1234 5678",
+        "hours": "Ma–Vr 9:00–18:00"
       }
     },
     "whyChooseUs": {
-      "quality": "Nous testons les perceuses avec des instruments de mesure pour la puissance, le couple et la précision.",
-      "expertise": "Mesureurs de couple, capteurs de vitesse et tests d'autonomie inclus.",
-      "customerService": "Aide pour les retours et la gestion de garantie.",
-      "amazonPartnership": "Partenaire Amazon pour des commandes sécurisées et une livraison Prime rapide.",
-      "localSupport": "Équipe à Paris – nous connaissons les standards français du bricolage.",
-      "trust": "La communauté partage des expériences, des conseils d'entretien et des astuces de perçage."
+      "quality": "We testen boormachines met meetinstrumenten voor vermogen, koppel en precisie.",
+      "expertise": "Koppelmeters, snelheidssensoren en accuduur tests inbegrepen.",
+      "customerService": "Hulp bij retouren en garantieafhandeling.",
+      "amazonPartnership": "Amazon-partner voor veilige bestellingen en snelle Prime-leveringen.",
+      "localSupport": "Team in Amsterdam – we kennen Nederlandse klusstandaarden.",
+      "trust": "De community deelt ervaringen, onderhoudstips en boortrucs."
     },
-    "whyChooseUsTitle": "Pourquoi Acheter Perceuse",
-    "whyChooseUsSubtitle": "Ce qui nous distingue",
-    "expertise": "Nous mesurons : vitesse de perçage, couple, puissance, fonctionnalités de sécurité et ergonomie. De plus, nous évaluons la précision du variateur, la facilité d'entretien et la garantie.",
-    "expertiseTitle": "Notre méthodologie de test",
+    "whyChooseUsTitle": "Waarom Boormachine Kopen",
+    "whyChooseUsSubtitle": "Wat ons onderscheidt",
+    "expertise": "We meten: boorsnelheid, koppel, vermogen, veiligheidsfuncties en ergonomie. Daarnaast beoordelen we de precisie van de snelheidsregeling, onderhoudsgemak en garantie.",
+    "expertiseTitle": "Onze testmethodologie",
     "values": {
       "quality": {
-        "title": "Qualité",
-        "description": "Nous recommandons uniquement les perceuses avec une construction solide, un couple élevé et une sécurité optimale."
+        "title": "Kwaliteit",
+        "description": "We bevelen alleen boormachines aan met solide constructie, hoog koppel en optimale veiligheid."
       },
       "trust": {
-        "title": "Transparence",
-        "description": "Chaque outil reçoit des mesures vérifiables, des photos et des profils de performance."
+        "title": "Transparantie",
+        "description": "Elk gereedschap krijgt verifieerbare metingen, foto's en prestatieprofielen."
       },
       "customerFirst": {
-        "title": "Lecteurs au centre",
-        "description": "Recommandations personnalisées selon l'usage, le budget et le niveau d'expertise."
+        "title": "Lezers centraal",
+        "description": "Persoonlijke aanbevelingen op basis van gebruik, budget en expertise niveau."
       },
       "innovation": {
-        "title": "Innovation",
-        "description": "Nous suivons les tendances comme les batteries longue durée, les systèmes anti-vibration, les éclairages LED et les fonctions intelligentes."
+        "title": "Innovatie",
+        "description": "We volgen trends zoals lange accuduur, trillingsdempingssystemen, LED-verlichting en slimme functies."
       }
     },
-    "valuesTitle": "Nos valeurs",
-    "valuesSubtitle": "Principes pour des tests objectifs"
+    "valuesTitle": "Onze waarden",
+    "valuesSubtitle": "Principes voor objectieve tests"
   },
   "siteConfig": {
-    "language": "fr",
-    "locale": "fr-FR",
+    "language": "nl",
+    "locale": "nl-NL",
     "site": {
-      "name": "Acheter Perceuse",
-      "description": "Tests indépendants, comparatifs et offres pour perceuses de toutes catégories.",
-      "url": "https://acheter-perceuse.fr",
+      "name": "Boormachine Kopen",
+      "description": "Onafhankelijke tests, vergelijkingen en aanbiedingen voor boormachines van alle categorieën.",
+      "url": "https://boormachine-kopen.nl",
       "logo": "/logo.png",
       "favicon": "/favicon.ico"
     },
     "seo": {
-      "defaultTitle": "Perceuses Tests & Comparatifs 2025",
-      "titleTemplate": "%s | Acheter Perceuse",
-      "defaultDescription": "Trouvez la meilleure perceuse pour vos travaux : mesures, rapports pratiques et prix actuels.",
+      "defaultTitle": "Boormachines Tests & Vergelijkingen 2025",
+      "titleTemplate": "%s | Boormachine Kopen",
+      "defaultDescription": "Vind de beste boormachine voor jouw klussen: metingen, praktijkrapporten en actuele prijzen.",
       "keywords": [
-        "Perceuse test",
-        "meilleure perceuse",
-        "perceuse visseuse",
-        "perceuse percussion",
-        "perceuse sans fil",
-        "perceuse 18v",
-        "perceuse professionnelle",
-        "perceuse batterie"
+        "boormachine test",
+        "beste boormachine",
+        "accuboormachine",
+        "klopboormachine",
+        "boormachine 18v",
+        "boormachine professioneel",
+        "boormachine accu",
+        "boormachine kopen"
       ],
-      "ogImage": "/og-image-perceuse.jpg"
+      "ogImage": "/og-image-boormachine.jpg"
     },
     "business": {
-      "email": "service@acheter-perceuse.fr",
-      "phone": "+33 1 23 45 67 89",
-      "whatsapp": "+33 6 12 34 56 78",
-      "address": "15 Rue de la République, 75001 Paris, France",
+      "email": "service@boormachine-kopen.nl",
+      "phone": "+31 20 123 4567",
+      "whatsapp": "+31 6 1234 5678",
+      "address": "Damrak 1, 1012 LG Amsterdam, Nederland",
       "socialMedia": {
-        "facebook": "https://facebook.com/acheter.perceuse",
-        "instagram": "https://instagram.com/acheter.perceuse",
+        "facebook": "https://facebook.com/boormachine.kopen",
+        "instagram": "https://instagram.com/boormachine.kopen",
         "twitter": ""
       }
     },
     "affiliate": {
-      "amazonTag": "acheterperceuse-21",
-      "disclaimer": "En tant que partenaire Amazon, nous gagnons des commissions sur les ventes qualifiées."
+      "amazonTag": "boormachinekopen-21",
+      "disclaimer": "Als Amazon-partner verdienen we commissies op gekwalificeerde verkopen."
     }
   },
   "author": {
     "id": "author",
-    "name": "Thomas Martin",
-    "title": "Rédacteur outils électroportatifs",
-    "bio": "Je teste depuis plus de 8 ans les perceuses, les outils électroportatifs et les accessoires pour des magazines français de bricolage. Sur {domainName}, je partage des mesures, des tests pratiques et des conseils pour un perçage professionnel.",
-    "expertise": "Outils électroportatifs, Électrotechnique, Bricolage",
-    "experience": "8+ ans d'expérience",
-    "image": "author-thomas.png"
+    "name": "Jan de Vries",
+    "title": "Redacteur elektrisch gereedschap",
+    "bio": "Ik test al meer dan 8 jaar boormachines, elektrisch gereedschap en accessoires voor Nederlandse klusmagazines. Op {domainName} deel ik metingen, praktijktests en tips voor professioneel boren.",
+    "expertise": "Elektrisch gereedschap, Elektrotechniek, Klussen",
+    "experience": "8+ jaar ervaring",
+    "image": "author-jan.png"
   }
 }

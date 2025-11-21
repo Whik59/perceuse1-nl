@@ -1,0 +1,46 @@
+{
+  "productId": "B007SLHSJK",
+  "name": "Boormachine 13 mm, 750 W, 0-700 rpm",
+  "slug": "boormachine-13-mm-750-w-0-700-rpm",
+  "description": "",
+  "shortDescription": "Boormachine 13 mm, 750 W, 0-700 rpm",
+  "price": "299,09",
+  "compareAtPrice": 343,
+  "images": [
+    "https://m.media-amazon.com/images/I/41jqrV4sO5L._AC_SL1000_.jpg",
+    "https://m.media-amazon.com/images/I/51QX7mLoMJL._AC_SL1000_.jpg",
+    "https://m.media-amazon.com/images/I/51QKo1yoCML._AC_SL1000_.jpg",
+    "https://m.media-amazon.com/images/I/41gTqIT0N0L._AC_SL1000_.jpg",
+    "https://m.media-amazon.com/images/I/31cSGTpOq9L._AC_.jpg"
+  ],
+  "videos": [],
+  "category": "Boormachines 750W-1000W",
+  "tags": [
+    "merk: makita",
+    "boormachines 750w-1000w"
+  ],
+  "amazonUrl": "https://amazon.nl/dp/B007SLHSJK/?tag=clickclickh0a-21",
+  "amazonASIN": "B007SLHSJK",
+  "affiliateId": "clickclickh0a-21",
+  "originalAmazonTitle": "Boormachine 13 mm, 750 W, 0-700 rpm",
+  "amazonPrice": "299,09€",
+  "amazonRating": 5.0,
+  "amazonReviewCount": 1,
+  "brand": "Merk: Makita",
+  "seo": {
+    "title": "",
+    "description": "",
+    "keywords": []
+  },
+  "reviews": {
+    "averageRating": 5.0,
+    "totalReviews": 1,
+    "breakdown": {
+      "5": 60,
+      "4": 25,
+      "3": 10,
+      "2": 3,
+      "1": 2
+    }
+  }
+}

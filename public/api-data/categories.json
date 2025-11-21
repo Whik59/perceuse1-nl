@@ -1,583 +1,407 @@
 [
   {
-    "slug": "par-type",
-    "name": "Par Type",
-    "categoryNameCanonical": "Par Type",
-    "description": "Choisissez votre perceuse en fonction de sa conception et de son mécanisme principal, adaptée à des tâches spécifiques.",
+    "slug": "op-type",
+    "name": "Op Type",
+    "categoryNameCanonical": "Op Type",
+    "description": "Vind de juiste boormachine op basis van het specifieke type, zoals accuboormachines voor mobiliteit of boorhamers voor zwaar werk.",
     "subcategories": [
       {
-        "slug": "perceuse-visseuse",
-        "name": "Perceuse Visseuse",
-        "categoryNameCanonical": "Perceuse Visseuse",
-        "description": "L'outil polyvalent par excellence pour percer et visser dans la plupart des matériaux."
+        "slug": "accuboormachines",
+        "name": "Accuboormachines",
+        "categoryNameCanonical": "Accuboormachines",
+        "description": "Draadloze boormachines die werken op een accu voor maximale bewegingsvrijheid. Ideaal voor klussen op diverse locaties."
       },
       {
-        "slug": "perceuse-a-percussion",
-        "name": "Perceuse à Percussion",
-        "categoryNameCanonical": "Perceuse à Percussion",
-        "description": "Idéale pour percer les matériaux durs comme la brique, le parpaing ou le béton léger."
+        "slug": "klopboormachines",
+        "name": "Klopboormachines",
+        "categoryNameCanonical": "Klopboormachines",
+        "description": "Boormachines met een klopfunctie voor het boren in hardere materialen zoals steen en metselwerk."
       },
       {
-        "slug": "perceuse-a-colonne",
-        "name": "Perceuse à Colonne",
-        "categoryNameCanonical": "Perceuse à Colonne",
-        "description": "Pour des perçages fixes, précis et en série, montée sur un établi ou au sol."
+        "slug": "boorhamers",
+        "name": "Boorhamers",
+        "categoryNameCanonical": "Boorhamers",
+        "description": "Krachtige boormachines met een pneumatisch hamermechanisme voor moeiteloos boren in beton en andere harde steensoorten."
       },
       {
-        "slug": "perceuse-d-angle",
-        "name": "Perceuse d'Angle",
-        "categoryNameCanonical": "Perceuse d'Angle",
-        "description": "Conçue pour atteindre les zones difficiles d'accès et les espaces restreints."
+        "slug": "schroefboormachines",
+        "name": "Schroefboormachines",
+        "categoryNameCanonical": "Schroefboormachines",
+        "description": "Gecombineerde machines voor zowel boren als schroeven, een essentieel gereedschap voor elke klusser."
       },
       {
-        "slug": "perforateur-burineur",
-        "name": "Perforateur Burineur",
-        "categoryNameCanonical": "Perforateur Burineur",
-        "description": "La solution la plus puissante pour percer le béton armé et pour les petits travaux de démolition."
+        "slug": "boormachines-op-netstroom",
+        "name": "Boormachines op Netstroom",
+        "categoryNameCanonical": "Boormachines op Netstroom",
+        "description": "Boormachines met een snoer voor continue, ononderbroken kracht, perfect voor langdurige en intensieve projecten."
       },
       {
-        "slug": "perceuse-magnetique",
-        "name": "Perceuse Magnétique",
-        "categoryNameCanonical": "Perceuse Magnétique",
-        "description": "Utilisée pour le perçage de précision sur des surfaces métalliques épaisses grâce à sa base aimantée."
+        "slug": "mini-boormachines",
+        "name": "Mini Boormachines",
+        "categoryNameCanonical": "Mini Boormachines",
+        "description": "Kleine en lichte boormachines voor precisiewerk, modelbouw en delicate klussen."
       },
       {
-        "slug": "perceuse-pneumatique",
-        "name": "Perceuse Pneumatique",
-        "categoryNameCanonical": "Perceuse Pneumatique",
-        "description": "Fonctionne à l'air comprimé, idéale pour les ateliers de mécanique et de carrosserie."
+        "slug": "compacte-boormachines",
+        "name": "Compacte Boormachines",
+        "categoryNameCanonical": "Compacte Boormachines",
+        "description": "Lichtgewicht en handzame boormachines, ideaal voor werken in krappe ruimtes of boven het hoofd."
       },
       {
-        "slug": "perceuse-de-precision",
-        "name": "Perceuse de Précision",
-        "categoryNameCanonical": "Perceuse de Précision",
-        "description": "Pour les travaux de modélisme, de bijouterie ou d'électronique demandant une grande finesse."
+        "slug": "kolomboormachines",
+        "name": "Kolomboormachines",
+        "categoryNameCanonical": "Kolomboormachines",
+        "description": "Stationaire boormachines voor uiterst precieze en haakse boorgaten, gemonteerd op een werkbank."
+      },
+      {
+        "slug": "slagschroevendraaiers",
+        "name": "Slagschroevendraaiers",
+        "categoryNameCanonical": "Slagschroevendraaiers",
+        "description": "Gereedschap gespecialiseerd in het snel en krachtig indraaien van lange schroeven en bouten."
       }
     ],
     "level": 0,
     "parentCategoryId": null
   },
   {
-    "slug": "perceuse-visseuse",
-    "name": "Perceuse Visseuse",
-    "categoryNameCanonical": "Perceuse Visseuse",
-    "description": "L'outil polyvalent par excellence pour percer et visser dans la plupart des matériaux.",
+    "slug": "accuboormachines",
+    "name": "Accuboormachines",
+    "categoryNameCanonical": "Accuboormachines",
+    "description": "Draadloze boormachines die werken op een accu voor maximale bewegingsvrijheid. Ideaal voor klussen op diverse locaties.",
     "level": 1
   },
   {
-    "slug": "perceuse-a-percussion",
-    "name": "Perceuse à Percussion",
-    "categoryNameCanonical": "Perceuse à Percussion",
-    "description": "Idéale pour percer les matériaux durs comme la brique, le parpaing ou le béton léger.",
+    "slug": "klopboormachines",
+    "name": "Klopboormachines",
+    "categoryNameCanonical": "Klopboormachines",
+    "description": "Boormachines met een klopfunctie voor het boren in hardere materialen zoals steen en metselwerk.",
     "level": 1
   },
   {
-    "slug": "perceuse-a-colonne",
-    "name": "Perceuse à Colonne",
-    "categoryNameCanonical": "Perceuse à Colonne",
-    "description": "Pour des perçages fixes, précis et en série, montée sur un établi ou au sol.",
+    "slug": "boorhamers",
+    "name": "Boorhamers",
+    "categoryNameCanonical": "Boorhamers",
+    "description": "Krachtige boormachines met een pneumatisch hamermechanisme voor moeiteloos boren in beton en andere harde steensoorten.",
     "level": 1
   },
   {
-    "slug": "perceuse-d-angle",
-    "name": "Perceuse d'Angle",
-    "categoryNameCanonical": "Perceuse d'Angle",
-    "description": "Conçue pour atteindre les zones difficiles d'accès et les espaces restreints.",
+    "slug": "schroefboormachines",
+    "name": "Schroefboormachines",
+    "categoryNameCanonical": "Schroefboormachines",
+    "description": "Gecombineerde machines voor zowel boren als schroeven, een essentieel gereedschap voor elke klusser.",
     "level": 1
   },
   {
-    "slug": "perforateur-burineur",
-    "name": "Perforateur Burineur",
-    "categoryNameCanonical": "Perforateur Burineur",
-    "description": "La solution la plus puissante pour percer le béton armé et pour les petits travaux de démolition.",
+    "slug": "boormachines-op-netstroom",
+    "name": "Boormachines op Netstroom",
+    "categoryNameCanonical": "Boormachines op Netstroom",
+    "description": "Boormachines met een snoer voor continue, ononderbroken kracht, perfect voor langdurige en intensieve projecten.",
     "level": 1
   },
   {
-    "slug": "perceuse-magnetique",
-    "name": "Perceuse Magnétique",
-    "categoryNameCanonical": "Perceuse Magnétique",
-    "description": "Utilisée pour le perçage de précision sur des surfaces métalliques épaisses grâce à sa base aimantée.",
+    "slug": "mini-boormachines",
+    "name": "Mini Boormachines",
+    "categoryNameCanonical": "Mini Boormachines",
+    "description": "Kleine en lichte boormachines voor precisiewerk, modelbouw en delicate klussen.",
     "level": 1
   },
   {
-    "slug": "perceuse-pneumatique",
-    "name": "Perceuse Pneumatique",
-    "categoryNameCanonical": "Perceuse Pneumatique",
-    "description": "Fonctionne à l'air comprimé, idéale pour les ateliers de mécanique et de carrosserie.",
+    "slug": "compacte-boormachines",
+    "name": "Compacte Boormachines",
+    "categoryNameCanonical": "Compacte Boormachines",
+    "description": "Lichtgewicht en handzame boormachines, ideaal voor werken in krappe ruimtes of boven het hoofd.",
     "level": 1
   },
   {
-    "slug": "perceuse-de-precision",
-    "name": "Perceuse de Précision",
-    "categoryNameCanonical": "Perceuse de Précision",
-    "description": "Pour les travaux de modélisme, de bijouterie ou d'électronique demandant une grande finesse.",
+    "slug": "kolomboormachines",
+    "name": "Kolomboormachines",
+    "categoryNameCanonical": "Kolomboormachines",
+    "description": "Stationaire boormachines voor uiterst precieze en haakse boorgaten, gemonteerd op een werkbank.",
     "level": 1
   },
   {
-    "slug": "par-marque",
-    "name": "Par Marque",
-    "categoryNameCanonical": "Par Marque",
-    "description": "Découvrez les perceuses de vos marques professionnelles et grand public préférées.",
+    "slug": "slagschroevendraaiers",
+    "name": "Slagschroevendraaiers",
+    "categoryNameCanonical": "Slagschroevendraaiers",
+    "description": "Gereedschap gespecialiseerd in het snel en krachtig indraaien van lange schroeven en bouten.",
+    "level": 1
+  },
+  {
+    "slug": "op-vermogen",
+    "name": "Op Vermogen",
+    "categoryNameCanonical": "Op Vermogen",
+    "description": "Selecteer een boormachine op basis van het vermogen, uitgedrukt in Volt (V) voor accumachines of Watt (W) voor machines op netstroom.",
     "subcategories": [
       {
-        "slug": "perceuse-bosch",
-        "name": "Perceuse Bosch",
-        "categoryNameCanonical": "Perceuse Bosch",
-        "description": "Explorez la gamme de perceuses Bosch, réputées pour leur fiabilité et leur innovation."
+        "slug": "boormachines-12v",
+        "name": "Boormachines 12V",
+        "categoryNameCanonical": "Boormachines 12V",
+        "description": "Compacte en lichte accumachines, ideaal voor lichtere schroef- en boorklussen in en rond het huis."
       },
       {
-        "slug": "perceuse-makita",
-        "name": "Perceuse Makita",
-        "categoryNameCanonical": "Perceuse Makita",
-        "description": "Trouvez la perceuse Makita adaptée à vos chantiers, connue pour sa robustesse et sa performance."
+        "slug": "boormachines-18v",
+        "name": "Boormachines 18V",
+        "categoryNameCanonical": "Boormachines 18V",
+        "description": "De meest populaire en veelzijdige klasse accumachines, perfect voor de meeste doe-het-zelf projecten."
       },
       {
-        "slug": "perceuse-dewalt",
-        "name": "Perceuse Dewalt",
-        "categoryNameCanonical": "Perceuse Dewalt",
-        "description": "Découvrez les perceuses Dewalt, garanties robustes pour les professionnels exigeants."
+        "slug": "boormachines-20v",
+        "name": "Boormachines 20V",
+        "categoryNameCanonical": "Boormachines 20V",
+        "description": "Krachtige accuboormachines die net iets meer vermogen bieden voor veeleisende klussen."
       },
       {
-        "slug": "perceuse-ryobi",
-        "name": "Perceuse Ryobi",
-        "categoryNameCanonical": "Perceuse Ryobi",
-        "description": "La sélection de perceuses Ryobi, idéales pour le bricolage avec le concept de batterie ONE+."
+        "slug": "boormachines-21v",
+        "name": "Boormachines 21V",
+        "categoryNameCanonical": "Boormachines 21V",
+        "description": "Accuboormachines met een hoog voltage voor zware toepassingen en langere werktijden."
       },
       {
-        "slug": "perceuse-milwaukee",
-        "name": "Perceuse Milwaukee",
-        "categoryNameCanonical": "Perceuse Milwaukee",
-        "description": "Optez pour la puissance et la durabilité des perceuses Milwaukee, conçues pour les conditions extrêmes."
+        "slug": "boormachines-36v",
+        "name": "Boormachines 36V",
+        "categoryNameCanonical": "Boormachines 36V",
+        "description": "Professionele accuboormachines met extreem veel kracht, vergelijkbaar met machines op netstroom."
       },
       {
-        "slug": "perceuse-hitachi",
-        "name": "Perceuse Hitachi",
-        "categoryNameCanonical": "Perceuse Hitachi",
-        "description": "Retrouvez les perceuses Hitachi (maintenant HiKOKI), reconnues pour leur technologie de pointe."
+        "slug": "boormachines-tot-750w",
+        "name": "Boormachines tot 750W",
+        "categoryNameCanonical": "Boormachines tot 750W",
+        "description": "Boormachines op netstroom voor algemeen gebruik, geschikt voor boren in hout, metaal en kunststof."
       },
       {
-        "slug": "perceuse-einhell",
-        "name": "Perceuse Einhell",
-        "categoryNameCanonical": "Perceuse Einhell",
-        "description": "Découvrez les outils Einhell, offrant un excellent rapport qualité-prix pour tous vos projets."
+        "slug": "boormachines-750w-1000w",
+        "name": "Boormachines 750W-1000W",
+        "categoryNameCanonical": "Boormachines 750W-1000W",
+        "description": "Krachtige boormachines op netstroom voor zwaardere klussen en het boren in hardere materialen."
       },
       {
-        "slug": "perceuse-black-decker",
-        "name": "Perceuse Black & Decker",
-        "categoryNameCanonical": "Perceuse Black & Decker",
-        "description": "Les perceuses Black & Decker, parfaites pour les tâches de bricolage quotidiennes à la maison."
+        "slug": "boormachines-boven-1000w",
+        "name": "Boormachines boven 1000W",
+        "categoryNameCanonical": "Boormachines boven 1000W",
+        "description": "De krachtigste boormachines op netstroom voor de meest veeleisende professionele toepassingen."
       }
     ],
     "level": 0,
     "parentCategoryId": null
   },
   {
-    "slug": "perceuse-bosch",
-    "name": "Perceuse Bosch",
-    "categoryNameCanonical": "Perceuse Bosch",
-    "description": "Explorez la gamme de perceuses Bosch, réputées pour leur fiabilité et leur innovation.",
+    "slug": "boormachines-12v",
+    "name": "Boormachines 12V",
+    "categoryNameCanonical": "Boormachines 12V",
+    "description": "Compacte en lichte accumachines, ideaal voor lichtere schroef- en boorklussen in en rond het huis.",
     "level": 1
   },
   {
-    "slug": "perceuse-makita",
-    "name": "Perceuse Makita",
-    "categoryNameCanonical": "Perceuse Makita",
-    "description": "Trouvez la perceuse Makita adaptée à vos chantiers, connue pour sa robustesse et sa performance.",
+    "slug": "boormachines-18v",
+    "name": "Boormachines 18V",
+    "categoryNameCanonical": "Boormachines 18V",
+    "description": "De meest populaire en veelzijdige klasse accumachines, perfect voor de meeste doe-het-zelf projecten.",
     "level": 1
   },
   {
-    "slug": "perceuse-dewalt",
-    "name": "Perceuse Dewalt",
-    "categoryNameCanonical": "Perceuse Dewalt",
-    "description": "Découvrez les perceuses Dewalt, garanties robustes pour les professionnels exigeants.",
+    "slug": "boormachines-20v",
+    "name": "Boormachines 20V",
+    "categoryNameCanonical": "Boormachines 20V",
+    "description": "Krachtige accuboormachines die net iets meer vermogen bieden voor veeleisende klussen.",
     "level": 1
   },
   {
-    "slug": "perceuse-ryobi",
-    "name": "Perceuse Ryobi",
-    "categoryNameCanonical": "Perceuse Ryobi",
-    "description": "La sélection de perceuses Ryobi, idéales pour le bricolage avec le concept de batterie ONE+.",
+    "slug": "boormachines-21v",
+    "name": "Boormachines 21V",
+    "categoryNameCanonical": "Boormachines 21V",
+    "description": "Accuboormachines met een hoog voltage voor zware toepassingen en langere werktijden.",
     "level": 1
   },
   {
-    "slug": "perceuse-milwaukee",
-    "name": "Perceuse Milwaukee",
-    "categoryNameCanonical": "Perceuse Milwaukee",
-    "description": "Optez pour la puissance et la durabilité des perceuses Milwaukee, conçues pour les conditions extrêmes.",
+    "slug": "boormachines-36v",
+    "name": "Boormachines 36V",
+    "categoryNameCanonical": "Boormachines 36V",
+    "description": "Professionele accuboormachines met extreem veel kracht, vergelijkbaar met machines op netstroom.",
     "level": 1
   },
   {
-    "slug": "perceuse-hitachi",
-    "name": "Perceuse Hitachi",
-    "categoryNameCanonical": "Perceuse Hitachi",
-    "description": "Retrouvez les perceuses Hitachi (maintenant HiKOKI), reconnues pour leur technologie de pointe.",
+    "slug": "boormachines-tot-750w",
+    "name": "Boormachines tot 750W",
+    "categoryNameCanonical": "Boormachines tot 750W",
+    "description": "Boormachines op netstroom voor algemeen gebruik, geschikt voor boren in hout, metaal en kunststof.",
     "level": 1
   },
   {
-    "slug": "perceuse-einhell",
-    "name": "Perceuse Einhell",
-    "categoryNameCanonical": "Perceuse Einhell",
-    "description": "Découvrez les outils Einhell, offrant un excellent rapport qualité-prix pour tous vos projets.",
+    "slug": "boormachines-750w-1000w",
+    "name": "Boormachines 750W-1000W",
+    "categoryNameCanonical": "Boormachines 750W-1000W",
+    "description": "Krachtige boormachines op netstroom voor zwaardere klussen en het boren in hardere materialen.",
     "level": 1
   },
   {
-    "slug": "perceuse-black-decker",
-    "name": "Perceuse Black & Decker",
-    "categoryNameCanonical": "Perceuse Black & Decker",
-    "description": "Les perceuses Black & Decker, parfaites pour les tâches de bricolage quotidiennes à la maison.",
+    "slug": "boormachines-boven-1000w",
+    "name": "Boormachines boven 1000W",
+    "categoryNameCanonical": "Boormachines boven 1000W",
+    "description": "De krachtigste boormachines op netstroom voor de meest veeleisende professionele toepassingen.",
     "level": 1
   },
   {
-    "slug": "par-alimentation",
-    "name": "Par Alimentation",
-    "categoryNameCanonical": "Par Alimentation",
-    "description": "Sélectionnez votre perceuse en fonction de sa source d'alimentation : sans fil pour la liberté, filaire pour la puissance continue.",
+    "slug": "op-materiaal",
+    "name": "Op Materiaal",
+    "categoryNameCanonical": "Op Materiaal",
+    "description": "Filter boormachines op basis van het materiaal waarin u voornamelijk zult boren, zoals beton, hout of metaal.",
     "subcategories": [
       {
-        "slug": "perceuse-sans-fil",
-        "name": "Perceuse Sans Fil",
-        "categoryNameCanonical": "Perceuse Sans Fil",
-        "description": "Profitez d'une liberté de mouvement totale avec notre sélection de perceuses sur batterie."
+        "slug": "boormachines-voor-beton",
+        "name": "Boormachines voor Beton",
+        "categoryNameCanonical": "Boormachines voor Beton",
+        "description": "Vind krachtige boorhamers en klopboormachines die speciaal ontworpen zijn voor het boren in beton."
       },
       {
-        "slug": "perceuse-filaire",
-        "name": "Perceuse Filaire",
-        "categoryNameCanonical": "Perceuse Filaire",
-        "description": "Pour une puissance maximale et une autonomie illimitée sur secteur."
+        "slug": "boormachines-voor-hout",
+        "name": "Boormachines voor Hout",
+        "categoryNameCanonical": "Boormachines voor Hout",
+        "description": "Selectie van (accu)boormachines ideaal voor nauwkeurig en snel boren in alle soorten hout."
       },
       {
-        "slug": "perceuse-12v",
-        "name": "Perceuse 12V",
-        "categoryNameCanonical": "Perceuse 12V",
-        "description": "Des modèles compacts et légers, parfaits pour les travaux d'assemblage et les accès difficiles."
+        "slug": "boormachines-voor-metaal",
+        "name": "Boormachines voor Metaal",
+        "categoryNameCanonical": "Boormachines voor Metaal",
+        "description": "Boormachines met een hoog koppel en instelbare snelheid, perfect voor het boren in staal, aluminium en andere metalen."
       },
       {
-        "slug": "perceuse-18v",
-        "name": "Perceuse 18V",
-        "categoryNameCanonical": "Perceuse 18V",
-        "description": "La tension la plus polyvalente, offrant un excellent compromis entre puissance et maniabilité."
+        "slug": "boormachines-voor-steen",
+        "name": "Boormachines voor Steen",
+        "categoryNameCanonical": "Boormachines voor Steen",
+        "description": "Klopboormachines en boorhamers geschikt voor het boren in diverse steensoorten, baksteen en metselwerk."
       },
       {
-        "slug": "perceuse-20v",
-        "name": "Perceuse 20V",
-        "categoryNameCanonical": "Perceuse 20V",
-        "description": "Pour plus de puissance et d'autonomie lors des travaux exigeants."
+        "slug": "diamantboormachines",
+        "name": "Diamantboormachines",
+        "categoryNameCanonical": "Diamantboormachines",
+        "description": "Gespecialiseerde boormachines die met diamantboren door de hardste materialen zoals gewapend beton en natuursteen boren."
       },
       {
-        "slug": "perceuse-36v",
-        "name": "Perceuse 36V",
-        "categoryNameCanonical": "Perceuse 36V",
-        "description": "La puissance des outils filaires dans un format sans fil, pour les applications les plus intensives."
+        "slug": "boormachines-voor-tegels",
+        "name": "Boormachines voor Tegels",
+        "categoryNameCanonical": "Boormachines voor Tegels",
+        "description": "Vind boormachines met een gevoelige snelheidsregeling voor het precies en zonder barsten boren in keramische tegels."
+      },
+      {
+        "slug": "universele-boormachines",
+        "name": "Universele Boormachines",
+        "categoryNameCanonical": "Universele Boormachines",
+        "description": "Allround boormachines die geschikt zijn voor een breed scala aan materialen en klussen in en om het huis."
       }
     ],
     "level": 0,
     "parentCategoryId": null
   },
   {
-    "slug": "perceuse-sans-fil",
-    "name": "Perceuse Sans Fil",
-    "categoryNameCanonical": "Perceuse Sans Fil",
-    "description": "Profitez d'une liberté de mouvement totale avec notre sélection de perceuses sur batterie.",
+    "slug": "boormachines-voor-beton",
+    "name": "Boormachines voor Beton",
+    "categoryNameCanonical": "Boormachines voor Beton",
+    "description": "Vind krachtige boorhamers en klopboormachines die speciaal ontworpen zijn voor het boren in beton.",
     "level": 1
   },
   {
-    "slug": "perceuse-filaire",
-    "name": "Perceuse Filaire",
-    "categoryNameCanonical": "Perceuse Filaire",
-    "description": "Pour une puissance maximale et une autonomie illimitée sur secteur.",
+    "slug": "boormachines-voor-hout",
+    "name": "Boormachines voor Hout",
+    "categoryNameCanonical": "Boormachines voor Hout",
+    "description": "Selectie van (accu)boormachines ideaal voor nauwkeurig en snel boren in alle soorten hout.",
     "level": 1
   },
   {
-    "slug": "perceuse-12v",
-    "name": "Perceuse 12V",
-    "categoryNameCanonical": "Perceuse 12V",
-    "description": "Des modèles compacts et légers, parfaits pour les travaux d'assemblage et les accès difficiles.",
+    "slug": "boormachines-voor-metaal",
+    "name": "Boormachines voor Metaal",
+    "categoryNameCanonical": "Boormachines voor Metaal",
+    "description": "Boormachines met een hoog koppel en instelbare snelheid, perfect voor het boren in staal, aluminium en andere metalen.",
     "level": 1
   },
   {
-    "slug": "perceuse-18v",
-    "name": "Perceuse 18V",
-    "categoryNameCanonical": "Perceuse 18V",
-    "description": "La tension la plus polyvalente, offrant un excellent compromis entre puissance et maniabilité.",
+    "slug": "boormachines-voor-steen",
+    "name": "Boormachines voor Steen",
+    "categoryNameCanonical": "Boormachines voor Steen",
+    "description": "Klopboormachines en boorhamers geschikt voor het boren in diverse steensoorten, baksteen en metselwerk.",
     "level": 1
   },
   {
-    "slug": "perceuse-20v",
-    "name": "Perceuse 20V",
-    "categoryNameCanonical": "Perceuse 20V",
-    "description": "Pour plus de puissance et d'autonomie lors des travaux exigeants.",
+    "slug": "diamantboormachines",
+    "name": "Diamantboormachines",
+    "categoryNameCanonical": "Diamantboormachines",
+    "description": "Gespecialiseerde boormachines die met diamantboren door de hardste materialen zoals gewapend beton en natuursteen boren.",
     "level": 1
   },
   {
-    "slug": "perceuse-36v",
-    "name": "Perceuse 36V",
-    "categoryNameCanonical": "Perceuse 36V",
-    "description": "La puissance des outils filaires dans un format sans fil, pour les applications les plus intensives.",
+    "slug": "boormachines-voor-tegels",
+    "name": "Boormachines voor Tegels",
+    "categoryNameCanonical": "Boormachines voor Tegels",
+    "description": "Vind boormachines met een gevoelige snelheidsregeling voor het precies en zonder barsten boren in keramische tegels.",
     "level": 1
   },
   {
-    "slug": "par-fonctionnalite",
-    "name": "Par Fonctionnalité",
-    "categoryNameCanonical": "Par Fonctionnalité",
-    "description": "Affinez votre recherche avec des fonctionnalités spécifiques qui améliorent la performance et le confort d'utilisation.",
+    "slug": "universele-boormachines",
+    "name": "Universele Boormachines",
+    "categoryNameCanonical": "Universele Boormachines",
+    "description": "Allround boormachines die geschikt zijn voor een breed scala aan materialen en klussen in en om het huis.",
+    "level": 1
+  },
+  {
+    "slug": "op-prijs",
+    "name": "Op Prijs",
+    "categoryNameCanonical": "Op Prijs",
+    "description": "Vind de beste boormachine die past binnen uw budget. Filter op specifieke prijsklassen.",
     "subcategories": [
       {
-        "slug": "perceuse-brushless",
-        "name": "Perceuse Brushless",
-        "categoryNameCanonical": "Perceuse Brushless",
-        "description": "Découvrez les perceuses avec moteur sans charbon pour plus de puissance, d'autonomie et de durabilité."
-      },
-      {
-        "slug": "perceuse-avec-eclairage-led",
-        "name": "Perceuse avec Éclairage LED",
-        "categoryNameCanonical": "Perceuse avec Éclairage LED",
-        "description": "Travaillez avec précision même dans les zones sombres grâce à l'éclairage LED intégré."
-      },
-      {
-        "slug": "perceuse-compacte-legere",
-        "name": "Perceuse Compacte et Légère",
-        "categoryNameCanonical": "Perceuse Compacte et Légère",
-        "description": "Des modèles maniables et ergonomiques pour un confort optimal lors des utilisations prolongées."
-      },
-      {
-        "slug": "perceuse-avec-mandrin-autoserrant",
-        "name": "Perceuse avec Mandrin Autoserrant",
-        "categoryNameCanonical": "Perceuse avec Mandrin Autoserrant",
-        "description": "Changez de foret ou d'embout rapidement et sans clé pour un gain de temps maximal."
-      },
-      {
-        "slug": "perceuse-avec-collecteur-poussiere",
-        "name": "Perceuse avec Collecteur de Poussière",
-        "categoryNameCanonical": "Perceuse avec Collecteur de Poussière",
-        "description": "Gardez votre espace de travail propre grâce aux systèmes d'aspiration de poussière intégrés."
-      },
-      {
-        "slug": "perceuse-a-vitesse-variable",
-        "name": "Perceuse à Vitesse Variable",
-        "categoryNameCanonical": "Perceuse à Vitesse Variable",
-        "description": "Contrôlez précisément la vitesse de rotation pour un démarrage en douceur et une adaptation parfaite au matériau."
-      }
-    ],
-    "level": 0,
-    "parentCategoryId": null
-  },
-  {
-    "slug": "perceuse-brushless",
-    "name": "Perceuse Brushless",
-    "categoryNameCanonical": "Perceuse Brushless",
-    "description": "Découvrez les perceuses avec moteur sans charbon pour plus de puissance, d'autonomie et de durabilité.",
-    "level": 1
-  },
-  {
-    "slug": "perceuse-avec-eclairage-led",
-    "name": "Perceuse avec Éclairage LED",
-    "categoryNameCanonical": "Perceuse avec Éclairage LED",
-    "description": "Travaillez avec précision même dans les zones sombres grâce à l'éclairage LED intégré.",
-    "level": 1
-  },
-  {
-    "slug": "perceuse-compacte-legere",
-    "name": "Perceuse Compacte et Légère",
-    "categoryNameCanonical": "Perceuse Compacte et Légère",
-    "description": "Des modèles maniables et ergonomiques pour un confort optimal lors des utilisations prolongées.",
-    "level": 1
-  },
-  {
-    "slug": "perceuse-avec-mandrin-autoserrant",
-    "name": "Perceuse avec Mandrin Autoserrant",
-    "categoryNameCanonical": "Perceuse avec Mandrin Autoserrant",
-    "description": "Changez de foret ou d'embout rapidement et sans clé pour un gain de temps maximal.",
-    "level": 1
-  },
-  {
-    "slug": "perceuse-avec-collecteur-poussiere",
-    "name": "Perceuse avec Collecteur de Poussière",
-    "categoryNameCanonical": "Perceuse avec Collecteur de Poussière",
-    "description": "Gardez votre espace de travail propre grâce aux systèmes d'aspiration de poussière intégrés.",
-    "level": 1
-  },
-  {
-    "slug": "perceuse-a-vitesse-variable",
-    "name": "Perceuse à Vitesse Variable",
-    "categoryNameCanonical": "Perceuse à Vitesse Variable",
-    "description": "Contrôlez précisément la vitesse de rotation pour un démarrage en douceur et une adaptation parfaite au matériau.",
-    "level": 1
-  },
-  {
-    "slug": "par-usage",
-    "name": "Par Usage",
-    "categoryNameCanonical": "Par Usage",
-    "description": "Trouvez la perceuse parfaitement adaptée à votre type de projet, qu'il soit professionnel ou domestique.",
-    "subcategories": [
-      {
-        "slug": "perceuse-professionnelle-chantier",
-        "name": "Perceuse Professionnelle / de Chantier",
-        "categoryNameCanonical": "Perceuse Professionnelle / de Chantier",
-        "description": "Des outils robustes, puissants et endurants conçus pour un usage intensif quotidien."
-      },
-      {
-        "slug": "perceuse-bricolage-domicile",
-        "name": "Perceuse pour Bricolage / Domicile",
-        "categoryNameCanonical": "Perceuse pour Bricolage / Domicile",
-        "description": "Des perceuses polyvalentes et faciles à utiliser pour tous vos projets de réparation et de décoration."
-      },
-      {
-        "slug": "perceuse-pour-beton",
-        "name": "Perceuse pour Béton",
-        "categoryNameCanonical": "Perceuse pour Béton",
-        "description": "Sélection de perceuses à percussion et perforateurs pour venir à bout des matériaux les plus durs."
-      },
-      {
-        "slug": "perceuse-pour-bois",
-        "name": "Perceuse pour Bois",
-        "categoryNameCanonical": "Perceuse pour Bois",
-        "description": "Des perceuses précises et maniables, idéales pour la menuiserie, l'ébénisterie et la charpenterie."
-      },
-      {
-        "slug": "perceuse-pour-metal",
-        "name": "Perceuse pour Métal",
-        "categoryNameCanonical": "Perceuse pour Métal",
-        "description": "Des modèles puissants avec un couple élevé pour percer l'acier, l'aluminium et autres métaux."
-      },
-      {
-        "slug": "perceuse-pour-carrelage",
-        "name": "Perceuse pour Carrelage",
-        "categoryNameCanonical": "Perceuse pour Carrelage",
-        "description": "Des outils à vitesse variable pour percer la faïence et le grès cérame sans les fissurer."
-      },
-      {
-        "slug": "perceuse-de-modelisme",
-        "name": "Perceuse de Modélisme et Artisanat",
-        "categoryNameCanonical": "Perceuse de Modélisme et Artisanat",
-        "description": "Mini-perceuses pour les travaux de haute précision sur maquettes, bijoux et petits objets."
-      },
-      {
-        "slug": "perceuse-jouet",
-        "name": "Perceuse Jouet pour Enfant",
-        "categoryNameCanonical": "Perceuse Jouet pour Enfant",
-        "description": "Initiez les plus jeunes au bricolage en toute sécurité avec des imitations réalistes et inoffensives."
-      }
-    ],
-    "level": 0,
-    "parentCategoryId": null
-  },
-  {
-    "slug": "perceuse-professionnelle-chantier",
-    "name": "Perceuse Professionnelle / de Chantier",
-    "categoryNameCanonical": "Perceuse Professionnelle / de Chantier",
-    "description": "Des outils robustes, puissants et endurants conçus pour un usage intensif quotidien.",
-    "level": 1
-  },
-  {
-    "slug": "perceuse-bricolage-domicile",
-    "name": "Perceuse pour Bricolage / Domicile",
-    "categoryNameCanonical": "Perceuse pour Bricolage / Domicile",
-    "description": "Des perceuses polyvalentes et faciles à utiliser pour tous vos projets de réparation et de décoration.",
-    "level": 1
-  },
-  {
-    "slug": "perceuse-pour-beton",
-    "name": "Perceuse pour Béton",
-    "categoryNameCanonical": "Perceuse pour Béton",
-    "description": "Sélection de perceuses à percussion et perforateurs pour venir à bout des matériaux les plus durs.",
-    "level": 1
-  },
-  {
-    "slug": "perceuse-pour-bois",
-    "name": "Perceuse pour Bois",
-    "categoryNameCanonical": "Perceuse pour Bois",
-    "description": "Des perceuses précises et maniables, idéales pour la menuiserie, l'ébénisterie et la charpenterie.",
-    "level": 1
-  },
-  {
-    "slug": "perceuse-pour-metal",
-    "name": "Perceuse pour Métal",
-    "categoryNameCanonical": "Perceuse pour Métal",
-    "description": "Des modèles puissants avec un couple élevé pour percer l'acier, l'aluminium et autres métaux.",
-    "level": 1
-  },
-  {
-    "slug": "perceuse-pour-carrelage",
-    "name": "Perceuse pour Carrelage",
-    "categoryNameCanonical": "Perceuse pour Carrelage",
-    "description": "Des outils à vitesse variable pour percer la faïence et le grès cérame sans les fissurer.",
-    "level": 1
-  },
-  {
-    "slug": "perceuse-de-modelisme",
-    "name": "Perceuse de Modélisme et Artisanat",
-    "categoryNameCanonical": "Perceuse de Modélisme et Artisanat",
-    "description": "Mini-perceuses pour les travaux de haute précision sur maquettes, bijoux et petits objets.",
-    "level": 1
-  },
-  {
-    "slug": "perceuse-jouet",
-    "name": "Perceuse Jouet pour Enfant",
-    "categoryNameCanonical": "Perceuse Jouet pour Enfant",
-    "description": "Initiez les plus jeunes au bricolage en toute sécurité avec des imitations réalistes et inoffensives.",
-    "level": 1
-  },
-  {
-    "slug": "par-prix",
-    "name": "Par Prix",
-    "categoryNameCanonical": "Par Prix",
-    "description": "Filtrez notre sélection de perceuses en fonction de votre budget, du modèle économique au haut de gamme.",
-    "subcategories": [
-      {
-        "slug": "perceuse-moins-de-50-euros",
-        "name": "Perceuse moins de 50€",
-        "categoryNameCanonical": "Perceuse moins de 50€",
-        "description": "Découvrez notre sélection de perceuses pour les petits budgets et les usages occasionnels.",
+        "slug": "boormachine-onder-de-50",
+        "name": "Boormachine onder de 50€",
+        "categoryNameCanonical": "Boormachine onder de 50€",
+        "description": "Betaalbare boormachines voor incidenteel gebruik en eenvoudige klussen.",
         "priceRange": {
           "lowPrice": 0,
           "highPrice": 5000
         }
       },
       {
-        "slug": "perceuse-entre-50-et-100-euros",
-        "name": "Perceuse entre 50€ et 100€",
-        "categoryNameCanonical": "Perceuse entre 50€ et 100€",
-        "description": "Trouvez des perceuses de qualité pour le bricolage régulier à un prix abordable.",
+        "slug": "boormachine-tussen-50-en-100",
+        "name": "Boormachine tussen 50€ en 100€",
+        "categoryNameCanonical": "Boormachine tussen 50€ en 100€",
+        "description": "Een uitstekende prijs-kwaliteitverhouding voor de regelmatige doe-het-zelver.",
         "priceRange": {
           "lowPrice": 5000,
           "highPrice": 10000
         }
       },
       {
-        "slug": "perceuse-entre-100-et-150-euros",
-        "name": "Perceuse entre 100€ et 150€",
-        "categoryNameCanonical": "Perceuse entre 100€ et 150€",
-        "description": "Explorez des modèles de marques reconnues offrant un excellent rapport performance/prix.",
+        "slug": "boormachine-tussen-100-en-150",
+        "name": "Boormachine tussen 100€ en 150€",
+        "categoryNameCanonical": "Boormachine tussen 100€ en 150€",
+        "description": "Hoogwaardige boormachines voor serieuze klussers, vaak inclusief accu en lader.",
         "priceRange": {
           "lowPrice": 10000,
           "highPrice": 15000
         }
       },
       {
-        "slug": "perceuse-entre-150-et-250-euros",
-        "name": "Perceuse entre 150€ et 250€",
-        "categoryNameCanonical": "Perceuse entre 150€ et 250€",
-        "description": "Une gamme de perceuses performantes et durables pour les bricoleurs avertis et les professionnels.",
+        "slug": "boormachine-tussen-150-en-250",
+        "name": "Boormachine tussen 150€ en 250€",
+        "categoryNameCanonical": "Boormachine tussen 150€ en 250€",
+        "description": "Semiprofessionele boormachines van topmerken met geavanceerde functies.",
         "priceRange": {
           "lowPrice": 15000,
           "highPrice": 25000
         }
       },
       {
-        "slug": "perceuse-entre-250-et-500-euros",
-        "name": "Perceuse entre 250€ et 500€",
-        "categoryNameCanonical": "Perceuse entre 250€ et 500€",
-        "description": "Accédez à des perceuses professionnelles haut de gamme, conçues pour un usage intensif.",
+        "slug": "boormachine-tussen-250-en-500",
+        "name": "Boormachine tussen 250€ en 500€",
+        "categoryNameCanonical": "Boormachine tussen 250€ en 500€",
+        "description": "Professionele boormachines en uitgebreide sets voor de veeleisende gebruiker.",
         "priceRange": {
           "lowPrice": 25000,
           "highPrice": 50000
         }
       },
       {
-        "slug": "perceuse-plus-de-500-euros",
-        "name": "Perceuse plus de 500€",
-        "categoryNameCanonical": "Perceuse plus de 500€",
-        "description": "Le meilleur de la technologie et de la puissance pour les applications les plus exigeantes.",
+        "slug": "boormachine-boven-de-500",
+        "name": "Boormachine boven de 500€",
+        "categoryNameCanonical": "Boormachine boven de 500€",
+        "description": "High-end, gespecialiseerde boormachines voor de zwaarste industriële toepassingen.",
         "priceRange": {
           "lowPrice": 50000,
           "highPrice": null
@@ -588,10 +412,10 @@
     "parentCategoryId": null
   },
   {
-    "slug": "perceuse-moins-de-50-euros",
-    "name": "Perceuse moins de 50€",
-    "categoryNameCanonical": "Perceuse moins de 50€",
-    "description": "Découvrez notre sélection de perceuses pour les petits budgets et les usages occasionnels.",
+    "slug": "boormachine-onder-de-50",
+    "name": "Boormachine onder de 50€",
+    "categoryNameCanonical": "Boormachine onder de 50€",
+    "description": "Betaalbare boormachines voor incidenteel gebruik en eenvoudige klussen.",
     "priceRange": {
       "lowPrice": 0,
       "highPrice": 5000
@@ -599,10 +423,10 @@
     "level": 1
   },
   {
-    "slug": "perceuse-entre-50-et-100-euros",
-    "name": "Perceuse entre 50€ et 100€",
-    "categoryNameCanonical": "Perceuse entre 50€ et 100€",
-    "description": "Trouvez des perceuses de qualité pour le bricolage régulier à un prix abordable.",
+    "slug": "boormachine-tussen-50-en-100",
+    "name": "Boormachine tussen 50€ en 100€",
+    "categoryNameCanonical": "Boormachine tussen 50€ en 100€",
+    "description": "Een uitstekende prijs-kwaliteitverhouding voor de regelmatige doe-het-zelver.",
     "priceRange": {
       "lowPrice": 5000,
       "highPrice": 10000
@@ -610,10 +434,10 @@
     "level": 1
   },
   {
-    "slug": "perceuse-entre-100-et-150-euros",
-    "name": "Perceuse entre 100€ et 150€",
-    "categoryNameCanonical": "Perceuse entre 100€ et 150€",
-    "description": "Explorez des modèles de marques reconnues offrant un excellent rapport performance/prix.",
+    "slug": "boormachine-tussen-100-en-150",
+    "name": "Boormachine tussen 100€ en 150€",
+    "categoryNameCanonical": "Boormachine tussen 100€ en 150€",
+    "description": "Hoogwaardige boormachines voor serieuze klussers, vaak inclusief accu en lader.",
     "priceRange": {
       "lowPrice": 10000,
       "highPrice": 15000
@@ -621,10 +445,10 @@
     "level": 1
   },
   {
-    "slug": "perceuse-entre-150-et-250-euros",
-    "name": "Perceuse entre 150€ et 250€",
-    "categoryNameCanonical": "Perceuse entre 150€ et 250€",
-    "description": "Une gamme de perceuses performantes et durables pour les bricoleurs avertis et les professionnels.",
+    "slug": "boormachine-tussen-150-en-250",
+    "name": "Boormachine tussen 150€ en 250€",
+    "categoryNameCanonical": "Boormachine tussen 150€ en 250€",
+    "description": "Semiprofessionele boormachines van topmerken met geavanceerde functies.",
     "priceRange": {
       "lowPrice": 15000,
       "highPrice": 25000
@@ -632,10 +456,10 @@
     "level": 1
   },
   {
-    "slug": "perceuse-entre-250-et-500-euros",
-    "name": "Perceuse entre 250€ et 500€",
-    "categoryNameCanonical": "Perceuse entre 250€ et 500€",
-    "description": "Accédez à des perceuses professionnelles haut de gamme, conçues pour un usage intensif.",
+    "slug": "boormachine-tussen-250-en-500",
+    "name": "Boormachine tussen 250€ en 500€",
+    "categoryNameCanonical": "Boormachine tussen 250€ en 500€",
+    "description": "Professionele boormachines en uitgebreide sets voor de veeleisende gebruiker.",
     "priceRange": {
       "lowPrice": 25000,
       "highPrice": 50000
@@ -643,10 +467,10 @@
     "level": 1
   },
   {
-    "slug": "perceuse-plus-de-500-euros",
-    "name": "Perceuse plus de 500€",
-    "categoryNameCanonical": "Perceuse plus de 500€",
-    "description": "Le meilleur de la technologie et de la puissance pour les applications les plus exigeantes.",
+    "slug": "boormachine-boven-de-500",
+    "name": "Boormachine boven de 500€",
+    "categoryNameCanonical": "Boormachine boven de 500€",
+    "description": "High-end, gespecialiseerde boormachines voor de zwaarste industriële toepassingen.",
     "priceRange": {
       "lowPrice": 50000,
       "highPrice": null
@@ -654,218 +478,602 @@
     "level": 1
   },
   {
-    "slug": "pieces-et-accessoires",
-    "name": "Pièces et Accessoires",
-    "categoryNameCanonical": "Pièces et Accessoires",
-    "description": "Équipez et entretenez votre outil avec notre large gamme de pièces et d'accessoires pour perceuses.",
+    "slug": "op-functionaliteit",
+    "name": "Op Functionaliteit",
+    "categoryNameCanonical": "Op Functionaliteit",
+    "description": "Kies uw boormachine op basis van specifieke kenmerken en meegeleverde extra's, zoals een koffer of SDS-boorkop.",
     "subcategories": [
       {
-        "slug": "batteries-pour-perceuse",
-        "name": "Batteries pour perceuse",
-        "categoryNameCanonical": "Batteries pour perceuse",
-        "description": "Trouvez des batteries supplémentaires ou de rechange pour ne jamais être à court d'énergie."
+        "slug": "boormachine-sets",
+        "name": "Boormachine Sets",
+        "categoryNameCanonical": "Boormachine Sets",
+        "description": "Complete sets met een boormachine, accu's, lader, koffer en vaak een uitgebreide accessoirekit."
       },
       {
-        "slug": "chargeurs-pour-perceuse",
-        "name": "Chargeurs pour perceuse",
-        "categoryNameCanonical": "Chargeurs pour perceuse",
-        "description": "Découvrez nos chargeurs standards et rapides pour toutes les marques de perceuses."
+        "slug": "boormachines-met-koffer",
+        "name": "Boormachines met Koffer",
+        "categoryNameCanonical": "Boormachines met Koffer",
+        "description": "Boormachines die geleverd worden in een stevige koffer voor eenvoudig opbergen en transporteren."
       },
       {
-        "slug": "forets-et-meches-pour-perceuse",
-        "name": "Forêts et Mèches pour perceuse",
-        "categoryNameCanonical": "Forêts et Mèches pour perceuse",
-        "description": "Un large choix de forêts et mèches pour percer le bois, le métal, le béton et d'autres matériaux."
+        "slug": "boormachines-met-slagfunctie",
+        "name": "Boormachines met Slagfunctie",
+        "categoryNameCanonical": "Boormachines met Slagfunctie",
+        "description": "Filter op boormachines die beschikken over een inschakelbare klop- of slagfunctie voor harde materialen."
       },
       {
-        "slug": "embouts-de-vissage-pour-perceuse",
-        "name": "Embouts de vissage pour perceuse",
-        "categoryNameCanonical": "Embouts de vissage pour perceuse",
-        "description": "Coffrets et embouts individuels (plats, cruciformes, Torx...) pour tous types de vis."
+        "slug": "boormachines-met-sds-plus",
+        "name": "Boormachines met SDS-plus",
+        "categoryNameCanonical": "Boormachines met SDS-plus",
+        "description": "Boorhamers met een SDS-plus boorkop voor snelle, gereedschapsloze boorwissels en optimale krachtoverbrenging."
       },
       {
-        "slug": "mandrins-pour-perceuse",
-        "name": "Mandrins pour perceuse",
-        "categoryNameCanonical": "Mandrins pour perceuse",
-        "description": "Remplacez votre mandrin usé avec nos modèles à clé ou autoserrants."
+        "slug": "boormachines-voor-polijsten",
+        "name": "Boormachines voor Polijsten",
+        "categoryNameCanonical": "Boormachines voor Polijsten",
+        "description": "Boormachines met variabele snelheid die ook geschikt zijn voor polijstwerkzaamheden met de juiste opzetstukken."
       },
       {
-        "slug": "scies-cloche-pour-perceuse",
-        "name": "Scies cloche pour perceuse",
-        "categoryNameCanonical": "Scies cloche pour perceuse",
-        "description": "Pour réaliser des perçages de grand diamètre dans le bois, le plâtre ou le métal."
+        "slug": "boormachines-met-mixer-opzetstuk",
+        "name": "Boormachines met Mixer Opzetstuk",
+        "categoryNameCanonical": "Boormachines met Mixer Opzetstuk",
+        "description": "Krachtige, langzaam draaiende boormachines geschikt voor het mengen van verf, cement of lijm."
       },
       {
-        "slug": "brosses-rotatives-pour-perceuse",
-        "name": "Brosses rotatives pour perceuse",
-        "categoryNameCanonical": "Brosses rotatives pour perceuse",
-        "description": "Pour décaper, nettoyer, polir ou poncer des surfaces avec votre perceuse."
+        "slug": "boormachines-met-stofafzuiging",
+        "name": "Boormachines met Stofafzuiging",
+        "categoryNameCanonical": "Boormachines met Stofafzuiging",
+        "description": "Vind boormachines met een geïntegreerde of optionele stofafzuiging voor een schone werkomgeving."
       },
       {
-        "slug": "supports-et-guides-pour-perceuse",
-        "name": "Supports et Guides pour perceuse",
-        "categoryNameCanonical": "Supports et Guides pour perceuse",
-        "description": "Transformez votre perceuse portative en perceuse à colonne pour plus de précision."
-      },
-      {
-        "slug": "coffrets-de-transport-pour-perceuse",
-        "name": "Coffrets de transport pour perceuse",
-        "categoryNameCanonical": "Coffrets de transport pour perceuse",
-        "description": "Protégez et transportez facilement votre perceuse et ses accessoires."
+        "slug": "boormachines-met-extra-accu",
+        "name": "Boormachines met Extra Accu",
+        "categoryNameCanonical": "Boormachines met Extra Accu",
+        "description": "Sets die geleverd worden met een tweede accu, zodat u altijd kunt doorwerken zonder onderbreking."
       }
     ],
     "level": 0,
     "parentCategoryId": null
   },
   {
-    "slug": "batteries-pour-perceuse",
-    "name": "Batteries pour perceuse",
-    "categoryNameCanonical": "Batteries pour perceuse",
-    "description": "Trouvez des batteries supplémentaires ou de rechange pour ne jamais être à court d'énergie.",
+    "slug": "boormachine-sets",
+    "name": "Boormachine Sets",
+    "categoryNameCanonical": "Boormachine Sets",
+    "description": "Complete sets met een boormachine, accu's, lader, koffer en vaak een uitgebreide accessoirekit.",
     "level": 1
   },
   {
-    "slug": "chargeurs-pour-perceuse",
-    "name": "Chargeurs pour perceuse",
-    "categoryNameCanonical": "Chargeurs pour perceuse",
-    "description": "Découvrez nos chargeurs standards et rapides pour toutes les marques de perceuses.",
+    "slug": "boormachines-met-koffer",
+    "name": "Boormachines met Koffer",
+    "categoryNameCanonical": "Boormachines met Koffer",
+    "description": "Boormachines die geleverd worden in een stevige koffer voor eenvoudig opbergen en transporteren.",
     "level": 1
   },
   {
-    "slug": "forets-et-meches-pour-perceuse",
-    "name": "Forêts et Mèches pour perceuse",
-    "categoryNameCanonical": "Forêts et Mèches pour perceuse",
-    "description": "Un large choix de forêts et mèches pour percer le bois, le métal, le béton et d'autres matériaux.",
+    "slug": "boormachines-met-slagfunctie",
+    "name": "Boormachines met Slagfunctie",
+    "categoryNameCanonical": "Boormachines met Slagfunctie",
+    "description": "Filter op boormachines die beschikken over een inschakelbare klop- of slagfunctie voor harde materialen.",
     "level": 1
   },
   {
-    "slug": "embouts-de-vissage-pour-perceuse",
-    "name": "Embouts de vissage pour perceuse",
-    "categoryNameCanonical": "Embouts de vissage pour perceuse",
-    "description": "Coffrets et embouts individuels (plats, cruciformes, Torx...) pour tous types de vis.",
+    "slug": "boormachines-met-sds-plus",
+    "name": "Boormachines met SDS-plus",
+    "categoryNameCanonical": "Boormachines met SDS-plus",
+    "description": "Boorhamers met een SDS-plus boorkop voor snelle, gereedschapsloze boorwissels en optimale krachtoverbrenging.",
     "level": 1
   },
   {
-    "slug": "mandrins-pour-perceuse",
-    "name": "Mandrins pour perceuse",
-    "categoryNameCanonical": "Mandrins pour perceuse",
-    "description": "Remplacez votre mandrin usé avec nos modèles à clé ou autoserrants.",
+    "slug": "boormachines-voor-polijsten",
+    "name": "Boormachines voor Polijsten",
+    "categoryNameCanonical": "Boormachines voor Polijsten",
+    "description": "Boormachines met variabele snelheid die ook geschikt zijn voor polijstwerkzaamheden met de juiste opzetstukken.",
     "level": 1
   },
   {
-    "slug": "scies-cloche-pour-perceuse",
-    "name": "Scies cloche pour perceuse",
-    "categoryNameCanonical": "Scies cloche pour perceuse",
-    "description": "Pour réaliser des perçages de grand diamètre dans le bois, le plâtre ou le métal.",
+    "slug": "boormachines-met-mixer-opzetstuk",
+    "name": "Boormachines met Mixer Opzetstuk",
+    "categoryNameCanonical": "Boormachines met Mixer Opzetstuk",
+    "description": "Krachtige, langzaam draaiende boormachines geschikt voor het mengen van verf, cement of lijm.",
     "level": 1
   },
   {
-    "slug": "brosses-rotatives-pour-perceuse",
-    "name": "Brosses rotatives pour perceuse",
-    "categoryNameCanonical": "Brosses rotatives pour perceuse",
-    "description": "Pour décaper, nettoyer, polir ou poncer des surfaces avec votre perceuse.",
+    "slug": "boormachines-met-stofafzuiging",
+    "name": "Boormachines met Stofafzuiging",
+    "categoryNameCanonical": "Boormachines met Stofafzuiging",
+    "description": "Vind boormachines met een geïntegreerde of optionele stofafzuiging voor een schone werkomgeving.",
     "level": 1
   },
   {
-    "slug": "supports-et-guides-pour-perceuse",
-    "name": "Supports et Guides pour perceuse",
-    "categoryNameCanonical": "Supports et Guides pour perceuse",
-    "description": "Transformez votre perceuse portative en perceuse à colonne pour plus de précision.",
+    "slug": "boormachines-met-extra-accu",
+    "name": "Boormachines met Extra Accu",
+    "categoryNameCanonical": "Boormachines met Extra Accu",
+    "description": "Sets die geleverd worden met een tweede accu, zodat u altijd kunt doorwerken zonder onderbreking.",
     "level": 1
   },
   {
-    "slug": "coffrets-de-transport-pour-perceuse",
-    "name": "Coffrets de transport pour perceuse",
-    "categoryNameCanonical": "Coffrets de transport pour perceuse",
-    "description": "Protégez et transportez facilement votre perceuse et ses accessoires.",
-    "level": 1
-  },
-  {
-    "slug": "par-style",
-    "name": "Par Style",
-    "categoryNameCanonical": "Par Style",
-    "description": "Sélectionnez votre perceuse par couleur, assortie à votre collection d'outils ou simplement selon vos préférences.",
+    "slug": "op-merk",
+    "name": "Op Merk",
+    "categoryNameCanonical": "Op Merk",
+    "description": "Zoek naar boormachines van uw favoriete en meest vertrouwde merken.",
     "subcategories": [
       {
-        "slug": "perceuse-noire",
-        "name": "Perceuse Noire",
-        "categoryNameCanonical": "Perceuse Noire",
-        "description": "Des modèles au design sobre et professionnel de couleur noire."
+        "slug": "makita-boormachines",
+        "name": "Makita Boormachines",
+        "categoryNameCanonical": "Makita Boormachines",
+        "description": "Ontdek het brede assortiment professionele en duurzame boormachines van Makita."
       },
       {
-        "slug": "perceuse-bleue",
-        "name": "Perceuse Bleue",
-        "categoryNameCanonical": "Perceuse Bleue",
-        "description": "Retrouvez les perceuses bleues, couleur emblématique de marques comme Bosch Professionnel."
+        "slug": "bosch-boormachines",
+        "name": "Bosch Boormachines",
+        "categoryNameCanonical": "Bosch Boormachines",
+        "description": "Vind betrouwbare Bosch boormachines, zowel uit de groene doe-het-zelf lijn als de blauwe Professional lijn."
       },
       {
-        "slug": "perceuse-jaune",
-        "name": "Perceuse Jaune",
-        "categoryNameCanonical": "Perceuse Jaune",
-        "description": "Optez pour le jaune vif, signature de la marque Dewalt."
+        "slug": "dewalt-boormachines",
+        "name": "DeWalt Boormachines",
+        "categoryNameCanonical": "DeWalt Boormachines",
+        "description": "Kies voor de robuuste en krachtige boormachines van DeWalt, gegarandeerd sterk voor de zwaarste klussen."
       },
       {
-        "slug": "perceuse-rouge",
-        "name": "Perceuse Rouge",
-        "categoryNameCanonical": "Perceuse Rouge",
-        "description": "La couleur rouge distinctive des outils haute performance comme Milwaukee ou Einhell."
+        "slug": "milwaukee-boormachines",
+        "name": "Milwaukee Boormachines",
+        "categoryNameCanonical": "Milwaukee Boormachines",
+        "description": "Ontdek de high-performance boormachines van Milwaukee, ontworpen voor de professionele vakman."
       },
       {
-        "slug": "perceuse-verte",
-        "name": "Perceuse Verte",
-        "categoryNameCanonical": "Perceuse Verte",
-        "description": "Choisissez le vert, associé aux gammes de bricolage de marques comme Ryobi ou Bosch."
+        "slug": "ryobi-boormachines",
+        "name": "Ryobi Boormachines",
+        "categoryNameCanonical": "Ryobi Boormachines",
+        "description": "Innovatieve en betaalbare boormachines, bekend van het ONE+ accusysteem."
       },
       {
-        "slug": "perceuse-or",
-        "name": "Perceuse Or",
-        "categoryNameCanonical": "Perceuse Or",
-        "description": "Découvrez des éditions limitées ou des modèles au design unique avec des touches dorées."
+        "slug": "lg-boormachines",
+        "name": "LG Boormachines",
+        "categoryNameCanonical": "LG Boormachines",
+        "description": "Vind boormachines van het merk LG."
+      },
+      {
+        "slug": "einhell-boormachines",
+        "name": "Einhell Boormachines",
+        "categoryNameCanonical": "Einhell Boormachines",
+        "description": "Boormachines met een uitstekende prijs-kwaliteitverhouding voor de doe-het-zelver."
+      },
+      {
+        "slug": "metabo-boormachines",
+        "name": "Metabo Boormachines",
+        "categoryNameCanonical": "Metabo Boormachines",
+        "description": "Duitse kwaliteit en betrouwbaarheid in een breed scala aan professionele boormachines."
+      },
+      {
+        "slug": "worx-boormachines",
+        "name": "Worx Boormachines",
+        "categoryNameCanonical": "Worx Boormachines",
+        "description": "Slim en innovatief gereedschap, inclusief boormachines die deel uitmaken van het PowerShare accuplatform."
+      },
+      {
+        "slug": "hikoki-boormachines",
+        "name": "Hikoki Boormachines",
+        "categoryNameCanonical": "Hikoki Boormachines",
+        "description": "Voorheen Hitachi, biedt Hikoki hoogwaardige en duurzame boormachines voor professionals."
       }
     ],
     "level": 0,
     "parentCategoryId": null
   },
   {
-    "slug": "perceuse-noire",
-    "name": "Perceuse Noire",
-    "categoryNameCanonical": "Perceuse Noire",
-    "description": "Des modèles au design sobre et professionnel de couleur noire.",
+    "slug": "makita-boormachines",
+    "name": "Makita Boormachines",
+    "categoryNameCanonical": "Makita Boormachines",
+    "description": "Ontdek het brede assortiment professionele en duurzame boormachines van Makita.",
     "level": 1
   },
   {
-    "slug": "perceuse-bleue",
-    "name": "Perceuse Bleue",
-    "categoryNameCanonical": "Perceuse Bleue",
-    "description": "Retrouvez les perceuses bleues, couleur emblématique de marques comme Bosch Professionnel.",
+    "slug": "bosch-boormachines",
+    "name": "Bosch Boormachines",
+    "categoryNameCanonical": "Bosch Boormachines",
+    "description": "Vind betrouwbare Bosch boormachines, zowel uit de groene doe-het-zelf lijn als de blauwe Professional lijn.",
     "level": 1
   },
   {
-    "slug": "perceuse-jaune",
-    "name": "Perceuse Jaune",
-    "categoryNameCanonical": "Perceuse Jaune",
-    "description": "Optez pour le jaune vif, signature de la marque Dewalt.",
+    "slug": "dewalt-boormachines",
+    "name": "DeWalt Boormachines",
+    "categoryNameCanonical": "DeWalt Boormachines",
+    "description": "Kies voor de robuuste en krachtige boormachines van DeWalt, gegarandeerd sterk voor de zwaarste klussen.",
     "level": 1
   },
   {
-    "slug": "perceuse-rouge",
-    "name": "Perceuse Rouge",
-    "categoryNameCanonical": "Perceuse Rouge",
-    "description": "La couleur rouge distinctive des outils haute performance comme Milwaukee ou Einhell.",
+    "slug": "milwaukee-boormachines",
+    "name": "Milwaukee Boormachines",
+    "categoryNameCanonical": "Milwaukee Boormachines",
+    "description": "Ontdek de high-performance boormachines van Milwaukee, ontworpen voor de professionele vakman.",
     "level": 1
   },
   {
-    "slug": "perceuse-verte",
-    "name": "Perceuse Verte",
-    "categoryNameCanonical": "Perceuse Verte",
-    "description": "Choisissez le vert, associé aux gammes de bricolage de marques comme Ryobi ou Bosch.",
+    "slug": "ryobi-boormachines",
+    "name": "Ryobi Boormachines",
+    "categoryNameCanonical": "Ryobi Boormachines",
+    "description": "Innovatieve en betaalbare boormachines, bekend van het ONE+ accusysteem.",
     "level": 1
   },
   {
-    "slug": "perceuse-or",
-    "name": "Perceuse Or",
-    "categoryNameCanonical": "Perceuse Or",
-    "description": "Découvrez des éditions limitées ou des modèles au design unique avec des touches dorées.",
+    "slug": "lg-boormachines",
+    "name": "LG Boormachines",
+    "categoryNameCanonical": "LG Boormachines",
+    "description": "Vind boormachines van het merk LG.",
+    "level": 1
+  },
+  {
+    "slug": "einhell-boormachines",
+    "name": "Einhell Boormachines",
+    "categoryNameCanonical": "Einhell Boormachines",
+    "description": "Boormachines met een uitstekende prijs-kwaliteitverhouding voor de doe-het-zelver.",
+    "level": 1
+  },
+  {
+    "slug": "metabo-boormachines",
+    "name": "Metabo Boormachines",
+    "categoryNameCanonical": "Metabo Boormachines",
+    "description": "Duitse kwaliteit en betrouwbaarheid in een breed scala aan professionele boormachines.",
+    "level": 1
+  },
+  {
+    "slug": "worx-boormachines",
+    "name": "Worx Boormachines",
+    "categoryNameCanonical": "Worx Boormachines",
+    "description": "Slim en innovatief gereedschap, inclusief boormachines die deel uitmaken van het PowerShare accuplatform.",
+    "level": 1
+  },
+  {
+    "slug": "hikoki-boormachines",
+    "name": "Hikoki Boormachines",
+    "categoryNameCanonical": "Hikoki Boormachines",
+    "description": "Voorheen Hitachi, biedt Hikoki hoogwaardige en duurzame boormachines voor professionals.",
+    "level": 1
+  },
+  {
+    "slug": "op-gebruik",
+    "name": "Op Gebruik",
+    "categoryNameCanonical": "Op Gebruik",
+    "description": "Vind de perfecte boormachine voor uw specifieke project of toepassing.",
+    "subcategories": [
+      {
+        "slug": "professionele-boormachines",
+        "name": "Professionele Boormachines",
+        "categoryNameCanonical": "Professionele Boormachines",
+        "description": "Robuuste en duurzame boormachines ontworpen voor dagelijks en intensief gebruik op de bouwplaats."
+      },
+      {
+        "slug": "boormachines-voor-thuisgebruik",
+        "name": "Boormachines voor Thuisgebruik",
+        "categoryNameCanonical": "Boormachines voor Thuisgebruik",
+        "description": "Veelzijdige en gebruiksvriendelijke boormachines voor alle gangbare klussen in en om het huis."
+      },
+      {
+        "slug": "boormachines-voor-modelbouw",
+        "name": "Boormachines voor Modelbouw",
+        "categoryNameCanonical": "Boormachines voor Modelbouw",
+        "description": "Precisieboormachines en multitools voor fijn en gedetailleerd werk in de modelbouw."
+      },
+      {
+        "slug": "boormachines-voor-in-de-badkamer",
+        "name": "Boormachines voor in de Badkamer",
+        "categoryNameCanonical": "Boormachines voor in de Badkamer",
+        "description": "Boormachines geschikt voor het boren in tegels en andere materialen die in badkamers worden gebruikt."
+      },
+      {
+        "slug": "boormachines-voor-vrouwen",
+        "name": "Boormachines voor Vrouwen",
+        "categoryNameCanonical": "Boormachines voor Vrouwen",
+        "description": "Lichtere, compacte en ergonomisch ontworpen boormachines die comfortabel in de hand liggen."
+      },
+      {
+        "slug": "speelgoed-boormachines",
+        "name": "Speelgoed Boormachines",
+        "categoryNameCanonical": "Speelgoed Boormachines",
+        "description": "Leuke en veilige speelgoedboormachines voor kinderen, vaak als onderdeel van een gereedschapsset."
+      },
+      {
+        "slug": "boormachines-voor-de-boot",
+        "name": "Boormachines voor de Boot",
+        "categoryNameCanonical": "Boormachines voor de Boot",
+        "description": "Compacte en draadloze boormachines die handig zijn voor onderhoud en reparaties aan boord van een boot."
+      },
+      {
+        "slug": "boormachines-voor-sieraden-maken",
+        "name": "Boormachines voor Sieraden Maken",
+        "categoryNameCanonical": "Boormachines voor Sieraden Maken",
+        "description": "Miniatuurboormachines en graveergereedschap voor het precieze werk bij het vervaardigen van sieraden."
+      }
+    ],
+    "level": 0,
+    "parentCategoryId": null
+  },
+  {
+    "slug": "professionele-boormachines",
+    "name": "Professionele Boormachines",
+    "categoryNameCanonical": "Professionele Boormachines",
+    "description": "Robuuste en duurzame boormachines ontworpen voor dagelijks en intensief gebruik op de bouwplaats.",
+    "level": 1
+  },
+  {
+    "slug": "boormachines-voor-thuisgebruik",
+    "name": "Boormachines voor Thuisgebruik",
+    "categoryNameCanonical": "Boormachines voor Thuisgebruik",
+    "description": "Veelzijdige en gebruiksvriendelijke boormachines voor alle gangbare klussen in en om het huis.",
+    "level": 1
+  },
+  {
+    "slug": "boormachines-voor-modelbouw",
+    "name": "Boormachines voor Modelbouw",
+    "categoryNameCanonical": "Boormachines voor Modelbouw",
+    "description": "Precisieboormachines en multitools voor fijn en gedetailleerd werk in de modelbouw.",
+    "level": 1
+  },
+  {
+    "slug": "boormachines-voor-in-de-badkamer",
+    "name": "Boormachines voor in de Badkamer",
+    "categoryNameCanonical": "Boormachines voor in de Badkamer",
+    "description": "Boormachines geschikt voor het boren in tegels en andere materialen die in badkamers worden gebruikt.",
+    "level": 1
+  },
+  {
+    "slug": "boormachines-voor-vrouwen",
+    "name": "Boormachines voor Vrouwen",
+    "categoryNameCanonical": "Boormachines voor Vrouwen",
+    "description": "Lichtere, compacte en ergonomisch ontworpen boormachines die comfortabel in de hand liggen.",
+    "level": 1
+  },
+  {
+    "slug": "speelgoed-boormachines",
+    "name": "Speelgoed Boormachines",
+    "categoryNameCanonical": "Speelgoed Boormachines",
+    "description": "Leuke en veilige speelgoedboormachines voor kinderen, vaak als onderdeel van een gereedschapsset.",
+    "level": 1
+  },
+  {
+    "slug": "boormachines-voor-de-boot",
+    "name": "Boormachines voor de Boot",
+    "categoryNameCanonical": "Boormachines voor de Boot",
+    "description": "Compacte en draadloze boormachines die handig zijn voor onderhoud en reparaties aan boord van een boot.",
+    "level": 1
+  },
+  {
+    "slug": "boormachines-voor-sieraden-maken",
+    "name": "Boormachines voor Sieraden Maken",
+    "categoryNameCanonical": "Boormachines voor Sieraden Maken",
+    "description": "Miniatuurboormachines en graveergereedschap voor het precieze werk bij het vervaardigen van sieraden.",
+    "level": 1
+  },
+  {
+    "slug": "onderdelen-en-accessoires",
+    "name": "Onderdelen en Accessoires",
+    "categoryNameCanonical": "Onderdelen en Accessoires",
+    "description": "Vind alle benodigde onderdelen en accessoires om het maximale uit uw boormachine te halen.",
+    "subcategories": [
+      {
+        "slug": "accus-voor-boormachine",
+        "name": "Accu's voor boormachine",
+        "categoryNameCanonical": "Accu's voor boormachine",
+        "description": "Vind losse of extra accu's voor uw draadloze boormachine, zodat u nooit zonder stroom zit."
+      },
+      {
+        "slug": "bitjes-en-bitsets-voor-boormachine",
+        "name": "Bitjes en Bitsets voor boormachine",
+        "categoryNameCanonical": "Bitjes en Bitsets voor boormachine",
+        "description": "Uitgebreide sets met allerlei soorten en maten schroefbitjes voor elke schroefklus."
+      },
+      {
+        "slug": "borensets-voor-boormachine",
+        "name": "Borensets voor boormachine",
+        "categoryNameCanonical": "Borensets voor boormachine",
+        "description": "Complete sets met hout-, metaal- en steenboren in diverse diameters."
+      },
+      {
+        "slug": "boorkoppen-voor-boormachine",
+        "name": "Boorkoppen voor boormachine",
+        "categoryNameCanonical": "Boorkoppen voor boormachine",
+        "description": "Vervangende snelspanboorkoppen, tandkransboorkoppen en SDS-adapters."
+      },
+      {
+        "slug": "doppensets-voor-boormachine",
+        "name": "Doppensets voor boormachine",
+        "categoryNameCanonical": "Doppensets voor boormachine",
+        "description": "Sets met krachtdoppen voor het vast- en losdraaien van bouten en moeren met uw boormachine."
+      },
+      {
+        "slug": "borstels-voor-boormachine",
+        "name": "Borstels voor boormachine",
+        "categoryNameCanonical": "Borstels voor boormachine",
+        "description": "Opzetborstels in diverse vormen en materialen voor reinigen, ontroesten of polijsten."
+      },
+      {
+        "slug": "houders-en-holsters-voor-boormachine",
+        "name": "Houders en Holsters voor boormachine",
+        "categoryNameCanonical": "Houders en Holsters voor boormachine",
+        "description": "Handige holsters, riemclips en houders om uw boormachine altijd binnen handbereik te hebben."
+      },
+      {
+        "slug": "koffers-en-tassen-voor-boormachine",
+        "name": "Koffers en Tassen voor boormachine",
+        "categoryNameCanonical": "Koffers en Tassen voor boormachine",
+        "description": "Stevige opbergkoffers en gereedschapstassen voor het veilig vervoeren van uw boormachine en accessoires."
+      },
+      {
+        "slug": "standaarden-en-geleiders-voor-boormachine",
+        "name": "Standaarden en Geleiders voor boormachine",
+        "categoryNameCanonical": "Standaarden en Geleiders voor boormachine",
+        "description": "Boorstandaarden en geleiders voor het maken van perfect haakse en precieze boorgaten."
+      },
+      {
+        "slug": "ophangsystemen-voor-boormachine",
+        "name": "Ophangsystemen voor boormachine",
+        "categoryNameCanonical": "Ophangsystemen voor boormachine",
+        "description": "Muurbeugels en opbergsystemen om uw boormachine netjes op te hangen in de werkplaats."
+      },
+      {
+        "slug": "polijstpads-voor-boormachine",
+        "name": "Polijstpads voor boormachine",
+        "categoryNameCanonical": "Polijstpads voor boormachine",
+        "description": "Sponzen, pads en polijstvachten om uw boormachine om te toveren tot een polijstmachine."
+      },
+      {
+        "slug": "schuuraccessoires-voor-boormachine",
+        "name": "Schuuraccessoires voor boormachine",
+        "categoryNameCanonical": "Schuuraccessoires voor boormachine",
+        "description": "Schuurschijven, lamellenschijven en andere opzetstukken voor schuurwerkzaamheden."
+      },
+      {
+        "slug": "verlengstukken-voor-boormachine",
+        "name": "Verlengstukken voor boormachine",
+        "categoryNameCanonical": "Verlengstukken voor boormachine",
+        "description": "Flexibele en starre verlengstukken om moeilijk bereikbare plaatsen te kunnen boren of schroeven."
+      },
+      {
+        "slug": "adapters-voor-boormachine",
+        "name": "Adapters voor boormachine",
+        "categoryNameCanonical": "Adapters voor boormachine",
+        "description": "Adapters om bijvoorbeeld doppen, haakse opzetstukken of andere accessoires te gebruiken."
+      },
+      {
+        "slug": "stofafzuiging-voor-boormachine",
+        "name": "Stofafzuiging voor boormachine",
+        "categoryNameCanonical": "Stofafzuiging voor boormachine",
+        "description": "Opzetstukken voor stofafzuiging die aangesloten kunnen worden op een stofzuiger voor een schone werkplek."
+      },
+      {
+        "slug": "handgrepen-voor-boormachine",
+        "name": "Handgrepen voor boormachine",
+        "categoryNameCanonical": "Handgrepen voor boormachine",
+        "description": "Extra of vervangende zijhandgrepen voor meer controle en stabiliteit tijdens het boren."
+      },
+      {
+        "slug": "schakelaars-voor-boormachine",
+        "name": "Schakelaars voor boormachine",
+        "categoryNameCanonical": "Schakelaars voor boormachine",
+        "description": "Vervangende aan/uit-schakelaars en snelheidsregelaars voor de reparatie van uw boormachine."
+      }
+    ],
+    "level": 0,
+    "parentCategoryId": null
+  },
+  {
+    "slug": "accus-voor-boormachine",
+    "name": "Accu's voor boormachine",
+    "categoryNameCanonical": "Accu's voor boormachine",
+    "description": "Vind losse of extra accu's voor uw draadloze boormachine, zodat u nooit zonder stroom zit.",
+    "level": 1
+  },
+  {
+    "slug": "bitjes-en-bitsets-voor-boormachine",
+    "name": "Bitjes en Bitsets voor boormachine",
+    "categoryNameCanonical": "Bitjes en Bitsets voor boormachine",
+    "description": "Uitgebreide sets met allerlei soorten en maten schroefbitjes voor elke schroefklus.",
+    "level": 1
+  },
+  {
+    "slug": "borensets-voor-boormachine",
+    "name": "Borensets voor boormachine",
+    "categoryNameCanonical": "Borensets voor boormachine",
+    "description": "Complete sets met hout-, metaal- en steenboren in diverse diameters.",
+    "level": 1
+  },
+  {
+    "slug": "boorkoppen-voor-boormachine",
+    "name": "Boorkoppen voor boormachine",
+    "categoryNameCanonical": "Boorkoppen voor boormachine",
+    "description": "Vervangende snelspanboorkoppen, tandkransboorkoppen en SDS-adapters.",
+    "level": 1
+  },
+  {
+    "slug": "doppensets-voor-boormachine",
+    "name": "Doppensets voor boormachine",
+    "categoryNameCanonical": "Doppensets voor boormachine",
+    "description": "Sets met krachtdoppen voor het vast- en losdraaien van bouten en moeren met uw boormachine.",
+    "level": 1
+  },
+  {
+    "slug": "borstels-voor-boormachine",
+    "name": "Borstels voor boormachine",
+    "categoryNameCanonical": "Borstels voor boormachine",
+    "description": "Opzetborstels in diverse vormen en materialen voor reinigen, ontroesten of polijsten.",
+    "level": 1
+  },
+  {
+    "slug": "houders-en-holsters-voor-boormachine",
+    "name": "Houders en Holsters voor boormachine",
+    "categoryNameCanonical": "Houders en Holsters voor boormachine",
+    "description": "Handige holsters, riemclips en houders om uw boormachine altijd binnen handbereik te hebben.",
+    "level": 1
+  },
+  {
+    "slug": "koffers-en-tassen-voor-boormachine",
+    "name": "Koffers en Tassen voor boormachine",
+    "categoryNameCanonical": "Koffers en Tassen voor boormachine",
+    "description": "Stevige opbergkoffers en gereedschapstassen voor het veilig vervoeren van uw boormachine en accessoires.",
+    "level": 1
+  },
+  {
+    "slug": "standaarden-en-geleiders-voor-boormachine",
+    "name": "Standaarden en Geleiders voor boormachine",
+    "categoryNameCanonical": "Standaarden en Geleiders voor boormachine",
+    "description": "Boorstandaarden en geleiders voor het maken van perfect haakse en precieze boorgaten.",
+    "level": 1
+  },
+  {
+    "slug": "ophangsystemen-voor-boormachine",
+    "name": "Ophangsystemen voor boormachine",
+    "categoryNameCanonical": "Ophangsystemen voor boormachine",
+    "description": "Muurbeugels en opbergsystemen om uw boormachine netjes op te hangen in de werkplaats.",
+    "level": 1
+  },
+  {
+    "slug": "polijstpads-voor-boormachine",
+    "name": "Polijstpads voor boormachine",
+    "categoryNameCanonical": "Polijstpads voor boormachine",
+    "description": "Sponzen, pads en polijstvachten om uw boormachine om te toveren tot een polijstmachine.",
+    "level": 1
+  },
+  {
+    "slug": "schuuraccessoires-voor-boormachine",
+    "name": "Schuuraccessoires voor boormachine",
+    "categoryNameCanonical": "Schuuraccessoires voor boormachine",
+    "description": "Schuurschijven, lamellenschijven en andere opzetstukken voor schuurwerkzaamheden.",
+    "level": 1
+  },
+  {
+    "slug": "verlengstukken-voor-boormachine",
+    "name": "Verlengstukken voor boormachine",
+    "categoryNameCanonical": "Verlengstukken voor boormachine",
+    "description": "Flexibele en starre verlengstukken om moeilijk bereikbare plaatsen te kunnen boren of schroeven.",
+    "level": 1
+  },
+  {
+    "slug": "adapters-voor-boormachine",
+    "name": "Adapters voor boormachine",
+    "categoryNameCanonical": "Adapters voor boormachine",
+    "description": "Adapters om bijvoorbeeld doppen, haakse opzetstukken of andere accessoires te gebruiken.",
+    "level": 1
+  },
+  {
+    "slug": "stofafzuiging-voor-boormachine",
+    "name": "Stofafzuiging voor boormachine",
+    "categoryNameCanonical": "Stofafzuiging voor boormachine",
+    "description": "Opzetstukken voor stofafzuiging die aangesloten kunnen worden op een stofzuiger voor een schone werkplek.",
+    "level": 1
+  },
+  {
+    "slug": "handgrepen-voor-boormachine",
+    "name": "Handgrepen voor boormachine",
+    "categoryNameCanonical": "Handgrepen voor boormachine",
+    "description": "Extra of vervangende zijhandgrepen voor meer controle en stabiliteit tijdens het boren.",
+    "level": 1
+  },
+  {
+    "slug": "schakelaars-voor-boormachine",
+    "name": "Schakelaars voor boormachine",
+    "categoryNameCanonical": "Schakelaars voor boormachine",
+    "description": "Vervangende aan/uit-schakelaars en snelheidsregelaars voor de reparatie van uw boormachine.",
     "level": 1
   }
 ]

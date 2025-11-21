@@ -1,0 +1,46 @@
+{
+  "productId": "B09JSS4QXP",
+  "name": "Nog slechts 1 op voorraad.",
+  "slug": "nog-slechts-1-op-voorraad",
+  "description": "",
+  "shortDescription": "Nog slechts 1 op voorraad.",
+  "price": "10,03",
+  "compareAtPrice": 11,
+  "images": [
+    "https://m.media-amazon.com/images/I/61kfIMpJvVL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/61aZlTBejiL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/71q2FkRca-L._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/61JXvJG4cxL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/71+lYZwL0XL._AC_SL1500_.jpg"
+  ],
+  "videos": [],
+  "category": "Schroefboormachines",
+  "tags": [
+    "merk: sourcing map",
+    "schroefboormachines"
+  ],
+  "amazonUrl": "https://amazon.nl/dp/B09JSS4QXP/?tag=clickclickh0a-21",
+  "amazonASIN": "B09JSS4QXP",
+  "affiliateId": "clickclickh0a-21",
+  "originalAmazonTitle": "Nog slechts 1 op voorraad.",
+  "amazonPrice": "10,03€",
+  "amazonRating": 5.0,
+  "amazonReviewCount": 1,
+  "brand": "Merk: sourcing map",
+  "seo": {
+    "title": "",
+    "description": "",
+    "keywords": []
+  },
+  "reviews": {
+    "averageRating": 5.0,
+    "totalReviews": 1,
+    "breakdown": {
+      "5": 60,
+      "4": 25,
+      "3": 10,
+      "2": 3,
+      "1": 2
+    }
+  }
+}

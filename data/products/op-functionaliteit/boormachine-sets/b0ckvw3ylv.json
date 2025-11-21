@@ -1,0 +1,46 @@
+{
+  "productId": "B0CKVW3YLV",
+  "name": "Voor pakjesavond bezorgd",
+  "slug": "voor-pakjesavond-bezorgd",
+  "description": "",
+  "shortDescription": "Voor pakjesavond bezorgd",
+  "price": "6,93",
+  "compareAtPrice": 7,
+  "images": [
+    "https://m.media-amazon.com/images/I/511RpdbLQVL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/612tvCfD75L._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/71XvzGtASXL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/61j9-e3zXsL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/51KRUE1Lp9L._AC_SL1500_.jpg"
+  ],
+  "videos": [],
+  "category": "Boormachine Sets",
+  "tags": [
+    "merk: cocud",
+    "boormachine sets"
+  ],
+  "amazonUrl": "https://amazon.nl/dp/B0CKVW3YLV/?tag=clickclickh0a-21",
+  "amazonASIN": "B0CKVW3YLV",
+  "affiliateId": "clickclickh0a-21",
+  "originalAmazonTitle": "Voor pakjesavond bezorgd",
+  "amazonPrice": "6,93€",
+  "amazonRating": 0,
+  "amazonReviewCount": 0,
+  "brand": "Merk: CoCud",
+  "seo": {
+    "title": "",
+    "description": "",
+    "keywords": []
+  },
+  "reviews": {
+    "averageRating": 0,
+    "totalReviews": 0,
+    "breakdown": {
+      "5": 60,
+      "4": 25,
+      "3": 10,
+      "2": 3,
+      "1": 2
+    }
+  }
+}

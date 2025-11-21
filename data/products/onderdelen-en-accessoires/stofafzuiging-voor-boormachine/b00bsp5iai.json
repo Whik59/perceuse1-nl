@@ -1,0 +1,46 @@
+{
+  "productId": "B00BSP5IAI",
+  "name": "Bosch Stofafzuiging voor PMF 190E/PMF 250CES Multi-Tools",
+  "slug": "bosch-stofafzuiging-voor-pmf-190epmf-250ces-multi-",
+  "description": "",
+  "shortDescription": "Bosch Stofafzuiging voor PMF 190E/PMF 250CES Multi-Tools",
+  "price": "14,86",
+  "compareAtPrice": 17,
+  "images": [
+    "https://m.media-amazon.com/images/I/31lvnJSZQmL._AC_SL1007_.jpg",
+    "https://m.media-amazon.com/images/I/218LHy6zROL._AC_.jpg",
+    "https://m.media-amazon.com/images/I/317Ha2X+qYL._AC_.jpg",
+    "https://m.media-amazon.com/images/I/51zix+0xVQL._AC_.jpg",
+    "https://m.media-amazon.com/images/I/51Yc0JFJ7EL._AC_.jpg"
+  ],
+  "videos": [],
+  "category": "Stofafzuiging voor boormachine",
+  "tags": [
+    "merk: bosch",
+    "stofafzuiging voor boormachine"
+  ],
+  "amazonUrl": "https://amazon.nl/dp/B00BSP5IAI/?tag=clickclickh0a-21",
+  "amazonASIN": "B00BSP5IAI",
+  "affiliateId": "clickclickh0a-21",
+  "originalAmazonTitle": "Bosch Stofafzuiging voor PMF 190E/PMF 250CES Multi-Tools",
+  "amazonPrice": "14,86€",
+  "amazonRating": 4.1,
+  "amazonReviewCount": 208,
+  "brand": "Merk: Bosch",
+  "seo": {
+    "title": "",
+    "description": "",
+    "keywords": []
+  },
+  "reviews": {
+    "averageRating": 4.1,
+    "totalReviews": 208,
+    "breakdown": {
+      "5": 60,
+      "4": 25,
+      "3": 10,
+      "2": 3,
+      "1": 2
+    }
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "productId": "B06XCK191N",
+  "name": "STANLEY Hoes voor boormachines",
+  "slug": "stanley-hoes-voor-boormachines",
+  "description": "SPECIALIST IN GEREEDSCHAP VOOR PROFESSIONALS",
+  "shortDescription": "STANLEY Hoes voor boormachines",
+  "price": "26,56",
+  "compareAtPrice": 30,
+  "images": [
+    "https://m.media-amazon.com/images/I/71wDQxaLInL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/81DGGyFOWZS._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/71unWUjc9hL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/813Vfh1ne4L._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/31H0rj2jpnL._AC_.jpg"
+  ],
+  "videos": [],
+  "category": "Houders en Holsters voor boormachine",
+  "tags": [
+    "merk: stanley",
+    "houders en holsters voor boormachine"
+  ],
+  "amazonUrl": "https://amazon.nl/dp/B06XCK191N/?tag=clickclickh0a-21",
+  "amazonASIN": "B06XCK191N",
+  "affiliateId": "clickclickh0a-21",
+  "originalAmazonTitle": "STANLEY Hoes voor boormachines",
+  "amazonPrice": "26,56€",
+  "amazonRating": 4.5,
+  "amazonReviewCount": 807,
+  "brand": "Merk: Stanley",
+  "seo": {
+    "title": "",
+    "description": "",
+    "keywords": []
+  },
+  "reviews": {
+    "averageRating": 4.5,
+    "totalReviews": 807,
+    "breakdown": {
+      "5": 60,
+      "4": 25,
+      "3": 10,
+      "2": 3,
+      "1": 2
+    }
+  }
+}

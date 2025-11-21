@@ -1,0 +1,46 @@
+{
+  "productId": "B07JJ81P6C",
+  "name": "Voor pakjesavond bezorgd",
+  "slug": "voor-pakjesavond-bezorgd",
+  "description": "Stroomverbruik: 1.100 W | Energie per schot: 7,1 J (EPTA) | Stationair toerental 620 tpm | Slagwerk bij volle belasting 2.800 slagen/min | Boren beton Ø 40 mm",
+  "shortDescription": "Voor pakjesavond bezorgd",
+  "price": "263,49",
+  "compareAtPrice": 303,
+  "images": [
+    "https://m.media-amazon.com/images/I/614cOZhSv8L._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/81cGnD287QL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/81-uViyFIML._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/71e3028yKeL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/61ARARQ7lSL._AC_SL1500_.jpg"
+  ],
+  "videos": [],
+  "category": "Hikoki Boormachines",
+  "tags": [
+    "merk: hikoki",
+    "hikoki boormachines"
+  ],
+  "amazonUrl": "https://amazon.nl/dp/B07JJ81P6C/?tag=clickclickh0a-21",
+  "amazonASIN": "B07JJ81P6C",
+  "affiliateId": "clickclickh0a-21",
+  "originalAmazonTitle": "Voor pakjesavond bezorgd",
+  "amazonPrice": "263,49€",
+  "amazonRating": 4.5,
+  "amazonReviewCount": 187,
+  "brand": "Merk: HIKOKI",
+  "seo": {
+    "title": "",
+    "description": "",
+    "keywords": []
+  },
+  "reviews": {
+    "averageRating": 4.5,
+    "totalReviews": 187,
+    "breakdown": {
+      "5": 60,
+      "4": 25,
+      "3": 10,
+      "2": 3,
+      "1": 2
+    }
+  }
+}

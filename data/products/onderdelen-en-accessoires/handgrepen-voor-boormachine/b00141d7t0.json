@@ -1,0 +1,46 @@
+{
+  "productId": "B00141D7T0",
+  "name": "Bosch Professional 2602025102 Extra handgreep voor slagboormachines",
+  "slug": "bosch-professional-2602025102-extra-handgreep-voor",
+  "description": "Compatibel met klopboormachines.",
+  "shortDescription": "Bosch Professional 2602025102 Extra handgreep voor slagboormachines",
+  "price": "9,64",
+  "compareAtPrice": 11,
+  "images": [
+    "https://m.media-amazon.com/images/I/51l7Hek5ZEL._AC_SL1000_.jpg",
+    "https://m.media-amazon.com/images/I/51s8EJkaCrL._AC_SL1000_.jpg",
+    "https://m.media-amazon.com/images/I/41fDZZtjRJL._AC_SL1000_.jpg",
+    "https://m.media-amazon.com/images/I/41J4R3nhOqL._AC_.jpg",
+    "https://m.media-amazon.com/images/I/41XqAKeMB1L._AC_.jpg"
+  ],
+  "videos": [],
+  "category": "Handgrepen voor boormachine",
+  "tags": [
+    "merk: bosch",
+    "handgrepen voor boormachine"
+  ],
+  "amazonUrl": "https://amazon.nl/dp/B00141D7T0/?tag=clickclickh0a-21",
+  "amazonASIN": "B00141D7T0",
+  "affiliateId": "clickclickh0a-21",
+  "originalAmazonTitle": "Bosch Professional 2602025102 Extra handgreep voor slagboormachines",
+  "amazonPrice": "9,64€",
+  "amazonRating": 4.5,
+  "amazonReviewCount": 64,
+  "brand": "Merk: Bosch",
+  "seo": {
+    "title": "",
+    "description": "",
+    "keywords": []
+  },
+  "reviews": {
+    "averageRating": 4.5,
+    "totalReviews": 64,
+    "breakdown": {
+      "5": 60,
+      "4": 25,
+      "3": 10,
+      "2": 3,
+      "1": 2
+    }
+  }
+}

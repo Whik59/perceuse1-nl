@@ -1,0 +1,42 @@
+{
+  "productId": "B0F5VBTLXK",
+  "name": "Voor pakjesavond bezorgd",
+  "slug": "voor-pakjesavond-bezorgd",
+  "description": "",
+  "shortDescription": "Voor pakjesavond bezorgd",
+  "price": "14,99",
+  "compareAtPrice": 17,
+  "images": [
+    "https://m.media-amazon.com/images/I/81InFyr5OGL._AC_UL320_.jpg"
+  ],
+  "videos": [],
+  "category": "Boormachine onder de 50€",
+  "tags": [
+    "merk: delaesi",
+    "boormachine onder de 50€"
+  ],
+  "amazonUrl": "https://amazon.nl/dp/B0F5VBTLXK/?tag=clickclickh0a-21",
+  "amazonASIN": "B0F5VBTLXK",
+  "affiliateId": "clickclickh0a-21",
+  "originalAmazonTitle": "Voor pakjesavond bezorgd",
+  "amazonPrice": "14,99€",
+  "amazonRating": 4.0,
+  "amazonReviewCount": 5,
+  "brand": "Merk: DELAESI",
+  "seo": {
+    "title": "",
+    "description": "",
+    "keywords": []
+  },
+  "reviews": {
+    "averageRating": 4.0,
+    "totalReviews": 5,
+    "breakdown": {
+      "5": 60,
+      "4": 25,
+      "3": 10,
+      "2": 3,
+      "1": 2
+    }
+  }
+}

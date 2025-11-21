@@ -1,0 +1,46 @@
+{
+  "productId": "B07GXH4Y3X",
+  "name": "Prijs, productpagina",
+  "slug": "prijs-productpagina",
+  "description": "Nauwkeurige boorpunt voor boorgaten in lichte tot middelvaste grond | Hoge stabiliteit en een lange levensduur, ook onder de zwaarste gebruiksomstandigheden | Betere boorcapaciteit door zeer goede vormgeving | Booropzetstuk van hoogwaardig staal",
+  "shortDescription": "Prijs, productpagina",
+  "price": "39,90",
+  "compareAtPrice": 45,
+  "images": [
+    "https://m.media-amazon.com/images/I/61Nuped0T2L._SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/71ZMVJkqOIL._SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/71TOVaTgA-L._SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/61RLt1nZfcL._SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/81pT4U3PiYL._SL1500_.jpg"
+  ],
+  "videos": [],
+  "category": "Kolomboormachines",
+  "tags": [
+    "merk: werhe",
+    "kolomboormachines"
+  ],
+  "amazonUrl": "https://amazon.nl/dp/B07GXH4Y3X/?tag=clickclickh0a-21",
+  "amazonASIN": "B07GXH4Y3X",
+  "affiliateId": "clickclickh0a-21",
+  "originalAmazonTitle": "Prijs, productpagina",
+  "amazonPrice": "39,90€",
+  "amazonRating": 4.1,
+  "amazonReviewCount": 56,
+  "brand": "Merk: WERHE",
+  "seo": {
+    "title": "",
+    "description": "",
+    "keywords": []
+  },
+  "reviews": {
+    "averageRating": 4.1,
+    "totalReviews": 56,
+    "breakdown": {
+      "5": 60,
+      "4": 25,
+      "3": 10,
+      "2": 3,
+      "1": 2
+    }
+  }
+}

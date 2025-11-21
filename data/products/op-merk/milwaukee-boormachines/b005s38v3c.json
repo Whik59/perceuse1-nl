@@ -1,0 +1,42 @@
+{
+  "productId": "B005S38V3C",
+  "name": "Milwaukee haakse boormachine, C18RAD-0, Rosso",
+  "slug": "milwaukee-haakse-boormachine-c18rad-0-rosso",
+  "description": "Elektronische koppeling met 12 instellingen | DPM overbelastingsbeveiliging",
+  "shortDescription": "Milwaukee haakse boormachine, C18RAD-0, Rosso",
+  "price": "142,34",
+  "compareAtPrice": 163,
+  "images": [
+    "https://m.media-amazon.com/images/I/31TbGcdoRUL._AC_UL320_.jpg"
+  ],
+  "videos": [],
+  "category": "Milwaukee Boormachines",
+  "tags": [
+    "merk: milwaukee",
+    "milwaukee boormachines"
+  ],
+  "amazonUrl": "https://amazon.nl/dp/B005S38V3C/?tag=clickclickh0a-21",
+  "amazonASIN": "B005S38V3C",
+  "affiliateId": "clickclickh0a-21",
+  "originalAmazonTitle": "Milwaukee haakse boormachine, C18RAD-0, Rosso",
+  "amazonPrice": "142,34€",
+  "amazonRating": 4.5,
+  "amazonReviewCount": 285,
+  "brand": "Merk: Milwaukee",
+  "seo": {
+    "title": "",
+    "description": "",
+    "keywords": []
+  },
+  "reviews": {
+    "averageRating": 4.5,
+    "totalReviews": 285,
+    "breakdown": {
+      "5": 60,
+      "4": 25,
+      "3": 10,
+      "2": 3,
+      "1": 2
+    }
+  }
+}

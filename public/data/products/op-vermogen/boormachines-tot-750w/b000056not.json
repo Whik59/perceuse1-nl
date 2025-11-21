@@ -1,0 +1,43 @@
+{
+  "productId": "B000056NOT",
+  "name": "Makita DP4003 boormachine 750 W",
+  "slug": "makita-dp4003-boormachine-750-w",
+  "description": "Voor het boren in harde materialen zoals staal, gietijzer en hardhout. | Hoog draaimoment voor constante boorvoortgang. | Behuizing van gegoten aluminium. | Drievoudig vertaalde 1-versnellingsbak | Extra handgreep 360° verstelbaar.",
+  "shortDescription": "Makita DP4003 boormachine 750 W",
+  "price": "215,90",
+  "compareAtPrice": 248,
+  "images": [
+    "https://m.media-amazon.com/images/I/71UXUeSGa9L._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/41eYLFeMg6L._AC_.jpg"
+  ],
+  "videos": [],
+  "category": "Boormachines tot 750W",
+  "tags": [
+    "merk: makita",
+    "boormachines tot 750w"
+  ],
+  "amazonUrl": "https://amazon.nl/dp/B000056NOT/?tag=clickclickh0a-21",
+  "amazonASIN": "B000056NOT",
+  "affiliateId": "clickclickh0a-21",
+  "originalAmazonTitle": "Makita DP4003 boormachine 750 W",
+  "amazonPrice": "215,90€",
+  "amazonRating": 3.9,
+  "amazonReviewCount": 17,
+  "brand": "Merk: Makita",
+  "seo": {
+    "title": "",
+    "description": "",
+    "keywords": []
+  },
+  "reviews": {
+    "averageRating": 3.9,
+    "totalReviews": 17,
+    "breakdown": {
+      "5": 60,
+      "4": 25,
+      "3": 10,
+      "2": 3,
+      "1": 2
+    }
+  }
+}

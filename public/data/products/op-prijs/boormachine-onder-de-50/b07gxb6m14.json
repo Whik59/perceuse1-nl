@@ -1,0 +1,42 @@
+{
+  "productId": "B07GXB6M14",
+  "name": "Opties bekijken",
+  "slug": "opties-bekijken",
+  "description": "Nauwkeurige boorpunt voor boren in lichte tot middelvaste grond | Hoge stabiliteit en een lange levensduur, ook onder de zwaarste gebruiksomstandigheden | Betere boorprestaties door zeer goede vormgeving",
+  "shortDescription": "Opties bekijken",
+  "price": "29,93",
+  "compareAtPrice": 34,
+  "images": [
+    "https://m.media-amazon.com/images/I/51rVjc0r+WL._AC_UL320_.jpg"
+  ],
+  "videos": [],
+  "category": "Boormachine onder de 50€",
+  "tags": [
+    "merk: werhe",
+    "boormachine onder de 50€"
+  ],
+  "amazonUrl": "https://amazon.nl/dp/B07GXB6M14/?tag=clickclickh0a-21",
+  "amazonASIN": "B07GXB6M14",
+  "affiliateId": "clickclickh0a-21",
+  "originalAmazonTitle": "Opties bekijken",
+  "amazonPrice": "29,93€",
+  "amazonRating": 4.3,
+  "amazonReviewCount": 79,
+  "brand": "Merk: WERHE",
+  "seo": {
+    "title": "",
+    "description": "",
+    "keywords": []
+  },
+  "reviews": {
+    "averageRating": 4.3,
+    "totalReviews": 79,
+    "breakdown": {
+      "5": 60,
+      "4": 25,
+      "3": 10,
+      "2": 3,
+      "1": 2
+    }
+  }
+}

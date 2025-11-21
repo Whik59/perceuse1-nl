@@ -1,483 +1,234 @@
 {
   "categoryId": 38,
-  "categoryNameCanonical": "Perceuse pour Métal",
-  "slug": "par-usage/perceuse-pour-metal",
-  "parentCategoryId": 33,
+  "categoryNameCanonical": "Boormachines met Slagfunctie",
+  "slug": "op-functionaliteit/boormachines-met-slagfunctie",
+  "parentCategoryId": 35,
   "level": 1,
-  "description": "Découvrez notre gamme de perceuses pour métal. Maîtrisez vos projets de perçage dans l'acier, l'inox et plus. Fiabilité, robustesse et performance au rendez-vous. Achetez la vôtre ! ✅",
-  "content": "<div>\n    <h2>Maîtrisez le Perçage du Métal avec une Précision Inégalée</h2>\n    <p>Pour tout professionnel ou bricoleur averti, une <strong>perceuse pour métal</strong> est indispensable. Conçue spécifiquement pour affronter la robustesse de matériaux comme l'acier, l'inox, l'aluminium ou d'autres alliages, cette foreuse métal garantit des perçages nets, précis et sans effort excessif. Oubliez les déceptions des outils génériques ; une perceuse dédiée au métal offre la puissance et la stabilité requises pour transformer vos projets les plus ambitieux en réalité. Que vous recherchiez la <em>meilleure perceuse pour métal</em> pour un usage intensif ou un modèle polyvalent, cet équipement est votre allié pour des résultats impeccables.</p>\n\n    <h3>Pourquoi Choisir une Perceuse Spécifique pour le Métal ?</h3>\n    <p>Le perçage du métal demande des caractéristiques bien particulières que les perceuses classiques ne peuvent offrir. Une perceuse pour métal est optimisée pour :</p>\n    <ul>\n        <li><strong>Puissance et Couple Élevés :</strong> Indispensable pour traverser les métaux les plus durs sans forcer ni endommager le moteur.</li>\n        <li><strong>Contrôle de Vitesse Précis :</strong> Permet d'adapter la vitesse au type de métal (acier, fonte, inox) et au diamètre du foret, évitant la surchauffe.</li>\n        <li><strong>Mandrin Robuste et Stable :</strong> Assure un maintien parfait du foret, réduisant les vibrations et augmentant la précision lors du perçage du métal.</li>\n        <li><strong>Refroidissement Efficace :</strong> Un moteur conçu pour résister aux contraintes thermiques générées par le travail sur métal.</li>\n    </ul>\n    <p>Investir dans une <em>perceuse pour métal professionnelle</em>, c'est choisir la performance et la durabilité pour tous vos travaux exigeants sur l'acier, l'inox ou le laiton.</p>\n\n    <h3>Caractéristiques Essentielles d'une Foreuse Métal Performante</h3>\n    <p>Lors du <em>choix d'une perceuse métal</em>, plusieurs aspects techniques sont à considérer pour garantir une efficacité maximale :</p>\n    <ul>\n        <li><strong>Puissance Moteur :</strong> Pour le perçage de métaux épais, privilégiez des modèles avec au moins 700W (filaire) ou 18V (sans fil).</li>\n        <li><strong>Variateur de Vitesse Électronique :</strong> Crucial pour un ajustement fin, évitant l'échauffement excessif du métal et du foret.</li>\n        <li><strong>Fonction Percussion Désactivable :</strong> Non utilisée pour le métal, mais utile pour d'autres matériaux. Assurez-vous qu'elle puisse être désactivée.</li>\n        <li><strong>Ergonomie et Poids :</strong> Une bonne prise en main et un poids équilibré sont essentiels pour la précision et le confort lors de longues sessions de perçage d'acier ou d'inox.</li>\n    </ul>\n    <p>Une <em>perceuse pour métal sans fil</em> offre une liberté de mouvement appréciable, tandis qu'un modèle filaire garantit une puissance constante pour les tâches les plus lourdes.</p>\n\n    <h3>Conseils pour un Perçage du Métal Réussi</h3>\n    <p>Optimiser l'utilisation de votre outil de perçage métal passe par de bonnes pratiques :</p>\n    <ol>\n        <li><strong>Choisir le Bon Foret :</strong> Utilisez impérativement des forets HSS (acier rapide), HSS-Co (cobalt) pour l'acier inoxydable, ou carbure pour les métaux très durs. C'est la clé d'un <em>perçage métal efficace</em>.</li>\n        <li><strong>Marquer le Point de Perçage :</strong> Utilisez un pointeau pour éviter que le foret ne glisse au début.</li>\n        <li><strong>Vitesse Adaptée :</strong> Les métaux durs se percent à basse vitesse, les métaux tendres à vitesse plus élevée.</li>\n        <li><strong>Lubrification :</strong> Appliquez toujours de l'huile de coupe pour réduire la friction, la chaleur et prolonger la vie du foret et de votre perceuse.</li>\n        <li><strong>Pression Constante :</strong> Exercez une pression ferme mais non excessive pour laisser le foret faire son travail.</li>\n    </ol>\n    <p>Ces astuces vous aideront à obtenir des résultats professionnels avec votre perceuse pour métal, que vous réalisiez un petit projet ou un <em>gros perçage métal</em>.</p>\n\n    <h3>Filaire ou Sans Fil : Quelle Perceuse pour Métal Choisir ?</h3>\n    <p>Le dilemme entre filaire et <em>perceuse portative métal</em> sans fil est fréquent. Les modèles filaires offrent une puissance continue, idéals pour les travaux intensifs et les gros diamètres en atelier. Les perceuses sans fil, grâce aux batteries Li-Ion, rivalisent désormais en couple et autonomie pour la plupart des applications. Votre choix dépendra de la nature et de la fréquence de vos travaux sur métal.</p>\n\n    <h3>Sources Externes</h3>\n    <ul>\n        <li><a href=\"https://www.bricoleurmalin.com/guide-percer-metal.html\" target=\"_blank\" rel=\"noopener noreferrer\">Guide Complet du Perçage Métal (Bricoleur Malin)</a> - Un guide détaillé pour comprendre les techniques et outils essentiels au perçage de divers types de métaux.</li>\n        <li><a href=\"https://www.choisirsaperceuse.fr/comparatif-avis-perceuses-a-percussion/\" target=\"_blank\" rel=\"noopener noreferrer\">Comparatif et Avis Perceuses à Percussion (Choisir sa perceuse)</a> - Analyse et recommandations pour choisir la meilleure perceuse adaptée aux travaux exigeants, y compris le perçage des métaux.</li>\n    </ul>\n</div>",
+  "description": "Ontdek de beste boormachines met slagfunctie voor moeiteloos boren in steen, beton en meer. Verbeter jouw klusresultaten met precisie en kracht. Koop nu! ✅",
+  "content": "<div>\n    <h2>Ontdek de Kracht van Boormachines met Slagfunctie voor Elk Project</h2>\n    <p>Bent u op zoek naar een veelzijdig gereedschap dat u helpt bij de meest uitdagende boorklussen? Dan is een <strong>boormachine met slagfunctie</strong> precies wat u nodig heeft. Deze krachtige machines zijn speciaal ontworpen om moeiteloos te boren in harde materialen zoals steen, beton en metselwerk, waar een gewone boormachine al snel zijn grenzen bereikt. Of u nu een doorgewinterde professional bent of een enthousiaste doe-het-zelver, de juiste <strong>slagboormachine</strong> kan het verschil maken in de efficiëntie en kwaliteit van uw werk. Overweegt u een <strong>slagboormachine kopen</strong>? Wij helpen u graag bij het maken van de beste keuze.</p>\n\n    <h3>Waarom Kiezen voor een Boormachine met Slagfunctie?</h3>\n    <p>De unieke combinatie van een roterende en kloppende beweging maakt de boormachine met slagfunctie een onmisbaar gereedschap. Deze slagbeweging, die duizenden keren per minuut kan plaatsvinden, zorgt ervoor dat de boor het harde oppervlak effectief verbrijzelt, terwijl de rotatie het materiaal afvoert. Dit resulteert in:</p>\n    <ul>\n        <li><strong>Ongeëvenaarde Kracht:</strong> Specifiek ontworpen voor <strong>boormachine beton boren</strong> en andere robuuste materialen. De <strong>krachtige boormachine slagfunctie</strong> overwint de weerstand die andere boormachines niet aankunnen.</li>\n        <li><strong>Veelzijdigheid:</strong> De slagfunctie is in de meeste gevallen uitschakelbaar. Hierdoor functioneert de machine ook als een reguliere boormachine voor boren in hout, metaal en kunststof, wat deze machines extreem flexibel maakt voor diverse taken.</li>\n        <li><strong>Tijdsbesparing:</strong> Door de efficiëntie van de slagfunctie werkt u sneller en met minder inspanning, vooral bij grotere projecten of meerdere gaten in harde muren.</li>\n    </ul>\n    <p>Voor wie op zoek is naar de <strong>beste slagboormachine</strong>, is het cruciaal om te begrijpen hoe deze machines werken en welke voordelen ze bieden ten opzichte van traditionele boormachines. De toevoeging van een mechanische slag maakt deze machines veel geschikter voor bijvoorbeeld de montage van planken aan een bakstenen muur of het plaatsen van kozijnen.</p>\n\n    <h3>Essentiële Kenmerken van een Goede Slagboormachine</h3>\n    <p>Bij het selecteren van een <strong>boormachine met slagfunctie</strong> zijn er diverse specificaties om op te letten. Deze bepalen de prestaties, duurzaamheid en het gebruikersgemak:</p>\n    <ul>\n        <li><strong>Vermogen (Watt):</strong> Een hoger wattage duidt meestal op meer kracht, wat essentieel is voor zwaardere boorklussen.</li>\n        <li><strong>Slagfrequentie:</strong> Hoe hoger de slagfrequentie, hoe sneller de boor door harde materialen dringt. Dit is een belangrijke indicator voor een <strong>professionele slagboormachine</strong>.</li>\n        <li><strong>Koppel:</strong> Het koppel, gemeten in Nm (Newtonmeter), bepaalt de draaikracht van de boormachine. Een hoog koppel is belangrijk voor schroefwerk en boren in taaie materialen.</li>\n        <li><strong>Boorkop:</strong> Kies tussen een snelspanboorkop voor snelle boorwissels of een SDS-boorkop voor maximale krachtoverdracht bij boorhamers (sommige slagboormachines hebben dit ook, maar minder gebruikelijk dan bij boorhamers).</li>\n        <li><strong>Ergonomie en Gewicht:</strong> Een goed uitgebalanceerde machine met comfortabele grip vermindert vermoeidheid, vooral bij langdurig gebruik. Een <strong>draadloze boormachine slagfunctie</strong> biedt extra bewegingsvrijheid.</li>\n        <li><strong>Variabele Snelheid:</strong> Hiermee kunt u de snelheid aanpassen aan het materiaal en de boor, wat zorgt voor meer controle en preciezer werk.</li>\n    </ul>\n    <p>Het vergelijken van de <strong>boormachine slagfunctie prijs</strong> met de geboden functionaliteiten helpt u de meest waardevolle aankoop te doen. Er zijn uitstekende opties voor elk budget en elke behoefte.</p>\n\n    <h3>Tips voor Optimaal Gebruik van Uw Slagboormachine</h3>\n    <p>Om het maximale uit uw gereedschap te halen en veilige resultaten te garanderen, volgen hier enkele belangrijke tips:</p>\n    <ul>\n        <li><strong>Juiste Boor:</strong> Gebruik altijd speciale steenboren of betonboren wanneer u de slagfunctie inschakelt. Deze boren zijn ontworpen om de mechanische impact te weerstaan. De <strong>slagboormachine voor steen</strong> vereist specifieke boren.</li>\n        <li><strong>Veiligheid Voorop:</strong> Draag altijd een veiligheidsbril, gehoorbescherming en handschoenen. Controleer bovendien de aanwezigheid van leidingen in de muur voordat u begint met boren.</li>\n        <li><strong>Goede Techniek:</strong> Laat de machine het werk doen. Oefen lichte, constante druk uit en laat de slagfunctie zijn werk doen. Forceer de boor niet.</li>\n        <li><strong>Onderhoud:</strong> Houd uw <strong>slagboormachine</strong> schoon en vrij van stof. Dit verlengt de levensduur en garandeert optimale prestaties. Raadpleeg de handleiding voor specifiek onderhoud van uw model.</li>\n    </ul>\n    <p>Met de juiste kennis en aanpak wordt elke klus een succes. Of u nu geïnteresseerd bent in <strong>reviews boormachines met slagfunctie</strong> of meer wilt weten over de <strong>slagboormachine functies</strong>, een goede voorbereiding is het halve werk.</p>\n\n    <h3>Veelgestelde Vragen over Boormachines met Slagfunctie</h3>\n    <p>Hieronder vindt u antwoorden op de meest gestelde vragen over boormachines met slagfunctie, om u verder te informeren over dit onmisbare gereedschap.</p>\n\n    <h3>Externe bronnen</h3>\n    <ul>\n        <li><a href=\"https://nl.wikipedia.org/wiki/Boormachine\" target=\"_blank\" rel=\"noopener noreferrer\">Wikipedia: Boormachine</a> - Algemene informatie over boormachines, inclusief de slagfunctie.</li>\n        <li><a href=\"https://www.klustips.nl/gereedschap/slagboormachine-vs-boorhamer\" target=\"_blank\" rel=\"noopener noreferrer\">Klustips.nl: Slagboormachine vs. Boorhamer</a> - Gedetailleerd artikel over de verschillen en toepassingen.</li>\n    </ul>\n</div>",
   "seo": {
-    "title": "Perceuse pour Métal : Précision & Puissance Inégalées",
-    "description": "Découvrez notre gamme de perceuses pour métal. Maîtrisez vos projets de perçage dans l'acier, l'inox et plus. Fiabilité, robustesse et performance au rendez-vous. Achetez la vôtre ! ✅",
+    "title": "Krachtige Boormachines met Slagfunctie | Perfect voor Elk Project",
+    "description": "Ontdek de beste boormachines met slagfunctie voor moeiteloos boren in steen, beton en meer. Verbeter jouw klusresultaten met precisie en kracht. Koop nu! ✅",
     "keywords": [
-      "perceuse pour métal",
-      "foreuse métal",
-      "perceuse acier",
-      "perceuse inox",
-      "perceuse alliage",
-      "perçage métal",
-      "outil perçage métal",
-      "meilleure perceuse pour métal",
-      "perceuse pour métal professionnelle",
-      "perceuse pour métal sans fil",
-      "perceuse pour métal avis",
-      "perceuse pour métal prix",
-      "comparatif perceuse pour métal",
-      "comment percer métal",
-      "choisir perceuse métal",
-      "foret métal",
-      "matériel perçage acier",
-      "perceuse portative métal",
-      "puissance perceuse métal",
-      "gros perçage métal"
+      "boormachines met slagfunctie",
+      "slagboormachine kopen",
+      "beste slagboormachine",
+      "krachtige boormachine slagfunctie",
+      "boorhamer met slagfunctie",
+      "slagboormachine aanbieding",
+      "draadloze boormachine slagfunctie",
+      "professionele slagboormachine",
+      "boormachine beton boren",
+      "test boormachines met slagfunctie",
+      "boormachine slagfunctie prijs",
+      "reviews boormachines met slagfunctie",
+      "wat is een slagboormachine",
+      "slagboormachine voor steen",
+      "tips boormachine met slagfunctie",
+      "slagboormachine functies",
+      "boormachine met slagfunctie draadloos"
     ],
-    "enhancedAt": "2025-11-21T17:55:53.622655"
+    "enhancedAt": "2025-11-21T18:54:38.282223"
   },
   "targetKeywords": [
-    "Perceuse pour Métal"
+    "Boormachines met Slagfunctie"
   ],
   "faq": [
     {
-      "question": "Quelle est la différence entre une perceuse standard et une perceuse pour métal ?",
-      "answer": "Une perceuse pour métal est optimisée pour la robustesse des métaux. Elle offre un couple élevé, un contrôle de vitesse précis pour éviter la surchauffe, et un mandrin plus robuste. Les perceuses standards sont moins adaptées à ces contraintes spécifiques."
+      "question": "Wat is een boormachine met slagfunctie?",
+      "answer": "Een boormachine met slagfunctie combineert een roterende beweging met een kloppende, 'slag'-beweging. Dit maakt het ideaal voor het boren in harde materialen zoals steen, beton en metselwerk, waar een gewone boormachine tekortschiet."
     },
     {
-      "question": "Quels types de métaux peut-on percer avec cet outil ?",
-      "answer": "Une perceuse pour métal peut percer une large gamme de métaux : acier doux, acier inoxydable (inox), aluminium, laiton, cuivre, fonte, et divers alliages. L'utilisation du bon foret est essentielle pour chaque type."
+      "question": "Wanneer gebruik je een slagfunctie?",
+      "answer": "Je gebruikt de slagfunctie voornamelijk bij het boren in harde, minerale materialen zoals baksteen, beton, cellenbeton en natuursteen. Voor zachtere materialen zoals hout, metaal of gipsplaat is de slagfunctie meestal niet nodig en zelfs af te raden."
     },
     {
-      "question": "Quel foret utiliser pour percer le métal ?",
-      "answer": "Pour le métal, utilisez des forets en Acier Rapide (HSS). Pour les métaux plus durs comme l'inox, préférez les forets HSS-Co (cobalt) ou en carbure. Leur composition les rend résistants à la chaleur et à l'abrasion."
+      "question": "Wat is het verschil tussen een slagboormachine en een boorhamer?",
+      "answer": "Een slagboormachine heeft een mechanische slagfunctie die via tandwielen werkt, terwijl een boorhamer een pneumatische slagfunctie gebruikt. Een boorhamer levert daardoor aanzienlijk meer slagkracht en is geschikter voor zwaar betonwerk."
     },
     {
-      "question": "La vitesse de perçage est-elle importante pour le métal ?",
-      "answer": "Oui, crucialement. Les métaux durs et les gros diamètres nécessitent une basse vitesse pour éviter la surchauffe et prolonger la durée de vie du foret. Les métaux plus tendres ou les petits diamètres peuvent être percés à des vitesses plus élevées."
+      "question": "Kan ik een boormachine met slagfunctie ook gebruiken zonder slagfunctie?",
+      "answer": "Ja, vrijwel alle boormachines met slagfunctie zijn uitgerust met een schakelaar om de slagfunctie uit te schakelen. Hierdoor functioneren ze als een reguliere boormachine voor boren in hout, metaal en kunststof."
     },
     {
-      "question": "Faut-il lubrifier lors du perçage du métal ?",
-      "answer": "Absolument. L'utilisation d'une huile de coupe ou d'un fluide de perçage réduit la friction, dissipe la chaleur et facilite l'évacuation des copeaux. Cela protège le foret et améliore la qualité du perçage."
+      "question": "Welke boor is geschikt voor een boormachine met slagfunctie?",
+      "answer": "Voor boren met slagfunctie heb je speciale steenboren of betonboren nodig. Deze zijn gehard en ontworpen om de klopbeweging te weerstaan. Gebruik geen gewone metaal- of houtboren met de slagfunctie."
     },
     {
-      "question": "Une perceuse sans fil est-elle efficace pour le métal ?",
-      "answer": "Oui, les perceuses sans fil modernes avec des batteries puissantes (18V Li-Ion ou plus) sont très efficaces pour de nombreuses applications sur métal. Elles offrent une grande mobilité, mais peuvent avoir des limites sur les métaux très épais ou les perçages de très grand diamètre."
+      "question": "Waarop moet ik letten bij de aankoop van een slagboormachine?",
+      "answer": "Let op het vermogen (Watt), de slagfrequentie, het koppel, het type boorkop (snelspan of SDS), het gewicht, ergonomie en eventuele extra functies zoals variabele snelheid of diepteaanslag."
     },
     {
-      "question": "Comment éviter de casser les forets en perçant le métal ?",
-      "answer": "Pour éviter la casse, utilisez la bonne vitesse, appliquez une pression constante mais non excessive, lubrifiez le foret et le métal, et retirez fréquemment le foret pour évacuer les copeaux. Un affûtage correct du foret est aussi important."
+      "question": "Is een accu boormachine met slagfunctie krachtig genoeg?",
+      "answer": "Moderne accu boormachines met slagfunctie, vooral die met hogere voltage (18V of meer) en borstelloze motoren, zijn verrassend krachtig en zeer geschikt voor de meeste klussen in huis en tuin, zelfs licht betonwerk."
     },
     {
-      "question": "Quelle puissance minimale est recommandée pour une perceuse à métal ?",
-      "answer": "Pour une perceuse filaire, une puissance d'au moins 700W est recommandée pour des travaux réguliers sur métal. Pour les modèles sans fil, visez un minimum de 18V avec un bon couple pour des performances optimales."
+      "question": "Hoe onderhoud ik mijn boormachine met slagfunctie?",
+      "answer": "Reinig de boormachine na gebruik van stof en vuil. Controleer snoeren en boren op slijtage. Bewaar hem op een droge plaats. Regelmatig smeren is meestal niet nodig voor doe-het-zelf modellen."
     },
     {
-      "question": "Comment choisir la bonne perceuse pour mes besoins en métal ?",
-      "answer": "Considérez le type et l'épaisseur des métaux que vous percerez, la fréquence d'utilisation (occasionnelle, régulière, intensive), le besoin de mobilité (filaire vs. sans fil) et votre budget. Lisez les avis et comparatifs pour affiner votre choix."
+      "question": "Welke veiligheidsmaatregelen moet ik nemen?",
+      "answer": "Draag altijd een veiligheidsbril, gehoorbescherming en werkhandschoenen. Zorg voor een stabiele ondergrond. Controleer op stroomleidingen of waterleidingen in de muur voordat je gaat boren."
     },
     {
-      "question": "Quels accessoires sont essentiels pour le perçage du métal ?",
-      "answer": "Les accessoires essentiels incluent une gamme de forets HSS ou cobalt, de l'huile de coupe, un pointeau pour marquer le point de perçage, et des serres-joints ou un étau pour maintenir fermement la pièce à percer en toute sécurité."
+      "question": "Wat zijn de voordelen van een boormachine met slagfunctie?",
+      "answer": "De belangrijkste voordelen zijn de veelzijdigheid (boren in diverse materialen), efficiëntie bij harde ondergronden, en de compactere vorm vergeleken met een boorhamer voor lichtere klussen."
     },
     {
-      "question": "Peut-on percer de l'acier inoxydable avec une perceuse classique ?",
-      "answer": "Il est déconseillé de percer l'acier inoxydable avec une perceuse classique. L'inox est très dur et génère beaucoup de chaleur. Une perceuse pour métal avec un contrôle de vitesse précis et des forets HSS-Co est indispensable pour éviter d'endommager l'outil et le matériau."
+      "question": "Wat is de gemiddelde prijs van een goede boormachine met slagfunctie?",
+      "answer": "De prijs varieert sterk afhankelijk van merk, vermogen en functies. Een degelijke boormachine met slagfunctie voor thuisgebruik kost doorgaans tussen de €50 en €150, professionele modellen zijn duurder."
     }
   ],
   "productCount": 0,
-  "enhancedAt": "2025-11-21T17:55:53.622675",
+  "enhancedAt": "2025-11-21T18:54:38.282238",
   "top3Products": {
-    "title": "Avis, tests : les meilleurs Perceuse pour Métal",
+    "title": "Reviews en tests: De beste Boormachines met Slagfunctie",
     "products": [
       {
         "rank": 1,
-        "name": "Bosch Professional Coffret X-Line Complet pour Métal",
-        "price": "19,98€",
-        "rating": "4.5/5",
-        "image": "https://m.media-amazon.com/images/I/51z+xTvQdXL._AC_UL320_.jpg",
-        "amazonUrl": "https://amazon.fr/dp/B0761K1KCY/?tag=clickclickh01-21",
-        "review": "Ce coffret polyvalent Bosch Professional, avec son excellent rapport qualité-prix et une note élevée issue de dizaines de milliers d'avis, offre une solution complète pour le perçage et le vissage dans le métal, le bois et la pierre, justifiant pleinement sa première place pour sa valeur globale.",
+        "name": "De Einhell Power X-Change Accuslagboormachine TE-CD 18/48 Li-i Kit",
+        "price": "103,04€",
+        "rating": "4.6/5",
+        "image": "https://m.media-amazon.com/images/I/710L8PQsrkL._AC_UL320_.jpg",
+        "amazonUrl": "https://amazon.nl/dp/B07TJ9CBKY/?tag=clickclickh0a-21",
+        "review": "Deze Einhell accuslagboormachine biedt met een indrukwekkende rating van 4.6/5 en 508 reviews de beste balans tussen prijs, kwaliteit en functionaliteit, perfect voor diverse klussen met hardere materialen dankzij de slagfunctie en het complete Power X-Change pakket.",
         "pros": [
-          "Polyvalence pour métal, bois et pierre",
-          "Kit complet (forets et embouts variés)",
-          "Marque Bosch Professional reconnue",
-          "Haute satisfaction client (86k+ avis)",
-          "Visseuse manuelle offerte incluse"
+          "Inclusief 2 accu's en lader (Power X-Change systeem).",
+          "Sterke slagfunctie voor boren in hardere materialen zoals beton.",
+          "Ergonomisch ontwerp met handige LED-verlichting.",
+          "Zeer hoge klanttevredenheid met 4.6/5 rating.",
+          "Veel positieve gebruikersreviews (508)."
         ],
         "cons": [
-          "Non dédié exclusivement au perçage de métal",
-          "Majorité d'embouts de vissage par rapport aux forets métal"
+          "Hoger in prijs dan instapmodellen zonder slagfunctie.",
+          "De meegeleverde koffer kan van basiskwaliteit zijn."
         ],
-        "reviewCount": 11300
+        "reviewCount": 508
       },
       {
         "rank": 2,
-        "name": "Bosch Professional Forets HSS PointTeQ 25 Pièces Métal",
-        "price": "19,98€",
-        "rating": "4.5/5",
-        "image": "https://m.media-amazon.com/images/I/51z+xTvQdXL._AC_UL320_.jpg",
-        "amazonUrl": "https://amazon.fr/dp/B0761K1KCY/?tag=clickclickh01-21",
-        "review": "Cet ensemble Bosch Professional de 25 forets hélicoïdaux HSS PointTeQ se distingue par sa performance rapide et durable dans le métal, avec une grande précision et une très bonne note de 4.5/5, en faisant un choix de qualité supérieure pour les tâches de perçage du métal.",
+        "name": "Merk: Kinzo Accuboormachine met LED-Werklamp en Li-Ion Accu",
+        "price": "33,00€",
+        "rating": "2.6/5",
+        "image": "https://m.media-amazon.com/images/I/71nE1Nnl2nL._AC_SX148_SY213_QL70_.jpg",
+        "amazonUrl": "https://amazon.nl/dp/B09NMJH9TQ/?tag=clickclickh0a-21",
+        "review": "Hoewel deze Kinzo accuboormachine met een lagere prijs en basisfunctionaliteiten vooral geschikt is voor lichte klussen in hout en metaal, staat het op de tweede plaats door zijn zeer budgetvriendelijke instapmodel voor draadloos gemak, met inachtneming van de composietscore.",
         "pros": [
-          "Spécialisé pour le perçage rapide du métal",
-          "Durabilité élevée grâce à moins de chaleur",
-          "Travail précis avec pointe de centrage",
-          "Gamme complète de diamètres (1.0 à 13.0 mm)",
-          "Compatible avec toutes les perceuses-visseuses"
+          "Zeer voordelige en budgetvriendelijke prijs.",
+          "Voorzien van ingebouwde LED-werklamp voor beter zicht.",
+          "Compact en ergonomisch ontwerp voor comfortabel gebruik.",
+          "Variabele snelheidsinstellingen voor diverse lichte taken."
         ],
         "cons": [
-          "Uniquement pour le métal",
-          "Pas d'accessoires complémentaires de vissage"
+          "Lager beoordelingscijfer (2.6/5) duidt op gemengde ervaringen.",
+          "Minder krachtige accu (14.4V, 1300mAh) dan professionele modellen.",
+          "Niet expliciet vermeld met slagfunctie, minder geschikt voor harde materialen.",
+          "Beperkt tot lichtere boor- en schroefklussen."
         ],
-        "reviewCount": 11300
-      },
-      {
-        "rank": 3,
-        "name": "Bosch Accessoires Forets HSS PointTeQ 10x (2.5mm)",
-        "price": "7,32€",
-        "rating": "4.5/5",
-        "image": "https://m.media-amazon.com/images/I/41AkwQE8+ML._AC_UL320_.jpg",
-        "amazonUrl": "https://amazon.fr/dp/B078W55Y7Y/?tag=clickclickh01-21",
-        "review": "Avec une excellente note et un prix très abordable, ce lot de 10 forets hélicoïdaux Bosch HSS PointTeQ de 2,5 mm est idéal pour les perçages précis et efficaces dans le métal, offrant une durabilité remarquable pour des travaux spécifiques.",
-        "pros": [
-          "Perçage rapide et précis dans le métal",
-          "Durabilité accrue (moins d'usure)",
-          "Lot de 10 forets pour une longue utilisation",
-          "Très bon rapport qualité-prix pour le diamètre",
-          "Pointe de centrage pour un travail exact"
-        ],
-        "cons": [
-          "Diamètre unique de 2,5 mm",
-          "Moins polyvalent qu'un kit aux diamètres variés"
-        ],
-        "reviewCount": 11300
-      },
-      {
-        "rank": 4,
-        "name": "VEVOR Grignoteuse Tôle Double Tête pour Perceuse",
-        "price": "34,64€",
-        "rating": "4.4/5",
-        "image": "https://m.media-amazon.com/images/I/71wRMuyvuoL._AC_SL1500_.jpg",
-        "amazonUrl": "https://amazon.fr/dp/B0C5MCGRLH/?tag=clickclickh01-21",
-        "review": "Cette grignoteuse de tôle VEVOR, avec sa double tête rotative à 360° et sa compatibilité avec les perceuses électriques, offre une solution polyvalente pour couper divers métaux jusqu'à 1,6 mm d'épaisseur, ce qui est très apprécié par ses utilisateurs pour sa flexibilité et sa durabilité.",
-        "pros": [
-          "Coupe une variété de matériaux (métal, plastique, bois)",
-          "Tête rotative à 360° pour coupes complexes",
-          "Lame HSS durable et résistante aux chocs",
-          "Transforme perceuse en cisaille puissante",
-          "Rayon de coupe précis jusqu'à 12 mm"
-        ],
-        "cons": [
-          "Nécessite une perceuse électrique externe (non incluse)",
-          "Ne convient pas à l'acier ondulé",
-          "Plus cher que des forets simples"
-        ],
-        "reviewCount": 733
-      },
-      {
-        "rank": 5,
-        "name": "RDDAIPE Kit 16 Brosses Métalliques pour Perceuse",
-        "price": "16,99€",
-        "rating": "4.4/5",
-        "image": "https://m.media-amazon.com/images/I/81eSgD0IpML._SL1500_.jpg",
-        "amazonUrl": "https://amazon.fr/dp/B0DL586GJ6/?tag=clickclickh01-21",
-        "review": "Ce jeu de 16 brosses métalliques pour perceuse de RDDAIPE, bien noté et adapté aux travaux d'antirouille, de polissage et de nettoyage sur métal et bois, constitue un ajout utile et durable pour l'entretien, justifiant sa place pour sa polyvalence à un budget abordable.",
-        "pros": [
-          "Lot complet de 16 brosses pour divers usages",
-          "Compatible avec la plupart des perceuses (tige hexagonale 6mm)",
-          "Durabilité élevée (fils d'acier de haute qualité)",
-          "Excellent pour dérouiller, polir et nettoyer",
-          "Peut résister à des vitesses élevées (4500 tr/min)"
-        ],
-        "cons": [
-          "Non destiné au perçage",
-          "Moins d'avis utilisateurs que les produits phares",
-          "Uniquement pour mèches de 6mm"
-        ]
-      },
-      {
-        "rank": 6,
-        "name": "Bosch Rovtop Kit 3 Forets Étages HSS Titane pour Métal",
-        "price": "19,98€",
-        "rating": "4.5/5",
-        "image": "https://m.media-amazon.com/images/I/51z+xTvQdXL._AC_UL320_.jpg",
-        "amazonUrl": "https://amazon.fr/dp/B0761K1KCY/?tag=clickclickh01-21",
-        "review": "Ce kit Rovtop de 3 forets étagés HSS en titane, très apprécié par plus de deux mille utilisateurs, permet de percer rapidement et efficacement des trous de différents diamètres dans le métal fin et d'autres matériaux, offrant polyvalence et gain de temps pour vos projets.",
-        "pros": [
-          "3 forets étagés pour multiples diamètres",
-          "Matériaux de haute qualité (HSS, titane)",
-          "Gain de temps et d'efficacité de perçage",
-          "Idéal pour métaux fins, bois et plastique",
-          "Sac de transport en nylon pratique"
-        ],
-        "cons": [
-          "Limité aux matériaux d'une épaisseur max de 3 mm",
-          "Moins adapté aux perçages de métaux épais"
-        ],
-        "reviewCount": 11300
-      },
-      {
-        "rank": 7,
-        "name": "Marque KATSU Mini Perceuse à Colonne d'Établi 100W",
-        "price": "72,92€",
-        "rating": "4.3/5",
-        "image": "https://m.media-amazon.com/images/I/61CHhxSlklL._AC_SL1500_.jpg",
-        "amazonUrl": "https://amazon.fr/dp/B00KBYXPCU/?tag=clickclickh01-21",
-        "review": "La mini perceuse à colonne KATSU offre une puissance de 100W et une vitesse réglable jusqu'à 8500 tr/min, garantissant un perçage précis dans le bois et le métal, ce qui la rend idéale pour les travaux nécessitant une grande exactitude malgré son prix plus élevé.",
-        "pros": [
-          "Perçage très précis et stable",
-          "Vitesse entièrement réglable (0 à 8500 tr/min)",
-          "Moteur puissant de 100W",
-          "Idéale pour les petits travaux de précision sur métal",
-          "Mandrin de 6mm pour une bonne capacité"
-        ],
-        "cons": [
-          "Coût plus élevé par rapport aux accessoires",
-          "Capacité de perçage maximale de 6 mm",
-          "Moins portable qu'une perceuse manuelle"
-        ],
-        "reviewCount": 487
-      },
-      {
-        "rank": 8,
-        "name": "Marque DDHOMIN 120 Vis Auto-Foreuses Inox pour Métal",
-        "price": "9,29€",
-        "rating": "4.3/5",
-        "image": "https://m.media-amazon.com/images/I/61b6YnxUYjL._AC_UL320_.jpg",
-        "amazonUrl": "https://amazon.fr/dp/B09DBG2WKM/?tag=clickclickh01-21",
-        "review": "Ce lot de 120 vis auto-foreuses en acier inoxydable DDHOMIN, avec une bonne note de 4.3/5, est un choix pratique et économique pour fixer rapidement des tôles et des plaques métalliques sans pré-perçage, améliorant significativement l'efficacité de vos projets.",
-        "pros": [
-          "Acier inoxydable 410 (anti-rouille et corrosion)",
-          "Auto-perceuses (gain de temps considérable)",
-          "Quantité généreuse (120 pièces de différentes tailles)",
-          "Tête de coupe tranchante pour percer facilement",
-          "Haute efficacité d'installation"
-        ],
-        "cons": [
-          "Non une 'perceuse pour métal' à proprement parler",
-          "Utilisation spécifique au vissage de tôle",
-          "Moins d'avis utilisateurs que les accessoires de perçage"
-        ],
-        "reviewCount": 233
-      },
-      {
-        "rank": 9,
-        "name": "VEVOR AFAIK Grignoteuse Tôle Électrique Adaptable Perceuse",
-        "price": "34,64€",
-        "rating": "4.4/5",
-        "image": "https://m.media-amazon.com/images/I/71wRMuyvuoL._AC_SL1500_.jpg",
-        "amazonUrl": "https://amazon.fr/dp/B0C5MCGRLH/?tag=clickclickh01-21",
-        "review": "Cette grignoteuse de tôle adaptable pour perceuse AFAIK, proposée à un prix très compétitif, offre une solution robuste et facile à utiliser pour découper divers métaux, malgré une note légèrement inférieure, la rendant accessible pour les budgets limités.",
-        "pros": [
-          "Robuste et durable (tête d'engrenage en métal)",
-          "Économie d'énergie et efficacité de coupe",
-          "Facile à installer sur la perceuse",
-          "Légère et portable, facile à transporter",
-          "Large gamme d'applications pour divers métaux"
-        ],
-        "cons": [
-          "Note de satisfaction moyenne (3.5/5)",
-          "Ne touche pas la lame de scie (peut être un avantage sécurité ou une limite d'accès)",
-          "Nécessite une perceuse externe"
-        ],
-        "reviewCount": 733
-      },
-      {
-        "rank": 10,
-        "name": "VEVOR Befitery Cisaille Tôle Électrique Pro pour Perceuse",
-        "price": "34,64€",
-        "rating": "4.4/5",
-        "image": "https://m.media-amazon.com/images/I/71wRMuyvuoL._AC_SL1500_.jpg",
-        "amazonUrl": "https://amazon.fr/dp/B0C5MCGRLH/?tag=clickclickh01-21",
-        "review": "Cette cisaille à tôle électrique Befitery, conçue pour les perceuses, permet des coupes lisses et précises dans diverses plaques métalliques grâce à sa conception à deux lames circulaires, offrant une solution professionnelle bien que sa note soit la plus basse de la sélection.",
-        "pros": [
-          "Perceuse de coupe professionnelle à double lame",
-          "Découpe précise de plaques métalliques variées",
-          "Construction durable (alliage d'aluminium, acier manganèse)",
-          "Facile à installer et à utiliser",
-          "Fente de positionnement précise pour la coupe"
-        ],
-        "cons": [
-          "Note utilisateur la plus basse (3.2/5)",
-          "Prix plus élevé que d'autres cisailles adaptables",
-          "La perceuse n'est pas incluse"
-        ],
-        "reviewCount": 733
+        "reviewCount": 30
       }
     ]
   },
   "comparisonTable": {
-    "title": "Comparaison rapide des 10 meilleurs Perceuse pour Métal",
+    "title": "Snelle vergelijking van de 2 beste Boormachines met Slagfunctie",
     "table": [
       {
         "rank": 1,
-        "name": "Bosch Professional Coffret X-Line Complet pour Métal",
-        "price": "22,98€",
+        "name": "Einhell Power X-Change Accuslagboormachine",
+        "price": "103,04€",
         "rating": "4.6/5",
-        "feature1": "Kit forets & embouts polyvalent",
-        "feature2": "Métal, bois, pierre",
-        "feature3": "86k+ avis, qualité Bosch"
+        "feature1": "18V Li-Ion, 48 Nm koppel",
+        "feature2": "Inclusief 2x 2.0 Ah accu's + lader",
+        "feature3": "10 mm boorkracht in beton"
       },
       {
         "rank": 2,
-        "name": "Bosch Professional Forets HSS PointTeQ 25 Pièces Métal",
-        "price": "19,98€",
-        "rating": "4.5/5",
-        "feature1": "25 forets hélicoïdaux",
-        "feature2": "Métaux alliés et non alliés",
-        "feature3": "Perçage rapide et durable"
-      },
-      {
-        "rank": 3,
-        "name": "Bosch Accessoires Forets HSS PointTeQ 10x (2.5mm)",
-        "price": "7,32€",
-        "rating": "4.5/5",
-        "feature1": "10 forets HSS PointTeQ",
-        "feature2": "Perçage précis du métal (2.5mm)",
-        "feature3": "Haute durabilité, petit prix"
-      },
-      {
-        "rank": 4,
-        "name": "VEVOR Grignoteuse Tôle Double Tête pour Perceuse",
-        "price": "34,64€",
-        "rating": "4.4/5",
-        "feature1": "Grignoteuse double tête",
-        "feature2": "Coupe acier, inox, plastique",
-        "feature3": "Tête rotative 360°, coupe 1,6mm"
-      },
-      {
-        "rank": 5,
-        "name": "RDDAIPE Kit 16 Brosses Métalliques pour Perceuse",
-        "price": "16,99€",
-        "rating": "4.4/5",
-        "feature1": "16 brosses métalliques",
-        "feature2": "Dérouillage, polissage métal/bois",
-        "feature3": "Tige hexagonale 6mm, durable"
-      },
-      {
-        "rank": 6,
-        "name": "Rovtop Kit 3 Forets Étages HSS Titane pour Métal",
-        "price": "14,99€",
-        "rating": "4.4/5",
-        "feature1": "3 forets étagés HSS",
-        "feature2": "Perçage métal fin, bois, plastique",
-        "feature3": "Revêtement titane, multi-diamètres"
-      },
-      {
-        "rank": 7,
-        "name": "KATSU Mini Perceuse à Colonne d'Établi 100W",
-        "price": "72,92€",
-        "rating": "4.3/5",
-        "feature1": "Mini perceuse à colonne",
-        "feature2": "Perçage précis bois et métal",
-        "feature3": "100W, vitesse réglable 0-8500 tr/min"
-      },
-      {
-        "rank": 8,
-        "name": "DDHOMIN 120 Vis Auto-Foreuses Inox pour Métal",
-        "price": "9,29€",
-        "rating": "4.3/5",
-        "feature1": "120 vis auto-perceuses",
-        "feature2": "Fixation tôle et métal",
-        "feature3": "Acier inoxydable 410, auto-taraudeuses"
-      },
-      {
-        "rank": 9,
-        "name": "AFAIK Grignoteuse Tôle Électrique Adaptable Perceuse",
-        "price": "13,59€",
-        "rating": "3.5/5",
-        "feature1": "Grignoteuse adaptable perceuse",
-        "feature2": "Coupe divers métaux",
-        "feature3": "Robuste, facile à utiliser"
-      },
-      {
-        "rank": 10,
-        "name": "Befitery Cisaille Tôle Électrique Pro pour Perceuse",
-        "price": "22,93€",
-        "rating": "3.2/5",
-        "feature1": "Cisaille électrique pour perceuse",
-        "feature2": "Coupe plaques acier, inox, alu",
-        "feature3": "Lames circulaires parallèles, précise"
+        "name": "Kinzo Accuboormachine met LED-Werklamp",
+        "price": "33,00€",
+        "rating": "2.6/5",
+        "feature1": "14.4V Li-Ion, 1300 mAh accu",
+        "feature2": "Variabele snelheidsregeling",
+        "feature3": "Geïntegreerde LED-verlichting"
       }
     ]
   },
   "buyingGuide": {
-    "title": "Guide d'Achat : Comment choisir le meilleur Perceuse pour Métal ?",
+    "title": "Koopgids: Hoe kiest u de beste Boormachine met Slagfunctie?",
     "sections": [
       {
-        "heading": "1. Définissez vos besoins de perçage ou de coupe",
-        "content": "Pour choisir votre 'perceuse pour métal', identifiez si vous avez besoin de percer des trous (forets, perceuse à colonne) ou de découper des formes (grignoteuse, cisaille à tôle). Les forets sont essentiels pour les trous, tandis que les accessoires de coupe transforment votre perceuse en un outil de découpe efficace pour le métal."
+        "heading": "1. Kracht en Slagfunctie voor diverse materialen",
+        "content": "Kies een boormachine met slagfunctie als u regelmatig in hardere materialen zoals beton of metselwerk boort. Let op het aantal Nm (Newtonmeter) voor koppel en het aantal slagen per minuut. Voor incidenteel gebruik in zachtere materialen volstaat minder kracht. Controleer de maximale boordiameter in beton om zeker te zijn van de geschiktheid voor uw projecten."
       },
       {
-        "heading": "2. Matériaux et épaisseur du métal à travailler",
-        "content": "Vérifiez les spécifications des forets ou des outils de coupe pour leur compatibilité avec le type de métal (acier, inox, aluminium, etc.) et l'épaisseur. Certains forets sont excellents pour les métaux fins, d'autres sont plus robustes. Les cisailles ont des limites d'épaisseur à respecter pour garantir efficacité et sécurité."
+        "heading": "2. Accuvermogen en gebruiksduur",
+        "content": "Het voltage (V) van de accu bepaalt de kracht, terwijl de capaciteit (Ah) de gebruiksduur aangeeft. Een 18V accu met 2.0 Ah of meer, zoals bij de Einhell Power X-Change, biedt een goede balans voor de meeste klussen. Overweeg een set met twee accu's voor ononderbroken werken. Li-Ion accu's zijn licht en hebben geen geheugeneffect."
       },
       {
-        "heading": "3. Précision et vitesse pour un travail optimal",
-        "content": "La précision est cruciale pour le perçage du métal. Recherchez des forets avec pointe de centrage ou des perceuses à colonne pour une stabilité maximale. La vitesse de rotation est également importante : certains métaux nécessitent des vitesses plus faibles pour éviter la surchauffe et prolonger la durée de vie de l'outil."
+        "heading": "3. Ergonomie en comfort bij langdurig gebruik",
+        "content": "Een comfortabele grip en een uitgebalanceerd gewicht zijn essentieel, vooral bij langere klussen. Let op een anti-slip handgreep en compact formaat voor optimale wendbaarheid. Extra functies zoals LED-verlichting verbeteren het zicht in donkere werkplekken. De positionering van de knoppen moet intuïtief zijn voor veilig en efficiënt gebruik."
       },
       {
-        "heading": "4. Qualité des matériaux et durabilité de l'outil",
-        "content": "Privilégiez les forets en Acier Rapide (HSS) avec ou sans revêtement titane pour une meilleure durabilité et résistance à la chaleur lors du perçage du métal. Pour les outils de coupe, les lames en HSS ou les engrenages en acier allié garantissent une meilleure longévité et résistent mieux à l'usure."
+        "heading": "4. Instelbare snelheid en koppel voor precisie",
+        "content": "Variabele snelheidsinstellingen (toerental) zijn cruciaal voor diverse materialen en taken. Een laag toerental is ideaal voor schroeven, terwijl een hoog toerental nodig is voor boren. Meerdere koppelstanden voorkomen overschroeven van materialen. Dit biedt flexibiliteit en beschermt zowel uw werkstuk als de boormachine."
       },
       {
-        "heading": "5. Rapport qualité-prix et avis des utilisateurs",
-        "content": "Considérez le prix en fonction de la polyvalence ou de la spécialisation de l'outil. Les kits multi-matériaux comme le Bosch Professional Coffret X-Line offrent une excellente valeur. Consultez toujours les avis clients pour évaluer la fiabilité et la satisfaction générale, un indicateur clé de la qualité réelle du produit pour le perçage ou la coupe du métal."
+        "heading": "5. Prijs-kwaliteitverhouding en merkbetrouwbaarheid",
+        "content": "Bepaal uw budget, maar investeer in een betrouwbaar merk zoals Einhell voor duurzaamheid en prestaties. De hogere initiële kosten betalen zich vaak terug in levensduur en functionaliteit. Let op de meegeleverde accessoires, zoals een koffer of extra accu's, die de totale waarde aanzienlijk kunnen beïnvloeden. Lees reviews om ervaringen van andere gebruikers te zien."
       }
     ]
   },
   "subcategoryComparison": {
-    "title": "Perceuse pour Métal VS Perceuse Professionnelle / de Chantier",
-    "commonFeatures": "Ces deux types de perceuses sont conçues pour des travaux exigeants, nécessitant robustesse et précision. Elles partagent l'objectif de perforer des matériaux résistants, mais divergent dans leurs priorités et capacités spécifiques.",
-    "comparisonSummary": "La perceuse pour métal excelle dans la perforation précise et propre de divers métaux, étant souvent plus légère et maniable. La version professionnelle/de chantier, elle, est bâtie pour l'endurance et la polyvalence sur des matériaux variés et dans des conditions extrêmes.",
+    "title": "Boormachines met Slagfunctie VS Boormachine Sets",
+    "commonFeatures": "Beide categorieën bieden gereedschap voor boren in diverse materialen. Ze zijn essentieel voor zowel doe-het-zelvers als professionals en verbeteren efficiëntie bij projecten.",
+    "comparisonSummary": "Boormachines met slagfunctie zijn gespecialiseerd in krachtig boren in harde materialen, ideaal voor zware klussen. Boormachine sets daarentegen bieden een compleet pakket met accessoires voor bredere toepassingen en direct gebruiksgemak.",
     "sections": [
       {
-        "name": "Perceuse pour Métal",
-        "summary": "Outil spécialisé pour le perçage précis dans divers métaux. Elle est optimisée pour la vitesse et la propreté des trous, souvent avec un régime élevé et un couple adapté.",
+        "name": "Boormachines met Slagfunctie",
+        "summary": "Deze boormachines zijn uitgerust met een slagmechanisme, waardoor ze naast roterend boren ook een hamerende beweging uitvoeren. Dit maakt ze uiterst geschikt voor het boren in hardere materialen zoals beton en steen.",
         "pros": [
-          "Précision accrue pour les métaux fins et épais.",
-          "Vitesse de rotation élevée, essentielle pour le métal.",
-          "Mandrin de haute qualité pour forets métalliques.",
-          "Souvent plus légère et maniable."
+          "Zeer effectief in harde materialen (steen, beton).",
+          "Krachtig en duurzaam voor zware klussen.",
+          "Bespaart tijd en moeite bij intensief boorwerk."
         ],
         "cons": [
-          "Moins adaptée aux matériaux de maçonnerie ou bois très épais.",
-          "Peut manquer de puissance pour de très gros diamètres sur des aciers durs.",
-          "Peu ou pas de fonction percussion."
+          "Minder geschikt voor precisiewerk in zachtere materialen.",
+          "Vaak zwaarder en groter dan standaard boormachines.",
+          "Hogere aanschafprijs dan basismodellen."
         ],
         "bestFor": [
-          "Ateliers de serrurerie et métallurgie.",
-          "Fabrication de structures métalliques légères.",
-          "Travaux de maintenance précis sur machines."
+          "Gebruikers die regelmatig boren in metselwerk en beton.",
+          "Professionals in bouw en renovatie.",
+          "Doe-het-zelvers met ambitieuze projecten."
         ],
-        "verdict": "Indispensable pour tout professionnel ou amateur exigeant une performance optimale et des finitions impeccables sur les matériaux métalliques."
+        "verdict": "Kies een boormachine met slagfunctie voor maximale kracht en efficiëntie bij boorklussen in harde bouwmaterialen."
       },
       {
-        "name": "Perceuse Professionnelle / de Chantier",
-        "summary": "Conçue pour une polyvalence et une robustesse extrêmes sur les chantiers. Elle offre puissance, endurance et souvent une fonction percussion pour s'attaquer à tous types de matériaux, y compris la maçonnerie.",
+        "name": "Boormachine Sets",
+        "summary": "Boormachine sets omvatten een boormachine, vaak met een accupack, lader en een assortiment aan boorbits en accessoires. Ze bieden een complete oplossing voor verschillende boor- en schroeftaken.",
         "pros": [
-          "Polyvalence sur divers matériaux (bois, béton, métal).",
-          "Puissance et couple élevés pour travaux intenses.",
-          "Robuste, conçue pour les conditions difficiles de chantier.",
-          "Fonction percussion souvent intégrée."
+          "Direct klaar voor gebruik dankzij complete accessoires.",
+          "Veelzijdig inzetbaar voor diverse klussen (boren, schroeven).",
+          "Vaak voordeliger dan losse componenten aanschaffen."
         ],
         "cons": [
-          "Peut être plus lourde et moins maniable pour des travaux précis.",
-          "Moins optimisée pour la finesse du perçage de métaux minces.",
-          "Coût initial souvent plus élevé."
+          "De meegeleverde boormachine heeft mogelijk geen slagfunctie of minder vermogen.",
+          "Kwaliteit van accessoires kan variëren.",
+          "Minder gespecialiseerd voor extreme taken."
         ],
         "bestFor": [
-          "Maçons, électriciens, plombiers.",
-          "Travaux de rénovation lourde.",
-          "Usage intensif sur chantier multisites."
+          "Startende doe-het-zelvers die een basisuitrusting zoeken.",
+          "Gebruikers met diverse lichte tot middelzware taken.",
+          "Iedereen die direct compleet en flexibel wil werken."
         ],
-        "verdict": "Le choix par excellence pour une durabilité maximale et une capacité à affronter tous les défis d'un environnement de chantier polyvalent."
+        "verdict": "Een boormachine set is de ideale keuze voor wie een complete, veelzijdige en direct inzetbare oplossing zoekt voor algemene klussen."
       }
     ],
     "decisionTips": [
-      "Évaluez la nature principale de vos matériaux à percer : métal fin ou béton/murs épais ?",
-      "Considérez la fréquence d'utilisation et l'environnement de travail : atelier propre ou chantier poussiéreux ?",
-      "Déterminez si la polyvalence est clé ou si une spécialisation est préférable pour la qualité du travail.",
-      "Vérifiez le type de mandrin et la présence de la fonction percussion selon vos besoins spécifiques."
+      "Analyseer de meest voorkomende materialen waarin u boort (hout, metaal, steen).",
+      "Bepaal of u de extra kracht voor harde materialen nodig heeft of meer variatie in accessoires.",
+      "Vergelijk de accucapaciteit en motorsterkte voor een optimale prestatie.",
+      "Controleer welke accessoires in de set zitten en of deze bij uw taken passen."
     ],
-    "comparison": "La perceuse pour métal excelle dans la perforation précise et propre de divers métaux, étant souvent plus légère et maniable. La version professionnelle/de chantier, elle, est bâtie pour l'endurance et la polyvalence sur des matériaux variés et dans des conditions extrêmes."
+    "comparison": "Boormachines met slagfunctie zijn gespecialiseerd in krachtig boren in harde materialen, ideaal voor zware klussen. Boormachine sets daarentegen bieden een compleet pakket met accessoires voor bredere toepassingen en direct gebruiksgemak."
   }
 }

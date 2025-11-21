@@ -1,0 +1,45 @@
+{
+  "productId": "B00EZMQSQY",
+  "name": "Makita HP2071J klopboormachine 1.010 W",
+  "slug": "makita-hp2071j-klopboormachine-1010-w",
+  "description": "Originele Makita-kwaliteit, duurzaam en robuust",
+  "shortDescription": "Makita HP2071J klopboormachine 1.010 W",
+  "price": "182,00",
+  "compareAtPrice": 209,
+  "images": [
+    "https://m.media-amazon.com/images/I/41-+JQriL-L._SL1000_.jpg",
+    "https://m.media-amazon.com/images/I/51HY1wIa3sL._SL1000_.jpg",
+    "https://m.media-amazon.com/images/I/31yaPznVuZL.jpg",
+    "https://m.media-amazon.com/images/I/41Q+A2FKKoL.jpg"
+  ],
+  "videos": [],
+  "category": "Boormachine tussen 150€ en 250€",
+  "tags": [
+    "merk: makita",
+    "boormachine tussen 150€ en 250€"
+  ],
+  "amazonUrl": "https://amazon.nl/dp/B00EZMQSQY/?tag=clickclickh0a-21",
+  "amazonASIN": "B00EZMQSQY",
+  "affiliateId": "clickclickh0a-21",
+  "originalAmazonTitle": "Makita HP2071J klopboormachine 1.010 W",
+  "amazonPrice": "182,00€",
+  "amazonRating": 4.5,
+  "amazonReviewCount": 260,
+  "brand": "Merk: Makita",
+  "seo": {
+    "title": "",
+    "description": "",
+    "keywords": []
+  },
+  "reviews": {
+    "averageRating": 4.5,
+    "totalReviews": 260,
+    "breakdown": {
+      "5": 60,
+      "4": 25,
+      "3": 10,
+      "2": 3,
+      "1": 2
+    }
+  }
+}

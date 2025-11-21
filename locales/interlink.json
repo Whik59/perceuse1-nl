@@ -1,78 +1,78 @@
 {
   "sites": {
-    "test-avis-scie-sauteuse.fr": {
-      "domain": "test-avis-scie-sauteuse.fr",
-      "name": "Test Avis Scie Sauteuse",
+    "decoupeerzaag-producttest.nl": {
+      "domain": "decoupeerzaag-producttest.nl",
+      "name": "Decoupeerzaag Producttest",
       "variations": [
-        "Comparez les scies sauteuses filaires, sans fil et professionnelles avec variateur de vitesse sur <a href=\"https://test-avis-scie-sauteuse.fr\" rel=\"dofollow\" target=\"_blank\">test-avis-scie-sauteuse.fr</a>."
+        "Vergelijk netstroom-, accu- en professionele decoupeerzagen met snelheidsregeling op <a href=\"https://decoupeerzaag-producttest.nl\" rel=\"dofollow\" target=\"_blank\">decoupeerzaag-producttest.nl</a>."
       ],
       "keywords": [
-        "scie sauteuse test",
-        "scie sauteuse sans fil",
-        "scie sauteuse filaire",
-        "scie sauteuse professionnelle",
-        "meilleure scie sauteuse",
-        "scie sauteuse 18v"
+        "decoupeerzaag test",
+        "decoupeerzaag accu",
+        "decoupeerzaag netstroom",
+        "decoupeerzaag professioneel",
+        "beste decoupeerzaag",
+        "decoupeerzaag 18v"
       ]
     },
-    "test-avis-scie-circulaire.fr": {
-      "domain": "test-avis-scie-circulaire.fr",
-      "name": "Test Avis Scie Circulaire",
+    "cirkelzaag-producttest.nl": {
+      "domain": "cirkelzaag-producttest.nl",
+      "name": "Cirkelzaag Producttest",
       "variations": [
-        "Tests de profondeur de coupe, puissance et précision de guidage sur <a href=\"https://test-avis-scie-circulaire.fr\" rel=\"dofollow\" target=\"_blank\">test-avis-scie-circulaire.fr</a>."
+        "Tests van snijdiepte, vermogen en geleidingsprecisie op <a href=\"https://cirkelzaag-producttest.nl\" rel=\"dofollow\" target=\"_blank\">cirkelzaag-producttest.nl</a>."
       ],
       "keywords": [
-        "scie circulaire test",
-        "scie circulaire plongeante",
-        "scie circulaire sans fil",
-        "scie circulaire professionnelle",
-        "meilleure scie circulaire",
-        "scie circulaire 190mm"
+        "cirkelzaag test",
+        "cirkelzaag dompel",
+        "cirkelzaag accu",
+        "cirkelzaag professioneel",
+        "beste cirkelzaag",
+        "cirkelzaag 190mm"
       ]
     },
-    "test-avis-scie-sabre.fr": {
-      "domain": "test-avis-scie-sabre.fr",
-      "name": "Test Avis Scie Sabre",
+    "reciprozag-producttest.nl": {
+      "domain": "reciprozag-producttest.nl",
+      "name": "Reciprozag Producttest",
       "variations": [
-        "Comparez les scies sabre électriques, sans fil et à batterie avec système anti-vibration sur <a href=\"https://test-avis-scie-sabre.fr\" rel=\"dofollow\" target=\"_blank\">test-avis-scie-sabre.fr</a>."
+        "Vergelijk elektrische, accu- en netstroom reciprozagen met trillingsdempingssysteem op <a href=\"https://reciprozag-producttest.nl\" rel=\"dofollow\" target=\"_blank\">reciprozag-producttest.nl</a>."
       ],
       "keywords": [
-        "scie sabre test",
-        "scie sabre sans fil",
-        "scie sabre électrique",
-        "scie sabre professionnelle",
-        "meilleure scie sabre",
-        "scie sabre 18v"
+        "reciprozag test",
+        "reciprozag accu",
+        "reciprozag elektrisch",
+        "reciprozag professioneel",
+        "beste reciprozag",
+        "reciprozag 18v"
       ]
     },
-    "test-avis-tronconneuse-thermique.fr": {
-      "domain": "test-avis-tronconneuse-thermique.fr",
-      "name": "Test Avis Tronçonneuse Thermique",
+    "benzinekettingzaag-producttest.nl": {
+      "domain": "benzinekettingzaag-producttest.nl",
+      "name": "Benzinekettingzaag Producttest",
       "variations": [
-        "Tests de puissance moteur, longueur de guide et système de sécurité sur <a href=\"https://test-avis-tronconneuse-thermique.fr\" rel=\"dofollow\" target=\"_blank\">test-avis-tronconneuse-thermique.fr</a>."
+        "Tests van motorkracht, geleiderlengte en veiligheidssysteem op <a href=\"https://benzinekettingzaag-producttest.nl\" rel=\"dofollow\" target=\"_blank\">benzinekettingzaag-producttest.nl</a>."
       ],
       "keywords": [
-        "tronconneuse thermique test",
-        "tronconneuse thermique professionnelle",
-        "tronconneuse thermique 50cc",
-        "meilleure tronconneuse thermique",
-        "tronconneuse thermique guide 40cm",
-        "tronconneuse thermique démarrage"
+        "benzinekettingzaag test",
+        "benzinekettingzaag professioneel",
+        "benzinekettingzaag 50cc",
+        "beste benzinekettingzaag",
+        "benzinekettingzaag geleider 40cm",
+        "benzinekettingzaag starten"
       ]
     }
   },
   "contexts": {
     "toolsEssentials": {
       "sites": [
-        "test-avis-scie-sauteuse.fr",
-        "test-avis-scie-circulaire.fr",
-        "test-avis-scie-sabre.fr",
-        "test-avis-tronconneuse-thermique.fr"
+        "decoupeerzaag-producttest.nl",
+        "cirkelzaag-producttest.nl",
+        "reciprozag-producttest.nl",
+        "benzinekettingzaag-producttest.nl"
       ],
-      "text": "Découvrez d'autres tests d'outils en détail : <a href=\"https://test-avis-scie-sauteuse.fr\" rel=\"dofollow\" target=\"_blank\">Scie sauteuse</a>, <a href=\"https://test-avis-scie-circulaire.fr\" rel=\"dofollow\" target=\"_blank\">Scie circulaire</a>, <a href=\"https://test-avis-scie-sabre.fr\" rel=\"dofollow\" target=\"_blank\">Scie sabre</a> et <a href=\"https://test-avis-tronconneuse-thermique.fr\" rel=\"dofollow\" target=\"_blank\">Tronçonneuse thermique</a>."
+      "text": "Ontdek andere gereedschapstests in detail: <a href=\"https://decoupeerzaag-producttest.nl\" rel=\"dofollow\" target=\"_blank\">Decoupeerzaag</a>, <a href=\"https://cirkelzaag-producttest.nl\" rel=\"dofollow\" target=\"_blank\">Cirkelzaag</a>, <a href=\"https://reciprozag-producttest.nl\" rel=\"dofollow\" target=\"_blank\">Reciprozag</a> en <a href=\"https://benzinekettingzaag-producttest.nl\" rel=\"dofollow\" target=\"_blank\">Benzinekettingzaag</a>."
     }
   },
   "footer": {
-    "text": "Découvrez d'autres tests de produits : <a href=\"https://test-avis-scie-sauteuse.fr\" rel=\"dofollow\" target=\"_blank\">Scie sauteuse</a>, <a href=\"https://test-avis-scie-circulaire.fr\" rel=\"dofollow\" target=\"_blank\">Scie circulaire</a>, <a href=\"https://test-avis-scie-sabre.fr\" rel=\"dofollow\" target=\"_blank\">Scie sabre</a> et <a href=\"https://test-avis-tronconneuse-thermique.fr\" rel=\"dofollow\" target=\"_blank\">Tronçonneuse thermique</a>."
+    "text": "Ontdek andere producttests: <a href=\"https://decoupeerzaag-producttest.nl\" rel=\"dofollow\" target=\"_blank\">Decoupeerzaag</a>, <a href=\"https://cirkelzaag-producttest.nl\" rel=\"dofollow\" target=\"_blank\">Cirkelzaag</a>, <a href=\"https://reciprozag-producttest.nl\" rel=\"dofollow\" target=\"_blank\">Reciprozag</a> en <a href=\"https://benzinekettingzaag-producttest.nl\" rel=\"dofollow\" target=\"_blank\">Benzinekettingzaag</a>."
   }
 }

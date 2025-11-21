@@ -1,0 +1,46 @@
+{
+  "productId": "B0C285XQZ9",
+  "name": "Voor pakjesavond bezorgd",
+  "slug": "voor-pakjesavond-bezorgd",
+  "description": "",
+  "shortDescription": "Voor pakjesavond bezorgd",
+  "price": "15,99",
+  "compareAtPrice": 18,
+  "images": [
+    "https://m.media-amazon.com/images/I/71S-BJY9F9L._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/61hzsKRGjlL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/71Teqi9FydL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/61AIDDuRhqL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/71Q82c5HvuL._AC_SL1500_.jpg"
+  ],
+  "videos": [],
+  "category": "Boormachines voor Sieraden Maken",
+  "tags": [
+    "merk: swpeet",
+    "boormachines voor sieraden maken"
+  ],
+  "amazonUrl": "https://amazon.nl/dp/B0C285XQZ9/?tag=clickclickh0a-21",
+  "amazonASIN": "B0C285XQZ9",
+  "affiliateId": "clickclickh0a-21",
+  "originalAmazonTitle": "Voor pakjesavond bezorgd",
+  "amazonPrice": "15,99€",
+  "amazonRating": 3.9,
+  "amazonReviewCount": 33,
+  "brand": "Merk: Swpeet",
+  "seo": {
+    "title": "",
+    "description": "",
+    "keywords": []
+  },
+  "reviews": {
+    "averageRating": 3.9,
+    "totalReviews": 33,
+    "breakdown": {
+      "5": 60,
+      "4": 25,
+      "3": 10,
+      "2": 3,
+      "1": 2
+    }
+  }
+}

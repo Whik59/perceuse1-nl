@@ -1,0 +1,46 @@
+{
+  "productId": "B004Z54OQM",
+  "name": "Makita DS4011 boormachine 750 W",
+  "slug": "makita-ds4011-boormachine-750-w",
+  "description": "",
+  "shortDescription": "Makita DS4011 boormachine 750 W",
+  "price": "408,69",
+  "compareAtPrice": 469,
+  "images": [
+    "https://m.media-amazon.com/images/I/51-trfevDIL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/31kbSRI+jPL._AC_.jpg",
+    "https://m.media-amazon.com/images/I/31ir27sH0VL._AC_.jpg",
+    "https://m.media-amazon.com/images/I/31uxJyUv1zL._AC_.jpg",
+    "https://m.media-amazon.com/images/I/31fFUdrVLQL._AC_.jpg"
+  ],
+  "videos": [],
+  "category": "Boormachines 750W-1000W",
+  "tags": [
+    "merk: makita",
+    "boormachines 750w-1000w"
+  ],
+  "amazonUrl": "https://amazon.nl/dp/B004Z54OQM/?tag=clickclickh0a-21",
+  "amazonASIN": "B004Z54OQM",
+  "affiliateId": "clickclickh0a-21",
+  "originalAmazonTitle": "Makita DS4011 boormachine 750 W",
+  "amazonPrice": "408,69€",
+  "amazonRating": 5.0,
+  "amazonReviewCount": 2,
+  "brand": "Merk: Makita",
+  "seo": {
+    "title": "",
+    "description": "",
+    "keywords": []
+  },
+  "reviews": {
+    "averageRating": 5.0,
+    "totalReviews": 2,
+    "breakdown": {
+      "5": 60,
+      "4": 25,
+      "3": 10,
+      "2": 3,
+      "1": 2
+    }
+  }
+}

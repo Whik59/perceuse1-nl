@@ -1,0 +1,45 @@
+{
+  "productId": "B00H7Y11AU",
+  "name": "DeWalt D25430K-QS - Martillo Ligero Cincelador Motor Vert. 1000W",
+  "slug": "dewalt-d25430k-qs-martillo-ligero-cincelador-motor",
+  "description": "Flexibel ontwerp | Kwaliteit/duurzaamheid | Lange levensduur",
+  "shortDescription": "DeWalt D25430K-QS - Martillo Ligero Cincelador Motor Vert. 1000W",
+  "price": "419,10",
+  "compareAtPrice": 481,
+  "images": [
+    "https://m.media-amazon.com/images/I/71y1NFoOrRL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/71zLFpNdsAL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/51uo5H8XdaL._AC_.jpg",
+    "https://m.media-amazon.com/images/I/41LYqu0iu8L._AC_.jpg"
+  ],
+  "videos": [],
+  "category": "Boormachines boven 1000W",
+  "tags": [
+    "merk: dewalt",
+    "boormachines boven 1000w"
+  ],
+  "amazonUrl": "https://amazon.nl/dp/B00H7Y11AU/?tag=clickclickh0a-21",
+  "amazonASIN": "B00H7Y11AU",
+  "affiliateId": "clickclickh0a-21",
+  "originalAmazonTitle": "DeWalt D25430K-QS - Martillo Ligero Cincelador Motor Vert. 1000W",
+  "amazonPrice": "419,10€",
+  "amazonRating": 4.2,
+  "amazonReviewCount": 4,
+  "brand": "Merk: DEWALT",
+  "seo": {
+    "title": "",
+    "description": "",
+    "keywords": []
+  },
+  "reviews": {
+    "averageRating": 4.2,
+    "totalReviews": 4,
+    "breakdown": {
+      "5": 60,
+      "4": 25,
+      "3": 10,
+      "2": 3,
+      "1": 2
+    }
+  }
+}
