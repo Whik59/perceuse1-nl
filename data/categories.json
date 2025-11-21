@@ -1,499 +1,431 @@
 [
   {
-    "slug": "toaster-nach-typ",
-    "name": "Nach Typ",
-    "categoryNameCanonical": "Nach Typ",
-    "description": "Finden Sie den perfekten Toaster basierend auf Bauart und primärer Funktion, von klassischen Modellen bis hin zu multifunktionalen Geräten.",
+    "slug": "par-type",
+    "name": "Par Type",
+    "categoryNameCanonical": "Par Type",
+    "description": "Choisissez votre perceuse en fonction de sa conception et de son mécanisme principal, adaptée à des tâches spécifiques.",
     "subcategories": [
       {
-        "slug": "langschlitz-toaster",
-        "name": "Langschlitz-Toaster",
-        "categoryNameCanonical": "Langschlitz-Toaster",
-        "description": "Ideal für große Brotscheiben, Bauernbrot oder Baguettes, mit einem oder zwei langen Schlitzen."
+        "slug": "perceuse-visseuse",
+        "name": "Perceuse Visseuse",
+        "categoryNameCanonical": "Perceuse Visseuse",
+        "description": "L'outil polyvalent par excellence pour percer et visser dans la plupart des matériaux."
       },
       {
-        "slug": "2-schlitz-toaster",
-        "name": "2-Schlitz-Toaster",
-        "categoryNameCanonical": "2-Schlitz-Toaster",
-        "description": "Klassische und kompakte Toaster mit zwei Schlitzen, perfekt für Singles und kleine Haushalte."
+        "slug": "perceuse-a-percussion",
+        "name": "Perceuse à Percussion",
+        "categoryNameCanonical": "Perceuse à Percussion",
+        "description": "Idéale pour percer les matériaux durs comme la brique, le parpaing ou le béton léger."
       },
       {
-        "slug": "4-schlitz-toaster",
-        "name": "4-Schlitz-Toaster",
-        "categoryNameCanonical": "4-Schlitz-Toaster",
-        "description": "Toaster mit vier Schlitzen für Familien oder den großen Frühstückshunger, um mehrere Scheiben gleichzeitig zu toasten."
+        "slug": "perceuse-a-colonne",
+        "name": "Perceuse à Colonne",
+        "categoryNameCanonical": "Perceuse à Colonne",
+        "description": "Pour des perçages fixes, précis et en série, montée sur un établi ou au sol."
       },
       {
-        "slug": "sandwich-toaster",
-        "name": "Sandwich-Toaster",
-        "categoryNameCanonical": "Sandwich-Toaster",
-        "description": "Spezialisierte Toaster mit Einsätzen oder Zangen zum Zubereiten von warmen, getoasteten Sandwiches."
+        "slug": "perceuse-d-angle",
+        "name": "Perceuse d'Angle",
+        "categoryNameCanonical": "Perceuse d'Angle",
+        "description": "Conçue pour atteindre les zones difficiles d'accès et les espaces restreints."
       },
       {
-        "slug": "toaster-mit-display",
-        "name": "Toaster mit Display",
-        "categoryNameCanonical": "Toaster mit Display",
-        "description": "Moderne Toaster mit digitalem Display für eine präzise Steuerung des Bräunungsgrads und Countdown-Anzeige."
+        "slug": "perforateur-burineur",
+        "name": "Perforateur Burineur",
+        "categoryNameCanonical": "Perforateur Burineur",
+        "description": "La solution la plus puissante pour percer le béton armé et pour les petits travaux de démolition."
       },
       {
-        "slug": "smarte-toaster",
-        "name": "Smarte Toaster",
-        "categoryNameCanonical": "Smarte Toaster",
-        "description": "Intelligente Toaster, die per App oder Sprachassistent (z.B. Alexa) gesteuert werden können."
+        "slug": "perceuse-magnetique",
+        "name": "Perceuse Magnétique",
+        "categoryNameCanonical": "Perceuse Magnétique",
+        "description": "Utilisée pour le perçage de précision sur des surfaces métalliques épaisses grâce à sa base aimantée."
       },
       {
-        "slug": "kombigeraete-toaster-und-backofen",
-        "name": "Kombigeräte (Toaster & Backofen)",
-        "categoryNameCanonical": "Kombigeräte (Toaster & Backofen)",
-        "description": "Multifunktionale Geräte, die die Funktionen eines Toasters und eines Mini-Backofens vereinen."
+        "slug": "perceuse-pneumatique",
+        "name": "Perceuse Pneumatique",
+        "categoryNameCanonical": "Perceuse Pneumatique",
+        "description": "Fonctionne à l'air comprimé, idéale pour les ateliers de mécanique et de carrosserie."
+      },
+      {
+        "slug": "perceuse-de-precision",
+        "name": "Perceuse de Précision",
+        "categoryNameCanonical": "Perceuse de Précision",
+        "description": "Pour les travaux de modélisme, de bijouterie ou d'électronique demandant une grande finesse."
       }
     ]
   },
   {
-    "slug": "toaster-nach-kapazitaet",
-    "name": "Nach Kapazität",
-    "categoryNameCanonical": "Nach Kapazität",
-    "description": "Wählen Sie die richtige Größe und Kapazität Ihres Toasters, passend zur Anzahl der Scheiben und zur Art des Brotes.",
+    "slug": "par-marque",
+    "name": "Par Marque",
+    "categoryNameCanonical": "Par Marque",
+    "description": "Découvrez les perceuses de vos marques professionnelles et grand public préférées.",
     "subcategories": [
       {
-        "slug": "toaster-fuer-2-scheiben",
-        "name": "Toaster für 2 Scheiben",
-        "categoryNameCanonical": "Toaster für 2 Scheiben",
-        "description": "Der Standard für die meisten Haushalte, ideal für das tägliche Frühstück."
+        "slug": "perceuse-bosch",
+        "name": "Perceuse Bosch",
+        "categoryNameCanonical": "Perceuse Bosch",
+        "description": "Explorez la gamme de perceuses Bosch, réputées pour leur fiabilité et leur innovation."
       },
       {
-        "slug": "toaster-fuer-4-scheiben",
-        "name": "Toaster für 4 Scheiben",
-        "categoryNameCanonical": "Toaster für 4 Scheiben",
-        "description": "Perfekt für Familien und alle, die schnell mehrere Toasts zubereiten möchten."
+        "slug": "perceuse-makita",
+        "name": "Perceuse Makita",
+        "categoryNameCanonical": "Perceuse Makita",
+        "description": "Trouvez la perceuse Makita adaptée à vos chantiers, connue pour sa robustesse et sa performance."
       },
       {
-        "slug": "toaster-fuer-1-lange-scheibe",
-        "name": "Toaster für 1 lange Scheibe",
-        "categoryNameCanonical": "Toaster für 1 lange Scheibe",
-        "description": "Langschlitz-Modelle, die eine durchgehende, große Brotscheibe aufnehmen können."
+        "slug": "perceuse-dewalt",
+        "name": "Perceuse Dewalt",
+        "categoryNameCanonical": "Perceuse Dewalt",
+        "description": "Découvrez les perceuses Dewalt, garanties robustes pour les professionnels exigeants."
       },
       {
-        "slug": "toaster-fuer-extra-breite-schlitze",
-        "name": "Toaster für extra breite Schlitze",
-        "categoryNameCanonical": "Toaster für extra breite Schlitze",
-        "description": "Ideal für dicke Brotscheiben, Bagels oder Brötchenhälften."
+        "slug": "perceuse-ryobi",
+        "name": "Perceuse Ryobi",
+        "categoryNameCanonical": "Perceuse Ryobi",
+        "description": "La sélection de perceuses Ryobi, idéales pour le bricolage avec le concept de batterie ONE+."
       },
       {
-        "slug": "kompakt-toaster",
-        "name": "Kompakt-Toaster",
-        "categoryNameCanonical": "Kompakt-Toaster",
-        "description": "Platzsparende Toaster, die sich ideal für kleine Küchen oder für Reisen eignen."
+        "slug": "perceuse-milwaukee",
+        "name": "Perceuse Milwaukee",
+        "categoryNameCanonical": "Perceuse Milwaukee",
+        "description": "Optez pour la puissance et la durabilité des perceuses Milwaukee, conçues pour les conditions extrêmes."
       },
       {
-        "slug": "xl-toaster",
-        "name": "XL Toaster",
-        "categoryNameCanonical": "XL Toaster",
-        "description": "Große Toaster mit hoher Kapazität oder besonders großen Schlitzen für spezielle Anforderungen."
+        "slug": "perceuse-hitachi",
+        "name": "Perceuse Hitachi",
+        "categoryNameCanonical": "Perceuse Hitachi",
+        "description": "Retrouvez les perceuses Hitachi (maintenant HiKOKI), reconnues pour leur technologie de pointe."
+      },
+      {
+        "slug": "perceuse-einhell",
+        "name": "Perceuse Einhell",
+        "categoryNameCanonical": "Perceuse Einhell",
+        "description": "Découvrez les outils Einhell, offrant un excellent rapport qualité-prix pour tous vos projets."
+      },
+      {
+        "slug": "perceuse-black-decker",
+        "name": "Perceuse Black & Decker",
+        "categoryNameCanonical": "Perceuse Black & Decker",
+        "description": "Les perceuses Black & Decker, parfaites pour les tâches de bricolage quotidiennes à la maison."
       }
     ]
   },
   {
-    "slug": "toaster-nach-material",
-    "name": "Nach Material",
-    "categoryNameCanonical": "Nach Material",
-    "description": "Entdecken Sie Toaster aus verschiedenen Materialien, die zu Ihrem Küchenstil und Ihren Qualitätsansprüchen passen.",
+    "slug": "par-alimentation",
+    "name": "Par Alimentation",
+    "categoryNameCanonical": "Par Alimentation",
+    "description": "Sélectionnez votre perceuse en fonction de sa source d'alimentation : sans fil pour la liberté, filaire pour la puissance continue.",
     "subcategories": [
       {
-        "slug": "edelstahl-toaster",
-        "name": "Edelstahl-Toaster",
-        "categoryNameCanonical": "Edelstahl-Toaster",
-        "description": "Robuste, langlebige und hygienische Toaster in modernem oder klassischem Edelstahl-Look."
+        "slug": "perceuse-sans-fil",
+        "name": "Perceuse Sans Fil",
+        "categoryNameCanonical": "Perceuse Sans Fil",
+        "description": "Profitez d'une liberté de mouvement totale avec notre sélection de perceuses sur batterie."
       },
       {
-        "slug": "cromargan-toaster",
-        "name": "Cromargan Toaster",
-        "categoryNameCanonical": "Cromargan Toaster",
-        "description": "Hochwertige Toaster aus dem patentierten Cromargan® Edelstahl von WMF, besonders widerstandsfähig und elegant."
+        "slug": "perceuse-filaire",
+        "name": "Perceuse Filaire",
+        "categoryNameCanonical": "Perceuse Filaire",
+        "description": "Pour une puissance maximale et une autonomie illimitée sur secteur."
       },
       {
-        "slug": "kunststoff-toaster",
-        "name": "Kunststoff-Toaster",
-        "categoryNameCanonical": "Kunststoff-Toaster",
-        "description": "Leichte Toaster in einer Vielzahl von Farben und Formen, oft mit Cool-Touch-Gehäuse."
+        "slug": "perceuse-12v",
+        "name": "Perceuse 12V",
+        "categoryNameCanonical": "Perceuse 12V",
+        "description": "Des modèles compacts et légers, parfaits pour les travaux d'assemblage et les accès difficiles."
       },
       {
-        "slug": "chrom-toaster",
-        "name": "Chrom-Toaster",
-        "categoryNameCanonical": "Chrom-Toaster",
-        "description": "Toaster mit einer hochglänzenden Chromoberfläche für einen auffälligen Retro- oder Design-Look."
+        "slug": "perceuse-18v",
+        "name": "Perceuse 18V",
+        "categoryNameCanonical": "Perceuse 18V",
+        "description": "La tension la plus polyvalente, offrant un excellent compromis entre puissance et maniabilité."
       },
       {
-        "slug": "aluminium-toaster",
-        "name": "Aluminium-Toaster",
-        "categoryNameCanonical": "Aluminium-Toaster",
-        "description": "Leichte und dennoch stabile Toaster aus gebürstetem oder lackiertem Aluminium."
+        "slug": "perceuse-20v",
+        "name": "Perceuse 20V",
+        "categoryNameCanonical": "Perceuse 20V",
+        "description": "Pour plus de puissance et d'autonomie lors des travaux exigeants."
       },
       {
-        "slug": "glas-toaster",
-        "name": "Glas-Toaster",
-        "categoryNameCanonical": "Glas-Toaster",
-        "description": "Moderne Toaster mit Glaselementen, die es ermöglichen, den Bräunungsvorgang zu beobachten."
-      },
-      {
-        "slug": "toaster-mit-holz-elementen",
-        "name": "Toaster mit Holz-Elementen",
-        "categoryNameCanonical": "Toaster mit Holz-Elementen",
-        "description": "Toaster mit Akzenten aus Holz oder Bambus für eine natürliche und warme Optik."
+        "slug": "perceuse-36v",
+        "name": "Perceuse 36V",
+        "categoryNameCanonical": "Perceuse 36V",
+        "description": "La puissance des outils filaires dans un format sans fil, pour les applications les plus intensives."
       }
     ]
   },
   {
-    "slug": "toaster-nach-preis",
-    "name": "Nach Preis",
-    "categoryNameCanonical": "Nach Preis",
-    "description": "Filtern Sie Toaster nach Ihrem Budget. Wir bieten eine breite Auswahl in allen Preisklassen.",
+    "slug": "par-fonctionnalite",
+    "name": "Par Fonctionnalité",
+    "categoryNameCanonical": "Par Fonctionnalité",
+    "description": "Affinez votre recherche avec des fonctionnalités spécifiques qui améliorent la performance et le confort d'utilisation.",
     "subcategories": [
       {
-        "slug": "toaster-unter-30-euro",
-        "name": "Toaster unter 30€",
-        "categoryNameCanonical": "Toaster unter 30€",
-        "description": "Günstige und funktionale Toaster für preisbewusste Käufer und den Einstieg.",
+        "slug": "perceuse-brushless",
+        "name": "Perceuse Brushless",
+        "categoryNameCanonical": "Perceuse Brushless",
+        "description": "Découvrez les perceuses avec moteur sans charbon pour plus de puissance, d'autonomie et de durabilité."
+      },
+      {
+        "slug": "perceuse-avec-eclairage-led",
+        "name": "Perceuse avec Éclairage LED",
+        "categoryNameCanonical": "Perceuse avec Éclairage LED",
+        "description": "Travaillez avec précision même dans les zones sombres grâce à l'éclairage LED intégré."
+      },
+      {
+        "slug": "perceuse-compacte-legere",
+        "name": "Perceuse Compacte et Légère",
+        "categoryNameCanonical": "Perceuse Compacte et Légère",
+        "description": "Des modèles maniables et ergonomiques pour un confort optimal lors des utilisations prolongées."
+      },
+      {
+        "slug": "perceuse-avec-mandrin-autoserrant",
+        "name": "Perceuse avec Mandrin Autoserrant",
+        "categoryNameCanonical": "Perceuse avec Mandrin Autoserrant",
+        "description": "Changez de foret ou d'embout rapidement et sans clé pour un gain de temps maximal."
+      },
+      {
+        "slug": "perceuse-avec-collecteur-poussiere",
+        "name": "Perceuse avec Collecteur de Poussière",
+        "categoryNameCanonical": "Perceuse avec Collecteur de Poussière",
+        "description": "Gardez votre espace de travail propre grâce aux systèmes d'aspiration de poussière intégrés."
+      },
+      {
+        "slug": "perceuse-a-vitesse-variable",
+        "name": "Perceuse à Vitesse Variable",
+        "categoryNameCanonical": "Perceuse à Vitesse Variable",
+        "description": "Contrôlez précisément la vitesse de rotation pour un démarrage en douceur et une adaptation parfaite au matériau."
+      }
+    ]
+  },
+  {
+    "slug": "par-usage",
+    "name": "Par Usage",
+    "categoryNameCanonical": "Par Usage",
+    "description": "Trouvez la perceuse parfaitement adaptée à votre type de projet, qu'il soit professionnel ou domestique.",
+    "subcategories": [
+      {
+        "slug": "perceuse-professionnelle-chantier",
+        "name": "Perceuse Professionnelle / de Chantier",
+        "categoryNameCanonical": "Perceuse Professionnelle / de Chantier",
+        "description": "Des outils robustes, puissants et endurants conçus pour un usage intensif quotidien."
+      },
+      {
+        "slug": "perceuse-bricolage-domicile",
+        "name": "Perceuse pour Bricolage / Domicile",
+        "categoryNameCanonical": "Perceuse pour Bricolage / Domicile",
+        "description": "Des perceuses polyvalentes et faciles à utiliser pour tous vos projets de réparation et de décoration."
+      },
+      {
+        "slug": "perceuse-pour-beton",
+        "name": "Perceuse pour Béton",
+        "categoryNameCanonical": "Perceuse pour Béton",
+        "description": "Sélection de perceuses à percussion et perforateurs pour venir à bout des matériaux les plus durs."
+      },
+      {
+        "slug": "perceuse-pour-bois",
+        "name": "Perceuse pour Bois",
+        "categoryNameCanonical": "Perceuse pour Bois",
+        "description": "Des perceuses précises et maniables, idéales pour la menuiserie, l'ébénisterie et la charpenterie."
+      },
+      {
+        "slug": "perceuse-pour-metal",
+        "name": "Perceuse pour Métal",
+        "categoryNameCanonical": "Perceuse pour Métal",
+        "description": "Des modèles puissants avec un couple élevé pour percer l'acier, l'aluminium et autres métaux."
+      },
+      {
+        "slug": "perceuse-pour-carrelage",
+        "name": "Perceuse pour Carrelage",
+        "categoryNameCanonical": "Perceuse pour Carrelage",
+        "description": "Des outils à vitesse variable pour percer la faïence et le grès cérame sans les fissurer."
+      },
+      {
+        "slug": "perceuse-de-modelisme",
+        "name": "Perceuse de Modélisme et Artisanat",
+        "categoryNameCanonical": "Perceuse de Modélisme et Artisanat",
+        "description": "Mini-perceuses pour les travaux de haute précision sur maquettes, bijoux et petits objets."
+      },
+      {
+        "slug": "perceuse-jouet",
+        "name": "Perceuse Jouet pour Enfant",
+        "categoryNameCanonical": "Perceuse Jouet pour Enfant",
+        "description": "Initiez les plus jeunes au bricolage en toute sécurité avec des imitations réalistes et inoffensives."
+      }
+    ]
+  },
+  {
+    "slug": "par-prix",
+    "name": "Par Prix",
+    "categoryNameCanonical": "Par Prix",
+    "description": "Filtrez notre sélection de perceuses en fonction de votre budget, du modèle économique au haut de gamme.",
+    "subcategories": [
+      {
+        "slug": "perceuse-moins-de-50-euros",
+        "name": "Perceuse moins de 50€",
+        "categoryNameCanonical": "Perceuse moins de 50€",
+        "description": "Découvrez notre sélection de perceuses pour les petits budgets et les usages occasionnels.",
         "priceRange": {
           "lowPrice": 0,
-          "highPrice": 3000
-        }
-      },
-      {
-        "slug": "toaster-30-euro-50-euro",
-        "name": "Toaster 30€-50€",
-        "categoryNameCanonical": "Toaster 30€-50€",
-        "description": "Toaster im mittleren Preissegment mit einem hervorragenden Preis-Leistungs-Verhältnis.",
-        "priceRange": {
-          "lowPrice": 3000,
           "highPrice": 5000
         }
       },
       {
-        "slug": "toaster-50-euro-75-euro",
-        "name": "Toaster 50€-75€",
-        "categoryNameCanonical": "Toaster 50€-75€",
-        "description": "Hochwertige Modelle von bekannten Marken mit zusätzlichen Funktionen und besserer Verarbeitung.",
+        "slug": "perceuse-entre-50-et-100-euros",
+        "name": "Perceuse entre 50€ et 100€",
+        "categoryNameCanonical": "Perceuse entre 50€ et 100€",
+        "description": "Trouvez des perceuses de qualité pour le bricolage régulier à un prix abordable.",
         "priceRange": {
           "lowPrice": 5000,
-          "highPrice": 7500
-        }
-      },
-      {
-        "slug": "toaster-75-euro-100-euro",
-        "name": "Toaster 75€-100€",
-        "categoryNameCanonical": "Toaster 75€-100€",
-        "description": "Toaster für anspruchsvolle Nutzer, oft mit speziellem Design oder Premium-Funktionen.",
-        "priceRange": {
-          "lowPrice": 7500,
           "highPrice": 10000
         }
       },
       {
-        "slug": "toaster-100-euro-150-euro",
-        "name": "Toaster 100€-150€",
-        "categoryNameCanonical": "Toaster 100€-150€",
-        "description": "Premium-Toaster und Design-Ikonen, die Leistung und Ästhetik vereinen.",
+        "slug": "perceuse-entre-100-et-150-euros",
+        "name": "Perceuse entre 100€ et 150€",
+        "categoryNameCanonical": "Perceuse entre 100€ et 150€",
+        "description": "Explorez des modèles de marques reconnues offrant un excellent rapport performance/prix.",
         "priceRange": {
           "lowPrice": 10000,
           "highPrice": 15000
         }
       },
       {
-        "slug": "toaster-ueber-150-euro",
-        "name": "Toaster über 150€",
-        "categoryNameCanonical": "Toaster über 150€",
-        "description": "Absolute High-End- und Luxus-Toaster für Designliebhaber und höchste Qualitätsansprüche.",
+        "slug": "perceuse-entre-150-et-250-euros",
+        "name": "Perceuse entre 150€ et 250€",
+        "categoryNameCanonical": "Perceuse entre 150€ et 250€",
+        "description": "Une gamme de perceuses performantes et durables pour les bricoleurs avertis et les professionnels.",
         "priceRange": {
           "lowPrice": 15000,
+          "highPrice": 25000
+        }
+      },
+      {
+        "slug": "perceuse-entre-250-et-500-euros",
+        "name": "Perceuse entre 250€ et 500€",
+        "categoryNameCanonical": "Perceuse entre 250€ et 500€",
+        "description": "Accédez à des perceuses professionnelles haut de gamme, conçues pour un usage intensif.",
+        "priceRange": {
+          "lowPrice": 25000,
+          "highPrice": 50000
+        }
+      },
+      {
+        "slug": "perceuse-plus-de-500-euros",
+        "name": "Perceuse plus de 500€",
+        "categoryNameCanonical": "Perceuse plus de 500€",
+        "description": "Le meilleur de la technologie et de la puissance pour les applications les plus exigeantes.",
+        "priceRange": {
+          "lowPrice": 50000,
           "highPrice": null
         }
       }
     ]
   },
   {
-    "slug": "toaster-nach-funktionen",
-    "name": "Nach Funktionen",
-    "categoryNameCanonical": "Nach Funktionen",
-    "description": "Wählen Sie Ihren Toaster anhand praktischer Zusatzfunktionen, die den Alltag erleichtern.",
+    "slug": "pieces-et-accessoires",
+    "name": "Pièces et Accessoires",
+    "categoryNameCanonical": "Pièces et Accessoires",
+    "description": "Équipez et entretenez votre outil avec notre large gamme de pièces et d'accessoires pour perceuses.",
     "subcategories": [
       {
-        "slug": "toaster-mit-broetchenaufsatz",
-        "name": "Toaster mit Brötchenaufsatz",
-        "categoryNameCanonical": "Toaster mit Brötchenaufsatz",
-        "description": "Toaster mit integriertem oder abnehmbarem Aufsatz zum Aufbacken von Brötchen, Croissants und anderem Gebäck."
+        "slug": "batteries-pour-perceuse",
+        "name": "Batteries pour perceuse",
+        "categoryNameCanonical": "Batteries pour perceuse",
+        "description": "Trouvez des batteries supplémentaires ou de rechange pour ne jamais être à court d'énergie."
       },
       {
-        "slug": "toaster-mit-bagel-funktion",
-        "name": "Toaster mit Bagel-Funktion",
-        "categoryNameCanonical": "Toaster mit Bagel-Funktion",
-        "description": "Spezialfunktion, die Bagels innen toastet und außen nur wärmt, für das perfekte Ergebnis."
+        "slug": "chargeurs-pour-perceuse",
+        "name": "Chargeurs pour perceuse",
+        "categoryNameCanonical": "Chargeurs pour perceuse",
+        "description": "Découvrez nos chargeurs standards et rapides pour toutes les marques de perceuses."
       },
       {
-        "slug": "toaster-mit-auftaufunktion",
-        "name": "Toaster mit Auftaufunktion",
-        "categoryNameCanonical": "Toaster mit Auftaufunktion",
-        "description": "Taut gefrorenes Brot schonend auf und bräunt es anschließend in einem einzigen Durchgang."
+        "slug": "forets-et-meches-pour-perceuse",
+        "name": "Forêts et Mèches pour perceuse",
+        "categoryNameCanonical": "Forêts et Mèches pour perceuse",
+        "description": "Un large choix de forêts et mèches pour percer le bois, le métal, le béton et d'autres matériaux."
       },
       {
-        "slug": "toaster-mit-warmhaltefunktion",
-        "name": "Toaster mit Warmhaltefunktion",
-        "categoryNameCanonical": "Toaster mit Warmhaltefunktion",
-        "description": "Hält den fertigen Toast warm, ohne ihn weiter zu bräunen oder austrocknen zu lassen."
+        "slug": "embouts-de-vissage-pour-perceuse",
+        "name": "Embouts de vissage pour perceuse",
+        "categoryNameCanonical": "Embouts de vissage pour perceuse",
+        "description": "Coffrets et embouts individuels (plats, cruciformes, Torx...) pour tous types de vis."
       },
       {
-        "slug": "toaster-mit-countdown-timer",
-        "name": "Toaster mit Countdown-Timer",
-        "categoryNameCanonical": "Toaster mit Countdown-Timer",
-        "description": "Zeigt die verbleibende Röstzeit an, sodass Sie genau wissen, wann Ihr Toast fertig ist."
+        "slug": "mandrins-pour-perceuse",
+        "name": "Mandrins pour perceuse",
+        "categoryNameCanonical": "Mandrins pour perceuse",
+        "description": "Remplacez votre mandrin usé avec nos modèles à clé ou autoserrants."
       },
       {
-        "slug": "toaster-mit-touch-bedienung",
-        "name": "Toaster mit Touch-Bedienung",
-        "categoryNameCanonical": "Toaster mit Touch-Bedienung",
-        "description": "Moderne Toaster mit intuitiven Touch-Bedienelementen statt klassischen Knöpfen und Hebeln."
+        "slug": "scies-cloche-pour-perceuse",
+        "name": "Scies cloche pour perceuse",
+        "categoryNameCanonical": "Scies cloche pour perceuse",
+        "description": "Pour réaliser des perçages de grand diamètre dans le bois, le plâtre ou le métal."
       },
       {
-        "slug": "toaster-mit-kruemelschublade",
-        "name": "Toaster mit Krümelschublade",
-        "categoryNameCanonical": "Toaster mit Krümelschublade",
-        "description": "Für eine einfache und saubere Reinigung. Finden Sie Modelle mit leicht entnehmbarer Krümelschublade."
+        "slug": "brosses-rotatives-pour-perceuse",
+        "name": "Brosses rotatives pour perceuse",
+        "categoryNameCanonical": "Brosses rotatives pour perceuse",
+        "description": "Pour décaper, nettoyer, polir ou poncer des surfaces avec votre perceuse."
+      },
+      {
+        "slug": "supports-et-guides-pour-perceuse",
+        "name": "Supports et Guides pour perceuse",
+        "categoryNameCanonical": "Supports et Guides pour perceuse",
+        "description": "Transformez votre perceuse portative en perceuse à colonne pour plus de précision."
+      },
+      {
+        "slug": "coffrets-de-transport-pour-perceuse",
+        "name": "Coffrets de transport pour perceuse",
+        "categoryNameCanonical": "Coffrets de transport pour perceuse",
+        "description": "Protégez et transportez facilement votre perceuse et ses accessoires."
       }
     ]
   },
   {
-    "slug": "toaster-nach-marke",
-    "name": "Nach Marke",
-    "categoryNameCanonical": "Nach Marke",
-    "description": "Kaufen Sie Toaster Ihrer Lieblingsmarken. Hier finden Sie eine Auswahl der beliebtesten und meistgesuchten Hersteller.",
+    "slug": "par-style",
+    "name": "Par Style",
+    "categoryNameCanonical": "Par Style",
+    "description": "Sélectionnez votre perceuse par couleur, assortie à votre collection d'outils ou simplement selon vos préférences.",
     "subcategories": [
       {
-        "slug": "tefal-toaster",
-        "name": "Tefal Toaster",
-        "categoryNameCanonical": "Tefal Toaster",
-        "description": "Entdecken Sie die innovativen und zuverlässigen Toaster von Tefal."
+        "slug": "perceuse-noire",
+        "name": "Perceuse Noire",
+        "categoryNameCanonical": "Perceuse Noire",
+        "description": "Des modèles au design sobre et professionnel de couleur noire."
       },
       {
-        "slug": "smeg-toaster",
-        "name": "Smeg Toaster",
-        "categoryNameCanonical": "Smeg Toaster",
-        "description": "Kultige Toaster im Retro-Design der 50er Jahre, ein Highlight in jeder Küche."
+        "slug": "perceuse-bleue",
+        "name": "Perceuse Bleue",
+        "categoryNameCanonical": "Perceuse Bleue",
+        "description": "Retrouvez les perceuses bleues, couleur emblématique de marques comme Bosch Professionnel."
       },
       {
-        "slug": "bosch-toaster",
-        "name": "Bosch Toaster",
-        "categoryNameCanonical": "Bosch Toaster",
-        "description": "Toaster von Bosch überzeugen durch Qualität, Langlebigkeit und innovative Technik."
+        "slug": "perceuse-jaune",
+        "name": "Perceuse Jaune",
+        "categoryNameCanonical": "Perceuse Jaune",
+        "description": "Optez pour le jaune vif, signature de la marque Dewalt."
       },
       {
-        "slug": "philips-toaster",
-        "name": "Philips Toaster",
-        "categoryNameCanonical": "Philips Toaster",
-        "description": "Finden Sie den passenden Philips Toaster für gleichmäßig gebräunten Toast, jeden Tag."
+        "slug": "perceuse-rouge",
+        "name": "Perceuse Rouge",
+        "categoryNameCanonical": "Perceuse Rouge",
+        "description": "La couleur rouge distinctive des outils haute performance comme Milwaukee ou Einhell."
       },
       {
-        "slug": "wmf-toaster",
-        "name": "WMF Toaster",
-        "categoryNameCanonical": "WMF Toaster",
-        "description": "Elegante Toaster aus Cromargan® Edelstahl für höchste Ansprüche an Design und Funktion."
+        "slug": "perceuse-verte",
+        "name": "Perceuse Verte",
+        "categoryNameCanonical": "Perceuse Verte",
+        "description": "Choisissez le vert, associé aux gammes de bricolage de marques comme Ryobi ou Bosch."
       },
       {
-        "slug": "braun-toaster",
-        "name": "Braun Toaster",
-        "categoryNameCanonical": "Braun Toaster",
-        "description": "Toaster von Braun stehen für zeitloses Design und intuitive Bedienung."
-      },
-      {
-        "slug": "severin-toaster",
-        "name": "Severin Toaster",
-        "categoryNameCanonical": "Severin Toaster",
-        "description": "Qualität aus dem Sauerland: Entdecken Sie die vielfältige Auswahl an Severin Toastern."
-      },
-      {
-        "slug": "siemens-toaster",
-        "name": "Siemens Toaster",
-        "categoryNameCanonical": "Siemens Toaster",
-        "description": "Siemens Toaster bieten moderne Technologie und elegantes Design für Ihre Küche."
-      },
-      {
-        "slug": "delonghi-toaster",
-        "name": "De'Longhi Toaster",
-        "categoryNameCanonical": "De'Longhi Toaster",
-        "description": "Italienisches Design trifft auf Funktionalität: Entdecken Sie die Design-Toaster von De'Longhi."
-      },
-      {
-        "slug": "aeg-toaster",
-        "name": "AEG Toaster",
-        "categoryNameCanonical": "AEG Toaster",
-        "description": "Toaster von AEG, die perfekt in Form und Funktion sind."
-      },
-      {
-        "slug": "kitchenaid-toaster",
-        "name": "KitchenAid Toaster",
-        "categoryNameCanonical": "KitchenAid Toaster",
-        "description": "Premium-Toaster von KitchenAid, bekannt für ihr ikonisches Design und ihre Robustheit."
-      },
-      {
-        "slug": "lg-toaster",
-        "name": "LG Toaster",
-        "categoryNameCanonical": "LG Toaster",
-        "description": "Entdecken Sie innovative Toaster von LG mit modernster Technologie."
-      }
-    ]
-  },
-  {
-    "slug": "toaster-nach-stil",
-    "name": "Nach Stil",
-    "categoryNameCanonical": "Nach Stil",
-    "description": "Finden Sie einen Toaster, der nicht nur funktional ist, sondern auch perfekt zu Ihrem Einrichtungsstil passt.",
-    "subcategories": [
-      {
-        "slug": "retro-toaster",
-        "name": "Retro Toaster",
-        "categoryNameCanonical": "Retro Toaster",
-        "description": "Toaster im Vintage- und Retro-Look der 50er und 60er Jahre, oft in Pastellfarben oder mit Chrom-Details."
-      },
-      {
-        "slug": "design-toaster",
-        "name": "Design Toaster",
-        "categoryNameCanonical": "Design Toaster",
-        "description": "Moderne Toaster mit einzigartigem Design, die ein Statement in Ihrer Küche setzen."
-      },
-      {
-        "slug": "toaster-in-schwarz",
-        "name": "Toaster in Schwarz",
-        "categoryNameCanonical": "Toaster in Schwarz",
-        "description": "Elegante und zeitlose Toaster in matten oder glänzenden Schwarztönen."
-      },
-      {
-        "slug": "toaster-in-weiss",
-        "name": "Toaster in Weiß",
-        "categoryNameCanonical": "Toaster in Weiß",
-        "description": "Klassische und minimalistische Toaster in Weiß, passend zu jeder Kücheneinrichtung."
-      },
-      {
-        "slug": "toaster-in-beige-creme",
-        "name": "Toaster in Beige / Creme",
-        "categoryNameCanonical": "Toaster in Beige / Creme",
-        "description": "Toaster in warmen Beige- und Cremetönen für eine gemütliche Atmosphäre."
-      },
-      {
-        "slug": "toaster-in-rot",
-        "name": "Toaster in Rot",
-        "categoryNameCanonical": "Toaster in Rot",
-        "description": "Setzen Sie einen Farbakzent mit einem auffälligen Toaster in Rot."
-      },
-      {
-        "slug": "toaster-in-blau",
-        "name": "Toaster in Blau",
-        "categoryNameCanonical": "Toaster in Blau",
-        "description": "Entdecken Sie Toaster in verschiedenen Blautönen, von Pastell bis Marineblau."
-      },
-      {
-        "slug": "toaster-in-gruen",
-        "name": "Toaster in Grün",
-        "categoryNameCanonical": "Toaster in Grün",
-        "description": "Frische Akzente für Ihre Küche mit Toastern in Apfelgrün, Mintgrün oder Salbeigrün."
-      },
-      {
-        "slug": "kupferfarbener-toaster",
-        "name": "Kupferfarbener Toaster",
-        "categoryNameCanonical": "Kupferfarbener Toaster",
-        "description": "Trendige Toaster im Kupfer-Look für eine moderne und edle Küchenausstattung."
-      },
-      {
-        "slug": "bunter-toaster",
-        "name": "Bunter Toaster",
-        "categoryNameCanonical": "Bunter Toaster",
-        "description": "Für alle, die es farbenfroh mögen: Toaster mit Mustern oder in mehreren Farben."
-      }
-    ]
-  },
-  {
-    "slug": "toaster-nach-verwendung",
-    "name": "Nach Verwendung",
-    "categoryNameCanonical": "Nach Verwendung",
-    "description": "Finden Sie den idealen Toaster für Ihren spezifischen Anwendungsbereich, ob für die Familie, für unterwegs oder das Büro.",
-    "subcategories": [
-      {
-        "slug": "toaster-fuer-die-familie",
-        "name": "Toaster für die Familie",
-        "categoryNameCanonical": "Toaster für die Familie",
-        "description": "Geräumige 4-Schlitz- oder Langschlitz-Toaster, die den morgendlichen Ansturm bewältigen."
-      },
-      {
-        "slug": "toaster-fuer-singles-und-paare",
-        "name": "Toaster für Singles & Paare",
-        "categoryNameCanonical": "Toaster für Singles & Paare",
-        "description": "Kompakte 2-Schlitz-Toaster, die wenig Platz beanspruchen und für den täglichen Bedarf ausreichen."
-      },
-      {
-        "slug": "toaster-fuer-camping-und-reisen",
-        "name": "Toaster für Camping & Reisen",
-        "categoryNameCanonical": "Toaster für Camping & Reisen",
-        "description": "Kleine, leichte und robuste Toaster, ideal für den Einsatz im Wohnmobil, Wohnwagen oder auf dem Campingplatz."
-      },
-      {
-        "slug": "toaster-fuer-das-buero",
-        "name": "Toaster für das Büro",
-        "categoryNameCanonical": "Toaster für das Büro",
-        "description": "Zuverlässige und einfach zu bedienende Toaster für die Gemeinschaftsküche im Büro."
-      },
-      {
-        "slug": "toaster-fuer-bagel-liebhaber",
-        "name": "Toaster für Bagel-Liebhaber",
-        "categoryNameCanonical": "Toaster für Bagel-Liebhaber",
-        "description": "Modelle mit extra breiten Schlitzen und spezieller Bagel-Funktion."
-      },
-      {
-        "slug": "toaster-fuer-design-enthusiasten",
-        "name": "Toaster für Design-Enthusiasten",
-        "categoryNameCanonical": "Toaster für Design-Enthusiasten",
-        "description": "Stilvolle Toaster, die Funktionalität mit außergewöhnlicher Ästhetik verbinden."
-      }
-    ]
-  },
-  {
-    "slug": "toaster-teile-und-zubehoer",
-    "name": "Teile und Zubehör",
-    "categoryNameCanonical": "Teile und Zubehör",
-    "description": "Hier finden Sie nützliches Zubehör und Ersatzteile, um die Funktionalität Ihres Toasters zu erweitern oder ihn zu reparieren.",
-    "subcategories": [
-      {
-        "slug": "abdeckhauben-fuer-toaster",
-        "name": "Abdeckhauben für Toaster",
-        "categoryNameCanonical": "Abdeckhauben für Toaster",
-        "description": "Schützen Sie Ihren Toaster vor Staub und Schmutz, wenn er nicht in Gebrauch ist."
-      },
-      {
-        "slug": "broetchenaufsaetze-fuer-toaster",
-        "name": "Brötchenaufsätze für Toaster",
-        "categoryNameCanonical": "Brötchenaufsätze für Toaster",
-        "description": "Separate Aufsätze zum Nachrüsten, um Brötchen und Croissants aufzuwärmen."
-      },
-      {
-        "slug": "sandwich-zangen-fuer-toaster",
-        "name": "Sandwich-Zangen für Toaster",
-        "categoryNameCanonical": "Sandwich-Zangen für Toaster",
-        "description": "Praktische Zangen, um Sandwiches einfach und sicher im Toaster zuzubereiten und zu entnehmen."
-      },
-      {
-        "slug": "toaster-beutel",
-        "name": "Toaster-Beutel",
-        "categoryNameCanonical": "Toaster-Beutel",
-        "description": "Wiederverwendbare Beutel zum Zubereiten von gegrillten Käsesandwiches, ohne den Toaster zu verschmutzen."
-      },
-      {
-        "slug": "ablagen-fuer-toaster",
-        "name": "Ablagen für Toaster",
-        "categoryNameCanonical": "Ablagen für Toaster",
-        "description": "Zusätzliche Gitter oder Ablagen, die auf oder neben dem Toaster platziert werden können."
-      },
-      {
-        "slug": "ersatz-kruemelschubladen-fuer-toaster",
-        "name": "Ersatz-Krümelschubladen für Toaster",
-        "categoryNameCanonical": "Ersatz-Krümelschubladen für Toaster",
-        "description": "Finden Sie die passende Ersatz-Krümelschublade für Ihr Toastermodell."
+        "slug": "perceuse-or",
+        "name": "Perceuse Or",
+        "categoryNameCanonical": "Perceuse Or",
+        "description": "Découvrez des éditions limitées ou des modèles au design unique avec des touches dorées."
       }
     ]
   }

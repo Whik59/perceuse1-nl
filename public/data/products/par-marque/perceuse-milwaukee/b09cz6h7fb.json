@@ -1,0 +1,46 @@
+{
+  "productId": "B09CZ6H7FB",
+  "name": "Milwaukee M12 BDD-201C Perceuse-visseuse sans fil",
+  "slug": "milwaukee-m12-bdd-201c-perceuse-visseuse-sans-fil",
+  "description": "1 x M12 BDD-0 - Perceuse sans fil | 1 x M12 B2 - M12 2.0Ah Batterie | 1 x C12 C - C12 Chargeur | 1 x BMC - Mallette de transport | 1 x M12 BDD-0 - Perceuse sans fil",
+  "shortDescription": "Milwaukee M12 BDD-201C Perceuse-visseuse sans fil",
+  "price": "174,80",
+  "compareAtPrice": 201,
+  "images": [
+    "https://m.media-amazon.com/images/I/51iIyYB+OsL._AC_SL1024_.jpg",
+    "https://m.media-amazon.com/images/I/61n1eCJ6hhL._AC_SL1267_.jpg",
+    "https://m.media-amazon.com/images/I/810CZ8Rl7yL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/31o5gIguo8L._AC_.jpg",
+    "https://m.media-amazon.com/images/I/41zhcL10DiL._AC_.jpg"
+  ],
+  "videos": [],
+  "category": "Perceuse Milwaukee",
+  "tags": [
+    "marque : milwaukee",
+    "perceuse milwaukee"
+  ],
+  "amazonUrl": "https://amazon.fr/dp/B09CZ6H7FB/?tag=clickclickh01-21",
+  "amazonASIN": "B09CZ6H7FB",
+  "affiliateId": "clickclickh01-21",
+  "originalAmazonTitle": "Milwaukee M12 BDD-201C Perceuse-visseuse sans fil",
+  "amazonPrice": "174,80€",
+  "amazonRating": 4.4,
+  "amazonReviewCount": 46,
+  "brand": "Marque : Milwaukee",
+  "seo": {
+    "title": "",
+    "description": "",
+    "keywords": []
+  },
+  "reviews": {
+    "averageRating": 4.4,
+    "totalReviews": 46,
+    "breakdown": {
+      "5": 60,
+      "4": 25,
+      "3": 10,
+      "2": 3,
+      "1": 2
+    }
+  }
+}

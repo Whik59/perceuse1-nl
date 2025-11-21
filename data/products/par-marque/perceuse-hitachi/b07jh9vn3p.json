@@ -1,0 +1,46 @@
+{
+  "productId": "B07JH9VN3P",
+  "name": "DV18VZ Taladro percusion",
+  "slug": "dv18vz-taladro-percusion",
+  "description": "Hitachi - Hikoki– Perceuse à percussion 13mm 690W – DV 18V | Vitesse à vide : 0 ~ 1000 / 3000 tr/min. | Percussions à vide 0 ~ 13 000 / 39 000 coups/min | Perçage béton Ø 18 / acier Ø 13 / bois Ø 40 mm. | Hitachi - Hikoki– Perceuse à percussion 13mm 690W – DV 18V",
+  "shortDescription": "DV18VZ Taladro percusion",
+  "price": "201,39",
+  "compareAtPrice": 231,
+  "images": [
+    "https://m.media-amazon.com/images/I/51wUYfl+EbL._AC_SL1001_.jpg",
+    "https://m.media-amazon.com/images/I/61boGIJWwEL._AC_SL1300_.jpg",
+    "https://m.media-amazon.com/images/I/71iUC8UKpPL._AC_SL1415_.jpg",
+    "https://m.media-amazon.com/images/I/31+N8IMBLqL._AC_.jpg",
+    "https://m.media-amazon.com/images/I/41Pr02GcNRL._AC_.jpg"
+  ],
+  "videos": [],
+  "category": "Perceuse Hitachi",
+  "tags": [
+    "marque : hikoki",
+    "perceuse hitachi"
+  ],
+  "amazonUrl": "https://amazon.fr/dp/B07JH9VN3P/?tag=clickclickh01-21",
+  "amazonASIN": "B07JH9VN3P",
+  "affiliateId": "clickclickh01-21",
+  "originalAmazonTitle": "DV18VZ Taladro percusion",
+  "amazonPrice": "201,39€",
+  "amazonRating": 5.0,
+  "amazonReviewCount": 2,
+  "brand": "Marque : HIKOKI",
+  "seo": {
+    "title": "",
+    "description": "",
+    "keywords": []
+  },
+  "reviews": {
+    "averageRating": 5.0,
+    "totalReviews": 2,
+    "breakdown": {
+      "5": 60,
+      "4": 25,
+      "3": 10,
+      "2": 3,
+      "1": 2
+    }
+  }
+}

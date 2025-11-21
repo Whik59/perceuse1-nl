@@ -1,0 +1,46 @@
+{
+  "productId": "B00LBWC2LG",
+  "name": "Perceuse électrique 710W avec variateur",
+  "slug": "perceuse-electrique-710w-avec-variateur",
+  "description": "Perceuse électrique 710W avec variateur | Perceuse électrique 710W avec variateur",
+  "shortDescription": "Perceuse électrique 710W avec variateur",
+  "price": "36,99",
+  "compareAtPrice": 42,
+  "images": [
+    "https://m.media-amazon.com/images/I/71dH8VQsURL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/71FIeK2RkxL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/71ovF0jahDL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/71pQCwA1JnL._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/81ScUD01tnL._AC_SL1500_.jpg"
+  ],
+  "videos": [],
+  "category": "Perceuse Filaire",
+  "tags": [
+    "marque : ribimex",
+    "perceuse filaire"
+  ],
+  "amazonUrl": "https://amazon.fr/dp/B00LBWC2LG/?tag=clickclickh01-21",
+  "amazonASIN": "B00LBWC2LG",
+  "affiliateId": "clickclickh01-21",
+  "originalAmazonTitle": "Perceuse électrique 710W avec variateur",
+  "amazonPrice": "36,99€",
+  "amazonRating": 3.7,
+  "amazonReviewCount": 107,
+  "brand": "Marque : RIBIMEX",
+  "seo": {
+    "title": "",
+    "description": "",
+    "keywords": []
+  },
+  "reviews": {
+    "averageRating": 3.7,
+    "totalReviews": 107,
+    "breakdown": {
+      "5": 60,
+      "4": 25,
+      "3": 10,
+      "2": 3,
+      "1": 2
+    }
+  }
+}

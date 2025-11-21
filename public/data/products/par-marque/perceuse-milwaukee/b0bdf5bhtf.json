@@ -1,0 +1,42 @@
+{
+  "productId": "B0BDF5BHTF",
+  "name": "Perceuse à Percussion M12 FPD2-0 Milwaukee, (4933479867)",
+  "slug": "perceuse-a-percussion-m12-fpd2-0-milwaukee-4933479",
+  "description": "",
+  "shortDescription": "Perceuse à Percussion M12 FPD2-0 Milwaukee, (4933479867)",
+  "price": "167,00",
+  "compareAtPrice": 192,
+  "images": [
+    "https://m.media-amazon.com/images/I/41KGF1+9pSL._AC_.jpg"
+  ],
+  "videos": [],
+  "category": "Perceuse Milwaukee",
+  "tags": [
+    "marque : milwaukee",
+    "perceuse milwaukee"
+  ],
+  "amazonUrl": "https://amazon.fr/dp/B0BDF5BHTF/?tag=clickclickh01-21",
+  "amazonASIN": "B0BDF5BHTF",
+  "affiliateId": "clickclickh01-21",
+  "originalAmazonTitle": "Perceuse à Percussion M12 FPD2-0 Milwaukee, (4933479867)",
+  "amazonPrice": "167,00€",
+  "amazonRating": 4.6,
+  "amazonReviewCount": 133,
+  "brand": "Marque : Milwaukee",
+  "seo": {
+    "title": "",
+    "description": "",
+    "keywords": []
+  },
+  "reviews": {
+    "averageRating": 4.6,
+    "totalReviews": 133,
+    "breakdown": {
+      "5": 60,
+      "4": 25,
+      "3": 10,
+      "2": 3,
+      "1": 2
+    }
+  }
+}

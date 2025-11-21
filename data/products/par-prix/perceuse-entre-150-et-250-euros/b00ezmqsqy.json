@@ -1,0 +1,45 @@
+{
+  "productId": "B00EZMQSQY",
+  "name": "Makita HP2071J Perceuse à percussion",
+  "slug": "makita-hp2071j-perceuse-a-percussion",
+  "description": "Facile à utiliser | Rapport qualité/prix | Design et durable | Facile à utiliser | Rapport qualité/prix",
+  "shortDescription": "Makita HP2071J Perceuse à percussion",
+  "price": "192,41",
+  "compareAtPrice": 221,
+  "images": [
+    "https://m.media-amazon.com/images/I/41-+JQriL-L._AC_SL1000_.jpg",
+    "https://m.media-amazon.com/images/I/51HY1wIa3sL._AC_SL1000_.jpg",
+    "https://m.media-amazon.com/images/I/31yaPznVuZL._AC_.jpg",
+    "https://m.media-amazon.com/images/I/41Q+A2FKKoL._AC_.jpg"
+  ],
+  "videos": [],
+  "category": "Perceuse entre 150€ et 250€",
+  "tags": [
+    "marque : makita",
+    "perceuse entre 150€ et 250€"
+  ],
+  "amazonUrl": "https://amazon.fr/dp/B00EZMQSQY/?tag=clickclickh01-21",
+  "amazonASIN": "B00EZMQSQY",
+  "affiliateId": "clickclickh01-21",
+  "originalAmazonTitle": "Makita HP2071J Perceuse à percussion",
+  "amazonPrice": "192,41€",
+  "amazonRating": 4.4,
+  "amazonReviewCount": 261,
+  "brand": "Marque : Makita",
+  "seo": {
+    "title": "",
+    "description": "",
+    "keywords": []
+  },
+  "reviews": {
+    "averageRating": 4.4,
+    "totalReviews": 261,
+    "breakdown": {
+      "5": 60,
+      "4": 25,
+      "3": 10,
+      "2": 3,
+      "1": 2
+    }
+  }
+}

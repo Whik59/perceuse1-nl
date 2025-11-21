@@ -1731,6 +1731,7 @@ PRODUCTS DATA (ONLY USE THESE {len(products_data)} PRODUCTS - DO NOT INVENT ANY 
 REQUIREMENTS:
 - Write in {self.language_map.get(self.output_language, self.output_language.title())}
 - CRITICAL: The title MUST use the exact category name "{category_name}" (e.g., "Avis, tests : les meilleurs {category_name}" for French)
+- CRITICAL: If the category name contains "Hitachi" (e.g., "Perceuse Hitachi"), the title should use "HIKOKI (ex-Hitachi)" instead to reflect the current brand name while capturing both search terms. Example: "Avis, tests : les meilleures Perceuse HIKOKI (ex-Hitachi)" for French, or "Tests : die besten HIKOKI (ex-Hitachi) Bohrmaschinen" for German
 - CRITICAL: ONLY select actual {category_name} products - EXCLUDE accessories, spare parts, replacement parts, or complementary products
 - CRITICAL: DO NOT include products with words like "accessoires", "accessories", "pièces", "parts", "kit", "set" (unless the main product itself)
 - CRITICAL: ONLY include products that are the main product type "{category_name}" itself (e.g., if category is "Airfryer", only include actual airfryer appliances, NOT accessories for airfryers)
@@ -1740,6 +1741,11 @@ REQUIREMENTS:
 - Rank the provided products by value/quality (rank 1 = BEST CHOICE, rank 2 = second best, rank 3 = third best, ..., rank 10 = tenth best)
 - CRITICAL: Include exactly 10 products if {len(products_data)} >= 10, otherwise include all available products
 - CRITICAL: REWRITE PRODUCT TITLES - Make each product name shorter (maximum 8-10 words), more appealing, and highlight key benefits or features. Keep the brand name and main product type, but remove redundant information, model numbers (unless essential), and make it more sales-focused and compelling. Example: "NK Friteuse Digital sans huile 2L - Friteuse à air chaud, Facile à utiliser, 6 Programmes..." becomes "NK Friteuse Digital 2L - Sans Huile, 6 Programmes"
+- CRITICAL: BRAND REBRANDING FOR SEO - When a product has a rebranded brand name, include BOTH the current brand name AND the original brand name in parentheses for better SEO. Known rebranding mappings:
+  * HIKOKI → Always write as "HIKOKI (ex-Hitachi)" in product names and reviews to capture both search terms
+  * If the category name mentions "Hitachi" but products are branded "HIKOKI", ensure the product name includes "HIKOKI (ex-Hitachi)" to match user search intent
+  * This helps users searching for "Hitachi" find HIKOKI products (which are the same brand, rebranded in 2018)
+  * Apply this to the product "name" field in the JSON response
 - CRITICAL: Write EXACTLY ONE SENTENCE for each review, highlighting unique selling points and why it's ranked at that position. Keep the sentence specific to the product and avoid generic wording.
 - CRITICAL: CATEGORY-SPECIFIC CONTENT - Focus the reviews on the EXACT category "{category_name}". If the category mentions specific materials (e.g., "Acier inoxydable", "Inox", "Stainless steel"), emphasize those material benefits (hygiene, durability, rust resistance, easy cleaning). If it mentions features, sizes, or types, focus on those specific aspects. DO NOT write generic product information - be specific to "{category_name}".
 - For each product, include a "pros" array (3-5 positive points with bullet format) and a "cons" array (2-4 negative points with bullet format)
@@ -1890,6 +1896,15 @@ RESPOND WITH ONLY THE JSON OBJECT - NO OTHER TEXT:"""
                     if parsed:
                         # Match AI-generated products with actual product data to ensure amazonUrl and correct data
                         parsed = self._match_top3_with_product_data(parsed, products_data)
+                        
+                        # SEO: Ensure title includes HIKOKI (ex-Hitachi) if category mentions Hitachi
+                        if parsed.get('title') and 'hitachi' in category_name.lower() and 'hikoki' not in parsed.get('title', '').lower():
+                            # Replace Hitachi with HIKOKI (ex-Hitachi) in title
+                            title = parsed.get('title', '')
+                            title = title.replace('Hitachi', 'HIKOKI (ex-Hitachi)')
+                            title = title.replace('hitachi', 'HIKOKI (ex-Hitachi)')
+                            parsed['title'] = title
+                        
                         return parsed
                     
                     safe_print(f"[RETRY {attempt + 1}/{self.max_retries}] Invalid JSON format for top 10 products, retrying...")
@@ -2299,6 +2314,19 @@ RESPOND WITH ONLY THE JSON OBJECT - NO OTHER TEXT:"""
                     ai_product['reviewCount'] = review_count
                 
                 ai_product['name'] = self._compose_short_product_name(ai_product.get('name', ''), best_match)
+                
+                # SEO: Add brand rebranding clarification for HIKOKI (ex-Hitachi)
+                product_brand = best_match.get('brand', '').upper()
+                product_name = ai_product.get('name', '')
+                if 'HIKOKI' in product_brand and '(ex-hitachi)' not in product_name.lower() and 'ex-hitachi' not in product_name.lower():
+                    # Add (ex-Hitachi) to product name if not already present
+                    if 'HIKOKI' in product_name.upper():
+                        # Replace HIKOKI with HIKOKI (ex-Hitachi) if it's at the start
+                        product_name = product_name.replace('HIKOKI', 'HIKOKI (ex-Hitachi)', 1)
+                    else:
+                        # Add HIKOKI (ex-Hitachi) at the beginning if brand is HIKOKI but name doesn't contain it
+                        product_name = f"HIKOKI (ex-Hitachi) {product_name}"
+                    ai_product['name'] = product_name
                 
                 matched_count += 1
         

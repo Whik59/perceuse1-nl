@@ -1,0 +1,42 @@
+{
+  "productId": "B00EOV4FM0",
+  "name": "Mauk 1625 Perceuse-visseuse électrique 280 W",
+  "slug": "mauk-1625-perceuse-visseuse-electrique-280-w",
+  "description": "Double sens de rotation | Ajustage du couple par paliers | Réglage de la vitesse | Bouton de réglage | Profondeur d’insertion réglable",
+  "shortDescription": "Mauk 1625 Perceuse-visseuse électrique 280 W",
+  "price": "32,33",
+  "compareAtPrice": 37,
+  "images": [
+    "https://m.media-amazon.com/images/I/51lopRBYgjL._AC_UL320_.jpg"
+  ],
+  "videos": [],
+  "category": "Perceuse moins de 50€",
+  "tags": [
+    "marque : mauk",
+    "perceuse moins de 50€"
+  ],
+  "amazonUrl": "https://amazon.fr/dp/B00EOV4FM0/?tag=clickclickh01-21",
+  "amazonASIN": "B00EOV4FM0",
+  "affiliateId": "clickclickh01-21",
+  "originalAmazonTitle": "Mauk 1625 Perceuse-visseuse électrique 280 W",
+  "amazonPrice": "32,33€",
+  "amazonRating": 4.3,
+  "amazonReviewCount": 205,
+  "brand": "Marque : Mauk",
+  "seo": {
+    "title": "",
+    "description": "",
+    "keywords": []
+  },
+  "reviews": {
+    "averageRating": 4.3,
+    "totalReviews": 205,
+    "breakdown": {
+      "5": 60,
+      "4": 25,
+      "3": 10,
+      "2": 3,
+      "1": 2
+    }
+  }
+}

@@ -616,11 +616,14 @@ class AmazonScraper:
             safe_print(f"[CACHE] Using cached search results for '{keyword}' page {page}")
             return cached_result
         
-        # Build search URL with best seller sort using the domain from config
+        # Build search URL matching Amazon's default search (relevance sort, not salesrank)
+        # This matches what users see when searching manually on Amazon
         domain = self.config.get('amazon_domain', f"amazon{self.config['amazon_tld']}")
             
-        # Base URL with keyword and sort
-        search_url = f"https://{domain}/s?k={keyword.replace(' ', '+')}&s=salesrank&page={page}&ref=sr_pg_{page}"
+        # Base URL with keyword - using default relevance sort (same as manual search)
+        # Removed s=salesrank to match manual search results
+        keyword_encoded = keyword.replace(' ', '+')
+        search_url = f"https://{domain}/s?k={keyword_encoded}&ref=sr_pg_{page}"
         
         # Add price filters if price_range is provided
         if price_range:
@@ -2824,21 +2827,37 @@ if __name__ == "__main__":
 
     # Handle single category scraping
     if args.category:
-        search_term = args.category.strip().lower()
-        safe_print(f"\n[INFO] Searching for category matching: '{search_term}'")
-        target_category = next(
-            (
-                cat for cat in scraper.categories
-                if cat.get('name', '').lower() == search_term
-                or cat.get('categoryNameCanonical', '').lower() == search_term
-                or cat.get('slug', '').lower() == search_term
-            ),
-            None
-        )
+        search_term = args.category.strip()
+        
+        # Check if search_term is a numeric ID
+        try:
+            category_id = int(search_term)
+            safe_print(f"\n[INFO] Searching for category by ID: {category_id}")
+            target_category = next(
+                (cat for cat in scraper.categories if cat.get('categoryId') == category_id),
+                None
+            )
+        except ValueError:
+            # Not a number, search by name/slug
+            search_term_lower = search_term.lower()
+            safe_print(f"\n[INFO] Searching for category matching: '{search_term_lower}'")
+            target_category = next(
+                (
+                    cat for cat in scraper.categories
+                    if cat.get('name', '').lower() == search_term_lower
+                    or cat.get('categoryNameCanonical', '').lower() == search_term_lower
+                    or cat.get('slug', '').lower() == search_term_lower
+                ),
+                None
+            )
 
         if not target_category:
             safe_print(f"[ERROR] No category found matching '{args.category}'.")
-            safe_print("[INFO] Try using the exact subcategory name or slug as it appears in data/categories.json.")
+            safe_print("[INFO] Try using:")
+            safe_print("  - Category ID (e.g., --category 5)")
+            safe_print("  - Exact subcategory name (e.g., --category 'Perceuse Bricolage')")
+            safe_print("  - Category slug (e.g., --category 'perceuse-bricolage')")
+            safe_print("[INFO] Check data/categories.json for available categories.")
             exit(1)
 
         safe_print(f"\n[START] Scraping single category: {target_category.get('name')} (ID {target_category.get('categoryId')})")

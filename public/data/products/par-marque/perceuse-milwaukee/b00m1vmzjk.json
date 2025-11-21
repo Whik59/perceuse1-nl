@@ -1,0 +1,43 @@
+{
+  "productId": "B00M1VMZJK",
+  "name": "Perceuse à percussion MILWAUKEE 12V 2 vitesses 2Ah li-ion 30nm + 2 batteries m12 BPD-202C - 4933441940",
+  "slug": "perceuse-a-percussion-milwaukee-12v-2-vitesses-2ah",
+  "description": "Type de batterie : Li-ion | Nombre de piles : 2 | Capacité en acier : 10 mm | Capacité du bois : 22 mm | Capacité du mandrin : 10 mm",
+  "shortDescription": "Perceuse à percussion MILWAUKEE 12V 2 vitesses 2Ah li-ion 30nm + 2 batteries m12 BPD-202C - 49334419",
+  "price": "174,30",
+  "compareAtPrice": 200,
+  "images": [
+    "https://m.media-amazon.com/images/I/61oZuSqrM2L._AC_SL1100_.jpg",
+    "https://m.media-amazon.com/images/I/41B+LvQzpFL._AC_.jpg"
+  ],
+  "videos": [],
+  "category": "Perceuse Milwaukee",
+  "tags": [
+    "marque : milwaukee",
+    "perceuse milwaukee"
+  ],
+  "amazonUrl": "https://amazon.fr/dp/B00M1VMZJK/?tag=clickclickh01-21",
+  "amazonASIN": "B00M1VMZJK",
+  "affiliateId": "clickclickh01-21",
+  "originalAmazonTitle": "Perceuse à percussion MILWAUKEE 12V 2 vitesses 2Ah li-ion 30nm + 2 batteries m12 BPD-202C - 4933441940",
+  "amazonPrice": "174,30€",
+  "amazonRating": 4.4,
+  "amazonReviewCount": 125,
+  "brand": "Marque : Milwaukee",
+  "seo": {
+    "title": "",
+    "description": "",
+    "keywords": []
+  },
+  "reviews": {
+    "averageRating": 4.4,
+    "totalReviews": 125,
+    "breakdown": {
+      "5": 60,
+      "4": 25,
+      "3": 10,
+      "2": 3,
+      "1": 2
+    }
+  }
+}

@@ -1,376 +1,376 @@
 {
   "categories": {
-    "title": "Toaster-Kategorien",
+    "title": "Catégories de perceuses",
     "hero": {
-      "title": "Finde den perfekten Toaster für deine Küche",
-      "subtitle": "Vergleiche kompakte 2-Scheiben-Toaster, Langschlitz-Modelle sowie Premium-Geräte mit Bagel-Programm."
+      "title": "Trouvez la perceuse parfaite pour vos travaux",
+      "subtitle": "Comparez les perceuses visseuses, les modèles à percussion ainsi que les machines professionnelles avec variateur de vitesse."
     },
-    "subtitle": "Unsere Kategorien helfen dir, Leistung, Funktionen und Budget im Toaster-Markt zu filtern.",
-    "helpDescription": "Wir zeigen dir, welche Toaster besonders gleichmäßig bräunen, Countdown-Displays besitzen oder smarte Automatikprogramme haben."
+    "subtitle": "Nos catégories vous aident à filtrer la puissance, les fonctionnalités et le budget sur le marché des perceuses.",
+    "helpDescription": "Nous vous montrons quelles perceuses offrent le meilleur couple, possèdent des batteries longue durée ou des systèmes anti-vibration avancés."
   },
-  "siteName": "Produkttests Toaster",
-  "companyName": "Produkttests Toaster GmbH",
-  "domainName": "produkttests-toaster.de",
-  "defaultProductCategory": "toaster",
+  "siteName": "Acheter Perceuse",
+  "companyName": "Acheter Perceuse SARL",
+  "domainName": "acheter-perceuse.fr",
+  "defaultProductCategory": "perceuse",
   "navigation": {
-    "about": "Über uns"
+    "about": "À propos"
   },
-  "products": "Toaster",
-  "productNotFound": "Toaster nicht gefunden",
+  "products": "Perceuses",
+  "productNotFound": "Perceuse non trouvée",
   "support": {
-    "title": "Kundenservice",
-      "subtitle": "Wir beantworten alle Fragen zu Toastern, Zubehör und Amazon-Bestellungen.",
+    "title": "Service client",
+    "subtitle": "Nous répondons à toutes vos questions sur les perceuses, les accessoires et les commandes Amazon.",
     "faq": {
-        "title": "FAQ",
-        "categoryTitle": "Häufige Fragen zu Toastern",
-        "subtitle": "Tipps zu Bräunungsgrad, Leistung, Sicherheit und Reinigung.",
-      "contactCta": "Keine Antwort gefunden?",
-      "contactTeam": "Schreibe unserem Team",
-      "sendEmail": "E-Mail senden",
+      "title": "FAQ",
+      "categoryTitle": "Questions fréquentes sur les perceuses",
+      "subtitle": "Conseils sur la puissance, le couple, la sécurité et l'entretien.",
+      "contactCta": "Aucune réponse trouvée ?",
+      "contactTeam": "Écrivez à notre équipe",
+      "sendEmail": "Envoyer un e-mail",
       "questions": [
         {
           "id": "1",
-          "question": "Welche Leistung sollte ein Toaster haben?",
-          "answer": "Für schnelles und gleichmäßiges Bräunen empfehlen wir 1.000–1.500 Watt. Höhere Leistung bedeutet kürzere Bräunungszeit."
+          "question": "Quelle puissance doit avoir une perceuse ?",
+          "answer": "Pour percer efficacement dans différents matériaux, nous recommandons 18-20 volts pour les modèles sans fil. Les perceuses filaires offrent généralement plus de puissance."
         },
         {
           "id": "2",
-          "question": "Brauche ich einen Langschlitz-Toaster?",
-          "answer": "Ja, wenn du häufig Bagels, Croissants oder größere Brotscheiben toasten willst. Langschlitz-Toaster bieten mehr Flexibilität."
+          "question": "Ai-je besoin d'une perceuse à percussion ?",
+          "answer": "Oui, si vous percez souvent dans la pierre, le béton ou la brique. La fonction percussion facilite grandement le perçage dans les matériaux durs."
         },
         {
           "id": "3",
-          "question": "Wie reinige ich meinen Toaster richtig?",
-          "answer": "Leere die Krümelschublade regelmäßig, reinige die Heizdrähte vorsichtig mit einem weichen Pinsel und wische das Gehäuse mit einem feuchten Tuch ab."
+          "question": "Comment entretenir ma perceuse correctement ?",
+          "answer": "Nettoyez régulièrement le mandrin, lubrifiez les parties mobiles, vérifiez l'état des batteries et stockez l'outil dans un endroit sec."
         },
         {
           "id": "4",
-          "question": "Sind 2-Scheiben- oder 4-Scheiben-Toaster besser?",
-          "answer": "2-Scheiben-Toaster sind kompakt und günstig, ideal für kleine Haushalte. 4-Scheiben-Modelle sparen Zeit bei größeren Familien."
+          "question": "Les perceuses sans fil ou filaires sont-elles meilleures ?",
+          "answer": "Les perceuses sans fil offrent plus de mobilité et sont idéales pour les travaux en hauteur. Les modèles filaires offrent une puissance constante et sont plus économiques."
         },
         {
           "id": "5",
-          "question": "Welche Sicherheitsfunktionen sind wichtig?",
-          "answer": "Automatische Abschaltung, Cool-Touch-Gehäuse, Kippschutz und ausziehbare Krümelschublade sorgen für sichere Nutzung."
+          "question": "Quelles fonctionnalités de sécurité sont importantes ?",
+          "answer": "Le frein de sécurité, la protection contre les surcharges, l'éclairage LED et la poignée anti-vibration assurent une utilisation sûre."
         }
       ]
     }
   },
   "product": {
-    "alsoLikeSubtitle": "Weitere Toaster-Empfehlungen",
-    "ourShop": "produkttests-toaster.de",
+    "alsoLikeSubtitle": "Autres recommandations de perceuses",
+    "ourShop": "acheter-perceuse.fr",
     "whyChoose": {
-      "subtitle": "Darum hat es dieser Toaster in unsere Top 10 geschafft"
+      "subtitle": "Pourquoi cette perceuse fait partie de notre Top 10"
     },
     "altTexts": {
-      "ourShop": "Unser Toaster-Vergleich",
-      "professionalTools": "Premium-Toaster im Test",
-      "professionalTools2": "Toaster-Zubehör"
+      "ourShop": "Notre comparatif de perceuses",
+      "professionalTools": "Perceuses premium en test",
+      "professionalTools2": "Accessoires pour perceuses"
     }
   },
   "topProducts": {
     "hero": {
-      "title": "Test & Vergleich: Die besten {categoryName}",
-      "description": "Mit Bräunungsgrad, Leistung, Sicherheitsfunktionen und Bedienkomfort auf einen Blick."
+      "title": "Test & Comparatif : Les meilleures {categoryName}",
+      "description": "Avec puissance, couple, fonctionnalités de sécurité et ergonomie en un coup d'œil."
     }
   },
   "hero": {
     "expertise": {
-      "title": "Perfekt gebräuntes Toast in Minuten",
-      "subtitle": "Wir messen Bräunungszeit, Gleichmäßigkeit und prüfen Sicherheitsfeatures sowie Bedienkomfort.",
-      "cta": "Zu den Tests",
-      "expertSelection": "Von Technik-Redakteuren geprüft",
-      "verifiedReviews": "Verifizierte Nutzermeinungen",
-      "certifiedExperts": "Küchengeräte-Experten"
+      "title": "Perçage précis en quelques minutes",
+      "subtitle": "Nous mesurons la vitesse de perçage, le couple et vérifions les fonctionnalités de sécurité ainsi que l'ergonomie.",
+      "cta": "Voir les tests",
+      "expertSelection": "Vérifié par des rédacteurs techniques",
+      "verifiedReviews": "Avis utilisateurs vérifiés",
+      "certifiedExperts": "Experts en outils électroportatifs"
     },
     "trust": {
       "rating": "4,9/5",
-      "badge": "★★★★★ Nutzer vertrauen uns",
-      "reviews": "Über 1.200 geprüfte Rezensionen",
-      "delivery": "Amazon Prime & schnelle Lieferung",
-      "guarantee": "2 Jahre Gewährleistung"
+      "badge": "★★★★★ Les utilisateurs nous font confiance",
+      "reviews": "Plus de 1 200 avis vérifiés",
+      "delivery": "Amazon Prime & livraison rapide",
+      "guarantee": "2 ans de garantie"
     },
     "features": {
       "quality": {
-        "title": "Gleichmäßige Bräunung",
-        "description": "Wir prüfen, wie gleichmäßig und konsistent Brot, Brötchen und Bagels auf beiden Seiten gebräunt werden."
+        "title": "Couple élevé et précision",
+        "description": "Nous vérifions la capacité de perçage dans différents matériaux, la précision et la stabilité lors du vissage."
       },
       "design": {
-        "title": "Durchdachte Bedienung",
-        "description": "Intuitive Drehregler, Countdown-Displays und programmierbare Bräunungsstufen für perfekte Ergebnisse."
+        "title": "Ergonomie soignée",
+        "description": "Poignées confortables, variateur de vitesse progressif et éclairage LED pour des résultats parfaits."
       },
       "innovation": {
-        "title": "Smarte Extras",
-        "description": "Bagel-Programm, Auftaufunktion, Lift-an-Look und automatische Abschaltung für mehr Komfort."
+        "title": "Fonctionnalités intelligentes",
+        "description": "Fonction percussion, mode visseuse, batterie longue durée et système anti-vibration pour plus de confort."
       },
       "support": {
-        "title": "Persönliche Beratung",
-        "description": "Unser Team hilft dir, Leistung, Scheibenanzahl und Funktionen passend zu wählen."
+        "title": "Conseil personnalisé",
+        "description": "Notre équipe vous aide à choisir la puissance, le type et les fonctionnalités adaptés à vos besoins."
       }
     }
   },
   "homepage": {
     "hero": {
       "featured": {
-        "title": "Die meistverkauften Toaster 2025",
-        "subtitle": "Wir testen Bräunungsgrad, Leistung, Sicherheitsfunktionen und Bedienkomfort jedes Modells.",
-        "loading": "Wir laden die besten Toaster..."
+        "title": "Les perceuses les plus vendues 2025",
+        "subtitle": "Nous testons la puissance, le couple, les fonctionnalités de sécurité et l'ergonomie de chaque modèle.",
+        "loading": "Chargement des meilleures perceuses..."
       }
     },
     "intro": {
-      "eyebrow": "Toaster-Ratgeber Deutschland 2025",
-      "title": "Vergleich, Tests & Kaufberatung für perfekt gebräuntes Toast",
-      "description": "Wir messen Bräunungszeit, Gleichmäßigkeit, Leistung und Bedienkomfort, damit du schnell den passenden Toaster findest.",
+      "eyebrow": "Guide des perceuses France 2025",
+      "title": "Comparatif, tests & conseils d'achat pour un perçage professionnel",
+      "description": "Nous mesurons la vitesse de perçage, le couple, la puissance et l'ergonomie, pour que vous trouviez rapidement la perceuse adaptée.",
       "bullets": [
         {
-          "title": "Unabhängige Tests",
-          "description": "Wir prüfen 2-Scheiben-, 4-Scheiben- und Langschlitz-Toaster in verschiedenen Preisklassen."
+          "title": "Tests indépendants",
+          "description": "Nous testons les perceuses visseuses, à percussion et sans fil dans différentes gammes de prix."
         },
         {
-          "title": "Praxisnahe Messwerte",
-          "description": "Bräunungsgrad, Gleichmäßigkeit, Aufheizzeit und Sicherheitsfeatures im Fokus."
+          "title": "Mesures pratiques",
+          "description": "Puissance, couple, autonomie de batterie et fonctionnalités de sécurité au centre de nos tests."
         },
         {
-          "title": "Kaufberatung",
-          "description": "Checklisten für Singles, Familien oder Büro-Küchen mit unterschiedlichem Toastbedarf."
+          "title": "Conseils d'achat",
+          "description": "Checklists pour bricoleurs occasionnels, professionnels ou ateliers avec différents besoins de perçage."
         }
       ]
     },
     "authority": {
-      "title": "Warum Produkttests Toaster?",
-      "description": "Wir kombinieren Laborwerte mit Erfahrungswerten aus echten Küchen.",
+      "title": "Pourquoi Acheter Perceuse ?",
+      "description": "Nous combinons les valeurs de laboratoire avec l'expérience réelle sur le terrain.",
       "stats": [
         {
-          "value": "+50",
-          "label": "Toaster pro Jahr"
+          "value": "+60",
+          "label": "Perceuses testées par an"
         },
         {
-          "value": "2.500+",
-          "label": "Bräunungstests durchgeführt"
+          "value": "3.000+",
+          "label": "Tests de perçage réalisés"
         },
         {
           "value": "4,9/5",
-          "label": "Leserzufriedenheit"
+          "label": "Satisfaction des lecteurs"
         }
       ],
       "bullets": [
-        "Transparente Bewertungsmatrix mit 12 Kriterien.",
-        "Preisradar: wir tracken Amazon-Angebote täglich.",
-        "Exklusive Tipps zur Reinigung, Pflege und Wartung."
+        "Matrice d'évaluation transparente avec 12 critères.",
+        "Radar des prix : nous suivons les offres Amazon quotidiennement.",
+        "Conseils exclusifs sur l'entretien, la maintenance et le stockage."
       ]
     },
     "faqPreview": {
-        "title": "Häufige Fragen rund um Toaster",
-        "subtitle": "Schnelle Antworten vor dem Kauf.",
+      "title": "Questions fréquentes sur les perceuses",
+      "subtitle": "Réponses rapides avant l'achat.",
       "questions": [
         {
-          "question": "Welche Leistung sollte ein Toaster haben?",
-          "answer": "Für schnelles und gleichmäßiges Bräunen empfehlen wir 1.000–1.500 Watt. Höhere Leistung bedeutet kürzere Bräunungszeit."
+          "question": "Quelle puissance doit avoir une perceuse ?",
+          "answer": "Pour percer efficacement dans différents matériaux, nous recommandons 18-20 volts pour les modèles sans fil. Les perceuses filaires offrent généralement plus de puissance."
         },
         {
-          "question": "Wie gleichmäßig bräunt ein guter Toaster?",
-          "answer": "Wir messen die Bräunungsgleichmäßigkeit – hochwertige Modelle bräunen beide Seiten gleichmäßig ohne helle oder dunkle Stellen."
+          "question": "Quel couple pour une bonne perceuse ?",
+          "answer": "Nous mesurons le couple de serrage – les modèles haut de gamme offrent un couple élevé pour visser efficacement même dans les matériaux durs."
         },
         {
-          "question": "Brauche ich einen Langschlitz-Toaster?",
-          "answer": "Ja, wenn du häufig Bagels, Croissants oder größere Brotscheiben toasten willst. Langschlitz-Toaster bieten mehr Flexibilität."
+          "question": "Ai-je besoin d'une perceuse à percussion ?",
+          "answer": "Oui, si vous percez souvent dans la pierre, le béton ou la brique. La fonction percussion facilite grandement le perçage dans les matériaux durs."
         }
       ]
     },
     "ctaBanner": {
-      "title": "Bereit für perfekt gebräuntes Toast?",
-      "subtitle": "Unsere Bestenlisten zeigen dir Toaster mit präziser Bräunungssteuerung und gleichmäßigen Ergebnissen.",
-      "button": "Jetzt Tests lesen"
+      "title": "Prêt pour un perçage professionnel ?",
+      "subtitle": "Nos classements vous montrent les perceuses avec un contrôle précis de la vitesse et des résultats constants.",
+      "button": "Lire les tests maintenant"
     },
     "whyChoose": {
-      "subtitle": "Deine Vorteile mit Produkttests Toaster",
+      "subtitle": "Vos avantages avec Acheter Perceuse",
       "advantage1": {
-        "title": "Labor + Praxis",
-        "description": "Wir kombinieren Messgeräte mit Alltagstests in der Küche."
+        "title": "Laboratoire + Terrain",
+        "description": "Nous combinons les instruments de mesure avec les tests pratiques en atelier."
       },
       "advantage3": {
-        "title": "Individuelle Empfehlungen",
-        "description": "Filtere nach Leistung, Scheibenanzahl oder Funktionen."
+        "title": "Recommandations personnalisées",
+        "description": "Filtrez par puissance, type ou fonctionnalités."
       },
-      "cta": "Zum Vergleichsrechner"
+      "cta": "Aller au comparateur"
     }
   },
   "interlinksSection": {
-    "title": "Entdecke weitere Produkttests"
+    "title": "Découvrez d'autres tests de produits"
   },
   "categoriesPage": {
     "hero": {
-      "eyebrow": "Unsere Toaster-Kategorien",
-      "title": "Alle Toaster-Klassen im Überblick",
-      "description": "Von kompakten 2-Scheiben-Toastern bis hin zu Premium-Modellen mit Bagel-Programm.",
+      "eyebrow": "Nos catégories de perceuses",
+      "title": "Toutes les classes de perceuses en un coup d'œil",
+      "description": "Des perceuses visseuses compactes aux modèles premium avec fonction percussion.",
       "highlights": [
         {
-          "title": "Nach Typ",
-          "description": "2-Scheiben-, 4-Scheiben- oder Langschlitz-Toaster – wir haben passende Empfehlungen."
+          "title": "Par type",
+          "description": "Perceuses visseuses, à percussion ou sans fil – nous avons les recommandations adaptées."
         },
         {
-          "title": "Nach Funktionen",
-          "description": "Bagel-Programm, Auftaufunktion, Countdown-Display oder Lift-an-Look."
+          "title": "Par fonctionnalités",
+          "description": "Fonction percussion, mode visseuse, variateur de vitesse ou éclairage LED."
         },
         {
-          "title": "Nach Budget",
-          "description": "Von unter 30 € bis zu Premium-Modellen über 150 €."
+          "title": "Par budget",
+          "description": "De moins de 50 € aux modèles premium à plus de 300 €."
         }
       ]
     },
     "interlinks": {
-      "title": "Beliebte Kaufratgeber"
+      "title": "Guides d'achat populaires"
     },
-    "viewAll": "Alle Unterkategorien anzeigen",
+    "viewAll": "Afficher toutes les sous-catégories",
     "overview": {
-      "title": "So findest du deine Kategorie",
-      "description": "Jede Kategorie enthält Top 10, Vor- & Nachteile, Bestseller und Preisentwicklung.",
+      "title": "Comment trouver votre catégorie",
+      "description": "Chaque catégorie contient un Top 10, avantages & inconvénients, best-sellers et évolution des prix.",
       "bullets": [
-        "Filtere nach Leistung, Scheibenanzahl und Funktionen.",
-        "Sieh dir unsere Bräunungsdiagramme mit Echtmessungen an.",
-        "Vergleiche Garantiezeiten und Ersatzteilverfügbarkeit."
+        "Filtrez par puissance, type et fonctionnalités.",
+        "Consultez nos diagrammes de couple avec mesures réelles.",
+        "Comparez les durées de garantie et la disponibilité des pièces détachées."
       ]
     },
     "faqSection": {
-      "title": "FAQ zu Kategorien",
-      "subtitle": "Antworten zu Bräunungsgrad, Leistung, Sicherheit und Bedienkomfort."
+      "title": "FAQ sur les catégories",
+      "subtitle": "Réponses sur la puissance, le couple, la sécurité et l'ergonomie."
     },
     "metadata": {
-      "title": "Toaster-Kategorien 2025",
-      "description": "Vergleiche 2-Scheiben-, 4-Scheiben- und Langschlitz-Toaster nach Leistung und Features."
+      "title": "Catégories de perceuses 2025",
+      "description": "Comparez les perceuses visseuses, à percussion et sans fil selon la puissance et les fonctionnalités."
     },
     "faq": [
       {
-        "question": "Was unterscheidet 2-Scheiben- von 4-Scheiben-Toastern?",
-        "answer": "2-Scheiben-Toaster sind kompakt und günstig, ideal für kleine Haushalte. 4-Scheiben-Modelle sparen Zeit bei größeren Familien."
+        "question": "Quelle est la différence entre une perceuse visseuse et une perceuse à percussion ?",
+        "answer": "Les perceuses visseuses sont polyvalentes et idéales pour le bricolage général. Les modèles à percussion sont spécialisés pour percer dans la pierre et le béton."
       },
       {
-        "question": "Lohnt sich ein Toaster mit Bagel-Programm?",
-        "answer": "Ja, ein Bagel-Programm bräunt nur die Schnittseite und schont die Außenseite – ideal für Bagels und Croissants."
+        "question": "Cela vaut-il la peine d'acheter une perceuse avec variateur de vitesse ?",
+        "answer": "Oui, un variateur de vitesse permet un contrôle précis de la vitesse de rotation – idéal pour adapter la vitesse au matériau à percer."
       }
     ]
   },
   "categoryPage": {
     "imageAlt": {
-      "category": "Toaster-Kategorie",
-      "guide": "Kaufberatung Toaster"
+      "category": "Catégorie de perceuses",
+      "guide": "Guide d'achat perceuses"
     },
     "hero": {
-      "title": "Tests & Kaufberatung: {categoryName}",
-      "subtitle": "Mit Bräunungsgrad, Leistung, Bedienkomfort und Preis-Leistungs-Check."
+      "title": "Tests & Conseils d'achat : {categoryName}",
+      "subtitle": "Avec puissance, couple, ergonomie et rapport qualité-prix."
     }
   },
   "metadata": {
-    "title": "Produkttests Toaster – Tests, Vergleiche & Angebote 2025",
-    "description": "Finde den besten Toaster für jeden Haushalt: Messwerte, Praxistests und aktuelle Deals."
+    "title": "Acheter Perceuse – Tests, Comparatifs & Offres 2025",
+    "description": "Trouvez la meilleure perceuse pour chaque usage : mesures, tests pratiques et offres actuelles."
   },
   "about": {
     "hero": {
-      "title": "Wer wir sind",
-      "subtitle": "Dein deutscher Experte für Toaster-Tests",
-      "expertise": "Küchengeräte-Profi",
-      "trusted": "Vertrauen von tausenden Leser:innen",
-      "customers": "Zufriedene Haushalte"
+      "title": "Qui sommes-nous",
+      "subtitle": "Votre expert français pour les tests de perceuses",
+      "expertise": "Expert en outils électroportatifs",
+      "trusted": "Confiance de milliers de lecteurs",
+      "customers": "Clients satisfaits"
     },
-    "introduction": "Wir sind Küchengeräte-Tester:innen, Food-Redakteur:innen und Elektroingenieur:innen mit einer Leidenschaft für perfekt gebräuntes Toast.",
-    "mission": "Mit transparenten Messungen, verständlichen Empfehlungen und Preisalarm helfen wir dir, den perfekten Toaster zu finden.",
-    "missionTitle": "Unsere Mission",
+    "introduction": "Nous sommes des testeurs d'outils, des rédacteurs techniques et des ingénieurs électriques passionnés par les outils de bricolage professionnels.",
+    "mission": "Avec des mesures transparentes, des recommandations compréhensibles et une alerte prix, nous vous aidons à trouver la perceuse parfaite.",
+    "missionTitle": "Notre mission",
     "contactInfo": {
-      "emailLabel": "E-Mail",
-      "emailPlaceholder": "hallo@produkttests-toaster.de",
-      "phoneLabel": "Telefon",
-      "responseTimeLabel": "Antwortzeit",
-      "responseTimeValue": "innerhalb von 24 Stunden",
+      "emailLabel": "E-mail",
+      "emailPlaceholder": "bonjour@acheter-perceuse.fr",
+      "phoneLabel": "Téléphone",
+      "responseTimeLabel": "Temps de réponse",
+      "responseTimeValue": "sous 24 heures",
       "methods": {
-        "title": "Kontaktmöglichkeiten",
-        "phone": "+49 30 1234 5678",
-        "email": "service@produkttests-toaster.de",
-        "whatsapp": "+49 151 2345 6789",
-        "hours": "Mo–Fr 9:00–18:00 Uhr"
+        "title": "Moyens de contact",
+        "phone": "+33 1 23 45 67 89",
+        "email": "service@acheter-perceuse.fr",
+        "whatsapp": "+33 6 12 34 56 78",
+        "hours": "Lun–Ven 9h00–18h00"
       }
     },
     "whyChooseUs": {
-      "quality": "Wir testen Toaster mit Messgeräten für Bräunungsgrad, Gleichmäßigkeit und Leistung.",
-      "expertise": "Bräunungsmessgeräte, Temperatursonden und Zeitmessung inklusive.",
-      "customerService": "Hilfestellung bei Retouren und Garantieabwicklung.",
-      "amazonPartnership": "Amazon-Partner für sichere Bestellungen und schnelle Prime-Lieferung.",
-      "localSupport": "Team in Berlin – wir kennen deutsche Küchenstandards.",
-      "trust": "Community teilt Erfahrungen, Reinigungstipps und Toast-Rezepte."
+      "quality": "Nous testons les perceuses avec des instruments de mesure pour la puissance, le couple et la précision.",
+      "expertise": "Mesureurs de couple, capteurs de vitesse et tests d'autonomie inclus.",
+      "customerService": "Aide pour les retours et la gestion de garantie.",
+      "amazonPartnership": "Partenaire Amazon pour des commandes sécurisées et une livraison Prime rapide.",
+      "localSupport": "Équipe à Paris – nous connaissons les standards français du bricolage.",
+      "trust": "La communauté partage des expériences, des conseils d'entretien et des astuces de perçage."
     },
-    "whyChooseUsTitle": "Darum Produkttests Toaster",
-    "whyChooseUsSubtitle": "Was uns auszeichnet",
-    "expertise": "Wir messen: Bräunungszeit, Gleichmäßigkeit, Leistung, Sicherheitsfeatures und Bedienlogik. Zusätzlich bewerten wir Countdown-Genauigkeit, Reinigungsaufwand und Garantie.",
-    "expertiseTitle": "Unsere Testmethodik",
+    "whyChooseUsTitle": "Pourquoi Acheter Perceuse",
+    "whyChooseUsSubtitle": "Ce qui nous distingue",
+    "expertise": "Nous mesurons : vitesse de perçage, couple, puissance, fonctionnalités de sécurité et ergonomie. De plus, nous évaluons la précision du variateur, la facilité d'entretien et la garantie.",
+    "expertiseTitle": "Notre méthodologie de test",
     "values": {
       "quality": {
-        "title": "Qualität",
-        "description": "Wir empfehlen nur Toaster mit stabiler Verarbeitung, gleichmäßiger Bräunung und sicherer Abschaltung."
+        "title": "Qualité",
+        "description": "Nous recommandons uniquement les perceuses avec une construction solide, un couple élevé et une sécurité optimale."
       },
       "trust": {
-        "title": "Transparenz",
-        "description": "Jedes Gerät erhält nachvollziehbare Messwerte, Fotos und Bräunungsprofile."
+        "title": "Transparence",
+        "description": "Chaque outil reçoit des mesures vérifiables, des photos et des profils de performance."
       },
       "customerFirst": {
-        "title": "Leser im Fokus",
-        "description": "Personalisierte Empfehlungen je nach Haushaltsgröße, Budget und Nutzungszweck."
+        "title": "Lecteurs au centre",
+        "description": "Recommandations personnalisées selon l'usage, le budget et le niveau d'expertise."
       },
       "innovation": {
         "title": "Innovation",
-        "description": "Wir verfolgen Trends wie Bagel-Programme, Countdown-Displays, Lift-an-Look und automatische Abschaltung."
+        "description": "Nous suivons les tendances comme les batteries longue durée, les systèmes anti-vibration, les éclairages LED et les fonctions intelligentes."
       }
     },
-    "valuesTitle": "Unsere Werte",
-    "valuesSubtitle": "Grundsätze für objektive Tests"
+    "valuesTitle": "Nos valeurs",
+    "valuesSubtitle": "Principes pour des tests objectifs"
   },
   "siteConfig": {
-    "language": "de",
-    "locale": "de-DE",
+    "language": "fr",
+    "locale": "fr-FR",
     "site": {
-      "name": "Produkttests Toaster",
-      "description": "Unabhängige Tests, Vergleiche und Angebote für Toaster aller Klassen.",
-      "url": "https://produkttests-toaster.de",
+      "name": "Acheter Perceuse",
+      "description": "Tests indépendants, comparatifs et offres pour perceuses de toutes catégories.",
+      "url": "https://acheter-perceuse.fr",
       "logo": "/logo.png",
       "favicon": "/favicon.ico"
     },
     "seo": {
-      "defaultTitle": "Toaster Tests & Vergleiche 2025",
-      "titleTemplate": "%s | Produkttests Toaster",
-      "defaultDescription": "Finde den besten Toaster für deine Küche: Messwerte, Praxisberichte und aktuelle Preise.",
+      "defaultTitle": "Perceuses Tests & Comparatifs 2025",
+      "titleTemplate": "%s | Acheter Perceuse",
+      "defaultDescription": "Trouvez la meilleure perceuse pour vos travaux : mesures, rapports pratiques et prix actuels.",
       "keywords": [
-        "Toaster Test",
-        "bester Toaster",
-        "Langschlitz Toaster",
-        "Retro Toaster",
-        "Toaster Countdown",
-        "2 Scheiben Toaster",
-        "Smart Toaster",
-        "Bagel Toaster"
+        "Perceuse test",
+        "meilleure perceuse",
+        "perceuse visseuse",
+        "perceuse percussion",
+        "perceuse sans fil",
+        "perceuse 18v",
+        "perceuse professionnelle",
+        "perceuse batterie"
       ],
-      "ogImage": "/og-image-toaster.jpg"
+      "ogImage": "/og-image-perceuse.jpg"
     },
     "business": {
-      "email": "service@produkttests-espressomaschine.de",
-      "phone": "+49 30 1234 5678",
-      "whatsapp": "+49 151 2345 6789",
-      "address": "Giesebrechtstraße 18, 10629 Berlin, Deutschland",
+      "email": "service@acheter-perceuse.fr",
+      "phone": "+33 1 23 45 67 89",
+      "whatsapp": "+33 6 12 34 56 78",
+      "address": "15 Rue de la République, 75001 Paris, France",
       "socialMedia": {
-        "facebook": "https://facebook.com/produkttests.toaster",
-        "instagram": "https://instagram.com/produkttests.toaster",
+        "facebook": "https://facebook.com/acheter.perceuse",
+        "instagram": "https://instagram.com/acheter.perceuse",
         "twitter": ""
       }
     },
     "affiliate": {
-      "amazonTag": "produktteststoaster-21",
-      "disclaimer": "Als Amazon-Partner verdienen wir an qualifizierten Verkäufen."
+      "amazonTag": "acheterperceuse-21",
+      "disclaimer": "En tant que partenaire Amazon, nous gagnons des commissions sur les ventes qualifiées."
     }
   },
   "author": {
     "id": "author",
-    "name": "Lena Hoffmann",
-    "title": "Küchengeräte-Redakteurin",
-    "bio": "Ich teste seit über 8 Jahren Toaster, Küchengeräte und Küchenhelfer für deutsche Food-Magazine. Auf {domainName} teile ich Messwerte, Praxistests und Tipps für perfekt gebräuntes Toast.",
-    "expertise": "Küchengeräte, Elektrotechnik, Food-Technologie",
-    "experience": "8+ Jahre Erfahrung",
-    "image": "author-lena.png"
+    "name": "Thomas Martin",
+    "title": "Rédacteur outils électroportatifs",
+    "bio": "Je teste depuis plus de 8 ans les perceuses, les outils électroportatifs et les accessoires pour des magazines français de bricolage. Sur {domainName}, je partage des mesures, des tests pratiques et des conseils pour un perçage professionnel.",
+    "expertise": "Outils électroportatifs, Électrotechnique, Bricolage",
+    "experience": "8+ ans d'expérience",
+    "image": "author-thomas.png"
   }
 }
